@@ -204,7 +204,7 @@ app.post('/products', async (c) => {
     `INSERT INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES (?,?,?,?,?,?,?,?,?,?)
      ON CONFLICT(id) DO UPDATE SET exam_type=excluded.exam_type,title=excluded.title,description=excluded.description,price_krw=excluded.price_krw,
        price_usd_cents=excluded.price_usd_cents,attempts=excluded.attempts,valid_days=excluded.valid_days,active=excluded.active,sort=excluded.sort`
-  ).bind(id, b.exam_type, b.title, b.description || '', +b.price_krw, +b.price_usd_cents, +b.attempts || 1, +b.valid_days || 90, b.active ? 1 : 0, +b.sort || 0).run();
+  ).bind(id, b.exam_type, b.title, b.description || '', +b.price_krw, +b.price_usd_cents, +b.attempts || 1, Math.min(90, Math.max(1, +b.valid_days || 90)) /* 유효기간 최대 3개월 (PG 정책) */, b.active ? 1 : 0, +b.sort || 0).run();
   return c.json({ ok: true, id });
 });
 

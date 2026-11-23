@@ -181,7 +181,7 @@ function examCard(type, m, i, products, payment) {
       h('div', { class: 'tags' }, ({ MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'] }[type] || []).map((x) => h('span', {}, x))),
       h('ul', {}, m.points.map((x) => h('li', {}, x))),
       h('div', { class: 'push' }, payment.bank === undefined ? h('p', { class: 'small muted price-loading' }, '가격 불러오는 중…') : null, products.filter((p) => p.exam_type === type).map((p) => h('div', { class: 'plan' },
-        h('div', {}, h('div', { class: 'pt' }, p.id === 'p-test' ? '관리자 결제 테스트' : `${p.attempts}회권`, (() => { const one = products.find((x) => x.exam_type === type && x.attempts === 1); const off = one && p.attempts > 1 ? Math.round((1 - p.price_krw / (one.price_krw * p.attempts)) * 100) : 0; return off > 0 ? h('em', { class: 'save' }, `−${off}%`) : null; })()), h('div', { class: 'pd' }, `${p.valid_days}D · ${money(p.price_usd_cents, 'USD')}`)),
+        h('div', {}, h('div', { class: 'pt' }, p.id === 'p-test' ? '관리자 결제 테스트' : `${p.attempts}회권`, (() => { const one = products.find((x) => x.exam_type === type && x.attempts === 1); const off = one && p.attempts > 1 ? Math.round((1 - p.price_krw / (one.price_krw * p.attempts)) * 100) : 0; return off > 0 ? h('em', { class: 'save' }, `−${off}%`) : null; })()), h('div', { class: 'pd' }, `유효기간 구매일로부터 ${p.valid_days}일`)),
         h('div', { class: 'row', style: 'flex-wrap:nowrap;gap:14px' }, h('div', { class: 'price' }, money(p.price_krw, 'KRW')), h('button', { class: 'btn sm', onclick: () => buy(p, payment) }, '구매'))))),
     );
 }
@@ -310,7 +310,7 @@ function buy(p, payment) {
       })) }, '주문하고 계좌 받기'));
   })() : null;
   const modal = h('div', { class: 'modal', onclick: (e) => e.target === modal && close() }, h('div', { class: 'card' },
-    h('div', { class: 'kicker' }, 'Checkout'), h('h3', {}, p.title), h('p', { class: 'muted small' }, `${p.attempts}회 응시 · ${p.valid_days}일 이내 사용`),
+    h('div', { class: 'kicker' }, 'Checkout'), h('h3', {}, p.title), h('p', { class: 'muted small' }, `${p.attempts}회 응시 · 유효기간 구매일로부터 ${p.valid_days}일 (기간 내 미사용 분은 소멸)`),
     shown.length ? h('div', {}, h('label', {}, '결제 수단'), h('div', { class: 'row paymethods' }, methodBtns)) : null,
     shown.length || payment.stripe || payment.bank ? cpBox : null,
     (shown.length || payment.stripe || payment.bank) && p.id !== 'p-test' ? h('label', { class: 'giftchk' }, h('input', { type: 'checkbox', style: 'width:auto', onchange: (e) => (gift = e.target.checked) }), ' 선물하기 — 이용권 대신 ', h('b', {}, '선물 코드'), '를 이메일로 받습니다') : null,
@@ -1488,7 +1488,7 @@ async function adminProducts(b) {
     const f = h('form', { class: 'card', onsubmit: guard(async (e) => { e.preventDefault(); const d = Object.fromEntries(new FormData(f)); await api('POST', '/admin/products', { ...d, id: p.id, active: !!d.active }); pageAdmin('products'); }) },
       h('div', { class: 'row' }, field('시험', h('select', { name: 'exam_type', value: p.exam_type }, Object.keys(SECTIONS).map((x) => h('option', { selected: x === p.exam_type }, x)))), field('상품명', h('input', { name: 'title', value: p.title, required: true })), field('정렬', h('input', { name: 'sort', type: 'number', value: p.sort }))),
       field('설명', h('input', { name: 'description', value: p.description })),
-      h('div', { class: 'row' }, field('가격(원)', h('input', { name: 'price_krw', type: 'number', value: p.price_krw })), field('가격(USD 센트)', h('input', { name: 'price_usd_cents', type: 'number', value: p.price_usd_cents })), field('응시 횟수', h('input', { name: 'attempts', type: 'number', value: p.attempts })), field('유효기간(일)', h('input', { name: 'valid_days', type: 'number', value: p.valid_days }))),
+      h('div', { class: 'row' }, field('가격(원)', h('input', { name: 'price_krw', type: 'number', value: p.price_krw })), field('가격(USD 센트)', h('input', { name: 'price_usd_cents', type: 'number', value: p.price_usd_cents })), field('응시 횟수', h('input', { name: 'attempts', type: 'number', value: p.attempts })), field('유효기간(일) · 최대 90일', h('input', { name: 'valid_days', type: 'number', min: 1, max: 90, value: p.valid_days }))),
       h('label', {}, h('input', { type: 'checkbox', name: 'active', checked: !!p.active, style: 'width:auto' }), ' 판매 중'), h('button', { class: 'btn sm' }, '저장'));
     b.replaceChildren(f);
   };
@@ -1623,7 +1623,7 @@ const LEGAL = {
     ['제1조 (목적)', `이 약관은 ${c.biz.name || c.site}(이하 "회사")가 제공하는 ${c.site} 온라인 모의고사 서비스(이하 "서비스")의 이용 조건과 절차, 회사와 회원의 권리·의무를 규정합니다.`],
     ['제2조 (서비스 내용)', '회사는 MAP, CAT4, CogAT, SCAT, SSAT, ISEE, SAT, TOEFL Junior, TOEIC Bridge, WIDA 형식을 참고해 자체 제작한 연습용 모의고사를 제공합니다. 본 서비스는 NWEA, GL Assessment, Riverside Insights(CogAT), Johns Hopkins CTY, Enrollment Management Association(SSAT), ERB(ISEE), College Board(SAT), ETS(TOEFL), WIDA와 제휴·승인 관계가 없으며, 제공되는 점수는 학습 참고용 추정치이고 공식 점수가 아닙니다.'],
     ['제3조 (회원가입)', '회원은 정확한 정보를 입력해야 하며, 만 14세 미만 아동은 법정대리인(보호자)의 동의 하에 가입·이용해야 합니다. 계정은 타인에게 양도하거나 공유할 수 없습니다.'],
-    ['제4조 (이용권과 결제)', '이용권은 결제 완료 시 자동 지급되며, 상품별로 정해진 응시 횟수와 유효기간 내에서 사용할 수 있습니다. 시험을 시작하면 응시 1회가 차감됩니다.'],
+    ['제4조 (이용권과 결제)', '이용권은 결제 완료 시 자동 지급되며, 상품별로 정해진 응시 횟수와 유효기간 내에서 사용할 수 있습니다. 모든 이용권의 유효기간은 구매일로부터 90일(3개월)이며, 유효기간이 지나면 남은 응시 횟수는 소멸합니다. 시험을 시작하면 응시 1회가 차감됩니다.'],
     ['제5조 (금지행위)', '문제의 복제·배포·캡처 후 공유, 자동화 도구를 이용한 응시, 타인 계정 도용, 서비스 운영 방해 행위를 금지하며, 위반 시 이용이 제한될 수 있습니다.'],
     ['제6조 (저작권)', '서비스 내 문제와 해설의 저작권은 회사에 있으며, 회원은 개인 학습 목적 외로 이용할 수 없습니다.'],
     ['제7조 (면책)', '회사는 천재지변, 통신 장애 등 불가항력으로 인한 서비스 중단에 책임을 지지 않으며, 모의고사 결과가 실제 시험 성적을 보장하지 않습니다.'],
