@@ -1,7 +1,7 @@
 import { now, uid, b64, unb64, hmacSha256, timingSafeEqual, hex } from './util.js';
 import { sendMail, mailReceipt, mailGift } from './email.js';
-import { logEvent } from './security.js';
-import { alimtalk, phoneFor } from './notify.js';
+import { logEvent, maskEmail } from './security.js';
+import { alimtalk, phoneFor, operatorAlert } from './notify.js';
 
 /** Gift code like GIFT-7KQ2-M9XD (no 0/O/1/I to avoid misreading). */
 export function giftCode() {
@@ -36,6 +36,11 @@ export async function fulfillOrder(env, orderId, providerRef) {
   await alimtalk(env, await phoneFor(env, o.user_id), 'paid', { 이름: o.name, 상품: o.title, 금액: o.currency === 'USD' ? `$${(o.amount / 100).toFixed(2)}` : `${o.amount.toLocaleString()}원`, 링크: `${env.SITE_URL}/#/me` });
   await logEvent(env, { actor: { id: o.user_id, email: o.email }, action: 'order.paid', target: o.id, detail: { provider: o.provider, amount: o.amount, currency: o.currency, product: o.product_id, coupon: o.coupon || null } });
   await sendMail(env, o.email, `[${env.SITE_NAME}] 결제 완료`, mailReceipt(env, o.name, o.title, o.amount, o.currency));
+  // operator mail for online (card / PG) payments; bank transfers are confirmed by the operator, admin grants are their own act
+  if (!['bank', 'admin'].includes(o.provider) && o.product_id !== 'p-test') {
+    const won = o.currency === 'USD' ? `$${(o.amount / 100).toFixed(2)}` : `${o.amount.toLocaleString()}원`;
+    await operatorAlert(env, `결제 완료 · ${o.name} · ${won}`, { 이름: o.name, 이메일: maskEmail(o.email), 상품: o.title, 금액: won, 결제수단: o.provider, 주문번호: o.id.slice(0, 8).toUpperCase(), 관리자화면: `${env.SITE_URL}/#/admin/orders` });
+  }
   return true;
 }
 
