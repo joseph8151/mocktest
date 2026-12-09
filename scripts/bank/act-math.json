@@ -1,0 +1,2189 @@
+[
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A store sells a jacket for $40.00. During a sale, the price is reduced by 15%. What is the sale price of the jacket?",
+  "choices": [
+   "$25.00",
+   "$6.00",
+   "$34.00",
+   "$46.00"
+  ],
+  "answer": 2,
+  "explanation": "15% of $40.00 is $6.00, so the sale price is $40.00 − $6.00 = $34.00."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the value of 3x² − 2x when x = −2 ?",
+  "choices": [
+   "16",
+   "8",
+   "−16",
+   "40"
+  ],
+  "answer": 0,
+  "explanation": "3(−2)² − 2(−2) = 3(4) + 4 = 16."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What value of x satisfies the equation 5x − 7 = 3x + 9 ?",
+  "choices": [
+   "1",
+   "2",
+   "−8",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Subtract 3x and add 7 to both sides: 2x = 16, so x = 8."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Priya earned scores of 82, 90, 76, 88, and 94 on five quizzes. What is the mean of her quiz scores?",
+  "choices": [
+   "85",
+   "86",
+   "88",
+   "87"
+  ],
+  "answer": 1,
+  "explanation": "The scores sum to 430, and 430 ÷ 5 = 86."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A hybrid car traveled 234 miles on 9 gallons of gasoline. At this rate, how many miles does the car travel per gallon?",
+  "choices": [
+   "24",
+   "26",
+   "28",
+   "32"
+  ],
+  "answer": 1,
+  "explanation": "234 ÷ 9 = 26 miles per gallon."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A pancake recipe uses flour and milk in a ratio of 3 cups of flour to 2 cups of milk. A cafeteria cook uses 12 cups of flour. How many cups of milk should the cook use to keep the same ratio?",
+  "choices": [
+   "6",
+   "11",
+   "18",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "12 cups is 4 times 3 cups, so the milk is 4 × 2 = 8 cups."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the slope of the line that passes through the points (2, 5) and (6, 17) in the standard (x,y) coordinate plane?",
+  "choices": [
+   "3",
+   "1/3",
+   "4",
+   "−3"
+  ],
+  "answer": 0,
+  "explanation": "Slope = (17 − 5)/(6 − 2) = 12/4 = 3."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The rectangle shown has a length of 15 centimeters and a perimeter of 46 centimeters. What is the width, w, in centimeters?",
+  "choices": [
+   "16",
+   "31",
+   "8",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "2(15) + 2w = 46, so 2w = 16 and w = 8.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"300\" height=\"170\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"50,30 250,30 250,130 50,130\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"150\" y=\"155\" text-anchor=\"middle\">15 cm</text><text x=\"266\" y=\"85\" text-anchor=\"start\" font-style=\"italic\">w</text><polyline points=\"62,130 62,118 50,118\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which of the following expressions is equivalent to (2x + 3) − (5x − 4) ?",
+  "choices": [
+   "−3x − 1",
+   "7x + 7",
+   "−3x + 1",
+   "−3x + 7"
+  ],
+  "answer": 3,
+  "explanation": "Distribute the negative: 2x + 3 − 5x + 4 = −3x + 7."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A cyclist recorded the number of miles she rode on each of 8 days: 14, 9, 22, 17, 9, 30, 12, 19. What is the median number of miles?",
+  "choices": [
+   "17",
+   "16.5",
+   "15.5",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "In order: 9, 9, 12, 14, 17, 19, 22, 30. The median is the mean of the 4th and 5th values: (14 + 17) ÷ 2 = 15.5."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A bag contains 4 red marbles, 6 blue marbles, and 5 green marbles. One marble is drawn at random. What is the probability that the marble is blue?",
+  "choices": [
+   "1/6",
+   "2/5",
+   "2/3",
+   "1/3"
+  ],
+  "answer": 1,
+  "explanation": "There are 6 blue marbles out of 15 total, so the probability is 6/15 = 2/5."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A movie marathon lasts 3.5 hours. How many minutes long is the marathon?",
+  "choices": [
+   "210",
+   "195",
+   "350",
+   "180"
+  ],
+  "answer": 0,
+  "explanation": "3.5 × 60 = 210 minutes."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "In the triangle shown, the base is 12 inches long and the height is 7 inches. What is the area of the triangle, in square inches?",
+  "choices": [
+   "42",
+   "84",
+   "19",
+   "38"
+  ],
+  "answer": 0,
+  "explanation": "Area = ½ × 12 × 7 = 42 square inches.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"300\" height=\"180\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,150 260,150 190,30\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"150\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"180,150 180,140 190,140\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"150\" y=\"172\" text-anchor=\"middle\">12 in</text><text x=\"198\" y=\"98\" text-anchor=\"start\">7 in</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which of the following is the solution set of 2x + 3 < 11 ?",
+  "choices": [
+   "x > 4",
+   "x < 4",
+   "x < 7",
+   "x < 16"
+  ],
+  "answer": 1,
+  "explanation": "Subtract 3 to get 2x < 8, then divide by 2: x < 4."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "If f(x) = 4x − 9, what is the value of f(5) ?",
+  "choices": [
+   "29",
+   "−1",
+   "11",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "f(5) = 4(5) − 9 = 11."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the value of |−8| − |3 − 10| ?",
+  "choices": [
+   "−15",
+   "15",
+   "−1",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "|−8| = 8 and |3 − 10| = 7, so the value is 8 − 7 = 1."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "For all nonzero values of x, which expression is equivalent to (x³)(x⁴) ?",
+  "choices": [
+   "x¹²",
+   "2x⁷",
+   "x⁷",
+   "x¹"
+  ],
+  "answer": 2,
+  "explanation": "When multiplying powers with the same base, add the exponents: 3 + 4 = 7."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A plumber charges a flat fee of $65 for a house call plus $40 per hour of work. What is the total charge for a house call that requires 3.5 hours of work?",
+  "choices": [
+   "$205.00",
+   "$140.00",
+   "$367.50",
+   "$185.00"
+  ],
+  "answer": 0,
+  "explanation": "65 + 40(3.5) = 65 + 140 = $205.00."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the area, in square meters, of a circular garden with a radius of 6 meters?",
+  "choices": [
+   "12π",
+   "6π",
+   "144π",
+   "36π"
+  ],
+  "answer": 3,
+  "explanation": "Area = πr² = π(6²) = 36π square meters."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A ramp forms the right triangle shown, with legs 9 feet and 12 feet long. What is the length x, in feet, of the hypotenuse?",
+  "choices": [
+   "21",
+   "15",
+   "√63",
+   "13"
+  ],
+  "answer": 1,
+  "explanation": "x² = 9² + 12² = 81 + 144 = 225, so x = 15.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300\" height=\"190\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"50,160 230,160 50,25\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><polyline points=\"62,160 62,148 50,148\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"140\" y=\"182\" text-anchor=\"middle\">12 ft</text><text x=\"42\" y=\"97\" text-anchor=\"end\">9 ft</text><text x=\"150\" y=\"85\" text-anchor=\"start\" font-style=\"italic\">x</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "In the figure shown, a ray meets a straight line, forming angles of 47° and x°. What is the value of x ?",
+  "choices": [
+   "43",
+   "133",
+   "143",
+   "313"
+  ],
+  "answer": 1,
+  "explanation": "Angles that form a straight line sum to 180°, so x = 180 − 47 = 133.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\" width=\"320\" height=\"170\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"20\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"140\" x2=\"258.7\" y2=\"44.9\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"170\" cy=\"140\" r=\"4\" fill=\"#0a1f44\"/><path d=\"M196,140 A26,26 0 0 0 187.7,121\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M183.6,125.4 A20,20 0 0 0 150,140\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"210.4\" y=\"127.5\" text-anchor=\"middle\">47°</text><text x=\"154.8\" y=\"110.2\" text-anchor=\"middle\">x°</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the product (3 × 10⁴)(2 × 10⁵) ?",
+  "choices": [
+   "6 × 10²⁰",
+   "5 × 10⁹",
+   "6 × 10¹",
+   "6 × 10⁹"
+  ],
+  "answer": 3,
+  "explanation": "Multiply 3 × 2 = 6 and add the exponents 4 + 5 = 9: 6 × 10⁹."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "If x + y = 10 and x − y = 4, what is the value of x ?",
+  "choices": [
+   "7",
+   "3",
+   "6",
+   "14"
+  ],
+  "answer": 0,
+  "explanation": "Adding the equations gives 2x = 14, so x = 7."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which of the following is a factored form of x² + 5x + 6 ?",
+  "choices": [
+   "(x + 1)(x + 6)",
+   "(x − 2)(x − 3)",
+   "(x + 2)(x + 3)",
+   "(x + 5)(x + 1)"
+  ],
+  "answer": 2,
+  "explanation": "The numbers 2 and 3 have a product of 6 and a sum of 5, so x² + 5x + 6 = (x + 2)(x + 3)."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A town's weekly recycling pickup grew from 50 tons to 65 tons. By what percent did the weekly pickup increase?",
+  "choices": [
+   "15%",
+   "23%",
+   "35%",
+   "30%"
+  ],
+  "answer": 3,
+  "explanation": "The increase is 15 tons, and 15/50 = 0.30 = 30%."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The bar graph shows the number of bikes a shop sold each month. How many more bikes were sold in the month with the most sales than in the month with the fewest sales?",
+  "choices": [
+   "22",
+   "16",
+   "29",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "The most was 64 (Apr) and the fewest was 35 (Mar): 64 − 35 = 29.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"380\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"50\" y1=\"200\" x2=\"370\" y2=\"200\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"44\" y=\"205\" text-anchor=\"end\">0</text><line x1=\"50\" y1=\"176\" x2=\"370\" y2=\"176\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"181\" text-anchor=\"end\">10</text><line x1=\"50\" y1=\"152\" x2=\"370\" y2=\"152\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"157\" text-anchor=\"end\">20</text><line x1=\"50\" y1=\"128\" x2=\"370\" y2=\"128\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"133\" text-anchor=\"end\">30</text><line x1=\"50\" y1=\"104\" x2=\"370\" y2=\"104\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"109\" text-anchor=\"end\">40</text><line x1=\"50\" y1=\"80\" x2=\"370\" y2=\"80\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"85\" text-anchor=\"end\">50</text><line x1=\"50\" y1=\"56\" x2=\"370\" y2=\"56\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"61\" text-anchor=\"end\">60</text><line x1=\"50\" y1=\"32\" x2=\"370\" y2=\"32\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"37\" text-anchor=\"end\">70</text><rect x=\"70\" y=\"99.2\" width=\"40\" height=\"100.8\" fill=\"#0a1f44\"/><text x=\"90\" y=\"220\" text-anchor=\"middle\">Jan</text><rect x=\"132\" y=\"60.80000000000001\" width=\"40\" height=\"139.2\" fill=\"#0a1f44\"/><text x=\"152\" y=\"220\" text-anchor=\"middle\">Feb</text><rect x=\"194\" y=\"116\" width=\"40\" height=\"84\" fill=\"#0a1f44\"/><text x=\"214\" y=\"220\" text-anchor=\"middle\">Mar</text><rect x=\"256\" y=\"46.400000000000006\" width=\"40\" height=\"153.6\" fill=\"#0a1f44\"/><text x=\"276\" y=\"220\" text-anchor=\"middle\">Apr</text><rect x=\"318\" y=\"80\" width=\"40\" height=\"120\" fill=\"#0a1f44\"/><text x=\"338\" y=\"220\" text-anchor=\"middle\">May</text><text x=\"16\" y=\"110\" text-anchor=\"middle\" transform=\"rotate(-90 16 110)\">Bikes sold</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The numbers of goals scored by a hockey team in 10 games were 7, 3, 9, 7, 4, 9, 7, 2, 9, and 7. What is the mode of these numbers?",
+  "choices": [
+   "9",
+   "7",
+   "6.4",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "7 appears four times, more than any other value, so the mode is 7."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "On a number line, point A is at −3 and point B is at 9. What is the distance between A and B ?",
+  "choices": [
+   "12",
+   "6",
+   "−12",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Distance = |9 − (−3)| = 12."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the volume, in cubic centimeters, of the rectangular box shown?",
+  "choices": [
+   "120",
+   "15",
+   "74",
+   "148"
+  ],
+  "answer": 0,
+  "explanation": "Volume = 4 × 5 × 6 = 120 cubic centimeters.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"320\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"70,80 220,80 220,170 70,170\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><polyline points=\"70,80 120,45 270,45 220,80\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"135\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"135\" x2=\"220\" y2=\"170\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"145\" y=\"192\" text-anchor=\"middle\">6 cm</text><text x=\"62\" y=\"130\" text-anchor=\"end\">4 cm</text><text x=\"255\" y=\"166.5\" text-anchor=\"start\">5 cm</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Marcus deposits $1,200 in an account that pays 4% simple interest per year. How much interest will the account earn in 3 years?",
+  "choices": [
+   "$48.00",
+   "$144.00",
+   "$1,344.00",
+   "$14.40"
+  ],
+  "answer": 1,
+  "explanation": "I = Prt = 1,200 × 0.04 × 3 = $144.00."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the midpoint of the segment with endpoints (−2, 6) and (8, −4) in the standard (x,y) coordinate plane?",
+  "choices": [
+   "(5, −5)",
+   "(6, 2)",
+   "(3, 1)",
+   "(3, 5)"
+  ],
+  "answer": 2,
+  "explanation": "Average the coordinates: ((−2 + 8)/2, (6 + (−4))/2) = (3, 1)."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the value of 2/3 + 3/4 ?",
+  "choices": [
+   "5/7",
+   "5/12",
+   "6/7",
+   "17/12"
+  ],
+  "answer": 3,
+  "explanation": "Using a common denominator of 12: 8/12 + 9/12 = 17/12."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the value of 18 − 3(4 − 6)² ?",
+  "choices": [
+   "−18",
+   "30",
+   "6",
+   "54"
+  ],
+  "answer": 2,
+  "explanation": "(4 − 6)² = 4, so 18 − 3(4) = 6."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which of the following is equivalent to √50 ?",
+  "choices": [
+   "5√2",
+   "2√5",
+   "25√2",
+   "10√5"
+  ],
+  "answer": 0,
+  "explanation": "√50 = √(25 · 2) = 5√2."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the y-intercept of the graph of 2x + 3y = 12 in the standard (x,y) coordinate plane?",
+  "choices": [
+   "6",
+   "12",
+   "−2/3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Set x = 0: 3y = 12, so y = 4."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "For a school photo, Leo can choose one of 4 shirts, one of 3 pairs of pants, and one of 2 pairs of shoes. How many different outfits are possible?",
+  "choices": [
+   "9",
+   "24",
+   "12",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "By the multiplication principle, 4 × 3 × 2 = 24."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "On a map, 1 inch represents 25 miles. Two towns are 3.4 inches apart on the map. What is the actual distance between the towns, in miles?",
+  "choices": [
+   "75",
+   "85",
+   "28.4",
+   "7.4"
+  ],
+  "answer": 1,
+  "explanation": "3.4 × 25 = 85 miles."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "In the figure shown, lines ℓ and m are parallel and are cut by a transversal. What is the value of x ?",
+  "choices": [
+   "65",
+   "25",
+   "125",
+   "115"
+  ],
+  "answer": 3,
+  "explanation": "The angle corresponding to the 65° angle at line m is adjacent to x° on a straight line, so x = 180 − 65 = 115.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"20\" y1=\"60\" x2=\"320\" y2=\"60\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"20\" y1=\"150\" x2=\"320\" y2=\"150\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"131\" y1=\"190.8\" x2=\"217.3\" y2=\"5.6\" stroke=\"#b31942\" stroke-width=\"2.5\"/><path d=\"M214,60 A22,22 0 0 0 201.3,40.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"225.7\" y=\"43.5\" text-anchor=\"middle\">65°</text><path d=\"M157.6,133.7 A18,18 0 0 0 132,150\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"130.7\" y=\"124.6\" text-anchor=\"middle\">x°</text><text x=\"328\" y=\"65\" text-anchor=\"end\" font-style=\"italic\">ℓ</text><text x=\"328\" y=\"155\" text-anchor=\"end\" font-style=\"italic\">m</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which expression is equivalent to 3(2x − 1) + 4x ?",
+  "choices": [
+   "10x − 3",
+   "10x − 1",
+   "6x + 3",
+   "9x − 3"
+  ],
+  "answer": 0,
+  "explanation": "3(2x − 1) = 6x − 3, and 6x − 3 + 4x = 10x − 3."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A bus travels 120 miles in 2.5 hours. What is its average speed, in miles per hour?",
+  "choices": [
+   "300",
+   "50",
+   "48",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "120 ÷ 2.5 = 48 miles per hour."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What are the coordinates of point P in the standard (x,y) coordinate plane shown?",
+  "choices": [
+   "(2, −3)",
+   "(3, −2)",
+   "(−2, 3)",
+   "(−3, 2)"
+  ],
+  "answer": 3,
+  "explanation": "Point P is 3 units left of the origin and 2 units up, so it is at (−3, 2).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 260\" width=\"260\" height=\"260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"22\" y1=\"238\" x2=\"22\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"43.6\" y1=\"238\" x2=\"43.6\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"65.2\" y1=\"238\" x2=\"65.2\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"86.8\" y1=\"238\" x2=\"86.8\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"108.4\" y1=\"238\" x2=\"108.4\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"238\" x2=\"130\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"151.6\" y1=\"238\" x2=\"151.6\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"173.2\" y1=\"238\" x2=\"173.2\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"194.8\" y1=\"238\" x2=\"194.8\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"216.4\" y1=\"238\" x2=\"216.4\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"238\" y1=\"238\" x2=\"238\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"216.4\" x2=\"238\" y2=\"216.4\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"194.8\" x2=\"238\" y2=\"194.8\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"173.2\" x2=\"238\" y2=\"173.2\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"151.6\" x2=\"238\" y2=\"151.6\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"108.4\" x2=\"238\" y2=\"108.4\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"86.8\" x2=\"238\" y2=\"86.8\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"65.2\" x2=\"238\" y2=\"65.2\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"43.6\" x2=\"238\" y2=\"43.6\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"130\" y1=\"238\" x2=\"130\" y2=\"22\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"242\" y=\"145\" text-anchor=\"end\"><tspan font-style=\"italic\">x</tspan></text><text x=\"138\" y=\"34\" text-anchor=\"start\"><tspan font-style=\"italic\">y</tspan></text><line x1=\"22\" y1=\"126\" x2=\"22\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"22\" y=\"147\" text-anchor=\"middle\">−5</text><line x1=\"43.6\" y1=\"126\" x2=\"43.6\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"43.6\" y=\"147\" text-anchor=\"middle\">−4</text><line x1=\"65.2\" y1=\"126\" x2=\"65.2\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"65.2\" y=\"147\" text-anchor=\"middle\">−3</text><line x1=\"86.8\" y1=\"126\" x2=\"86.8\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"86.8\" y=\"147\" text-anchor=\"middle\">−2</text><line x1=\"108.4\" y1=\"126\" x2=\"108.4\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"108.4\" y=\"147\" text-anchor=\"middle\">−1</text><line x1=\"151.6\" y1=\"126\" x2=\"151.6\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"151.6\" y=\"147\" text-anchor=\"middle\">1</text><line x1=\"173.2\" y1=\"126\" x2=\"173.2\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"173.2\" y=\"147\" text-anchor=\"middle\">2</text><line x1=\"194.8\" y1=\"126\" x2=\"194.8\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"194.8\" y=\"147\" text-anchor=\"middle\">3</text><line x1=\"216.4\" y1=\"126\" x2=\"216.4\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"216.4\" y=\"147\" text-anchor=\"middle\">4</text><line x1=\"238\" y1=\"126\" x2=\"238\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"238\" y=\"147\" text-anchor=\"middle\">5</text><line x1=\"126\" y1=\"238\" x2=\"134\" y2=\"238\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"243\" text-anchor=\"end\">−5</text><line x1=\"126\" y1=\"216.4\" x2=\"134\" y2=\"216.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"221.4\" text-anchor=\"end\">−4</text><line x1=\"126\" y1=\"194.8\" x2=\"134\" y2=\"194.8\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"199.8\" text-anchor=\"end\">−3</text><line x1=\"126\" y1=\"173.2\" x2=\"134\" y2=\"173.2\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"178.2\" text-anchor=\"end\">−2</text><line x1=\"126\" y1=\"151.6\" x2=\"134\" y2=\"151.6\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"156.6\" text-anchor=\"end\">−1</text><line x1=\"126\" y1=\"108.4\" x2=\"134\" y2=\"108.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"113.4\" text-anchor=\"end\">1</text><line x1=\"126\" y1=\"86.8\" x2=\"134\" y2=\"86.8\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"91.8\" text-anchor=\"end\">2</text><line x1=\"126\" y1=\"65.2\" x2=\"134\" y2=\"65.2\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"70.2\" text-anchor=\"end\">3</text><line x1=\"126\" y1=\"43.6\" x2=\"134\" y2=\"43.6\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"48.6\" text-anchor=\"end\">4</text><line x1=\"126\" y1=\"22\" x2=\"134\" y2=\"22\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"27\" text-anchor=\"end\">5</text><text x=\"123\" y=\"147\" text-anchor=\"end\">O</text><circle cx=\"65.2\" cy=\"86.8\" r=\"4\" fill=\"#b31942\"/><text x=\"57.2\" y=\"78.8\" text-anchor=\"end\" font-weight=\"bold\">P</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the value of a² − 2ab + b when a = 3 and b = −2 ?",
+  "choices": [
+   "−5",
+   "23",
+   "19",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "9 − 2(3)(−2) + (−2) = 9 + 12 − 2 = 19."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Notebooks cost $2.45 each and pens cost $1.80 each. What is the total cost of 3 notebooks and 2 pens, before tax?",
+  "choices": [
+   "$21.25",
+   "$10.95",
+   "$10.30",
+   "$4.25"
+  ],
+  "answer": 1,
+  "explanation": "3(2.45) + 2(1.80) = 7.35 + 3.60 = $10.95."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What value of x makes the proportion x/12 = 5/8 true?",
+  "choices": [
+   "7.5",
+   "9",
+   "6",
+   "19.2"
+  ],
+  "answer": 0,
+  "explanation": "Cross-multiply: 8x = 60, so x = 7.5."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The heights, in inches, of six sunflowers are 61, 48, 75, 53, 82, and 70. What is the range of the heights?",
+  "choices": [
+   "34",
+   "27",
+   "22",
+   "65.5"
+  ],
+  "answer": 0,
+  "explanation": "Range = greatest − least = 82 − 48 = 34."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The floor of a room has the shape shown, with all corners right angles. What is the area of the floor, in square meters?",
+  "choices": [
+   "100",
+   "64",
+   "40",
+   "76"
+  ],
+  "answer": 1,
+  "explanation": "Split it into a 10 × 4 rectangle and a 4 × 6 rectangle: 40 + 24 = 64 square meters.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"260\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"60,20 124,20 124,116 220,116 220,180 60,180\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"92\" y=\"14\" text-anchor=\"middle\">4 m</text><text x=\"52\" y=\"105\" text-anchor=\"end\">10 m</text><text x=\"140\" y=\"200\" text-anchor=\"middle\">10 m</text><text x=\"226\" y=\"153\" text-anchor=\"start\">4 m</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A survey of 260 students found that 35% walk to school. How many of the surveyed students walk to school?",
+  "choices": [
+   "35",
+   "74",
+   "91",
+   "169"
+  ],
+  "answer": 2,
+  "explanation": "0.35 × 260 = 91."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The table gives pairs of values for x and y.  x: 1, 2, 3, 4  →  y: 1, 4, 7, 10.  Which equation fits every pair?",
+  "choices": [
+   "y = x + 0",
+   "y = 2x − 1",
+   "y = 3x + 1",
+   "y = 3x − 2"
+  ],
+  "answer": 3,
+  "explanation": "Each time x increases by 1, y increases by 3, and 3(1) − 2 = 1, so y = 3x − 2."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "For all nonzero x and y, which expression is equivalent to (6x²y)/(2xy) ?",
+  "choices": [
+   "3xy",
+   "4x",
+   "3x",
+   "3x²"
+  ],
+  "answer": 2,
+  "explanation": "Divide coefficients (6 ÷ 2 = 3), x² ÷ x = x, and y ÷ y = 1, giving 3x."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A circular tabletop has a diameter of 10 feet. What is its circumference, in feet?",
+  "choices": [
+   "10π",
+   "5π",
+   "25π",
+   "20π"
+  ],
+  "answer": 0,
+  "explanation": "Circumference = πd = 10π feet."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The probability that it will rain tomorrow is 0.35. What is the probability that it will NOT rain tomorrow?",
+  "choices": [
+   "0.35",
+   "0.55",
+   "0.75",
+   "0.65"
+  ],
+  "answer": 3,
+  "explanation": "The probabilities of an event and its complement sum to 1: 1 − 0.35 = 0.65."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which inequality is represented by the graph on the number line shown?",
+  "choices": [
+   "x > −2",
+   "x ≥ −2",
+   "x ≤ −2",
+   "x < −2"
+  ],
+  "answer": 1,
+  "explanation": "The closed (filled) dot at −2 means −2 is included, and the shading goes right, so x ≥ −2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 90\" width=\"320\" height=\"90\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"20\" y1=\"50\" x2=\"300\" y2=\"50\" stroke=\"#444\" stroke-width=\"2\"/><polyline points=\"302,44 310,50 302,56\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><polyline points=\"18,44 10,50 18,56\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"20\" y1=\"44\" x2=\"20\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"20\" y=\"76\" text-anchor=\"middle\">−5</text><line x1=\"48\" y1=\"44\" x2=\"48\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"48\" y=\"76\" text-anchor=\"middle\">−4</text><line x1=\"76\" y1=\"44\" x2=\"76\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"76\" y=\"76\" text-anchor=\"middle\">−3</text><line x1=\"104\" y1=\"44\" x2=\"104\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"104\" y=\"76\" text-anchor=\"middle\">−2</text><line x1=\"132\" y1=\"44\" x2=\"132\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"132\" y=\"76\" text-anchor=\"middle\">−1</text><line x1=\"160\" y1=\"44\" x2=\"160\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"160\" y=\"76\" text-anchor=\"middle\">0</text><line x1=\"188\" y1=\"44\" x2=\"188\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"188\" y=\"76\" text-anchor=\"middle\">1</text><line x1=\"216\" y1=\"44\" x2=\"216\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"216\" y=\"76\" text-anchor=\"middle\">2</text><line x1=\"244\" y1=\"44\" x2=\"244\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"244\" y=\"76\" text-anchor=\"middle\">3</text><line x1=\"272\" y1=\"44\" x2=\"272\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"272\" y=\"76\" text-anchor=\"middle\">4</text><line x1=\"300\" y1=\"44\" x2=\"300\" y2=\"56\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"300\" y=\"76\" text-anchor=\"middle\">5</text><line x1=\"104\" y1=\"50\" x2=\"308\" y2=\"50\" stroke=\"#b31942\" stroke-width=\"5\"/><circle cx=\"104\" cy=\"50\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2.5\"/></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the positive solution of x² − x − 12 = 0 ?",
+  "choices": [
+   "3",
+   "6",
+   "4",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "Factor: (x − 4)(x + 3) = 0, so x = 4 or x = −3. The positive solution is 4."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A theater sold 50 tickets for a matinee. Adult tickets cost $12 and child tickets cost $7. Total ticket sales were $485. How many adult tickets were sold?",
+  "choices": [
+   "27",
+   "23",
+   "25",
+   "35"
+  ],
+  "answer": 0,
+  "explanation": "12a + 7(50 − a) = 485 gives 5a + 350 = 485, so a = 27."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "If f(x) = 2x + 1 and g(x) = x², what is the value of f(g(3)) ?",
+  "choices": [
+   "49",
+   "15",
+   "10",
+   "19"
+  ],
+  "answer": 3,
+  "explanation": "g(3) = 9, and f(9) = 2(9) + 1 = 19."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "In the standard (x,y) coordinate plane, which equation describes the line that passes through (4, 1) and is perpendicular to the line y = 2x + 5 ?",
+  "choices": [
+   "y = 2x − 7",
+   "y = −½x + 3",
+   "y = −½x + 1",
+   "y = ½x − 1"
+  ],
+  "answer": 1,
+  "explanation": "The perpendicular slope is −½. Using (4, 1): 1 = −½(4) + b, so b = 3."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the distance between the points (−1, 2) and (5, 10) in the standard (x,y) coordinate plane?",
+  "choices": [
+   "14",
+   "10",
+   "√52",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "√((5 − (−1))² + (10 − 2)²) = √(36 + 64) = √100 = 10."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A town has 2,000 residents, and its population grows by 5% each year. To the nearest whole number, what will the population be after 3 years?",
+  "choices": [
+   "2,300",
+   "2,205",
+   "2,431",
+   "2,315"
+  ],
+  "answer": 3,
+  "explanation": "2,000(1.05)³ ≈ 2315.25, which rounds to 2,315."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "In right triangle ABC shown, the side lengths are 8, 15, and 17. What is cos θ ?",
+  "choices": [
+   "15/17",
+   "8/17",
+   "8/15",
+   "15/8"
+  ],
+  "answer": 0,
+  "explanation": "cos θ = adjacent/hypotenuse = 15/17.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"320\" height=\"190\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,160 280,160 280,32\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><polyline points=\"268,160 268,148 280,148\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"160\" y=\"182\" text-anchor=\"middle\">15</text><text x=\"290\" y=\"101\" text-anchor=\"start\">8</text><text x=\"150\" y=\"84\" text-anchor=\"middle\">17</text><path d=\"M74,160 A34,34 0 0 0 70,144\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"88.5\" y=\"152.9\" text-anchor=\"middle\">θ</text><text x=\"30\" y=\"170\" text-anchor=\"end\">A</text><text x=\"290\" y=\"175\" text-anchor=\"start\">C</text><text x=\"290\" y=\"30\" text-anchor=\"start\">B</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "At the same time of day, a 6-foot-tall person casts a 4-foot shadow and a flagpole casts a 30-foot shadow, as shown. What is the height h of the flagpole, in feet?",
+  "choices": [
+   "20",
+   "32",
+   "45",
+   "36"
+  ],
+  "answer": 2,
+  "explanation": "The triangles are similar: h/30 = 6/4, so h = 45 feet.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"10\" y1=\"180\" x2=\"370\" y2=\"180\" stroke=\"#444\" stroke-width=\"2\"/><polyline points=\"60,180 60,30 160,180\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><polyline points=\"72,180 72,168 60,168\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><polyline points=\"290,180 290,123 328,180\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><polyline points=\"298,180 298,172 290,172\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"200\" text-anchor=\"middle\">30 ft</text><text x=\"52\" y=\"110\" text-anchor=\"end\" font-style=\"italic\">h</text><text x=\"309\" y=\"200\" text-anchor=\"middle\">4 ft</text><text x=\"282\" y=\"156\" text-anchor=\"end\">6 ft</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What are the center and radius of the circle with equation (x − 3)² + (y + 2)² = 49 ?",
+  "choices": [
+   "Center (−3, 2), radius 7",
+   "Center (3, −2), radius 49",
+   "Center (−3, 2), radius 49",
+   "Center (3, −2), radius 7"
+  ],
+  "answer": 3,
+  "explanation": "The form (x − h)² + (y − k)² = r² gives h = 3, k = −2, and r = √49 = 7."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Each of the following data sets has a mean of 10. Which data set has the greatest standard deviation?",
+  "choices": [
+   "10, 10, 10, 10, 10",
+   "8, 9, 10, 11, 12",
+   "2, 6, 10, 14, 18",
+   "6, 10, 10, 10, 14"
+  ],
+  "answer": 2,
+  "explanation": "Standard deviation measures spread from the mean; the values 2, 6, 10, 14, 18 are spread farthest from 10."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A basketball player makes 80% of her free throws, and a teammate makes 60% of his. Each shoots one free throw, and the shots are independent. What is the probability that both shots are made?",
+  "choices": [
+   "0.70",
+   "0.48",
+   "1.40",
+   "0.08"
+  ],
+  "answer": 1,
+  "explanation": "Multiply the independent probabilities: 0.8 × 0.6 = 0.48."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Nadia's mean score on 4 tests is 85. What score must she earn on the 5th test to raise her mean for all 5 tests to exactly 88 ?",
+  "choices": [
+   "100",
+   "88",
+   "91",
+   "97"
+  ],
+  "answer": 0,
+  "explanation": "She needs a total of 5(88) = 440 points; she has 4(85) = 340, so she needs 100."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "For all x such that the expression is defined, (x² − 9)/(x² + x − 6) is equivalent to which of the following?",
+  "choices": [
+   "(x − 3)/(x − 2)",
+   "(x + 3)/(x − 2)",
+   "(x − 3)/(x + 2)",
+   "3/2"
+  ],
+  "answer": 0,
+  "explanation": "Factor: (x − 3)(x + 3)/((x + 3)(x − 2)) = (x − 3)/(x − 2)."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the sum of all solutions of |2x − 5| = 9 ?",
+  "choices": [
+   "7",
+   "5",
+   "9",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "2x − 5 = 9 gives x = 7 and 2x − 5 = −9 gives x = −2; the sum is 5."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The first term of an arithmetic sequence is 7, and the common difference is 4. What is the 20th term?",
+  "choices": [
+   "80",
+   "87",
+   "83",
+   "76"
+  ],
+  "answer": 2,
+  "explanation": "a₂₀ = 7 + (20 − 1)(4) = 83."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The first three terms of a geometric sequence are 3, 6, and 12. What is the 8th term?",
+  "choices": [
+   "768",
+   "192",
+   "24",
+   "384"
+  ],
+  "answer": 3,
+  "explanation": "a₈ = 3 · 2⁷ = 3 · 128 = 384."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A stop sign has the shape of a regular octagon. What is the measure of each interior angle of a regular octagon?",
+  "choices": [
+   "45°",
+   "120°",
+   "135°",
+   "1,080°"
+  ],
+  "answer": 2,
+  "explanation": "The interior angles sum to (8 − 2)(180°) = 1,080°, and 1,080° ÷ 8 = 135°."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the area, in square inches, of the trapezoid shown?",
+  "choices": [
+   "91",
+   "112",
+   "182",
+   "70"
+  ],
+  "answer": 0,
+  "explanation": "A = ½(10 + 16)(7) = 91 square inches.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\" width=\"300\" height=\"150\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,120 232,120 196,36 76,36\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"76\" y1=\"36\" x2=\"76\" y2=\"120\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"86,120 86,110 76,110\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"136\" y=\"28\" text-anchor=\"middle\">10 in</text><text x=\"136\" y=\"142\" text-anchor=\"middle\">16 in</text><text x=\"82\" y=\"84\" text-anchor=\"start\">7 in</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which equation represents the line graphed in the standard (x,y) coordinate plane shown?",
+  "choices": [
+   "y = −2x + 2",
+   "y = ½x − 2",
+   "y = 2x + 1",
+   "y = 2x − 2"
+  ],
+  "answer": 3,
+  "explanation": "The line crosses the y-axis at −2 and rises 6 units over 3 units (from (0, −2) to (3, 4)), so its slope is 2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 260\" width=\"260\" height=\"260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"22\" y1=\"238\" x2=\"22\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"43.6\" y1=\"238\" x2=\"43.6\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"65.2\" y1=\"238\" x2=\"65.2\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"86.8\" y1=\"238\" x2=\"86.8\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"108.4\" y1=\"238\" x2=\"108.4\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"238\" x2=\"130\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"151.6\" y1=\"238\" x2=\"151.6\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"173.2\" y1=\"238\" x2=\"173.2\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"194.8\" y1=\"238\" x2=\"194.8\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"216.4\" y1=\"238\" x2=\"216.4\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"238\" y1=\"238\" x2=\"238\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"216.4\" x2=\"238\" y2=\"216.4\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"194.8\" x2=\"238\" y2=\"194.8\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"173.2\" x2=\"238\" y2=\"173.2\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"151.6\" x2=\"238\" y2=\"151.6\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"108.4\" x2=\"238\" y2=\"108.4\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"86.8\" x2=\"238\" y2=\"86.8\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"65.2\" x2=\"238\" y2=\"65.2\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"43.6\" x2=\"238\" y2=\"43.6\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"130\" y1=\"238\" x2=\"130\" y2=\"22\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"242\" y=\"145\" text-anchor=\"end\"><tspan font-style=\"italic\">x</tspan></text><text x=\"138\" y=\"34\" text-anchor=\"start\"><tspan font-style=\"italic\">y</tspan></text><line x1=\"22\" y1=\"126\" x2=\"22\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"22\" y=\"147\" text-anchor=\"middle\">−5</text><line x1=\"43.6\" y1=\"126\" x2=\"43.6\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"43.6\" y=\"147\" text-anchor=\"middle\">−4</text><line x1=\"65.2\" y1=\"126\" x2=\"65.2\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"65.2\" y=\"147\" text-anchor=\"middle\">−3</text><line x1=\"86.8\" y1=\"126\" x2=\"86.8\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"86.8\" y=\"147\" text-anchor=\"middle\">−2</text><line x1=\"108.4\" y1=\"126\" x2=\"108.4\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"108.4\" y=\"147\" text-anchor=\"middle\">−1</text><line x1=\"151.6\" y1=\"126\" x2=\"151.6\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"151.6\" y=\"147\" text-anchor=\"middle\">1</text><line x1=\"173.2\" y1=\"126\" x2=\"173.2\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"173.2\" y=\"147\" text-anchor=\"middle\">2</text><line x1=\"194.8\" y1=\"126\" x2=\"194.8\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"194.8\" y=\"147\" text-anchor=\"middle\">3</text><line x1=\"216.4\" y1=\"126\" x2=\"216.4\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"216.4\" y=\"147\" text-anchor=\"middle\">4</text><line x1=\"238\" y1=\"126\" x2=\"238\" y2=\"134\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"238\" y=\"147\" text-anchor=\"middle\">5</text><line x1=\"126\" y1=\"238\" x2=\"134\" y2=\"238\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"243\" text-anchor=\"end\">−5</text><line x1=\"126\" y1=\"216.4\" x2=\"134\" y2=\"216.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"221.4\" text-anchor=\"end\">−4</text><line x1=\"126\" y1=\"194.8\" x2=\"134\" y2=\"194.8\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"199.8\" text-anchor=\"end\">−3</text><line x1=\"126\" y1=\"173.2\" x2=\"134\" y2=\"173.2\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"178.2\" text-anchor=\"end\">−2</text><line x1=\"126\" y1=\"151.6\" x2=\"134\" y2=\"151.6\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"156.6\" text-anchor=\"end\">−1</text><line x1=\"126\" y1=\"108.4\" x2=\"134\" y2=\"108.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"113.4\" text-anchor=\"end\">1</text><line x1=\"126\" y1=\"86.8\" x2=\"134\" y2=\"86.8\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"91.8\" text-anchor=\"end\">2</text><line x1=\"126\" y1=\"65.2\" x2=\"134\" y2=\"65.2\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"70.2\" text-anchor=\"end\">3</text><line x1=\"126\" y1=\"43.6\" x2=\"134\" y2=\"43.6\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"48.6\" text-anchor=\"end\">4</text><line x1=\"126\" y1=\"22\" x2=\"134\" y2=\"22\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"123\" y=\"27\" text-anchor=\"end\">5</text><text x=\"123\" y=\"147\" text-anchor=\"end\">O</text><line x1=\"97.6\" y1=\"238\" x2=\"205.6\" y2=\"22\" stroke=\"#b31942\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"173.2\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"194.8\" cy=\"43.6\" r=\"4\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Given that i = √−1, what is the product (3 + 2i)(1 − 4i) ?",
+  "choices": [
+   "−5 − 10i",
+   "11 − 10i",
+   "3 − 8i",
+   "11 + 14i"
+  ],
+  "answer": 1,
+  "explanation": "3 − 12i + 2i − 8i² = 3 − 10i + 8 = 11 − 10i."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "If log₃ x = 4, what is the value of x ?",
+  "choices": [
+   "12",
+   "81",
+   "64",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "log₃ x = 4 means 3⁴ = x, so x = 81."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "For all nonzero x and y, which expression is equivalent to (2x³y⁻²)³ ?",
+  "choices": [
+   "6x⁹/y⁶",
+   "8x⁶/y⁵",
+   "8x⁹y⁶",
+   "8x⁹/y⁶"
+  ],
+  "answer": 3,
+  "explanation": "Cube each factor: 2³ = 8, (x³)³ = x⁹, (y⁻²)³ = y⁻⁶ = 1/y⁶."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "How many integers x satisfy −3 ≤ 2x + 1 < 7 ?",
+  "choices": [
+   "5",
+   "4",
+   "6",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "Subtract 1 and divide by 2: −2 ≤ x < 3, so x = −2, −1, 0, 1, 2 — 5 integers."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The price of a game console increased by 20% in March and then decreased by 20% in June. Compared with the original price, the June price is:",
+  "choices": [
+   "the same",
+   "4% higher",
+   "4% lower",
+   "20% lower"
+  ],
+  "answer": 2,
+  "explanation": "1.20 × 0.80 = 0.96, so the June price is 4% below the original."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Matrix A = [1 2; 3 4] and matrix B = [2 0; 1 3], where semicolons separate rows. What is the entry in row 1, column 2 of the product AB ?",
+  "choices": [
+   "0",
+   "4",
+   "12",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Row 1 of A times column 2 of B: 1(0) + 2(3) = 6."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The box-and-whisker plot shows the number of minutes 40 students spent on homework one night. What is the interquartile range of the data?",
+  "choices": [
+   "28",
+   "25",
+   "13",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "IQR = Q3 − Q1 = 31 − 18 = 13.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\" width=\"360\" height=\"120\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"47.1\" y1=\"45\" x2=\"98.6\" y2=\"45\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"45\" x2=\"287.1\" y2=\"45\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"47.1\" y1=\"35\" x2=\"47.1\" y2=\"55\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"287.1\" y1=\"35\" x2=\"287.1\" y2=\"55\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><rect x=\"98.6\" y=\"28\" width=\"111.4\" height=\"34\" fill=\"#e8ecf4\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"158.6\" y1=\"28\" x2=\"158.6\" y2=\"62\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"30\" y1=\"90\" x2=\"330\" y2=\"90\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"30\" y1=\"85\" x2=\"30\" y2=\"95\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"30\" y=\"110\" text-anchor=\"middle\">10</text><line x1=\"72.9\" y1=\"85\" x2=\"72.9\" y2=\"95\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"72.9\" y=\"110\" text-anchor=\"middle\">15</text><line x1=\"115.7\" y1=\"85\" x2=\"115.7\" y2=\"95\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"115.7\" y=\"110\" text-anchor=\"middle\">20</text><line x1=\"158.6\" y1=\"85\" x2=\"158.6\" y2=\"95\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"158.6\" y=\"110\" text-anchor=\"middle\">25</text><line x1=\"201.4\" y1=\"85\" x2=\"201.4\" y2=\"95\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"201.4\" y=\"110\" text-anchor=\"middle\">30</text><line x1=\"244.3\" y1=\"85\" x2=\"244.3\" y2=\"95\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"244.3\" y=\"110\" text-anchor=\"middle\">35</text><line x1=\"287.1\" y1=\"85\" x2=\"287.1\" y2=\"95\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"287.1\" y=\"110\" text-anchor=\"middle\">40</text><line x1=\"330\" y1=\"85\" x2=\"330\" y2=\"95\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"330\" y=\"110\" text-anchor=\"middle\">45</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The scatterplot shows weekly practice hours and test scores for 10 students, along with the line of best fit y = 5x + 45. According to the line of best fit, what score is predicted for a student who practices 8 hours per week?",
+  "choices": [
+   "80",
+   "85",
+   "90",
+   "53"
+  ],
+  "answer": 1,
+  "explanation": "y = 5(8) + 45 = 85.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"340\" height=\"260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"46\" y1=\"210\" x2=\"326\" y2=\"210\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"46\" y1=\"210\" x2=\"46\" y2=\"30\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"46\" y1=\"210\" x2=\"46\" y2=\"215\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"46\" y=\"230\" text-anchor=\"middle\">0</text><line x1=\"102\" y1=\"210\" x2=\"102\" y2=\"215\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"102\" y=\"230\" text-anchor=\"middle\">2</text><line x1=\"158\" y1=\"210\" x2=\"158\" y2=\"215\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"158\" y=\"230\" text-anchor=\"middle\">4</text><line x1=\"214\" y1=\"210\" x2=\"214\" y2=\"215\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"214\" y=\"230\" text-anchor=\"middle\">6</text><line x1=\"270\" y1=\"210\" x2=\"270\" y2=\"215\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"270\" y=\"230\" text-anchor=\"middle\">8</text><line x1=\"326\" y1=\"210\" x2=\"326\" y2=\"215\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"326\" y=\"230\" text-anchor=\"middle\">10</text><line x1=\"41\" y1=\"210\" x2=\"46\" y2=\"210\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38\" y=\"215\" text-anchor=\"end\">40</text><line x1=\"41\" y1=\"150\" x2=\"46\" y2=\"150\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38\" y=\"155\" text-anchor=\"end\">60</text><line x1=\"41\" y1=\"90\" x2=\"46\" y2=\"90\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38\" y=\"95\" text-anchor=\"end\">80</text><line x1=\"41\" y1=\"30\" x2=\"46\" y2=\"30\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38\" y=\"35\" text-anchor=\"end\">100</text><circle cx=\"74\" cy=\"186\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"102\" cy=\"159\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"130\" cy=\"156\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"158\" cy=\"129\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"186\" cy=\"126\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"214\" cy=\"99\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"242\" cy=\"93\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"298\" cy=\"63\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"102\" cy=\"171\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"214\" cy=\"111\" r=\"4\" fill=\"#0a1f44\"/><line x1=\"46\" y1=\"195\" x2=\"326\" y2=\"45\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"186\" y=\"248\" text-anchor=\"middle\">Hours of practice per week</text><text x=\"14\" y=\"120\" text-anchor=\"middle\" transform=\"rotate(-90 14 120)\">Score</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A cylindrical can has a radius of 3 centimeters and a height of 10 centimeters, as shown. What is the volume of the can, in cubic centimeters?",
+  "choices": [
+   "90π",
+   "30π",
+   "60π",
+   "300π"
+  ],
+  "answer": 0,
+  "explanation": "V = πr²h = π(3²)(10) = 90π cubic centimeters.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 230\" width=\"220\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><ellipse cx=\"110\" cy=\"40\" rx=\"70\" ry=\"18\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><path d=\"M40,190 A70,18 0 0 0 180,190\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><path d=\"M40,190 A70,18 0 0 1 180,190\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"190\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"190\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"110\" y1=\"40\" x2=\"180\" y2=\"40\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"40\" r=\"3\" fill=\"#0a1f44\"/><text x=\"145\" y=\"34\" text-anchor=\"middle\">3 cm</text><text x=\"190\" y=\"120\" text-anchor=\"start\">10 cm</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A circle has a radius of 9 inches. What is the length, in inches, of an arc of the circle intercepted by a central angle of 80° ?",
+  "choices": [
+   "4π",
+   "2π",
+   "8π",
+   "18π"
+  ],
+  "answer": 0,
+  "explanation": "Arc length = (80/360)(2π · 9) = (2/9)(18π) = 4π inches."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A club with 8 members will choose a 3-person planning committee. How many different committees are possible?",
+  "choices": [
+   "336",
+   "56",
+   "24",
+   "512"
+  ],
+  "answer": 1,
+  "explanation": "Order does not matter: C(8, 3) = (8 · 7 · 6)/(3 · 2 · 1) = 56."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Five runners compete in a race. In how many different ways can first, second, and third place be awarded if there are no ties?",
+  "choices": [
+   "10",
+   "15",
+   "60",
+   "125"
+  ],
+  "answer": 2,
+  "explanation": "5 choices for first, 4 for second, 3 for third: 5 · 4 · 3 = 60."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The table shows the preferred sport of 80 students surveyed. If one of the students who prefers soccer is chosen at random, what is the probability that the student is in Grade 11 ?",
+  "choices": [
+   "27/80",
+   "27/40",
+   "9/13",
+   "3/5"
+  ],
+  "answer": 3,
+  "explanation": "45 students prefer soccer, and 27 of them are in Grade 11: 27/45 = 3/5.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 130\" width=\"330\" height=\"130\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><text x=\"70\" y=\"34\" text-anchor=\"middle\" font-weight=\"bold\"></text><text x=\"165\" y=\"34\" text-anchor=\"middle\" font-weight=\"bold\">Soccer</text><text x=\"260\" y=\"34\" text-anchor=\"middle\" font-weight=\"bold\">Basketball</text><text x=\"70\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\">Grade 10</text><text x=\"165\" y=\"70\" text-anchor=\"middle\">18</text><text x=\"260\" y=\"70\" text-anchor=\"middle\">22</text><text x=\"70\" y=\"106\" text-anchor=\"middle\" font-weight=\"bold\">Grade 11</text><text x=\"165\" y=\"106\" text-anchor=\"middle\">27</text><text x=\"260\" y=\"106\" text-anchor=\"middle\">13</text><line x1=\"20\" y1=\"10\" x2=\"310\" y2=\"10\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"20\" y1=\"46\" x2=\"310\" y2=\"46\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"20\" y1=\"82\" x2=\"310\" y2=\"82\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"20\" y1=\"118\" x2=\"310\" y2=\"118\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"20\" y1=\"10\" x2=\"20\" y2=\"118\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"118\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"210\" y1=\"10\" x2=\"210\" y2=\"118\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"310\" y1=\"10\" x2=\"310\" y2=\"118\" stroke=\"#444\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What are the coordinates of the vertex of the parabola y = x² − 6x + 5 in the standard (x,y) coordinate plane?",
+  "choices": [
+   "(−3, 32)",
+   "(3, 5)",
+   "(3, −4)",
+   "(1, 0)"
+  ],
+  "answer": 2,
+  "explanation": "x = −b/(2a) = 6/2 = 3, and y = 9 − 18 + 5 = −4."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the domain of the function f(x) = √(2x − 6) ?",
+  "choices": [
+   "x ≥ 3",
+   "x ≥ 6",
+   "x > 3",
+   "x ≥ −3"
+  ],
+  "answer": 0,
+  "explanation": "The radicand must be nonnegative: 2x − 6 ≥ 0, so x ≥ 3."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "If f(x) = (x + 4)/3, which of the following is f⁻¹(x) ?",
+  "choices": [
+   "3x + 4",
+   "(x − 4)/3",
+   "3/(x + 4)",
+   "3x − 4"
+  ],
+  "answer": 3,
+  "explanation": "Swap x and y and solve: x = (y + 4)/3 gives y = 3x − 4."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Hose A alone can fill a pool in 6 hours, and hose B alone can fill it in 3 hours. Working together, how many hours will the two hoses take to fill the pool?",
+  "choices": [
+   "4.5",
+   "2",
+   "9",
+   "1.5"
+  ],
+  "answer": 1,
+  "explanation": "Together they fill 1/6 + 1/3 = 1/2 of the pool per hour, so the job takes 2 hours."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A chemist has 10 liters of a 20% saline solution. How many liters of a 50% saline solution must be added to produce a 30% saline solution?",
+  "choices": [
+   "2.5",
+   "5",
+   "10",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "0.20(10) + 0.50x = 0.30(10 + x) gives 0.2x = 1, so x = 5 liters."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A rental company models the cost C, in dollars, of renting a moving truck for a day and driving it m miles as C = 0.15m + 25. What is the meaning of 0.15 in this model?",
+  "choices": [
+   "The daily cost before any miles are driven is $0.15.",
+   "The truck can be driven 0.15 miles per dollar.",
+   "The total cost of a 25-mile trip is $0.15.",
+   "The cost increases by $0.15 for each mile driven."
+  ],
+  "answer": 3,
+  "explanation": "0.15 is the slope, the rate of change of cost per mile driven."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A car travels at 60 miles per hour. What is this speed in feet per second? (1 mile = 5,280 feet)",
+  "choices": [
+   "88",
+   "60",
+   "1,056",
+   "22"
+  ],
+  "answer": 0,
+  "explanation": "60 × 5,280 ÷ 3,600 = 88 feet per second."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "In the circle with center O shown, points A, B, and C lie on the circle, and the measure of central angle AOB is 110°. What is the measure of inscribed angle ACB ?",
+  "choices": [
+   "110°",
+   "70°",
+   "55°",
+   "125°"
+  ],
+  "answer": 2,
+  "explanation": "An inscribed angle measures half of the central angle that intercepts the same arc: 110° ÷ 2 = 55°.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"300\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"150\" cy=\"130\" r=\"95\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><polyline points=\"227.8,184.5 150,130 72.2,184.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><polyline points=\"227.8,184.5 150,35 72.2,184.5\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"130\" r=\"3\" fill=\"#0a1f44\"/><text x=\"160\" y=\"124\" text-anchor=\"start\">O</text><text x=\"235.8\" y=\"198.5\" text-anchor=\"start\">A</text><text x=\"64.2\" y=\"198.5\" text-anchor=\"end\">B</text><text x=\"150\" y=\"27\" text-anchor=\"middle\">C</text><text x=\"150\" y=\"161\" text-anchor=\"middle\">110°</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A rectangular storage box measures 3 feet by 4 feet by 12 feet. What is the length, in feet, of the longest straight rod that fits entirely inside the box (from one corner to the opposite corner)?",
+  "choices": [
+   "19",
+   "12.6",
+   "√160",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "√(3² + 4² + 12²) = √169 = 13."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A carnival game costs $3 to play. A player wins $10 with probability 1/5, wins $2 with probability 2/5, and wins nothing otherwise. What is the expected net gain per play?",
+  "choices": [
+   "$2.80",
+   "$0.20",
+   "−$0.20",
+   "−$1.00"
+  ],
+  "answer": 2,
+  "explanation": "Expected winnings are 10(0.2) + 2(0.4) = $2.80; subtracting the $3 cost gives −$0.20."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What value of x satisfies 2^(x + 3) = 64 ?",
+  "choices": [
+   "6",
+   "3",
+   "9",
+   "29"
+  ],
+  "answer": 1,
+  "explanation": "64 = 2⁶, so x + 3 = 6 and x = 3."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "If y = 2x − 1 and 3x + 2y = 19, what is the value of x + y ?",
+  "choices": [
+   "8",
+   "5",
+   "3",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "3x + 2(2x − 1) = 19 gives x = 3, so y = 5 and x + y = 8."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the remainder when p(x) = x³ − 2x² + 4x − 5 is divided by x − 2 ?",
+  "choices": [
+   "3",
+   "−29",
+   "0",
+   "−5"
+  ],
+  "answer": 0,
+  "explanation": "By the Remainder Theorem, the remainder is p(2) = 8 − 8 + 8 − 5 = 3."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The graph of y = f(x − 3) + 2 is obtained from the graph of y = f(x) by which translation?",
+  "choices": [
+   "3 units left and 2 units up",
+   "3 units right and 2 units up",
+   "2 units right and 3 units up",
+   "3 units right and 2 units down"
+  ],
+  "answer": 1,
+  "explanation": "Replacing x with x − 3 shifts the graph right 3, and adding 2 shifts it up 2."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The histogram shows the distribution of test scores in a class. How many students scored 80 or higher?",
+  "choices": [
+   "11",
+   "6",
+   "17",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "11 students scored 80–89 and 6 scored 90–99, for a total of 17.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 250\" width=\"370\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"50\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"44\" y=\"205\" text-anchor=\"end\">0</text><line x1=\"50\" y1=\"172\" x2=\"350\" y2=\"172\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"177\" text-anchor=\"end\">2</text><line x1=\"50\" y1=\"144\" x2=\"350\" y2=\"144\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"149\" text-anchor=\"end\">4</text><line x1=\"50\" y1=\"116\" x2=\"350\" y2=\"116\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"121\" text-anchor=\"end\">6</text><line x1=\"50\" y1=\"88\" x2=\"350\" y2=\"88\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"93\" text-anchor=\"end\">8</text><line x1=\"50\" y1=\"60\" x2=\"350\" y2=\"60\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"65\" text-anchor=\"end\">10</text><line x1=\"50\" y1=\"32\" x2=\"350\" y2=\"32\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"44\" y=\"37\" text-anchor=\"end\">12</text><rect x=\"60\" y=\"158\" width=\"72\" height=\"42\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"96\" y=\"220\" text-anchor=\"middle\">60–69</text><rect x=\"132\" y=\"88\" width=\"72\" height=\"112\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"168\" y=\"220\" text-anchor=\"middle\">70–79</text><rect x=\"204\" y=\"46\" width=\"72\" height=\"154\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"240\" y=\"220\" text-anchor=\"middle\">80–89</text><rect x=\"276\" y=\"116\" width=\"72\" height=\"84\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"312\" y=\"220\" text-anchor=\"middle\">90–99</text><text x=\"200\" y=\"240\" text-anchor=\"middle\">Test score</text><text x=\"16\" y=\"120\" text-anchor=\"middle\" transform=\"rotate(-90 16 120)\">Students</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A scale model of a park is built so that 1 centimeter on the model represents 50 centimeters in the park. The area of a pond in the park is how many times the area of the pond on the model?",
+  "choices": [
+   "50",
+   "100",
+   "125,000",
+   "2,500"
+  ],
+  "answer": 3,
+  "explanation": "Areas scale by the square of the length ratio: 50² = 2,500."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "In one class of 20 students, the mean test score was 78. In another class of 30 students, the mean was 88. What was the mean score of all 50 students?",
+  "choices": [
+   "83",
+   "85",
+   "84",
+   "82"
+  ],
+  "answer": 2,
+  "explanation": "(20 · 78 + 30 · 88)/50 = (1,560 + 2,640)/50 = 84."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The graph shows a cyclist's distance from home during a 5-hour trip. What was the cyclist's speed, in kilometers per hour, from hour 3 to hour 5 ?",
+  "choices": [
+   "20",
+   "15",
+   "14",
+   "35"
+  ],
+  "answer": 0,
+  "explanation": "The distance rose from 30 km to 70 km in 2 hours: 40 ÷ 2 = 20 km/h.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"50\" y1=\"200\" x2=\"358\" y2=\"200\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"43\" y=\"205\" text-anchor=\"end\">0</text><line x1=\"50\" y1=\"154\" x2=\"358\" y2=\"154\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"43\" y=\"159\" text-anchor=\"end\">20</text><line x1=\"50\" y1=\"108\" x2=\"358\" y2=\"108\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"43\" y=\"113\" text-anchor=\"end\">40</text><line x1=\"50\" y1=\"62\" x2=\"358\" y2=\"62\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"43\" y=\"67\" text-anchor=\"end\">60</text><line x1=\"50\" y1=\"16\" x2=\"358\" y2=\"16\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"43\" y=\"21\" text-anchor=\"end\">80</text><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"205\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"50\" y=\"220\" text-anchor=\"middle\">0</text><line x1=\"106\" y1=\"200\" x2=\"106\" y2=\"205\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"106\" y=\"220\" text-anchor=\"middle\">1</text><line x1=\"162\" y1=\"200\" x2=\"162\" y2=\"205\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"162\" y=\"220\" text-anchor=\"middle\">2</text><line x1=\"218\" y1=\"200\" x2=\"218\" y2=\"205\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"218\" y=\"220\" text-anchor=\"middle\">3</text><line x1=\"274\" y1=\"200\" x2=\"274\" y2=\"205\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"274\" y=\"220\" text-anchor=\"middle\">4</text><line x1=\"330\" y1=\"200\" x2=\"330\" y2=\"205\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"330\" y=\"220\" text-anchor=\"middle\">5</text><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"16\" stroke=\"#444\" stroke-width=\"2\"/><polyline points=\"50,200 162,131 218,131 330,39\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"200\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"162\" cy=\"131\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"218\" cy=\"131\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"330\" cy=\"39\" r=\"4\" fill=\"#0a1f44\"/><text x=\"204\" y=\"240\" text-anchor=\"middle\">Time (hours)</text><text x=\"14\" y=\"108\" text-anchor=\"middle\" transform=\"rotate(-90 14 108)\">Distance (km)</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A circular pizza has a radius of 10 inches. One slice is a sector with a central angle of 72°. What is the area of the slice, in square inches?",
+  "choices": [
+   "4π",
+   "10π",
+   "72π",
+   "20π"
+  ],
+  "answer": 3,
+  "explanation": "The slice is 72/360 = 1/5 of the pizza: (1/5)(100π) = 20π square inches."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the radian measure of an angle of 150° ?",
+  "choices": [
+   "3π/4",
+   "5π/6",
+   "5π/3",
+   "2π/3"
+  ],
+  "answer": 1,
+  "explanation": "150 × π/180 = 5π/6."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "If sin θ = 3/5 and π/2 < θ < π, what is the value of tan θ ?",
+  "choices": [
+   "3/4",
+   "−4/3",
+   "−3/4",
+   "−4/5"
+  ],
+  "answer": 2,
+  "explanation": "In Quadrant II, cos θ = −4/5, so tan θ = (3/5)/(−4/5) = −3/4."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "In the triangle shown, two sides have lengths 7 and 8, and the angle between them measures 60°. What is the length x of the third side?",
+  "choices": [
+   "√57",
+   "√113",
+   "√169",
+   "√43"
+  ],
+  "answer": 0,
+  "explanation": "By the Law of Cosines, x² = 7² + 8² − 2(7)(8)cos 60° = 49 + 64 − 56 = 57, so x = √57.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"300\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"50,175 250,175 137.5,23.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><path d=\"M72,175 A22,22 0 0 0 61,155.9\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"84.6\" y=\"160\" text-anchor=\"middle\">60°</text><text x=\"150\" y=\"196\" text-anchor=\"middle\">8</text><text x=\"83.8\" y=\"99.2\" text-anchor=\"end\">7</text><text x=\"203.8\" y=\"99.2\" text-anchor=\"start\" font-style=\"italic\">x</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "In the triangle shown, two angles measure 40° and 75°, and the side opposite the 40° angle has length 10. To the nearest tenth, what is the length x of the side opposite the 75° angle? (sin 40° ≈ 0.643, sin 75° ≈ 0.966)",
+  "choices": [
+   "6.7",
+   "14.1",
+   "9.7",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "By the Law of Sines, x = 10 · sin 75°/sin 40° ≈ 15.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"300\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,180 251.5,180 212.7,35.1\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><path d=\"M66,180 A26,26 0 0 0 59.9,163.3\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"83.2\" y=\"169.3\" text-anchor=\"middle\">40°</text><path d=\"M245.8,158.7 A22,22 0 0 0 229.5,180\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"220\" y=\"160.4\" text-anchor=\"middle\">75°</text><text x=\"116.3\" y=\"107.6\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"242.1\" y=\"111.6\" text-anchor=\"start\">10</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the value of cos(4π/3) ?",
+  "choices": [
+   "1/2",
+   "−1/2",
+   "−√3/2",
+   "√3/2"
+  ],
+  "answer": 1,
+  "explanation": "4π/3 is in Quadrant III with reference angle π/3, so cos(4π/3) = −cos(π/3) = −1/2."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the period of the function y = 3 sin(4x) + 1 ?",
+  "choices": [
+   "4π",
+   "π/2",
+   "π/4",
+   "2π/3"
+  ],
+  "answer": 1,
+  "explanation": "The period of sin(bx) is 2π/b = 2π/4 = π/2."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the solution set of log x + log(x − 3) = 1, where log is base 10 ?",
+  "choices": [
+   "{−2, 5}",
+   "{−2}",
+   "{13/2}",
+   "{5}"
+  ],
+  "answer": 3,
+  "explanation": "The equation becomes x(x − 3) = 10, so x = 5 or x = −2; x = −2 is rejected because log(−2) is undefined."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A medication has a half-life of 6 hours. A patient's bloodstream contains 80 milligrams of the medication. Assuming no more is taken, how many milligrams will remain after 24 hours?",
+  "choices": [
+   "5",
+   "20",
+   "10",
+   "0"
+  ],
+  "answer": 0,
+  "explanation": "24 hours is 4 half-lives: 80(½)⁴ = 5 mg."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "An investment of $5,000 earns 6% annual interest compounded monthly. To the nearest cent, what is its value after 10 years?",
+  "choices": [
+   "$8,954.24",
+   "$9,110.59",
+   "$9,096.98",
+   "$8,000.00"
+  ],
+  "answer": 2,
+  "explanation": "A = 5,000(1 + 0.06/12)¹²⁰ ≈ $9,096.98."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which statement is true about the graph of P(x) = −2(x − 1)²(x + 3) ?",
+  "choices": [
+   "It crosses the x-axis at x = 1.",
+   "Its y-intercept is 6.",
+   "P(x) increases without bound as x increases without bound.",
+   "It touches the x-axis at x = 1 but does not cross it there."
+  ],
+  "answer": 3,
+  "explanation": "The factor (x − 1)² has even multiplicity, so the graph touches but does not cross at x = 1; also P(0) = −6 and the leading term −2x³ falls to −∞."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Given that i = √−1, which of the following is equal to (2 + i)/(1 − i) ?",
+  "choices": [
+   "3/2 + (1/2)i",
+   "1 + 3i",
+   "1/2 + (3/2)i",
+   "2 − i"
+  ],
+  "answer": 2,
+  "explanation": "Multiply numerator and denominator by 1 + i: (2 + i)(1 + i)/2 = (1 + 3i)/2."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "For what nonzero value of k does kx² + 6x + 3 = 0 have exactly one real solution?",
+  "choices": [
+   "−3",
+   "3",
+   "6",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Set the discriminant to 0: 36 − 12k = 0, so k = 3."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the sum of the infinite geometric series 27 − 18 + 12 − 8 + … ?",
+  "choices": [
+   "16.2",
+   "81",
+   "13",
+   "45"
+  ],
+  "answer": 0,
+  "explanation": "The ratio is −2/3, so the sum is 27/(1 − (−2/3)) = 27/(5/3) = 16.2."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A box contains 5 red chips and 4 blue chips. Two chips are drawn at random without replacement. What is the probability that both chips are the same color?",
+  "choices": [
+   "4/9",
+   "41/81",
+   "5/9",
+   "5/18"
+  ],
+  "answer": 0,
+  "explanation": "P = (5/9)(4/8) + (4/9)(3/8) = 20/72 + 12/72 = 4/9."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Machine A makes 60% of a factory's parts, and 2% of its parts are defective. Machine B makes the other 40%, and 5% of its parts are defective. A randomly chosen part is defective. What is the probability that it was made by Machine B ?",
+  "choices": [
+   "0.4",
+   "0.625",
+   "0.05",
+   "0.375"
+  ],
+  "answer": 1,
+  "explanation": "P(B and defective) = 0.02 and P(defective) = 0.012 + 0.02 = 0.032, so the probability is 0.02/0.032 = 0.625."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "How many 4-digit whole numbers (from 1,000 to 9,999) have four different digits?",
+  "choices": [
+   "5,040",
+   "6,561",
+   "4,536",
+   "3,024"
+  ],
+  "answer": 2,
+  "explanation": "9 choices for the first digit (not 0), then 9, 8, and 7: 9 · 9 · 8 · 7 = 4,536."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "How many distinguishable arrangements of the letters in the word LETTER are there?",
+  "choices": [
+   "720",
+   "360",
+   "90",
+   "180"
+  ],
+  "answer": 3,
+  "explanation": "6!/(2! · 2!) = 720/4 = 180, since E and T each appear twice."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the distance between the foci of the ellipse x²/25 + y²/9 = 1 ?",
+  "choices": [
+   "4",
+   "10",
+   "8",
+   "2√34"
+  ],
+  "answer": 2,
+  "explanation": "c² = 25 − 9 = 16, so the foci are at (±4, 0), which are 8 units apart."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the radius of the circle with equation x² + y² − 6x + 8y − 11 = 0 ?",
+  "choices": [
+   "6",
+   "√11",
+   "5",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "(x − 3)² + (y + 4)² = 11 + 9 + 16 = 36, so the radius is 6."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which of the following lists all vertical asymptotes of the graph of f(x) = (2x² − 8)/(x² − x − 6) ?",
+  "choices": [
+   "x = −2 and x = 3",
+   "x = −2 and x = 2",
+   "x = −2 only",
+   "x = 3 only"
+  ],
+  "answer": 3,
+  "explanation": "f(x) = 2(x − 2)(x + 2)/((x − 3)(x + 2)); the factor x + 2 cancels (a hole at x = −2), leaving a vertical asymptote only at x = 3."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "For what value of k does the matrix [2 k; 3 6] (rows separated by a semicolon) have no inverse?",
+  "choices": [
+   "9",
+   "4",
+   "−4",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "A matrix has no inverse when its determinant is 0: 2(6) − 3k = 0, so k = 4."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The function f is defined by f(x) = x² − 1 for x < 2 and f(x) = 3x − 4 for x ≥ 2. What is the value of f(f(−2)) ?",
+  "choices": [
+   "8",
+   "5",
+   "3",
+   "−10"
+  ],
+  "answer": 1,
+  "explanation": "f(−2) = 4 − 1 = 3, and since 3 ≥ 2, f(3) = 9 − 4 = 5."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Vectors u = ⟨3, −4⟩ and v = ⟨−1, 2⟩. What is the magnitude of 2u − v ?",
+  "choices": [
+   "√61",
+   "√29",
+   "17",
+   "√149"
+  ],
+  "answer": 3,
+  "explanation": "2u − v = ⟨6 − (−1), −8 − 2⟩ = ⟨7, −10⟩, whose magnitude is √(49 + 100) = √149."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the area, in square units, of triangle ABC shown in the standard (x,y) coordinate plane?",
+  "choices": [
+   "19",
+   "24",
+   "38",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "Using the shoelace formula, ½|1(3 − 8) + 7(8 − 1) + 3(1 − 3)| = ½|−5 + 49 − 6| = 19.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 280\" width=\"280\" height=\"280\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"22\" y1=\"258\" x2=\"22\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"45.6\" y1=\"258\" x2=\"45.6\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"69.2\" y1=\"258\" x2=\"69.2\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"92.8\" y1=\"258\" x2=\"92.8\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"116.4\" y1=\"258\" x2=\"116.4\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"140\" y1=\"258\" x2=\"140\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"163.6\" y1=\"258\" x2=\"163.6\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"187.2\" y1=\"258\" x2=\"187.2\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"210.8\" y1=\"258\" x2=\"210.8\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"234.4\" y1=\"258\" x2=\"234.4\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"258\" y1=\"258\" x2=\"258\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"258\" x2=\"258\" y2=\"258\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"234.4\" x2=\"258\" y2=\"234.4\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"210.8\" x2=\"258\" y2=\"210.8\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"187.2\" x2=\"258\" y2=\"187.2\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"163.6\" x2=\"258\" y2=\"163.6\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"140\" x2=\"258\" y2=\"140\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"116.4\" x2=\"258\" y2=\"116.4\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"92.8\" x2=\"258\" y2=\"92.8\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"69.2\" x2=\"258\" y2=\"69.2\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"45.6\" x2=\"258\" y2=\"45.6\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"22\" x2=\"258\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"234.4\" x2=\"258\" y2=\"234.4\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"45.6\" y1=\"258\" x2=\"45.6\" y2=\"22\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"262\" y=\"249.4\" text-anchor=\"end\"><tspan font-style=\"italic\">x</tspan></text><text x=\"53.6\" y=\"34\" text-anchor=\"start\"><tspan font-style=\"italic\">y</tspan></text><line x1=\"22\" y1=\"230.4\" x2=\"22\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"22\" y=\"251.4\" text-anchor=\"middle\">−1</text><line x1=\"69.2\" y1=\"230.4\" x2=\"69.2\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"69.2\" y=\"251.4\" text-anchor=\"middle\">1</text><line x1=\"92.8\" y1=\"230.4\" x2=\"92.8\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"92.8\" y=\"251.4\" text-anchor=\"middle\">2</text><line x1=\"116.4\" y1=\"230.4\" x2=\"116.4\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"116.4\" y=\"251.4\" text-anchor=\"middle\">3</text><line x1=\"140\" y1=\"230.4\" x2=\"140\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"140\" y=\"251.4\" text-anchor=\"middle\">4</text><line x1=\"163.6\" y1=\"230.4\" x2=\"163.6\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"163.6\" y=\"251.4\" text-anchor=\"middle\">5</text><line x1=\"187.2\" y1=\"230.4\" x2=\"187.2\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"187.2\" y=\"251.4\" text-anchor=\"middle\">6</text><line x1=\"210.8\" y1=\"230.4\" x2=\"210.8\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"210.8\" y=\"251.4\" text-anchor=\"middle\">7</text><line x1=\"234.4\" y1=\"230.4\" x2=\"234.4\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"234.4\" y=\"251.4\" text-anchor=\"middle\">8</text><line x1=\"258\" y1=\"230.4\" x2=\"258\" y2=\"238.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"258\" y=\"251.4\" text-anchor=\"middle\">9</text><line x1=\"41.6\" y1=\"258\" x2=\"49.6\" y2=\"258\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"263\" text-anchor=\"end\">−1</text><line x1=\"41.6\" y1=\"210.8\" x2=\"49.6\" y2=\"210.8\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"215.8\" text-anchor=\"end\">1</text><line x1=\"41.6\" y1=\"187.2\" x2=\"49.6\" y2=\"187.2\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"192.2\" text-anchor=\"end\">2</text><line x1=\"41.6\" y1=\"163.6\" x2=\"49.6\" y2=\"163.6\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"168.6\" text-anchor=\"end\">3</text><line x1=\"41.6\" y1=\"140\" x2=\"49.6\" y2=\"140\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"145\" text-anchor=\"end\">4</text><line x1=\"41.6\" y1=\"116.4\" x2=\"49.6\" y2=\"116.4\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"121.4\" text-anchor=\"end\">5</text><line x1=\"41.6\" y1=\"92.8\" x2=\"49.6\" y2=\"92.8\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"97.8\" text-anchor=\"end\">6</text><line x1=\"41.6\" y1=\"69.2\" x2=\"49.6\" y2=\"69.2\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"74.2\" text-anchor=\"end\">7</text><line x1=\"41.6\" y1=\"45.6\" x2=\"49.6\" y2=\"45.6\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"50.6\" text-anchor=\"end\">8</text><line x1=\"41.6\" y1=\"22\" x2=\"49.6\" y2=\"22\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"38.6\" y=\"27\" text-anchor=\"end\">9</text><text x=\"38.6\" y=\"251.4\" text-anchor=\"end\">O</text><polygon points=\"69.2,210.8 210.8,163.6 116.4,45.6\" fill=\"rgba(179,25,66,0.08)\" stroke=\"#b31942\" stroke-width=\"3\"/><circle cx=\"69.2\" cy=\"210.8\" r=\"4\" fill=\"#0a1f44\"/><text x=\"63.2\" y=\"228.8\" text-anchor=\"end\" font-weight=\"bold\">A(1, 1)</text><circle cx=\"210.8\" cy=\"163.6\" r=\"4\" fill=\"#0a1f44\"/><text x=\"218.8\" y=\"167.6\" text-anchor=\"start\" font-weight=\"bold\">B(7, 3)</text><circle cx=\"116.4\" cy=\"45.6\" r=\"4\" fill=\"#0a1f44\"/><text x=\"124.4\" y=\"39.6\" text-anchor=\"start\" font-weight=\"bold\">C(3, 8)</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A circle is inscribed in a square with side length 10 centimeters, as shown. What is the area, in square centimeters, of the shaded region inside the square but outside the circle?",
+  "choices": [
+   "100 − 100π",
+   "100 − 10π",
+   "100 − 25π",
+   "40 − 10π"
+  ],
+  "answer": 2,
+  "explanation": "The circle has radius 5 and area 25π, so the shaded area is 10² − 25π = 100 − 25π.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 210\" width=\"280\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><path d=\"M60,20 h160 v160 h-160 Z M140,20 a80,80 0 1 0 0.01,0 Z\" fill=\"#c9ced8\" fill-rule=\"evenodd\" stroke=\"none\"/><polygon points=\"60,20 220,20 220,180 60,180\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"140\" y=\"202\" text-anchor=\"middle\">10 cm</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A water tank is shaped like a right circular cone with its vertex pointing down. The cone has a radius of 4 feet and a height of 12 feet. The tank is filled with water to a depth of 6 feet, as shown. What is the volume of the water, in cubic feet?",
+  "choices": [
+   "32π",
+   "16π",
+   "24π",
+   "8π"
+  ],
+  "answer": 3,
+  "explanation": "The water forms a similar cone with height 6 and radius 2, so V = ⅓π(2²)(6) = 8π cubic feet.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><path d=\"M108,136 A32,8 0 0 0 172,136 L140,232 Z\" fill=\"#cfe0f5\" stroke=\"none\"/><ellipse cx=\"140\" cy=\"136\" rx=\"32\" ry=\"8\" fill=\"#cfe0f5\" stroke=\"#0a1f44\" stroke-width=\"2\"/><ellipse cx=\"140\" cy=\"40\" rx=\"64\" ry=\"14\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"76\" y1=\"40\" x2=\"140\" y2=\"232\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"204\" y1=\"40\" x2=\"140\" y2=\"232\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"40\" x2=\"204\" y2=\"40\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"172\" y=\"20\" text-anchor=\"middle\">4 ft</text><line x1=\"234\" y1=\"40\" x2=\"234\" y2=\"232\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"242\" y=\"136\" text-anchor=\"start\">12 ft</text><line x1=\"56\" y1=\"136\" x2=\"56\" y2=\"232\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"48\" y=\"184\" text-anchor=\"end\">6 ft</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A ball is thrown upward, and its height h, in feet, after t seconds is h(t) = −16t² + 64t + 5. What is the maximum height of the ball, in feet?",
+  "choices": [
+   "64",
+   "53",
+   "69",
+   "133"
+  ],
+  "answer": 2,
+  "explanation": "The maximum occurs at t = −64/(2 · −16) = 2, and h(2) = −64 + 128 + 5 = 69."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The graphs of y = x² − 4 and y = 2x − 1 intersect at two points. What is the sum of the y-coordinates of these two points?",
+  "choices": [
+   "−2",
+   "2",
+   "5",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "x² − 4 = 2x − 1 gives x² − 2x − 3 = 0, so x = 3 or x = −1; the points are (3, 5) and (−1, −3), and 5 + (−3) = 2."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The graph of y = f(x), made of line segments, is shown in the standard (x,y) coordinate plane. If g(x) = 2f(x − 1) − 3, what is the value of g(3) ?",
+  "choices": [
+   "3",
+   "1",
+   "−1",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "g(3) = 2f(2) − 3, and the graph shows f(2) = 3, so g(3) = 6 − 3 = 3.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 240\" width=\"280\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"22\" y1=\"218\" x2=\"22\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"45.6\" y1=\"218\" x2=\"45.6\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"69.2\" y1=\"218\" x2=\"69.2\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"92.8\" y1=\"218\" x2=\"92.8\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"116.4\" y1=\"218\" x2=\"116.4\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"140\" y1=\"218\" x2=\"140\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"163.6\" y1=\"218\" x2=\"163.6\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"187.2\" y1=\"218\" x2=\"187.2\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"210.8\" y1=\"218\" x2=\"210.8\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"234.4\" y1=\"218\" x2=\"234.4\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"258\" y1=\"218\" x2=\"258\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"218\" x2=\"258\" y2=\"218\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"193.5\" x2=\"258\" y2=\"193.5\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"169\" x2=\"258\" y2=\"169\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"144.5\" x2=\"258\" y2=\"144.5\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"120\" x2=\"258\" y2=\"120\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"95.5\" x2=\"258\" y2=\"95.5\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"71\" x2=\"258\" y2=\"71\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"46.5\" x2=\"258\" y2=\"46.5\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"22\" x2=\"258\" y2=\"22\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"22\" y1=\"144.5\" x2=\"258\" y2=\"144.5\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"140\" y1=\"218\" x2=\"140\" y2=\"22\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"262\" y=\"159.5\" text-anchor=\"end\"><tspan font-style=\"italic\">x</tspan></text><text x=\"148\" y=\"34\" text-anchor=\"start\"><tspan font-style=\"italic\">y</tspan></text><line x1=\"22\" y1=\"140.5\" x2=\"22\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"22\" y=\"161.5\" text-anchor=\"middle\">−5</text><line x1=\"45.6\" y1=\"140.5\" x2=\"45.6\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"45.6\" y=\"161.5\" text-anchor=\"middle\">−4</text><line x1=\"69.2\" y1=\"140.5\" x2=\"69.2\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"69.2\" y=\"161.5\" text-anchor=\"middle\">−3</text><line x1=\"92.8\" y1=\"140.5\" x2=\"92.8\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"92.8\" y=\"161.5\" text-anchor=\"middle\">−2</text><line x1=\"116.4\" y1=\"140.5\" x2=\"116.4\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"116.4\" y=\"161.5\" text-anchor=\"middle\">−1</text><line x1=\"163.6\" y1=\"140.5\" x2=\"163.6\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"163.6\" y=\"161.5\" text-anchor=\"middle\">1</text><line x1=\"187.2\" y1=\"140.5\" x2=\"187.2\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"187.2\" y=\"161.5\" text-anchor=\"middle\">2</text><line x1=\"210.8\" y1=\"140.5\" x2=\"210.8\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"210.8\" y=\"161.5\" text-anchor=\"middle\">3</text><line x1=\"234.4\" y1=\"140.5\" x2=\"234.4\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"234.4\" y=\"161.5\" text-anchor=\"middle\">4</text><line x1=\"258\" y1=\"140.5\" x2=\"258\" y2=\"148.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"258\" y=\"161.5\" text-anchor=\"middle\">5</text><line x1=\"136\" y1=\"218\" x2=\"144\" y2=\"218\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"133\" y=\"223\" text-anchor=\"end\">−3</text><line x1=\"136\" y1=\"193.5\" x2=\"144\" y2=\"193.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"133\" y=\"198.5\" text-anchor=\"end\">−2</text><line x1=\"136\" y1=\"169\" x2=\"144\" y2=\"169\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"133\" y=\"174\" text-anchor=\"end\">−1</text><line x1=\"136\" y1=\"120\" x2=\"144\" y2=\"120\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"133\" y=\"125\" text-anchor=\"end\">1</text><line x1=\"136\" y1=\"95.5\" x2=\"144\" y2=\"95.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"133\" y=\"100.5\" text-anchor=\"end\">2</text><line x1=\"136\" y1=\"71\" x2=\"144\" y2=\"71\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"133\" y=\"76\" text-anchor=\"end\">3</text><line x1=\"136\" y1=\"46.5\" x2=\"144\" y2=\"46.5\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"133\" y=\"51.5\" text-anchor=\"end\">4</text><line x1=\"136\" y1=\"22\" x2=\"144\" y2=\"22\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"133\" y=\"27\" text-anchor=\"end\">5</text><text x=\"133\" y=\"161.5\" text-anchor=\"end\">O</text><polyline points=\"45.6,95.5 116.4,169 187.2,71 234.4,120\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"3\"/><circle cx=\"45.6\" cy=\"95.5\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"116.4\" cy=\"169\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"187.2\" cy=\"71\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"234.4\" cy=\"120\" r=\"4\" fill=\"#0a1f44\"/><text x=\"201.4\" y=\"66.1\" text-anchor=\"start\" font-style=\"italic\">y = f(x)</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A data set has a mean of 40 and a standard deviation of 6. Each value in the set is multiplied by 2, and then 5 is added to each result. What is the standard deviation of the new data set?",
+  "choices": [
+   "12",
+   "17",
+   "6",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "Multiplying by 2 doubles the spread (6 → 12); adding 5 shifts every value equally and does not change the standard deviation."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The data set 12, 15, 15, 18, 20, 22, 90 lists the number of minutes 7 customers waited for service. If the value 90 is removed, which statement is true?",
+  "choices": [
+   "Both the mean and the median decrease, but the median decreases by more.",
+   "Both the mean and the median decrease, but the mean decreases by more.",
+   "The mean decreases, but the median stays the same.",
+   "The median decreases, but the mean stays the same."
+  ],
+  "answer": 1,
+  "explanation": "The mean falls from about 27.4 to 17 and the median falls from 18 to 16.5, so the mean drops by much more."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The number of users of a new app is modeled by an exponential function N(t) = a · bᵗ, where t is the number of months since launch. If N(0) = 200 and N(3) = 1,600, what is N(5) according to the model?",
+  "choices": [
+   "2,800",
+   "3,200",
+   "6,400",
+   "12,800"
+  ],
+  "answer": 2,
+  "explanation": "a = 200 and b³ = 8, so b = 2 and N(5) = 200 · 2⁵ = 6,400."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "How many solutions does the equation 2 sin(2x) = 1 have on the interval 0 ≤ x < 2π ?",
+  "choices": [
+   "2",
+   "1",
+   "8",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "sin(2x) = ½ has 2 solutions for each period of length π, and the interval [0, 2π) contains 2 periods, so there are 4 solutions (π/12, 5π/12, 13π/12, 17π/12)."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the sum of the first 40 terms of the arithmetic sequence 5, 9, 13, 17, … ?",
+  "choices": [
+   "3,160",
+   "6,640",
+   "3,320",
+   "1,660"
+  ],
+  "answer": 2,
+  "explanation": "The 40th term is 5 + 39(4) = 161, so the sum is 40(5 + 161)/2 = 3,320."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "If log_b 2 = a and log_b 3 = c, which expression is equal to log_b 72 ?",
+  "choices": [
+   "3a + 2c",
+   "2a + 3c",
+   "6ac",
+   "a³c²"
+  ],
+  "answer": 0,
+  "explanation": "72 = 2³ · 3², so log_b 72 = 3 log_b 2 + 2 log_b 3 = 3a + 2c."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A delivery van leaves a warehouse at 9:00 a.m. and drives at a constant 48 miles per hour. A car leaves the same warehouse at 10:30 a.m. and follows the same route at a constant 64 miles per hour. At what time does the car catch up to the van?",
+  "choices": [
+   "1:30 p.m.",
+   "4:30 p.m.",
+   "12:00 p.m.",
+   "3:00 p.m."
+  ],
+  "answer": 3,
+  "explanation": "48t = 64(t − 1.5) gives 16t = 96, so t = 6 hours after 9:00 a.m., which is 3:00 p.m."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A coat is on sale for 25% off its original price. A sales tax of 8% is then applied to the sale price, and the total cost is $64.80. What was the original price of the coat?",
+  "choices": [
+   "$75.00",
+   "$80.00",
+   "$74.52",
+   "$78.07"
+  ],
+  "answer": 1,
+  "explanation": "0.75 × 1.08 × P = 64.80, so 0.81P = 64.80 and P = $80.00."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the area, in square units, of a regular hexagon with side length 6 ?",
+  "choices": [
+   "36√3",
+   "54√3",
+   "108√3",
+   "9√3"
+  ],
+  "answer": 1,
+  "explanation": "A regular hexagon is 6 equilateral triangles of side 6, each with area (√3/4)(36) = 9√3, for a total of 54√3."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "In the figure shown, segment PT is tangent to the circle at T, and a secant from P meets the circle at A and B. If PA = 4 and AB = 12, what is the length of PT ?",
+  "choices": [
+   "4√3",
+   "6",
+   "16",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "By the tangent–secant theorem, PT² = PA · PB = 4 · 16 = 64, so PT = 8.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"230\" cy=\"130\" r=\"78\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"100\" y1=\"130\" x2=\"308\" y2=\"130\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"100\" y1=\"130\" x2=\"183.2\" y2=\"192.4\" stroke=\"#b31942\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"130\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"152\" cy=\"130\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"308\" cy=\"130\" r=\"4\" fill=\"#0a1f44\"/><circle cx=\"183.2\" cy=\"192.4\" r=\"4\" fill=\"#0a1f44\"/><text x=\"94\" y=\"135\" text-anchor=\"end\">P</text><text x=\"160\" y=\"148\" text-anchor=\"start\">A</text><text x=\"316\" y=\"135\" text-anchor=\"start\">B</text><text x=\"179.2\" y=\"184.4\" text-anchor=\"end\">T</text><text x=\"126\" y=\"150\" text-anchor=\"middle\">4</text><text x=\"230\" y=\"150\" text-anchor=\"middle\">12</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which equation describes the perpendicular bisector of the segment with endpoints (1, 3) and (7, −1) in the standard (x,y) coordinate plane?",
+  "choices": [
+   "y = (3/2)x − 5",
+   "y = −(2/3)x + 11/3",
+   "y = (3/2)x − 1",
+   "y = (2/3)x − 5/3"
+  ],
+  "answer": 0,
+  "explanation": "The midpoint is (4, 1) and the segment's slope is −2/3, so the bisector has slope 3/2: y − 1 = (3/2)(x − 4), or y = (3/2)x − 5."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "From a point on level ground 50 meters from the base of a building, the angle of elevation to the top of the building is 35°, as shown. To the nearest tenth of a meter, what is the height h of the building? (tan 35° ≈ 0.700)",
+  "choices": [
+   "28.7",
+   "41",
+   "35",
+   "71.4"
+  ],
+  "answer": 2,
+  "explanation": "tan 35° = h/50, so h = 50 tan 35° ≈ 35 meters.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"10\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#444\" stroke-width=\"2\"/><rect x=\"290\" y=\"14.9\" width=\"34\" height=\"175.1\" fill=\"#e8ecf4\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"190\" x2=\"290\" y2=\"14.9\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><path d=\"M80,190 A40,40 0 0 0 72.8,167.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"95.5\" y=\"178\" text-anchor=\"middle\">35°</text><text x=\"165\" y=\"212\" text-anchor=\"middle\">50 m</text><text x=\"332\" y=\"102.5\" text-anchor=\"start\" font-style=\"italic\">h</text><circle cx=\"40\" cy=\"190\" r=\"4\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A polynomial p(x) of degree 3 has leading coefficient 1 and zeros 2, −1, and 3. What is the value of p(0) ?",
+  "choices": [
+   "−6",
+   "4",
+   "0",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "p(x) = (x − 2)(x + 1)(x − 3), so p(0) = (−2)(1)(−3) = 6."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the units digit of 3⁴⁷ ?",
+  "choices": [
+   "3",
+   "9",
+   "7",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "Units digits of powers of 3 repeat 3, 9, 7, 1. Since 47 leaves remainder 3 when divided by 4, the units digit is 7."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Given that i = √−1, what is the value of i²⁰²⁷ ?",
+  "choices": [
+   "i",
+   "−i",
+   "1",
+   "−1"
+  ],
+  "answer": 1,
+  "explanation": "Powers of i repeat every 4; 2027 = 4(506) + 3, so i²⁰²⁷ = i³ = −i."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the solution set of x² − 5x − 14 < 0 ?",
+  "choices": [
+   "−2 < x < 7",
+   "x < −2 or x > 7",
+   "−7 < x < 2",
+   "x < −7 or x > 2"
+  ],
+  "answer": 0,
+  "explanation": "x² − 5x − 14 = (x − 7)(x + 2), which is negative between its zeros: −2 < x < 7."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the average rate of change of f(x) = x³ − 2x over the interval 1 ≤ x ≤ 3 ?",
+  "choices": [
+   "11",
+   "22",
+   "10",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "f(3) = 21 and f(1) = −1, so the average rate of change is (21 − (−1))/(3 − 1) = 11."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Two similar statues are made of the same material. The larger statue is 3 times as tall as the smaller one. If the smaller statue has a volume of 40 cubic centimeters, what is the volume of the larger statue, in cubic centimeters?",
+  "choices": [
+   "120",
+   "1,080",
+   "360",
+   "3,240"
+  ],
+  "answer": 1,
+  "explanation": "Volume scales by the cube of the length ratio: 40 × 3³ = 1,080."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which equation could represent the graph shown in the standard (x,y) coordinate plane?",
+  "choices": [
+   "y = 2 sin(x/2)",
+   "y = sin(2x)",
+   "y = 2 sin(2x)",
+   "y = 2 cos(2x)"
+  ],
+  "answer": 2,
+  "explanation": "The graph has amplitude 2, passes through the origin rising, and completes a full cycle every π units, so b = 2π/π = 2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"40\" y1=\"115\" x2=\"352\" y2=\"115\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"40\" y1=\"213.8\" x2=\"40\" y2=\"16.2\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"115\" y1=\"111\" x2=\"115\" y2=\"119\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"115\" y=\"135\" text-anchor=\"middle\">π/2</text><line x1=\"190\" y1=\"111\" x2=\"190\" y2=\"119\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"190\" y=\"135\" text-anchor=\"middle\">π</text><line x1=\"265\" y1=\"111\" x2=\"265\" y2=\"119\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"265\" y=\"135\" text-anchor=\"middle\">3π/2</text><line x1=\"340\" y1=\"111\" x2=\"340\" y2=\"119\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"340\" y=\"135\" text-anchor=\"middle\">2π</text><line x1=\"36\" y1=\"39\" x2=\"44\" y2=\"39\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"40\" y1=\"39\" x2=\"340\" y2=\"39\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"32\" y=\"44\" text-anchor=\"end\">2</text><line x1=\"36\" y1=\"77\" x2=\"44\" y2=\"77\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"40\" y1=\"77\" x2=\"340\" y2=\"77\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"32\" y=\"82\" text-anchor=\"end\">1</text><line x1=\"36\" y1=\"153\" x2=\"44\" y2=\"153\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"40\" y1=\"153\" x2=\"340\" y2=\"153\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"32\" y=\"158\" text-anchor=\"end\">−1</text><line x1=\"36\" y1=\"191\" x2=\"44\" y2=\"191\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"40\" y1=\"191\" x2=\"340\" y2=\"191\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"32\" y=\"196\" text-anchor=\"end\">−2</text><polyline points=\"40,115 41.5,110.2 43,105.5 44.5,100.8 46,96.1 47.5,91.5 49,87 50.5,82.6 52,78.4 53.5,74.3 55,70.3 56.5,66.6 58,63 59.5,59.6 61,56.4 62.5,53.5 64,50.8 65.5,48.4 67,46.2 68.5,44.3 70,42.7 71.5,41.4 73,40.3 74.5,39.6 76,39.1 77.5,39 79,39.1 80.5,39.6 82,40.3 83.5,41.4 85,42.7 86.5,44.3 88,46.2 89.5,48.4 91,50.8 92.5,53.5 94,56.4 95.5,59.6 97,63 98.5,66.6 100,70.3 101.5,74.3 103,78.4 104.5,82.6 106,87 107.5,91.5 109,96.1 110.5,100.8 112,105.5 113.5,110.2 115,115 116.5,119.8 118,124.5 119.5,129.2 121,133.9 122.5,138.5 124,143 125.5,147.4 127,151.6 128.5,155.7 130,159.7 131.5,163.4 133,167 134.5,170.4 136,173.6 137.5,176.5 139,179.2 140.5,181.6 142,183.8 143.5,185.7 145,187.3 146.5,188.6 148,189.7 149.5,190.4 151,190.9 152.5,191 154,190.9 155.5,190.4 157,189.7 158.5,188.6 160,187.3 161.5,185.7 163,183.8 164.5,181.6 166,179.2 167.5,176.5 169,173.6 170.5,170.4 172,167 173.5,163.4 175,159.7 176.5,155.7 178,151.6 179.5,147.4 181,143 182.5,138.5 184,133.9 185.5,129.2 187,124.5 188.5,119.8 190,115 191.5,110.2 193,105.5 194.5,100.8 196,96.1 197.5,91.5 199,87 200.5,82.6 202,78.4 203.5,74.3 205,70.3 206.5,66.6 208,63 209.5,59.6 211,56.4 212.5,53.5 214,50.8 215.5,48.4 217,46.2 218.5,44.3 220,42.7 221.5,41.4 223,40.3 224.5,39.6 226,39.1 227.5,39 229,39.1 230.5,39.6 232,40.3 233.5,41.4 235,42.7 236.5,44.3 238,46.2 239.5,48.4 241,50.8 242.5,53.5 244,56.4 245.5,59.6 247,63 248.5,66.6 250,70.3 251.5,74.3 253,78.4 254.5,82.6 256,87 257.5,91.5 259,96.1 260.5,100.8 262,105.5 263.5,110.2 265,115 266.5,119.8 268,124.5 269.5,129.2 271,133.9 272.5,138.5 274,143 275.5,147.4 277,151.6 278.5,155.7 280,159.7 281.5,163.4 283,167 284.5,170.4 286,173.6 287.5,176.5 289,179.2 290.5,181.6 292,183.8 293.5,185.7 295,187.3 296.5,188.6 298,189.7 299.5,190.4 301,190.9 302.5,191 304,190.9 305.5,190.4 307,189.7 308.5,188.6 310,187.3 311.5,185.7 313,183.8 314.5,181.6 316,179.2 317.5,176.5 319,173.6 320.5,170.4 322,167 323.5,163.4 325,159.7 326.5,155.7 328,151.6 329.5,147.4 331,143 332.5,138.5 334,133.9 335.5,129.2 337,124.5 338.5,119.8 340,115\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"352\" y=\"135\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"48\" y=\"20.2\" text-anchor=\"start\" font-style=\"italic\">y</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The box-and-whisker plots summarize the test scores of two classes. Which statement is supported by the plots?",
+  "choices": [
+   "The range of Class B is greater than the range of Class A.",
+   "The interquartile range of Class A is greater than that of Class B.",
+   "More than half of the students in Class A scored above 78.",
+   "The median score of Class B is greater than the median score of Class A."
+  ],
+  "answer": 3,
+  "explanation": "The median of B is 78 and the median of A is 75; the ranges are 30 (B) vs. 40 (A), the IQRs are 16 (B) vs. 14 (A), and only half of Class A scored above 75.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 170\" width=\"380\" height=\"170\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"99\" y1=\"35\" x2=\"174.4\" y2=\"35\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"255.6\" y1=\"35\" x2=\"331\" y2=\"35\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"99\" y1=\"25\" x2=\"99\" y2=\"45\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"331\" y1=\"25\" x2=\"331\" y2=\"45\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><rect x=\"174.4\" y=\"18\" width=\"81.2\" height=\"34\" fill=\"#e8ecf4\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"215\" y1=\"18\" x2=\"215\" y2=\"52\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"128\" y1=\"95\" x2=\"186\" y2=\"95\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"278.8\" y1=\"95\" x2=\"302\" y2=\"95\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"128\" y1=\"85\" x2=\"128\" y2=\"105\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"302\" y1=\"85\" x2=\"302\" y2=\"105\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><rect x=\"186\" y=\"78\" width=\"92.8\" height=\"34\" fill=\"#e8ecf4\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"232.4\" y1=\"78\" x2=\"232.4\" y2=\"112\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"10\" y=\"40\" text-anchor=\"start\" font-weight=\"bold\">Class A</text><text x=\"10\" y=\"100\" text-anchor=\"start\" font-weight=\"bold\">Class B</text><line x1=\"70\" y1=\"140\" x2=\"360\" y2=\"140\" stroke=\"#444\" stroke-width=\"2\"/><line x1=\"70\" y1=\"135\" x2=\"70\" y2=\"145\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"70\" y=\"160\" text-anchor=\"middle\">50</text><line x1=\"128\" y1=\"135\" x2=\"128\" y2=\"145\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"128\" y=\"160\" text-anchor=\"middle\">60</text><line x1=\"186\" y1=\"135\" x2=\"186\" y2=\"145\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"186\" y=\"160\" text-anchor=\"middle\">70</text><line x1=\"244\" y1=\"135\" x2=\"244\" y2=\"145\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"244\" y=\"160\" text-anchor=\"middle\">80</text><line x1=\"302\" y1=\"135\" x2=\"302\" y2=\"145\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"302\" y=\"160\" text-anchor=\"middle\">90</text><line x1=\"360\" y1=\"135\" x2=\"360\" y2=\"145\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"360\" y=\"160\" text-anchor=\"middle\">100</text></svg>"
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A fair coin is tossed 4 times. What is the probability of getting exactly 2 heads?",
+  "choices": [
+   "1/2",
+   "1/4",
+   "3/8",
+   "1/16"
+  ],
+  "answer": 2,
+  "explanation": "There are C(4, 2) = 6 outcomes with exactly 2 heads out of 2⁴ = 16, so the probability is 3/8."
+ },
+ {
+  "exam_type": "ACT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "For all θ where the expression is defined, (1 − cos²θ)/(sin θ cos θ) is equivalent to which of the following?",
+  "choices": [
+   "tan θ",
+   "cot θ",
+   "sin θ",
+   "sec θ"
+  ],
+  "answer": 0,
+  "explanation": "1 − cos²θ = sin²θ, and sin²θ/(sin θ cos θ) = sin θ/cos θ = tan θ."
+ }
+]
