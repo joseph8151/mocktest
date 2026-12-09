@@ -708,7 +708,8 @@ function pageContact(q = {}) {
     me ? null : botCheck(),
     h('button', { class: 'btn', style: 'margin-top:14px' }, '문의 보내기'));
   mount(h('div', { class: 'kicker' }, 'Help center'), h('h2', {}, '고객센터 · 문제 신고'),
-    h('p', { class: 'muted' }, '결제·시험·로그인 등 문제가 생기면 여기에 남겨 주세요. 담당자가 확인하고 이메일로 답변드립니다. 로그인하지 않아도 접수할 수 있습니다.'), f,
+    h('p', { class: 'muted' }, '결제·시험·로그인 등 문제가 생기면 여기에 남겨 주세요. 담당자가 확인하고 이메일로 답변드립니다. 로그인하지 않아도 접수할 수 있습니다.'),
+    cfg.biz?.contact ? h('div', { class: 'card', style: 'display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap' }, h('div', {}, h('div', { class: 'kicker' }, '전화 · 문자 문의'), h('b', { style: 'font-size:1.25rem' }, cfg.biz.contact)), h('a', { class: 'btn alt', href: 'tel:' + cfg.biz.contact.replace(/[^0-9+]/g, '') }, '전화 걸기')) : null, f,
     me ? h('p', {}, h('a', { href: '#/support' }, '내 문의 내역 보기 →')) : null);
 }
 async function pageSupport(id, q = {}) {
