@@ -56,12 +56,12 @@ assert.equal((await fetch(BASE + cur.questions[0].audio)).status, 200);
 const finish = async (id) => { let v = await admin.get(`/api/attempts/${id}/current`); while (v.status === 'in_progress' && v.section) v = await admin.post(`/api/attempts/${id}/submit-section`, { section: v.section.index }); };
 await finish(s.id); // leave no open attempt behind (other suites start fresh WIDA / TOEFL Junior tests)
 
-// TOEFL Junior has no files -> TTS (audio null)
+// TOEFL Junior ships recordings in public/audio -> every listening item carries one
 const t = await admin.post('/api/attempts', { examType: 'TOEFLJ', level: 'standard' });
 if (t.id) {
   let c = await admin.get(`/api/attempts/${t.id}/current`);
   const lq = c.questions?.filter((q) => /listen/.test(q.section)) || [];
-  assert.ok(lq.every((q) => q.audio === null), 'no file -> TTS');
+  assert.ok(lq.every((q) => q.audio && q.audio.startsWith('/audio/toeflj-')), 'bundled TOEFL Junior recording');
   await finish(t.id);
 }
 
