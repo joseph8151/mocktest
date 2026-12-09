@@ -7242,6 +7242,1058 @@ INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,st
 INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-toeicb-listening-278582f3071d','TOEICB','listening','mcq',4,'Announcer: Attention, passengers on the four-twenty express train to Riverside. Because of repair work on the tracks, this train will now depart from Platform 6 instead of Platform 2. The train is also expected to leave about ten minutes late. If you need help carrying heavy luggage to the new platform, please ask any staff member wearing a green vest. We apologize for the inconvenience.','Who can help passengers with heavy luggage?',NULL,'["Workers repairing the tracks","Staff members in green vests","Passengers on Platform 2","The train driver"]',1,'Passengers are told to ask any staff member wearing a green vest.',1,0);
 INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-toeicb-listening-3559aa115d01','TOEICB','listening','mcq',4,'Caller: Hello, this message is for Mr. Kim. This is Lisa from Greenview Dental Clinic, calling to remind you about your appointment tomorrow at ten thirty. Since this is your first visit, please arrive fifteen minutes early to fill out a patient form. Also, don''t forget to bring your insurance card. If you need to change the time, please call us back at 555-0182. Thank you.','Why is the speaker calling?',NULL,'["To remind the listener about an appointment","To ask for a payment","To offer a new service","To change the time of an appointment"]',0,'Lisa says she is calling to remind Mr. Kim about his appointment tomorrow.',1,0);
 INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-toeicb-listening-c3936a1b074c','TOEICB','listening','mcq',4,'Caller: Hello, this message is for Mr. Kim. This is Lisa from Greenview Dental Clinic, calling to remind you about your appointment tomorrow at ten thirty. Since this is your first visit, please arrive fifteen minutes early to fill out a patient form. Also, don''t forget to bring your insurance card. If you need to change the time, please call us back at 555-0182. Thank you.','Why should the listener arrive early?',NULL,'["To fill out a form for new patients","To pay for the visit","To meet a new dentist","To find a parking space"]',0,'Because it is his first visit, he should arrive early "to fill out a patient form."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-cddc3e801916','KR_ENG','reading','mcq',2,'Owen had wanted to play the trumpet ever since he heard one at a summer parade, because the sound was bright and bold, like sunshine turned into music. So when the school band teacher, Ms. Patel, handed out instruments in September, Owen grabbed the trumpet case and held it tight.
+
+The first week was a disaster, because when Owen blew into the mouthpiece, nothing came out except a sound like a sick goose. His little sister covered her ears, and the dog hid under the couch. After only five minutes of practice, Owen''s lips felt tired and tingly.
+
+"I''m terrible at this," he told his dad at dinner. "Maybe I should switch to the drums, since you just have to hit them."
+
+His dad smiled. "Did you know that I could not ride a bike until I was nine years old? I must have fallen off about a hundred times before I finally got it."
+
+"That''s different," Owen said, but he thought about his dad''s words all evening.
+
+The next day, he stayed after band class and asked Ms. Patel for help. She showed him how to press his lips together and buzz them, like a bee. "Practice buzzing without the trumpet first, and then add the mouthpiece," she said. "Practicing for ten minutes every day is better than practicing for one hour on Saturday."
+
+Owen made a chart and taped it to his bedroom door. Every day that he practiced, he drew a small star on the chart. At first, the stars felt silly. But after two weeks, his door had fourteen stars, and his trumpet sounded less like a goose and more like a real instrument. He could play five notes in a row without stopping.
+
+In December, the band gave a winter concert in the school gym. Owen''s hands were sweaty as he lifted his trumpet, because he had to play four notes all by himself near the end of a slow song. His heart pounded like a drum, but he took a deep breath, buzzed his lips the way Ms. Patel had taught him, and played. The notes came out clear and strong.
+
+After the concert, his little sister ran up and hugged him. "You didn''t sound like a goose at all!" she said.
+
+Owen laughed, and that night he drew one more star on his chart, and it was bigger than all the others.','Which sentence best states the theme of the story?',NULL,'["Little sisters are the best judges of music.","Getting better at something takes steady practice and patience.","It is best to choose an instrument that is easy to play.","Drums are much easier to play than trumpets."]',1,'Owen sounded "like a sick goose" at first, but after practicing ten minutes every day he played his solo "clear and strong."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-3ac1508bcc95','KR_ENG','reading','mcq',2,'Owen had wanted to play the trumpet ever since he heard one at a summer parade, because the sound was bright and bold, like sunshine turned into music. So when the school band teacher, Ms. Patel, handed out instruments in September, Owen grabbed the trumpet case and held it tight.
+
+The first week was a disaster, because when Owen blew into the mouthpiece, nothing came out except a sound like a sick goose. His little sister covered her ears, and the dog hid under the couch. After only five minutes of practice, Owen''s lips felt tired and tingly.
+
+"I''m terrible at this," he told his dad at dinner. "Maybe I should switch to the drums, since you just have to hit them."
+
+His dad smiled. "Did you know that I could not ride a bike until I was nine years old? I must have fallen off about a hundred times before I finally got it."
+
+"That''s different," Owen said, but he thought about his dad''s words all evening.
+
+The next day, he stayed after band class and asked Ms. Patel for help. She showed him how to press his lips together and buzz them, like a bee. "Practice buzzing without the trumpet first, and then add the mouthpiece," she said. "Practicing for ten minutes every day is better than practicing for one hour on Saturday."
+
+Owen made a chart and taped it to his bedroom door. Every day that he practiced, he drew a small star on the chart. At first, the stars felt silly. But after two weeks, his door had fourteen stars, and his trumpet sounded less like a goose and more like a real instrument. He could play five notes in a row without stopping.
+
+In December, the band gave a winter concert in the school gym. Owen''s hands were sweaty as he lifted his trumpet, because he had to play four notes all by himself near the end of a slow song. His heart pounded like a drum, but he took a deep breath, buzzed his lips the way Ms. Patel had taught him, and played. The notes came out clear and strong.
+
+After the concert, his little sister ran up and hugged him. "You didn''t sound like a goose at all!" she said.
+
+Owen laughed, and that night he drew one more star on his chart, and it was bigger than all the others.','What did Ms. Patel tell Owen to do?',NULL,'["Play only slow songs until the concert.","Switch to the drums because they are easier.","Practice buzzing his lips a little bit every day.","Practice for one hour every Saturday."]',2,'She showed him how to buzz his lips and said that practicing "for ten minutes every day is better than practicing for one hour on Saturday."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-9fefd5f50a58','KR_ENG','reading','mcq',2,'Owen had wanted to play the trumpet ever since he heard one at a summer parade, because the sound was bright and bold, like sunshine turned into music. So when the school band teacher, Ms. Patel, handed out instruments in September, Owen grabbed the trumpet case and held it tight.
+
+The first week was a disaster, because when Owen blew into the mouthpiece, nothing came out except a sound like a sick goose. His little sister covered her ears, and the dog hid under the couch. After only five minutes of practice, Owen''s lips felt tired and tingly.
+
+"I''m terrible at this," he told his dad at dinner. "Maybe I should switch to the drums, since you just have to hit them."
+
+His dad smiled. "Did you know that I could not ride a bike until I was nine years old? I must have fallen off about a hundred times before I finally got it."
+
+"That''s different," Owen said, but he thought about his dad''s words all evening.
+
+The next day, he stayed after band class and asked Ms. Patel for help. She showed him how to press his lips together and buzz them, like a bee. "Practice buzzing without the trumpet first, and then add the mouthpiece," she said. "Practicing for ten minutes every day is better than practicing for one hour on Saturday."
+
+Owen made a chart and taped it to his bedroom door. Every day that he practiced, he drew a small star on the chart. At first, the stars felt silly. But after two weeks, his door had fourteen stars, and his trumpet sounded less like a goose and more like a real instrument. He could play five notes in a row without stopping.
+
+In December, the band gave a winter concert in the school gym. Owen''s hands were sweaty as he lifted his trumpet, because he had to play four notes all by himself near the end of a slow song. His heart pounded like a drum, but he took a deep breath, buzzed his lips the way Ms. Patel had taught him, and played. The notes came out clear and strong.
+
+After the concert, his little sister ran up and hugged him. "You didn''t sound like a goose at all!" she said.
+
+Owen laughed, and that night he drew one more star on his chart, and it was bigger than all the others.','Why did Owen''s dad tell the story about learning to ride a bike?',NULL,'["to explain why he never learned to play any musical instrument as a boy","to show Owen that everyone struggles when learning something new","to convince Owen to ride his bike to band class","to tell Owen that bikes are more fun than trumpets"]',1,'Owen said he was "terrible" at the trumpet, so his dad shared how he fell off his bike "about a hundred times" before learning.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-53b3c91c4590','KR_ENG','reading','mcq',2,'Owen had wanted to play the trumpet ever since he heard one at a summer parade, because the sound was bright and bold, like sunshine turned into music. So when the school band teacher, Ms. Patel, handed out instruments in September, Owen grabbed the trumpet case and held it tight.
+
+The first week was a disaster, because when Owen blew into the mouthpiece, nothing came out except a sound like a sick goose. His little sister covered her ears, and the dog hid under the couch. After only five minutes of practice, Owen''s lips felt tired and tingly.
+
+"I''m terrible at this," he told his dad at dinner. "Maybe I should switch to the drums, since you just have to hit them."
+
+His dad smiled. "Did you know that I could not ride a bike until I was nine years old? I must have fallen off about a hundred times before I finally got it."
+
+"That''s different," Owen said, but he thought about his dad''s words all evening.
+
+The next day, he stayed after band class and asked Ms. Patel for help. She showed him how to press his lips together and buzz them, like a bee. "Practice buzzing without the trumpet first, and then add the mouthpiece," she said. "Practicing for ten minutes every day is better than practicing for one hour on Saturday."
+
+Owen made a chart and taped it to his bedroom door. Every day that he practiced, he drew a small star on the chart. At first, the stars felt silly. But after two weeks, his door had fourteen stars, and his trumpet sounded less like a goose and more like a real instrument. He could play five notes in a row without stopping.
+
+In December, the band gave a winter concert in the school gym. Owen''s hands were sweaty as he lifted his trumpet, because he had to play four notes all by himself near the end of a slow song. His heart pounded like a drum, but he took a deep breath, buzzed his lips the way Ms. Patel had taught him, and played. The notes came out clear and strong.
+
+After the concert, his little sister ran up and hugged him. "You didn''t sound like a goose at all!" she said.
+
+Owen laughed, and that night he drew one more star on his chart, and it was bigger than all the others.','In the story, the phrase "a sound like a sick goose" tells the reader that Owen''s playing —',NULL,'["sounded loud and unpleasant","was much too quiet for anyone to hear","sounded like birds outside","sounded soft and beautiful"]',0,'The sound made his sister cover her ears and the dog hide, so it must have been loud and unpleasant.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-3903b93abdc3','KR_ENG','reading','mcq',2,'Owen had wanted to play the trumpet ever since he heard one at a summer parade, because the sound was bright and bold, like sunshine turned into music. So when the school band teacher, Ms. Patel, handed out instruments in September, Owen grabbed the trumpet case and held it tight.
+
+The first week was a disaster, because when Owen blew into the mouthpiece, nothing came out except a sound like a sick goose. His little sister covered her ears, and the dog hid under the couch. After only five minutes of practice, Owen''s lips felt tired and tingly.
+
+"I''m terrible at this," he told his dad at dinner. "Maybe I should switch to the drums, since you just have to hit them."
+
+His dad smiled. "Did you know that I could not ride a bike until I was nine years old? I must have fallen off about a hundred times before I finally got it."
+
+"That''s different," Owen said, but he thought about his dad''s words all evening.
+
+The next day, he stayed after band class and asked Ms. Patel for help. She showed him how to press his lips together and buzz them, like a bee. "Practice buzzing without the trumpet first, and then add the mouthpiece," she said. "Practicing for ten minutes every day is better than practicing for one hour on Saturday."
+
+Owen made a chart and taped it to his bedroom door. Every day that he practiced, he drew a small star on the chart. At first, the stars felt silly. But after two weeks, his door had fourteen stars, and his trumpet sounded less like a goose and more like a real instrument. He could play five notes in a row without stopping.
+
+In December, the band gave a winter concert in the school gym. Owen''s hands were sweaty as he lifted his trumpet, because he had to play four notes all by himself near the end of a slow song. His heart pounded like a drum, but he took a deep breath, buzzed his lips the way Ms. Patel had taught him, and played. The notes came out clear and strong.
+
+After the concert, his little sister ran up and hugged him. "You didn''t sound like a goose at all!" she said.
+
+Owen laughed, and that night he drew one more star on his chart, and it was bigger than all the others.','Why did Owen draw a bigger star at the end of the story?',NULL,'["His sister asked him to draw it.","Ms. Patel gave him a prize for being the best player.","He had run out of room for small stars.","He was proud of how much he had improved."]',3,'After playing his solo well at the concert, Owen celebrated with a star "bigger than all the others," showing his pride.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-f9522a9d166f','KR_ENG','reading','mcq',2,'Long ago, when the sea was young, Crab walked forward, just like everyone else. He had a shiny red shell and two strong claws, and he was very proud of both of them.
+
+Crab always wanted to be first. When the sea creatures lined up to drink fresh rainwater from the rock pool, Crab pushed his way to the front of the line. When Sea Turtle shared her seaweed cakes, Crab grabbed the biggest one before anyone else could reach it. "First is best!" he would say, snapping his claws. The other creatures grumbled, but no one wanted to argue with those sharp claws.
+
+One day, Mother Ocean announced a race along the beach. The winner would get to choose the finest shell on the shore for a new home. Everyone gathered at the starting line, including Sea Turtle, Starfish, Snail, Shrimp, and, of course, Crab, who shoved his way into the middle of the group.
+
+"Go!" called Mother Ocean.
+
+Crab dashed forward as fast as his legs could carry him, and he never looked to the left or the right. He did not see little Snail get knocked over in the sand, and he did not see Starfish get stuck between two rocks. He only saw the finish line ahead of him.
+
+But Crab was moving so fast, with his eyes fixed straight ahead, that he did not notice the big driftwood log in his path. Bonk! He crashed right into it and tumbled onto his back, with his legs waving helplessly in the air.
+
+One by one, the other creatures passed him. Then Sea Turtle stopped and went back to help. She lifted Snail out of the sand, pulled Starfish free from the rocks, and finally turned Crab over with her flipper. They all crossed the finish line together.
+
+Mother Ocean looked at Crab sternly. "You were so busy rushing ahead that you never saw anyone beside you," she said. "From now on, you will walk sideways, so that you will always see your neighbors."
+
+Crab hung his head. The next time the creatures lined up at the rock pool, he waited quietly at the very end of the line, and he gave the biggest seaweed cake to Snail.
+
+And that is why, to this day, crabs walk sideways along the beach. They are still learning to notice the others around them.','What does this story mainly explain?',NULL,'["why crabs walk sideways","why the ocean has waves","how Snail got its shell","why sea turtles have flippers"]',0,'Mother Ocean tells Crab he will "walk sideways" from now on, and the story ends by saying that is why crabs still do.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-1407bdae5367','KR_ENG','reading','mcq',2,'Long ago, when the sea was young, Crab walked forward, just like everyone else. He had a shiny red shell and two strong claws, and he was very proud of both of them.
+
+Crab always wanted to be first. When the sea creatures lined up to drink fresh rainwater from the rock pool, Crab pushed his way to the front of the line. When Sea Turtle shared her seaweed cakes, Crab grabbed the biggest one before anyone else could reach it. "First is best!" he would say, snapping his claws. The other creatures grumbled, but no one wanted to argue with those sharp claws.
+
+One day, Mother Ocean announced a race along the beach. The winner would get to choose the finest shell on the shore for a new home. Everyone gathered at the starting line, including Sea Turtle, Starfish, Snail, Shrimp, and, of course, Crab, who shoved his way into the middle of the group.
+
+"Go!" called Mother Ocean.
+
+Crab dashed forward as fast as his legs could carry him, and he never looked to the left or the right. He did not see little Snail get knocked over in the sand, and he did not see Starfish get stuck between two rocks. He only saw the finish line ahead of him.
+
+But Crab was moving so fast, with his eyes fixed straight ahead, that he did not notice the big driftwood log in his path. Bonk! He crashed right into it and tumbled onto his back, with his legs waving helplessly in the air.
+
+One by one, the other creatures passed him. Then Sea Turtle stopped and went back to help. She lifted Snail out of the sand, pulled Starfish free from the rocks, and finally turned Crab over with her flipper. They all crossed the finish line together.
+
+Mother Ocean looked at Crab sternly. "You were so busy rushing ahead that you never saw anyone beside you," she said. "From now on, you will walk sideways, so that you will always see your neighbors."
+
+Crab hung his head. The next time the creatures lined up at the rock pool, he waited quietly at the very end of the line, and he gave the biggest seaweed cake to Snail.
+
+And that is why, to this day, crabs walk sideways along the beach. They are still learning to notice the others around them.','What problem did the other sea creatures have with Crab at the beginning of the story?',NULL,'["He always pushed ahead and took the best things for himself.","He would not let anyone look at his shiny red shell.","He refused to take part in Mother Ocean''s race.","He was too slow to keep up with them."]',0,'Crab "pushed his way to the front" at the rock pool and "grabbed the biggest" seaweed cake.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-954e79a91593','KR_ENG','reading','mcq',2,'Long ago, when the sea was young, Crab walked forward, just like everyone else. He had a shiny red shell and two strong claws, and he was very proud of both of them.
+
+Crab always wanted to be first. When the sea creatures lined up to drink fresh rainwater from the rock pool, Crab pushed his way to the front of the line. When Sea Turtle shared her seaweed cakes, Crab grabbed the biggest one before anyone else could reach it. "First is best!" he would say, snapping his claws. The other creatures grumbled, but no one wanted to argue with those sharp claws.
+
+One day, Mother Ocean announced a race along the beach. The winner would get to choose the finest shell on the shore for a new home. Everyone gathered at the starting line, including Sea Turtle, Starfish, Snail, Shrimp, and, of course, Crab, who shoved his way into the middle of the group.
+
+"Go!" called Mother Ocean.
+
+Crab dashed forward as fast as his legs could carry him, and he never looked to the left or the right. He did not see little Snail get knocked over in the sand, and he did not see Starfish get stuck between two rocks. He only saw the finish line ahead of him.
+
+But Crab was moving so fast, with his eyes fixed straight ahead, that he did not notice the big driftwood log in his path. Bonk! He crashed right into it and tumbled onto his back, with his legs waving helplessly in the air.
+
+One by one, the other creatures passed him. Then Sea Turtle stopped and went back to help. She lifted Snail out of the sand, pulled Starfish free from the rocks, and finally turned Crab over with her flipper. They all crossed the finish line together.
+
+Mother Ocean looked at Crab sternly. "You were so busy rushing ahead that you never saw anyone beside you," she said. "From now on, you will walk sideways, so that you will always see your neighbors."
+
+Crab hung his head. The next time the creatures lined up at the rock pool, he waited quietly at the very end of the line, and he gave the biggest seaweed cake to Snail.
+
+And that is why, to this day, crabs walk sideways along the beach. They are still learning to notice the others around them.','Why did Crab crash into the driftwood log?',NULL,'["He was rushing and looking only straight ahead.","Sea Turtle pushed him into it so that she could win the race.","He was trying to help Starfish.","The sun was shining in his eyes."]',0,'The story says he was going so fast "with his eyes fixed straight ahead" that he did not see the log.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-49f0bae60e51','KR_ENG','reading','mcq',2,'Long ago, when the sea was young, Crab walked forward, just like everyone else. He had a shiny red shell and two strong claws, and he was very proud of both of them.
+
+Crab always wanted to be first. When the sea creatures lined up to drink fresh rainwater from the rock pool, Crab pushed his way to the front of the line. When Sea Turtle shared her seaweed cakes, Crab grabbed the biggest one before anyone else could reach it. "First is best!" he would say, snapping his claws. The other creatures grumbled, but no one wanted to argue with those sharp claws.
+
+One day, Mother Ocean announced a race along the beach. The winner would get to choose the finest shell on the shore for a new home. Everyone gathered at the starting line, including Sea Turtle, Starfish, Snail, Shrimp, and, of course, Crab, who shoved his way into the middle of the group.
+
+"Go!" called Mother Ocean.
+
+Crab dashed forward as fast as his legs could carry him, and he never looked to the left or the right. He did not see little Snail get knocked over in the sand, and he did not see Starfish get stuck between two rocks. He only saw the finish line ahead of him.
+
+But Crab was moving so fast, with his eyes fixed straight ahead, that he did not notice the big driftwood log in his path. Bonk! He crashed right into it and tumbled onto his back, with his legs waving helplessly in the air.
+
+One by one, the other creatures passed him. Then Sea Turtle stopped and went back to help. She lifted Snail out of the sand, pulled Starfish free from the rocks, and finally turned Crab over with her flipper. They all crossed the finish line together.
+
+Mother Ocean looked at Crab sternly. "You were so busy rushing ahead that you never saw anyone beside you," she said. "From now on, you will walk sideways, so that you will always see your neighbors."
+
+Crab hung his head. The next time the creatures lined up at the rock pool, he waited quietly at the very end of the line, and he gave the biggest seaweed cake to Snail.
+
+And that is why, to this day, crabs walk sideways along the beach. They are still learning to notice the others around them.','In the story, the word "sternly" means —',NULL,'["in a serious and strict way","in a scared and nervous way","in a happy and playful way","in a quiet and sleepy way"]',0,'Mother Ocean is scolding Crab and giving him a punishment, so she looks at him in a serious, strict way.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-bf7d73d4c1ec','KR_ENG','reading','mcq',2,'Long ago, when the sea was young, Crab walked forward, just like everyone else. He had a shiny red shell and two strong claws, and he was very proud of both of them.
+
+Crab always wanted to be first. When the sea creatures lined up to drink fresh rainwater from the rock pool, Crab pushed his way to the front of the line. When Sea Turtle shared her seaweed cakes, Crab grabbed the biggest one before anyone else could reach it. "First is best!" he would say, snapping his claws. The other creatures grumbled, but no one wanted to argue with those sharp claws.
+
+One day, Mother Ocean announced a race along the beach. The winner would get to choose the finest shell on the shore for a new home. Everyone gathered at the starting line, including Sea Turtle, Starfish, Snail, Shrimp, and, of course, Crab, who shoved his way into the middle of the group.
+
+"Go!" called Mother Ocean.
+
+Crab dashed forward as fast as his legs could carry him, and he never looked to the left or the right. He did not see little Snail get knocked over in the sand, and he did not see Starfish get stuck between two rocks. He only saw the finish line ahead of him.
+
+But Crab was moving so fast, with his eyes fixed straight ahead, that he did not notice the big driftwood log in his path. Bonk! He crashed right into it and tumbled onto his back, with his legs waving helplessly in the air.
+
+One by one, the other creatures passed him. Then Sea Turtle stopped and went back to help. She lifted Snail out of the sand, pulled Starfish free from the rocks, and finally turned Crab over with her flipper. They all crossed the finish line together.
+
+Mother Ocean looked at Crab sternly. "You were so busy rushing ahead that you never saw anyone beside you," she said. "From now on, you will walk sideways, so that you will always see your neighbors."
+
+Crab hung his head. The next time the creatures lined up at the rock pool, he waited quietly at the very end of the line, and he gave the biggest seaweed cake to Snail.
+
+And that is why, to this day, crabs walk sideways along the beach. They are still learning to notice the others around them.','How is Sea Turtle different from Crab in the race?',NULL,'["Sea Turtle wants to be first, but Crab does not.","Sea Turtle is much faster than Crab.","Sea Turtle is proud of her shell, but Crab does not care about his.","Sea Turtle stops to help others, but Crab thinks only about winning."]',3,'Crab "only saw the finish line," while Sea Turtle went back to help Snail, Starfish, and even Crab.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-b67c1a6c965f','KR_ENG','reading','mcq',2,'In the spring of 1943, the United States was fighting in World War II, and ten-year-old Rosa Delgado''s big brother, Tony, was far away on a Navy ship. Rosa missed him every single day, and she wished there were something she could do to help.
+
+Life at home had changed because of the war. Many foods, such as sugar, butter, and canned vegetables, were needed for the soldiers. Each family got a ration book with stamps inside, and they could buy only a small amount of those foods each month. Mama had to plan every meal carefully.
+
+One morning, Rosa saw a poster in the window of the corner store. It showed a smiling girl holding a basket of carrots and beans, and across the top were the words "Plant a Victory Garden!" Rosa read the small print below. If families grew their own vegetables, the poster said, more canned food could be sent to the troops.
+
+"Mama, can we plant a garden?" Rosa asked that night.
+
+Mama sighed. "Where, mija? We live on the third floor, and we don''t even have a yard."
+
+The next day, Rosa walked around the block, looking for a place. Behind the apartment building was an empty lot full of weeds, broken bottles, and an old tire. It belonged to Mr. Brennan, who lived on the first floor. Rosa took a deep breath and knocked on his door.
+
+Mr. Brennan was a grumpy old man who hardly ever spoke to anyone. But when Rosa explained her idea, he rubbed his chin. "My wife used to grow the finest tomatoes in the city," he said slowly. "The lot is yours, if you clean it up."
+
+All through May, Rosa and her friends pulled weeds and carried away trash. Then Mr. Brennan surprised everyone by showing up with an old shovel and a bag of seeds. He taught the children how deep to plant beans and how to tie tomato vines to sticks.
+
+By August, the lot was green and full of tomatoes, beans, squash, and lettuce. Families from the whole building came to pick vegetables, and Mr. Brennan smiled more than anyone had ever seen.
+
+That night, Rosa wrote a letter to Tony. "We are fighting the war, too," she wrote. "We are just using shovels."','What is the story mainly about?',NULL,'["a girl who finds a way to help during a war by starting a garden","a family who moves to a house with a big yard","a store owner who sells seeds to soldiers","a young man who serves on a Navy ship far from home"]',0,'Rosa wants to help while her brother is at war, so she turns an empty lot into a victory garden.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-4587bfcc12b7','KR_ENG','reading','mcq',2,'In the spring of 1943, the United States was fighting in World War II, and ten-year-old Rosa Delgado''s big brother, Tony, was far away on a Navy ship. Rosa missed him every single day, and she wished there were something she could do to help.
+
+Life at home had changed because of the war. Many foods, such as sugar, butter, and canned vegetables, were needed for the soldiers. Each family got a ration book with stamps inside, and they could buy only a small amount of those foods each month. Mama had to plan every meal carefully.
+
+One morning, Rosa saw a poster in the window of the corner store. It showed a smiling girl holding a basket of carrots and beans, and across the top were the words "Plant a Victory Garden!" Rosa read the small print below. If families grew their own vegetables, the poster said, more canned food could be sent to the troops.
+
+"Mama, can we plant a garden?" Rosa asked that night.
+
+Mama sighed. "Where, mija? We live on the third floor, and we don''t even have a yard."
+
+The next day, Rosa walked around the block, looking for a place. Behind the apartment building was an empty lot full of weeds, broken bottles, and an old tire. It belonged to Mr. Brennan, who lived on the first floor. Rosa took a deep breath and knocked on his door.
+
+Mr. Brennan was a grumpy old man who hardly ever spoke to anyone. But when Rosa explained her idea, he rubbed his chin. "My wife used to grow the finest tomatoes in the city," he said slowly. "The lot is yours, if you clean it up."
+
+All through May, Rosa and her friends pulled weeds and carried away trash. Then Mr. Brennan surprised everyone by showing up with an old shovel and a bag of seeds. He taught the children how deep to plant beans and how to tie tomato vines to sticks.
+
+By August, the lot was green and full of tomatoes, beans, squash, and lettuce. Families from the whole building came to pick vegetables, and Mr. Brennan smiled more than anyone had ever seen.
+
+That night, Rosa wrote a letter to Tony. "We are fighting the war, too," she wrote. "We are just using shovels."','Why did Mama say at first that they could not plant a garden?',NULL,'["Seeds cost too many ration stamps.","Mr. Brennan did not let children play outside.","Vegetables would not grow well in the city.","They lived on the third floor and had no yard."]',3,'Mama answered, "We live on the third floor, and we don''t even have a yard."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-668f7221db1d','KR_ENG','reading','mcq',2,'In the spring of 1943, the United States was fighting in World War II, and ten-year-old Rosa Delgado''s big brother, Tony, was far away on a Navy ship. Rosa missed him every single day, and she wished there were something she could do to help.
+
+Life at home had changed because of the war. Many foods, such as sugar, butter, and canned vegetables, were needed for the soldiers. Each family got a ration book with stamps inside, and they could buy only a small amount of those foods each month. Mama had to plan every meal carefully.
+
+One morning, Rosa saw a poster in the window of the corner store. It showed a smiling girl holding a basket of carrots and beans, and across the top were the words "Plant a Victory Garden!" Rosa read the small print below. If families grew their own vegetables, the poster said, more canned food could be sent to the troops.
+
+"Mama, can we plant a garden?" Rosa asked that night.
+
+Mama sighed. "Where, mija? We live on the third floor, and we don''t even have a yard."
+
+The next day, Rosa walked around the block, looking for a place. Behind the apartment building was an empty lot full of weeds, broken bottles, and an old tire. It belonged to Mr. Brennan, who lived on the first floor. Rosa took a deep breath and knocked on his door.
+
+Mr. Brennan was a grumpy old man who hardly ever spoke to anyone. But when Rosa explained her idea, he rubbed his chin. "My wife used to grow the finest tomatoes in the city," he said slowly. "The lot is yours, if you clean it up."
+
+All through May, Rosa and her friends pulled weeds and carried away trash. Then Mr. Brennan surprised everyone by showing up with an old shovel and a bag of seeds. He taught the children how deep to plant beans and how to tie tomato vines to sticks.
+
+By August, the lot was green and full of tomatoes, beans, squash, and lettuce. Families from the whole building came to pick vegetables, and Mr. Brennan smiled more than anyone had ever seen.
+
+That night, Rosa wrote a letter to Tony. "We are fighting the war, too," she wrote. "We are just using shovels."','In the story, the word "grumpy" means —',NULL,'["very funny","very rich","young and strong","often in a bad mood"]',3,'Mr. Brennan "hardly ever spoke to anyone," and later he "smiled more than anyone had ever seen," which shows he used to be in a bad mood.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-bf07729034a8','KR_ENG','reading','mcq',2,'In the spring of 1943, the United States was fighting in World War II, and ten-year-old Rosa Delgado''s big brother, Tony, was far away on a Navy ship. Rosa missed him every single day, and she wished there were something she could do to help.
+
+Life at home had changed because of the war. Many foods, such as sugar, butter, and canned vegetables, were needed for the soldiers. Each family got a ration book with stamps inside, and they could buy only a small amount of those foods each month. Mama had to plan every meal carefully.
+
+One morning, Rosa saw a poster in the window of the corner store. It showed a smiling girl holding a basket of carrots and beans, and across the top were the words "Plant a Victory Garden!" Rosa read the small print below. If families grew their own vegetables, the poster said, more canned food could be sent to the troops.
+
+"Mama, can we plant a garden?" Rosa asked that night.
+
+Mama sighed. "Where, mija? We live on the third floor, and we don''t even have a yard."
+
+The next day, Rosa walked around the block, looking for a place. Behind the apartment building was an empty lot full of weeds, broken bottles, and an old tire. It belonged to Mr. Brennan, who lived on the first floor. Rosa took a deep breath and knocked on his door.
+
+Mr. Brennan was a grumpy old man who hardly ever spoke to anyone. But when Rosa explained her idea, he rubbed his chin. "My wife used to grow the finest tomatoes in the city," he said slowly. "The lot is yours, if you clean it up."
+
+All through May, Rosa and her friends pulled weeds and carried away trash. Then Mr. Brennan surprised everyone by showing up with an old shovel and a bag of seeds. He taught the children how deep to plant beans and how to tie tomato vines to sticks.
+
+By August, the lot was green and full of tomatoes, beans, squash, and lettuce. Families from the whole building came to pick vegetables, and Mr. Brennan smiled more than anyone had ever seen.
+
+That night, Rosa wrote a letter to Tony. "We are fighting the war, too," she wrote. "We are just using shovels."','How does Mr. Brennan change during the story?',NULL,'["He goes from keeping to himself to happily helping his neighbors.","He goes from loving gardens to refusing to let anyone use his lot.","He goes from being friendly to being angry at Rosa.","He goes from living in the city to moving to a farm."]',0,'At first he "hardly ever spoke to anyone," but he brought a shovel and seeds, taught the children, and smiled as families picked vegetables.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-55687e4c32a0','KR_ENG','reading','mcq',2,'In the spring of 1943, the United States was fighting in World War II, and ten-year-old Rosa Delgado''s big brother, Tony, was far away on a Navy ship. Rosa missed him every single day, and she wished there were something she could do to help.
+
+Life at home had changed because of the war. Many foods, such as sugar, butter, and canned vegetables, were needed for the soldiers. Each family got a ration book with stamps inside, and they could buy only a small amount of those foods each month. Mama had to plan every meal carefully.
+
+One morning, Rosa saw a poster in the window of the corner store. It showed a smiling girl holding a basket of carrots and beans, and across the top were the words "Plant a Victory Garden!" Rosa read the small print below. If families grew their own vegetables, the poster said, more canned food could be sent to the troops.
+
+"Mama, can we plant a garden?" Rosa asked that night.
+
+Mama sighed. "Where, mija? We live on the third floor, and we don''t even have a yard."
+
+The next day, Rosa walked around the block, looking for a place. Behind the apartment building was an empty lot full of weeds, broken bottles, and an old tire. It belonged to Mr. Brennan, who lived on the first floor. Rosa took a deep breath and knocked on his door.
+
+Mr. Brennan was a grumpy old man who hardly ever spoke to anyone. But when Rosa explained her idea, he rubbed his chin. "My wife used to grow the finest tomatoes in the city," he said slowly. "The lot is yours, if you clean it up."
+
+All through May, Rosa and her friends pulled weeds and carried away trash. Then Mr. Brennan surprised everyone by showing up with an old shovel and a bag of seeds. He taught the children how deep to plant beans and how to tie tomato vines to sticks.
+
+By August, the lot was green and full of tomatoes, beans, squash, and lettuce. Families from the whole building came to pick vegetables, and Mr. Brennan smiled more than anyone had ever seen.
+
+That night, Rosa wrote a letter to Tony. "We are fighting the war, too," she wrote. "We are just using shovels."','What does Rosa mean when she writes, "We are fighting the war, too"?',NULL,'["She wants Tony to send her a new shovel.","Growing food at home is her way of helping her country during the war.","She and her friends are training to become soldiers.","She and Mr. Brennan argued about the garden."]',1,'The poster said home gardens let more canned food go to the troops, so Rosa helps the war by gardening, "just using shovels."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-a797fa8c2d07','KR_ENG','reading','mcq',2,'Twice each day, the ocean along a rocky shore pulls back. As the tide goes out, it leaves behind small pools of seawater trapped in the hollows of the rocks. These are called tide pools, and they are home to some of the toughest creatures on Earth.
+
+Life in a tide pool is not easy. When the tide is high, the pool is covered by cold ocean water and crashing waves. When the tide is low, the same pool may sit in the hot sun for hours. The water grows warm, and as some of it dries up, the water that is left becomes saltier. Hungry birds, such as gulls, may swoop down from the sky looking for a meal. A tide pool animal must be able to handle all of these changes, sometimes in a single afternoon.
+
+Each tide pool creature has special features, called adaptations, that help it survive. Sea anemones look like soft flowers, but they are animals. Their waving arms, called tentacles, can sting small fish and pull them in. When the water drains away, an anemone pulls its tentacles inside and closes up like a squishy ball. This keeps it from drying out.
+
+Barnacles have a different trick. These tiny animals glue themselves headfirst to a rock and build hard shells around their bodies. At low tide, they shut their shells tight and wait. When the water returns, they open a small door at the top and kick out feathery legs to catch bits of food floating by.
+
+Sea stars, also called starfish, have hundreds of tiny tube feet on the bottoms of their arms. The tube feet work like little suction cups. They let a sea star hold on to rocks even when big waves crash over it. A sea star can also grow back an arm if it loses one.
+
+If you ever visit a tide pool, remember that it is a living home. Walk slowly and carefully on the slippery rocks, and look at the animals without touching them. If you do lift a rock to peek underneath, put it back exactly as you found it. The animals living there depend on it.','What is the main idea of the passage?',NULL,'["Sea anemones are flowers that grow in the ocean.","People should take animals home from tide pools so they can study them closely.","Tide pool animals have features that help them survive constant changes.","Tide pools are found only on warm, sandy beaches."]',2,'The passage explains the changing conditions in tide pools and how anemones, barnacles, and sea stars are adapted to them.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-0d97b67190e3','KR_ENG','reading','mcq',2,'Twice each day, the ocean along a rocky shore pulls back. As the tide goes out, it leaves behind small pools of seawater trapped in the hollows of the rocks. These are called tide pools, and they are home to some of the toughest creatures on Earth.
+
+Life in a tide pool is not easy. When the tide is high, the pool is covered by cold ocean water and crashing waves. When the tide is low, the same pool may sit in the hot sun for hours. The water grows warm, and as some of it dries up, the water that is left becomes saltier. Hungry birds, such as gulls, may swoop down from the sky looking for a meal. A tide pool animal must be able to handle all of these changes, sometimes in a single afternoon.
+
+Each tide pool creature has special features, called adaptations, that help it survive. Sea anemones look like soft flowers, but they are animals. Their waving arms, called tentacles, can sting small fish and pull them in. When the water drains away, an anemone pulls its tentacles inside and closes up like a squishy ball. This keeps it from drying out.
+
+Barnacles have a different trick. These tiny animals glue themselves headfirst to a rock and build hard shells around their bodies. At low tide, they shut their shells tight and wait. When the water returns, they open a small door at the top and kick out feathery legs to catch bits of food floating by.
+
+Sea stars, also called starfish, have hundreds of tiny tube feet on the bottoms of their arms. The tube feet work like little suction cups. They let a sea star hold on to rocks even when big waves crash over it. A sea star can also grow back an arm if it loses one.
+
+If you ever visit a tide pool, remember that it is a living home. Walk slowly and carefully on the slippery rocks, and look at the animals without touching them. If you do lift a rock to peek underneath, put it back exactly as you found it. The animals living there depend on it.','According to the passage, what does a sea anemone do when the water drains away?',NULL,'["It glues itself headfirst to a rock.","It uses its tube feet to crawl back to the ocean.","It pulls in its tentacles and closes up.","It grows back any arms it has lost."]',2,'The passage says an anemone "pulls its tentacles inside and closes up like a squishy ball."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-4c3b914f153e','KR_ENG','reading','mcq',2,'Twice each day, the ocean along a rocky shore pulls back. As the tide goes out, it leaves behind small pools of seawater trapped in the hollows of the rocks. These are called tide pools, and they are home to some of the toughest creatures on Earth.
+
+Life in a tide pool is not easy. When the tide is high, the pool is covered by cold ocean water and crashing waves. When the tide is low, the same pool may sit in the hot sun for hours. The water grows warm, and as some of it dries up, the water that is left becomes saltier. Hungry birds, such as gulls, may swoop down from the sky looking for a meal. A tide pool animal must be able to handle all of these changes, sometimes in a single afternoon.
+
+Each tide pool creature has special features, called adaptations, that help it survive. Sea anemones look like soft flowers, but they are animals. Their waving arms, called tentacles, can sting small fish and pull them in. When the water drains away, an anemone pulls its tentacles inside and closes up like a squishy ball. This keeps it from drying out.
+
+Barnacles have a different trick. These tiny animals glue themselves headfirst to a rock and build hard shells around their bodies. At low tide, they shut their shells tight and wait. When the water returns, they open a small door at the top and kick out feathery legs to catch bits of food floating by.
+
+Sea stars, also called starfish, have hundreds of tiny tube feet on the bottoms of their arms. The tube feet work like little suction cups. They let a sea star hold on to rocks even when big waves crash over it. A sea star can also grow back an arm if it loses one.
+
+If you ever visit a tide pool, remember that it is a living home. Walk slowly and carefully on the slippery rocks, and look at the animals without touching them. If you do lift a rock to peek underneath, put it back exactly as you found it. The animals living there depend on it.','Why does the water in a tide pool become saltier at low tide?',NULL,'["Barnacles add salt to the water when they open their shells.","Some of the water dries up in the sun.","Waves bring in extra salt.","Birds drop salt into the pool."]',1,'The passage says that "as some of it dries up, the water that is left becomes saltier."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-d23b761f6ca0','KR_ENG','reading','mcq',2,'Twice each day, the ocean along a rocky shore pulls back. As the tide goes out, it leaves behind small pools of seawater trapped in the hollows of the rocks. These are called tide pools, and they are home to some of the toughest creatures on Earth.
+
+Life in a tide pool is not easy. When the tide is high, the pool is covered by cold ocean water and crashing waves. When the tide is low, the same pool may sit in the hot sun for hours. The water grows warm, and as some of it dries up, the water that is left becomes saltier. Hungry birds, such as gulls, may swoop down from the sky looking for a meal. A tide pool animal must be able to handle all of these changes, sometimes in a single afternoon.
+
+Each tide pool creature has special features, called adaptations, that help it survive. Sea anemones look like soft flowers, but they are animals. Their waving arms, called tentacles, can sting small fish and pull them in. When the water drains away, an anemone pulls its tentacles inside and closes up like a squishy ball. This keeps it from drying out.
+
+Barnacles have a different trick. These tiny animals glue themselves headfirst to a rock and build hard shells around their bodies. At low tide, they shut their shells tight and wait. When the water returns, they open a small door at the top and kick out feathery legs to catch bits of food floating by.
+
+Sea stars, also called starfish, have hundreds of tiny tube feet on the bottoms of their arms. The tube feet work like little suction cups. They let a sea star hold on to rocks even when big waves crash over it. A sea star can also grow back an arm if it loses one.
+
+If you ever visit a tide pool, remember that it is a living home. Walk slowly and carefully on the slippery rocks, and look at the animals without touching them. If you do lift a rock to peek underneath, put it back exactly as you found it. The animals living there depend on it.','In the passage, the word "adaptations" means —',NULL,'["kinds of ocean waves","changes in the tide","features that help a living thing survive","safe places where tide pool animals hide from birds"]',2,'The passage defines adaptations as "special features" that "help it survive."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-20b859914b1c','KR_ENG','reading','mcq',2,'Twice each day, the ocean along a rocky shore pulls back. As the tide goes out, it leaves behind small pools of seawater trapped in the hollows of the rocks. These are called tide pools, and they are home to some of the toughest creatures on Earth.
+
+Life in a tide pool is not easy. When the tide is high, the pool is covered by cold ocean water and crashing waves. When the tide is low, the same pool may sit in the hot sun for hours. The water grows warm, and as some of it dries up, the water that is left becomes saltier. Hungry birds, such as gulls, may swoop down from the sky looking for a meal. A tide pool animal must be able to handle all of these changes, sometimes in a single afternoon.
+
+Each tide pool creature has special features, called adaptations, that help it survive. Sea anemones look like soft flowers, but they are animals. Their waving arms, called tentacles, can sting small fish and pull them in. When the water drains away, an anemone pulls its tentacles inside and closes up like a squishy ball. This keeps it from drying out.
+
+Barnacles have a different trick. These tiny animals glue themselves headfirst to a rock and build hard shells around their bodies. At low tide, they shut their shells tight and wait. When the water returns, they open a small door at the top and kick out feathery legs to catch bits of food floating by.
+
+Sea stars, also called starfish, have hundreds of tiny tube feet on the bottoms of their arms. The tube feet work like little suction cups. They let a sea star hold on to rocks even when big waves crash over it. A sea star can also grow back an arm if it loses one.
+
+If you ever visit a tide pool, remember that it is a living home. Walk slowly and carefully on the slippery rocks, and look at the animals without touching them. If you do lift a rock to peek underneath, put it back exactly as you found it. The animals living there depend on it.','Why does the author include the last paragraph?',NULL,'["to compare the tube feet of sea stars with the tentacles of sea anemones","to describe what happens at high tide","to explain how barnacles catch food","to tell readers how to visit a tide pool safely and kindly"]',3,'The last paragraph tells visitors to look "without touching them" and to put rocks back, because animals "depend on it."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-986c8b199dc5','KR_ENG','reading','mcq',2,'Clap your hands. Bang a drum. Pluck a guitar string. Every sound you hear begins in the same way: something vibrates. To vibrate means to move back and forth very quickly. When a drum is hit, its top shakes so fast that you may not even see it move. But you can hear it!
+
+When something vibrates, it pushes on the tiny bits of matter around it, called particles. Those particles bump into the particles next to them, which bump into the next ones, and so on. The sound moves from particle to particle like a wave. It is a little like a line of dominoes falling, one after another. The particles themselves do not travel very far, but the energy of the sound moves along the line.
+
+Most of the sounds we hear travel through air. But sound can also travel through water and through solids, such as wood or metal. In fact, sound moves faster through water than through air, and even faster through most solids. That is because the particles in water and solids are packed more tightly and are more strongly linked to one another, so they pass the vibration along more quickly. Try this: put your ear against a table and ask a friend to tap gently on the other end. The tap will sound louder and clearer than it does through the air.
+
+What happens if there are no particles at all? Then sound cannot travel. Outer space is almost completely empty, with very few particles. That means space is silent. If two astronauts floated outside their spaceship, they could not talk to each other by shouting. Instead, they use radios, which send signals that can travel through empty space.
+
+Our ears are built to catch sound waves. The outer ear works like a funnel. It gathers the waves and sends them inside. There, the waves make a thin piece of skin called the eardrum vibrate. Tiny bones pass the vibrations deeper into the ear, and nerves carry messages to the brain. In less than a blink, your brain tells you, "That''s a drum!"
+
+So the next time you hear music, remember that it is really a chain of tiny vibrations traveling all the way to you.','What is this passage mainly about?',NULL,'["how musicians learn to play the drums and the guitar","how sounds are made and how they travel to our ears","how to set up a line of dominoes","why astronauts use radios in space"]',1,'The passage explains that sound starts with vibrations, moves through particles, and is caught by our ears.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-57729c298c23','KR_ENG','reading','mcq',2,'Clap your hands. Bang a drum. Pluck a guitar string. Every sound you hear begins in the same way: something vibrates. To vibrate means to move back and forth very quickly. When a drum is hit, its top shakes so fast that you may not even see it move. But you can hear it!
+
+When something vibrates, it pushes on the tiny bits of matter around it, called particles. Those particles bump into the particles next to them, which bump into the next ones, and so on. The sound moves from particle to particle like a wave. It is a little like a line of dominoes falling, one after another. The particles themselves do not travel very far, but the energy of the sound moves along the line.
+
+Most of the sounds we hear travel through air. But sound can also travel through water and through solids, such as wood or metal. In fact, sound moves faster through water than through air, and even faster through most solids. That is because the particles in water and solids are packed more tightly and are more strongly linked to one another, so they pass the vibration along more quickly. Try this: put your ear against a table and ask a friend to tap gently on the other end. The tap will sound louder and clearer than it does through the air.
+
+What happens if there are no particles at all? Then sound cannot travel. Outer space is almost completely empty, with very few particles. That means space is silent. If two astronauts floated outside their spaceship, they could not talk to each other by shouting. Instead, they use radios, which send signals that can travel through empty space.
+
+Our ears are built to catch sound waves. The outer ear works like a funnel. It gathers the waves and sends them inside. There, the waves make a thin piece of skin called the eardrum vibrate. Tiny bones pass the vibrations deeper into the ear, and nerves carry messages to the brain. In less than a blink, your brain tells you, "That''s a drum!"
+
+So the next time you hear music, remember that it is really a chain of tiny vibrations traveling all the way to you.','According to the passage, why does sound travel faster through solids than through air?',NULL,'["Solids are always louder than air.","Air has no particles in it.","The particles in solids are packed more tightly and strongly linked together.","Solids vibrate more slowly than air, so they hold on to sound longer."]',2,'The passage says particles in water and solids "are packed more tightly and are more strongly linked to one another, so they pass the vibration along more quickly."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-3f5ef6115884','KR_ENG','reading','mcq',2,'Clap your hands. Bang a drum. Pluck a guitar string. Every sound you hear begins in the same way: something vibrates. To vibrate means to move back and forth very quickly. When a drum is hit, its top shakes so fast that you may not even see it move. But you can hear it!
+
+When something vibrates, it pushes on the tiny bits of matter around it, called particles. Those particles bump into the particles next to them, which bump into the next ones, and so on. The sound moves from particle to particle like a wave. It is a little like a line of dominoes falling, one after another. The particles themselves do not travel very far, but the energy of the sound moves along the line.
+
+Most of the sounds we hear travel through air. But sound can also travel through water and through solids, such as wood or metal. In fact, sound moves faster through water than through air, and even faster through most solids. That is because the particles in water and solids are packed more tightly and are more strongly linked to one another, so they pass the vibration along more quickly. Try this: put your ear against a table and ask a friend to tap gently on the other end. The tap will sound louder and clearer than it does through the air.
+
+What happens if there are no particles at all? Then sound cannot travel. Outer space is almost completely empty, with very few particles. That means space is silent. If two astronauts floated outside their spaceship, they could not talk to each other by shouting. Instead, they use radios, which send signals that can travel through empty space.
+
+Our ears are built to catch sound waves. The outer ear works like a funnel. It gathers the waves and sends them inside. There, the waves make a thin piece of skin called the eardrum vibrate. Tiny bones pass the vibrations deeper into the ear, and nerves carry messages to the brain. In less than a blink, your brain tells you, "That''s a drum!"
+
+So the next time you hear music, remember that it is really a chain of tiny vibrations traveling all the way to you.','Why can''t astronauts hear each other shout in outer space?',NULL,'["Space has almost no particles to carry sound.","Space is too cold for sound.","Their ears stop working in space.","Their thick helmets block out every sound around them."]',0,'Sound needs particles to move, and space is "almost completely empty, with very few particles."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-ba85a71947d8','KR_ENG','reading','mcq',2,'Clap your hands. Bang a drum. Pluck a guitar string. Every sound you hear begins in the same way: something vibrates. To vibrate means to move back and forth very quickly. When a drum is hit, its top shakes so fast that you may not even see it move. But you can hear it!
+
+When something vibrates, it pushes on the tiny bits of matter around it, called particles. Those particles bump into the particles next to them, which bump into the next ones, and so on. The sound moves from particle to particle like a wave. It is a little like a line of dominoes falling, one after another. The particles themselves do not travel very far, but the energy of the sound moves along the line.
+
+Most of the sounds we hear travel through air. But sound can also travel through water and through solids, such as wood or metal. In fact, sound moves faster through water than through air, and even faster through most solids. That is because the particles in water and solids are packed more tightly and are more strongly linked to one another, so they pass the vibration along more quickly. Try this: put your ear against a table and ask a friend to tap gently on the other end. The tap will sound louder and clearer than it does through the air.
+
+What happens if there are no particles at all? Then sound cannot travel. Outer space is almost completely empty, with very few particles. That means space is silent. If two astronauts floated outside their spaceship, they could not talk to each other by shouting. Instead, they use radios, which send signals that can travel through empty space.
+
+Our ears are built to catch sound waves. The outer ear works like a funnel. It gathers the waves and sends them inside. There, the waves make a thin piece of skin called the eardrum vibrate. Tiny bones pass the vibrations deeper into the ear, and nerves carry messages to the brain. In less than a blink, your brain tells you, "That''s a drum!"
+
+So the next time you hear music, remember that it is really a chain of tiny vibrations traveling all the way to you.','Why does the author compare sound to a line of falling dominoes?',NULL,'["to show that sound can knock things over","to describe a fun game children can play","to help readers picture how a vibration passes along","to explain why some sounds are louder and travel farther than others"]',2,'Each domino knocks over the next, just as each particle bumps the next one and passes the sound along.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-37615a18e13d','KR_ENG','reading','mcq',2,'Clap your hands. Bang a drum. Pluck a guitar string. Every sound you hear begins in the same way: something vibrates. To vibrate means to move back and forth very quickly. When a drum is hit, its top shakes so fast that you may not even see it move. But you can hear it!
+
+When something vibrates, it pushes on the tiny bits of matter around it, called particles. Those particles bump into the particles next to them, which bump into the next ones, and so on. The sound moves from particle to particle like a wave. It is a little like a line of dominoes falling, one after another. The particles themselves do not travel very far, but the energy of the sound moves along the line.
+
+Most of the sounds we hear travel through air. But sound can also travel through water and through solids, such as wood or metal. In fact, sound moves faster through water than through air, and even faster through most solids. That is because the particles in water and solids are packed more tightly and are more strongly linked to one another, so they pass the vibration along more quickly. Try this: put your ear against a table and ask a friend to tap gently on the other end. The tap will sound louder and clearer than it does through the air.
+
+What happens if there are no particles at all? Then sound cannot travel. Outer space is almost completely empty, with very few particles. That means space is silent. If two astronauts floated outside their spaceship, they could not talk to each other by shouting. Instead, they use radios, which send signals that can travel through empty space.
+
+Our ears are built to catch sound waves. The outer ear works like a funnel. It gathers the waves and sends them inside. There, the waves make a thin piece of skin called the eardrum vibrate. Tiny bones pass the vibrations deeper into the ear, and nerves carry messages to the brain. In less than a blink, your brain tells you, "That''s a drum!"
+
+So the next time you hear music, remember that it is really a chain of tiny vibrations traveling all the way to you.','In the passage, the word "vibrate" means —',NULL,'["to move back and forth very quickly","to travel through space","to stay perfectly still","to make a very loud noise that hurts the ears"]',0,'The passage defines it directly: "To vibrate means to move back and forth very quickly."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-0dcd63cd4125','KR_ENG','reading','mcq',2,'Two hundred years ago, the Cherokee people had a rich spoken language, but they had no way to write it down. Stories, laws, and history were passed from one person to the next by talking. A man named Sequoyah believed his people needed something more.
+
+Sequoyah was born around 1770 in a Cherokee town in what is now Tennessee. He worked as a silversmith. He made rings, pins, and other things out of silver. Sequoyah had watched white settlers read letters and books. He called their papers "talking leaves," because the marks on them seemed to speak. Sequoyah could not read English. Still, he wondered if the Cherokee language could have talking leaves, too.
+
+Around 1809, Sequoyah began to work on the problem. At first, he tried drawing a picture for every word. Soon he realized there were far too many words. Thousands of pictures would be impossible to remember. So he tried a new idea. He listened closely to the sounds that make up Cherokee words. Then, instead of a mark for each word, he made a mark for each syllable, or sound part.
+
+The work took about twelve years. Some neighbors laughed at him. Others thought he was wasting his time. But Sequoyah kept going. In the end, he had made 86 symbols. Some looked like English letters, and others were brand new.
+
+In 1821, Sequoyah was ready to show his system to Cherokee leaders. According to a well-known story, he asked his young daughter, Ayoka, to wait outside while the leaders told him a message. Sequoyah wrote it down. Then Ayoka came in and read the message aloud perfectly. The leaders were amazed.
+
+Each symbol stood for a sound that people already knew, so the system was easy to learn. Many Cherokee people learned to read and write in just a few weeks. In a few years, thousands of them could read. In 1828, the Cherokee began printing their own newspaper, the Cherokee Phoenix, in both English and Cherokee.
+
+Today, people remember Sequoyah as one of very few people in history to make a whole writing system by himself. Signs, books, and even phones still use his symbols.','What is the main idea of the passage?',NULL,'["Cherokee leaders did not trust Sequoyah.","Sequoyah was a skilled silversmith.","The Cherokee Phoenix was the first newspaper in America.","Sequoyah created a way to write the Cherokee language."]',3,'The passage tells how Sequoyah spent years making symbols so the Cherokee language could be written and read.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-676c61280635','KR_ENG','reading','mcq',2,'Two hundred years ago, the Cherokee people had a rich spoken language, but they had no way to write it down. Stories, laws, and history were passed from one person to the next by talking. A man named Sequoyah believed his people needed something more.
+
+Sequoyah was born around 1770 in a Cherokee town in what is now Tennessee. He worked as a silversmith. He made rings, pins, and other things out of silver. Sequoyah had watched white settlers read letters and books. He called their papers "talking leaves," because the marks on them seemed to speak. Sequoyah could not read English. Still, he wondered if the Cherokee language could have talking leaves, too.
+
+Around 1809, Sequoyah began to work on the problem. At first, he tried drawing a picture for every word. Soon he realized there were far too many words. Thousands of pictures would be impossible to remember. So he tried a new idea. He listened closely to the sounds that make up Cherokee words. Then, instead of a mark for each word, he made a mark for each syllable, or sound part.
+
+The work took about twelve years. Some neighbors laughed at him. Others thought he was wasting his time. But Sequoyah kept going. In the end, he had made 86 symbols. Some looked like English letters, and others were brand new.
+
+In 1821, Sequoyah was ready to show his system to Cherokee leaders. According to a well-known story, he asked his young daughter, Ayoka, to wait outside while the leaders told him a message. Sequoyah wrote it down. Then Ayoka came in and read the message aloud perfectly. The leaders were amazed.
+
+Each symbol stood for a sound that people already knew, so the system was easy to learn. Many Cherokee people learned to read and write in just a few weeks. In a few years, thousands of them could read. In 1828, the Cherokee began printing their own newspaper, the Cherokee Phoenix, in both English and Cherokee.
+
+Today, people remember Sequoyah as one of very few people in history to make a whole writing system by himself. Signs, books, and even phones still use his symbols.','Why did Sequoyah stop drawing a picture for every word?',NULL,'["He could not draw the pictures well enough for others to understand.","There were too many words to remember a picture for each one.","His neighbors told him to stop.","The Cherokee leaders asked him to use English letters."]',1,'The passage says "there were far too many words" and that thousands of pictures "would be impossible to remember."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-d78862859870','KR_ENG','reading','mcq',2,'Two hundred years ago, the Cherokee people had a rich spoken language, but they had no way to write it down. Stories, laws, and history were passed from one person to the next by talking. A man named Sequoyah believed his people needed something more.
+
+Sequoyah was born around 1770 in a Cherokee town in what is now Tennessee. He worked as a silversmith. He made rings, pins, and other things out of silver. Sequoyah had watched white settlers read letters and books. He called their papers "talking leaves," because the marks on them seemed to speak. Sequoyah could not read English. Still, he wondered if the Cherokee language could have talking leaves, too.
+
+Around 1809, Sequoyah began to work on the problem. At first, he tried drawing a picture for every word. Soon he realized there were far too many words. Thousands of pictures would be impossible to remember. So he tried a new idea. He listened closely to the sounds that make up Cherokee words. Then, instead of a mark for each word, he made a mark for each syllable, or sound part.
+
+The work took about twelve years. Some neighbors laughed at him. Others thought he was wasting his time. But Sequoyah kept going. In the end, he had made 86 symbols. Some looked like English letters, and others were brand new.
+
+In 1821, Sequoyah was ready to show his system to Cherokee leaders. According to a well-known story, he asked his young daughter, Ayoka, to wait outside while the leaders told him a message. Sequoyah wrote it down. Then Ayoka came in and read the message aloud perfectly. The leaders were amazed.
+
+Each symbol stood for a sound that people already knew, so the system was easy to learn. Many Cherokee people learned to read and write in just a few weeks. In a few years, thousands of them could read. In 1828, the Cherokee began printing their own newspaper, the Cherokee Phoenix, in both English and Cherokee.
+
+Today, people remember Sequoyah as one of very few people in history to make a whole writing system by himself. Signs, books, and even phones still use his symbols.','Sequoyah called the settlers'' papers "talking leaves" because —',NULL,'["the marks on them seemed to speak","they were made from real leaves","they made a noise when they moved","the settlers read them under trees"]',0,'The passage explains he used the name "because the marks on them seemed to speak."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-6856b885fd00','KR_ENG','reading','mcq',2,'Two hundred years ago, the Cherokee people had a rich spoken language, but they had no way to write it down. Stories, laws, and history were passed from one person to the next by talking. A man named Sequoyah believed his people needed something more.
+
+Sequoyah was born around 1770 in a Cherokee town in what is now Tennessee. He worked as a silversmith. He made rings, pins, and other things out of silver. Sequoyah had watched white settlers read letters and books. He called their papers "talking leaves," because the marks on them seemed to speak. Sequoyah could not read English. Still, he wondered if the Cherokee language could have talking leaves, too.
+
+Around 1809, Sequoyah began to work on the problem. At first, he tried drawing a picture for every word. Soon he realized there were far too many words. Thousands of pictures would be impossible to remember. So he tried a new idea. He listened closely to the sounds that make up Cherokee words. Then, instead of a mark for each word, he made a mark for each syllable, or sound part.
+
+The work took about twelve years. Some neighbors laughed at him. Others thought he was wasting his time. But Sequoyah kept going. In the end, he had made 86 symbols. Some looked like English letters, and others were brand new.
+
+In 1821, Sequoyah was ready to show his system to Cherokee leaders. According to a well-known story, he asked his young daughter, Ayoka, to wait outside while the leaders told him a message. Sequoyah wrote it down. Then Ayoka came in and read the message aloud perfectly. The leaders were amazed.
+
+Each symbol stood for a sound that people already knew, so the system was easy to learn. Many Cherokee people learned to read and write in just a few weeks. In a few years, thousands of them could read. In 1828, the Cherokee began printing their own newspaper, the Cherokee Phoenix, in both English and Cherokee.
+
+Today, people remember Sequoyah as one of very few people in history to make a whole writing system by himself. Signs, books, and even phones still use his symbols.','Why did Sequoyah most likely ask Ayoka to wait outside?',NULL,'["because she did not like the leaders","to prove she was reading, not repeating what she heard","so she could find a pen and paper","because children were not allowed at meetings of the Cherokee leaders"]',1,'Ayoka did not hear the message, so reading it aloud "perfectly" proved the written symbols really worked.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-kr_eng-reading-b39651a66326','KR_ENG','reading','mcq',2,'Two hundred years ago, the Cherokee people had a rich spoken language, but they had no way to write it down. Stories, laws, and history were passed from one person to the next by talking. A man named Sequoyah believed his people needed something more.
+
+Sequoyah was born around 1770 in a Cherokee town in what is now Tennessee. He worked as a silversmith. He made rings, pins, and other things out of silver. Sequoyah had watched white settlers read letters and books. He called their papers "talking leaves," because the marks on them seemed to speak. Sequoyah could not read English. Still, he wondered if the Cherokee language could have talking leaves, too.
+
+Around 1809, Sequoyah began to work on the problem. At first, he tried drawing a picture for every word. Soon he realized there were far too many words. Thousands of pictures would be impossible to remember. So he tried a new idea. He listened closely to the sounds that make up Cherokee words. Then, instead of a mark for each word, he made a mark for each syllable, or sound part.
+
+The work took about twelve years. Some neighbors laughed at him. Others thought he was wasting his time. But Sequoyah kept going. In the end, he had made 86 symbols. Some looked like English letters, and others were brand new.
+
+In 1821, Sequoyah was ready to show his system to Cherokee leaders. According to a well-known story, he asked his young daughter, Ayoka, to wait outside while the leaders told him a message. Sequoyah wrote it down. Then Ayoka came in and read the message aloud perfectly. The leaders were amazed.
+
+Each symbol stood for a sound that people already knew, so the system was easy to learn. Many Cherokee people learned to read and write in just a few weeks. In a few years, thousands of them could read. In 1828, the Cherokee began printing their own newspaper, the Cherokee Phoenix, in both English and Cherokee.
+
+Today, people remember Sequoyah as one of very few people in history to make a whole writing system by himself. Signs, books, and even phones still use his symbols.','Which of these events happened last?',NULL,'["Sequoyah showed his system to Cherokee leaders.","Sequoyah tried drawing a picture for every word.","The Cherokee began printing their own newspaper.","Sequoyah began working on a writing system."]',2,'The newspaper began in 1828, after Sequoyah started working around 1809 and showed the leaders his system in 1821.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-d835ddf3c747','HSPT','reading','mcq',1,'Jonah had been a member of the Westfield Rocket Club for only three weeks when Mr. Okafor announced the spring launch. Each team would build a model rocket from a kit, paint it, and launch it from the soccer field on Saturday.
+
+Jonah''s team included Bree, who loved to paint, and Lucas, who had launched rockets before. Lucas took charge right away, gluing the fins, attaching the nose cone, and packing the parachute without asking anyone for help, while Jonah and Bree mostly watched.
+
+On Saturday, the team set their rocket, the Blue Comet, on the launch pad. Mr. Okafor counted down, and the rocket shot into the sky with a loud whoosh while everyone cheered. Then the cheering stopped, because the parachute never opened. The Blue Comet tumbled straight down and landed in the grass with a crack, and one of its fins snapped off.
+
+Lucas stared at the broken rocket. "I packed the parachute too tight," he said quietly. "I should have let you guys check it."
+
+Jonah picked up the snapped fin. "We can fix this," he said. "But this time, let''s all work on it together."
+
+Over the next week, the three of them met in the science room after school. Bree read the instructions out loud, step by step. Jonah glued a new fin and held it straight while it dried. Lucas showed them how to fold the parachute loosely and dust it with powder so it would not stick.
+
+At the next launch, the Blue Comet soared even higher than before. At the top of its flight, a bright orange parachute bloomed open, and the rocket drifted gently down to the field. Lucas slapped Jonah on the back. "Teamwork," he said with a grin. "Who knew?"','Which of the following best states the lesson of the story?',NULL,'["The most experienced person should always work alone.","Working together and checking one another''s work can lead to success.","Model rockets are too dangerous for children.","Painting a rocket is the most important step in building it."]',1,'The rocket failed when Lucas worked alone but flew perfectly after the three friends "all work on it together."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-414e8d006fc4','HSPT','reading','mcq',1,'Jonah had been a member of the Westfield Rocket Club for only three weeks when Mr. Okafor announced the spring launch. Each team would build a model rocket from a kit, paint it, and launch it from the soccer field on Saturday.
+
+Jonah''s team included Bree, who loved to paint, and Lucas, who had launched rockets before. Lucas took charge right away, gluing the fins, attaching the nose cone, and packing the parachute without asking anyone for help, while Jonah and Bree mostly watched.
+
+On Saturday, the team set their rocket, the Blue Comet, on the launch pad. Mr. Okafor counted down, and the rocket shot into the sky with a loud whoosh while everyone cheered. Then the cheering stopped, because the parachute never opened. The Blue Comet tumbled straight down and landed in the grass with a crack, and one of its fins snapped off.
+
+Lucas stared at the broken rocket. "I packed the parachute too tight," he said quietly. "I should have let you guys check it."
+
+Jonah picked up the snapped fin. "We can fix this," he said. "But this time, let''s all work on it together."
+
+Over the next week, the three of them met in the science room after school. Bree read the instructions out loud, step by step. Jonah glued a new fin and held it straight while it dried. Lucas showed them how to fold the parachute loosely and dust it with powder so it would not stick.
+
+At the next launch, the Blue Comet soared even higher than before. At the top of its flight, a bright orange parachute bloomed open, and the rocket drifted gently down to the field. Lucas slapped Jonah on the back. "Teamwork," he said with a grin. "Who knew?"','According to the story, why did the Blue Comet crash on its first launch?',NULL,'["Its parachute had been packed too tightly to open.","One of its fins fell off during the countdown.","Bree had used too much paint on it.","Mr. Okafor launched it before it was ready."]',0,'Lucas admits, "I packed the parachute too tight," and the story says the parachute "never opened."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-b1750e39b062','HSPT','reading','mcq',1,'Jonah had been a member of the Westfield Rocket Club for only three weeks when Mr. Okafor announced the spring launch. Each team would build a model rocket from a kit, paint it, and launch it from the soccer field on Saturday.
+
+Jonah''s team included Bree, who loved to paint, and Lucas, who had launched rockets before. Lucas took charge right away, gluing the fins, attaching the nose cone, and packing the parachute without asking anyone for help, while Jonah and Bree mostly watched.
+
+On Saturday, the team set their rocket, the Blue Comet, on the launch pad. Mr. Okafor counted down, and the rocket shot into the sky with a loud whoosh while everyone cheered. Then the cheering stopped, because the parachute never opened. The Blue Comet tumbled straight down and landed in the grass with a crack, and one of its fins snapped off.
+
+Lucas stared at the broken rocket. "I packed the parachute too tight," he said quietly. "I should have let you guys check it."
+
+Jonah picked up the snapped fin. "We can fix this," he said. "But this time, let''s all work on it together."
+
+Over the next week, the three of them met in the science room after school. Bree read the instructions out loud, step by step. Jonah glued a new fin and held it straight while it dried. Lucas showed them how to fold the parachute loosely and dust it with powder so it would not stick.
+
+At the next launch, the Blue Comet soared even higher than before. At the top of its flight, a bright orange parachute bloomed open, and the rocket drifted gently down to the field. Lucas slapped Jonah on the back. "Teamwork," he said with a grin. "Who knew?"','As used in the story, the word bloomed most nearly means',NULL,'["opened out","fell apart","grew flowers","changed color"]',0,'The parachute "bloomed open" at the top of the flight, spreading out the way a flower opens.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-3470a1af4c6b','HSPT','reading','mcq',1,'Jonah had been a member of the Westfield Rocket Club for only three weeks when Mr. Okafor announced the spring launch. Each team would build a model rocket from a kit, paint it, and launch it from the soccer field on Saturday.
+
+Jonah''s team included Bree, who loved to paint, and Lucas, who had launched rockets before. Lucas took charge right away, gluing the fins, attaching the nose cone, and packing the parachute without asking anyone for help, while Jonah and Bree mostly watched.
+
+On Saturday, the team set their rocket, the Blue Comet, on the launch pad. Mr. Okafor counted down, and the rocket shot into the sky with a loud whoosh while everyone cheered. Then the cheering stopped, because the parachute never opened. The Blue Comet tumbled straight down and landed in the grass with a crack, and one of its fins snapped off.
+
+Lucas stared at the broken rocket. "I packed the parachute too tight," he said quietly. "I should have let you guys check it."
+
+Jonah picked up the snapped fin. "We can fix this," he said. "But this time, let''s all work on it together."
+
+Over the next week, the three of them met in the science room after school. Bree read the instructions out loud, step by step. Jonah glued a new fin and held it straight while it dried. Lucas showed them how to fold the parachute loosely and dust it with powder so it would not stick.
+
+At the next launch, the Blue Comet soared even higher than before. At the top of its flight, a bright orange parachute bloomed open, and the rocket drifted gently down to the field. Lucas slapped Jonah on the back. "Teamwork," he said with a grin. "Who knew?"','How does Lucas change during the story?',NULL,'["He goes from doing all the work himself to sharing it with his team.","He goes from loving rockets to wanting to quit the club.","He goes from being bossy to refusing to help at all.","He goes from being friendly to being angry at Jonah."]',0,'At first Lucas worked "without asking anyone for help," but later he taught the others and praised "Teamwork."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-9d332f1e71c7','HSPT','reading','mcq',1,'Jonah had been a member of the Westfield Rocket Club for only three weeks when Mr. Okafor announced the spring launch. Each team would build a model rocket from a kit, paint it, and launch it from the soccer field on Saturday.
+
+Jonah''s team included Bree, who loved to paint, and Lucas, who had launched rockets before. Lucas took charge right away, gluing the fins, attaching the nose cone, and packing the parachute without asking anyone for help, while Jonah and Bree mostly watched.
+
+On Saturday, the team set their rocket, the Blue Comet, on the launch pad. Mr. Okafor counted down, and the rocket shot into the sky with a loud whoosh while everyone cheered. Then the cheering stopped, because the parachute never opened. The Blue Comet tumbled straight down and landed in the grass with a crack, and one of its fins snapped off.
+
+Lucas stared at the broken rocket. "I packed the parachute too tight," he said quietly. "I should have let you guys check it."
+
+Jonah picked up the snapped fin. "We can fix this," he said. "But this time, let''s all work on it together."
+
+Over the next week, the three of them met in the science room after school. Bree read the instructions out loud, step by step. Jonah glued a new fin and held it straight while it dried. Lucas showed them how to fold the parachute loosely and dust it with powder so it would not stick.
+
+At the next launch, the Blue Comet soared even higher than before. At the top of its flight, a bright orange parachute bloomed open, and the rocket drifted gently down to the field. Lucas slapped Jonah on the back. "Teamwork," he said with a grin. "Who knew?"','Why does Lucas say "Who knew?" at the end of the story?',NULL,'["He has forgotten the name of the rocket.","He cannot remember who packed the parachute.","He is pleasantly surprised at how well teamwork worked.","He wants Mr. Okafor to tell him which team won."]',2,'Lucas says "Teamwork" with a grin, showing he is happily surprised that working together succeeded.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-a24b23634877','HSPT','reading','mcq',1,'Hummingbirds are the smallest birds in the world, but they are among the most remarkable. The bee hummingbird of Cuba is only about two inches long and weighs less than a dime. Even the hummingbirds commonly seen in North American gardens weigh only about as much as a penny.
+
+What hummingbirds lack in size, they make up for in speed. Many kinds beat their wings more than fifty times every second, which produces the humming sound that gives the birds their name. Their wings can also twist in a way that lets them do things no other bird can. A hummingbird can hover in one place, fly sideways, and even fly backward.
+
+All of that motion takes a tremendous amount of energy. A hummingbird''s heart can beat more than a thousand times a minute while it is flying. To keep going, the bird must eat often, visiting hundreds of flowers a day to drink their sugary nectar. It also eats small insects for protein.
+
+At night, when it cannot feed, a hummingbird faces a problem: it could use up all its energy before morning. To survive, it enters a deep, sleeplike state called torpor. Its body temperature drops, and its heartbeat slows dramatically. In the morning, the bird warms up and is ready to feed again.
+
+Some hummingbirds also make astonishing journeys. Each fall, many ruby-throated hummingbirds fly from the eastern United States to Central America. Some of them cross the Gulf of Mexico in a single nonstop flight of about five hundred miles. Before leaving, they eat so much that they nearly double their body weight. For such a tiny creature, it is a giant accomplishment.','This passage is mainly about',NULL,'["how to attract hummingbirds to a garden","the kinds of flowers that hummingbirds visit","why hummingbirds live only in Cuba","the unusual abilities and habits of hummingbirds"]',3,'Each paragraph describes something remarkable about hummingbirds: their size, flight, energy needs, torpor, and migration.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-675471bbdf50','HSPT','reading','mcq',1,'Hummingbirds are the smallest birds in the world, but they are among the most remarkable. The bee hummingbird of Cuba is only about two inches long and weighs less than a dime. Even the hummingbirds commonly seen in North American gardens weigh only about as much as a penny.
+
+What hummingbirds lack in size, they make up for in speed. Many kinds beat their wings more than fifty times every second, which produces the humming sound that gives the birds their name. Their wings can also twist in a way that lets them do things no other bird can. A hummingbird can hover in one place, fly sideways, and even fly backward.
+
+All of that motion takes a tremendous amount of energy. A hummingbird''s heart can beat more than a thousand times a minute while it is flying. To keep going, the bird must eat often, visiting hundreds of flowers a day to drink their sugary nectar. It also eats small insects for protein.
+
+At night, when it cannot feed, a hummingbird faces a problem: it could use up all its energy before morning. To survive, it enters a deep, sleeplike state called torpor. Its body temperature drops, and its heartbeat slows dramatically. In the morning, the bird warms up and is ready to feed again.
+
+Some hummingbirds also make astonishing journeys. Each fall, many ruby-throated hummingbirds fly from the eastern United States to Central America. Some of them cross the Gulf of Mexico in a single nonstop flight of about five hundred miles. Before leaving, they eat so much that they nearly double their body weight. For such a tiny creature, it is a giant accomplishment.','According to the passage, hummingbirds get their name from',NULL,'["the songs they sing to one another","the scientist who first studied them","the sound made by their fast-beating wings","the flowers they like best"]',2,'Their wings beat so fast that they produce "the humming sound that gives the birds their name."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-9950f8f10818','HSPT','reading','mcq',1,'Hummingbirds are the smallest birds in the world, but they are among the most remarkable. The bee hummingbird of Cuba is only about two inches long and weighs less than a dime. Even the hummingbirds commonly seen in North American gardens weigh only about as much as a penny.
+
+What hummingbirds lack in size, they make up for in speed. Many kinds beat their wings more than fifty times every second, which produces the humming sound that gives the birds their name. Their wings can also twist in a way that lets them do things no other bird can. A hummingbird can hover in one place, fly sideways, and even fly backward.
+
+All of that motion takes a tremendous amount of energy. A hummingbird''s heart can beat more than a thousand times a minute while it is flying. To keep going, the bird must eat often, visiting hundreds of flowers a day to drink their sugary nectar. It also eats small insects for protein.
+
+At night, when it cannot feed, a hummingbird faces a problem: it could use up all its energy before morning. To survive, it enters a deep, sleeplike state called torpor. Its body temperature drops, and its heartbeat slows dramatically. In the morning, the bird warms up and is ready to feed again.
+
+Some hummingbirds also make astonishing journeys. Each fall, many ruby-throated hummingbirds fly from the eastern United States to Central America. Some of them cross the Gulf of Mexico in a single nonstop flight of about five hundred miles. Before leaving, they eat so much that they nearly double their body weight. For such a tiny creature, it is a giant accomplishment.','As used in the passage, the word tremendous most nearly means',NULL,'["unusual","very great","frightening","very small"]',1,'Hovering and flying backward take "a tremendous amount of energy," so the bird must eat constantly; tremendous means very great.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-e76b079cb292','HSPT','reading','mcq',1,'Hummingbirds are the smallest birds in the world, but they are among the most remarkable. The bee hummingbird of Cuba is only about two inches long and weighs less than a dime. Even the hummingbirds commonly seen in North American gardens weigh only about as much as a penny.
+
+What hummingbirds lack in size, they make up for in speed. Many kinds beat their wings more than fifty times every second, which produces the humming sound that gives the birds their name. Their wings can also twist in a way that lets them do things no other bird can. A hummingbird can hover in one place, fly sideways, and even fly backward.
+
+All of that motion takes a tremendous amount of energy. A hummingbird''s heart can beat more than a thousand times a minute while it is flying. To keep going, the bird must eat often, visiting hundreds of flowers a day to drink their sugary nectar. It also eats small insects for protein.
+
+At night, when it cannot feed, a hummingbird faces a problem: it could use up all its energy before morning. To survive, it enters a deep, sleeplike state called torpor. Its body temperature drops, and its heartbeat slows dramatically. In the morning, the bird warms up and is ready to feed again.
+
+Some hummingbirds also make astonishing journeys. Each fall, many ruby-throated hummingbirds fly from the eastern United States to Central America. Some of them cross the Gulf of Mexico in a single nonstop flight of about five hundred miles. Before leaving, they eat so much that they nearly double their body weight. For such a tiny creature, it is a giant accomplishment.','Why do ruby-throated hummingbirds eat so much before flying south?',NULL,'["They need stored energy for a long nonstop flight.","There are no flowers in Central America.","Eating a lot helps them enter torpor more quickly at night.","They are trying to grow larger than other birds."]',0,'Some cross the Gulf of Mexico in "a single nonstop flight of about five hundred miles," so they must store energy first.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-91d5242311d9','HSPT','reading','mcq',1,'In 1848, a poor boy named Andrew Carnegie arrived in Pittsburgh with his family from Scotland. At thirteen, he went to work in a cotton mill, earning a little over a dollar a week. He had little time for school and no money for books.
+
+Then a local man named Colonel James Anderson made a generous offer. He opened his personal library of about four hundred books to working boys in the area. Every Saturday, they could borrow a book and return it the following week. Young Andrew eagerly took advantage of the offer. Reading, he later said, was like having a window opened that let light pour into his life.
+
+Carnegie grew up to become one of the richest people in the world. He made his fortune in the steel industry, which supplied the material for railroads, bridges, and tall buildings. But he never forgot Colonel Anderson''s kindness. Carnegie believed that wealthy people had a duty to use their money to help others improve their lives.
+
+Beginning in the 1880s, Carnegie offered to pay for library buildings in towns that wanted them. There was a condition, though. Each town had to provide the land and promise to spend money every year to buy books, pay librarians, and keep the building running. Carnegie did not want to simply give away buildings. He wanted communities to take responsibility for their libraries.
+
+Hundreds of towns accepted. By 1919, Carnegie''s money had helped build more than 1,600 libraries in the United States and hundreds more in other countries. For many small towns, the Carnegie library was the first public library they had ever had.
+
+Many of these buildings are still in use today. Above the doors of some of them, visitors can still read the words "Free to the People."','Which of the following best states the main idea of the passage?',NULL,'["Andrew Carnegie, helped by borrowed books as a boy, later paid for libraries in many towns.","Colonel James Anderson built the first public library in America for working boys.","Small towns did not want libraries until the 1900s.","Andrew Carnegie made his fortune by selling books."]',0,'The passage moves from Carnegie borrowing Anderson''s books to his funding of more than 1,600 libraries in the United States.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-87dad417a4a9','HSPT','reading','mcq',1,'In 1848, a poor boy named Andrew Carnegie arrived in Pittsburgh with his family from Scotland. At thirteen, he went to work in a cotton mill, earning a little over a dollar a week. He had little time for school and no money for books.
+
+Then a local man named Colonel James Anderson made a generous offer. He opened his personal library of about four hundred books to working boys in the area. Every Saturday, they could borrow a book and return it the following week. Young Andrew eagerly took advantage of the offer. Reading, he later said, was like having a window opened that let light pour into his life.
+
+Carnegie grew up to become one of the richest people in the world. He made his fortune in the steel industry, which supplied the material for railroads, bridges, and tall buildings. But he never forgot Colonel Anderson''s kindness. Carnegie believed that wealthy people had a duty to use their money to help others improve their lives.
+
+Beginning in the 1880s, Carnegie offered to pay for library buildings in towns that wanted them. There was a condition, though. Each town had to provide the land and promise to spend money every year to buy books, pay librarians, and keep the building running. Carnegie did not want to simply give away buildings. He wanted communities to take responsibility for their libraries.
+
+Hundreds of towns accepted. By 1919, Carnegie''s money had helped build more than 1,600 libraries in the United States and hundreds more in other countries. For many small towns, the Carnegie library was the first public library they had ever had.
+
+Many of these buildings are still in use today. Above the doors of some of them, visitors can still read the words "Free to the People."','According to the passage, what did a town have to do to receive a Carnegie library?',NULL,'["build a steel mill nearby","provide land and promise yearly funding","pay Carnegie back over time","name the new library after Colonel James Anderson"]',1,'Each town "had to provide the land and promise to spend money every year" on books, librarians, and upkeep.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-468d85dfbbe5','HSPT','reading','mcq',1,'In 1848, a poor boy named Andrew Carnegie arrived in Pittsburgh with his family from Scotland. At thirteen, he went to work in a cotton mill, earning a little over a dollar a week. He had little time for school and no money for books.
+
+Then a local man named Colonel James Anderson made a generous offer. He opened his personal library of about four hundred books to working boys in the area. Every Saturday, they could borrow a book and return it the following week. Young Andrew eagerly took advantage of the offer. Reading, he later said, was like having a window opened that let light pour into his life.
+
+Carnegie grew up to become one of the richest people in the world. He made his fortune in the steel industry, which supplied the material for railroads, bridges, and tall buildings. But he never forgot Colonel Anderson''s kindness. Carnegie believed that wealthy people had a duty to use their money to help others improve their lives.
+
+Beginning in the 1880s, Carnegie offered to pay for library buildings in towns that wanted them. There was a condition, though. Each town had to provide the land and promise to spend money every year to buy books, pay librarians, and keep the building running. Carnegie did not want to simply give away buildings. He wanted communities to take responsibility for their libraries.
+
+Hundreds of towns accepted. By 1919, Carnegie''s money had helped build more than 1,600 libraries in the United States and hundreds more in other countries. For many small towns, the Carnegie library was the first public library they had ever had.
+
+Many of these buildings are still in use today. Above the doors of some of them, visitors can still read the words "Free to the People."','As used in the passage, the word generous most nearly means',NULL,'["very strict","kept secret","costly","willing to give freely"]',3,'Anderson shared his own books with working boys for free, so his offer was generous, or freely giving.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-f74c0b343e2f','HSPT','reading','mcq',1,'In 1848, a poor boy named Andrew Carnegie arrived in Pittsburgh with his family from Scotland. At thirteen, he went to work in a cotton mill, earning a little over a dollar a week. He had little time for school and no money for books.
+
+Then a local man named Colonel James Anderson made a generous offer. He opened his personal library of about four hundred books to working boys in the area. Every Saturday, they could borrow a book and return it the following week. Young Andrew eagerly took advantage of the offer. Reading, he later said, was like having a window opened that let light pour into his life.
+
+Carnegie grew up to become one of the richest people in the world. He made his fortune in the steel industry, which supplied the material for railroads, bridges, and tall buildings. But he never forgot Colonel Anderson''s kindness. Carnegie believed that wealthy people had a duty to use their money to help others improve their lives.
+
+Beginning in the 1880s, Carnegie offered to pay for library buildings in towns that wanted them. There was a condition, though. Each town had to provide the land and promise to spend money every year to buy books, pay librarians, and keep the building running. Carnegie did not want to simply give away buildings. He wanted communities to take responsibility for their libraries.
+
+Hundreds of towns accepted. By 1919, Carnegie''s money had helped build more than 1,600 libraries in the United States and hundreds more in other countries. For many small towns, the Carnegie library was the first public library they had ever had.
+
+Many of these buildings are still in use today. Above the doors of some of them, visitors can still read the words "Free to the People."','Carnegie required towns to pay for running their libraries because he',NULL,'["wanted communities to take responsibility for their libraries","did not trust the librarians to choose good books for readers","hoped to make a profit from the libraries","did not have enough money to buy the books himself"]',0,'The passage states that Carnegie "wanted communities to take responsibility for their libraries."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-23f0a1df56cb','HSPT','reading','mcq',1,'In 1848, a poor boy named Andrew Carnegie arrived in Pittsburgh with his family from Scotland. At thirteen, he went to work in a cotton mill, earning a little over a dollar a week. He had little time for school and no money for books.
+
+Then a local man named Colonel James Anderson made a generous offer. He opened his personal library of about four hundred books to working boys in the area. Every Saturday, they could borrow a book and return it the following week. Young Andrew eagerly took advantage of the offer. Reading, he later said, was like having a window opened that let light pour into his life.
+
+Carnegie grew up to become one of the richest people in the world. He made his fortune in the steel industry, which supplied the material for railroads, bridges, and tall buildings. But he never forgot Colonel Anderson''s kindness. Carnegie believed that wealthy people had a duty to use their money to help others improve their lives.
+
+Beginning in the 1880s, Carnegie offered to pay for library buildings in towns that wanted them. There was a condition, though. Each town had to provide the land and promise to spend money every year to buy books, pay librarians, and keep the building running. Carnegie did not want to simply give away buildings. He wanted communities to take responsibility for their libraries.
+
+Hundreds of towns accepted. By 1919, Carnegie''s money had helped build more than 1,600 libraries in the United States and hundreds more in other countries. For many small towns, the Carnegie library was the first public library they had ever had.
+
+Many of these buildings are still in use today. Above the doors of some of them, visitors can still read the words "Free to the People."','Why does the author include the story of Colonel Anderson?',NULL,'["to argue that private libraries are better than public ones","to explain how the steel industry started","to describe what life was like in Scotland","to show where Carnegie''s interest in libraries began"]',3,'Carnegie "never forgot Colonel Anderson''s kindness," which led him to pay for libraries for others.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-ef8d49068f8a','HSPT','reading','mcq',1,'Every Sunday morning, the smell of fresh bread drifted from Mrs. Kowalski''s apartment across the hall. Nina had always wondered how her neighbor did it, so one day she finally knocked on the door and asked.
+
+Mrs. Kowalski laughed and handed her a flowered apron. "Bread is not difficult to make," she said. "But it does not like to be rushed."
+
+First they mixed flour, water, salt, and yeast in a big bowl. Then Mrs. Kowalski showed Nina how to knead the dough, pushing it away with the heels of her hands and folding it back again. After ten minutes, Nina''s arms ached, but the dough had changed, too. It was no longer sticky and lumpy; instead, it felt smooth and springy.
+
+"Now we wait," said Mrs. Kowalski as she covered the bowl with a clean towel and set it near the warm, sunny window.
+
+"For how long?" asked Nina.
+
+"Until it has doubled in size, which usually takes about an hour."
+
+Nina groaned, because an hour felt like forever. She checked the bowl every few minutes, lifting the towel to peek. Mrs. Kowalski shook her head and smiled. "Watching it will not make it grow faster," she said. So they played cards and drank tea instead, and Mrs. Kowalski told stories about baking with her own grandmother in Poland when she was Nina''s age.
+
+When Nina finally lifted the towel, she gasped, because the dough had puffed up over the top of the bowl. Together they shaped it into a loaf and baked it until the crust was golden brown.
+
+Nina carried the warm loaf home wrapped in a towel. At dinner, her family ate every last slice. "Can you make it again next week?" her father asked.
+
+Nina grinned. "Only if I''m not in a hurry," she said.','What lesson does Nina learn in this story?',NULL,'["Some good things take time and cannot be rushed.","Baking bread is too difficult for children.","It is rude to knock on a neighbor''s door.","Card games are more fun than baking."]',0,'Mrs. Kowalski says bread "does not like to be rushed," and Nina learns to wait for the dough to rise.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-2fc92d33f602','HSPT','reading','mcq',1,'Every Sunday morning, the smell of fresh bread drifted from Mrs. Kowalski''s apartment across the hall. Nina had always wondered how her neighbor did it, so one day she finally knocked on the door and asked.
+
+Mrs. Kowalski laughed and handed her a flowered apron. "Bread is not difficult to make," she said. "But it does not like to be rushed."
+
+First they mixed flour, water, salt, and yeast in a big bowl. Then Mrs. Kowalski showed Nina how to knead the dough, pushing it away with the heels of her hands and folding it back again. After ten minutes, Nina''s arms ached, but the dough had changed, too. It was no longer sticky and lumpy; instead, it felt smooth and springy.
+
+"Now we wait," said Mrs. Kowalski as she covered the bowl with a clean towel and set it near the warm, sunny window.
+
+"For how long?" asked Nina.
+
+"Until it has doubled in size, which usually takes about an hour."
+
+Nina groaned, because an hour felt like forever. She checked the bowl every few minutes, lifting the towel to peek. Mrs. Kowalski shook her head and smiled. "Watching it will not make it grow faster," she said. So they played cards and drank tea instead, and Mrs. Kowalski told stories about baking with her own grandmother in Poland when she was Nina''s age.
+
+When Nina finally lifted the towel, she gasped, because the dough had puffed up over the top of the bowl. Together they shaped it into a loaf and baked it until the crust was golden brown.
+
+Nina carried the warm loaf home wrapped in a towel. At dinner, her family ate every last slice. "Can you make it again next week?" her father asked.
+
+Nina grinned. "Only if I''m not in a hurry," she said.','According to the story, how did the dough change after Nina kneaded it?',NULL,'["It turned golden brown.","It became dry and crumbly.","It doubled in size right away.","It became smooth and springy."]',3,'After ten minutes of kneading, the dough "was no longer sticky and lumpy" but "smooth and springy."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-b7de57deb470','HSPT','reading','mcq',1,'Every Sunday morning, the smell of fresh bread drifted from Mrs. Kowalski''s apartment across the hall. Nina had always wondered how her neighbor did it, so one day she finally knocked on the door and asked.
+
+Mrs. Kowalski laughed and handed her a flowered apron. "Bread is not difficult to make," she said. "But it does not like to be rushed."
+
+First they mixed flour, water, salt, and yeast in a big bowl. Then Mrs. Kowalski showed Nina how to knead the dough, pushing it away with the heels of her hands and folding it back again. After ten minutes, Nina''s arms ached, but the dough had changed, too. It was no longer sticky and lumpy; instead, it felt smooth and springy.
+
+"Now we wait," said Mrs. Kowalski as she covered the bowl with a clean towel and set it near the warm, sunny window.
+
+"For how long?" asked Nina.
+
+"Until it has doubled in size, which usually takes about an hour."
+
+Nina groaned, because an hour felt like forever. She checked the bowl every few minutes, lifting the towel to peek. Mrs. Kowalski shook her head and smiled. "Watching it will not make it grow faster," she said. So they played cards and drank tea instead, and Mrs. Kowalski told stories about baking with her own grandmother in Poland when she was Nina''s age.
+
+When Nina finally lifted the towel, she gasped, because the dough had puffed up over the top of the bowl. Together they shaped it into a loaf and baked it until the crust was golden brown.
+
+Nina carried the warm loaf home wrapped in a towel. At dinner, her family ate every last slice. "Can you make it again next week?" her father asked.
+
+Nina grinned. "Only if I''m not in a hurry," she said.','As used in the story, the word knead most nearly means',NULL,'["to bake slowly","to cut into pieces","to press and fold","to mix with water"]',2,'Nina kneads by "pushing it away with the heels of her hands and folding it back again."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-a1ceb68d5fe6','HSPT','reading','mcq',1,'Every Sunday morning, the smell of fresh bread drifted from Mrs. Kowalski''s apartment across the hall. Nina had always wondered how her neighbor did it, so one day she finally knocked on the door and asked.
+
+Mrs. Kowalski laughed and handed her a flowered apron. "Bread is not difficult to make," she said. "But it does not like to be rushed."
+
+First they mixed flour, water, salt, and yeast in a big bowl. Then Mrs. Kowalski showed Nina how to knead the dough, pushing it away with the heels of her hands and folding it back again. After ten minutes, Nina''s arms ached, but the dough had changed, too. It was no longer sticky and lumpy; instead, it felt smooth and springy.
+
+"Now we wait," said Mrs. Kowalski as she covered the bowl with a clean towel and set it near the warm, sunny window.
+
+"For how long?" asked Nina.
+
+"Until it has doubled in size, which usually takes about an hour."
+
+Nina groaned, because an hour felt like forever. She checked the bowl every few minutes, lifting the towel to peek. Mrs. Kowalski shook her head and smiled. "Watching it will not make it grow faster," she said. So they played cards and drank tea instead, and Mrs. Kowalski told stories about baking with her own grandmother in Poland when she was Nina''s age.
+
+When Nina finally lifted the towel, she gasped, because the dough had puffed up over the top of the bowl. Together they shaped it into a loaf and baked it until the crust was golden brown.
+
+Nina carried the warm loaf home wrapped in a towel. At dinner, her family ate every last slice. "Can you make it again next week?" her father asked.
+
+Nina grinned. "Only if I''m not in a hurry," she said.','What does Nina mean when she says, "Only if I''m not in a hurry"?',NULL,'["She understands now that making bread takes patience.","She thinks the bread did not taste good.","She wants her father to make the bread himself.","She is too busy to bake again."]',0,'Nina repeats the idea she learned from Mrs. Kowalski, that bread "does not like to be rushed."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-53f4932a2bfc','HSPT','reading','mcq',2,'For most of history, people imagined intelligence as something belonging to animals with backbones, such as apes, dolphins, and birds. The octopus has forced scientists to reconsider that assumption. This soft-bodied relative of snails and clams has shown abilities that surprise even the researchers who study it.
+
+An octopus''s body is strange in many ways. It has three hearts and blue blood. It also has about five hundred million nerve cells, a number far larger than that of any other animal without a backbone. Remarkably, about two-thirds of those nerve cells are found not in its head but in its eight arms. Each arm can taste and touch on its own and can even continue reaching for food while the octopus''s brain is focused on something else.
+
+In laboratories, octopuses have learned to solve puzzles, such as unscrewing the lid of a jar to reach a crab inside. Aquarium workers tell stories of octopuses squeezing out of their tanks at night, crossing the floor, and slipping into nearby tanks to snack on fish. Because an octopus has no bones, it can fit through almost any opening larger than its hard beak.
+
+Octopuses are also masters of disguise. Special cells in their skin allow them to change color and texture in a fraction of a second, blending into rocks, sand, or coral. In the wild, some have even been seen carrying halves of coconut shells across the sea floor and assembling them into a shelter when danger appears.
+
+What makes these abilities even more puzzling is that most octopuses live only a year or two and never meet their parents. Whatever they know, they must largely figure out for themselves.','Which of the following best states the main idea of the passage?',NULL,'["Octopuses are too dangerous to keep in aquariums.","Octopuses are closely related to dogs.","The octopus is surprisingly intelligent despite being unlike other clever animals.","Octopuses learn most of their skills by watching their parents and other older octopuses."]',2,'The passage describes puzzle solving, escapes, disguise, and shelter building by an animal without a backbone.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-ec69d59b5987','HSPT','reading','mcq',2,'For most of history, people imagined intelligence as something belonging to animals with backbones, such as apes, dolphins, and birds. The octopus has forced scientists to reconsider that assumption. This soft-bodied relative of snails and clams has shown abilities that surprise even the researchers who study it.
+
+An octopus''s body is strange in many ways. It has three hearts and blue blood. It also has about five hundred million nerve cells, a number far larger than that of any other animal without a backbone. Remarkably, about two-thirds of those nerve cells are found not in its head but in its eight arms. Each arm can taste and touch on its own and can even continue reaching for food while the octopus''s brain is focused on something else.
+
+In laboratories, octopuses have learned to solve puzzles, such as unscrewing the lid of a jar to reach a crab inside. Aquarium workers tell stories of octopuses squeezing out of their tanks at night, crossing the floor, and slipping into nearby tanks to snack on fish. Because an octopus has no bones, it can fit through almost any opening larger than its hard beak.
+
+Octopuses are also masters of disguise. Special cells in their skin allow them to change color and texture in a fraction of a second, blending into rocks, sand, or coral. In the wild, some have even been seen carrying halves of coconut shells across the sea floor and assembling them into a shelter when danger appears.
+
+What makes these abilities even more puzzling is that most octopuses live only a year or two and never meet their parents. Whatever they know, they must largely figure out for themselves.','According to the passage, what is unusual about an octopus''s nerve cells?',NULL,'["It has fewer of them than a snail.","They are found mainly in its three hearts.","Most of them are located in its arms.","They allow it to see in complete darkness."]',2,'The passage says "about two-thirds of those nerve cells are found not in its head but in its eight arms."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-8f1ee85d06e7','HSPT','reading','mcq',2,'For most of history, people imagined intelligence as something belonging to animals with backbones, such as apes, dolphins, and birds. The octopus has forced scientists to reconsider that assumption. This soft-bodied relative of snails and clams has shown abilities that surprise even the researchers who study it.
+
+An octopus''s body is strange in many ways. It has three hearts and blue blood. It also has about five hundred million nerve cells, a number far larger than that of any other animal without a backbone. Remarkably, about two-thirds of those nerve cells are found not in its head but in its eight arms. Each arm can taste and touch on its own and can even continue reaching for food while the octopus''s brain is focused on something else.
+
+In laboratories, octopuses have learned to solve puzzles, such as unscrewing the lid of a jar to reach a crab inside. Aquarium workers tell stories of octopuses squeezing out of their tanks at night, crossing the floor, and slipping into nearby tanks to snack on fish. Because an octopus has no bones, it can fit through almost any opening larger than its hard beak.
+
+Octopuses are also masters of disguise. Special cells in their skin allow them to change color and texture in a fraction of a second, blending into rocks, sand, or coral. In the wild, some have even been seen carrying halves of coconut shells across the sea floor and assembling them into a shelter when danger appears.
+
+What makes these abilities even more puzzling is that most octopuses live only a year or two and never meet their parents. Whatever they know, they must largely figure out for themselves.','The author mentions octopuses carrying coconut shells mainly to show that octopuses',NULL,'["are hunted by larger animals","prefer to live near beaches","eat coconuts when food is scarce","can use objects as tools"]',3,'Carrying shell halves and "assembling them into a shelter" shows octopuses using objects to meet a need.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-f64827302112','HSPT','reading','mcq',2,'For most of history, people imagined intelligence as something belonging to animals with backbones, such as apes, dolphins, and birds. The octopus has forced scientists to reconsider that assumption. This soft-bodied relative of snails and clams has shown abilities that surprise even the researchers who study it.
+
+An octopus''s body is strange in many ways. It has three hearts and blue blood. It also has about five hundred million nerve cells, a number far larger than that of any other animal without a backbone. Remarkably, about two-thirds of those nerve cells are found not in its head but in its eight arms. Each arm can taste and touch on its own and can even continue reaching for food while the octopus''s brain is focused on something else.
+
+In laboratories, octopuses have learned to solve puzzles, such as unscrewing the lid of a jar to reach a crab inside. Aquarium workers tell stories of octopuses squeezing out of their tanks at night, crossing the floor, and slipping into nearby tanks to snack on fish. Because an octopus has no bones, it can fit through almost any opening larger than its hard beak.
+
+Octopuses are also masters of disguise. Special cells in their skin allow them to change color and texture in a fraction of a second, blending into rocks, sand, or coral. In the wild, some have even been seen carrying halves of coconut shells across the sea floor and assembling them into a shelter when danger appears.
+
+What makes these abilities even more puzzling is that most octopuses live only a year or two and never meet their parents. Whatever they know, they must largely figure out for themselves.','As used in the passage, the word assumption most nearly means',NULL,'["a scientific experiment","a belief taken for granted","a strong disagreement","a proven fact"]',1,'People "imagined" that only animals with backbones were intelligent; the octopus made scientists question that unproven belief.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-64c70bcc631c','HSPT','reading','mcq',2,'In the early 1900s, airplanes were a thrilling new invention, and pilots were celebrated as daring heroes. Bessie Coleman wanted to be one of them. Yet for a young Black woman in the United States, the obstacles seemed impossible.
+
+Coleman was born in Texas in 1892, one of thirteen children in a family of sharecroppers. As a girl, she walked miles to a one-room school and helped her family pick cotton. In her early twenties, she moved to Chicago, where she worked as a manicurist. There she heard stories from soldiers returning from World War I about the pilots they had seen in France, and she decided that she would learn to fly.
+
+No American flight school would accept her. They refused her both because she was Black and because she was a woman. Coleman did not abandon her goal. She learned that flight schools in France were more willing to teach students like her, so she took French classes at night and saved every dollar she could. With additional help from supporters, she sailed to France in 1920.
+
+After months of training, Coleman earned an international pilot''s license in 1921. She became the first African American woman to earn a pilot''s license.
+
+Back in the United States, Coleman became a stunt pilot, performing loops and other dangerous tricks at air shows. Crowds called her "Queen Bess." She used her fame to fight unfairness, refusing to perform at shows where Black spectators were not allowed to enter through the same gates as white spectators.
+
+Coleman died in a plane accident in 1926, before she could achieve her dream of opening a flight school for Black students. But her courage inspired generations of pilots who followed her.','Which of the following best states the main idea of the passage?',NULL,'["Bessie Coleman opened the first flight school for Black students.","Flight schools in France were the best in the world.","Bessie Coleman overcame unfair barriers to become a pilot.","Stunt flying was the most popular entertainment of the 1920s."]',2,'The passage tells how Coleman was refused by American schools yet trained in France and became a famous pilot.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-19dee672ef11','HSPT','reading','mcq',2,'In the early 1900s, airplanes were a thrilling new invention, and pilots were celebrated as daring heroes. Bessie Coleman wanted to be one of them. Yet for a young Black woman in the United States, the obstacles seemed impossible.
+
+Coleman was born in Texas in 1892, one of thirteen children in a family of sharecroppers. As a girl, she walked miles to a one-room school and helped her family pick cotton. In her early twenties, she moved to Chicago, where she worked as a manicurist. There she heard stories from soldiers returning from World War I about the pilots they had seen in France, and she decided that she would learn to fly.
+
+No American flight school would accept her. They refused her both because she was Black and because she was a woman. Coleman did not abandon her goal. She learned that flight schools in France were more willing to teach students like her, so she took French classes at night and saved every dollar she could. With additional help from supporters, she sailed to France in 1920.
+
+After months of training, Coleman earned an international pilot''s license in 1921. She became the first African American woman to earn a pilot''s license.
+
+Back in the United States, Coleman became a stunt pilot, performing loops and other dangerous tricks at air shows. Crowds called her "Queen Bess." She used her fame to fight unfairness, refusing to perform at shows where Black spectators were not allowed to enter through the same gates as white spectators.
+
+Coleman died in a plane accident in 1926, before she could achieve her dream of opening a flight school for Black students. But her courage inspired generations of pilots who followed her.','Why did Bessie Coleman take French classes?',NULL,'["The returning soldiers spoke only French.","Her job as a manicurist required it.","She wanted to become a French teacher.","She planned to attend a flight school in France."]',3,'She learned that French flight schools "were more willing to teach students like her," so she studied French at night.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-16ae10b90d6c','HSPT','reading','mcq',2,'In the early 1900s, airplanes were a thrilling new invention, and pilots were celebrated as daring heroes. Bessie Coleman wanted to be one of them. Yet for a young Black woman in the United States, the obstacles seemed impossible.
+
+Coleman was born in Texas in 1892, one of thirteen children in a family of sharecroppers. As a girl, she walked miles to a one-room school and helped her family pick cotton. In her early twenties, she moved to Chicago, where she worked as a manicurist. There she heard stories from soldiers returning from World War I about the pilots they had seen in France, and she decided that she would learn to fly.
+
+No American flight school would accept her. They refused her both because she was Black and because she was a woman. Coleman did not abandon her goal. She learned that flight schools in France were more willing to teach students like her, so she took French classes at night and saved every dollar she could. With additional help from supporters, she sailed to France in 1920.
+
+After months of training, Coleman earned an international pilot''s license in 1921. She became the first African American woman to earn a pilot''s license.
+
+Back in the United States, Coleman became a stunt pilot, performing loops and other dangerous tricks at air shows. Crowds called her "Queen Bess." She used her fame to fight unfairness, refusing to perform at shows where Black spectators were not allowed to enter through the same gates as white spectators.
+
+Coleman died in a plane accident in 1926, before she could achieve her dream of opening a flight school for Black students. But her courage inspired generations of pilots who followed her.','As used in the passage, the word abandon most nearly means',NULL,'["explain","remember","share","give up"]',3,'Instead of quitting after being refused, she found another way, so she did not give up her goal.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-484d304032bd','HSPT','reading','mcq',2,'In the early 1900s, airplanes were a thrilling new invention, and pilots were celebrated as daring heroes. Bessie Coleman wanted to be one of them. Yet for a young Black woman in the United States, the obstacles seemed impossible.
+
+Coleman was born in Texas in 1892, one of thirteen children in a family of sharecroppers. As a girl, she walked miles to a one-room school and helped her family pick cotton. In her early twenties, she moved to Chicago, where she worked as a manicurist. There she heard stories from soldiers returning from World War I about the pilots they had seen in France, and she decided that she would learn to fly.
+
+No American flight school would accept her. They refused her both because she was Black and because she was a woman. Coleman did not abandon her goal. She learned that flight schools in France were more willing to teach students like her, so she took French classes at night and saved every dollar she could. With additional help from supporters, she sailed to France in 1920.
+
+After months of training, Coleman earned an international pilot''s license in 1921. She became the first African American woman to earn a pilot''s license.
+
+Back in the United States, Coleman became a stunt pilot, performing loops and other dangerous tricks at air shows. Crowds called her "Queen Bess." She used her fame to fight unfairness, refusing to perform at shows where Black spectators were not allowed to enter through the same gates as white spectators.
+
+Coleman died in a plane accident in 1926, before she could achieve her dream of opening a flight school for Black students. But her courage inspired generations of pilots who followed her.','Coleman''s refusal to perform at certain air shows suggests that she',NULL,'["preferred to fly only in France","was afraid of performing loops in front of large, noisy crowds","was willing to give up paid performances to stand up for fairness","did not enjoy stunt flying"]',2,'She turned down shows where Black spectators had to use separate gates, giving up a performance to "fight unfairness."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-e37c28e1a293','HSPT','reading','mcq',2,'In the early 1900s, airplanes were a thrilling new invention, and pilots were celebrated as daring heroes. Bessie Coleman wanted to be one of them. Yet for a young Black woman in the United States, the obstacles seemed impossible.
+
+Coleman was born in Texas in 1892, one of thirteen children in a family of sharecroppers. As a girl, she walked miles to a one-room school and helped her family pick cotton. In her early twenties, she moved to Chicago, where she worked as a manicurist. There she heard stories from soldiers returning from World War I about the pilots they had seen in France, and she decided that she would learn to fly.
+
+No American flight school would accept her. They refused her both because she was Black and because she was a woman. Coleman did not abandon her goal. She learned that flight schools in France were more willing to teach students like her, so she took French classes at night and saved every dollar she could. With additional help from supporters, she sailed to France in 1920.
+
+After months of training, Coleman earned an international pilot''s license in 1921. She became the first African American woman to earn a pilot''s license.
+
+Back in the United States, Coleman became a stunt pilot, performing loops and other dangerous tricks at air shows. Crowds called her "Queen Bess." She used her fame to fight unfairness, refusing to perform at shows where Black spectators were not allowed to enter through the same gates as white spectators.
+
+Coleman died in a plane accident in 1926, before she could achieve her dream of opening a flight school for Black students. But her courage inspired generations of pilots who followed her.','Which of these events happened first?',NULL,'["Coleman moved to Chicago and worked as a manicurist.","Coleman earned an international pilot''s license.","Crowds began calling Coleman \"Queen Bess.\"","Coleman sailed to France."]',0,'She worked in Chicago before sailing to France in 1920, earning her license in 1921, and later performing as "Queen Bess."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-d16f039b4d5f','HSPT','reading','mcq',2,'The radio had sat on a shelf in Grandpa Ray''s garage for as long as Eli could remember. It was a wooden box with a cracked dial and two brass knobs, covered in a thick coat of dust.
+
+"Does it still work?" Eli asked one afternoon.
+
+"Not since your mother was little," Grandpa said. "I always meant to fix it. Never found the time."
+
+Eli had already taken apart two old clocks and a broken toaster, mostly to see what was inside. "Can we try?"
+
+Grandpa hesitated for a moment, then lifted the radio down and set it carefully on the workbench. Inside the box was a maze of wires, glass tubes, and tiny parts that looked like candy. Grandpa pointed to each piece and explained its job, his voice growing livelier as he went. Eli realized he had never heard his grandfather talk so much.
+
+They worked on it every Saturday for a month. They found a wire chewed through, probably by a mouse, and a tube that had burned out. Grandpa ordered a replacement tube from a collector and showed Eli how to solder the wire, warning him twice about the hot iron. Some Saturdays, nothing they tried made any difference, and Eli wanted to quit. Grandpa just said, "Old things are patient. We can be patient, too."
+
+On the fifth Saturday, Eli turned the knob. At first there was only a crackle of static; then, faintly, came the sound of a baseball game, the crowd roaring as someone hit a home run.
+
+Grandpa sat down slowly on his stool. "I used to listen to games on this with my father," he said softly.
+
+They listened to the rest of the game together, neither of them saying a word.','Which of the following best describes the theme of the story?',NULL,'["Children should never use tools.","Old machines should be thrown away.","Working on a shared project can bring people closer together.","Baseball is more exciting on the radio than on television."]',2,'Fixing the radio leads Grandpa to talk more than ever and ends with the two sharing a quiet moment together.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-c40f1e25b8be','HSPT','reading','mcq',2,'The radio had sat on a shelf in Grandpa Ray''s garage for as long as Eli could remember. It was a wooden box with a cracked dial and two brass knobs, covered in a thick coat of dust.
+
+"Does it still work?" Eli asked one afternoon.
+
+"Not since your mother was little," Grandpa said. "I always meant to fix it. Never found the time."
+
+Eli had already taken apart two old clocks and a broken toaster, mostly to see what was inside. "Can we try?"
+
+Grandpa hesitated for a moment, then lifted the radio down and set it carefully on the workbench. Inside the box was a maze of wires, glass tubes, and tiny parts that looked like candy. Grandpa pointed to each piece and explained its job, his voice growing livelier as he went. Eli realized he had never heard his grandfather talk so much.
+
+They worked on it every Saturday for a month. They found a wire chewed through, probably by a mouse, and a tube that had burned out. Grandpa ordered a replacement tube from a collector and showed Eli how to solder the wire, warning him twice about the hot iron. Some Saturdays, nothing they tried made any difference, and Eli wanted to quit. Grandpa just said, "Old things are patient. We can be patient, too."
+
+On the fifth Saturday, Eli turned the knob. At first there was only a crackle of static; then, faintly, came the sound of a baseball game, the crowd roaring as someone hit a home run.
+
+Grandpa sat down slowly on his stool. "I used to listen to games on this with my father," he said softly.
+
+They listened to the rest of the game together, neither of them saying a word.','Why did Grandpa sit down slowly when the radio began to work?',NULL,'["Hearing it brought back memories of his own father.","He was worried that the radio would break again.","He was tired from working all month.","He was upset that his team was losing."]',0,'Grandpa says softly, "I used to listen to games on this with my father."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-8042844901b2','HSPT','reading','mcq',2,'The radio had sat on a shelf in Grandpa Ray''s garage for as long as Eli could remember. It was a wooden box with a cracked dial and two brass knobs, covered in a thick coat of dust.
+
+"Does it still work?" Eli asked one afternoon.
+
+"Not since your mother was little," Grandpa said. "I always meant to fix it. Never found the time."
+
+Eli had already taken apart two old clocks and a broken toaster, mostly to see what was inside. "Can we try?"
+
+Grandpa hesitated for a moment, then lifted the radio down and set it carefully on the workbench. Inside the box was a maze of wires, glass tubes, and tiny parts that looked like candy. Grandpa pointed to each piece and explained its job, his voice growing livelier as he went. Eli realized he had never heard his grandfather talk so much.
+
+They worked on it every Saturday for a month. They found a wire chewed through, probably by a mouse, and a tube that had burned out. Grandpa ordered a replacement tube from a collector and showed Eli how to solder the wire, warning him twice about the hot iron. Some Saturdays, nothing they tried made any difference, and Eli wanted to quit. Grandpa just said, "Old things are patient. We can be patient, too."
+
+On the fifth Saturday, Eli turned the knob. At first there was only a crackle of static; then, faintly, came the sound of a baseball game, the crowd roaring as someone hit a home run.
+
+Grandpa sat down slowly on his stool. "I used to listen to games on this with my father," he said softly.
+
+They listened to the rest of the game together, neither of them saying a word.','Grandpa''s words "Old things are patient. We can be patient, too" mean that',NULL,'["Eli was too young to finish the job","they should wait for a collector to come and fix the radio for them","they should not quit just because the repair was slow","old radios work better than new ones"]',2,'He says this when "nothing they tried made any difference" and Eli wanted to quit.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-339b927adb4a','HSPT','reading','mcq',2,'The radio had sat on a shelf in Grandpa Ray''s garage for as long as Eli could remember. It was a wooden box with a cracked dial and two brass knobs, covered in a thick coat of dust.
+
+"Does it still work?" Eli asked one afternoon.
+
+"Not since your mother was little," Grandpa said. "I always meant to fix it. Never found the time."
+
+Eli had already taken apart two old clocks and a broken toaster, mostly to see what was inside. "Can we try?"
+
+Grandpa hesitated for a moment, then lifted the radio down and set it carefully on the workbench. Inside the box was a maze of wires, glass tubes, and tiny parts that looked like candy. Grandpa pointed to each piece and explained its job, his voice growing livelier as he went. Eli realized he had never heard his grandfather talk so much.
+
+They worked on it every Saturday for a month. They found a wire chewed through, probably by a mouse, and a tube that had burned out. Grandpa ordered a replacement tube from a collector and showed Eli how to solder the wire, warning him twice about the hot iron. Some Saturdays, nothing they tried made any difference, and Eli wanted to quit. Grandpa just said, "Old things are patient. We can be patient, too."
+
+On the fifth Saturday, Eli turned the knob. At first there was only a crackle of static; then, faintly, came the sound of a baseball game, the crowd roaring as someone hit a home run.
+
+Grandpa sat down slowly on his stool. "I used to listen to games on this with my father," he said softly.
+
+They listened to the rest of the game together, neither of them saying a word.','As used in the story, the word livelier most nearly means',NULL,'["quieter","angrier","more energetic","more confused"]',2,'As Grandpa explained the parts, he talked more than Eli had ever heard, so his voice grew more energetic.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-bb2527dd4703','HSPT','reading','mcq',2,'On Christmas Day in 1900, a group of bird lovers set out to do something unusual. For years, a popular holiday tradition in parts of the United States had been the "side hunt," in which teams competed to see who could shoot the most birds and other animals in a single day. An ornithologist, or bird scientist, named Frank Chapman proposed a different kind of competition. Instead of shooting birds, people would count them.
+
+That first year, twenty-seven volunteers in places from Canada to California took part. Together they recorded about ninety species. Chapman could hardly have imagined how much his idea would grow. Today, the Christmas Bird Count takes place every winter between mid-December and early January, and tens of thousands of volunteers participate in more than two thousand locations across the Americas and beyond.
+
+The method is simple but careful. Each count takes place within a circle fifteen miles wide. On a chosen day, volunteers divide the circle into sections and spend the day recording every bird they see or hear. Some participants are experts, but many are beginners who are paired with experienced birders.
+
+Because the count has been repeated in many of the same places for more than a century, it has become one of the longest-running wildlife surveys in the world. Scientists use the data to track how bird populations are changing. The records have shown, for example, that many species now spend the winter farther north than they once did, a shift that researchers link to warming temperatures.
+
+The Christmas Bird Count is an example of citizen science, in which ordinary people help collect information for scientific research. It shows that you do not need a laboratory or a degree to make a real contribution to science.','The passage is mainly about',NULL,'["the history of holiday hunting traditions","a long-running bird survey that depends on volunteers","how a beginner can become a professional ornithologist","why birds fly south for the winter"]',1,'Most of the passage describes how the Christmas Bird Count began, how it works, and how scientists use its records.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-c0dc97539115','HSPT','reading','mcq',2,'On Christmas Day in 1900, a group of bird lovers set out to do something unusual. For years, a popular holiday tradition in parts of the United States had been the "side hunt," in which teams competed to see who could shoot the most birds and other animals in a single day. An ornithologist, or bird scientist, named Frank Chapman proposed a different kind of competition. Instead of shooting birds, people would count them.
+
+That first year, twenty-seven volunteers in places from Canada to California took part. Together they recorded about ninety species. Chapman could hardly have imagined how much his idea would grow. Today, the Christmas Bird Count takes place every winter between mid-December and early January, and tens of thousands of volunteers participate in more than two thousand locations across the Americas and beyond.
+
+The method is simple but careful. Each count takes place within a circle fifteen miles wide. On a chosen day, volunteers divide the circle into sections and spend the day recording every bird they see or hear. Some participants are experts, but many are beginners who are paired with experienced birders.
+
+Because the count has been repeated in many of the same places for more than a century, it has become one of the longest-running wildlife surveys in the world. Scientists use the data to track how bird populations are changing. The records have shown, for example, that many species now spend the winter farther north than they once did, a shift that researchers link to warming temperatures.
+
+The Christmas Bird Count is an example of citizen science, in which ordinary people help collect information for scientific research. It shows that you do not need a laboratory or a degree to make a real contribution to science.','According to the passage, Frank Chapman proposed the bird count as',NULL,'["a way to raise money for a museum","a way to choose the best birdwatcher","a school project for children who lived in the city","an alternative to a holiday hunting contest"]',3,'Instead of the "side hunt," in which teams shot birds, Chapman suggested that people "would count them."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-d708f5b720db','HSPT','reading','mcq',2,'On Christmas Day in 1900, a group of bird lovers set out to do something unusual. For years, a popular holiday tradition in parts of the United States had been the "side hunt," in which teams competed to see who could shoot the most birds and other animals in a single day. An ornithologist, or bird scientist, named Frank Chapman proposed a different kind of competition. Instead of shooting birds, people would count them.
+
+That first year, twenty-seven volunteers in places from Canada to California took part. Together they recorded about ninety species. Chapman could hardly have imagined how much his idea would grow. Today, the Christmas Bird Count takes place every winter between mid-December and early January, and tens of thousands of volunteers participate in more than two thousand locations across the Americas and beyond.
+
+The method is simple but careful. Each count takes place within a circle fifteen miles wide. On a chosen day, volunteers divide the circle into sections and spend the day recording every bird they see or hear. Some participants are experts, but many are beginners who are paired with experienced birders.
+
+Because the count has been repeated in many of the same places for more than a century, it has become one of the longest-running wildlife surveys in the world. Scientists use the data to track how bird populations are changing. The records have shown, for example, that many species now spend the winter farther north than they once did, a shift that researchers link to warming temperatures.
+
+The Christmas Bird Count is an example of citizen science, in which ordinary people help collect information for scientific research. It shows that you do not need a laboratory or a degree to make a real contribution to science.','As used in the passage, the word proposed most nearly means',NULL,'["required","discovered","rejected","suggested"]',3,'Chapman put forward "a different kind of competition," so proposed means suggested.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-c5a5bfbcb638','HSPT','reading','mcq',2,'On Christmas Day in 1900, a group of bird lovers set out to do something unusual. For years, a popular holiday tradition in parts of the United States had been the "side hunt," in which teams competed to see who could shoot the most birds and other animals in a single day. An ornithologist, or bird scientist, named Frank Chapman proposed a different kind of competition. Instead of shooting birds, people would count them.
+
+That first year, twenty-seven volunteers in places from Canada to California took part. Together they recorded about ninety species. Chapman could hardly have imagined how much his idea would grow. Today, the Christmas Bird Count takes place every winter between mid-December and early January, and tens of thousands of volunteers participate in more than two thousand locations across the Americas and beyond.
+
+The method is simple but careful. Each count takes place within a circle fifteen miles wide. On a chosen day, volunteers divide the circle into sections and spend the day recording every bird they see or hear. Some participants are experts, but many are beginners who are paired with experienced birders.
+
+Because the count has been repeated in many of the same places for more than a century, it has become one of the longest-running wildlife surveys in the world. Scientists use the data to track how bird populations are changing. The records have shown, for example, that many species now spend the winter farther north than they once did, a shift that researchers link to warming temperatures.
+
+The Christmas Bird Count is an example of citizen science, in which ordinary people help collect information for scientific research. It shows that you do not need a laboratory or a degree to make a real contribution to science.','Why are the Christmas Bird Count records especially useful to scientists?',NULL,'["They include every bird in the world.","They come from the same places, year after year, for over a century.","They are recorded inside laboratories.","They are collected only by trained experts who work for universities."]',1,'Because the count "has been repeated in many of the same places for more than a century," scientists can track changes over time.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-f66cefbef696','HSPT','reading','mcq',2,'On Christmas Day in 1900, a group of bird lovers set out to do something unusual. For years, a popular holiday tradition in parts of the United States had been the "side hunt," in which teams competed to see who could shoot the most birds and other animals in a single day. An ornithologist, or bird scientist, named Frank Chapman proposed a different kind of competition. Instead of shooting birds, people would count them.
+
+That first year, twenty-seven volunteers in places from Canada to California took part. Together they recorded about ninety species. Chapman could hardly have imagined how much his idea would grow. Today, the Christmas Bird Count takes place every winter between mid-December and early January, and tens of thousands of volunteers participate in more than two thousand locations across the Americas and beyond.
+
+The method is simple but careful. Each count takes place within a circle fifteen miles wide. On a chosen day, volunteers divide the circle into sections and spend the day recording every bird they see or hear. Some participants are experts, but many are beginners who are paired with experienced birders.
+
+Because the count has been repeated in many of the same places for more than a century, it has become one of the longest-running wildlife surveys in the world. Scientists use the data to track how bird populations are changing. The records have shown, for example, that many species now spend the winter farther north than they once did, a shift that researchers link to warming temperatures.
+
+The Christmas Bird Count is an example of citizen science, in which ordinary people help collect information for scientific research. It shows that you do not need a laboratory or a degree to make a real contribution to science.','With which statement would the author most likely agree?',NULL,'["Bird counts should replace all other wildlife surveys.","Ordinary people can make valuable contributions to science.","Only trained scientists should collect data.","The side hunt was a harmless tradition."]',1,'The author ends by saying "you do not need a laboratory or a degree to make a real contribution to science."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-2e5e4838f002','HSPT','reading','mcq',3,'In 1935, sugarcane farmers in Queensland, Australia, were losing much of their crop to beetles whose larvae devoured the roots of the plants. Hoping for a natural solution, officials imported about one hundred cane toads from Hawaii, where the large amphibians were believed to have controlled similar pests. The toads were bred, and thousands of their offspring were released into the fields.
+
+The plan failed almost immediately. The adult beetles spent much of their time high on the cane stalks, far beyond the reach of a toad that could neither climb nor jump very high, and the larvae lived underground. The toads, meanwhile, ate nearly everything else they could catch. With abundant food, a warm climate, and few natural enemies, they multiplied with astonishing speed; a single female can lay tens of thousands of eggs at once.
+
+Today, cane toads number in the hundreds of millions and have spread across much of northern Australia, advancing westward by dozens of kilometers a year. Their most serious impact is on predators. Glands on a cane toad''s shoulders contain a powerful poison, and native animals such as quolls, goannas, and freshwater crocodiles, which evolved without toads, often die after a single bite.
+
+Eradicating the toads now appears impossible, so scientists have turned to more modest goals. One promising approach exploits a basic principle of learning known as taste aversion. Researchers feed predators small pieces of toad meat treated with a chemical that causes nausea but no lasting harm. Animals that become sick learn to avoid toads, and in some trials, these "trained" quolls survived far better than untrained ones after toads arrived.
+
+The cane toad has become a cautionary tale. It reminds us that introducing a species to solve one problem can create a far greater one, and that once such a mistake is made, it can rarely be undone.','Which statement best expresses the central idea of the passage?',NULL,'["Cane toads, brought in to control pests, became a lasting problem themselves.","Taste aversion is the only way to protect Australia''s native animals from any threat.","Cane toads successfully saved Australia''s sugarcane crop.","Quolls are the most endangered animals in Australia."]',0,'The toads failed to control the beetles, spread across northern Australia, and now poison native predators, a mistake that "can rarely be undone."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-6a09607703b2','HSPT','reading','mcq',3,'In 1935, sugarcane farmers in Queensland, Australia, were losing much of their crop to beetles whose larvae devoured the roots of the plants. Hoping for a natural solution, officials imported about one hundred cane toads from Hawaii, where the large amphibians were believed to have controlled similar pests. The toads were bred, and thousands of their offspring were released into the fields.
+
+The plan failed almost immediately. The adult beetles spent much of their time high on the cane stalks, far beyond the reach of a toad that could neither climb nor jump very high, and the larvae lived underground. The toads, meanwhile, ate nearly everything else they could catch. With abundant food, a warm climate, and few natural enemies, they multiplied with astonishing speed; a single female can lay tens of thousands of eggs at once.
+
+Today, cane toads number in the hundreds of millions and have spread across much of northern Australia, advancing westward by dozens of kilometers a year. Their most serious impact is on predators. Glands on a cane toad''s shoulders contain a powerful poison, and native animals such as quolls, goannas, and freshwater crocodiles, which evolved without toads, often die after a single bite.
+
+Eradicating the toads now appears impossible, so scientists have turned to more modest goals. One promising approach exploits a basic principle of learning known as taste aversion. Researchers feed predators small pieces of toad meat treated with a chemical that causes nausea but no lasting harm. Animals that become sick learn to avoid toads, and in some trials, these "trained" quolls survived far better than untrained ones after toads arrived.
+
+The cane toad has become a cautionary tale. It reminds us that introducing a species to solve one problem can create a far greater one, and that once such a mistake is made, it can rarely be undone.','According to the passage, why did the toads fail to control the beetles?',NULL,'["The beetles lived where the toads could not reach them.","The toads were poisoned by the beetles.","The farmers released too few toads.","The beetles had already left the fields by 1935."]',0,'Adult beetles stayed "high on the cane stalks," beyond the toads'' reach, and the larvae "lived underground."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-34bc51c84965','HSPT','reading','mcq',3,'In 1935, sugarcane farmers in Queensland, Australia, were losing much of their crop to beetles whose larvae devoured the roots of the plants. Hoping for a natural solution, officials imported about one hundred cane toads from Hawaii, where the large amphibians were believed to have controlled similar pests. The toads were bred, and thousands of their offspring were released into the fields.
+
+The plan failed almost immediately. The adult beetles spent much of their time high on the cane stalks, far beyond the reach of a toad that could neither climb nor jump very high, and the larvae lived underground. The toads, meanwhile, ate nearly everything else they could catch. With abundant food, a warm climate, and few natural enemies, they multiplied with astonishing speed; a single female can lay tens of thousands of eggs at once.
+
+Today, cane toads number in the hundreds of millions and have spread across much of northern Australia, advancing westward by dozens of kilometers a year. Their most serious impact is on predators. Glands on a cane toad''s shoulders contain a powerful poison, and native animals such as quolls, goannas, and freshwater crocodiles, which evolved without toads, often die after a single bite.
+
+Eradicating the toads now appears impossible, so scientists have turned to more modest goals. One promising approach exploits a basic principle of learning known as taste aversion. Researchers feed predators small pieces of toad meat treated with a chemical that causes nausea but no lasting harm. Animals that become sick learn to avoid toads, and in some trials, these "trained" quolls survived far better than untrained ones after toads arrived.
+
+The cane toad has become a cautionary tale. It reminds us that introducing a species to solve one problem can create a far greater one, and that once such a mistake is made, it can rarely be undone.','As used in the passage, eradicating most nearly means',NULL,'["feeding regularly","studying closely","eliminating completely","moving elsewhere"]',2,'Because getting rid of every toad "appears impossible," scientists settled for "more modest goals," so eradicating means eliminating completely.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-196db4de7db8','HSPT','reading','mcq',3,'In 1935, sugarcane farmers in Queensland, Australia, were losing much of their crop to beetles whose larvae devoured the roots of the plants. Hoping for a natural solution, officials imported about one hundred cane toads from Hawaii, where the large amphibians were believed to have controlled similar pests. The toads were bred, and thousands of their offspring were released into the fields.
+
+The plan failed almost immediately. The adult beetles spent much of their time high on the cane stalks, far beyond the reach of a toad that could neither climb nor jump very high, and the larvae lived underground. The toads, meanwhile, ate nearly everything else they could catch. With abundant food, a warm climate, and few natural enemies, they multiplied with astonishing speed; a single female can lay tens of thousands of eggs at once.
+
+Today, cane toads number in the hundreds of millions and have spread across much of northern Australia, advancing westward by dozens of kilometers a year. Their most serious impact is on predators. Glands on a cane toad''s shoulders contain a powerful poison, and native animals such as quolls, goannas, and freshwater crocodiles, which evolved without toads, often die after a single bite.
+
+Eradicating the toads now appears impossible, so scientists have turned to more modest goals. One promising approach exploits a basic principle of learning known as taste aversion. Researchers feed predators small pieces of toad meat treated with a chemical that causes nausea but no lasting harm. Animals that become sick learn to avoid toads, and in some trials, these "trained" quolls survived far better than untrained ones after toads arrived.
+
+The cane toad has become a cautionary tale. It reminds us that introducing a species to solve one problem can create a far greater one, and that once such a mistake is made, it can rarely be undone.','The phrase "which evolved without toads" helps explain why native predators',NULL,'["have no natural defense against the toad''s poison","prefer to eat insects instead of toads","are larger than toads in other countries","have begun moving to Hawaii"]',0,'Animals that never lived alongside toads never developed protection from their poison, so they "often die after a single bite."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-ffba49743196','HSPT','reading','mcq',3,'In 1935, sugarcane farmers in Queensland, Australia, were losing much of their crop to beetles whose larvae devoured the roots of the plants. Hoping for a natural solution, officials imported about one hundred cane toads from Hawaii, where the large amphibians were believed to have controlled similar pests. The toads were bred, and thousands of their offspring were released into the fields.
+
+The plan failed almost immediately. The adult beetles spent much of their time high on the cane stalks, far beyond the reach of a toad that could neither climb nor jump very high, and the larvae lived underground. The toads, meanwhile, ate nearly everything else they could catch. With abundant food, a warm climate, and few natural enemies, they multiplied with astonishing speed; a single female can lay tens of thousands of eggs at once.
+
+Today, cane toads number in the hundreds of millions and have spread across much of northern Australia, advancing westward by dozens of kilometers a year. Their most serious impact is on predators. Glands on a cane toad''s shoulders contain a powerful poison, and native animals such as quolls, goannas, and freshwater crocodiles, which evolved without toads, often die after a single bite.
+
+Eradicating the toads now appears impossible, so scientists have turned to more modest goals. One promising approach exploits a basic principle of learning known as taste aversion. Researchers feed predators small pieces of toad meat treated with a chemical that causes nausea but no lasting harm. Animals that become sick learn to avoid toads, and in some trials, these "trained" quolls survived far better than untrained ones after toads arrived.
+
+The cane toad has become a cautionary tale. It reminds us that introducing a species to solve one problem can create a far greater one, and that once such a mistake is made, it can rarely be undone.','The author''s purpose in the final paragraph is most likely to',NULL,'["praise the officials who imported the toads","draw a broader lesson from the story of the cane toad","argue that all toads should be removed from Hawaii","describe the toad''s diet in greater detail"]',1,'Calling the toad "a cautionary tale," the author warns that introducing a species to solve a problem can create a greater one.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-410ea958fe1a','HSPT','reading','mcq',3,'In the decades after 1910, more than a million Black Americans left the rural South for cities in the North, a movement historians now call the Great Migration. They were fleeing segregation, violence, and poverty, and they were drawn by the promise of factory jobs and greater freedom. Few artists captured this vast upheaval as memorably as Jacob Lawrence.
+
+Lawrence''s own family had been part of it. His parents moved north, and by the time he was thirteen he was living in Harlem, the New York neighborhood that had become a center of Black culture. There he took art classes in community workshops, where older artists encouraged him, and he spent hours at the public library reading about history.
+
+In 1940, at just twenty-two, Lawrence began an ambitious project: a series of sixty paintings that would tell the story of the migration from beginning to end. He worked on all the panels at once, applying one color at a time across every painting so that the series would look unified. His style was deliberately spare. Figures are reduced to bold, flat shapes; faces are often simplified; the colors are few but vivid. Each panel carries a short caption, so the series reads almost like a book.
+
+The paintings do not shy away from hardship. Some show crowded train stations and overflowing rooms; others depict injustice in both the South and the North. Yet the series also conveys determination and hope, the sense of a people choosing to remake their own lives.
+
+The work made Lawrence famous almost overnight. In 1941 a national magazine reproduced a number of the panels, and the following year the series was divided between two museums, each acquiring half. More than eighty years later, the Migration Series remains one of the most powerful visual records of a turning point in American history.','The passage is primarily concerned with',NULL,'["the painting techniques that were taught in Harlem''s community art workshops","the reasons Harlem became a center of Black culture","an artist whose paintings portrayed a major movement of people","the history of American art museums"]',2,'The passage explains the Great Migration and focuses on how Jacob Lawrence told its story in sixty paintings.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-c228da58193a','HSPT','reading','mcq',3,'In the decades after 1910, more than a million Black Americans left the rural South for cities in the North, a movement historians now call the Great Migration. They were fleeing segregation, violence, and poverty, and they were drawn by the promise of factory jobs and greater freedom. Few artists captured this vast upheaval as memorably as Jacob Lawrence.
+
+Lawrence''s own family had been part of it. His parents moved north, and by the time he was thirteen he was living in Harlem, the New York neighborhood that had become a center of Black culture. There he took art classes in community workshops, where older artists encouraged him, and he spent hours at the public library reading about history.
+
+In 1940, at just twenty-two, Lawrence began an ambitious project: a series of sixty paintings that would tell the story of the migration from beginning to end. He worked on all the panels at once, applying one color at a time across every painting so that the series would look unified. His style was deliberately spare. Figures are reduced to bold, flat shapes; faces are often simplified; the colors are few but vivid. Each panel carries a short caption, so the series reads almost like a book.
+
+The paintings do not shy away from hardship. Some show crowded train stations and overflowing rooms; others depict injustice in both the South and the North. Yet the series also conveys determination and hope, the sense of a people choosing to remake their own lives.
+
+The work made Lawrence famous almost overnight. In 1941 a national magazine reproduced a number of the panels, and the following year the series was divided between two museums, each acquiring half. More than eighty years later, the Migration Series remains one of the most powerful visual records of a turning point in American history.','According to the passage, why did Lawrence apply one color at a time across all the panels?',NULL,'["because he could afford only one color of paint at a time","because his teachers required that method","so that he could finish each painting before starting the next","to give the whole series a unified appearance"]',3,'He worked this way "so that the series would look unified."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-766657af9eda','HSPT','reading','mcq',3,'In the decades after 1910, more than a million Black Americans left the rural South for cities in the North, a movement historians now call the Great Migration. They were fleeing segregation, violence, and poverty, and they were drawn by the promise of factory jobs and greater freedom. Few artists captured this vast upheaval as memorably as Jacob Lawrence.
+
+Lawrence''s own family had been part of it. His parents moved north, and by the time he was thirteen he was living in Harlem, the New York neighborhood that had become a center of Black culture. There he took art classes in community workshops, where older artists encouraged him, and he spent hours at the public library reading about history.
+
+In 1940, at just twenty-two, Lawrence began an ambitious project: a series of sixty paintings that would tell the story of the migration from beginning to end. He worked on all the panels at once, applying one color at a time across every painting so that the series would look unified. His style was deliberately spare. Figures are reduced to bold, flat shapes; faces are often simplified; the colors are few but vivid. Each panel carries a short caption, so the series reads almost like a book.
+
+The paintings do not shy away from hardship. Some show crowded train stations and overflowing rooms; others depict injustice in both the South and the North. Yet the series also conveys determination and hope, the sense of a people choosing to remake their own lives.
+
+The work made Lawrence famous almost overnight. In 1941 a national magazine reproduced a number of the panels, and the following year the series was divided between two museums, each acquiring half. More than eighty years later, the Migration Series remains one of the most powerful visual records of a turning point in American history.','As used in the passage, spare most nearly means',NULL,'["crowded with color","careless","simple and without extra detail","extra or left over"]',2,'The next sentence explains that figures are "reduced to bold, flat shapes" and faces "simplified," so spare means plain and simple.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-bbe6abac5f69','HSPT','reading','mcq',3,'In the decades after 1910, more than a million Black Americans left the rural South for cities in the North, a movement historians now call the Great Migration. They were fleeing segregation, violence, and poverty, and they were drawn by the promise of factory jobs and greater freedom. Few artists captured this vast upheaval as memorably as Jacob Lawrence.
+
+Lawrence''s own family had been part of it. His parents moved north, and by the time he was thirteen he was living in Harlem, the New York neighborhood that had become a center of Black culture. There he took art classes in community workshops, where older artists encouraged him, and he spent hours at the public library reading about history.
+
+In 1940, at just twenty-two, Lawrence began an ambitious project: a series of sixty paintings that would tell the story of the migration from beginning to end. He worked on all the panels at once, applying one color at a time across every painting so that the series would look unified. His style was deliberately spare. Figures are reduced to bold, flat shapes; faces are often simplified; the colors are few but vivid. Each panel carries a short caption, so the series reads almost like a book.
+
+The paintings do not shy away from hardship. Some show crowded train stations and overflowing rooms; others depict injustice in both the South and the North. Yet the series also conveys determination and hope, the sense of a people choosing to remake their own lives.
+
+The work made Lawrence famous almost overnight. In 1941 a national magazine reproduced a number of the panels, and the following year the series was divided between two museums, each acquiring half. More than eighty years later, the Migration Series remains one of the most powerful visual records of a turning point in American history.','Which statement would the author most likely agree with?',NULL,'["The Migration Series focuses only on hardships in the South.","The Migration Series shows both the struggles and the hopes of those who moved north.","Lawrence''s paintings were ignored until long after his death.","Lawrence''s simple style made his work less meaningful than detailed paintings."]',1,'The author says the paintings "do not shy away from hardship" yet the series "also conveys determination and hope."',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-eafb9fbb29d4','HSPT','reading','mcq',3,'My grandmother tuned pianos for forty years, and the summer I turned fourteen, she decided I should learn. I was not enthusiastic. I had imagined a summer of sleeping late, not one of riding in her rattling van to strangers'' living rooms.
+
+Her tools fit in a worn leather case: a tuning hammer, a box of rubber wedges, and a tuning fork that she struck against her knee and held to her ear. She did not use the electronic tuner my cousin had given her for her birthday. It sat, still in its box, on the dashboard.
+
+"Machines hear the note," she told me. "They don''t hear the room."
+
+I didn''t know what that meant, and I suspected she didn''t either.
+
+At each house, she would lift the lid, strike a single key, and listen intently with her head tilted, as if the piano had said something she hadn''t quite caught. Then she would set the hammer on a tuning pin and turn it so slightly that I couldn''t see it move. She''d play the note again; occasionally she''d nod, but more often she''d frown and turn the pin again.
+
+For weeks, I heard nothing. Two strings that she said were "fighting" sounded identical to me. Then, one afternoon in a church basement, she played two strings together and asked me what I heard. I was about to say "nothing" when I noticed it: a faint, slow wobble, like ripples spreading across a pond. As she turned the pin, the wobble slowed, slowed, and vanished. The note rang out clean.
+
+"There," she said, watching my face rather than the piano. "Now you''re listening."
+
+On the drive home, I reached for the electronic tuner, meaning to ask whether it could hear the wobble too. She glanced over at me, and I put it back. I already knew what she would say, and for the first time, I thought I understood it.','Which of the following best describes the narrator''s attitude at the beginning of the passage?',NULL,'["excited and curious","frightened and nervous","reluctant and unimpressed","proud and confident"]',2,'The narrator "was not enthusiastic," would rather have slept late, and even doubted that the grandmother understood her own saying.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-9ff4a3b71f4e','HSPT','reading','mcq',3,'My grandmother tuned pianos for forty years, and the summer I turned fourteen, she decided I should learn. I was not enthusiastic. I had imagined a summer of sleeping late, not one of riding in her rattling van to strangers'' living rooms.
+
+Her tools fit in a worn leather case: a tuning hammer, a box of rubber wedges, and a tuning fork that she struck against her knee and held to her ear. She did not use the electronic tuner my cousin had given her for her birthday. It sat, still in its box, on the dashboard.
+
+"Machines hear the note," she told me. "They don''t hear the room."
+
+I didn''t know what that meant, and I suspected she didn''t either.
+
+At each house, she would lift the lid, strike a single key, and listen intently with her head tilted, as if the piano had said something she hadn''t quite caught. Then she would set the hammer on a tuning pin and turn it so slightly that I couldn''t see it move. She''d play the note again; occasionally she''d nod, but more often she''d frown and turn the pin again.
+
+For weeks, I heard nothing. Two strings that she said were "fighting" sounded identical to me. Then, one afternoon in a church basement, she played two strings together and asked me what I heard. I was about to say "nothing" when I noticed it: a faint, slow wobble, like ripples spreading across a pond. As she turned the pin, the wobble slowed, slowed, and vanished. The note rang out clean.
+
+"There," she said, watching my face rather than the piano. "Now you''re listening."
+
+On the drive home, I reached for the electronic tuner, meaning to ask whether it could hear the wobble too. She glanced over at me, and I put it back. I already knew what she would say, and for the first time, I thought I understood it.','The grandmother''s statement that machines "don''t hear the room" most likely suggests that she believes',NULL,'["electronic tuners are too expensive to use","her cousin''s gift was broken","tuning requires careful listening that a device cannot replace","most living rooms are too noisy for electronic machines to work properly"]',2,'She leaves the electronic tuner unused and tunes by listening closely, trusting her ear over a machine.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-796a0553e56e','HSPT','reading','mcq',3,'My grandmother tuned pianos for forty years, and the summer I turned fourteen, she decided I should learn. I was not enthusiastic. I had imagined a summer of sleeping late, not one of riding in her rattling van to strangers'' living rooms.
+
+Her tools fit in a worn leather case: a tuning hammer, a box of rubber wedges, and a tuning fork that she struck against her knee and held to her ear. She did not use the electronic tuner my cousin had given her for her birthday. It sat, still in its box, on the dashboard.
+
+"Machines hear the note," she told me. "They don''t hear the room."
+
+I didn''t know what that meant, and I suspected she didn''t either.
+
+At each house, she would lift the lid, strike a single key, and listen intently with her head tilted, as if the piano had said something she hadn''t quite caught. Then she would set the hammer on a tuning pin and turn it so slightly that I couldn''t see it move. She''d play the note again; occasionally she''d nod, but more often she''d frown and turn the pin again.
+
+For weeks, I heard nothing. Two strings that she said were "fighting" sounded identical to me. Then, one afternoon in a church basement, she played two strings together and asked me what I heard. I was about to say "nothing" when I noticed it: a faint, slow wobble, like ripples spreading across a pond. As she turned the pin, the wobble slowed, slowed, and vanished. The note rang out clean.
+
+"There," she said, watching my face rather than the piano. "Now you''re listening."
+
+On the drive home, I reached for the electronic tuner, meaning to ask whether it could hear the wobble too. She glanced over at me, and I put it back. I already knew what she would say, and for the first time, I thought I understood it.','The comparison of the sound to "ripples spreading across a pond" helps the reader understand that the wobble was',NULL,'["gentle and rhythmic","sharp and painful","loud and sudden","impossible to hear"]',0,'Ripples move outward softly and regularly, matching the "faint, slow wobble" the narrator finally noticed.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-66f60df4ad6b','HSPT','reading','mcq',3,'My grandmother tuned pianos for forty years, and the summer I turned fourteen, she decided I should learn. I was not enthusiastic. I had imagined a summer of sleeping late, not one of riding in her rattling van to strangers'' living rooms.
+
+Her tools fit in a worn leather case: a tuning hammer, a box of rubber wedges, and a tuning fork that she struck against her knee and held to her ear. She did not use the electronic tuner my cousin had given her for her birthday. It sat, still in its box, on the dashboard.
+
+"Machines hear the note," she told me. "They don''t hear the room."
+
+I didn''t know what that meant, and I suspected she didn''t either.
+
+At each house, she would lift the lid, strike a single key, and listen intently with her head tilted, as if the piano had said something she hadn''t quite caught. Then she would set the hammer on a tuning pin and turn it so slightly that I couldn''t see it move. She''d play the note again; occasionally she''d nod, but more often she''d frown and turn the pin again.
+
+For weeks, I heard nothing. Two strings that she said were "fighting" sounded identical to me. Then, one afternoon in a church basement, she played two strings together and asked me what I heard. I was about to say "nothing" when I noticed it: a faint, slow wobble, like ripples spreading across a pond. As she turned the pin, the wobble slowed, slowed, and vanished. The note rang out clean.
+
+"There," she said, watching my face rather than the piano. "Now you''re listening."
+
+On the drive home, I reached for the electronic tuner, meaning to ask whether it could hear the wobble too. She glanced over at me, and I put it back. I already knew what she would say, and for the first time, I thought I understood it.','Why does the grandmother watch the narrator''s face "rather than the piano"?',NULL,'["She has finished tuning and is bored.","She wants to see whether the narrator has heard the difference.","She is worried that the narrator is bored and is about to leave the church basement.","She cannot see the tuning pin clearly."]',1,'Her next words, "Now you''re listening," show she was checking whether the narrator had heard the wobble disappear.',1,0);
+INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-reading-8cacab95e3bc','HSPT','reading','mcq',3,'My grandmother tuned pianos for forty years, and the summer I turned fourteen, she decided I should learn. I was not enthusiastic. I had imagined a summer of sleeping late, not one of riding in her rattling van to strangers'' living rooms.
+
+Her tools fit in a worn leather case: a tuning hammer, a box of rubber wedges, and a tuning fork that she struck against her knee and held to her ear. She did not use the electronic tuner my cousin had given her for her birthday. It sat, still in its box, on the dashboard.
+
+"Machines hear the note," she told me. "They don''t hear the room."
+
+I didn''t know what that meant, and I suspected she didn''t either.
+
+At each house, she would lift the lid, strike a single key, and listen intently with her head tilted, as if the piano had said something she hadn''t quite caught. Then she would set the hammer on a tuning pin and turn it so slightly that I couldn''t see it move. She''d play the note again; occasionally she''d nod, but more often she''d frown and turn the pin again.
+
+For weeks, I heard nothing. Two strings that she said were "fighting" sounded identical to me. Then, one afternoon in a church basement, she played two strings together and asked me what I heard. I was about to say "nothing" when I noticed it: a faint, slow wobble, like ripples spreading across a pond. As she turned the pin, the wobble slowed, slowed, and vanished. The note rang out clean.
+
+"There," she said, watching my face rather than the piano. "Now you''re listening."
+
+On the drive home, I reached for the electronic tuner, meaning to ask whether it could hear the wobble too. She glanced over at me, and I put it back. I already knew what she would say, and for the first time, I thought I understood it.','By the end of the passage, the narrator has',NULL,'["begun to understand and value the grandmother''s way of working","decided to become a professional piano tuner","convinced the grandmother to use the electronic tuner","lost interest in learning about pianos"]',0,'The narrator puts the tuner back and says, "for the first time, I thought I understood it."',1,0);
 INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-math-5b200861792f','HSPT','math','mcq',1,NULL,'In the number 47,382.16, which digit is in the hundreds place?',NULL,'["7","3","1","8"]',1,'Reading left of the decimal point: 2 is in the ones place, 8 in the tens, and 3 in the hundreds place.',1,0);
 INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-math-89ad0eafaa15','HSPT','math','mcq',1,NULL,'What is 6,847.39 rounded to the nearest hundred?',NULL,'["6,850","6,800","6,847.4","6,900"]',1,'The tens digit is 4, which is less than 5, so 6,847.39 rounds down to 6,800.',1,0);
 INSERT OR IGNORE INTO questions (id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at) VALUES ('seed-hspt-math-e3a03a20ff3e','HSPT','math','mcq',1,NULL,'Which of the following is a prime number?',NULL,'["51","57","59","63"]',2,'51 = 3 × 17, 57 = 3 × 19, and 63 = 7 × 9, but 59 has no factors other than 1 and itself.',1,0);
