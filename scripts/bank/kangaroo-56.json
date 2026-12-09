@@ -796,11 +796,11 @@
   "difficulty": 8,
   "stem": "What is the smaller angle between the hour hand and the minute hand of a clock at 9:20?",
   "choices": [
-   "120",
-   "140",
-   "150",
-   "155",
-   "160"
+   "120°",
+   "140°",
+   "150°",
+   "155°",
+   "160°"
   ],
   "answer": 4,
   "explanation": "At 9:20 the minute hand points at 4 (120°) and the hour hand has moved a third of the way from 9 to 10 (280°). The difference is 160°."
