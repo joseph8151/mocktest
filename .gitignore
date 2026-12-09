@@ -4,3 +4,5 @@ node_modules
 *.log
 wrangler.local.jsonc
 public/index.html.*.tmp
+/sheet*.png
+/*.png

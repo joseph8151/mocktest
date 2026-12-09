@@ -1,0 +1,1905 @@
+[
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "1부터 300까지의 자연수 중에서 4의 배수이지만 6의 배수는 아닌 수는 모두 몇 개입니까?",
+  "choices": [
+   "50"
+  ],
+  "explanation": "4의 배수는 75개이고, 그중 4와 6의 공배수(12의 배수)가 25개이므로 75 - 25 = 50(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "어떤 수에 3/4을 곱해야 할 것을 잘못하여 3/4으로 나누었더니 16이 되었습니다. 바르게 계산한 값을 구하시오.",
+  "choices": [
+   "9"
+  ],
+  "explanation": "어떤 수는 16 × 3/4 = 12이므로 바르게 계산하면 12 × 3/4 = 9입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "형과 동생이 구슬 120개를 5 : 3으로 나누어 가졌습니다. 두 사람이 가진 구슬 수가 같아지려면 형이 동생에게 구슬을 몇 개 주어야 합니까?",
+  "choices": [
+   "15"
+  ],
+  "explanation": "형은 120 × 5/8 = 75(개), 동생은 45개를 가졌으므로 차이 30개의 절반인 15개를 주면 됩니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "모서리가 36개인 각기둥이 있습니다. 이 각기둥의 꼭짓점의 수와 면의 수의 합을 구하시오.",
+  "choices": [
+   "38"
+  ],
+  "explanation": "밑면이 n각형인 각기둥의 모서리는 3n개이므로 n = 12입니다. 꼭짓점 24개, 면 14개이므로 합은 38입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "면의 수와 꼭짓점의 수의 합이 22인 각뿔이 있습니다. 이 각뿔의 모서리는 몇 개입니까?",
+  "choices": [
+   "20"
+  ],
+  "explanation": "밑면이 n각형인 각뿔은 면 (n + 1)개, 꼭짓점 (n + 1)개이므로 2n + 2 = 22에서 n = 10입니다. 모서리는 2n = 20(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "가로 12 cm, 세로 18 cm, 높이 30 cm인 직육면체 모양의 나무토막을 남김없이 잘라 크기가 같은 정육면체 여러 개를 만들려고 합니다. 정육면체를 가능한 한 크게 만들 때, 정육면체는 모두 몇 개가 됩니까?",
+  "choices": [
+   "30"
+  ],
+  "explanation": "12, 18, 30의 최대공약수는 6이므로 한 모서리가 6 cm인 정육면체를 만듭니다. 2 × 3 × 5 = 30(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "그림과 같이 한 변이 20 cm인 정사각형 안에 꼭 맞는 원을 그렸습니다. 색칠한 부분의 넓이는 몇 cm²입니까? (원주율: 3.14)",
+  "choices": [
+   "86"
+  ],
+  "explanation": "정사각형 넓이 400 cm²에서 반지름 10 cm인 원의 넓이 10 × 10 × 3.14 = 314(cm²)를 빼면 86 cm²입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 205\" width=\"240\" height=\"205\" font-family=\"sans-serif\"><path d=\"M30 15h160v160h-160z M110 15 a80 80 0 1 0 0.01 0z\" fill=\"#c9d1de\" fill-rule=\"evenodd\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"110\" y=\"191\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">20 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "분수 1/7을 소수로 나타내면 0.142857142857…과 같이 숫자가 되풀이됩니다. 소수점 아래 100번째 자리의 숫자를 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "142857의 6개 숫자가 반복되고 100 = 6 × 16 + 4이므로 100번째 숫자는 네 번째 숫자인 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "원가가 8000원인 물건에 원가의 25 %만큼 이익을 붙여 정가를 정했습니다. 이 물건을 정가의 10 %를 할인하여 팔았다면 이익은 몇 원입니까?",
+  "choices": [
+   "1000"
+  ],
+  "explanation": "정가는 8000 × 1.25 = 10000(원), 판매 가격은 10000 × 0.9 = 9000(원)이므로 이익은 1000원입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "100 이하의 자연수 중에서 약수가 정확히 3개인 수는 모두 몇 개입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "약수가 3개인 수는 소수의 제곱수입니다. 4, 9, 25, 49의 4개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "올해 아버지의 나이는 42세이고 딸의 나이는 12세입니다. 아버지의 나이가 딸의 나이의 2.5배가 되는 것은 몇 년 후입니까?",
+  "choices": [
+   "8"
+  ],
+  "explanation": "□년 후 42 + □ = 2.5 × (12 + □)이므로 12 = 1.5 × □, □ = 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "시계가 3시 40분을 가리키고 있습니다. 시계의 긴바늘과 짧은바늘이 이루는 작은 쪽의 각은 몇 도입니까?",
+  "choices": [
+   "130"
+  ],
+  "explanation": "긴바늘은 12시 방향에서 240°, 짧은바늘은 90° + 40 × 0.5° = 110°에 있으므로 두 바늘 사이의 각은 130°입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "어느 해 3월 1일은 수요일입니다. 이 해 3월에 있는 금요일의 날짜를 모두 더하면 얼마입니까?",
+  "choices": [
+   "85"
+  ],
+  "explanation": "3월의 금요일은 3일, 10일, 17일, 24일, 31일이므로 합은 85입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "다음과 같은 규칙으로 수를 늘어놓았습니다. 20번째 수를 구하시오.\n2, 5, 10, 17, 26, 37, …",
+  "choices": [
+   "401"
+  ],
+  "explanation": "n번째 수는 n × n + 1입니다. 20번째 수는 20 × 20 + 1 = 401입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "숫자 카드 0, 1, 2, 3, 4 중에서 서로 다른 3장을 골라 세 자리 수를 만들려고 합니다. 만들 수 있는 짝수는 모두 몇 개입니까?",
+  "choices": [
+   "30"
+  ],
+  "explanation": "일의 자리가 0이면 4 × 3 = 12(개), 2 또는 4이면 각각 3 × 3 = 9(개)이므로 12 + 18 = 30(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "준서의 다섯 과목 시험 점수의 평균은 84점입니다. 수학을 뺀 네 과목의 평균이 81점이라면 수학 점수는 몇 점입니까?",
+  "choices": [
+   "96"
+  ],
+  "explanation": "다섯 과목 총점은 420점, 네 과목 총점은 324점이므로 수학은 420 - 324 = 96(점)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "길이가 200 m인 기차가 1초에 25 m를 가는 빠르기로 길이가 800 m인 터널을 지나려고 합니다. 기차의 맨 앞이 터널에 들어가기 시작해서 기차 전체가 터널을 완전히 빠져나올 때까지 몇 초가 걸립니까?",
+  "choices": [
+   "40"
+  ],
+  "explanation": "기차가 움직여야 하는 거리는 800 + 200 = 1000(m)이므로 1000 ÷ 25 = 40(초)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "물 5 1/4 L를 한 병에 3/8 L씩 남김없이 나누어 담으려고 합니다. 병은 몇 개 필요합니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "5 1/4 ÷ 3/8 = 21/4 × 8/3 = 14(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "소금 36 g이 녹아 있는 소금물 300 g이 있습니다. 이 소금물에 물을 더 부어 진하기가 8 %인 소금물을 만들려면 물을 몇 g 더 부어야 합니까?",
+  "choices": [
+   "150"
+  ],
+  "explanation": "진하기 8 %인 소금물의 무게는 36 ÷ 0.08 = 450(g)이므로 물을 450 - 300 = 150(g) 더 붓습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "겉넓이가 150 cm²인 정육면체가 있습니다. 이 정육면체의 부피는 몇 cm³입니까?",
+  "choices": [
+   "125"
+  ],
+  "explanation": "한 면의 넓이는 150 ÷ 6 = 25(cm²)이므로 한 모서리는 5 cm이고, 부피는 5 × 5 × 5 = 125(cm³)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "1부터 99까지의 자연수를 모두 쓸 때, 숫자 7은 모두 몇 번 쓰게 됩니까?",
+  "choices": [
+   "20"
+  ],
+  "explanation": "일의 자리에 7이 10번(7, 17, …, 97), 십의 자리에 7이 10번(70~79) 쓰이므로 20번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "2부터 10까지의 자연수를 한 번씩 써넣어 가로, 세로, 대각선에 놓인 세 수의 합이 모두 같도록 3 × 3 칸을 채우려고 합니다. 네 귀퉁이 칸에 들어가는 수의 합을 구하시오.",
+  "choices": [
+   "24"
+  ],
+  "explanation": "한 줄의 합은 (2 + 3 + … + 10) ÷ 3 = 18이고 가운데 수는 18 ÷ 3 = 6입니다. 마주 보는 귀퉁이 두 수의 합이 18 - 6 = 12이므로 네 귀퉁이의 합은 24입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "지름이 30 m인 원 모양의 산책로를 따라 10바퀴를 걸었습니다. 걸은 거리는 모두 몇 m입니까? (원주율: 3.14)",
+  "choices": [
+   "942"
+  ],
+  "explanation": "한 바퀴는 30 × 3.14 = 94.2(m)이므로 10바퀴는 942 m입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "톱니가 24개인 톱니바퀴 가와 톱니가 36개인 톱니바퀴 나가 서로 맞물려 돌고 있습니다. 가가 30바퀴 도는 동안 나는 몇 바퀴 돕니까?",
+  "choices": [
+   "20"
+  ],
+  "explanation": "맞물린 톱니 수는 24 × 30 = 720(개)이므로 나는 720 ÷ 36 = 20(바퀴) 돕니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "어느 정류장에서 버스 가는 12분마다, 버스 나는 18분마다 출발합니다. 오전 7시에 두 버스가 동시에 출발했다면, 오전 7시부터 낮 12시까지 두 버스가 동시에 출발하는 것은 오전 7시를 포함하여 모두 몇 번입니까?",
+  "choices": [
+   "9"
+  ],
+  "explanation": "두 버스는 12와 18의 최소공배수인 36분마다 동시에 출발합니다. 300분 동안 0, 36, …, 288분의 9번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "어느 학교 6학년 학생 400명이 가장 좋아하는 과목을 조사하여 나타낸 띠그래프입니다. 수학을 좋아하는 학생은 국어를 좋아하는 학생보다 몇 명 더 많습니까?",
+  "choices": [
+   "60"
+  ],
+  "explanation": "수학은 400 × 0.35 = 140(명), 국어는 400 × 0.20 = 80(명)이므로 60명 더 많습니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 105\" width=\"400\" height=\"105\" font-family=\"sans-serif\"><rect x=\"20\" y=\"30\" width=\"126\" height=\"60\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"83\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">수학</text><text x=\"83\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">(35 %)</text><rect x=\"146\" y=\"30\" width=\"90\" height=\"60\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"191\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">과학</text><text x=\"191\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">(25 %)</text><rect x=\"236\" y=\"30\" width=\"72\" height=\"60\" fill=\"#f2dbe1\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"272\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">국어</text><text x=\"272\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">(20 %)</text><rect x=\"308\" y=\"30\" width=\"72\" height=\"60\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"344\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">기타</text><text x=\"344\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">(20 %)</text><text x=\"20\" y=\"15\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">0</text><text x=\"380\" y=\"15\" font-size=\"13\" text-anchor=\"end\" dominant-baseline=\"middle\" fill=\"#000\">100 (%)</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "7로 나누면 나머지가 3이고, 9로 나누면 나머지가 5인 세 자리 수 중에서 가장 작은 수를 구하시오.",
+  "choices": [
+   "122"
+  ],
+  "explanation": "이 수에 4를 더하면 7과 9의 공배수, 즉 63의 배수가 됩니다. 63 × 2 - 4 = 122입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "각 자리 숫자의 합이 10인 세 자리 수는 모두 몇 개입니까?",
+  "choices": [
+   "54"
+  ],
+  "explanation": "백의 자리 숫자가 1, 2, …, 9일 때 나머지 두 자리 숫자의 합이 9, 8, …, 1이 되는 경우가 각각 10, 9, …, 2가지이므로 모두 54개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "정육각형의 한 내각의 크기와 정팔각형의 한 내각의 크기의 합은 몇 도입니까?",
+  "choices": [
+   "255"
+  ],
+  "explanation": "정육각형의 한 내각은 720° ÷ 6 = 120°, 정팔각형의 한 내각은 1080° ÷ 8 = 135°이므로 합은 255°입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "그림과 같이 삼각형의 한 꼭짓점에서 마주 보는 변으로 선분 3개를 그었습니다. 그림에서 찾을 수 있는 크고 작은 삼각형은 모두 몇 개입니까?",
+  "choices": [
+   "10"
+  ],
+  "explanation": "밑변 위의 5개의 점 중 2개를 고르면 삼각형이 하나씩 정해지므로 5 × 4 ÷ 2 = 10(개)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"sans-serif\"><polygon points=\"180,15 30,185 330,185\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"180\" y1=\"15\" x2=\"90\" y2=\"185\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"180\" y1=\"15\" x2=\"175\" y2=\"185\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"180\" y1=\"15\" x2=\"260\" y2=\"185\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "그림은 크기가 같은 정사각형 12개를 가로 4칸, 세로 3칸으로 붙여 놓은 것입니다. 그림에서 찾을 수 있는 크고 작은 직사각형은 모두 몇 개입니까? (정사각형도 직사각형으로 셉니다.)",
+  "choices": [
+   "60"
+  ],
+  "explanation": "세로선 5개 중 2개, 가로선 4개 중 2개를 고르면 직사각형이 하나 정해지므로 10 × 6 = 60(개)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 170\" width=\"220\" height=\"170\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"10\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"110\" y=\"10\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"160\" y=\"10\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"10\" y=\"60\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"60\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"110\" y=\"60\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"160\" y=\"60\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"10\" y=\"110\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"110\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"110\" y=\"110\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"160\" y=\"110\" width=\"50\" height=\"50\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "정가가 10000원인 필통을 정가의 20 %만큼 할인하고, 할인된 가격에서 다시 10 %를 할인하여 팔았습니다. 필통의 판매 가격은 몇 원입니까?",
+  "choices": [
+   "7200"
+  ],
+  "explanation": "10000 × 0.8 = 8000(원), 8000 × 0.9 = 7200(원)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "500원짜리, 100원짜리, 50원짜리 동전이 각각 충분히 있습니다. 이 동전들로 1000원을 만드는 방법은 모두 몇 가지입니까? (사용하지 않는 동전이 있어도 됩니다.)",
+  "choices": [
+   "18"
+  ],
+  "explanation": "500원을 2개 쓰면 1가지, 1개 쓰면 남은 500원을 100원 0~5개와 50원으로 채우는 6가지, 쓰지 않으면 100원 0~10개와 50원으로 채우는 11가지이므로 모두 18가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "어떤 일을 하는 데 지호 혼자서는 12일, 서아 혼자서는 6일이 걸립니다. 두 사람이 함께 매일 일한다면 이 일을 끝내는 데 며칠이 걸립니까? (두 사람이 하루에 하는 일의 양은 각각 일정합니다.)",
+  "choices": [
+   "4"
+  ],
+  "explanation": "하루에 지호는 1/12, 서아는 1/6을 하므로 함께 1/12 + 1/6 = 1/4을 합니다. 4일이 걸립니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "하루에 3분씩 일정하게 늦게 가는 바늘 시계가 있습니다. 이 시계를 정확한 시각에 맞추어 놓았을 때, 이 시계가 처음으로 다시 정확한 시각을 가리키는 것은 며칠 후입니까?",
+  "choices": [
+   "240"
+  ],
+  "explanation": "바늘 시계는 12시간(720분) 늦어지면 다시 같은 시각을 가리킵니다. 720 ÷ 3 = 240(일) 후입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "길이가 7.5 m인 리본을 0.35 m씩 잘라 가능한 한 많은 조각을 만들었습니다. 자르고 남은 리본은 몇 cm입니까?",
+  "choices": [
+   "15"
+  ],
+  "explanation": "7.5 ÷ 0.35 = 21 …(나머지 0.15)이므로 21조각을 만들고 0.15 m = 15 cm가 남습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "안치수가 가로 40 cm, 세로 25 cm인 직육면체 모양의 수조에 물이 12 cm 높이까지 들어 있습니다. 이 수조에 돌을 완전히 잠기게 넣었더니 물의 높이가 15 cm가 되었습니다. 돌의 부피는 몇 cm³입니까? (물은 넘치지 않았습니다.)",
+  "choices": [
+   "3000"
+  ],
+  "explanation": "늘어난 물의 높이 3 cm만큼의 부피가 돌의 부피이므로 40 × 25 × 3 = 3000(cm³)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "밑면의 반지름이 5 cm이고 높이가 20 cm인 원기둥의 전개도를 그렸습니다. 전개도에서 옆면인 직사각형의 넓이는 몇 cm²입니까? (원주율: 3.14)",
+  "choices": [
+   "628"
+  ],
+  "explanation": "옆면의 가로는 밑면의 둘레 10 × 3.14 = 31.4(cm), 세로는 20 cm이므로 넓이는 628 cm²입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "십의 자리 숫자가 일의 자리 숫자보다 큰 두 자리 수가 있습니다. 이 수와 십의 자리 숫자와 일의 자리 숫자를 바꾼 수의 합이 132일 때, 처음 수가 될 수 있는 수는 모두 몇 개입니까?",
+  "choices": [
+   "3"
+  ],
+  "explanation": "두 수의 합은 11 × (두 숫자의 합)이므로 두 숫자의 합은 12입니다. 93, 84, 75의 3개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "바둑돌을 정사각형 모양의 둘레에만 놓으려고 합니다. 한 변에 바둑돌을 15개씩 놓는다면 필요한 바둑돌은 모두 몇 개입니까? (네 꼭짓점에는 바둑돌이 1개씩 놓입니다.)",
+  "choices": [
+   "56"
+  ],
+  "explanation": "15 × 4에서 두 번씩 센 꼭짓점 4개를 빼면 60 - 4 = 56(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "두 자연수의 합은 84이고 두 수의 비는 3 : 4입니다. 두 수의 곱을 구하시오.",
+  "choices": [
+   "1728"
+  ],
+  "explanation": "두 수는 84 × 3/7 = 36, 84 × 4/7 = 48이므로 곱은 1728입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "가람, 나래, 다솜, 라온, 마루 다섯 명이 달리기를 하였습니다. 같은 순위는 없고, 다음을 모두 알고 있을 때 다솜은 몇 등입니까?\n· 라온은 가람보다 먼저 들어왔습니다.\n· 나래는 마루 바로 다음에 들어왔습니다.\n· 다솜은 라온보다 늦게, 나래보다 먼저 들어왔습니다.\n· 가람은 2등도 아니고 꼴찌도 아닙니다.",
+  "choices": [
+   "2"
+  ],
+  "explanation": "마루와 나래는 붙어 있고 다솜은 그보다 앞서므로 라온, 다솜, 마루·나래 순서가 정해집니다. 가람이 꼴찌가 아니므로 마루·나래가 4, 5등, 라온이 1등이고, 가람이 2등이 아니므로 다솜이 2등입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "다음 식을 계산한 값을 기약분수로 나타내었을 때, 분모와 분자의 합을 구하시오.\n1/(1×2) + 1/(2×3) + 1/(3×4) + … + 1/(9×10)",
+  "choices": [
+   "19"
+  ],
+  "explanation": "1/(n × (n+1)) = 1/n - 1/(n+1)이므로 합은 1 - 1/10 = 9/10입니다. 9 + 10 = 19입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "그림과 같이 가로, 세로의 간격이 각각 1 cm인 점 종이 위에 점들을 이어 도형을 그렸습니다. 이 도형의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "13"
+  ],
+  "explanation": "도형을 둘러싼 가로 5 cm, 세로 4 cm인 직사각형의 넓이 20 cm²에서 네 귀퉁이의 삼각형 넓이 1.5 + 2 + 2 + 1.5 = 7(cm²)을 빼면 13 cm²입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 240\" width=\"290\" height=\"240\" font-family=\"sans-serif\"><circle cx=\"20\" cy=\"20\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"70\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"120\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"170\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"220\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"20\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"70\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"120\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"170\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"220\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"20\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"70\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"120\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"170\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"220\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"20\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"70\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"120\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"170\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"220\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"20\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"70\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"120\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"170\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"220\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"20\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"70\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"120\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"170\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"220\" r=\"3\" fill=\"#888\" stroke=\"#888\" stroke-width=\"2\"/><polygon points=\"20,170 170,220 270,120 170,20 70,20\" fill=\"#f2dbe1\" stroke=\"#b31942\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "마주 보는 두 면의 눈의 수의 합이 7인 주사위 3개를 바닥 위에 세로로 쌓았습니다. 맨 위 주사위의 윗면의 눈이 5일 때, 바닥에 닿은 면과 주사위끼리 맞닿은 면을 모두 합한 5개의 면의 눈의 수의 합을 구하시오.",
+  "choices": [
+   "16"
+  ],
+  "explanation": "맨 위 주사위의 아랫면은 2, 가운데 주사위의 윗면과 아랫면의 합은 7, 맨 아래 주사위의 윗면과 아랫면의 합은 7이므로 2 + 7 + 7 = 16입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "한 모서리가 4 cm인 정육면체의 겉면 전체에 색을 칠한 후, 한 모서리가 1 cm인 정육면체 64개로 잘랐습니다. 두 면에만 색이 칠해진 작은 정육면체는 모두 몇 개입니까?",
+  "choices": [
+   "24"
+  ],
+  "explanation": "두 면이 칠해진 정육면체는 모서리 위에 꼭짓점을 빼고 놓여 있으므로 12 × (4 - 2) = 24(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "7을 100번 곱한 수의 일의 자리 숫자를 구하시오.",
+  "choices": [
+   "1"
+  ],
+  "explanation": "7의 거듭제곱의 일의 자리는 7, 9, 3, 1이 반복되고 100은 4로 나누어떨어지므로 1입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "연속하는 세 자연수의 합이 135일 때, 세 수 중에서 가장 큰 수를 구하시오.",
+  "choices": [
+   "46"
+  ],
+  "explanation": "가운데 수는 135 ÷ 3 = 45이므로 가장 큰 수는 46입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "모임에 온 8명이 서로 한 번씩 빠짐없이 악수를 하였습니다. 악수는 모두 몇 번 하였습니까?",
+  "choices": [
+   "28"
+  ],
+  "explanation": "8명 중 2명을 고르는 방법의 수와 같으므로 8 × 7 ÷ 2 = 28(번)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "그림과 같이 반지름이 10 cm인 원 안에 네 꼭짓점이 원 위에 있는 정사각형을 그렸습니다. 정사각형의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "200"
+  ],
+  "explanation": "정사각형의 대각선은 원의 지름 20 cm이므로 넓이는 20 × 20 ÷ 2 = 200(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"220\" height=\"210\" font-family=\"sans-serif\"><circle cx=\"110\" cy=\"105\" r=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"110,15 200,105 110,195 20,105\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"110\" y1=\"105\" x2=\"200\" y2=\"105\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"105\" r=\"3\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"155\" y=\"119\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">10 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "어느 마을 사람 중 3/8이 어린이이고, 어린이가 아닌 사람 중 40 %가 노인입니다. 노인이 100명일 때, 이 마을의 어린이는 몇 명입니까?",
+  "choices": [
+   "150"
+  ],
+  "explanation": "어린이가 아닌 사람은 100 ÷ 0.4 = 250(명)이고 이는 전체의 5/8이므로 전체는 400명, 어린이는 400 × 3/8 = 150(명)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "밑면이 한 변 3 cm인 정삼각형이고 높이가 5 cm인 삼각기둥이 있습니다. 이 삼각기둥의 모든 모서리의 길이의 합은 몇 cm입니까?",
+  "choices": [
+   "33"
+  ],
+  "explanation": "밑면의 모서리 6개는 3 cm씩 18 cm, 옆면의 모서리 3개는 5 cm씩 15 cm이므로 합은 33 cm입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "그림과 같이 바둑돌을 삼각형 모양으로 늘어놓고 있습니다. 15번째 모양에 놓이는 바둑돌은 모두 몇 개입니까?",
+  "choices": [
+   "120"
+  ],
+  "explanation": "n번째 모양의 바둑돌은 1 + 2 + … + n개입니다. 15번째는 15 × 16 ÷ 2 = 120(개)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\" width=\"400\" height=\"140\" font-family=\"sans-serif\"><circle cx=\"20\" cy=\"25\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"20\" y=\"125\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">1번째</text><circle cx=\"93\" cy=\"25\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"47\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"47\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"93\" y=\"125\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">2번째</text><circle cx=\"188\" cy=\"25\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"177\" cy=\"47\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"199\" cy=\"47\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"166\" cy=\"69\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"69\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"69\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"188\" y=\"125\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">3번째</text><circle cx=\"305\" cy=\"25\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"294\" cy=\"47\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"316\" cy=\"47\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"283\" cy=\"69\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"305\" cy=\"69\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"327\" cy=\"69\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"272\" cy=\"91\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"294\" cy=\"91\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"316\" cy=\"91\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"338\" cy=\"91\" r=\"8\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"305\" y=\"125\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">4번째</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "□ 안에 들어갈 수 있는 자연수는 모두 몇 개입니까?\n1/3 < □/24 < 5/8",
+  "choices": [
+   "6"
+  ],
+  "explanation": "1/3 = 8/24, 5/8 = 15/24이므로 8 < □ < 15인 자연수 9, 10, 11, 12, 13, 14의 6개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "두 자연수의 최대공약수는 6이고 최소공배수는 72입니다. 두 수가 모두 두 자리 수일 때, 두 수의 차를 구하시오.",
+  "choices": [
+   "6"
+  ],
+  "explanation": "두 수를 6 × a, 6 × b(a, b는 서로소)라 하면 a × b = 12이므로 (1, 12), (3, 4)입니다. 둘 다 두 자리 수인 경우는 18과 24이므로 차는 6입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "그림과 같이 크기가 같은 정사각형 4개를 겹치지 않게 이어 붙여 만든 도형의 둘레가 80 cm입니다. 정사각형 한 개의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "64"
+  ],
+  "explanation": "도형의 둘레는 정사각형 한 변의 10배이므로 한 변은 8 cm, 넓이는 64 cm²입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\" font-family=\"sans-serif\"><rect x=\"20\" y=\"20\" width=\"60\" height=\"60\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"80\" y=\"20\" width=\"60\" height=\"60\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"80\" y=\"80\" width=\"60\" height=\"60\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"140\" y=\"80\" width=\"60\" height=\"60\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 16,
+  "kind": "num",
+  "stem": "하윤이는 가지고 있던 사탕의 1/2을 동생에게 주고, 남은 사탕의 1/3을 친구에게 주었더니 16개가 남았습니다. 하윤이가 처음 가지고 있던 사탕은 몇 개입니까?",
+  "choices": [
+   "48"
+  ],
+  "explanation": "친구에게 주기 전에는 16 ÷ 2/3 = 24(개), 동생에게 주기 전에는 24 × 2 = 48(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "1부터 1000까지의 자연수 중에서 숫자 0이 한 번이라도 들어 있는 수는 모두 몇 개입니까?",
+  "choices": [
+   "181"
+  ],
+  "explanation": "두 자리 수에서 9개, 세 자리 수에서 900 - 9 × 9 × 9 = 171개, 그리고 1000의 1개이므로 9 + 171 + 1 = 181(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "약수가 정확히 12개인 자연수 중에서 가장 작은 수를 구하시오.",
+  "choices": [
+   "60"
+  ],
+  "explanation": "60 = 2 × 2 × 3 × 5의 약수는 (2 + 1) × (1 + 1) × (1 + 1) = 12개이고, 이보다 작은 수 중에는 약수가 12개인 수가 없습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "어느 날 0시부터 다음 날 0시가 되기 직전까지 24시간 동안, 시계의 긴바늘과 짧은바늘이 이루는 각이 정확히 90°가 되는 것은 모두 몇 번입니까?",
+  "choices": [
+   "44"
+  ],
+  "explanation": "긴바늘은 짧은바늘보다 1분에 5.5°씩 더 돌아 24시간 동안 22바퀴를 더 돕니다. 한 바퀴마다 직각이 2번씩 생기므로 44번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "계단을 한 번에 1칸 또는 2칸씩 오를 수 있습니다. 계단 10칸을 오르는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "89"
+  ],
+  "explanation": "n칸을 오르는 방법의 수는 (n - 1)칸과 (n - 2)칸의 방법의 수의 합입니다. 1, 2, 3, 5, 8, 13, 21, 34, 55, 89이므로 89가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림과 같은 바둑판 모양의 길이 있습니다. 가에서 나까지 가장 짧은 길로 가려고 하는데, ● 표시된 교차점은 공사 중이라 지날 수 없습니다. 가에서 나까지 가는 가장 짧은 길은 모두 몇 가지입니까?",
+  "choices": [
+   "66"
+  ],
+  "explanation": "공사 중인 점을 무시하면 9칸 중 오른쪽 5칸을 고르는 126가지이고, 그 점을 지나는 길은 6 × 10 = 60가지이므로 126 - 60 = 66(가지)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 280\" width=\"335\" height=\"280\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"250\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"250\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"250\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"195\" y1=\"30\" x2=\"195\" y2=\"250\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"250\" y1=\"30\" x2=\"250\" y2=\"250\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"305\" y1=\"30\" x2=\"305\" y2=\"250\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"30\" y1=\"30\" x2=\"305\" y2=\"30\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"30\" y1=\"85\" x2=\"305\" y2=\"85\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"30\" y1=\"140\" x2=\"305\" y2=\"140\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"30\" y1=\"195\" x2=\"305\" y2=\"195\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"30\" y1=\"250\" x2=\"305\" y2=\"250\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"140\" r=\"8\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"16\" y=\"264\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-weight=\"bold\">가</text><text x=\"319\" y=\"16\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-weight=\"bold\">나</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "한 모서리가 1 cm인 쌓기나무로 모양을 만들었습니다. 그림은 위에서 내려다본 모양에 각 자리에 쌓은 쌓기나무의 개수를 쓴 것입니다. 만든 모양의 겉넓이는 몇 cm²입니까? (바닥에 닿는 면도 겉넓이에 포함합니다.)",
+  "choices": [
+   "40"
+  ],
+  "explanation": "위와 아래에서 보이는 면이 7개씩 14개, 앞과 뒤로 드러나는 면이 12개, 왼쪽과 오른쪽으로 드러나는 면이 14개이므로 겉넓이는 14 + 12 + 14 = 40(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 176\" width=\"176\" height=\"176\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"52\" height=\"52\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"36\" y=\"37\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">3</text><rect x=\"62\" y=\"10\" width=\"52\" height=\"52\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"88\" y=\"37\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">1</text><rect x=\"114\" y=\"10\" width=\"52\" height=\"52\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"140\" y=\"37\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">2</text><rect x=\"10\" y=\"62\" width=\"52\" height=\"52\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"36\" y=\"89\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">2</text><rect x=\"62\" y=\"62\" width=\"52\" height=\"52\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"88\" y=\"89\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">1</text><rect x=\"114\" y=\"62\" width=\"52\" height=\"52\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"140\" y=\"89\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">1</text><rect x=\"10\" y=\"114\" width=\"52\" height=\"52\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"36\" y=\"141\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">1</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "진하기가 10 %인 소금물 200 g과 진하기가 15 %인 소금물 300 g을 섞었습니다. 섞은 소금물의 진하기는 몇 %입니까?",
+  "choices": [
+   "13"
+  ],
+  "explanation": "소금의 양은 20 + 45 = 65(g)이고 소금물은 500 g이므로 진하기는 65 ÷ 500 × 100 = 13(%)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림과 같이 한 변이 10 cm인 정사각형의 두 꼭짓점을 중심으로 하여 반지름이 10 cm인 원의 일부를 2개 그렸습니다. 색칠한 부분의 넓이는 몇 cm²입니까? (원주율: 3.14)",
+  "choices": [
+   "57"
+  ],
+  "explanation": "원의 1/4 넓이 78.5 cm²를 두 번 더하면 정사각형 넓이보다 색칠한 부분만큼 커지므로 78.5 × 2 - 100 = 57(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 215\" width=\"220\" height=\"215\" font-family=\"sans-serif\"><path d=\"M30 180 A160 160 0 0 1 190 20 A160 160 0 0 1 30 180z\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"20\" width=\"160\" height=\"160\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">10 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "갑과 을이 각각 300만 원과 500만 원을 투자하여 얻은 이익 240만 원을 투자한 금액의 비로 나누어 가지기로 했습니다. 을이 받는 이익은 몇 만 원입니까?",
+  "choices": [
+   "150"
+  ],
+  "explanation": "300 : 500 = 3 : 5이므로 을은 240 × 5/8 = 150(만 원)을 받습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "길이가 180 m이고 1초에 20 m를 가는 기차와, 길이가 220 m이고 1초에 30 m를 가는 기차가 서로 마주 보고 달리고 있습니다. 두 기차의 맨 앞이 만난 때부터 맨 뒤가 서로 완전히 지나칠 때까지 몇 초가 걸립니까?",
+  "choices": [
+   "8"
+  ],
+  "explanation": "두 기차가 1초에 50 m씩 가까워지고 지나쳐야 할 거리는 180 + 220 = 400(m)이므로 8초입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "빈 물통을 가득 채우는 데 수도관 가만 틀면 20분, 수도관 나만 틀면 30분이 걸리고, 가득 찬 물통을 배수관 다만 열어 비우는 데 15분이 걸립니다. 빈 물통에 가, 나, 다를 동시에 열어 두면 물통이 가득 차는 데 몇 분이 걸립니까?",
+  "choices": [
+   "60"
+  ],
+  "explanation": "1분에 1/20 + 1/30 - 1/15 = 1/60씩 차므로 60분이 걸립니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림과 같이 막대를 사용하여 0부터 9까지의 숫자를 나타냅니다. 막대를 모두 12개 사용하여 나타낼 수 있는 두 자리 수는 모두 몇 개입니까?",
+  "choices": [
+   "12"
+  ],
+  "explanation": "십의 자리와 일의 자리 막대 수의 합이 12인 경우를 셉니다. (6, 6)이면 십의 자리 6, 9와 일의 자리 0, 6, 9로 6개, (5, 7)이면 28, 38, 58의 3개, (7, 5)이면 82, 83, 85의 3개이므로 모두 12개입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 160\" width=\"400\" height=\"160\" font-family=\"sans-serif\"><line x1=\"14\" y1=\"14\" x2=\"36\" y2=\"14\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"36\" y1=\"14\" x2=\"36\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"36\" y1=\"36\" x2=\"36\" y2=\"58\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"14\" y1=\"58\" x2=\"36\" y2=\"58\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"14\" y1=\"36\" x2=\"14\" y2=\"58\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"62\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(6개)</text><line x1=\"112\" y1=\"14\" x2=\"112\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"112\" y1=\"36\" x2=\"112\" y2=\"58\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"138\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(2개)</text><line x1=\"166\" y1=\"14\" x2=\"188\" y2=\"14\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"188\" y1=\"14\" x2=\"188\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"166\" y1=\"36\" x2=\"188\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"166\" y1=\"36\" x2=\"166\" y2=\"58\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"166\" y1=\"58\" x2=\"188\" y2=\"58\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"214\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(5개)</text><line x1=\"242\" y1=\"14\" x2=\"264\" y2=\"14\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"264\" y1=\"14\" x2=\"264\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"242\" y1=\"36\" x2=\"264\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"264\" y1=\"36\" x2=\"264\" y2=\"58\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"242\" y1=\"58\" x2=\"264\" y2=\"58\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"290\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(5개)</text><line x1=\"318\" y1=\"14\" x2=\"318\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"318\" y1=\"36\" x2=\"340\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"340\" y1=\"14\" x2=\"340\" y2=\"36\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"340\" y1=\"36\" x2=\"340\" y2=\"58\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"366\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(4개)</text><line x1=\"14\" y1=\"90\" x2=\"36\" y2=\"90\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"14\" y1=\"90\" x2=\"14\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"14\" y1=\"112\" x2=\"36\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"36\" y1=\"112\" x2=\"36\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"14\" y1=\"134\" x2=\"36\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"62\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(5개)</text><line x1=\"90\" y1=\"90\" x2=\"112\" y2=\"90\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"90\" y1=\"90\" x2=\"90\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"90\" y1=\"112\" x2=\"112\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"90\" y1=\"112\" x2=\"90\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"90\" y1=\"134\" x2=\"112\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"112\" y1=\"112\" x2=\"112\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"138\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(6개)</text><line x1=\"166\" y1=\"90\" x2=\"188\" y2=\"90\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"188\" y1=\"90\" x2=\"188\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"188\" y1=\"112\" x2=\"188\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"214\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(3개)</text><line x1=\"242\" y1=\"90\" x2=\"264\" y2=\"90\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"264\" y1=\"90\" x2=\"264\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"264\" y1=\"112\" x2=\"264\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"242\" y1=\"134\" x2=\"264\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"242\" y1=\"112\" x2=\"242\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"242\" y1=\"90\" x2=\"242\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"242\" y1=\"112\" x2=\"264\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"290\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(7개)</text><line x1=\"318\" y1=\"90\" x2=\"340\" y2=\"90\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"340\" y1=\"90\" x2=\"340\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"340\" y1=\"112\" x2=\"340\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"318\" y1=\"134\" x2=\"340\" y2=\"134\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"318\" y1=\"90\" x2=\"318\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"318\" y1=\"112\" x2=\"340\" y2=\"112\" stroke=\"#0a1f44\" stroke-width=\"5\"/><text x=\"366\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">(6개)</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "3을 2026번 곱한 수를 7로 나눈 나머지를 구하시오.",
+  "choices": [
+   "4"
+  ],
+  "explanation": "3의 거듭제곱을 7로 나눈 나머지는 3, 2, 6, 4, 5, 1이 반복됩니다. 2026 = 6 × 337 + 4이므로 나머지는 네 번째 값인 4입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "1부터 100까지의 자연수를 모두 곱한 수는 일의 자리부터 0이 연속하여 몇 개 나옵니까?",
+  "choices": [
+   "24"
+  ],
+  "explanation": "곱에 들어 있는 5의 개수를 세면 5의 배수 20개와 25의 배수 4개에서 하나씩 더 있어 24개이고, 2는 충분히 많으므로 0은 24개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "밑면의 모양이 같은 각기둥과 각뿔이 있습니다. 각기둥의 모서리의 수와 각뿔의 꼭짓점의 수의 합이 49일 때, 각기둥의 면은 몇 개입니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "밑면이 n각형이면 3n + (n + 1) = 49이므로 n = 12입니다. 십이각기둥의 면은 12 + 2 = 14(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "가로 4 cm, 세로 6 cm, 높이 9 cm인 직육면체 모양의 상자를 같은 방향으로 빈틈없이 쌓아 가장 작은 정육면체를 만들려고 합니다. 상자는 몇 개 필요합니까?",
+  "choices": [
+   "216"
+  ],
+  "explanation": "4, 6, 9의 최소공배수는 36이므로 한 모서리가 36 cm인 정육면체를 만들고, 상자는 9 × 6 × 4 = 216(개)가 필요합니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "어느 학교 6학년 학생 중 60 %가 남학생입니다. 남학생의 25 %와 여학생의 40 %가 안경을 썼고, 안경을 쓴 학생은 모두 31명입니다. 이 학교 6학년 학생은 모두 몇 명입니까?",
+  "choices": [
+   "100"
+  ],
+  "explanation": "전체의 0.6 × 0.25 + 0.4 × 0.4 = 0.31이 안경을 썼으므로 전체는 31 ÷ 0.31 = 100(명)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "1부터 9까지의 숫자 카드가 한 장씩 있습니다. 이 중 3장을 골라 세 자리 수를 만들 때, 3의 배수는 모두 몇 개 만들 수 있습니까?",
+  "choices": [
+   "180"
+  ],
+  "explanation": "세 숫자의 합이 3의 배수이면 됩니다. 1~9를 3으로 나눈 나머지가 0, 1, 2인 묶음이 3장씩이므로 같은 묶음에서 3장 고르기 3가지, 묶음마다 1장씩 27가지로 30가지 조합이 있고, 각각 6개의 수를 만들므로 180개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "어느 해는 1년이 365일이고 1월 1일이 금요일입니다. 이 해에 13일이 금요일인 달은 모두 몇 개입니까?",
+  "choices": [
+   "1"
+  ],
+  "explanation": "1월 13일은 수요일이고, 각 달의 13일의 요일을 차례로 구하면 수, 토, 토, 화, 목, 일, 화, 금, 월, 수, 토, 월이므로 8월 한 번뿐입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "한 내각의 크기가 한 외각의 크기의 5배인 정다각형이 있습니다. 이 정다각형의 대각선은 모두 몇 개입니까?",
+  "choices": [
+   "54"
+  ],
+  "explanation": "한 외각은 180° ÷ 6 = 30°이므로 정십이각형입니다. 대각선은 12 × 9 ÷ 2 = 54(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "홀수를 다음과 같이 첫째 줄에 1개, 둘째 줄에 2개, 셋째 줄에 3개, …씩 차례로 늘어놓았습니다. 10번째 줄에 놓인 수들의 합을 구하시오.\n첫째 줄: 1\n둘째 줄: 3, 5\n셋째 줄: 7, 9, 11\n넷째 줄: 13, 15, 17, 19",
+  "choices": [
+   "1000"
+  ],
+  "explanation": "n번째 줄의 합은 n × n × n입니다(1, 8, 27, 64, …). 10번째 줄의 합은 1000입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림은 지름이 50 cm인 큰 반원과, 지름이 각각 10 cm, 15 cm, 25 cm인 작은 반원 3개로 이루어진 도형입니다. 굵은 선으로 된 도형의 둘레는 몇 cm입니까? (원주율: 3.14)",
+  "choices": [
+   "157"
+  ],
+  "explanation": "작은 반원 세 개의 호의 길이의 합은 지름의 합이 50 cm이므로 큰 반원의 호의 길이 50 × 3.14 ÷ 2 = 78.5(cm)와 같습니다. 둘레는 78.5 × 2 = 157(cm)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"400\" height=\"250\" font-family=\"sans-serif\"><path d=\"M40 190 A160 160 0 0 1 360 190 A80 80 0 0 1 200 190 A48 48 0 0 1 104 190 A32 32 0 0 1 40 190\" fill=\"#e3e8f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"72\" y=\"224\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">10</text><text x=\"152\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">15</text><text x=\"280\" y=\"244\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">25</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "밑면의 반지름이 6 cm인 원기둥 모양의 그릇에 물이 20 cm 높이로 들어 있습니다. 이 물을 모두 밑면의 반지름이 4 cm인 원기둥 모양의 빈 그릇에 옮겨 담으면 물의 높이는 몇 cm가 됩니까? (그릇은 충분히 높고, 두께는 생각하지 않습니다.)",
+  "choices": [
+   "45"
+  ],
+  "explanation": "물의 부피는 그대로이므로 높이는 20 × (6 × 6) ÷ (4 × 4) = 45(cm)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "겉모양이 같은 구슬 80개 중 1개만 다른 구슬보다 가볍고 나머지는 무게가 모두 같습니다. 양팔 저울을 사용하여 가벼운 구슬을 반드시 찾아내려면 저울을 최소 몇 번 사용해야 합니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "저울을 한 번 쓰면 왼쪽, 오른쪽, 올리지 않은 쪽의 세 묶음으로 나눌 수 있어 후보가 1/3로 줄어듭니다. 3번으로는 27개까지만 가능하고 4번이면 81개까지 가능하므로 4번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "서로 다른 숫자 가, 나, 다가 다음 식을 만족합니다. 세 자리 수 다가나를 구하시오. (가는 0이 아닙니다.)\n가나 × 가나 = 다가나",
+  "choices": [
+   "625"
+  ],
+  "explanation": "두 자리 수를 제곱한 값의 끝 두 자리가 자기 자신이 되어야 합니다. 25 × 25 = 625만 조건을 만족합니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "5명이 원탁에 둘러앉으려고 합니다. 민호와 수아가 반드시 이웃하여 앉는 방법은 모두 몇 가지입니까? (회전하여 같아지는 경우는 한 가지로 봅니다.)",
+  "choices": [
+   "12"
+  ],
+  "explanation": "민호와 수아를 한 사람으로 보면 4명이 원탁에 앉는 방법 3 × 2 × 1 = 6가지이고, 두 사람이 자리를 바꾸는 2가지를 곱하여 12가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림과 같이 5개의 영역으로 나누어진 정사각형이 있습니다. 서로 다른 4가지 색 중에서 골라 각 영역을 색칠하려고 합니다. 선으로 맞닿은 영역은 서로 다른 색을 칠할 때, 칠하는 방법은 모두 몇 가지입니까? (같은 색을 여러 번 써도 되고, 쓰지 않는 색이 있어도 됩니다.)",
+  "choices": [
+   "72"
+  ],
+  "explanation": "가운데 영역에 4가지, 바깥 네 영역은 나머지 3가지 색으로 고리 모양으로 이웃끼리 다르게 칠하는 18가지이므로 4 × 18 = 72(가지)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 220\" width=\"220\" height=\"220\" font-family=\"sans-serif\"><rect x=\"20\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f6f7fa\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"75\" y=\"75\" width=\"60\" height=\"60\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"20\" x2=\"75\" y2=\"75\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200\" y1=\"20\" x2=\"135\" y2=\"75\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"200\" x2=\"75\" y2=\"135\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200\" y1=\"200\" x2=\"135\" y2=\"135\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "집에서 할머니 댁까지 갈 때는 시속 60 km로, 같은 길로 돌아올 때는 시속 40 km로 자동차를 타고 왔습니다. 왕복하는 동안의 평균 속력은 시속 몇 km입니까?",
+  "choices": [
+   "48"
+  ],
+  "explanation": "편도를 120 km라 하면 갈 때 2시간, 올 때 3시간이 걸리므로 평균 속력은 240 ÷ 5 = 48입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "올해 어머니의 나이는 아들의 나이의 4배입니다. 5년 후에는 어머니의 나이가 아들의 나이의 3배가 됩니다. 올해 어머니의 나이는 몇 세입니까?",
+  "choices": [
+   "40"
+  ],
+  "explanation": "아들의 나이를 □라 하면 4 × □ + 5 = 3 × (□ + 5)이므로 □ = 10이고, 어머니는 40세입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "어떤 자연수로 100을 나누면 나머지가 4이고, 150을 나누면 나머지가 6입니다. 이러한 자연수 중에서 가장 큰 수를 구하시오.",
+  "choices": [
+   "48"
+  ],
+  "explanation": "어떤 수는 96과 144의 공약수 중 6보다 큰 수이므로 가장 큰 것은 최대공약수 48입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "가로 65 cm, 세로 25 cm인 직사각형 종이에서 가능한 한 큰 정사각형을 잘라 내는 일을 반복합니다. 남은 종이가 없을 때까지 잘라 내면 정사각형은 모두 몇 개가 생깁니까?",
+  "choices": [
+   "6"
+  ],
+  "explanation": "한 변 25 cm 2개, 15 cm 1개, 10 cm 1개, 5 cm 2개를 잘라 내므로 모두 6개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "121, 353과 같이 앞에서부터 읽으나 뒤에서부터 읽으나 같은 세 자리 수 중에서 7의 배수는 모두 몇 개입니까?",
+  "choices": [
+   "12"
+  ],
+  "explanation": "세 자리 대칭수는 101 × 가 + 10 × 나 꼴의 90개이고, 이 중 7로 나누어떨어지는 수는 161, 252, 343, 434, 525, 595, 616, 686, 707, 777, 868, 959의 12개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "어느 학교 학생 360명이 좋아하는 동물을 조사하여 나타낸 원그래프입니다. 새를 좋아하는 학생은 물고기를 좋아하는 학생보다 몇 명 더 적습니까?",
+  "choices": [
+   "18"
+  ],
+  "explanation": "새는 100 - (40 + 25 + 15 + 10) = 10(%)입니다. 물고기와 새의 차는 5 %이므로 360 × 0.05 = 18(명)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" width=\"400\" height=\"240\" font-family=\"sans-serif\"><path d=\"M200 120 L200.0 20.0 A100 100 0 0 1 258.8 200.9Z\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"259.0\" y=\"91.8\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">개</text><text x=\"259.0\" y=\"109.8\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">40 %</text><path d=\"M200 120 L258.8 200.9 A100 100 0 0 1 119.1 178.8Z\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.3\" y=\"172.2\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">고양이</text><text x=\"190.3\" y=\"190.2\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">25 %</text><path d=\"M200 120 L119.1 178.8 A100 100 0 0 1 100.0 120.0Z\" fill=\"#f2dbe1\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141.0\" y=\"130.2\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">새</text><text x=\"141.0\" y=\"148.2\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">□ %</text><path d=\"M200 120 L100.0 120.0 A100 100 0 0 1 141.2 39.1Z\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"144.8\" y=\"82.9\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">물고기</text><text x=\"144.8\" y=\"100.9\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">15 %</text><path d=\"M200 120 L141.2 39.1 A100 100 0 0 1 200.0 20.0Z\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"180.8\" y=\"52.0\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">기타</text><text x=\"180.8\" y=\"70.0\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">10 %</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "동생이 집에서 출발하여 1분에 60 m의 빠르기로 걸어간 지 10분 후에, 형이 같은 길을 따라 1분에 80 m의 빠르기로 출발했습니다. 형이 동생을 따라잡는 것은 형이 출발한 지 몇 분 후입니까?",
+  "choices": [
+   "30"
+  ],
+  "explanation": "형이 출발할 때 동생은 600 m 앞에 있고, 형은 1분에 20 m씩 따라잡으므로 30분 후입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "다음 식을 계산한 값을 기약분수로 나타내었을 때, 분모와 분자의 합을 구하시오.\n1/(1×3) + 1/(3×5) + 1/(5×7) + … + 1/(19×21)",
+  "choices": [
+   "31"
+  ],
+  "explanation": "1/(n × (n+2)) = (1/n - 1/(n+2)) ÷ 2이므로 합은 (1 - 1/21) ÷ 2 = 10/21입니다. 10 + 21 = 31입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "1부터 100까지의 자연수를 모두 쓴 다음, 쓴 숫자들을 모두 더하면 얼마입니까? (예를 들어 12는 1 + 2로 더합니다.)",
+  "choices": [
+   "901"
+  ],
+  "explanation": "1부터 99까지 일의 자리와 십의 자리에 1~9가 각각 10번씩 나오므로 45 × 20 = 900이고, 100의 1을 더하면 901입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "1번부터 100번까지 번호가 붙은 전구 100개가 모두 꺼져 있습니다. 1번 학생은 1의 배수 번호 전구의 스위치를, 2번 학생은 2의 배수 번호 전구의 스위치를, …, 100번 학생은 100의 배수 번호 전구의 스위치를 차례로 한 번씩 누릅니다. 스위치를 누를 때마다 꺼진 전구는 켜지고 켜진 전구는 꺼집니다. 100명이 모두 누른 후 켜져 있는 전구는 몇 개입니까?",
+  "choices": [
+   "10"
+  ],
+  "explanation": "전구는 번호의 약수의 개수만큼 눌리므로 약수가 홀수 개인 제곱수만 켜져 있습니다. 1, 4, …, 100의 10개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림과 같은 전개도를 접어 정육면체를 만들었습니다. 서로 마주 보는 두 면에 적힌 수끼리 곱하여 얻은 세 수를 모두 더하면 얼마입니까?",
+  "choices": [
+   "44"
+  ],
+  "explanation": "전개도를 접으면 2와 1, 6과 5, 4와 3이 서로 마주 보므로 2 × 1 + 6 × 5 + 4 × 3 = 44입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 248 192\" width=\"248\" height=\"192\" font-family=\"sans-serif\"><rect x=\"68\" y=\"12\" width=\"56\" height=\"56\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"96\" y=\"41\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text><rect x=\"12\" y=\"68\" width=\"56\" height=\"56\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"40\" y=\"97\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">2</text><rect x=\"68\" y=\"68\" width=\"56\" height=\"56\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"96\" y=\"97\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">6</text><rect x=\"124\" y=\"68\" width=\"56\" height=\"56\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"152\" y=\"97\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">1</text><rect x=\"180\" y=\"68\" width=\"56\" height=\"56\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"208\" y=\"97\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">5</text><rect x=\"124\" y=\"124\" width=\"56\" height=\"56\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"152\" y=\"153\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">3</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "1, 1, 2, 3, 5, 8, 13, …과 같이 셋째 수부터는 바로 앞의 두 수를 더하여 만드는 수의 배열이 있습니다. 이 배열의 100번째 수를 4로 나눈 나머지를 구하시오.",
+  "choices": [
+   "3"
+  ],
+  "explanation": "각 수를 4로 나눈 나머지는 1, 1, 2, 3, 1, 0이 6개씩 반복됩니다. 100 = 6 × 16 + 4이므로 네 번째 값인 3입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "서로 다른 두 주사위를 동시에 던질 때, 나온 두 눈의 수의 합이 소수가 되는 경우는 모두 몇 가지입니까?",
+  "choices": [
+   "15"
+  ],
+  "explanation": "합이 2, 3, 5, 7, 11인 경우가 각각 1, 2, 4, 6, 2가지이므로 모두 15가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림과 같이 가로, 세로로 같은 간격으로 놓인 16개의 점이 있습니다. 이 중 4개의 점을 꼭짓점으로 하는 정사각형은 모두 몇 개 그릴 수 있습니까? (기울어진 정사각형도 셉니다.)",
+  "choices": [
+   "20"
+  ],
+  "explanation": "바로 놓인 정사각형이 9 + 4 + 1 = 14개, 기울어진 정사각형이 4 + 2 = 6개이므로 모두 20개입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 210\" width=\"210\" height=\"210\" font-family=\"sans-serif\"><circle cx=\"30\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"80\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"130\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"180\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"80\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"130\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"180\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"80\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"130\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"180\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"80\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"130\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"180\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림은 성냥개비로 한 변에 3개씩 놓이는 큰 정삼각형을 작은 정삼각형으로 나누어 만든 것으로, 성냥개비가 18개 사용되었습니다. 같은 방법으로 한 변에 6개씩 놓이는 큰 정삼각형을 만들 때 필요한 성냥개비는 모두 몇 개입니까?",
+  "choices": [
+   "63"
+  ],
+  "explanation": "한 변에 n개씩 놓이면 세 방향으로 각각 1 + 2 + … + n개가 놓이므로 3 × (1 + 2 + … + n)개입니다. n = 6이면 3 × 21 = 63(개)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\" font-family=\"sans-serif\"><polygon points=\"40,170 120,170 80,100.7\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"4\"/><polygon points=\"80,100.7 160,100.7 120,31.4\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"4\"/><polygon points=\"120,31.4 200,31.4 160,-37.8\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"4\"/><polygon points=\"120,170 200,170 160,100.7\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"4\"/><polygon points=\"160,100.7 240,100.7 200,31.4\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"4\"/><polygon points=\"200,170 280,170 240,100.7\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"4\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "같은 시각에 길이 1.2 m인 막대의 그림자의 길이는 0.8 m이고, 나무의 그림자의 길이는 6 m입니다. 나무의 높이는 몇 m입니까?",
+  "choices": [
+   "9"
+  ],
+  "explanation": "1.2 : 0.8 = □ : 6이므로 □ = 6 × 1.5 = 9(m)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "25000원이던 운동화의 가격을 20 % 올렸다가, 얼마 후 올린 가격에서 20 %를 내렸습니다. 처음 가격과 마지막 가격의 차는 몇 원입니까?",
+  "choices": [
+   "1000"
+  ],
+  "explanation": "25000 × 1.2 = 30000(원), 30000 × 0.8 = 24000(원)이므로 차는 1000원입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림과 같이 윗변이 4 cm, 아랫변이 12 cm, 높이가 8 cm인 사다리꼴에 두 대각선을 그었습니다. 색칠한 삼각형의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "12"
+  ],
+  "explanation": "두 대각선의 교점은 높이를 1 : 3으로 나눕니다. 아랫변 위 삼각형은 12 × 6 ÷ 2 = 36, 윗변 위 삼각형은 4 × 2 ÷ 2 = 4이고, 양옆 두 삼각형의 넓이는 같으므로 (64 - 40) ÷ 2 = 12(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\"><polygon points=\"330,230 230,30 180,80\" fill=\"#f2dbe1\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"30,230 330,230 230,30 130,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"230\" x2=\"230\" y2=\"30\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"330\" y1=\"230\" x2=\"130\" y2=\"30\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"180\" y=\"242\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">12 cm</text><text x=\"180\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">4 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "축척이 1 : 50000인 지도에서 두 마을 사이의 거리를 재었더니 4.6 cm였습니다. 두 마을 사이의 실제 거리는 몇 m입니까?",
+  "choices": [
+   "2300"
+  ],
+  "explanation": "실제 거리는 4.6 × 50000 = 230000(cm) = 2300(m)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "1, 2, 2, 3, 3, 3, 4, 4, 4, 4, …와 같이 자연수 n을 n번씩 차례로 늘어놓았습니다. 첫 번째 수부터 100번째 수까지 모두 더하면 얼마입니까?",
+  "choices": [
+   "945"
+  ],
+  "explanation": "1부터 13까지는 91개를 차지하고 합은 1 × 1 + 2 × 2 + … + 13 × 13 = 819입니다. 나머지 9개는 14이므로 819 + 126 = 945입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림은 크기가 같은 쌓기나무를 가로 3줄, 세로 3줄로 바닥에 놓고 그 위에 쌓은 모양입니다. 보이지 않는 곳에 있는 쌓기나무는 모두 그 위의 쌓기나무를 받치고 있는 것뿐입니다. 쌓기나무를 더 쌓아 가장 작은 정육면체 모양을 만들려면 쌓기나무가 적어도 몇 개 더 필요합니까?",
+  "choices": [
+   "9"
+  ],
+  "explanation": "쌓은 쌓기나무는 3 + 3 + 2 + 3 + 2 + 1 + 2 + 1 + 1 = 18(개)이고, 가장 작은 정육면체는 3 × 3 × 3 = 27(개)이므로 9개가 더 필요합니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 172 196\" width=\"172\" height=\"196\" font-family=\"sans-serif\"><polygon points=\"85.9,68 111.9,83 85.9,98 60,83\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,113 85.9,128 85.9,98 111.9,83\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,113 85.9,128 85.9,98 60,83\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,83 137.9,98 111.9,113 85.9,98\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"137.9,128 111.9,143 111.9,113 137.9,98\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,128 111.9,143 111.9,113 85.9,98\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,83 85.9,98 60,113 34,98\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,128 60,143 60,113 85.9,98\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"34,128 60,143 60,113 34,98\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,38 111.9,53 85.9,68 60,53\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,83 85.9,98 85.9,68 111.9,53\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,83 85.9,98 85.9,68 60,53\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"137.9,98 163.9,113 137.9,128 111.9,113\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"163.9,143 137.9,158 137.9,128 163.9,113\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,143 137.9,158 137.9,128 111.9,113\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,98 111.9,113 85.9,128 60,113\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,143 85.9,158 85.9,128 111.9,113\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,143 85.9,158 85.9,128 60,113\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"34,98 60,113 34,128 8,113\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,143 34,158 34,128 60,113\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"8,143 34,158 34,128 8,113\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,53 137.9,68 111.9,83 85.9,68\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"137.9,98 111.9,113 111.9,83 137.9,68\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,98 111.9,113 111.9,83 85.9,68\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,53 85.9,68 60,83 34,68\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,98 60,113 60,83 85.9,68\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"34,98 60,113 60,83 34,68\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,8 111.9,23 85.9,38 60,23\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,53 85.9,68 85.9,38 111.9,23\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,53 85.9,68 85.9,38 60,23\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,113 137.9,128 111.9,143 85.9,128\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"137.9,158 111.9,173 111.9,143 137.9,128\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,158 111.9,173 111.9,143 85.9,128\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,113 85.9,128 60,143 34,128\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,158 60,173 60,143 85.9,128\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"34,158 60,173 60,143 34,128\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"137.9,68 163.9,83 137.9,98 111.9,83\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"163.9,113 137.9,128 137.9,98 163.9,83\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,113 137.9,128 137.9,98 111.9,83\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,68 111.9,83 85.9,98 60,83\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,113 85.9,128 85.9,98 111.9,83\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,113 85.9,128 85.9,98 60,83\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"34,68 60,83 34,98 8,83\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,113 34,128 34,98 60,83\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"8,113 34,128 34,98 8,83\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,23 137.9,38 111.9,53 85.9,38\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"137.9,68 111.9,83 111.9,53 137.9,38\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,68 111.9,83 111.9,53 85.9,38\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,23 85.9,38 60,53 34,38\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,68 60,83 60,53 85.9,38\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"34,68 60,83 60,53 34,38\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"85.9,128 111.9,143 85.9,158 60,143\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"111.9,173 85.9,188 85.9,158 111.9,143\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,173 85.9,188 85.9,158 60,143\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "300원짜리 우표와 500원짜리 우표만 사용하여 4700원을 정확히 맞추려고 합니다. 우표 개수의 조합은 모두 몇 가지입니까? (두 종류 중 한 종류만 사용해도 됩니다.)",
+  "choices": [
+   "3"
+  ],
+  "explanation": "300 × □ + 500 × △ = 4700에서 △는 1, 4, 7일 때 □가 14, 9, 4로 정해지므로 3가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "1번부터 4번까지 네 학생 중 한 명이 꽃병을 깨뜨렸습니다. 네 학생 중 한 명만 거짓말을 했을 때, 꽃병을 깨뜨린 학생의 번호를 구하시오.\n1번: \"2번이 깨뜨렸어.\"\n2번: \"나는 깨뜨리지 않았어.\"\n3번: \"나는 깨뜨리지 않았어.\"\n4번: \"3번이나 4번이 깨뜨렸어.\"",
+  "choices": [
+   "4"
+  ],
+  "explanation": "1번과 2번의 말은 동시에 참일 수 없으므로 둘 중 한 명이 거짓말을 했고, 3번과 4번의 말은 참입니다. 3번이 아니므로 범인은 4번이고, 거짓말을 한 학생은 1번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "휘발유 1 L로 12.5 km를 가는 자동차가 있습니다. 휘발유 1 L의 값이 1800원일 때, 이 자동차로 175 km를 가는 데 드는 휘발유 값은 몇 원입니까?",
+  "choices": [
+   "25200"
+  ],
+  "explanation": "필요한 휘발유는 175 ÷ 12.5 = 14(L)이므로 14 × 1800 = 25200(원)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "가 : 나 = 2 : 3이고 나 : 다 = 4 : 5입니다. 가, 나, 다의 합이 1050일 때, 다의 값을 구하시오.",
+  "choices": [
+   "450"
+  ],
+  "explanation": "가 : 나 : 다 = 8 : 12 : 15이므로 다는 1050 × 15/35 = 450입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "직육면체의 서로 다른 세 면의 넓이가 각각 24 cm², 32 cm², 48 cm²입니다. 이 직육면체의 모서리의 길이가 모두 자연수일 때, 부피는 몇 cm³입니까?",
+  "choices": [
+   "192"
+  ],
+  "explanation": "세 모서리를 곱한 값의 제곱이 24 × 32 × 48 = 36864이므로 부피는 192 cm³입니다. (모서리는 4 cm, 6 cm, 8 cm)"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "어떤 자연수를 반올림하여 백의 자리까지 나타내면 3700이고, 올림하여 십의 자리까지 나타내어도 3700입니다. 이러한 자연수는 모두 몇 개입니까?",
+  "choices": [
+   "10"
+  ],
+  "explanation": "반올림하여 3700이 되는 수는 3650~3749, 올림하여 3700이 되는 수는 3691~3700이므로 공통인 3691~3700의 10개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "둘레가 400 m인 원 모양의 트랙에서 수빈이와 태오가 같은 지점에서 동시에 출발하여 서로 반대 방향으로 달립니다. 수빈이는 1분에 120 m, 태오는 1분에 80 m를 달릴 때, 출발한 후 30분 동안 두 사람은 몇 번 만납니까? (출발할 때는 세지 않습니다.)",
+  "choices": [
+   "15"
+  ],
+  "explanation": "두 사람은 1분에 200 m씩 가까워지므로 2분마다 한 번씩 만납니다. 30분 동안 15번 만납니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "그림과 같이 정사각형 ㄱㄴㄷㄹ 안에 변 ㄱㄴ을 한 변으로 하는 정삼각형 ㄱㄴㅁ을 그렸습니다. 각 ㄹㅁㄷ의 크기는 몇 도입니까?",
+  "choices": [
+   "150"
+  ],
+  "explanation": "삼각형 ㄱㅁㄹ은 ㄱㅁ = ㄱㄹ인 이등변삼각형이고 각 ㅁㄱㄹ = 30°이므로 각 ㄱㅁㄹ = 75°입니다. 마찬가지로 각 ㄴㅁㄷ = 75°이므로 각 ㄹㅁㄷ = 360° - 60° - 75° - 75° = 150°입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 235\" width=\"240\" height=\"235\" font-family=\"sans-serif\"><polygon points=\"30,200 200,200 200,30 30,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"30,200 200,200 115,52.8\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"115\" y1=\"52.8\" x2=\"30\" y2=\"30\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"115\" y1=\"52.8\" x2=\"200\" y2=\"30\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"18\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄱ</text><text x=\"212\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄴ</text><text x=\"212\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄷ</text><text x=\"18\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄹ</text><text x=\"115\" y=\"70.77568135664544\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㅁ</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 17,
+  "kind": "num",
+  "stem": "가로, 세로, 높이의 비가 1 : 2 : 3인 직육면체가 있습니다. 이 직육면체의 모든 모서리의 길이의 합이 96 cm일 때, 부피는 몇 cm³입니까?",
+  "choices": [
+   "384"
+  ],
+  "explanation": "모서리의 합은 (가로 + 세로 + 높이) × 4이므로 가로 + 세로 + 높이 = 24(cm)입니다. 가로 4 cm, 세로 8 cm, 높이 12 cm이므로 부피는 384 cm³입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "자연수를 1부터 차례로 이어 써서 123456789101112131415…와 같이 만들었습니다. 왼쪽에서부터 2026번째에 있는 숫자를 구하시오.",
+  "choices": [
+   "7"
+  ],
+  "explanation": "한 자리 수까지 9개, 두 자리 수까지 9 + 180 = 189개의 숫자를 씁니다. 남은 2026 - 189 = 1837 = 3 × 612 + 1이므로 100부터 612개의 수(711까지)를 쓴 뒤 712의 첫 숫자인 7입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1/가 + 1/나 = 1/6을 만족하는 자연수 가, 나의 쌍 (가, 나)는 모두 몇 개입니까? (단, 가는 나보다 작거나 같습니다.)",
+  "choices": [
+   "5"
+  ],
+  "explanation": "(가 - 6) × (나 - 6) = 36이므로 36을 두 수의 곱으로 나타내는 (1, 36), (2, 18), (3, 12), (4, 9), (6, 6)의 5가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "2를 100번 곱한 수를 100으로 나눈 나머지를 구하시오.",
+  "choices": [
+   "76"
+  ],
+  "explanation": "2를 곱해 가며 끝 두 자리를 보면 2를 22번 곱한 수부터 끝 두 자리가 20개마다 반복됩니다. 2를 20번 곱한 수의 끝 두 자리는 76이고 76 × 76의 끝 두 자리도 76이므로, 2를 100번 곱한 수의 끝 두 자리도 76입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1부터 6까지의 자연수를 한 번씩 써서 한 줄로 늘어놓을 때, 이웃한 두 수의 합이 모두 소수가 되도록 늘어놓는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "16"
+  ],
+  "explanation": "합이 소수이려면 홀수와 짝수가 번갈아 놓여야 하고, 합이 9가 되는 3과 6, 4와 5는 이웃할 수 없습니다. 이 조건으로 빠짐없이 세면 16가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "한 모서리가 1 cm인 작은 정육면체 125개를 쌓아 한 모서리가 5 cm인 큰 정육면체를 만들었습니다. 큰 정육면체의 각 면의 한가운데에 있는 가로 3 cm, 세로 3 cm인 정사각형 부분을 반대쪽 면까지 곧게 뚫어 작은 정육면체들을 빼냈습니다. 남은 작은 정육면체는 몇 개입니까?",
+  "choices": [
+   "44"
+  ],
+  "explanation": "세 방향의 구멍은 각각 3 × 3 × 5 = 45개씩이고, 가운데 3 × 3 × 3 = 27개 부분이 세 구멍에 모두 겹칩니다. 빼낸 정육면체는 45 × 3 - 27 × 2 = 81(개)이므로 125 - 81 = 44(개)가 남습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "크기가 같은 쌓기나무로 모양을 만들었습니다. 위에서 본 모양은 3 × 3 정사각형이고, 앞에서 본 모양과 오른쪽 옆에서 본 모양은 그림과 같습니다. 사용한 쌓기나무가 가장 많을 때와 가장 적을 때의 개수의 차를 구하시오.",
+  "choices": [
+   "2"
+  ],
+  "explanation": "가장 많을 때는 각 칸에 앞모양과 옆모양 중 낮은 높이만큼 쌓아 14개입니다. 가장 적을 때는 높이 3과 높이 2를 각각 한 칸에서 앞모양과 옆모양을 함께 맞추고 나머지 7칸에 1개씩 쌓아 3 + 2 + 7 = 12(개)이므로 차는 2입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 150\" width=\"360\" height=\"150\" font-family=\"sans-serif\"><rect x=\"20\" y=\"90\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"20\" y=\"60\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"20\" y=\"30\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"80\" y=\"90\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"80\" y=\"60\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"230\" y=\"90\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"230\" y=\"60\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"260\" y=\"90\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"260\" y=\"60\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"260\" y=\"30\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"290\" y=\"90\" width=\"30\" height=\"30\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"65\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">앞에서 본 모양</text><text x=\"275\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">오른쪽 옆에서 본 모양</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림에서 삼각형 ㄱㄴㄷ의 넓이는 72 cm²입니다. 점 ㄹ은 변 ㄱㄴ을 1 : 2로, 점 ㅁ은 변 ㄴㄷ을 1 : 3으로, 점 ㅂ은 변 ㄷㄱ을 1 : 1로 나누는 점입니다. 색칠한 삼각형 ㄹㅁㅂ의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "21"
+  ],
+  "explanation": "삼각형 ㄱㄹㅂ은 전체의 1/3 × 1/2 = 1/6, 삼각형 ㄴㅁㄹ은 2/3 × 1/4 = 1/6, 삼각형 ㄷㅂㅁ은 3/4 × 1/2 = 3/8이므로 색칠한 부분은 72 × (1 - 1/6 - 1/6 - 3/8) = 21(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 265\" width=\"400\" height=\"265\" font-family=\"sans-serif\"><polygon points=\"60,230 340,230 130,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"153.3,230 287.5,180 95,130\" fill=\"#f2dbe1\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"48\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄱ</text><text x=\"352\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄴ</text><text x=\"130\" y=\"16\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄷ</text><text x=\"153.33333333333331\" y=\"248\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄹ</text><text x=\"301.5\" y=\"174\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㅁ</text><text x=\"79\" y=\"126\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㅂ</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "바둑돌 50개가 있습니다. 두 사람이 번갈아 가며 바둑돌을 1개 이상 4개 이하로 가져가고, 마지막 바둑돌을 가져가는 사람이 집니다. 먼저 하는 사람이 반드시 이기려면 처음에 바둑돌을 몇 개 가져가야 합니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "상대에게 1, 6, 11, …, 46개(5로 나눈 나머지가 1)를 남겨 주면 항상 이길 수 있습니다. 50 - 46 = 4이므로 처음에 4개를 가져갑니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "분수를 다음과 같이 규칙적으로 늘어놓았습니다. 첫 번째 분수부터 100번째 분수까지의 합을 기약분수로 나타낼 때, 분모와 분자의 합을 구하시오.\n1/1, 1/2, 2/2, 1/3, 2/3, 3/3, 1/4, 2/4, 3/4, 4/4, 1/5, …",
+  "choices": [
+   "787"
+  ],
+  "explanation": "분모가 n인 묶음의 합은 (n + 1)/2입니다. 분모 13까지 91개의 합은 (2 + 3 + … + 14)/2 = 52이고, 나머지 9개는 (1 + 2 + … + 9)/14 = 45/14이므로 합은 773/14입니다. 773 + 14 = 787입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림과 같이 가로 10 cm, 세로 6 cm인 직사각형의 바깥쪽 둘레를 따라 반지름이 5 cm인 원이 직사각형에 닿은 채로 한 바퀴 굴러 제자리로 돌아왔습니다. 원이 지나간 자리의 넓이는 몇 cm²입니까? (원주율: 3.14)",
+  "choices": [
+   "634"
+  ],
+  "explanation": "변을 따라 지나간 부분은 폭 10 cm인 직사각형 4개로 (10 + 6) × 2 × 10 = 320(cm²), 네 꼭짓점에서 지나간 부분을 모으면 반지름 10 cm인 원 하나가 되어 314 cm²이므로 모두 634 cm²입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 -10 400 260\" width=\"400\" height=\"250\" font-family=\"sans-serif\"><path d=\"M20 85 A90 90 0 0 1 110 -5 H200 A90 90 0 0 1 290 85 V139 A90 90 0 0 1 200 229 H110 A90 90 0 0 1 20 139Z\" fill=\"#eef1f6\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"110\" y=\"85\" width=\"90\" height=\"54\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"40\" r=\"45\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"155\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">10 cm</text><text x=\"222\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">6</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "한 모서리가 1 cm인 정육면체 8개를 쌓아 만든 한 모서리가 2 cm인 정육면체가 있습니다. 작은 정육면체의 모서리를 따라 큰 정육면체의 한 꼭짓점에서 가장 멀리 떨어진 꼭짓점까지 가장 짧은 길로 가는 방법은 모두 몇 가지입니까? (큰 정육면체의 안쪽에 있는 모서리로도 갈 수 있습니다.)",
+  "choices": [
+   "90"
+  ],
+  "explanation": "가로, 세로, 높이 방향으로 각각 2칸씩 모두 6칸을 가야 하므로 6칸의 순서를 정하는 방법은 6 × 5 × 4 × 3 × 2 × 1 ÷ (2 × 2 × 2) = 90(가지)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "100 이하의 자연수 중에서 약수의 개수가 가장 많은 수는 모두 몇 개입니까?",
+  "choices": [
+   "5"
+  ],
+  "explanation": "100 이하에서 약수의 개수는 최대 12개이고, 약수가 12개인 수는 60, 72, 84, 90, 96의 5개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "네 자리 수 중에서 각 자리의 숫자가 모두 다르고 11의 배수인 수는 모두 몇 개입니까?",
+  "choices": [
+   "504"
+  ],
+  "explanation": "네 자리 수가 11의 배수이려면 (천의 자리 + 십의 자리) - (백의 자리 + 일의 자리)가 0 또는 11의 배수여야 합니다. 네 숫자가 모두 다른 경우를 이 조건으로 빠짐없이 세면 504개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "서로 다른 숫자 3개로 이루어진 세 자리 비밀번호가 있습니다. 다음 단서를 보고 비밀번호를 구하시오.\n· 729: 숫자 1개가 들어 있고 그 자리도 맞습니다.\n· 385: 숫자 1개가 들어 있지만 자리는 틀립니다.\n· 946: 숫자 2개가 들어 있지만 자리는 모두 틀립니다.\n· 512: 들어 있는 숫자가 없습니다.\n· 470: 숫자 1개가 들어 있고 그 자리도 맞습니다.",
+  "choices": [
+   "439"
+  ],
+  "explanation": "1, 2, 5는 없으므로 비밀번호는 3, 8 중 하나와 9, 4, 6 중 두 개로 이루어지고 7과 0은 없습니다. 729에서 9가 셋째 자리, 470에서 4가 첫째 자리이고, 385에서 8이 둘째 자리이면 자리가 맞게 되므로 둘째 자리는 3입니다. 비밀번호는 439입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "12명이 원탁에 둘러앉아 있습니다. 각 사람은 항상 참말만 하는 사람이거나 항상 거짓말만 하는 사람입니다. 12명 모두가 \"내 양옆에 앉은 두 사람 중 거짓말쟁이는 정확히 한 명이다.\"라고 말했습니다. 참말만 하는 사람이 적어도 한 명 있을 때, 참말만 하는 사람은 몇 명입니까?",
+  "choices": [
+   "8"
+  ],
+  "explanation": "참말쟁이의 양옆은 참말쟁이 1명과 거짓말쟁이 1명이므로 참말쟁이는 두 명씩 붙어 있고, 거짓말쟁이의 양옆은 모두 참말쟁이여야 합니다. 따라서 \"참, 참, 거짓\"이 반복되고 참말만 하는 사람은 12 × 2/3 = 8(명)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림과 같이 한 변이 20 cm인 정사각형의 네 변을 각각 지름으로 하는 반원 4개를 정사각형 안쪽에 그렸습니다. 색칠한 꽃잎 모양 부분의 넓이는 몇 cm²입니까? (원주율: 3.14)",
+  "choices": [
+   "228"
+  ],
+  "explanation": "반원 4개의 넓이의 합은 157 × 4 = 628(cm²)이고, 이 중 꽃잎 부분은 두 번씩 겹쳐 있습니다. 반원들이 정사각형을 빈틈없이 덮으므로 꽃잎 넓이는 628 - 400 = 228(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 225\" width=\"220\" height=\"225\" font-family=\"sans-serif\"><path d=\"M20 20 A90 90 0 0 1 110 110 A90 90 0 0 1 20 20Z M200 20 A90 90 0 0 0 110 110 A90 90 0 0 0 200 20Z M200 200 A90 90 0 0 1 110 110 A90 90 0 0 1 200 200Z M20 200 A90 90 0 0 0 110 110 A90 90 0 0 0 20 200Z \" fill=\"#f2dbe1\" stroke=\"#b31942\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"180\" height=\"180\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"110\" y=\"216\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">20 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림과 같이 가로 5 cm, 세로 10 cm인 직사각형을 직선 ㄱㄴ을 축으로 하여 한 바퀴 돌렸습니다. 직사각형은 직선 ㄱㄴ에서 1 cm 떨어져 있고 세로 변이 직선 ㄱㄴ과 평행합니다. 만들어진 입체도형의 부피는 몇 cm³입니까? (원주율: 3.14)",
+  "choices": [
+   "1099"
+  ],
+  "explanation": "바깥 반지름 6 cm, 안쪽 반지름 1 cm, 높이 10 cm인 속이 빈 원기둥이므로 (6 × 6 - 1 × 1) × 3.14 × 10 = 1099(cm³)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\" font-family=\"sans-serif\"><line x1=\"60\" y1=\"15\" x2=\"60\" y2=\"185\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"75\" y=\"25\" width=\"75\" height=\"150\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"48\" y=\"19\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄱ</text><text x=\"48\" y=\"183\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄴ</text><text x=\"112.5\" y=\"191\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">5 cm</text><text x=\"178\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">10 cm</text><text x=\"67.5\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">1</text><line x1=\"60\" y1=\"100\" x2=\"75\" y2=\"100\" stroke=\"#b31942\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "한 모서리가 1 cm인 정육면체 27개로 한 모서리가 3 cm인 큰 정육면체를 만든 후, 각 면의 한가운데에 있는 작은 정육면체 6개를 빼냈습니다. 남은 입체도형의 겉넓이는 몇 cm²입니까?",
+  "choices": [
+   "78"
+  ],
+  "explanation": "하나를 빼낼 때마다 그 자리의 바깥 면 1개가 없어지고 안쪽 면 5개가 새로 드러나 겉넓이가 4 cm²씩 늘어납니다. 54 + 4 × 6 = 78(cm²)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "진하기가 10 %인 소금물 300 g이 든 그릇 가와 진하기가 4 %인 소금물 200 g이 든 그릇 나가 있습니다. 두 그릇에서 같은 양의 소금물을 동시에 덜어 내어 서로 바꾸어 부었더니 두 그릇의 소금물의 진하기가 같아졌습니다. 몇 g씩 덜어 내어 바꾸었습니까?",
+  "choices": [
+   "120"
+  ],
+  "explanation": "진하기가 같아지면 둘 다 전체를 섞은 진하기 (30 + 8) ÷ 500 = 7.6 %가 됩니다. 가 그릇의 소금이 30 - 0.1 × □ + 0.04 × □ = 300 × 0.076 = 22.8이 되어야 하므로 □ = 120(g)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "어떤 배가 강을 따라 60 km를 내려가는 데 3시간, 같은 거리를 거슬러 올라가는 데 5시간이 걸렸습니다. 강물이 흐르지 않을 때 이 배의 빠르기는 시속 몇 km입니까? (배와 강물의 빠르기는 각각 일정합니다.)",
+  "choices": [
+   "16"
+  ],
+  "explanation": "내려갈 때 시속 20 km, 올라갈 때 시속 12 km입니다. 배의 빠르기는 두 빠르기의 평균인 시속 16 km입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1부터 100까지의 자연수 중에서 몇 개를 고르려고 합니다. 고른 수 중 어느 두 수를 더해도 7의 배수가 되지 않도록 할 때, 가장 많이 고를 수 있는 수는 몇 개입니까?",
+  "choices": [
+   "45"
+  ],
+  "explanation": "7로 나눈 나머지가 1, 2인 수는 15개씩, 나머지가 0, 3, 4, 5, 6인 수는 14개씩입니다. 나머지가 (1, 6), (2, 5), (3, 4)인 묶음에서 한쪽만 고르고 7의 배수는 1개만 고를 수 있으므로 15 + 15 + 14 + 1 = 45(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1부터 2026까지의 자연수를 모두 쓴 다음, 쓴 숫자들을 모두 더하면 얼마입니까? (예를 들어 2026은 2 + 0 + 2 + 6으로 더합니다.)",
+  "choices": [
+   "28189"
+  ],
+  "explanation": "1~999에서는 각 자리에 0~9가 100번씩 나와 45 × 300 = 13500, 1000~1999는 1000 + 13500 = 14500, 2000~2026은 2 × 27 + 135 = 189이므로 합은 28189입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "서로 다른 소수 3개의 합이 50인 경우는 모두 몇 가지입니까? (더하는 순서만 다른 것은 같은 경우로 봅니다.)",
+  "choices": [
+   "5"
+  ],
+  "explanation": "홀수인 소수 3개의 합은 홀수이므로 2가 반드시 들어갑니다. 나머지 두 소수의 합이 48인 경우는 (5, 43), (7, 41), (11, 37), (17, 31), (19, 29)의 5가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1 g, 3 g, 9 g, 27 g짜리 추가 하나씩 있습니다. 양팔 저울의 양쪽 접시에 추를 올려놓을 수 있을 때, 이 추들을 사용하여 한 번에 잴 수 있는 물건의 무게는 모두 몇 가지입니까? (물건의 무게는 자연수 g입니다.)",
+  "choices": [
+   "40"
+  ],
+  "explanation": "각 추를 물건 쪽, 반대쪽, 올리지 않음 중 하나로 정하면 1 g부터 1 + 3 + 9 + 27 = 40(g)까지 모든 무게를 잴 수 있으므로 40가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "형과 동생이 가진 돈의 비는 5 : 3입니다. 두 사람이 각각 1200원씩 쓰고 나니 형과 동생이 가진 돈의 비가 2 : 1이 되었습니다. 처음에 형이 가진 돈은 몇 원입니까?",
+  "choices": [
+   "6000"
+  ],
+  "explanation": "처음 돈을 5 × □, 3 × □라 하면 5 × □ - 1200 = 2 × (3 × □ - 1200)이므로 □ = 1200이고, 형은 6000원을 가지고 있었습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1, 3, 9, 27, 81, … 중에서 서로 다른 몇 개의 수를 더하여 만들 수 있는 자연수를 작은 것부터 차례로 늘어놓으면 1, 3, 4, 9, 10, 12, 13, 27, …입니다. 50번째 수를 구하시오.",
+  "choices": [
+   "327"
+  ],
+  "explanation": "각 수를 쓰는지 안 쓰는지를 1과 0으로 나타내면 n번째 수는 n을 2진법으로 쓴 것과 같습니다. 50 = 32 + 16 + 2이므로 50번째 수는 243 + 81 + 3 = 327입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림과 같이 정오각형 ㄱㄴㄷㄹㅁ의 안쪽에 변 ㄷㄹ을 한 변으로 하는 정삼각형 ㄷㄹㅂ을 그렸습니다. 각 ㄴㅂㅁ의 크기는 몇 도입니까?",
+  "choices": [
+   "168"
+  ],
+  "explanation": "정오각형의 한 내각은 108°이므로 각 ㄴㄷㅂ = 108° - 60° = 48°입니다. ㄴㄷ = ㄷㅂ이므로 각 ㄷㅂㄴ = (180° - 48°) ÷ 2 = 66°이고, 각 ㄹㅂㅁ도 66°입니다. 각 ㄴㅂㅁ = 360° - 60° - 66° - 66° = 168°입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 240\" width=\"260\" height=\"240\" font-family=\"sans-serif\"><polygon points=\"130,20 34.9,89.1 71.2,200.9 188.8,200.9 225.1,89.1\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"71.2,200.9 188.8,200.9 130,99.1\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"130\" y1=\"99.1\" x2=\"34.9\" y2=\"89.1\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"130\" y1=\"99.1\" x2=\"225.1\" y2=\"89.1\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"130\" y=\"2\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄱ</text><text x=\"17.8\" y=\"83.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄴ</text><text x=\"60.6\" y=\"215.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄷ</text><text x=\"199.4\" y=\"215.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㄹ</text><text x=\"242.2\" y=\"83.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㅁ</text><text x=\"130\" y=\"85.1\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">ㅂ</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "24개 팀이 축구 대회를 합니다. 먼저 6개 팀씩 4개 조로 나누어 조별로 모든 팀이 서로 한 번씩 경기를 하고, 각 조의 1위와 2위 팀이 토너먼트(진 팀은 탈락)로 우승 팀을 가립니다. 토너먼트에서는 3위와 4위를 가리는 경기도 한 번 합니다. 이 대회의 경기는 모두 몇 번입니까? (무승부는 없습니다.)",
+  "choices": [
+   "68"
+  ],
+  "explanation": "조별 경기는 한 조에 6 × 5 ÷ 2 = 15(번)이므로 60번, 8개 팀 토너먼트는 7번, 3·4위전 1번으로 모두 68번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "어느 학교 학생 200명에게 물었더니 영어를 좋아하는 학생이 140명, 수학을 좋아하는 학생이 150명, 과학을 좋아하는 학생이 160명이었습니다. 세 과목을 모두 좋아하는 학생은 적어도 몇 명입니까?",
+  "choices": [
+   "50"
+  ],
+  "explanation": "각 과목을 좋아하지 않는 학생은 60명, 50명, 40명이고, 이들이 모두 다른 학생일 때 세 과목을 모두 좋아하는 학생이 가장 적습니다. 200 - (60 + 50 + 40) = 50(명)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1부터 100까지의 자연수를 각각 7로 나누었을 때의 몫을 모두 더하면 얼마입니까?",
+  "choices": [
+   "679"
+  ],
+  "explanation": "몫 1부터 13까지는 각각 7번씩 나오므로 7 × 91 = 637이고, 98, 99, 100의 몫 14가 3번 나와 42를 더하면 679입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림과 같이 한 변이 20 cm인 정사각형 안에, 한 꼭짓점을 중심으로 하는 반지름 20 cm인 원의 1/4과, 그 꼭짓점을 한 끝으로 하는 변을 지름으로 하는 반원을 그렸습니다. 색칠한 부분의 넓이는 몇 cm²입니까? (원주율: 3.14)",
+  "choices": [
+   "157"
+  ],
+  "explanation": "반원은 원의 1/4 안에 완전히 들어가므로 색칠한 부분은 20 × 20 × 3.14 ÷ 4 - 10 × 10 × 3.14 ÷ 2 = 314 - 157 = 157(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 225\" width=\"220\" height=\"225\" font-family=\"sans-serif\"><path d=\"M20 20 A180 180 0 0 1 200 200 H200 A90 90 0 0 0 20 200Z\" fill=\"#c9d1de\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"180\" height=\"180\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"110\" y=\"216\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">20 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1부터 300까지의 자연수 중에서 2로도, 3으로도, 5로도 나누어떨어지지 않는 수는 모두 몇 개입니까?",
+  "choices": [
+   "80"
+  ],
+  "explanation": "30개마다 2, 3, 5로 나누어떨어지지 않는 수가 1, 7, 11, 13, 17, 19, 23, 29의 8개씩 있으므로 300까지는 8 × 10 = 80(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "숫자 카드 5, 6, 7, 8, 9를 한 번씩 모두 사용하여 (세 자리 수) × (두 자리 수)의 곱셈식을 만들려고 합니다. 곱이 가장 클 때의 곱을 구하시오.",
+  "choices": [
+   "84000"
+  ],
+  "explanation": "큰 숫자 9와 8을 두 수의 맨 앞자리에 나누어 놓고 남은 숫자를 비교하면 875 × 96 = 84000일 때 곱이 가장 큽니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "갑은 ㄱ 마을에서, 을은 ㄴ 마을에서 동시에 출발하여 서로를 향해 각자 일정한 빠르기로 걸었습니다. 을은 갑보다 빠릅니다. 두 사람은 ㄱ 마을에서 60 km 떨어진 곳에서 처음 만났습니다. 그 후 각자 상대의 마을에 도착하자마자 되돌아와 다시 걸었더니, ㄴ 마을에서 40 km 떨어진 곳에서 두 번째로 만났습니다. 두 마을 사이의 거리는 몇 km입니까?",
+  "choices": [
+   "140"
+  ],
+  "explanation": "두 번째로 만날 때까지 두 사람이 걸은 거리의 합은 두 마을 사이 거리의 3배이므로 갑은 60 × 3 = 180(km)를 걸었습니다. 갑은 ㄴ 마을에 갔다가 40 km 돌아왔으므로 거리는 180 - 40 = 140(km)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "분모와 분자의 합이 60인 진분수 중에서 기약분수는 모두 몇 개입니까?",
+  "choices": [
+   "8"
+  ],
+  "explanation": "분자를 □라 하면 분모는 60 - □이고, □와 60 - □의 공약수가 1뿐이려면 □와 60이 서로소여야 합니다. □ < 30이므로 1, 7, 11, 13, 17, 19, 23, 29의 8개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1부터 n까지의 자연수를 모두 곱한 값이 2026의 배수가 되도록 하는 가장 작은 자연수 n을 구하시오.",
+  "choices": [
+   "1013"
+  ],
+  "explanation": "2026 = 2 × 1013이고 1013은 소수이므로 곱 안에 1013이 들어가야 합니다. 가장 작은 n은 1013입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "두 자연수 가, 나의 곱은 2160이고 최대공약수는 6입니다. 가가 나보다 작을 때, (가, 나)의 쌍은 모두 몇 개입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "가 = 6 × □, 나 = 6 × △(□와 △는 공약수가 1뿐)라 하면 □ × △ = 60입니다. (1, 60), (3, 20), (4, 15), (5, 12)의 4개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "어느 학교 학생 수는 300명보다 많고 400명보다 적습니다. 학생들을 4명씩, 5명씩, 6명씩 줄을 세우면 항상 1명이 남고, 7명씩 줄을 세우면 남는 학생이 없습니다. 이 학교의 학생은 몇 명입니까?",
+  "choices": [
+   "301"
+  ],
+  "explanation": "학생 수는 60의 배수보다 1 큰 수이므로 301, 361 중 하나이고, 7로 나누어떨어지는 것은 301입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림과 같이 자연수를 규칙에 따라 늘어놓았습니다. 100은 위에서부터 □번째 줄, 왼쪽에서부터 △번째 칸에 있습니다. □ × △의 값을 구하시오.",
+  "choices": [
+   "54"
+  ],
+  "explanation": "k번째 대각선에는 k개의 수가 있고 13번째 대각선까지 91개의 수가 놓입니다. 100은 14번째 대각선의 9번째 수이므로 6번째 줄, 9번째 칸에 있고 6 × 9 = 54입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 308\" width=\"308\" height=\"308\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"34\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">1</text><rect x=\"58\" y=\"10\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"82\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">3</text><rect x=\"106\" y=\"10\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"130\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">6</text><rect x=\"154\" y=\"10\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"178\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">10</text><rect x=\"202\" y=\"10\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">15</text><rect x=\"250\" y=\"10\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"274\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">…</text><rect x=\"10\" y=\"58\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"34\" y=\"83\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">2</text><rect x=\"58\" y=\"58\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"82\" y=\"83\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">5</text><rect x=\"106\" y=\"58\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"130\" y=\"83\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">9</text><rect x=\"154\" y=\"58\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"178\" y=\"83\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">14</text><rect x=\"202\" y=\"58\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226\" y=\"83\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">…</text><rect x=\"10\" y=\"106\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"34\" y=\"131\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text><rect x=\"58\" y=\"106\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"82\" y=\"131\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">8</text><rect x=\"106\" y=\"106\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"130\" y=\"131\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">13</text><rect x=\"154\" y=\"106\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"178\" y=\"131\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">…</text><rect x=\"10\" y=\"154\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"34\" y=\"179\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">7</text><rect x=\"58\" y=\"154\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"82\" y=\"179\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">12</text><rect x=\"106\" y=\"154\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"130\" y=\"179\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">…</text><rect x=\"10\" y=\"202\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"34\" y=\"227\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">11</text><rect x=\"58\" y=\"202\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"82\" y=\"227\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">…</text><rect x=\"10\" y=\"250\" width=\"48\" height=\"48\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"34\" y=\"275\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">⋮</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림과 같이 반지름이 25 cm인 원기둥 모양의 통 3개를 서로 맞닿게 세워 놓고 그 둘레를 끈으로 팽팽하게 한 바퀴 감았습니다. 매듭에 사용한 끈은 생각하지 않을 때, 끈의 길이는 몇 cm입니까? (원주율: 3.14)",
+  "choices": [
+   "307"
+  ],
+  "explanation": "곧은 부분은 세 원의 중심을 이은 정삼각형의 변과 같아 50 × 3 = 150(cm), 굽은 부분 세 개를 모으면 원 한 바퀴가 되어 50 × 3.14 = 157(cm)이므로 307 cm입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 235\" width=\"320\" height=\"235\" font-family=\"sans-serif\"><circle cx=\"110\" cy=\"170\" r=\"50\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"170\" r=\"50\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"83.4\" r=\"50\" fill=\"#e3e8f0\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M110,220 L210,220 A50 50 0 0 0 253.3,145 L203.3,58.4 A50 50 0 0 0 116.7,58.4 L66.7,145 A50 50 0 0 0 110,220Z\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"110\" y1=\"170\" x2=\"160\" y2=\"170\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"135\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">25 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "똑같은 사탕 15개를 세 사람에게 남김없이 나누어 주려고 합니다. 세 사람 모두 적어도 1개씩은 받는다면 나누어 주는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "91"
+  ],
+  "explanation": "사탕 15개 사이의 틈 14곳 중 2곳을 골라 칸막이를 넣는 방법과 같으므로 14 × 13 ÷ 2 = 91(가지)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1부터 10까지의 자연수 중에서 연속하는 두 수를 함께 고르지 않도록 몇 개의 수를 고르는 방법은 모두 몇 가지입니까? (하나도 고르지 않는 경우도 1가지로 셉니다.)",
+  "choices": [
+   "144"
+  ],
+  "explanation": "1부터 n까지에서 고르는 방법의 수를 차례로 구하면 2, 3, 5, 8, 13, …으로 앞의 두 수를 더한 값이 됩니다. n = 10이면 144가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "가로 8칸, 세로 3칸인 직사각형 판을 1 × 2 크기의 직사각형 타일로 빈틈없이 겹치지 않게 덮으려고 합니다. 타일은 가로나 세로로 놓을 수 있을 때, 덮는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "153"
+  ],
+  "explanation": "가로 2칸, 4칸, 6칸인 판을 덮는 방법은 3, 11, 41가지이고, 2칸씩 늘 때마다 (앞의 값의 4배 - 그 앞의 값)이 됩니다. 4 × 41 - 11 = 153(가지)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "2026을 어떤 자연수로 나누었더니 나머지가 26이었습니다. 어떤 자연수가 될 수 있는 수는 모두 몇 개입니까?",
+  "choices": [
+   "11"
+  ],
+  "explanation": "어떤 수는 2026 - 26 = 2000의 약수 중 26보다 큰 수입니다. 2000의 약수 20개 중 26 이하인 1, 2, 4, 5, 8, 10, 16, 20, 25를 빼면 11개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "큰 정육면체의 겉면에 모두 색을 칠한 다음, 크기가 같은 작은 정육면체 여러 개로 잘랐습니다. 한 면만 색칠된 작은 정육면체의 개수와 한 면도 색칠되지 않은 작은 정육면체의 개수가 같았습니다. 작은 정육면체는 모두 몇 개입니까?",
+  "choices": [
+   "512"
+  ],
+  "explanation": "한 모서리를 n개로 나누면 한 면만 칠해진 것은 6 × (n - 2) × (n - 2)개, 칠해지지 않은 것은 (n - 2) × (n - 2) × (n - 2)개입니다. 두 수가 같으면 n - 2 = 6, n = 8이므로 8 × 8 × 8 = 512(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "디지털 시계는 0시 0분부터 23시 59분까지를 00:00부터 23:59까지 네 개의 숫자로 나타냅니다. 12:21처럼 네 숫자를 앞에서부터 읽으나 뒤에서부터 읽으나 같은 시각은 하루에 모두 몇 번 나타납니까?",
+  "choices": [
+   "16"
+  ],
+  "explanation": "시가 ab이면 분은 ba여야 하므로 b가 0~5여야 합니다. 시가 00~05, 10~15, 20~23인 경우로 6 + 6 + 4 = 16(번)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "서로 다른 주사위 3개를 동시에 던질 때, 나온 세 눈의 수의 곱이 짝수가 되는 경우는 모두 몇 가지입니까?",
+  "choices": [
+   "189"
+  ],
+  "explanation": "전체 6 × 6 × 6 = 216(가지) 중에서 곱이 홀수인 경우는 세 눈이 모두 홀수인 3 × 3 × 3 = 27(가지)이므로 216 - 27 = 189(가지)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "945를 연속하는 2개 이상의 자연수의 합으로 나타내는 방법은 모두 몇 가지입니까? (예를 들어 9 = 4 + 5 = 2 + 3 + 4와 같이 나타냅니다.)",
+  "choices": [
+   "15"
+  ],
+  "explanation": "나타내는 방법의 수는 945의 홀수인 약수 중 1을 뺀 개수와 같습니다. 945 = 3 × 3 × 3 × 5 × 7의 약수는 4 × 2 × 2 = 16개이므로 15가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림은 정삼각형의 각 변을 4등분하고, 나눈 점끼리 변과 평행하게 이어 크기가 같은 작은 정삼각형 16개로 나눈 것입니다. 그림에서 찾을 수 있는 크고 작은 정삼각형은 모두 몇 개입니까?",
+  "choices": [
+   "27"
+  ],
+  "explanation": "꼭짓점이 위를 향한 삼각형은 한 변이 1, 2, 3, 4칸인 것이 10 + 6 + 3 + 1 = 20(개), 아래를 향한 삼각형은 한 변이 1칸인 것 6개와 2칸인 것 1개로 7개입니다. 모두 27개입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 315\" width=\"360\" height=\"315\" font-family=\"sans-serif\"><polygon points=\"20,300 340,300 180,22.9\" fill=\"#eef1f6\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"230.7\" x2=\"300\" y2=\"230.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"300\" x2=\"220\" y2=\"92.2\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"300\" x2=\"60\" y2=\"230.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"161.4\" x2=\"260\" y2=\"161.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"180\" y1=\"300\" x2=\"260\" y2=\"161.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"180\" y1=\"300\" x2=\"100\" y2=\"161.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"140\" y1=\"92.2\" x2=\"220\" y2=\"92.2\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"260\" y1=\"300\" x2=\"300\" y2=\"230.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"260\" y1=\"300\" x2=\"140\" y2=\"92.2\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1부터 50까지의 자연수를 모두 곱한 수는 3으로 최대 몇 번까지 나누어떨어집니까?",
+  "choices": [
+   "22"
+  ],
+  "explanation": "3의 배수 16개, 9의 배수 5개, 27의 배수 1개에서 3을 하나씩 더 세면 16 + 5 + 1 = 22(번)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그래프는 집에서 3000 m 떨어진 도서관을 향해 지수가 집에서 출발하고, 같은 시각에 오빠가 도서관에서 출발하여 집으로 오는 모습을 시간에 따라 집으로부터의 거리로 나타낸 것입니다. 지수는 일정한 빠르기로 걷고, 오빠는 도서관에서 10분 동안 머문 후 일정한 빠르기로 걸었습니다. 두 사람이 만나는 것은 출발한 지 몇 분 후입니까?",
+  "choices": [
+   "21"
+  ],
+  "explanation": "그래프에서 지수는 30분에 2400 m를 가므로 1분에 80 m, 오빠는 25분에 3000 m를 가므로 1분에 120 m를 걷습니다. 10분 후 두 사람 사이는 3000 - 800 = 2200(m)이고 1분에 200 m씩 가까워지므로 11분이 더 걸려 21분 후에 만납니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 255\" width=\"400\" height=\"255\" font-family=\"sans-serif\"><line x1=\"50\" y1=\"215\" x2=\"370\" y2=\"215\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50\" y1=\"215\" x2=\"50\" y2=\"17\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"130\" y1=\"215\" x2=\"130\" y2=\"220\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"130\" y=\"231\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">10</text><line x1=\"210\" y1=\"215\" x2=\"210\" y2=\"220\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"210\" y=\"231\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">20</text><line x1=\"290\" y1=\"215\" x2=\"290\" y2=\"220\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"290\" y=\"231\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">30</text><line x1=\"330\" y1=\"215\" x2=\"330\" y2=\"220\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"330\" y=\"231\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">35</text><line x1=\"45\" y1=\"71\" x2=\"50\" y2=\"71\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"42\" y=\"71\" font-size=\"13\" text-anchor=\"end\" dominant-baseline=\"middle\" fill=\"#000\">2400</text><line x1=\"50\" y1=\"71\" x2=\"370\" y2=\"71\" stroke=\"#bbb\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"45\" y1=\"35\" x2=\"50\" y2=\"35\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"42\" y=\"35\" font-size=\"13\" text-anchor=\"end\" dominant-baseline=\"middle\" fill=\"#000\">3000</text><line x1=\"50\" y1=\"35\" x2=\"370\" y2=\"35\" stroke=\"#bbb\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"290\" y1=\"215\" x2=\"290\" y2=\"71\" stroke=\"#bbb\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"50\" y1=\"215\" x2=\"290\" y2=\"71\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M50 35 L130 35 L330 215\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"298\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">지수</text><text x=\"82\" y=\"23\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">오빠</text><text x=\"370\" y=\"247\" font-size=\"13\" text-anchor=\"end\" dominant-baseline=\"middle\" fill=\"#000\">시간(분)</text><text x=\"56\" y=\"14\" font-size=\"13\" text-anchor=\"start\" dominant-baseline=\"middle\" fill=\"#000\">거리(m)</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "그림과 같이 직사각형 안의 한 점과 네 꼭짓점을 이어 삼각형 4개를 만들었습니다. 세 삼각형의 넓이가 각각 15 cm², 22 cm², 28 cm²일 때, 나머지 삼각형 하나의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "21"
+  ],
+  "explanation": "마주 보는 두 삼각형의 넓이의 합은 직사각형 넓이의 절반으로 같습니다. 15와 28이 마주 보므로 나머지는 15 + 28 - 22 = 21(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" font-family=\"sans-serif\"><rect x=\"30\" y=\"20\" width=\"300\" height=\"180\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"20\" x2=\"150\" y2=\"105\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"330\" y1=\"20\" x2=\"150\" y2=\"105\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"200\" x2=\"150\" y2=\"105\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"330\" y1=\"200\" x2=\"150\" y2=\"105\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"150\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">15 cm²</text><text x=\"75\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">22 cm²</text><text x=\"170\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">28 cm²</text><text x=\"260\" y=\"110\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\" font-weight=\"bold\">?</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "분모가 2부터 11까지인 진분수를 모두 더하려고 합니다. 1/2 + 1/3 + 2/3 + 1/4 + 2/4 + 3/4 + … + 10/11의 값을 기약분수로 나타낼 때, 분모와 분자의 합을 구하시오.",
+  "choices": [
+   "57"
+  ],
+  "explanation": "분모가 n인 진분수의 합은 (1 + 2 + … + (n - 1))/n = (n - 1)/2입니다. 이를 n = 2부터 11까지 더하면 (1 + 2 + … + 10)/2 = 55/2이므로 2 + 55 = 57입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "1년이 365일인 어느 해의 1월 1일은 일요일입니다. 이 해의 100번째 날부터 200번째 날까지(두 날 모두 포함) 일요일은 모두 몇 번 있습니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "1월 1일이 일요일이므로 7로 나눈 나머지가 1인 번째 날이 일요일입니다. 100번째부터 200번째 날 사이에서는 106번째, 113번째, …, 197번째 날로 (197 - 106) ÷ 7 + 1 = 14(번)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "정육면체의 한 꼭짓점에 개미가 있습니다. 개미는 1분마다 모서리를 하나씩 따라 이웃한 꼭짓점으로 이동합니다. 개미가 5분 동안 이동하여 처음 꼭짓점에서 가장 멀리 떨어진 꼭짓점에 도착하는 방법은 모두 몇 가지입니까? (같은 꼭짓점이나 모서리를 여러 번 지나도 됩니다.)",
+  "choices": [
+   "60"
+  ],
+  "explanation": "정육면체의 세 방향(가로, 세로, 높이) 이동 횟수가 모두 홀수여야 가장 먼 꼭짓점에 도착합니다. 합이 5이므로 한 방향 3번, 나머지 두 방향 1번씩이고, 3번 갈 방향을 정하는 3가지 × 5번의 순서를 정하는 5 × 4 = 20가지로 60가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 18,
+  "kind": "num",
+  "stem": "2로 나누면 1이 남고, 3으로 나누면 2가 남고, 4로 나누면 3이 남고, …, 9로 나누면 8이 남는 자연수 중에서 가장 작은 수를 구하시오.",
+  "choices": [
+   "2519"
+  ],
+  "explanation": "이 수에 1을 더하면 2부터 9까지의 모든 수로 나누어떨어지므로 최소공배수 2520의 배수입니다. 가장 작은 수는 2520 - 1 = 2519입니다."
+ }
+]
