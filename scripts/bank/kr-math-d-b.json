@@ -309,21 +309,6 @@
   "exam_type": "KR_MATH",
   "section": "pattern",
   "difficulty": 2,
-  "stem": "시계가 규칙에 따라 시각을 나타내고 있어요. ?에 올 시계가 나타내는 시각은 몇 시 몇 분일까요?",
-  "choices": [
-   "6시 30분",
-   "7시",
-   "7시 30분",
-   "6시"
-  ],
-  "answer": 1,
-  "explanation": "1시, 2시 30분, 4시, 5시 30분으로 1시간 30분씩 늦어지고 있어요. 5시 30분에서 1시간 30분 후는 7시예요.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 100\" width=\"468\" height=\"100\" font-family=\"sans-serif\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"18\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"64\" y1=\"25.8\" x2=\"66\" y2=\"22.3\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"74.2\" y1=\"36\" x2=\"77.7\" y2=\"34\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"78\" y1=\"50\" x2=\"82\" y2=\"50\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"74.2\" y1=\"64\" x2=\"77.7\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"64\" y1=\"74.2\" x2=\"66\" y2=\"77.7\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"78\" x2=\"50\" y2=\"82\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"74.2\" x2=\"34\" y2=\"77.7\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"25.8\" y1=\"64\" x2=\"22.3\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"22\" y1=\"50\" x2=\"18\" y2=\"50\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"25.8\" y1=\"36\" x2=\"22.3\" y2=\"34\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"25.8\" x2=\"34\" y2=\"22.3\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">12</text><text x=\"70\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">3</text><text x=\"50\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">6</text><text x=\"30\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">9</text><line x1=\"50\" y1=\"50\" x2=\"58.5\" y2=\"35.3\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"23.5\" stroke=\"#b31942\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"1\"/><circle cx=\"142\" cy=\"50\" r=\"34\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><line x1=\"142\" y1=\"22\" x2=\"142\" y2=\"18\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"25.8\" x2=\"158\" y2=\"22.3\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"166.2\" y1=\"36\" x2=\"169.7\" y2=\"34\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"50\" x2=\"174\" y2=\"50\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"166.2\" y1=\"64\" x2=\"169.7\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"74.2\" x2=\"158\" y2=\"77.7\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"78\" x2=\"142\" y2=\"82\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"128\" y1=\"74.2\" x2=\"126\" y2=\"77.7\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"117.8\" y1=\"64\" x2=\"114.3\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"114\" y1=\"50\" x2=\"110\" y2=\"50\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"117.8\" y1=\"36\" x2=\"114.3\" y2=\"34\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"128\" y1=\"25.8\" x2=\"126\" y2=\"22.3\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"142\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">12</text><text x=\"162\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">3</text><text x=\"142\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">6</text><text x=\"122\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">9</text><line x1=\"142\" y1=\"50\" x2=\"158.4\" y2=\"45.6\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"50\" x2=\"142\" y2=\"76.5\" stroke=\"#b31942\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"142\" cy=\"50\" r=\"3\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"1\"/><circle cx=\"234\" cy=\"50\" r=\"34\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><line x1=\"234\" y1=\"22\" x2=\"234\" y2=\"18\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"25.8\" x2=\"250\" y2=\"22.3\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"258.2\" y1=\"36\" x2=\"261.7\" y2=\"34\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"50\" x2=\"266\" y2=\"50\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"258.2\" y1=\"64\" x2=\"261.7\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"74.2\" x2=\"250\" y2=\"77.7\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"234\" y1=\"78\" x2=\"234\" y2=\"82\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"74.2\" x2=\"218\" y2=\"77.7\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"209.8\" y1=\"64\" x2=\"206.3\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"206\" y1=\"50\" x2=\"202\" y2=\"50\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"209.8\" y1=\"36\" x2=\"206.3\" y2=\"34\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"25.8\" x2=\"218\" y2=\"22.3\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"234\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">12</text><text x=\"254\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">3</text><text x=\"234\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">6</text><text x=\"214\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">9</text><line x1=\"234\" y1=\"50\" x2=\"248.7\" y2=\"58.5\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"234\" y1=\"50\" x2=\"234\" y2=\"23.5\" stroke=\"#b31942\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"234\" cy=\"50\" r=\"3\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"1\"/><circle cx=\"326\" cy=\"50\" r=\"34\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><line x1=\"326\" y1=\"22\" x2=\"326\" y2=\"18\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340\" y1=\"25.8\" x2=\"342\" y2=\"22.3\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"350.2\" y1=\"36\" x2=\"353.7\" y2=\"34\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"354\" y1=\"50\" x2=\"358\" y2=\"50\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"350.2\" y1=\"64\" x2=\"353.7\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340\" y1=\"74.2\" x2=\"342\" y2=\"77.7\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"78\" x2=\"326\" y2=\"82\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"312\" y1=\"74.2\" x2=\"310\" y2=\"77.7\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"301.8\" y1=\"64\" x2=\"298.3\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"298\" y1=\"50\" x2=\"294\" y2=\"50\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"301.8\" y1=\"36\" x2=\"298.3\" y2=\"34\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"312\" y1=\"25.8\" x2=\"310\" y2=\"22.3\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"326\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">12</text><text x=\"346\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">3</text><text x=\"326\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">6</text><text x=\"306\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">9</text><line x1=\"326\" y1=\"50\" x2=\"330.4\" y2=\"66.4\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"50\" x2=\"326\" y2=\"76.5\" stroke=\"#b31942\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"326\" cy=\"50\" r=\"3\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"1\"/><rect x=\"384\" y=\"16\" width=\"68\" height=\"68\" fill=\"#eeeeee\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"418\" y=\"58\" font-size=\"22\" text-anchor=\"middle\" fill=\"#111111\">?</text></svg>"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 2,
   "stem": "규칙을 찾아 □에 알맞은 수를 쓰세요. 2, 4, 8, 16, □",
   "choices": [
    "32"
@@ -349,28 +334,14 @@
   "exam_type": "KR_MATH",
   "section": "pattern",
   "difficulty": 2,
-  "stem": "규칙을 찾아 □에 알맞은 수를 고르세요. 1, 10, 2, 20, 3, 30, □",
-  "choices": [
-   "4",
-   "40",
-   "5",
-   "31"
-  ],
-  "answer": 0,
-  "explanation": "홀수 번째 수는 1, 2, 3으로 1씩 커지고, 짝수 번째 수는 10, 20, 30으로 10씩 커져요. □는 7번째(홀수 번째)이므로 4예요."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 2,
   "stem": "세 삼각형에 같은 규칙으로 수를 써넣었어요. 꼭짓점의 세 수와 가운데 수 사이의 규칙을 찾아 □에 알맞은 수를 고르세요.",
   "choices": [
    "4",
-   "6",
    "5",
+   "6",
    "8"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "꼭짓점의 세 수를 더하면 가운데 수가 돼요(2 + 3 + 4 = 9, 5 + 1 + 6 = 12). 3 + 7 + □ = 15이므로 □ = 5예요.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 128\" width=\"430\" height=\"128\" font-family=\"sans-serif\"><polygon points=\"70,14 124,104 16,104\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"70\" y=\"12\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">2</text><text x=\"8\" y=\"118\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">3</text><text x=\"132\" y=\"118\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">4</text><text x=\"70\" y=\"82\" font-size=\"18\" text-anchor=\"middle\" fill=\"#111111\">9</text><polygon points=\"210,14 264,104 156,104\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"210\" y=\"12\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">5</text><text x=\"148\" y=\"118\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">1</text><text x=\"272\" y=\"118\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">6</text><text x=\"210\" y=\"82\" font-size=\"18\" text-anchor=\"middle\" fill=\"#111111\">12</text><polygon points=\"350,14 404,104 296,104\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"350\" y=\"12\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">3</text><text x=\"288\" y=\"118\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">7</text><text x=\"412\" y=\"118\" font-size=\"16\" text-anchor=\"middle\" fill=\"#b31942\">□</text><text x=\"350\" y=\"82\" font-size=\"18\" text-anchor=\"middle\" fill=\"#111111\">15</text></svg>"
  },
@@ -391,13 +362,42 @@
   "difficulty": 2,
   "stem": "◇ 1개는 2를, △ 1개는 5를 나타내요. 예를 들어 ◇◇△는 2 + 2 + 5 = 9를 나타내요. △△◇◇◇는 얼마를 나타낼까요?",
   "choices": [
+   "16",
    "15",
    "17",
-   "14",
-   "16"
+   "14"
+  ],
+  "answer": 0,
+  "explanation": "△ 2개는 5 + 5 = 10, ◇ 3개는 2 + 2 + 2 = 6이에요. 모두 더하면 10 + 6 = 16이에요."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 2,
+  "stem": "규칙을 찾아 □에 알맞은 수를 고르세요. 3, 5, 9, 11, 15, 17, □",
+  "choices": [
+   "19",
+   "23",
+   "21",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "2 커지고, 4 커지는 것을 번갈아 해요(3 → 5 → 9 → 11 → 15 → 17). 17 다음은 4만큼 커질 차례이므로 17 + 4 = 21이에요."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 2,
+  "stem": "그림과 같은 규칙으로 동전을 한 줄로 늘어놓고 있어요. 처음부터 20번째 동전까지 모두 더하면 얼마일까요?",
+  "choices": [
+   "350원",
+   "450원",
+   "300원",
+   "400원"
   ],
   "answer": 3,
-  "explanation": "△ 2개는 5 + 5 = 10, ◇ 3개는 2 + 2 + 2 = 6이에요. 모두 더하면 10 + 6 = 16이에요."
+  "explanation": "50원짜리 앞에 놓이는 10원짜리가 1개, 2개, 3개, …로 하나씩 늘어나요. 10원 1개와 50원, 10원 2개와 50원, … 이렇게 세면 20번째 동전까지 50원짜리가 5개, 10원짜리가 15개예요. 250원 + 150원 = 400원이에요.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 80\" width=\"500\" height=\"80\" font-family=\"sans-serif\"><circle cx=\"30\" cy=\"40\" r=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"30\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">10</text><circle cx=\"80\" cy=\"40\" r=\"20\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"80\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">50</text><circle cx=\"130\" cy=\"40\" r=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"130\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">10</text><circle cx=\"180\" cy=\"40\" r=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"180\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">10</text><circle cx=\"230\" cy=\"40\" r=\"20\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"230\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">50</text><circle cx=\"280\" cy=\"40\" r=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"280\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">10</text><circle cx=\"330\" cy=\"40\" r=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"330\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">10</text><circle cx=\"380\" cy=\"40\" r=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"380\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">10</text><circle cx=\"430\" cy=\"40\" r=\"20\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"430\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">50</text><text x=\"480\" y=\"46\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111111\">…</text></svg>"
  },
  {
   "exam_type": "KR_MATH",
@@ -512,21 +512,6 @@
   "exam_type": "KR_MATH",
   "section": "pattern",
   "difficulty": 3,
-  "stem": "검은 바둑돌과 흰 바둑돌을 그림과 같은 규칙으로 늘어놓아 정사각형 모양을 만들고 있습니다. 6번째 모양에서 흰 바둑돌은 검은 바둑돌보다 몇 개 더 많은가요?",
-  "choices": [
-   "6",
-   "5",
-   "7",
-   "36"
-  ],
-  "answer": 0,
-  "explanation": "바깥쪽에 ㄱ자 모양으로 1개, 3개, 5개, 7개, 9개, 11개씩 검은색과 흰색이 번갈아 붙습니다. 6번째 모양에서 검은 돌은 1 + 5 + 9 = 15개, 흰 돌은 3 + 7 + 11 = 21개이므로 21 − 15 = 6개 더 많습니다.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 115.68\" width=\"240\" height=\"115.68\" font-family=\"sans-serif\"><circle cx=\"24.8\" cy=\"76.8\" r=\"8.8\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"24.8\" y=\"105.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">1번째</text><circle cx=\"80.5\" cy=\"50.8\" r=\"8.8\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"80.5\" cy=\"76.8\" r=\"8.8\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"106.5\" cy=\"50.8\" r=\"8.8\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"106.5\" cy=\"76.8\" r=\"8.8\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"93.5\" y=\"105.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">2번째</text><circle cx=\"162.2\" cy=\"24.8\" r=\"8.8\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"162.2\" cy=\"50.8\" r=\"8.8\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"162.2\" cy=\"76.8\" r=\"8.8\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"188.2\" cy=\"24.8\" r=\"8.8\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"188.2\" cy=\"50.8\" r=\"8.8\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"188.2\" cy=\"76.8\" r=\"8.8\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"214.2\" cy=\"24.8\" r=\"8.8\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"214.2\" cy=\"50.8\" r=\"8.8\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/><circle cx=\"214.2\" cy=\"76.8\" r=\"8.8\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"188.2\" y=\"105.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">3번째</text></svg>"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 3,
   "stem": "7, 12, 17, 22, …와 같은 규칙으로 수를 늘어놓을 때, 늘어놓은 수 중에서 100에 가장 가까운 수는 무엇인가요?",
   "choices": [
    "102"
@@ -540,28 +525,14 @@
   "difficulty": 3,
   "stem": "세 삼각형에 같은 규칙으로 수를 써넣었습니다. 위 꼭짓점의 수, 왼쪽 아래 수, 오른쪽 아래 수와 가운데 수 사이의 규칙을 찾아 □ 안에 알맞은 수를 고르세요.",
   "choices": [
-   "6",
    "3",
+   "6",
    "4",
    "2"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "위의 수와 왼쪽 아래 수를 곱한 다음 오른쪽 아래 수를 빼면 가운데 수가 됩니다(3 × 4 − 2 = 10, 5 × 2 − 1 = 9). 6 × 3 − □ = 15이므로 □ = 3입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 134\" width=\"440\" height=\"134\" font-family=\"sans-serif\"><polygon points=\"75,22 129,108 21,108\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"75\" y=\"16\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">3</text><text x=\"13\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">4</text><text x=\"137\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">2</text><text x=\"75\" y=\"88\" font-size=\"18\" text-anchor=\"middle\" fill=\"#111111\">10</text><polygon points=\"220,22 274,108 166,108\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"220\" y=\"16\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">5</text><text x=\"158\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">2</text><text x=\"282\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">1</text><text x=\"220\" y=\"88\" font-size=\"18\" text-anchor=\"middle\" fill=\"#111111\">9</text><polygon points=\"365,22 419,108 311,108\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"365\" y=\"16\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">6</text><text x=\"303\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">3</text><text x=\"427\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#b31942\">□</text><text x=\"365\" y=\"88\" font-size=\"18\" text-anchor=\"middle\" fill=\"#111111\">15</text></svg>"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 3,
-  "stem": "어느 해 5월 5일은 수요일입니다. 같은 해 6월 6일은 무슨 요일인가요? (5월은 31일까지 있습니다.)",
-  "choices": [
-   "토요일",
-   "월요일",
-   "일요일",
-   "수요일"
-  ],
-  "answer": 2,
-  "explanation": "5월 5일부터 6월 6일까지는 26 + 6 = 32일 뒤입니다. 32 = 7 × 4 + 4이므로 수요일에서 4일 뒤인 일요일입니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -597,10 +568,10 @@
   "choices": [
    "49",
    "64",
-   "66",
-   "65"
+   "65",
+   "66"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "앞의 수에 2를 곱하고 1을 빼는 규칙입니다(5 × 2 − 1 = 9, 9 × 2 − 1 = 17, 17 × 2 − 1 = 33). 33 × 2 − 1 = 65입니다. 더하는 수가 4, 8, 16으로 두 배씩 커진다고 보아도 33 + 32 = 65입니다."
  },
  {
@@ -609,14 +580,43 @@
   "difficulty": 3,
   "stem": "규칙에 따라 화살표를 늘어놓았습니다. 같은 규칙으로 계속 늘어놓을 때, 7번째에 놓일 화살표는 어느 것인가요?",
   "choices": [
-   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"8\" y=\"8\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><g transform=\"rotate(180 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"24\" stroke=\"#111111\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"40,16 50,28 30,28\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/></g></svg>",
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"8\" y=\"8\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><g transform=\"rotate(180 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"24\" stroke=\"#b31942\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"40,16 50,28 30,28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/></g></svg>",
+   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"8\" y=\"8\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><g transform=\"rotate(180 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"24\" stroke=\"#111111\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"40,16 50,28 30,28\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/></g></svg>",
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"8\" y=\"8\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><g transform=\"rotate(270 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"24\" stroke=\"#111111\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"40,16 50,28 30,28\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/></g></svg>",
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"8\" y=\"8\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><g transform=\"rotate(0 40 40)\"><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"24\" stroke=\"#111111\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"40,16 50,28 30,28\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/></g></svg>"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "화살표는 시계 방향으로 직각만큼씩 돌고(위 → 오른쪽 → 아래 → 왼쪽), 색은 검은색과 빨간색이 번갈아 나옵니다. 방향은 4개마다 되풀이되므로 7번째는 3번째와 같은 아래쪽이고, 7번째는 홀수 번째이므로 검은색입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 306 76\" width=\"306\" height=\"76\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><g transform=\"rotate(0 38 38)\"><line x1=\"38\" y1=\"58\" x2=\"38\" y2=\"24\" stroke=\"#111111\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"38,16 48,28 28,28\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/></g><rect x=\"74\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><g transform=\"rotate(90 102 38)\"><line x1=\"102\" y1=\"58\" x2=\"102\" y2=\"24\" stroke=\"#b31942\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"102,16 112,28 92,28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/></g><rect x=\"138\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><g transform=\"rotate(180 166 38)\"><line x1=\"166\" y1=\"58\" x2=\"166\" y2=\"24\" stroke=\"#111111\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"166,16 176,28 156,28\" fill=\"#111111\" stroke=\"#111111\" stroke-width=\"2\"/></g><rect x=\"202\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><g transform=\"rotate(270 230 38)\"><line x1=\"230\" y1=\"58\" x2=\"230\" y2=\"24\" stroke=\"#b31942\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"230,16 240,28 220,28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/></g><text x=\"280\" y=\"44\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111111\">…</text></svg>"
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 3,
+  "stem": "어느 해 3월 1일은 금요일입니다. 3월은 31일까지 있을 때, 이 해 3월의 마지막 금요일은 며칠인가요?",
+  "choices": [
+   "28일",
+   "22일",
+   "31일",
+   "29일"
+  ],
+  "answer": 3,
+  "explanation": "금요일은 7일마다 돌아오므로 3월 1일, 8일, 15일, 22일, 29일이 금요일입니다. 29 + 7 = 36일은 없으므로 마지막 금요일은 29일입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 3,
+  "stem": "성냥개비로 그림과 같이 집 모양을 옆으로 이어 붙여 만들고 있습니다. 같은 규칙으로 7번째 모양을 만들려면 성냥개비는 모두 몇 개 필요한가요?",
+  "choices": [
+   "36개",
+   "35개",
+   "42개",
+   "31개"
+  ],
+  "answer": 0,
+  "explanation": "성냥개비는 6개, 11개, 16개로 5개씩 늘어납니다. 집이 하나 붙을 때 왼쪽 벽은 이미 있으므로 지붕 2개, 위아래 2개, 오른쪽 벽 1개만 더 필요하기 때문입니다. 7번째는 6 + 5 × 6 = 36개입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 112.8\" width=\"330\" height=\"112.8\" font-family=\"sans-serif\"><line x1=\"17\" y1=\"45.8\" x2=\"53\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"17\" y1=\"81.8\" x2=\"53\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"17\" y1=\"45.8\" x2=\"17\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"53\" y1=\"45.8\" x2=\"53\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"17\" y1=\"45.8\" x2=\"35\" y2=\"17\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"35\" y1=\"17\" x2=\"53\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"35\" y=\"102.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">1번째</text><line x1=\"93\" y1=\"45.8\" x2=\"129\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"93\" y1=\"81.8\" x2=\"129\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"93\" y1=\"45.8\" x2=\"93\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"129\" y1=\"45.8\" x2=\"129\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"93\" y1=\"45.8\" x2=\"111\" y2=\"17\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"111\" y1=\"17\" x2=\"129\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"129\" y1=\"45.8\" x2=\"165\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"129\" y1=\"81.8\" x2=\"165\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"165\" y1=\"45.8\" x2=\"165\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"129\" y1=\"45.8\" x2=\"147\" y2=\"17\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"147\" y1=\"17\" x2=\"165\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"129\" y=\"102.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">2번째</text><line x1=\"205\" y1=\"45.8\" x2=\"241\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"205\" y1=\"81.8\" x2=\"241\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"205\" y1=\"45.8\" x2=\"205\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"241\" y1=\"45.8\" x2=\"241\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"205\" y1=\"45.8\" x2=\"223\" y2=\"17\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"223\" y1=\"17\" x2=\"241\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"241\" y1=\"45.8\" x2=\"277\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"241\" y1=\"81.8\" x2=\"277\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"277\" y1=\"45.8\" x2=\"277\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"241\" y1=\"45.8\" x2=\"259\" y2=\"17\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"259\" y1=\"17\" x2=\"277\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"277\" y1=\"45.8\" x2=\"313\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"277\" y1=\"81.8\" x2=\"313\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"313\" y1=\"45.8\" x2=\"313\" y2=\"81.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"277\" y1=\"45.8\" x2=\"295\" y2=\"17\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"295\" y1=\"17\" x2=\"313\" y2=\"45.8\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"259\" y=\"102.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">3번째</text></svg>"
  },
  {
   "exam_type": "KR_MATH",
@@ -730,21 +730,6 @@
   "exam_type": "KR_MATH",
   "section": "pattern",
   "difficulty": 4,
-  "stem": "아래의 이웃한 두 칸의 수를 더한 값을 바로 위 칸에 씁니다. 맨 위 칸의 수가 30일 때, □ 안에 알맞은 수는 무엇인가요?",
-  "choices": [
-   "8",
-   "12",
-   "10",
-   "20"
-  ],
-  "answer": 2,
-  "explanation": "가운데 줄의 두 수는 4 + □, □ + 6이고, 맨 위는 (4 + □) + (□ + 6) = □ × 2 + 10입니다. □ × 2 + 10 = 30이므로 □ = 10입니다. 30 − 4 − 6 = 20을 답으로 하면 □를 한 번만 더한 셈이 됩니다.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 212 148\" width=\"212\" height=\"148\" font-family=\"sans-serif\"><rect x=\"76\" y=\"10\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"106\" y=\"37\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\">30</text><rect x=\"46\" y=\"54\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"76\" y=\"81\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\"></text><rect x=\"106\" y=\"54\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"136\" y=\"81\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\"></text><rect x=\"16\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"46\" y=\"125\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\">4</text><rect x=\"76\" y=\"98\" width=\"60\" height=\"40\" fill=\"#f6dfe5\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"106\" y=\"125\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\">□</text><rect x=\"136\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"166\" y=\"125\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\">6</text></svg>"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 4,
   "stem": "바둑돌을 그림과 같은 규칙으로 직사각형 모양으로 늘어놓고 있습니다. 9번째 모양을 만드는 데 필요한 바둑돌은 몇 개인가요?",
   "choices": [
    "90"
@@ -757,28 +742,14 @@
   "exam_type": "KR_MATH",
   "section": "pattern",
   "difficulty": 4,
-  "stem": "숫자 카드 1, 2, 3, 4, 5 중에서 3장을 골라 한 번씩만 사용하여 세 자리 수를 만들려고 합니다. 만들 수 있는 홀수는 모두 몇 개인가요?",
-  "choices": [
-   "24개",
-   "36개",
-   "30개",
-   "60개"
-  ],
-  "answer": 1,
-  "explanation": "일의 자리에 1, 3, 5 중 하나가 와야 하므로 3가지입니다. 백의 자리에는 남은 4장 중 하나, 십의 자리에는 남은 3장 중 하나가 올 수 있습니다. 3 × 4 × 3 = 36개입니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 4,
   "stem": "다음과 같이 수를 묶음으로 나누었습니다. 10번째 묶음의 첫째 수는 무엇인가요?\n(1), (2, 3), (4, 5, 6), (7, 8, 9, 10), …",
   "choices": [
    "45",
-   "46",
    "55",
+   "46",
    "47"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "□번째 묶음에는 수가 □개 들어 있습니다. 9번째 묶음까지 들어 있는 수는 1 + 2 + … + 9 = 45개이므로 10번째 묶음은 46부터 시작합니다."
  },
  {
@@ -787,12 +758,12 @@
   "difficulty": 4,
   "stem": "각 가로줄에서 첫째 그림과 둘째 그림을 겹쳐 셋째 그림을 만드는 규칙이 있습니다. ?에 알맞은 그림은 어느 것인가요?",
   "choices": [
-   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"12\" y1=\"68\" x2=\"68\" y2=\"12\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"18.7\" x2=\"68\" y2=\"18.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"12\" y1=\"68\" x2=\"68\" y2=\"12\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"18.7\" x2=\"68\" y2=\"18.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"12\" y1=\"68\" x2=\"68\" y2=\"12\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"18.7\" x2=\"68\" y2=\"18.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"12\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"12\" y1=\"68\" x2=\"68\" y2=\"12\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"68\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "두 그림을 겹쳤을 때 두 그림에 모두 있는 선은 지우고, 한 그림에만 있는 선만 남깁니다. 셋째 줄에서 가로 가운데 선은 두 그림에 모두 있으므로 지우고, 대각선과 위쪽 빨간 선만 남깁니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 216 220\" width=\"216\" height=\"220\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"10\" y1=\"16.7\" x2=\"66\" y2=\"16.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"66\" x2=\"66\" y2=\"10\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"80\" y1=\"66\" x2=\"136\" y2=\"10\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"108\" y1=\"10\" x2=\"108\" y2=\"66\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"150\" y1=\"16.7\" x2=\"206\" y2=\"16.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"66\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"80\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"10\" y1=\"108\" x2=\"66\" y2=\"108\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"86.7\" x2=\"66\" y2=\"86.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"80\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"80\" y1=\"86.7\" x2=\"136\" y2=\"86.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"108\" y1=\"80\" x2=\"108\" y2=\"136\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"80\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"150\" y1=\"108\" x2=\"206\" y2=\"108\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"178\" y1=\"80\" x2=\"178\" y2=\"136\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"150\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"10\" y1=\"206\" x2=\"66\" y2=\"150\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"178\" x2=\"66\" y2=\"178\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"150\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"80\" y1=\"178\" x2=\"136\" y2=\"178\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"156.7\" x2=\"136\" y2=\"156.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"150\" width=\"56\" height=\"56\" fill=\"#eeeeee\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"178\" y=\"186\" font-size=\"22\" text-anchor=\"middle\" fill=\"#111111\">?</text></svg>"
  },
@@ -803,11 +774,11 @@
   "stem": "나은, 보람, 시후, 다인, 유진 다섯 명이 한 줄로 섰습니다. 앞에서 세 번째에 선 사람은 누구인가요?\n• 다인이는 맨 앞에 섰습니다.\n• 나은이는 맨 앞도, 맨 뒤도 아닙니다.\n• 보람이는 나은이 바로 뒤에 섰습니다.\n• 시후는 보람이보다 뒤에 섰습니다.\n• 유진이는 나은이보다 앞에 섰습니다.",
   "choices": [
    "보람",
+   "나은",
    "유진",
-   "시후",
-   "나은"
+   "시후"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "다인이가 맨 앞이고, 유진이는 나은이보다 앞이므로 나은이는 2번째가 될 수 없습니다. 나은이 바로 뒤에 보람이, 보람이보다 뒤에 시후가 있어야 하므로 나은이는 3번째, 보람이는 4번째, 시후는 5번째이고 유진이는 2번째입니다. 순서는 다인, 유진, 나은, 보람, 시후이므로 3번째는 나은입니다."
  },
  {
@@ -816,24 +787,13 @@
   "difficulty": 4,
   "stem": "수를 넣으면 규칙에 따라 계산하여 수가 나오는 상자가 있습니다. 2를 넣으면 7, 4를 넣으면 13, 7을 넣으면 22가 나왔습니다. 이 상자에 10을 넣으면 얼마가 나오나요?",
   "choices": [
+   "31",
    "30",
    "34",
-   "31",
    "28"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "넣은 수가 2만큼 커질 때(2 → 4) 나오는 수는 6만큼, 3만큼 커질 때(4 → 7) 9만큼 커지므로 넣은 수에 3을 곱한 것과 관계가 있습니다. 2 × 3 + 1 = 7, 4 × 3 + 1 = 13, 7 × 3 + 1 = 22이므로 넣은 수에 3을 곱하고 1을 더하는 규칙입니다. 10 × 3 + 1 = 31입니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 4,
-  "stem": "1부터 100까지의 자연수 중에서 3의 배수도 아니고 4의 배수도 아닌 수는 모두 몇 개인가요?",
-  "choices": [
-   "50"
-  ],
-  "kind": "num",
-  "explanation": "3의 배수는 33개, 4의 배수는 25개이고, 둘 다인 12의 배수는 8개입니다. 3의 배수 또는 4의 배수는 33 + 25 − 8 = 50개이므로 둘 다 아닌 수는 100 − 50 = 50개입니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -842,13 +802,53 @@
   "stem": "규칙에 따라 색칠한 칸이 움직이고 있습니다. 같은 규칙으로 계속할 때, 10번째 그림은 어느 것인가요?",
   "choices": [
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"12\" y=\"12\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"68\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/></svg>",
-   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"40\" y=\"12\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"68\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/></svg>",
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"40\" y=\"40\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"68\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/></svg>",
-   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"12\" y=\"40\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"68\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/></svg>"
+   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"12\" y=\"40\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"68\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/></svg>",
+   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"40\" y=\"12\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"68\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/></svg>"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "색칠한 칸은 시계 방향으로 한 칸씩 움직이므로 4개마다 같은 그림이 됩니다. 10 ÷ 4 = 2 … 2이므로 10번째 그림은 2번째 그림과 같이 오른쪽 위 칸이 색칠됩니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 76\" width=\"326\" height=\"76\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"10\" y=\"10\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"38\" y1=\"10\" x2=\"38\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"38\" x2=\"66\" y2=\"38\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"10\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/><rect x=\"80\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"108\" y=\"10\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"108\" y1=\"10\" x2=\"108\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"38\" x2=\"136\" y2=\"38\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"10\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/><rect x=\"150\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"178\" y=\"38\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"38\" x2=\"206\" y2=\"38\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"10\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/><rect x=\"220\" y=\"10\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><rect x=\"220\" y=\"38\" width=\"28\" height=\"28\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"0.01\"/><line x1=\"248\" y1=\"10\" x2=\"248\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"38\" x2=\"276\" y2=\"38\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"220\" y=\"10\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"300\" y=\"44\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111111\">…</text></svg>"
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 4,
+  "stem": "숫자 카드 0, 3, 6, 9 중에서 3장을 골라 한 번씩만 사용하여 세 자리 수를 만들려고 합니다. 만들 수 있는 수 중에서 400보다 큰 수는 모두 몇 개인가요?",
+  "choices": [
+   "18개",
+   "24개",
+   "12개",
+   "9개"
+  ],
+  "answer": 2,
+  "explanation": "400보다 크려면 백의 자리 숫자가 6 또는 9여야 합니다. 백의 자리가 정해지면 십의 자리에는 남은 3장 중 하나, 일의 자리에는 남은 2장 중 하나가 오므로 3 × 2 = 6개씩입니다. 6 + 6 = 12개입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 4,
+  "stem": "1부터 60까지의 자연수 중에서 2의 배수이지만 3의 배수는 아닌 수는 모두 몇 개인가요?",
+  "choices": [
+   "20"
+  ],
+  "kind": "num",
+  "explanation": "2의 배수는 60 ÷ 2 = 30개입니다. 이 중에서 3의 배수이기도 한 수는 6의 배수로 60 ÷ 6 = 10개입니다. 30 − 10 = 20개입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 4,
+  "stem": "그림에서 아래의 이웃한 두 칸에 쓰인 수의 합을 바로 위 칸에 씁니다. 맨 아랫줄 양 끝이 5와 9이고 맨 위 칸이 38일 때, □ 안에 알맞은 수는 무엇인가요?",
+  "choices": [
+   "24",
+   "12",
+   "10",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "가운데 줄의 두 수는 5 + □, □ + 9이고, 맨 위는 (5 + □) + (□ + 9) = □ × 2 + 14입니다. □ × 2 + 14 = 38이므로 □ × 2 = 24, □ = 12입니다. 38 − 5 − 9 = 24를 답으로 하면 □를 한 번만 더한 셈이 됩니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 212 148\" width=\"212\" height=\"148\" font-family=\"sans-serif\"><rect x=\"76\" y=\"10\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"106\" y=\"37\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\">38</text><rect x=\"46\" y=\"54\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"76\" y=\"81\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\"></text><rect x=\"106\" y=\"54\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"136\" y=\"81\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\"></text><rect x=\"16\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"46\" y=\"125\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\">5</text><rect x=\"76\" y=\"98\" width=\"60\" height=\"40\" fill=\"#f6dfe5\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"106\" y=\"125\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\">□</text><rect x=\"136\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><text x=\"166\" y=\"125\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111111\">9</text></svg>"
  },
  {
   "exam_type": "KR_MATH",
@@ -920,28 +920,14 @@
   "exam_type": "KR_MATH",
   "section": "pattern",
   "difficulty": 5,
-  "stem": "어느 마을에는 항상 참말만 하는 사람과 항상 거짓말만 하는 사람이 삽니다. 이 마을에 사는 지후, 세나, 로아가 다음과 같이 말했습니다. 항상 참말만 하는 사람을 모두 고른 것은 무엇입니까?\n지후: \"세나는 거짓말쟁이야.\"\n세나: \"로아는 거짓말쟁이야.\"\n로아: \"지후와 세나는 둘 다 거짓말쟁이야.\"",
-  "choices": [
-   "지후와 로아",
-   "로아",
-   "세나",
-   "지후"
-  ],
-  "answer": 2,
-  "explanation": "로아의 말이 참이라면 지후는 거짓말쟁이이므로 지후의 말 \"세나는 거짓말쟁이야.\"는 거짓, 즉 세나는 참말쟁이가 되어 로아의 말과 어긋납니다. 따라서 로아는 거짓말쟁이입니다. 그러면 세나의 말 \"로아는 거짓말쟁이야.\"는 참이므로 세나는 참말쟁이이고, 지후의 말 \"세나는 거짓말쟁이야.\"는 거짓이므로 지후는 거짓말쟁이입니다. 이때 로아의 말도 거짓이 되어 모두 맞습니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 5,
   "stem": "다음 식을 계산한 값은 얼마입니까?\n1/2 × 2/3 × 3/4 × 4/5 × … × 19/20",
   "choices": [
-   "1/20",
    "1/19",
    "19/20",
+   "1/20",
    "1/2"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "앞의 분수의 분모와 다음 분수의 분자가 같아서 약분하면 차례로 지워집니다. 남는 것은 첫 분수의 분자 1과 마지막 분수의 분모 20이므로 1/20입니다."
  },
  {
@@ -950,25 +936,14 @@
   "difficulty": 5,
   "stem": "달력에서 색칠한 부분처럼 가로 3칸, 세로 3칸의 정사각형 모양으로 날짜 9개를 묶었습니다. 같은 달력에서 이렇게 묶은 날짜 9개의 합이 153일 때, 묶은 날짜 중 가장 작은 날짜는 며칠입니까?",
   "choices": [
-   "8일",
    "9일",
+   "8일",
    "10일",
    "11일"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "가운데 날짜를 □라 하면 나머지 8개 날짜는 □보다 1, 6, 7, 8만큼 크거나 작은 수가 짝을 이루므로 9개 날짜의 합은 □ × 9입니다. □ = 153 ÷ 9 = 17이고, 가장 작은 날짜는 왼쪽 위의 17 − 8 = 9일입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 268\" width=\"440\" height=\"268\" font-family=\"sans-serif\"><text x=\"220\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">어느 달의 달력</text><text x=\"40\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">일</text><text x=\"100\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">월</text><text x=\"160\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">화</text><text x=\"220\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">수</text><text x=\"280\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">목</text><text x=\"340\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">금</text><text x=\"400\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">토</text><rect x=\"10\" y=\"58\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"58\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"58\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"58\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"250\" y=\"58\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"310\" y=\"58\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"370\" y=\"58\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"250\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"310\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"370\" y=\"98\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"138\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"138\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"138\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"138\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"250\" y=\"138\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"310\" y=\"138\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"370\" y=\"138\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"178\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"178\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"178\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"178\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"250\" y=\"178\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"310\" y=\"178\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"370\" y=\"178\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"218\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"218\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"218\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"218\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"250\" y=\"218\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"310\" y=\"218\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><rect x=\"370\" y=\"218\" width=\"60\" height=\"40\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"220\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">1</text><rect x=\"252\" y=\"60\" width=\"56\" height=\"36\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"280\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">2</text><rect x=\"312\" y=\"60\" width=\"56\" height=\"36\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"340\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">3</text><rect x=\"372\" y=\"60\" width=\"56\" height=\"36\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"400\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">4</text><text x=\"40\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">5</text><text x=\"100\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">6</text><text x=\"160\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">7</text><text x=\"220\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">8</text><rect x=\"252\" y=\"100\" width=\"56\" height=\"36\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"280\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">9</text><rect x=\"312\" y=\"100\" width=\"56\" height=\"36\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"340\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">10</text><rect x=\"372\" y=\"100\" width=\"56\" height=\"36\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"400\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">11</text><text x=\"40\" y=\"164\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">12</text><text x=\"100\" y=\"164\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">13</text><text x=\"160\" y=\"164\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">14</text><text x=\"220\" y=\"164\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">15</text><rect x=\"252\" y=\"140\" width=\"56\" height=\"36\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"280\" y=\"164\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">16</text><rect x=\"312\" y=\"140\" width=\"56\" height=\"36\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"340\" y=\"164\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">17</text><rect x=\"372\" y=\"140\" width=\"56\" height=\"36\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"400\" y=\"164\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">18</text><text x=\"40\" y=\"204\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">19</text><text x=\"100\" y=\"204\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">20</text><text x=\"160\" y=\"204\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">21</text><text x=\"220\" y=\"204\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">22</text><text x=\"280\" y=\"204\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">23</text><text x=\"340\" y=\"204\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">24</text><text x=\"400\" y=\"204\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">25</text><text x=\"40\" y=\"244\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">26</text><text x=\"100\" y=\"244\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">27</text><text x=\"160\" y=\"244\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">28</text><text x=\"220\" y=\"244\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">29</text><text x=\"280\" y=\"244\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">30</text><text x=\"340\" y=\"244\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">31</text></svg>"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 5,
-  "stem": "7을 100번 곱한 수의 일의 자리 숫자는 무엇입니까?",
-  "choices": [
-   "1"
-  ],
-  "kind": "num",
-  "explanation": "7을 곱할수록 일의 자리 숫자는 7, 9(49), 3(343), 1(2401)이 되고, 그다음부터 7, 9, 3, 1이 되풀이됩니다. 100 ÷ 4 = 25로 나누어떨어지므로 100번 곱한 수의 일의 자리 숫자는 4번째와 같은 1입니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -977,11 +952,11 @@
   "stem": "그림과 같이 다각형의 꼭짓점끼리 이웃하지 않은 것을 이은 선분(대각선)을 모두 그었습니다. 사각형에는 2개, 오각형에는 5개, 육각형에는 9개입니다. 같은 방법으로 십각형에 대각선을 모두 그으면 몇 개입니까?",
   "choices": [
    "30개",
+   "35개",
    "40개",
-   "45개",
-   "35개"
+   "45개"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "대각선의 수는 2개, 5개, 9개로 3, 4씩 늘어나므로 칠각형 14개, 팔각형 20개, 구각형 27개, 십각형 35개입니다. 한 꼭짓점에서 10 − 3 = 7개씩 그을 수 있고 같은 선을 두 번 세었으므로 10 × 7 ÷ 2 = 35개라고 구할 수도 있습니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 140\" width=\"380\" height=\"140\" font-family=\"sans-serif\"><polygon points=\"102.5,29.5 102.5,94.5 37.5,94.5 37.5,29.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><line x1=\"102.5\" y1=\"29.5\" x2=\"37.5\" y2=\"94.5\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"102.5\" y1=\"94.5\" x2=\"37.5\" y2=\"29.5\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"190,16 233.7,47.8 217,99.2 163,99.2 146.3,47.8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><line x1=\"190\" y1=\"16\" x2=\"217\" y2=\"99.2\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"16\" x2=\"163\" y2=\"99.2\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"233.7\" y1=\"47.8\" x2=\"163\" y2=\"99.2\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"233.7\" y1=\"47.8\" x2=\"146.3\" y2=\"47.8\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"217\" y1=\"99.2\" x2=\"146.3\" y2=\"47.8\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"310,16 349.8,39 349.8,85 310,108 270.2,85 270.2,39\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><line x1=\"310\" y1=\"16\" x2=\"349.8\" y2=\"85\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"310\" y1=\"16\" x2=\"310\" y2=\"108\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"310\" y1=\"16\" x2=\"270.2\" y2=\"85\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"349.8\" y1=\"39\" x2=\"310\" y2=\"108\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"349.8\" y1=\"39\" x2=\"270.2\" y2=\"85\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"349.8\" y1=\"39\" x2=\"270.2\" y2=\"39\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"349.8\" y1=\"85\" x2=\"270.2\" y2=\"85\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"349.8\" y1=\"85\" x2=\"270.2\" y2=\"39\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"310\" y1=\"108\" x2=\"270.2\" y2=\"39\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"70\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">대각선 2개</text><text x=\"190\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">대각선 5개</text><text x=\"310\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">대각선 9개</text></svg>"
  },
@@ -993,11 +968,33 @@
   "choices": [
    "21가지",
    "55가지",
-   "34가지",
-   "28가지"
+   "28가지",
+   "34가지"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "□칸을 오르는 방법은 마지막에 1칸을 오른 경우와 2칸을 오른 경우로 나뉘므로 (□ − 1)칸 방법 수 + (□ − 2)칸 방법 수입니다. 1칸 1가지, 2칸 2가지, 3칸 3가지, 4칸 5가지, 5칸 8가지, 6칸 13가지, 7칸 21가지, 8칸 34가지입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 5,
+  "stem": "1, 3, 6, 10, 15, …와 같이 1부터 차례로 자연수를 더해 가는 규칙으로 수를 늘어놓았습니다. 처음으로 100보다 큰 수가 나오는 것은 몇 번째입니까?",
+  "choices": [
+   "14"
+  ],
+  "kind": "num",
+  "explanation": "□번째 수는 1 + 2 + … + □입니다. 13번째 수는 13 × 14 ÷ 2 = 91, 14번째 수는 14 × 15 ÷ 2 = 105이므로 처음으로 100보다 큰 수는 14번째입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 5,
+  "stem": "다음 조건을 모두 만족하는 세 자리 비밀번호를 구하세요.\n• 백의 자리 숫자 > 십의 자리 숫자 > 일의 자리 숫자입니다.\n• 세 숫자의 합은 15입니다.\n• 세 숫자의 곱은 48입니다.",
+  "choices": [
+   "861"
+  ],
+  "kind": "num",
+  "explanation": "곱이 48인 서로 다른 세 숫자는 (1, 6, 8), (2, 3, 8), (2, 4, 6)이고, 이 중 합이 15인 것은 1 + 6 + 8뿐입니다(2 + 3 + 8 = 13, 2 + 4 + 6 = 12). 큰 숫자부터 쓰면 861입니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -1007,10 +1004,10 @@
   "choices": [
    "47",
    "55",
-   "62",
-   "56"
+   "56",
+   "62"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "이웃한 두 수의 차가 1, 4, 9, 16으로 1 × 1, 2 × 2, 3 × 3, 4 × 4입니다. 다음 차는 5 × 5 = 25이므로 □ = 31 + 25 = 56입니다."
  },
  {
@@ -1031,11 +1028,11 @@
   "stem": "다음과 같은 규칙으로 분수를 늘어놓았습니다(약분하지 않습니다). 30번째 분수는 무엇입니까?\n1/1, 1/2, 2/1, 1/3, 2/2, 3/1, 1/4, 2/3, 3/2, 4/1, …",
   "choices": [
    "3/6",
-   "2/7",
    "2/8",
-   "7/2"
+   "7/2",
+   "2/7"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "분자와 분모의 합이 2, 3, 4, 5, …인 분수끼리 묶으면 묶음마다 분수가 1개, 2개, 3개, …씩 있고, 묶음 안에서 분자가 1부터 커집니다. 7번째 묶음까지 1 + 2 + … + 7 = 28개이므로 30번째는 분자와 분모의 합이 9인 묶음의 2번째, 2/7입니다."
  },
  {
@@ -1044,12 +1041,12 @@
   "difficulty": 6,
   "stem": "정삼각형을 그림과 같이 작은 정삼각형으로 나누고 있습니다. 1단계 그림에는 크고 작은 삼각형이 1개, 2단계에는 5개, 3단계에는 13개 있습니다. 같은 규칙으로 그린 4단계 그림에서 찾을 수 있는 크고 작은 삼각형은 모두 몇 개입니까?",
   "choices": [
-   "27개",
    "25개",
+   "27개",
    "26개",
    "30개"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "4단계에서 위를 향한 삼각형은 한 변이 1칸인 것 10개, 2칸 6개, 3칸 3개, 4칸 1개로 20개입니다. 아래를 향한 삼각형은 1칸인 것 6개, 2칸인 것 1개로 7개입니다. 모두 20 + 7 = 27개입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318 136.33459118601274\" width=\"318\" height=\"136.33459118601274\" font-family=\"sans-serif\"><line x1=\"17\" y1=\"105.3\" x2=\"51\" y2=\"105.3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"17\" y1=\"105.3\" x2=\"34\" y2=\"75.9\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"17\" y1=\"105.3\" x2=\"17\" y2=\"105.3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"34\" y1=\"75.9\" x2=\"34\" y2=\"75.9\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"51\" y1=\"105.3\" x2=\"51\" y2=\"105.3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"51\" y1=\"105.3\" x2=\"34\" y2=\"75.9\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"34\" y=\"126.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">1단계</text><line x1=\"91\" y1=\"105.3\" x2=\"159\" y2=\"105.3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"91\" y1=\"105.3\" x2=\"125\" y2=\"46.4\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"91\" y1=\"105.3\" x2=\"91\" y2=\"105.3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"108\" y1=\"75.9\" x2=\"142\" y2=\"75.9\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"125\" y1=\"105.3\" x2=\"142\" y2=\"75.9\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"125\" y1=\"105.3\" x2=\"108\" y2=\"75.9\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"125\" y1=\"46.4\" x2=\"125\" y2=\"46.4\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"159\" y1=\"105.3\" x2=\"159\" y2=\"105.3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"159\" y1=\"105.3\" x2=\"125\" y2=\"46.4\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"125\" y=\"126.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">2단계</text><line x1=\"199\" y1=\"105.3\" x2=\"301\" y2=\"105.3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"199\" y1=\"105.3\" x2=\"250\" y2=\"17\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"199\" y1=\"105.3\" x2=\"199\" y2=\"105.3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"216\" y1=\"75.9\" x2=\"284\" y2=\"75.9\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"233\" y1=\"105.3\" x2=\"267\" y2=\"46.4\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"233\" y1=\"105.3\" x2=\"216\" y2=\"75.9\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"233\" y1=\"46.4\" x2=\"267\" y2=\"46.4\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"267\" y1=\"105.3\" x2=\"284\" y2=\"75.9\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"267\" y1=\"105.3\" x2=\"233\" y2=\"46.4\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"250\" y1=\"17\" x2=\"250\" y2=\"17\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"301\" y1=\"105.3\" x2=\"301\" y2=\"105.3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"301\" y1=\"105.3\" x2=\"250\" y2=\"17\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250\" y=\"126.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">3단계</text></svg>"
  },
@@ -1059,24 +1056,13 @@
   "difficulty": 6,
   "stem": "가은, 나준, 다희, 라온이는 3학년, 4학년, 5학년, 6학년 중 서로 다른 학년이고, 축구, 농구, 수영, 탁구 중 서로 다른 운동을 하나씩 합니다. 탁구를 하는 사람은 몇 학년입니까?\n• 나준이는 수영을 합니다.\n• 다희는 수영도 탁구도 하지 않습니다.\n• 라온이는 탁구를 하지 않습니다.\n• 축구를 하는 사람은 6학년이고, 4학년인 사람은 농구를 합니다.\n• 가은이는 나준이보다 두 학년 높습니다.\n• 다희는 라온이보다 학년이 낮습니다.",
   "choices": [
+   "5학년",
    "3학년",
    "4학년",
-   "5학년",
    "6학년"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "나준이는 수영, 다희와 라온이는 탁구를 하지 않으므로 탁구는 가은이가 하고, 다희와 라온이는 축구와 농구를 나누어 합니다. 축구는 6학년, 농구는 4학년이므로 다희와 라온이는 6학년과 4학년이고, 가은이와 나준이는 3학년과 5학년입니다. 가은이가 나준이보다 두 학년 높으므로 가은이는 5학년입니다. (다희 4학년 농구, 라온 6학년 축구)"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 6,
-  "stem": "1부터 50까지의 자연수를 모두 곱한 수 1 × 2 × 3 × … × 50을 계산하면, 끝자리부터 0이 연속하여 몇 개 나옵니까?",
-  "choices": [
-   "12"
-  ],
-  "kind": "num",
-  "explanation": "끝자리 0은 2 × 5 = 10에서 생기고, 2는 충분히 많으므로 곱한 수 안의 5의 개수만 세면 됩니다. 5의 배수는 10개(5, 10, …, 50)이고, 25와 50에는 5가 한 번 더 들어 있으므로 10 + 2 = 12개입니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -1085,11 +1071,11 @@
   "stem": "그림과 같은 규칙으로 자연수를 차례로 늘어놓았습니다. 10행의 왼쪽에서 세 번째 수는 무엇입니까?",
   "choices": [
    "83",
-   "84",
    "85",
+   "84",
    "93"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "각 행의 마지막 수는 1, 4, 9, 16으로 (행 번호) × (행 번호)입니다. 9행의 마지막 수는 81이므로 10행은 82부터 시작합니다. 10행의 세 번째 수는 84입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 170\" width=\"500\" height=\"170\" font-family=\"sans-serif\"><rect x=\"233\" y=\"10\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"250\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">1</text><text x=\"16\" y=\"30\" font-size=\"13\" text-anchor=\"start\" fill=\"#111111\">1행</text><rect x=\"193\" y=\"46\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"210\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">2</text><rect x=\"233\" y=\"46\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"250\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">3</text><rect x=\"273\" y=\"46\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"290\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">4</text><text x=\"16\" y=\"66\" font-size=\"13\" text-anchor=\"start\" fill=\"#111111\">2행</text><rect x=\"153\" y=\"82\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"170\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">5</text><rect x=\"193\" y=\"82\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"210\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">6</text><rect x=\"233\" y=\"82\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"250\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">7</text><rect x=\"273\" y=\"82\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"290\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">8</text><rect x=\"313\" y=\"82\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"330\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">9</text><text x=\"16\" y=\"102\" font-size=\"13\" text-anchor=\"start\" fill=\"#111111\">3행</text><rect x=\"113\" y=\"118\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"130\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">10</text><rect x=\"153\" y=\"118\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"170\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">11</text><rect x=\"193\" y=\"118\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"210\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">12</text><rect x=\"233\" y=\"118\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"250\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">13</text><rect x=\"273\" y=\"118\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"290\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">14</text><rect x=\"313\" y=\"118\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"330\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">15</text><rect x=\"353\" y=\"118\" width=\"34\" height=\"28\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"370\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">16</text><text x=\"16\" y=\"138\" font-size=\"13\" text-anchor=\"start\" fill=\"#111111\">4행</text><text x=\"250\" y=\"168\" font-size=\"18\" text-anchor=\"middle\" fill=\"#111111\">⋮</text></svg>"
  },
@@ -1099,12 +1085,12 @@
   "difficulty": 6,
   "stem": "다음 식을 계산한 값은 얼마입니까?\n1/2 + 1/6 + 1/12 + 1/20 + 1/30 + 1/42 + 1/56 + 1/72 + 1/90",
   "choices": [
-   "9/10",
    "8/9",
+   "9/10",
    "10/11",
    "9/11"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "1/2 = 1 − 1/2, 1/6 = 1/2 − 1/3, 1/12 = 1/3 − 1/4, …, 1/90 = 1/9 − 1/10처럼 쓸 수 있습니다. 모두 더하면 가운데 수들이 지워지고 1 − 1/10 = 9/10이 남습니다."
  },
  {
@@ -1123,25 +1109,14 @@
   "exam_type": "KR_MATH",
   "section": "pattern",
   "difficulty": 6,
-  "stem": "3/7을 소수로 나타내면 0.428571428571…입니다. 소수점 아래 50째 자리 숫자는 무엇입니까?",
-  "choices": [
-   "2"
-  ],
-  "kind": "num",
-  "explanation": "소수점 아래에서 4, 2, 8, 5, 7, 1 여섯 개의 숫자가 되풀이됩니다. 50 ÷ 6 = 8 … 2이므로 50째 자리 숫자는 되풀이되는 숫자 중 두 번째인 2입니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "pattern",
-  "difficulty": 6,
   "stem": "남학생 3명과 여학생 4명 중에서 대표 3명을 뽑으려고 합니다. 남학생과 여학생이 적어도 1명씩은 포함되도록 뽑는 방법은 모두 몇 가지입니까?",
   "choices": [
+   "30가지",
    "35가지",
    "18가지",
-   "31가지",
-   "30가지"
+   "31가지"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "7명 중 3명을 뽑는 방법은 7 × 6 × 5 ÷ 6 = 35가지입니다. 이 중 남학생만 3명 뽑는 1가지와 여학생만 3명 뽑는 4가지를 빼면 35 − 1 − 4 = 30가지입니다."
  },
  {
@@ -1151,11 +1126,11 @@
   "stem": "지안, 서율, 태오, 하린, 유나 다섯 명이 달리기를 했습니다(같은 등수는 없습니다). 다섯 명 중 한 명만 거짓말을 했을 때, 1등은 누구입니까?\n지안: \"나는 서율이보다 먼저 들어왔어.\"\n서율: \"나는 2등이야.\"\n태오: \"지안이는 1등이 아니야.\"\n하린: \"나는 태오 바로 다음에 들어왔어.\"\n유나: \"나는 꼴찌가 아니고, 하린이보다 늦게 들어왔어.\"",
   "choices": [
    "지안",
-   "태오",
    "하린",
-   "서율"
+   "서율",
+   "태오"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "서율이가 2등이고 지안이가 서율이보다 먼저라면 지안이가 1등이 되어 태오의 말과 어긋납니다. 그래서 지안, 서율, 태오 중 한 명이 거짓말을 했고 하린과 유나의 말은 참입니다. 태오가 거짓말을 했다면 지안이가 1등, 서율이가 2등인데, 태오-하린이 붙어 있고 유나가 하린이보다 늦으면서 꼴찌가 아니어야 하므로 자리가 맞지 않습니다. 지안이가 거짓말을 했다면 서율이가 2등이고 지안이가 서율이보다 늦은데, 1등이 될 수 있는 사람은 태오뿐이고 그러면 하린이가 2등이어야 해서 어긋납니다. 따라서 서율이가 거짓말을 했고, 태오-하린이 1, 2등, 유나는 3등 또는 4등, 서율이는 5등입니다. 어느 경우든 1등은 태오입니다."
  },
  {
@@ -1164,12 +1139,12 @@
   "difficulty": 6,
   "stem": "□번째 그림은 가로, 세로가 각각 □칸인 정사각형에서 두 대각선 위에 놓인 칸을 모두 색칠한 것입니다. 그림은 3번째, 4번째, 5번째 그림입니다. 15번째 그림에서 색칠하지 않은 칸은 모두 몇 칸입니까?",
   "choices": [
-   "196칸",
    "195칸",
+   "196칸",
    "197칸",
    "194칸"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "15번째 그림은 15 × 15 = 225칸입니다. 두 대각선에 15칸씩 있지만 15가 홀수라서 가운데 칸 1칸이 겹치므로 색칠한 칸은 15 + 15 − 1 = 29칸입니다. 색칠하지 않은 칸은 225 − 29 = 196칸입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 288 122\" width=\"288\" height=\"122\" font-family=\"sans-serif\"><rect x=\"14\" y=\"46\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"46\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"46\" y=\"46\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"62\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"62\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"46\" y=\"62\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"78\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"78\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"46\" y=\"78\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"38\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">3번째</text><rect x=\"96\" y=\"30\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"112\" y=\"30\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"128\" y=\"30\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"144\" y=\"30\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"96\" y=\"46\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"112\" y=\"46\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"128\" y=\"46\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"144\" y=\"46\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"96\" y=\"62\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"112\" y=\"62\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"128\" y=\"62\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"144\" y=\"62\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"96\" y=\"78\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"112\" y=\"78\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"128\" y=\"78\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"144\" y=\"78\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"128\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">4번째</text><rect x=\"194\" y=\"14\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"14\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"226\" y=\"14\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"242\" y=\"14\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"258\" y=\"14\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"194\" y=\"30\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"30\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"226\" y=\"30\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"242\" y=\"30\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"258\" y=\"30\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"194\" y=\"46\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"46\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"226\" y=\"46\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"242\" y=\"46\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"258\" y=\"46\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"194\" y=\"62\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"62\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"226\" y=\"62\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"242\" y=\"62\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"258\" y=\"62\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"194\" y=\"78\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"78\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"226\" y=\"78\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"242\" y=\"78\" width=\"16\" height=\"16\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><rect x=\"258\" y=\"78\" width=\"16\" height=\"16\" fill=\"#b31942\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"234\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">5번째</text></svg>"
  },
@@ -1190,12 +1165,12 @@
   "difficulty": 6,
   "stem": "다음과 같은 규칙으로 수를 늘어놓았습니다. 100번째 수는 무엇입니까?\n1, 2, 1, 3, 2, 1, 4, 3, 2, 1, 5, 4, …",
   "choices": [
+   "6",
    "5",
    "7",
-   "6",
    "9"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "(1), (2, 1), (3, 2, 1), …처럼 □로 시작하여 1까지 거꾸로 세는 묶음이 이어집니다. 13번째 묶음까지 1 + 2 + … + 13 = 91개이므로 100번째는 14번째 묶음(14, 13, 12, …)의 9번째 수입니다. 14부터 9번째 수는 14 − 8 = 6입니다."
  },
  {
@@ -1206,10 +1181,10 @@
   "choices": [
    "109",
    "113",
-   "121",
-   "111"
+   "111",
+   "121"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "1, 7, 21 사이의 차는 6, 14로 8만큼 커집니다. 소용돌이가 한 바퀴 커질 때마다 차가 8씩 커지므로 차는 6, 14, 22, 30, 38입니다. 수는 1, 7, 21, 43, 73, 111이므로 6번째 수는 111입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 240\" width=\"240\" height=\"240\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"32\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">17</text><rect x=\"54\" y=\"10\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"76\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">16</text><rect x=\"98\" y=\"10\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"120\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">15</text><rect x=\"142\" y=\"10\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"164\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">14</text><rect x=\"186\" y=\"10\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"208\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">13</text><rect x=\"10\" y=\"54\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"32\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">18</text><rect x=\"54\" y=\"54\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"76\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">5</text><rect x=\"98\" y=\"54\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"120\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">4</text><rect x=\"142\" y=\"54\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"164\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">3</text><rect x=\"186\" y=\"54\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"208\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">12</text><rect x=\"10\" y=\"98\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"32\" y=\"126\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">19</text><rect x=\"54\" y=\"98\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"76\" y=\"126\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">6</text><rect x=\"98\" y=\"98\" width=\"44\" height=\"44\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"120\" y=\"126\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">1</text><rect x=\"142\" y=\"98\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"164\" y=\"126\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">2</text><rect x=\"186\" y=\"98\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"208\" y=\"126\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">11</text><rect x=\"10\" y=\"142\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"32\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">20</text><rect x=\"54\" y=\"142\" width=\"44\" height=\"44\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"76\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">7</text><rect x=\"98\" y=\"142\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"120\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">8</text><rect x=\"142\" y=\"142\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"164\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">9</text><rect x=\"186\" y=\"142\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"208\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">10</text><rect x=\"10\" y=\"186\" width=\"44\" height=\"44\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"32\" y=\"214\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">21</text><rect x=\"54\" y=\"186\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"76\" y=\"214\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">22</text><rect x=\"98\" y=\"186\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"120\" y=\"214\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">23</text><rect x=\"142\" y=\"186\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"164\" y=\"214\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">24</text><rect x=\"186\" y=\"186\" width=\"44\" height=\"44\" fill=\"#ffffff\" stroke=\"#888888\" stroke-width=\"1.5\"/><text x=\"208\" y=\"214\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111111\">25</text></svg>"
  },
@@ -1230,6 +1205,28 @@
  },
  {
   "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 6,
+  "stem": "1부터 200까지의 자연수 중에서 숫자 0이 한 번 이상 들어 있는 수는 모두 몇 개입니까?",
+  "choices": [
+   "29"
+  ],
+  "kind": "num",
+  "explanation": "두 자리 수 중에서는 10, 20, …, 90으로 9개입니다. 100부터 199까지는 100~109의 10개와 110, 120, …, 190의 9개로 19개입니다. 200까지 더하면 9 + 19 + 1 = 29개입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "pattern",
+  "difficulty": 6,
+  "stem": "1, 1, 2, 3, 5, 8, 13, …과 같이 셋째 수부터는 바로 앞의 두 수를 더하는 규칙으로 수를 늘어놓았습니다. 처음부터 100번째 수까지 중에서 짝수는 모두 몇 개입니까?",
+  "choices": [
+   "33"
+  ],
+  "kind": "num",
+  "explanation": "홀수 + 홀수 = 짝수, 홀수 + 짝수 = 홀수이므로 수는 홀수, 홀수, 짝수가 되풀이됩니다. 짝수는 3번째, 6번째, 9번째, …에 나오므로 100번째까지 100 ÷ 3 = 33 … 1, 즉 33개입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 1,
   "stem": "나무에 새가 7마리 앉아 있었어요. 3마리가 날아가고, 5마리가 새로 날아와 앉았어요. 지금 나무에 앉아 있는 새는 몇 마리일까요?",
@@ -1246,11 +1243,11 @@
   "stem": "언니는 나보다 사탕을 3개 더 많이 가지고 있어요. 언니의 사탕이 8개라면, 언니와 내 사탕은 모두 몇 개일까요?",
   "choices": [
    "11",
-   "13",
    "16",
-   "5"
+   "5",
+   "13"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "내 사탕은 언니보다 3개 적으므로 8 - 3 = 5개예요. 둘의 사탕은 8 + 5 = 13개예요. 5개는 내 사탕만 센 것이에요."
  },
  {
@@ -1268,28 +1265,14 @@
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 1,
-  "stem": "친구들이 한 줄로 섰어요. 하은이는 앞에서 4번째이고, 뒤에서 3번째예요. 줄을 선 친구는 모두 몇 명일까요?",
-  "choices": [
-   "6",
-   "7",
-   "5",
-   "8"
-  ],
-  "answer": 0,
-  "explanation": "하은이 앞에 3명, 하은이 뒤에 2명이 있어요. 3 + 1 + 2 = 6명이에요. 4 + 3 = 7로 세면 하은이를 두 번 센 것이에요."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 1,
   "stem": "그림처럼 두 저울이 모두 똑바로 수평을 이루고 있어요. 같은 모양끼리는 무게가 같아요. ■ 1개의 무게는 ● 몇 개의 무게와 같을까요?",
   "choices": [
    "2",
-   "3",
    "4",
+   "3",
    "6"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "▲ 1개는 ● 2개와 무게가 같아요. ■ 1개는 ▲ 2개와 같으므로 ● 2개 + ● 2개 = ● 4개와 같아요.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 120\" width=\"500\" height=\"120\" font-family=\"sans-serif\"><polygon points=\"125,70 109,100 141,100\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"65\" y1=\"100\" x2=\"185\" y2=\"100\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"70\" x2=\"230\" y2=\"70\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"70\" x2=\"20\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"70\" x2=\"230\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"56\" x2=\"105\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"145\" y1=\"56\" x2=\"240\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"57.5\" y=\"46\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111111\">● ●</text><text x=\"192.5\" y=\"46\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111111\">▲</text><polygon points=\"375,70 359,100 391,100\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"315\" y1=\"100\" x2=\"435\" y2=\"100\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"70\" x2=\"480\" y2=\"70\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"70\" x2=\"270\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"480\" y1=\"70\" x2=\"480\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260\" y1=\"56\" x2=\"355\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"395\" y1=\"56\" x2=\"490\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"307.5\" y=\"46\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111111\">▲ ▲</text><text x=\"442.5\" y=\"46\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111111\">■</text></svg>"
  },
@@ -1299,12 +1282,12 @@
   "difficulty": 1,
   "stem": "10원짜리 동전 3개와 50원짜리 동전 1개가 있어요. 모두 얼마일까요?",
   "choices": [
+   "80원",
    "53원",
    "60원",
-   "90원",
-   "80원"
+   "90원"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "10원짜리 3개는 30원이에요. 50원과 30원을 더하면 80원이에요."
  },
  {
@@ -1336,20 +1319,6 @@
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 1,
-  "stem": "마당에 닭 2마리와 강아지 1마리가 있어요. 다리는 모두 몇 개일까요?",
-  "choices": [
-   "6",
-   "8",
-   "10",
-   "7"
-  ],
-  "answer": 1,
-  "explanation": "닭은 다리가 2개씩이므로 2마리는 2 + 2 = 4개, 강아지는 다리가 4개예요. 4 + 4 = 8개예요."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 1,
   "stem": "10쪽짜리 동화책을 하루에 2쪽씩 읽어요. 동화책을 다 읽으려면 며칠이 걸릴까요?",
   "choices": [
    "5"
@@ -1363,12 +1332,12 @@
   "difficulty": 1,
   "stem": "동생은 5살이고, 나는 동생보다 2살 많아요. 3년 후에 나는 몇 살이 될까요?",
   "choices": [
-   "10살",
    "7살",
    "8살",
-   "9살"
+   "9살",
+   "10살"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "나는 지금 5 + 2 = 7살이에요. 3년 후에는 7 + 3 = 10살이에요. 8살은 동생의 3년 후 나이예요."
  },
  {
@@ -1379,10 +1348,10 @@
   "choices": [
    "3자루",
    "5자루",
-   "7자루",
-   "6자루"
+   "6자루",
+   "7자루"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "형 6자루, 동생 3자루이면 모두 9자루이고 형이 3자루 더 많아요. 형 5자루, 동생 4자루는 1자루 차이밖에 나지 않아요."
  },
  {
@@ -1406,12 +1375,12 @@
   "difficulty": 1,
   "stem": "지금 시각은 3시예요. 2시간이 지나면 몇 시가 될까요?",
   "choices": [
+   "5시",
    "4시",
    "6시",
-   "5시",
    "1시"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "3시에서 1시간이 지나면 4시, 2시간이 지나면 5시예요."
  },
  {
@@ -1431,13 +1400,41 @@
   "difficulty": 1,
   "stem": "주머니에 빨간 공 4개와 파란 공 4개가 있어요. 보지 않고 공을 꺼낼 때, 같은 색 공이 2개 나오게 하려면 적어도 몇 개를 꺼내야 꼭 나올까요?",
   "choices": [
-   "3개",
    "2개",
    "5개",
-   "8개"
+   "8개",
+   "3개"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "2개를 꺼내면 빨강 1개, 파랑 1개가 나올 수도 있어요. 3개를 꺼내면 두 가지 색 중 하나는 꼭 2개가 돼요."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 1,
+  "stem": "공원에 긴 의자가 4개 있어요. 의자 하나에 2명씩 앉아 있고, 3명은 서 있어요. 공원에 있는 사람은 모두 몇 명일까요?",
+  "choices": [
+   "9명",
+   "11명",
+   "10명",
+   "12명"
+  ],
+  "answer": 1,
+  "explanation": "의자 4개에 2명씩 앉으면 2 + 2 + 2 + 2 = 8명이에요. 서 있는 3명을 더하면 8 + 3 = 11명이에요."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 1,
+  "stem": "세발자전거 2대와 두발자전거 3대가 있어요. 바퀴는 모두 몇 개일까요?",
+  "choices": [
+   "10",
+   "13",
+   "12",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "세발자전거 2대는 3 + 3 = 6개, 두발자전거 3대는 2 + 2 + 2 = 6개예요. 6 + 6 = 12개예요."
  },
  {
   "exam_type": "KR_MATH",
@@ -1454,28 +1451,14 @@
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 2,
-  "stem": "엄마와 나의 나이를 더하면 44살이고, 엄마는 나보다 28살 많아요. 나는 몇 살일까요?",
-  "choices": [
-   "8살",
-   "16살",
-   "36살",
-   "9살"
-  ],
-  "answer": 0,
-  "explanation": "엄마 나이에서 28을 빼면 내 나이와 같아요. 44에서 28을 빼면 내 나이 2배인 16이 남으므로 나는 8살, 엄마는 36살이에요. (8 + 36 = 44, 36 - 8 = 28)"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 2,
   "stem": "500원짜리 동전 2개와 100원짜리 동전 3개가 있어요. 이 동전 중 몇 개를 골라 낼 수 있는 금액은 모두 몇 가지일까요? (동전을 1개 이상 내요.)",
   "choices": [
+   "11가지",
    "6가지",
    "12가지",
-   "11가지",
    "5가지"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "500원짜리를 0개, 1개, 2개 내는 3가지와 100원짜리를 0개, 1개, 2개, 3개 내는 4가지를 짝 지으면 3 × 4 = 12가지예요. 이 중 아무것도 내지 않는 0원은 빼야 하므로 11가지예요. 금액이 겹치는 경우는 없어요."
  },
  {
@@ -1493,55 +1476,16 @@
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 2,
-  "stem": "길이가 12m인 길의 한쪽에 처음부터 끝까지 3m 간격으로 나무를 심으려고 해요. 길의 처음과 끝에도 심는다면 나무는 몇 그루 필요할까요?",
-  "choices": [
-   "4그루",
-   "5그루",
-   "6그루",
-   "3그루"
-  ],
-  "answer": 1,
-  "explanation": "12 ÷ 3 = 4이므로 간격은 4개예요. 처음과 끝에도 심으므로 나무는 간격보다 1그루 많은 5그루예요(0m, 3m, 6m, 9m, 12m)."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 2,
   "stem": "우리 반 학생들이 좋아하는 과일을 한 가지씩 골라 그래프로 나타냈어요. 조사한 학생은 모두 몇 명일까요?",
   "choices": [
+   "26명",
    "25명",
    "24명",
-   "27명",
-   "26명"
+   "27명"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "그래프에서 사과 7명, 딸기 9명, 포도 4명, 귤 6명이에요. 7 + 9 + 4 + 6 = 26명이에요.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 224\" width=\"430\" height=\"224\" font-family=\"sans-serif\"><line x1=\"50\" y1=\"190\" x2=\"410\" y2=\"190\" stroke=\"#dddddd\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40\" y=\"195\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">0</text><line x1=\"50\" y1=\"158\" x2=\"410\" y2=\"158\" stroke=\"#dddddd\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40\" y=\"163\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">2</text><line x1=\"50\" y1=\"126\" x2=\"410\" y2=\"126\" stroke=\"#dddddd\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40\" y=\"131\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">4</text><line x1=\"50\" y1=\"94\" x2=\"410\" y2=\"94\" stroke=\"#dddddd\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40\" y=\"99\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">6</text><line x1=\"50\" y1=\"62\" x2=\"410\" y2=\"62\" stroke=\"#dddddd\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40\" y=\"67\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">8</text><line x1=\"50\" y1=\"30\" x2=\"410\" y2=\"30\" stroke=\"#dddddd\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40\" y=\"35\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">10</text><rect x=\"70\" y=\"78\" width=\"60\" height=\"112\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"100\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">사과</text><rect x=\"160\" y=\"46\" width=\"60\" height=\"144\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"190\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">딸기</text><rect x=\"250\" y=\"126\" width=\"60\" height=\"64\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"280\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">포도</text><rect x=\"340\" y=\"94\" width=\"60\" height=\"96\" fill=\"#f6dfe5\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"370\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">귤</text><line x1=\"50\" y1=\"190\" x2=\"410\" y2=\"190\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"24\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"40\" y=\"24\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">(명)</text></svg>"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 2,
-  "stem": "토끼와 닭이 모두 5마리 있어요. 다리를 세어 보니 모두 14개였어요. 토끼는 몇 마리일까요?",
-  "choices": [
-   "2"
-  ],
-  "kind": "num",
-  "explanation": "모두 닭이라면 다리는 2 × 5 = 10개예요. 닭 1마리를 토끼로 바꿀 때마다 다리가 2개씩 늘어나요. 14 - 10 = 4개가 더 많으므로 토끼는 2마리예요(토끼 2마리 8개 + 닭 3마리 6개 = 14개)."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 2,
-  "stem": "수 카드 3, 6, 8 중에서 2장을 골라 두 자리 수를 만들려고 해요. 만들 수 있는 가장 큰 수와 가장 작은 수의 차는 얼마일까요?",
-  "choices": [
-   "48",
-   "50",
-   "52",
-   "45"
-  ],
-  "answer": 1,
-  "explanation": "가장 큰 수는 86, 가장 작은 수는 36이에요. 86 - 36 = 50이에요."
  },
  {
   "exam_type": "KR_MATH",
@@ -1551,10 +1495,10 @@
   "choices": [
    "2시 15분",
    "2시 35분",
-   "1시 25분",
-   "2시 25분"
+   "2시 25분",
+   "1시 25분"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "1시 50분에서 10분이 지나면 2시예요. 35분 중 남은 25분이 더 지나면 2시 25분이에요."
  },
  {
@@ -1575,11 +1519,11 @@
   "stem": "서윤이는 줄넘기를 첫째 날 10번 하고, 그다음 날부터 매일 전날보다 5번씩 더 했어요. 다섯째 날에는 줄넘기를 몇 번 했을까요?",
   "choices": [
    "25번",
-   "35번",
    "30번",
+   "35번",
    "50번"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "첫째 날 10번, 둘째 날 15번, 셋째 날 20번, 넷째 날 25번, 다섯째 날 30번이에요."
  },
  {
@@ -1588,12 +1532,12 @@
   "difficulty": 2,
   "stem": "지유의 키는 120cm예요. 수아는 지유보다 6cm 크고, 민서는 수아보다 5cm 커요. 민서의 키는 몇 cm일까요?",
   "choices": [
-   "131cm",
    "126cm",
    "125cm",
-   "130cm"
+   "130cm",
+   "131cm"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "수아는 120 + 6 = 126cm, 민서는 126 + 5 = 131cm예요."
  },
  {
@@ -1602,12 +1546,12 @@
   "difficulty": 2,
   "stem": "세모 모양 접시 3개와 네모 모양 접시 2개가 있어요. 접시들의 꼭짓점은 모두 몇 개일까요?",
   "choices": [
-   "17",
    "15",
+   "17",
    "12",
    "18"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "세모는 꼭짓점이 3개이므로 3개는 3 + 3 + 3 = 9개, 네모는 꼭짓점이 4개이므로 2개는 4 + 4 = 8개예요. 9 + 8 = 17개예요."
  },
  {
@@ -1628,6 +1572,59 @@
  {
   "exam_type": "KR_MATH",
   "section": "problem",
+  "difficulty": 2,
+  "stem": "형은 나보다 3살 많고, 누나는 형보다 2살 많아요. 누나가 14살이라면 나는 몇 살일까요?",
+  "choices": [
+   "11살",
+   "12살",
+   "9살",
+   "19살"
+  ],
+  "answer": 2,
+  "explanation": "거꾸로 생각해요. 형은 누나보다 2살 적으므로 14 - 2 = 12살, 나는 형보다 3살 적으므로 12 - 3 = 9살이에요."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 2,
+  "stem": "색종이 한 장을 반으로 접고, 접은 채로 다시 반으로 접고, 또 한 번 반으로 접었어요. 색종이를 펼치면 접힌 선 때문에 똑같은 크기의 칸이 몇 개 생길까요?",
+  "choices": [
+   "8개",
+   "6개",
+   "4개",
+   "9개"
+  ],
+  "answer": 0,
+  "explanation": "반으로 한 번 접으면 2칸, 두 번 접으면 2칸이 각각 둘로 나뉘어 4칸, 세 번 접으면 8칸이 돼요."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 2,
+  "stem": "1000원짜리 지폐 2장과 500원짜리 동전 3개를 가지고 2700원짜리 장난감을 샀어요. 남은 돈은 얼마일까요? (숫자만 쓰세요.)",
+  "choices": [
+   "800"
+  ],
+  "kind": "num",
+  "explanation": "가진 돈은 1000원 2장 2000원과 500원 3개 1500원으로 3500원이에요. 3500 - 2700 = 800원이 남아요."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 2,
+  "stem": "수 카드 1, 5, 8 중에서 2장을 골라 두 자리 수를 만들려고 해요. 만들 수 있는 수 중에서 50보다 큰 수는 모두 몇 개일까요?",
+  "choices": [
+   "4개",
+   "3개",
+   "5개",
+   "6개"
+  ],
+  "answer": 0,
+  "explanation": "50보다 크려면 십의 자리가 5 또는 8이어야 해요. 51, 58, 81, 85로 4개예요. 15와 18은 50보다 작아요."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
   "difficulty": 3,
   "stem": "우리 반 학생 30명 중에서 강아지를 기르는 학생은 12명, 고양이를 기르는 학생은 8명이고, 강아지와 고양이를 둘 다 기르는 학생은 3명입니다. 강아지도 고양이도 기르지 않는 학생은 몇 명인가요?",
   "choices": [
@@ -1643,11 +1640,11 @@
   "stem": "어떤 수를 6으로 나누어야 하는데, 잘못하여 3으로 나누었더니 몫이 12가 되었습니다. 바르게 계산하면 몫은 얼마인가요?",
   "choices": [
    "4",
-   "6",
    "2",
-   "72"
+   "72",
+   "6"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "어떤 수는 3 × 12 = 36입니다. 바르게 계산하면 36 ÷ 6 = 6입니다."
  },
  {
@@ -1657,37 +1654,12 @@
   "stem": "빵집에서 도넛을 4개 살 때마다 1개를 덤으로 줍니다. 도넛 18개를 가지려면 도넛을 적어도 몇 개 사야 하나요?",
   "choices": [
    "14개",
-   "16개",
    "15개",
+   "16개",
    "12개"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "15개를 사면 4개씩 3번 산 것이라 덤이 3개이므로 18개가 됩니다. 14개를 사면 덤이 3개라 17개뿐입니다. 따라서 적어도 15개를 사야 합니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 3,
-  "stem": "100원짜리 동전과 50원짜리 동전이 모두 15개 있고, 금액은 1050원입니다. 100원짜리 동전은 몇 개인가요?",
-  "choices": [
-   "6"
-  ],
-  "kind": "num",
-  "explanation": "모두 50원짜리라면 50 × 15 = 750원입니다. 50원짜리 1개를 100원짜리로 바꿀 때마다 50원씩 늘어납니다. 1050 − 750 = 300원이 더 많으므로 300 ÷ 50 = 6개입니다. (600원 + 450원 = 1050원)"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 3,
-  "stem": "하루에 5분씩 늦게 가는 시계가 있습니다. 이 시계를 월요일 낮 12시에 정확히 맞추었습니다. 같은 주 토요일 낮 12시에 이 시계가 가리키는 시각은 언제인가요?",
-  "choices": [
-   "오전 11시 35분",
-   "오전 11시 30분",
-   "오후 12시 25분",
-   "오전 11시 40분"
-  ],
-  "answer": 0,
-  "explanation": "월요일 낮 12시부터 토요일 낮 12시까지는 5일입니다. 5분씩 5일이면 25분 늦으므로 시계는 12시보다 25분 전인 오전 11시 35분을 가리킵니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -1710,24 +1682,13 @@
   "difficulty": 3,
   "stem": "형은 동생보다 딱지를 14장 더 많이 가지고 있습니다. 형이 동생에게 딱지를 몇 장 주면 동생이 형보다 2장 더 많아지나요?",
   "choices": [
+   "8장",
    "7장",
    "6장",
-   "16장",
-   "8장"
+   "16장"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "형이 동생에게 1장을 줄 때마다 두 사람의 차는 2장씩 줄어듭니다. 7장을 주면 차가 0이 되어 같아지고, 1장을 더 주면 동생이 2장 더 많아집니다. 그래서 8장입니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 3,
-  "stem": "어느 건물에서 1층부터 3층까지 계단으로 걸어 올라가는 데 12초가 걸렸습니다. 같은 빠르기로 1층부터 7층까지 걸어 올라가려면 몇 초가 걸리나요? (층 사이의 계단은 모두 같습니다.)",
-  "choices": [
-   "36"
-  ],
-  "kind": "num",
-  "explanation": "1층에서 3층까지는 층 사이를 2번 올라가므로 한 층에 12 ÷ 2 = 6초가 걸립니다. 1층에서 7층까지는 6번 올라가므로 6 × 6 = 36초입니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -1736,11 +1697,11 @@
   "stem": "지금 누나는 2000원, 동생은 3500원을 저금통에 모았습니다. 앞으로 매주 누나는 500원씩, 동생은 250원씩 저금한다면, 몇 주 후에 두 사람이 모은 돈이 같아지나요?",
   "choices": [
    "5주",
-   "6주",
    "7주",
+   "6주",
    "4주"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "처음에 동생이 1500원 더 많고, 매주 누나가 250원씩 더 모으므로 차이가 250원씩 줄어듭니다. 1500 ÷ 250 = 6주 후에 같아집니다. (누나 2000 + 3000 = 5000원, 동생 3500 + 1500 = 5000원)"
  },
  {
@@ -1750,11 +1711,11 @@
   "stem": "길이가 30cm인 색 테이프 3장을 한 줄로 이어 붙이려고 합니다. 이어 붙이는 곳마다 4cm씩 겹치게 붙이면 이어 붙인 색 테이프의 전체 길이는 몇 cm인가요?",
   "choices": [
    "78cm",
-   "82cm",
    "86cm",
-   "90cm"
+   "90cm",
+   "82cm"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "3장의 길이는 30 × 3 = 90cm입니다. 3장을 이으면 겹치는 곳은 2군데이므로 4 × 2 = 8cm를 빼야 합니다. 90 − 8 = 82cm입니다."
  },
  {
@@ -1764,24 +1725,13 @@
   "stem": "그림과 같은 길에서 A에서 출발하여 빨간 점을 반드시 지나 B까지 선을 따라 가장 짧은 길로 가려고 합니다. 가는 방법은 모두 몇 가지인가요?",
   "choices": [
    "10가지",
+   "6가지",
    "5가지",
-   "8가지",
-   "6가지"
+   "8가지"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "A에서 빨간 점까지 가장 짧은 길은 오른쪽 2번, 위 1번이므로 3가지입니다. 빨간 점에서 B까지는 오른쪽 1번, 위 1번이므로 2가지입니다. 3 × 2 = 6가지입니다. 10가지는 빨간 점을 지나지 않는 길까지 센 것입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 200\" width=\"270\" height=\"200\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"170\" x2=\"30\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"170\" x2=\"100\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"170\" x2=\"170\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"170\" x2=\"240\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"100\" x2=\"240\" y2=\"100\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"30\" x2=\"240\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"100\" r=\"8\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"16\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111111\">A</text><text x=\"254\" y=\"22\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111111\">B</text></svg>"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 3,
-  "stem": "1부터 50까지의 수를 차례로 모두 쓸 때, 숫자 3은 모두 몇 번 쓰게 되나요?",
-  "choices": [
-   "15"
-  ],
-  "kind": "num",
-  "explanation": "일의 자리에 3이 오는 수는 3, 13, 23, 33, 43으로 5번, 십의 자리에 3이 오는 수는 30부터 39까지 10번입니다. 33은 두 번 쓰므로 그대로 세어 5 + 10 = 15번입니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -1790,26 +1740,59 @@
   "stem": "올해 어머니는 40살이고 딸은 10살입니다. 어머니의 나이가 딸의 나이의 3배가 되는 것은 몇 년 후인가요?",
   "choices": [
    "3년 후",
-   "10년 후",
    "5년 후",
+   "10년 후",
    "4년 후"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "두 사람의 나이 차는 항상 30살입니다. 어머니가 딸의 3배이면 나이 차 30살은 딸 나이의 2배이므로 딸은 15살입니다. 딸이 15살이 되는 것은 5년 후입니다(어머니 45살 = 15 × 3)."
  },
  {
   "exam_type": "KR_MATH",
   "section": "problem",
-  "difficulty": 4,
-  "stem": "어떤 수를 7로 나누었더니 몫이 8이고 나머지가 5였습니다. 이 수를 9로 나누면 나머지는 얼마인가요?",
+  "difficulty": 3,
+  "stem": "연필 한 타는 12자루입니다. 연필 5타를 학생 8명에게 똑같이 나누어 주었더니 4자루가 남았습니다. 학생 한 명이 받은 연필은 몇 자루인가요?",
   "choices": [
-   "7",
-   "6",
-   "5",
-   "8"
+   "7"
   ],
-  "answer": 0,
-  "explanation": "어떤 수는 7 × 8 + 5 = 61입니다. 61 ÷ 9 = 6 … 7이므로 나머지는 7입니다."
+  "kind": "num",
+  "explanation": "연필은 12 × 5 = 60자루입니다. 남은 4자루를 빼면 나누어 준 연필은 56자루이므로 한 명이 56 ÷ 8 = 7자루씩 받았습니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 3,
+  "stem": "오후 2시 30분에 시작한 영화가 1시간 45분 동안 상영되고, 중간에 쉬는 시간이 15분 있었습니다. 영화가 끝난 시각은 언제인가요?",
+  "choices": [
+   "오후 4시 15분",
+   "오후 4시 45분",
+   "오후 4시",
+   "오후 4시 30분"
+  ],
+  "answer": 3,
+  "explanation": "상영 시간과 쉬는 시간을 더하면 1시간 45분 + 15분 = 2시간입니다. 오후 2시 30분에서 2시간 후는 오후 4시 30분입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 3,
+  "stem": "길을 따라 가로등이 20m 간격으로 한 줄로 서 있습니다. 첫째 가로등에서 여섯째 가로등까지의 거리는 몇 m인가요?",
+  "choices": [
+   "100"
+  ],
+  "kind": "num",
+  "explanation": "첫째부터 여섯째 가로등까지 가로등 사이의 간격은 6 − 1 = 5군데입니다. 20 × 5 = 100m입니다. 20 × 6 = 120m로 계산하지 않도록 주의합니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 3,
+  "stem": "두 자리 수 중에서 십의 자리 숫자가 일의 자리 숫자보다 큰 수는 모두 몇 개인가요? (예: 31, 90)",
+  "choices": [
+   "45"
+  ],
+  "kind": "num",
+  "explanation": "십의 자리 숫자가 1이면 일의 자리는 0으로 1개, 2이면 0, 1로 2개, …, 9이면 0부터 8까지 9개입니다. 1 + 2 + … + 9 = 45개입니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -1826,29 +1809,14 @@
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 4,
-  "stem": "그림과 같이 세 저울이 모두 수평을 이루고 있습니다. 같은 모양끼리는 무게가 같을 때, □ 한 개의 무게는 몇 g인가요?",
-  "choices": [
-   "15g",
-   "25g",
-   "20g",
-   "12g"
-  ],
-  "answer": 2,
-  "explanation": "첫째 저울에서 △ = ○ 3개, 둘째 저울에서 □ = △ + ○ = ○ 4개입니다. 셋째 저울에서 □ + △ = ○ 7개 = 35g이므로 ○ 1개는 5g입니다. □는 ○ 4개이므로 20g입니다.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 110\" width=\"600\" height=\"110\" font-family=\"sans-serif\"><polygon points=\"100,70 84,100 116,100\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"50\" y1=\"100\" x2=\"150\" y2=\"100\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"15\" y1=\"70\" x2=\"185\" y2=\"70\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"15\" y1=\"70\" x2=\"15\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"185\" y1=\"70\" x2=\"185\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"5\" y1=\"56\" x2=\"86\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"114\" y1=\"56\" x2=\"195\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"45.5\" y=\"46\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111111\">△</text><text x=\"154.5\" y=\"46\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111111\">○○○</text><polygon points=\"300,70 284,100 316,100\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"250\" y1=\"100\" x2=\"350\" y2=\"100\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"215\" y1=\"70\" x2=\"385\" y2=\"70\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"215\" y1=\"70\" x2=\"215\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"385\" y1=\"70\" x2=\"385\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"205\" y1=\"56\" x2=\"286\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"314\" y1=\"56\" x2=\"395\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"245.5\" y=\"46\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111111\">□</text><text x=\"354.5\" y=\"46\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111111\">△ ○</text><polygon points=\"500,70 484,100 516,100\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"450\" y1=\"100\" x2=\"550\" y2=\"100\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"415\" y1=\"70\" x2=\"585\" y2=\"70\" stroke=\"#111111\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"415\" y1=\"70\" x2=\"415\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"585\" y1=\"70\" x2=\"585\" y2=\"56\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"405\" y1=\"56\" x2=\"486\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"514\" y1=\"56\" x2=\"595\" y2=\"56\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"445.5\" y=\"46\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111111\">□ △</text><text x=\"554.5\" y=\"46\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111111\">35g</text></svg>"
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 4,
   "stem": "버스 한 대에는 45명까지 탈 수 있습니다. 학생 312명과 선생님 12명이 모두 버스를 타려면 버스는 적어도 몇 대 필요한가요?",
   "choices": [
    "7대",
-   "8대",
    "9대",
+   "8대",
    "6대"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "타야 할 사람은 312 + 12 = 324명입니다. 45 × 7 = 315명이므로 7대로는 9명이 탈 수 없습니다. 따라서 적어도 8대가 필요합니다."
  },
  {
@@ -1884,10 +1852,10 @@
   "choices": [
    "21가지",
    "7가지",
-   "9가지",
-   "12가지"
+   "12가지",
+   "9가지"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "A에서 빨간 점까지는 오른쪽 2번, 위 1번이므로 3가지입니다. 빨간 점에서 B까지는 오른쪽 3번, 위 1번이므로 위로 가는 때를 고르는 4가지입니다. 3 × 4 = 12가지입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 200\" width=\"410\" height=\"200\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"170\" x2=\"30\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"170\" x2=\"100\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"170\" x2=\"170\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"170\" x2=\"240\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"310\" y1=\"170\" x2=\"310\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"170\" x2=\"380\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"170\" x2=\"380\" y2=\"170\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"100\" x2=\"380\" y2=\"100\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"30\" x2=\"380\" y2=\"30\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"100\" r=\"8\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"16\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111111\">A</text><text x=\"394\" y=\"22\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111111\">B</text></svg>"
  },
@@ -1922,12 +1890,12 @@
   "difficulty": 4,
   "stem": "세희의 국어, 수학, 과학 세 과목 점수의 평균은 85점입니다. 국어가 90점, 수학이 82점일 때 과학은 몇 점인가요?",
   "choices": [
+   "83점",
    "85점",
    "80점",
-   "88점",
-   "83점"
+   "88점"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "세 과목 점수의 합은 85 × 3 = 255점입니다. 과학 점수는 255 − 90 − 82 = 83점입니다."
  },
  {
@@ -1947,12 +1915,12 @@
   "difficulty": 4,
   "stem": "둘레가 30cm인 직사각형이 있습니다. 가로가 세로보다 5cm 더 길 때, 이 직사각형의 넓이는 몇 cm²인가요?",
   "choices": [
-   "50cm²",
    "45cm²",
    "56cm²",
-   "60cm²"
+   "60cm²",
+   "50cm²"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "가로와 세로의 합은 30 ÷ 2 = 15cm입니다. 합이 15, 차가 5인 두 수는 10과 5이므로 가로 10cm, 세로 5cm입니다. 넓이는 10 × 5 = 50cm²입니다."
  },
  {
@@ -1962,11 +1930,11 @@
   "stem": "숫자 카드 1, 4, 7을 한 번씩 모두 사용하여 만들 수 있는 세 자리 수를 모두 더하면 얼마인가요?",
   "choices": [
    "2442",
-   "2886",
    "2664",
+   "2886",
    "1332"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "만들 수 있는 수는 147, 174, 417, 471, 714, 741로 6개입니다. 각 숫자는 백, 십, 일의 자리에 2번씩 나오므로 합은 (1 + 4 + 7) × 2 × 111 = 12 × 222 = 2664입니다."
  },
  {
@@ -1975,12 +1943,12 @@
   "difficulty": 4,
   "stem": "공책 3권과 연필 2자루의 값은 2600원이고, 공책 1권과 연필 2자루의 값은 1400원입니다. 공책 1권의 값은 얼마인가요?",
   "choices": [
-   "600원",
    "400원",
    "700원",
-   "800원"
+   "800원",
+   "600원"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "두 경우를 비교하면 연필 2자루는 같고 공책만 2권 차이가 나므로, 공책 2권의 값은 2600 − 1400 = 1200원입니다. 공책 1권은 1200 ÷ 2 = 600원입니다. (연필 1자루는 400원)"
  },
  {
@@ -1989,53 +1957,43 @@
   "difficulty": 4,
   "stem": "표는 두 반의 학생 수를 조사한 것인데, 몇 칸이 지워졌습니다. 두 반의 전체 학생은 모두 몇 명인가요?",
   "choices": [
+   "52명",
    "50명",
    "51명",
-   "52명",
    "54명"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "2반 남학생은 25 − 12 = 13명이므로 2반은 13 + 13 = 26명입니다. 1반은 26명이므로 전체 학생은 26 + 26 = 52명입니다. (1반 여학생 14명, 여학생 합계 27명)",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 164\" width=\"380\" height=\"164\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"90\" height=\"36\" fill=\"#eeeeee\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"55\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\"></text><rect x=\"100\" y=\"10\" width=\"90\" height=\"36\" fill=\"#eeeeee\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"145\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">남학생</text><rect x=\"190\" y=\"10\" width=\"90\" height=\"36\" fill=\"#eeeeee\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"235\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">여학생</text><rect x=\"280\" y=\"10\" width=\"90\" height=\"36\" fill=\"#eeeeee\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"325\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">합계</text><rect x=\"10\" y=\"46\" width=\"90\" height=\"36\" fill=\"#eeeeee\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"55\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">1반</text><rect x=\"100\" y=\"46\" width=\"90\" height=\"36\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"145\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">12</text><rect x=\"190\" y=\"46\" width=\"90\" height=\"36\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"235\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\"></text><rect x=\"280\" y=\"46\" width=\"90\" height=\"36\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"325\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">26</text><rect x=\"10\" y=\"82\" width=\"90\" height=\"36\" fill=\"#eeeeee\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"55\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">2반</text><rect x=\"100\" y=\"82\" width=\"90\" height=\"36\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"145\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\"></text><rect x=\"190\" y=\"82\" width=\"90\" height=\"36\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"235\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">13</text><rect x=\"280\" y=\"82\" width=\"90\" height=\"36\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"325\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\"></text><rect x=\"10\" y=\"118\" width=\"90\" height=\"36\" fill=\"#eeeeee\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"55\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">합계</text><rect x=\"100\" y=\"118\" width=\"90\" height=\"36\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"145\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">25</text><rect x=\"190\" y=\"118\" width=\"90\" height=\"36\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"235\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\"></text><rect x=\"280\" y=\"118\" width=\"90\" height=\"36\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"1.5\"/><text x=\"325\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\">?</text></svg>"
  },
  {
   "exam_type": "KR_MATH",
   "section": "problem",
-  "difficulty": 5,
-  "stem": "어떤 수와 18의 최대공약수는 6이고, 최소공배수는 72입니다. 어떤 수는 얼마입니까?",
+  "difficulty": 4,
+  "stem": "학생 수가 20명보다 많고 40명보다 적은 반이 있습니다. 이 반 학생들이 한 줄에 6명씩 서면 마지막 줄에는 4명이 서고, 한 줄에 7명씩 서면 남는 사람 없이 꼭 맞습니다. 이 반의 학생은 몇 명인가요?",
   "choices": [
-   "24"
+   "34명",
+   "35명",
+   "28명",
+   "22명"
   ],
-  "kind": "num",
-  "explanation": "두 수의 곱은 최대공약수와 최소공배수의 곱과 같으므로 어떤 수 × 18 = 6 × 72 = 432입니다. 어떤 수는 432 ÷ 18 = 24입니다. (24와 18의 최대공약수 6, 최소공배수 72로 맞습니다.)"
+  "answer": 2,
+  "explanation": "20과 40 사이의 7의 배수는 21, 28, 35입니다. 이 중 6으로 나누면 나머지가 4인 수는 28(= 6 × 4 + 4)뿐입니다. 21은 나머지 3, 35는 나머지 5입니다."
  },
  {
   "exam_type": "KR_MATH",
   "section": "problem",
-  "difficulty": 5,
-  "stem": "가로 84cm, 세로 60cm인 직사각형 모양의 종이를 남는 부분 없이 크기가 같은 정사각형으로 자르려고 합니다. 정사각형을 가장 크게 자를 때, 정사각형은 모두 몇 장이 됩니까?",
+  "difficulty": 4,
+  "stem": "그림은 놀이공원의 길과 그 길이(m)를 나타낸 것입니다. 입구에서 출구까지 길을 따라 갈 때, 가장 짧은 거리는 몇 m인가요? (같은 곳을 두 번 지나지 않습니다.)",
   "choices": [
-   "12장",
-   "35장",
-   "30장",
-   "42장"
+   "380m",
+   "390m",
+   "400m",
+   "410m"
   ],
-  "answer": 1,
-  "explanation": "정사각형의 한 변은 84와 60의 최대공약수인 12cm입니다. 가로로 84 ÷ 12 = 7장, 세로로 60 ÷ 12 = 5장이므로 7 × 5 = 35장입니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 5,
-  "stem": "길이가 120m인 기차가 1초에 20m씩 달려 길이가 380m인 터널을 지나려고 합니다. 기차의 앞부분이 터널에 들어가기 시작하여 기차 전체가 터널을 완전히 빠져나올 때까지 몇 초가 걸립니까?",
-  "choices": [
-   "19초",
-   "6초",
-   "24초",
-   "25초"
-  ],
-  "answer": 3,
-  "explanation": "기차의 앞부분이 들어갈 때부터 꼬리가 빠져나올 때까지 기차는 터널 길이와 기차 길이를 더한 380 + 120 = 500m를 달립니다. 500 ÷ 20 = 25초입니다. 19초는 기차 길이를 빼먹은 것입니다."
+  "answer": 0,
+  "explanation": "입구에서 나까지는 바로 가면 200m, 가를 거쳐 가면 120 + 60 = 180m이므로 가를 거치는 것이 더 짧습니다. 나에서 출구까지는 나 → 다 → 출구가 90 + 110 = 200m, 나 → 다 → 라 → 출구가 90 + 50 + 70 = 210m, 나 → 라 → 출구가 150 + 70 = 220m입니다. 나를 거치지 않는 입구 → 가 → 다 → 출구는 120 + 180 + 110 = 410m입니다. 따라서 가장 짧은 길은 입구 → 가 → 나 → 다 → 출구로 180 + 200 = 380m입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 250\" width=\"500\" height=\"250\" font-family=\"sans-serif\"><line x1=\"40\" y1=\"130\" x2=\"170\" y2=\"50\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"84\" y=\"79\" width=\"42\" height=\"22\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"105\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">120</text><line x1=\"40\" y1=\"130\" x2=\"170\" y2=\"210\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"84\" y=\"159\" width=\"42\" height=\"22\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"105\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">200</text><line x1=\"170\" y1=\"50\" x2=\"170\" y2=\"210\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"149\" y=\"119\" width=\"42\" height=\"22\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"170\" y=\"135\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">60</text><line x1=\"170\" y1=\"50\" x2=\"330\" y2=\"50\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"229\" y=\"39\" width=\"42\" height=\"22\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"250\" y=\"55\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">180</text><line x1=\"170\" y1=\"210\" x2=\"330\" y2=\"50\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"229\" y=\"119\" width=\"42\" height=\"22\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"250\" y=\"135\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">90</text><line x1=\"170\" y1=\"210\" x2=\"330\" y2=\"210\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"229\" y=\"199\" width=\"42\" height=\"22\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"250\" y=\"215\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">150</text><line x1=\"330\" y1=\"50\" x2=\"460\" y2=\"130\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"374\" y=\"79\" width=\"42\" height=\"22\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"395\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">110</text><line x1=\"330\" y1=\"210\" x2=\"460\" y2=\"130\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"374\" y=\"159\" width=\"42\" height=\"22\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"395\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">70</text><line x1=\"330\" y1=\"50\" x2=\"330\" y2=\"210\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"309\" y=\"119\" width=\"42\" height=\"22\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"330\" y=\"135\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">50</text><circle cx=\"40\" cy=\"130\" r=\"26\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"40\" y=\"135\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">입구</text><circle cx=\"170\" cy=\"50\" r=\"26\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"170\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">가</text><circle cx=\"170\" cy=\"210\" r=\"26\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"170\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">나</text><circle cx=\"330\" cy=\"50\" r=\"26\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"330\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">다</text><circle cx=\"330\" cy=\"210\" r=\"26\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"330\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">라</text><circle cx=\"460\" cy=\"130\" r=\"26\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"460\" y=\"135\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">출구</text></svg>"
  },
  {
   "exam_type": "KR_MATH",
@@ -2047,34 +2005,6 @@
   ],
   "kind": "num",
   "explanation": "큰 수에서 19를 빼면 작은 수와 같아지므로 작은 수의 2배는 85 − 19 = 66, 작은 수는 33입니다. 큰 수는 33 + 19 = 52입니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 5,
-  "stem": "정류장에서 가 버스는 12분마다, 나 버스는 18분마다 출발합니다. 오전 7시에 두 버스가 동시에 출발했다면, 오전 7시부터 낮 12시까지 두 버스가 동시에 출발하는 것은 모두 몇 번입니까? (오전 7시도 셉니다.)",
-  "choices": [
-   "8번",
-   "10번",
-   "6번",
-   "9번"
-  ],
-  "answer": 3,
-  "explanation": "12와 18의 최소공배수는 36이므로 두 버스는 36분마다 동시에 출발합니다. 7시부터 12시까지는 300분이고, 0분, 36분, …, 288분(= 36 × 8)에 동시에 출발하므로 1 + 8 = 9번입니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 5,
-  "stem": "어떤 일을 하는 데 언니 혼자서는 12일, 동생 혼자서는 6일이 걸립니다. 두 사람이 함께 이 일을 하면 며칠 만에 끝낼 수 있습니까? (두 사람은 매일 일정한 양만큼 일합니다.)",
-  "choices": [
-   "9일",
-   "3일",
-   "4일",
-   "18일"
-  ],
-  "answer": 2,
-  "explanation": "전체 일의 양을 1이라 하면 하루에 언니는 1/12, 동생은 1/6 = 2/12만큼 합니다. 함께 하면 하루에 3/12 = 1/4만큼 하므로 4일 만에 끝납니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -2094,11 +2024,11 @@
   "stem": "가로 12m, 세로 8m인 직사각형 모양의 밭에 그림과 같이 폭이 2m인 길을 가로와 세로로 하나씩 냈습니다. 길을 뺀 밭(색칠한 부분)의 넓이는 몇 m²입니까?",
   "choices": [
    "64m²",
-   "60m²",
    "56m²",
+   "60m²",
    "72m²"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "길을 밭의 가장자리로 옮겨 붙여도 남은 밭의 넓이는 같습니다. 남은 밭은 가로 12 − 2 = 10m, 세로 8 − 2 = 6m인 직사각형과 같으므로 10 × 6 = 60m²입니다. 96 − 24 − 16 = 56으로 계산하면 두 길이 겹치는 4m²를 두 번 뺀 것입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 458 326\" width=\"458\" height=\"326\" font-family=\"sans-serif\"><rect x=\"30\" y=\"20\" width=\"408\" height=\"272\" fill=\"#f6dfe5\" stroke=\"#111111\" stroke-width=\"2.5\"/><rect x=\"200\" y=\"20\" width=\"68\" height=\"272\" fill=\"#dddddd\" stroke=\"#888888\" stroke-width=\"1\"/><rect x=\"30\" y=\"122\" width=\"408\" height=\"68\" fill=\"#dddddd\" stroke=\"#888888\" stroke-width=\"1\"/><rect x=\"30\" y=\"20\" width=\"408\" height=\"272\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.5\"/><text x=\"234\" y=\"314\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111111\">12m</text><text x=\"24\" y=\"161\" font-size=\"14\" text-anchor=\"end\" fill=\"#111111\">8m</text><text x=\"234\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111111\">2m</text><line x1=\"200\" y1=\"66\" x2=\"268\" y2=\"66\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
  },
@@ -2108,12 +2038,12 @@
   "difficulty": 5,
   "stem": "학생 5명의 몸무게 평균은 32kg입니다. 이 중 한 명이 빠졌더니 나머지 4명의 몸무게 평균이 30kg이 되었습니다. 빠진 학생의 몸무게는 몇 kg입니까?",
   "choices": [
-   "40kg",
    "38kg",
+   "40kg",
    "32kg",
    "42kg"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "5명의 몸무게 합은 32 × 5 = 160kg, 4명의 몸무게 합은 30 × 4 = 120kg입니다. 빠진 학생은 160 − 120 = 40kg입니다."
  },
  {
@@ -2147,12 +2077,12 @@
   "difficulty": 5,
   "stem": "연필을 학생들에게 나누어 주려고 합니다. 한 명에게 4자루씩 주면 7자루가 남고, 6자루씩 주면 5자루가 모자랍니다. 연필은 모두 몇 자루입니까?",
   "choices": [
-   "31자루",
    "30자루",
    "29자루",
-   "36자루"
+   "36자루",
+   "31자루"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "한 명에게 2자루씩 더 주면 남던 7자루를 쓰고도 5자루가 더 필요하므로 2 × (학생 수) = 7 + 5 = 12, 학생은 6명입니다. 연필은 4 × 6 + 7 = 31자루입니다. (6 × 6 − 5 = 31 확인)"
  },
  {
@@ -2188,68 +2118,121 @@
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 5,
-  "stem": "1부터 200까지의 자연수 중에서 4로도 나누어떨어지지 않고 6으로도 나누어떨어지지 않는 수는 모두 몇 개입니까?",
-  "choices": [
-   "133"
-  ],
-  "kind": "num",
-  "explanation": "4의 배수는 50개, 6의 배수는 33개입니다. 4와 6의 공배수는 최소공배수 12의 배수로 16개입니다. 4 또는 6으로 나누어떨어지는 수는 50 + 33 − 16 = 67개이므로 200 − 67 = 133개입니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 5,
-  "stem": "시계가 2시 30분을 가리키고 있습니다. 시계의 긴바늘과 짧은바늘이 이루는 작은 쪽의 각도는 몇 도입니까?",
-  "choices": [
-   "90°",
-   "120°",
-   "115°",
-   "105°"
-  ],
-  "answer": 3,
-  "explanation": "긴바늘은 6을 가리키고, 짧은바늘은 2와 3의 한가운데에 있습니다. 숫자 사이 한 칸은 30°이므로 짧은바늘에서 3까지 15°, 3에서 6까지 90°입니다. 15° + 90° = 105°입니다. 짧은바늘이 2에 있다고 보면 120°로 잘못 구하게 됩니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 5,
   "stem": "사탕을 첫째 날에는 전체의 1/3보다 2개 더 먹고, 둘째 날에는 남은 사탕의 1/2을 먹었더니 9개가 남았습니다. 처음에 있던 사탕은 몇 개입니까?",
   "choices": [
-   "27개",
    "30개",
+   "27개",
    "33개",
    "36개"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "거꾸로 생각합니다. 둘째 날 먹기 전에는 9 × 2 = 18개였습니다. 첫째 날 전체의 1/3과 2개를 먹고 18개가 남았으므로, 전체의 2/3는 18 + 2 = 20개입니다. 전체의 1/3은 10개이므로 처음 사탕은 30개입니다."
  },
  {
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 5,
-  "stem": "하나, 두리, 세미, 네오, 다온 5명이 한 줄로 서려고 합니다. 하나와 두리가 반드시 이웃하여 서는 방법은 모두 몇 가지입니까?",
+  "stem": "두 자리 수인 두 자연수의 최대공약수는 12이고 최소공배수는 180입니다. 두 수의 합은 얼마입니까?",
   "choices": [
-   "24가지",
-   "120가지",
-   "48가지",
-   "96가지"
+   "96"
   ],
-  "answer": 2,
-  "explanation": "하나와 두리를 한 사람처럼 묶으면 4명이 한 줄로 서는 방법은 4 × 3 × 2 × 1 = 24가지입니다. 묶음 안에서 하나와 두리가 자리를 바꾸는 2가지가 있으므로 24 × 2 = 48가지입니다."
+  "kind": "num",
+  "explanation": "두 수를 12 × ㉮, 12 × ㉯라 하면 ㉮와 ㉯는 공약수가 1뿐이고 12 × ㉮ × ㉯ = 180이므로 ㉮ × ㉯ = 15입니다. ㉮, ㉯는 1과 15 또는 3과 5인데, 1과 15이면 12와 180이 되어 180이 두 자리 수가 아닙니다. 따라서 두 수는 36과 60이고 합은 96입니다."
  },
  {
   "exam_type": "KR_MATH",
   "section": "problem",
-  "difficulty": 6,
-  "stem": "소금이 15% 들어 있는 소금물 300g이 있습니다. 여기에 물을 더 넣어 소금이 10% 들어 있는 소금물을 만들려고 합니다. 물을 몇 g 더 넣어야 합니까?",
+  "difficulty": 5,
+  "stem": "가로 48cm, 세로 36cm인 직사각형 모양의 타일을 같은 방향으로 빈틈없이 이어 붙여 가장 작은 정사각형을 만들려고 합니다. 타일은 모두 몇 장 필요합니까?",
   "choices": [
-   "150g",
-   "100g",
-   "200g",
-   "50g"
+   "6장",
+   "16장",
+   "24장",
+   "12장"
+  ],
+  "answer": 3,
+  "explanation": "정사각형의 한 변은 48과 36의 최소공배수인 144cm입니다. 가로로 144 ÷ 48 = 3장, 세로로 144 ÷ 36 = 4장이므로 3 × 4 = 12장입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 5,
+  "stem": "둘레가 600m인 호숫가의 같은 곳에서 수민이와 정우가 동시에 출발하여 서로 반대 방향으로 걸었습니다. 수민이는 1분에 70m, 정우는 1분에 50m를 걷습니다. 두 사람은 출발한 지 몇 분 후에 처음으로 만납니까?",
+  "choices": [
+   "5분 후",
+   "30분 후",
+   "6분 후",
+   "12분 후"
   ],
   "answer": 0,
-  "explanation": "소금의 양은 300 × 0.15 = 45g이고 물을 넣어도 변하지 않습니다. 45g이 전체의 10%가 되려면 소금물은 45 ÷ 0.1 = 450g이어야 하므로 물을 450 − 300 = 150g 더 넣어야 합니다."
+  "explanation": "반대 방향으로 걸으므로 1분에 두 사람이 걷는 거리의 합 70 + 50 = 120m만큼 가까워집니다. 두 사람이 걸은 거리의 합이 둘레 600m가 될 때 만나므로 600 ÷ 120 = 5분 후입니다. 30분은 같은 방향으로 걸을 때(600 ÷ 20) 만나는 시간입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 5,
+  "stem": "어느 해 1월 1일은 월요일입니다. 이 해의 100번째 날은 무슨 요일입니까? (1월 1일이 1번째 날입니다.)",
+  "choices": [
+   "월요일",
+   "수요일",
+   "화요일",
+   "목요일"
+  ],
+  "answer": 2,
+  "explanation": "100번째 날은 1월 1일부터 99일 후입니다. 99 = 7 × 14 + 1이므로 월요일에서 1일 후인 화요일입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 5,
+  "stem": "형과 동생이 가진 돈을 합하면 15000원입니다. 형이 동생에게 2000원을 주면 두 사람이 가진 돈이 같아집니다. 형이 처음에 가진 돈은 얼마입니까?",
+  "choices": [
+   "7500원",
+   "9500원",
+   "8500원",
+   "11500원"
+  ],
+  "answer": 1,
+  "explanation": "돈을 주고받아도 합은 15000원이므로 같아졌을 때 각각 7500원입니다. 형은 2000원을 주고 7500원이 되었으므로 처음에 7500 + 2000 = 9500원을 가지고 있었습니다. (동생은 5500원)"
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 5,
+  "stem": "어떤 두 자리 수의 십의 자리 숫자와 일의 자리 숫자의 합은 11입니다. 이 수의 십의 자리 숫자와 일의 자리 숫자를 바꾼 수는 처음 수보다 27 큽니다. 처음 수는 얼마입니까?",
+  "choices": [
+   "47"
+  ],
+  "kind": "num",
+  "explanation": "숫자를 바꾼 수와 처음 수의 차는 (두 숫자의 차) × 9입니다. 27 ÷ 9 = 3이므로 일의 자리 숫자가 십의 자리 숫자보다 3 큽니다. 합이 11, 차가 3인 두 숫자는 4와 7이므로 처음 수는 47입니다. (74 − 47 = 27)"
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 5,
+  "stem": "시계의 짧은바늘은 오전 10시부터 같은 날 오후 2시까지 몇 도를 돕니까?",
+  "choices": [
+   "90°",
+   "240°",
+   "60°",
+   "120°"
+  ],
+  "answer": 3,
+  "explanation": "짧은바늘은 12시간에 360°를 돌므로 1시간에 30°씩 돕니다. 오전 10시부터 오후 2시까지는 4시간이므로 30° × 4 = 120°입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 5,
+  "stem": "위, 가운데, 아래 3칸으로 나뉜 깃발을 빨강, 주황, 노랑, 초록, 파랑 5가지 색 중에서 골라 칠하려고 합니다. 세 칸을 모두 서로 다른 색으로 칠하는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "10가지",
+   "60가지",
+   "125가지",
+   "15가지"
+  ],
+  "answer": 1,
+  "explanation": "위 칸은 5가지, 가운데 칸은 위 칸과 다른 4가지, 아래 칸은 위·가운데와 다른 3가지 색으로 칠할 수 있으므로 5 × 4 × 3 = 60가지입니다. 10가지는 칠하는 자리(위·가운데·아래)를 생각하지 않고 색 3가지만 고른 경우입니다."
  },
  {
   "exam_type": "KR_MATH",
@@ -2270,10 +2253,10 @@
   "choices": [
    "2000원",
    "800원",
-   "1200원",
-   "1000원"
+   "1000원",
+   "1200원"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "정가는 8000 × 1.25 = 10000원입니다. 10% 할인한 판매 가격은 10000 × 0.9 = 9000원이므로 이익은 9000 − 8000 = 1000원입니다. 25% − 10% = 15%로 계산하여 1200원으로 답하면 틀립니다."
  },
  {
@@ -2282,12 +2265,12 @@
   "difficulty": 6,
   "stem": "그래프는 지호와 동생이 집에서 출발하여 같은 길을 따라 걸은 시간과 거리를 나타낸 것입니다. 동생은 지호보다 5분 늦게 출발했습니다. 두 사람이 그래프와 같은 빠르기로 계속 걷는다면, 동생은 지호가 출발한 지 몇 분 후에 지호를 따라잡습니까?",
   "choices": [
+   "15분 후",
    "10분 후",
    "12분 후",
-   "15분 후",
    "18분 후"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "그래프에서 지호는 10분에 600m를 가므로 1분에 60m, 동생은 5분 동안 450m를 가므로 1분에 90m를 걷습니다. 동생이 출발할 때 지호는 300m 앞에 있고, 1분에 30m씩 따라잡으므로 300 ÷ 30 = 10분이 걸립니다. 지호가 출발한 지 5 + 10 = 15분 후입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 260\" width=\"480\" height=\"260\" font-family=\"sans-serif\"><line x1=\"60\" y1=\"230\" x2=\"60\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">0</text><line x1=\"96\" y1=\"230\" x2=\"96\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"132\" y1=\"230\" x2=\"132\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">2</text><line x1=\"168\" y1=\"230\" x2=\"168\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"230\" x2=\"204\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"204\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">4</text><line x1=\"240\" y1=\"230\" x2=\"240\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"276\" y1=\"230\" x2=\"276\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"276\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">6</text><line x1=\"312\" y1=\"230\" x2=\"312\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"348\" y1=\"230\" x2=\"348\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"348\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">8</text><line x1=\"384\" y1=\"230\" x2=\"384\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"420\" y1=\"230\" x2=\"420\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"420\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111111\">10</text><line x1=\"60\" y1=\"230\" x2=\"420\" y2=\"230\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"234\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">0</text><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"204\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">100</text><line x1=\"60\" y1=\"170\" x2=\"420\" y2=\"170\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"174\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">200</text><line x1=\"60\" y1=\"140\" x2=\"420\" y2=\"140\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"144\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">300</text><line x1=\"60\" y1=\"110\" x2=\"420\" y2=\"110\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"114\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">400</text><line x1=\"60\" y1=\"80\" x2=\"420\" y2=\"80\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"84\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">500</text><line x1=\"60\" y1=\"50\" x2=\"420\" y2=\"50\" stroke=\"#e5e5e5\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"54\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">600</text><line x1=\"60\" y1=\"230\" x2=\"430\" y2=\"230\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"230\" x2=\"60\" y2=\"40\" stroke=\"#111111\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"432\" y=\"248\" font-size=\"12\" text-anchor=\"start\" fill=\"#111111\">(분)</text><text x=\"52\" y=\"34\" font-size=\"12\" text-anchor=\"end\" fill=\"#111111\">(m)</text><line x1=\"60\" y1=\"230\" x2=\"420\" y2=\"50\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"230\" x2=\"420\" y2=\"95\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><text x=\"428\" y=\"54\" font-size=\"13\" text-anchor=\"start\" fill=\"#111111\">지호</text><text x=\"428\" y=\"99\" font-size=\"13\" text-anchor=\"start\" fill=\"#b31942\">동생</text></svg>"
  },
@@ -2306,28 +2289,14 @@
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 6,
-  "stem": "3시와 4시 사이에서 시계의 긴바늘과 짧은바늘이 정확히 겹치는 시각은 3시 몇 분입니까?",
-  "choices": [
-   "3시 16 4/11분",
-   "3시 15분",
-   "3시 16분",
-   "3시 17 1/11분"
-  ],
-  "answer": 0,
-  "explanation": "긴바늘은 1분에 6°, 짧은바늘은 1분에 0.5°씩 움직이므로 긴바늘이 1분에 5.5°씩 따라잡습니다. 3시에 두 바늘 사이는 90°이므로 90 ÷ 5.5 = 180/11 = 16 4/11분 후에 겹칩니다. 3시 15분에는 짧은바늘이 3을 지나 조금 더 가 있으므로 겹치지 않습니다."
- },
- {
-  "exam_type": "KR_MATH",
-  "section": "problem",
-  "difficulty": 6,
   "stem": "어떤 일을 하는 데 가 혼자서는 10일, 나 혼자서는 15일이 걸립니다. 이 일을 가가 먼저 혼자 4일 동안 하고, 나머지를 나 혼자 끝냈습니다. 나는 며칠 동안 일했습니까? (두 사람은 매일 일정한 양만큼 일합니다.)",
   "choices": [
    "6일",
-   "9일",
    "11일",
-   "10일"
+   "10일",
+   "9일"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "가는 하루에 전체의 1/10을 하므로 4일 동안 4/10 = 2/5를 했습니다. 남은 일은 3/5이고 나는 하루에 1/15을 하므로 3/5 ÷ 1/15 = 9일이 걸립니다."
  },
  {
@@ -2362,12 +2331,12 @@
   "difficulty": 6,
   "stem": "잔잔한 물에서 1시간에 10km를 가는 배가 있습니다. 강물이 1시간에 2km의 빠르기로 흐르는 강에서 이 배가 36km 떨어진 두 곳을 강물을 따라 내려갔다가 다시 거슬러 올라왔습니다. 왕복하는 데 걸린 시간은 몇 시간 몇 분입니까?",
   "choices": [
+   "7시간 30분",
    "7시간 12분",
    "7시간",
-   "8시간",
-   "7시간 30분"
+   "8시간"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "내려갈 때는 1시간에 10 + 2 = 12km를 가므로 36 ÷ 12 = 3시간, 올라올 때는 1시간에 10 − 2 = 8km를 가므로 36 ÷ 8 = 4.5시간이 걸립니다. 모두 7.5시간 = 7시간 30분입니다. 강물을 생각하지 않으면 72 ÷ 10 = 7.2시간(7시간 12분)으로 잘못 구하게 됩니다."
  },
  {
@@ -2383,5 +2352,33 @@
   ],
   "answer": 1,
   "explanation": "늘어난 회원은 250 × 0.12 = 30명이므로 이번 달 회원은 250 + 30 = 280명입니다. 262명은 12명만 늘었다고 잘못 계산한 것입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 6,
+  "stem": "소금이 8% 들어 있는 소금물 200g과 소금이 13% 들어 있는 소금물 300g을 섞었습니다. 섞은 소금물에는 소금이 몇 % 들어 있습니까?",
+  "choices": [
+   "10.5%",
+   "10%",
+   "11%",
+   "12%"
+  ],
+  "answer": 2,
+  "explanation": "소금의 양은 200 × 0.08 = 16g, 300 × 0.13 = 39g으로 모두 55g이고, 소금물은 500g입니다. 55 ÷ 500 = 0.11이므로 11%입니다. (8 + 13) ÷ 2 = 10.5%는 두 소금물의 양이 다른 것을 생각하지 않은 값입니다."
+ },
+ {
+  "exam_type": "KR_MATH",
+  "section": "problem",
+  "difficulty": 6,
+  "stem": "톱니가 30개인 톱니바퀴 가와 톱니가 18개인 톱니바퀴 나가 맞물려 있습니다. 처음에 맞물린 두 톱니가 다시 처음으로 맞물리려면 가는 적어도 몇 바퀴를 돌아야 합니까?",
+  "choices": [
+   "5바퀴",
+   "2바퀴",
+   "6바퀴",
+   "3바퀴"
+  ],
+  "answer": 3,
+  "explanation": "맞물려 지나가는 톱니의 수는 두 바퀴가 같으므로, 그 수가 30의 배수이면서 18의 배수가 될 때 처음 톱니끼리 다시 만납니다. 30과 18의 최소공배수는 90이므로 가는 90 ÷ 30 = 3바퀴(나는 5바퀴)를 돌아야 합니다."
  }
 ]
