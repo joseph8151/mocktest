@@ -75,8 +75,13 @@ assert.ok(found, 'a WIDA sample listening item');
 const tj = await anon.get('/api/sample/TOEFLJ');
 assert.ok(tj.questions.every((q) => q.listening === /listen/.test(q.section)));
 
-// delete -> back to TTS
+// delete -> back to the recording shipped with the site (public/audio), or TTS when there is none
 assert.ok((await admin.req('DELETE', `/api/admin/listening/${p0.key}`)).ok);
-assert.equal((await admin.get('/api/admin/listening')).passages.find((p) => p.key === p0.key).audio, null);
+const after = (await admin.get('/api/admin/listening')).passages.find((p) => p.key === p0.key).audio;
+if (after) assert.ok(after.bundled && after.url.startsWith(`/audio/${p0.key}.mp3`), 'falls back to the bundled recording');
+else assert.equal(after, null);
+// bundled recordings are served as static files
+const bundledOne = (await admin.get('/api/admin/listening')).passages.find((p) => p.audio?.bundled);
+if (bundledOne) { const r = await fetch(BASE + bundledOne.audio.url); assert.equal(r.status, 200); assert.match(r.headers.get('content-type') || '', /audio/); }
 for (const p of L.passages.filter((x) => x.exam === 'WIDA')) await admin.req('DELETE', `/api/admin/listening/${p.key}`);
 console.log('LISTENING AUDIO OK');

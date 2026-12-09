@@ -1296,12 +1296,12 @@ async function adminListening(b) {
     return h('div', { class: 'card' },
       h('div', { class: 'row', style: 'justify-content:space-between;align-items:center;flex-wrap:wrap' },
         h('div', { style: 'flex:1;min-width:0' }, h('b', {}, p.key), h('span', { class: 'small muted' }, ` · ${p.exam} · 난이도 ${p.difficulty} · ${p.questions}문항${p.sample ? ' · 무료샘플' : ''}`)),
-        h('span', { class: 'badge' }, p.audio ? '음원 있음' : 'TTS')),
+        h('span', { class: 'badge' }, p.audio ? (p.audio.bundled ? '음원 있음 (기본 탑재)' : '음원 있음') : 'TTS')),
       h('details', {}, h('summary', { class: 'small' }, '스크립트'), h('div', { class: 'passage small', style: 'white-space:pre-line' }, p.script)),
       h('div', { class: 'row', style: 'align-items:center;margin-top:8px' },
         p.audio ? h('audio', { controls: true, preload: 'none', src: p.audio.url }) : null,
         h('button', { class: 'btn sm alt', onclick: () => one.click() }, p.audio ? '바꾸기' : '이 지문 음원 올리기'), one,
-        p.audio ? h('button', { class: 'btn sm alt', onclick: guard(async () => { if (!confirm('이 음원을 지울까요? 지우면 TTS로 돌아갑니다.')) return; await api('DELETE', `/admin/listening/${p.key}`); pageAdmin('listening'); }) }, '삭제') : null));
+        p.audio && !p.audio.bundled ? h('button', { class: 'btn sm alt', onclick: guard(async () => { if (!confirm('이 음원을 지울까요? 지우면 TTS로 돌아갑니다.')) return; await api('DELETE', `/admin/listening/${p.key}`); pageAdmin('listening'); }) }, '삭제') : null));
   }));
 }
 async function adminStats(b) {

@@ -15,7 +15,7 @@ import { deliver, mailFrom, mailTest, sendMail, mailSupportReply, mailGuestReply
 import { anonymizeUser } from './auth.js';
 import { hashPassword } from '../lib/auth.js';
 import { randomToken, bufToB64 } from '../lib/util.js';
-import { listenKey, clearAudioIndex, LISTEN_MAX_BYTES } from '../lib/listening.js';
+import { listenKey, clearAudioIndex, LISTEN_MAX_BYTES, bundledAudio } from '../lib/listening.js';
 
 const app = new Hono();
 app.use('*', requireAdmin);
@@ -344,7 +344,8 @@ async function listeningPassages(env) {
 app.get('/listening', async (c) => {
   const [list, files] = await Promise.all([listeningPassages(c.env), c.env.DB.prepare('SELECT key,bytes,updated_at FROM listening_audio').all()]);
   const have = new Map(files.results.map((f) => [f.key, f]));
-  return c.json({ maxBytes: LISTEN_MAX_BYTES, passages: list.map((p) => ({ ...p, audio: have.get(p.key) ? { bytes: have.get(p.key).bytes, url: `/api/listening/${p.key}.mp3?v=${have.get(p.key).updated_at}`, updated_at: have.get(p.key).updated_at } : null })),
+  return c.json({ maxBytes: LISTEN_MAX_BYTES, passages: list.map((p) => ({ ...p, audio: have.get(p.key) ? { bytes: have.get(p.key).bytes, url: `/api/listening/${p.key}.mp3?v=${have.get(p.key).updated_at}`, updated_at: have.get(p.key).updated_at }
+    : bundledAudio[p.key] ? { bundled: true, url: `/audio/${p.key}.mp3?v=${bundledAudio[p.key]}` } : null })),
     orphans: files.results.filter((f) => !list.some((p) => p.key === f.key)).map((f) => f.key) });
 });
 app.put('/listening/:key', async (c) => {
