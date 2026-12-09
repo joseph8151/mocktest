@@ -596,3 +596,36 @@ body::before{height:2px}
 .exam-search input.exam-search-in{width:100%;padding:14px 16px 14px 46px;font-size:1rem;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);border-radius:12px;box-shadow:0 1px 2px rgba(11,26,54,.04)}
 .exam-search input.exam-search-in:focus{outline:none;border-color:var(--gold,#a8844a);box-shadow:0 0 0 3px rgba(168,132,74,.18)}
 .exam-search .search-empty{margin:12px 2px 0}
+
+/* v4 — card links, plan tiles, sample progress */
+.card-links{display:flex;gap:8px;flex-wrap:wrap;margin:-8px 0 16px}
+.card-links a{font-size:.8rem;font-weight:600;padding:6px 11px;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);text-decoration:none;transition:border-color .15s,background .15s,color .15s}
+.card-links a:hover{border-color:var(--line-2);background:var(--surface-2)}
+.card-links a.try{color:var(--accent,var(--ink));border-color:color-mix(in srgb,var(--accent,var(--ink)) 35%,transparent);background:color-mix(in srgb,var(--accent,var(--ink)) 7%,transparent)}
+.card-links a.try:hover{background:color-mix(in srgb,var(--accent,var(--ink)) 13%,transparent)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;border-top:1px solid var(--line);padding-top:16px}
+.plan-tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;padding:13px 14px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);cursor:pointer;font:inherit;transition:border-color .15s,box-shadow .15s,transform .15s}
+.plan-tile:hover{border-color:var(--ink);box-shadow:var(--shadow-sm);transform:translateY(-1px)}
+.plan-tile:focus-visible{outline:2px solid var(--gold,#a8844a);outline-offset:2px}
+.plan-tile.best{border-color:color-mix(in srgb,var(--brand) 45%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,var(--brand) 5%,var(--surface)),var(--surface))}
+.plan-tile .pt{font-size:.8rem;font-weight:700;color:var(--ink-2);display:flex;align-items:center;gap:6px}
+.plan-tile .pt .save{margin:0}
+.plan-tile .price{font-size:1.12rem;font-weight:700;text-align:left}
+.plan-tile .pd{font-size:.7rem;color:var(--muted);font-family:var(--mono)}
+.plan-tile .go{margin-top:8px;font-size:.76rem;font-weight:700;color:var(--ink);opacity:.7;transition:opacity .15s}
+.plan-tile:hover .go{opacity:1}
+.sample-progress{position:sticky;top:8px;z-index:5;display:flex;align-items:center;gap:14px;margin:14px 0 18px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(10px);box-shadow:var(--shadow-sm);font-size:.84rem;color:var(--muted)}
+.sample-progress b{color:var(--ink);font-family:var(--mono)}
+.sample-progress .bar{flex:1;height:6px;border-radius:999px;background:var(--surface-2);overflow:hidden}
+.sample-progress .bar i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--ink),var(--gold,#a8844a));transition:width .3s cubic-bezier(.2,.7,.2,1)}
+.q-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.q-num{display:inline-grid;place-items:center;min-width:34px;height:26px;padding:0 8px;border-radius:999px;background:var(--ink);color:var(--surface);font:700 .74rem/1 var(--mono);letter-spacing:.04em}
+.q-sec{font:600 .7rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.q-card.good{box-shadow:inset 4px 0 0 var(--ok),var(--shadow-sm)}.q-card.wrong{box-shadow:inset 4px 0 0 var(--brand),var(--shadow-sm)}
+@media (prefers-reduced-motion:reduce){.plan-tile,.sample-progress .bar i{transition:none}}
+.plan-tile .save{font:600 .64rem/1 var(--mono);font-style:normal;color:#fff;background:linear-gradient(100deg,var(--brand),#8e1435);padding:3px 7px;border-radius:999px;letter-spacing:.02em}
+.plan-tile.best .go{color:var(--brand);opacity:1}
+/* a tapped choice keeps :hover on touch screens — never let hover repaint a selected choice */
+.choice.sel:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+@media (hover:none){.choice:not(.sel):hover{background:var(--surface);border-color:var(--line)}}
+.choice.right:hover{background:var(--ok);border-color:var(--ok)}.choice.miss:hover{background:var(--bad);border-color:var(--bad)}

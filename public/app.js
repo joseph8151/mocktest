@@ -232,16 +232,24 @@ function examCard(type, m, i, products, payment) {
   return h('div', { class: 'exam-card', style: `--accent:${m.accent}` },
       h('div', { class: 'idx' }, h('span', {}, h('b', {}), `0${i + 1}`), h('span', {}, m.label || (m.kr ? '레테' : type))),
       h('h3', {}, m.name), h('div', { class: 'sub' }, m.sub),
-      h('div', { class: 'row small', style: 'margin:-6px 0 16px;gap:14px' }, h('a', { href: `#/info/${type}` }, '시험 안내'), h('a', { href: `#/sample/${type}` }, '무료 샘플 5문항')),
+      h('div', { class: 'card-links' }, h('a', { href: `#/info/${type}` }, '시험 안내'), h('a', { class: 'try', href: `#/sample/${type}` }, '무료 샘플 5문항 →')),
       h('div', { class: 'tags' }, (EXAM_TAGS[type] || []).map((x) => h('span', {}, x))),
       h('ul', {}, m.points.map((x) => h('li', {}, x))),
-      h('div', { class: 'push' }, payment.bank === undefined ? h('p', { class: 'small muted price-loading' }, '가격 불러오는 중…') : null, products.filter((p) => p.exam_type === type).map((p) => h('div', { class: 'plan' },
-        h('div', {}, h('div', { class: 'pt' }, p.id === 'p-test' ? '관리자 결제 테스트' : `${p.attempts}회권`, (() => { const one = products.find((x) => x.exam_type === type && x.attempts === 1); const off = one && p.attempts > 1 ? Math.round((1 - p.price_krw / (one.price_krw * p.attempts)) * 100) : 0; return off > 0 ? h('em', { class: 'save' }, `−${off}%`) : null; })()), h('div', { class: 'pd' }, `유효기간 구매일로부터 ${p.valid_days}일`)),
-        h('div', { class: 'row', style: 'flex-wrap:nowrap;gap:14px' }, h('div', { class: 'price' }, money(p.price_krw, 'KRW')), h('button', { class: 'btn sm', onclick: () => buy(p, payment) }, '구매'))))),
+      h('div', { class: 'push' }, payment.bank === undefined ? h('p', { class: 'small muted price-loading' }, '가격 불러오는 중…') : null, (() => {
+        const mine = products.filter((p) => p.exam_type === type), one = mine.find((x) => x.attempts === 1);
+        return mine.length ? h('div', { class: 'plans' }, mine.map((p) => {
+          const off = one && p.attempts > 1 ? Math.round((1 - p.price_krw / (one.price_krw * p.attempts)) * 100) : 0;
+          return h('button', { type: 'button', class: 'plan-tile' + (off > 0 ? ' best' : ''), onclick: () => buy(p, payment), 'aria-label': `${m.name} ${p.attempts}회권 ${money(p.price_krw, 'KRW')} 구매` },
+            h('span', { class: 'pt' }, p.id === 'p-test' ? '결제 테스트' : `${p.attempts}회권`, off > 0 ? h('em', { class: 'save' }, `−${off}%`) : null),
+            h('span', { class: 'price' }, money(p.price_krw, 'KRW')),
+            h('span', { class: 'pd' }, p.attempts > 1 ? `회당 ${money(Math.round(p.price_krw / p.attempts / 100) * 100, 'KRW')}` : `${p.valid_days}일 이용`),
+            h('span', { class: 'go' }, '구매 →'));
+        })) : null;
+      })()),
     );
 }
 
-const catTabs = (cur) => h('div', { class: 'cattabs', role: 'tablist' }, [['us', '#/', '미국 시험', 'MAP · SSAT · ISEE · SAT …'], ['kr', '#/kr', '국내 레테 · 검정', '영어 · 국어 · 수학 레테 · TOSEL · 한국사']].map(([k, href, t, d]) => h('a', { href, class: k === cur ? 'on' : '', role: 'tab', 'aria-selected': k === cur ? 'true' : 'false' }, h('b', {}, t), h('span', {}, d))));
+const catTabs = (cur) => h('div', { class: 'cattabs', role: 'tablist' }, [['us', '#/', '미국 시험', 'MAP · SSAT · ISEE · SAT …'], ['kr', '#/kr', '국내 레테 · 검정', '영어 · 국어 · 수학 레테 · 검정']].map(([k, href, t, d]) => h('a', { href, class: k === cur ? 'on' : '', role: 'tab', 'aria-selected': k === cur ? 'true' : 'false' }, h('b', {}, t), h('span', {}, d))));
 
 async function pageKr() {
   const { products, payment } = await getProducts();
@@ -294,21 +302,22 @@ async function pageHome() {
   const { products, payment } = await getProducts();
   const toExams = () => document.getElementById('exams')?.scrollIntoView({ behavior: 'smooth' });
   const head = (n, k, t, d) => h('div', { class: 'section-title' }, h('div', {}, h('div', { class: 'kicker' }, `${n} — ${k}`), h('h2', {}, t), d ? h('p', {}, d) : null));
+  const live = onSale(Object.entries(EXAM_META).filter(([, m]) => !m.kr), products).map(([, m]) => m.name);
   mount(
     h('section', { class: 'hero' },
       h('div', {},
         h('span', { class: 'eyebrow' }, '★ U.S. admissions test prep'),
-        h('h1', {}, 'Practice like', h('br'), 'it\'s ', h('span', { class: 'hl it' }, 'test day'), '.', h('em', {}, 'MAP / Star / i-Ready / CAT4 / CogAT / NNAT / OLSAT / SCAT / SSAT / ISEE / HSPT / SAT / ACT / AMC / TOEFL Junior / TOEIC Bridge / WIDA')),
+        h('h1', {}, 'Practice like', h('br'), 'it\'s ', h('span', { class: 'hl it' }, 'test day'), '.', h('em', {}, live.join(' / '))),
         h('p', { class: 'lead' }, '실제 시험과 같은 형식, 같은 시간 압박. 결제하면 곧바로 응시할 수 있고, 끝나는 즉시 영역별 점수와 문항별 해설이 나옵니다.'),
         h('div', { class: 'row' }, h('button', { class: 'btn lg', onclick: toExams }, 'Browse tests →'), me ? h('a', { class: 'btn lg alt', href: '#/me' }, '내 시험') : h('a', { class: 'btn lg alt', href: '#/register' }, '회원가입')),
-        h('div', { class: 'chips' }, [['10,000+', 'original questions'], [String(Object.keys(EXAM_META).length), 'test types'], ['0s', 'wait for your score']].map(([b, t]) => h('div', {}, h('b', {}, b), t)))),
+        h('div', { class: 'chips' }, [['10,000+', 'original questions'], [String(onSale(Object.entries(EXAM_META), products).length), 'test types'], ['0s', 'wait for your score']].map(([b, t]) => h('div', {}, h('b', {}, b), t)))),
       h('div', { class: 'mock', 'aria-hidden': 'true' },
         h('div', { class: 'mrow' }, h('b', { style: 'font-weight:500' }, 'Verbal / 03'), h('span', {}, '08:42')),
         h('div', { class: 'mq' }, 'Author is to book as composer is to ___'),
         [['A', 'song', true], ['B', 'piano'], ['C', 'concert'], ['D', 'singer']].map(([l, t, sel]) => h('div', { class: 'mc' + (sel ? ' sel' : '') }, h('b', {}, l), t)),
         h('div', { class: 'mbar' }, h('i'))),
     ),
-    h('div', { class: 'marquee', 'aria-hidden': 'true' }, h('div', {}, [0, 1].map(() => ['MAP Growth', 'Star', 'i-Ready', 'CAT4', 'CogAT', 'NNAT', 'OLSAT', 'SCAT', 'SSAT', 'ISEE', 'HSPT', 'SAT · PSAT', 'ACT', 'AMC 8 · 10', 'TOEFL Primary · Junior', 'TOEIC Bridge', 'WIDA ACCESS'].map((x) => h('span', {}, x, h('i', {}, '★')))))),
+    h('div', { class: 'marquee', 'aria-hidden': 'true' }, h('div', {}, [0, 1].map(() => live.map((x) => h('span', {}, x, h('i', {}, '★')))))),
     h('div', { id: 'exams' }), catTabs('us'), head('01', 'Exams', 'Choose your test', '원하는 시험과 횟수권을 고르세요. 결제가 확인되면 이용권이 즉시 지급됩니다.'),
     (() => { const grid = h('div', { class: 'index' }); const cards = (l) => onSale(l, products).map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(Object.entries(EXAM_META).filter(([, m]) => !m.kr))); return [examSearch(grid, cards, ([, m]) => !m.kr), grid]; })(),
     head('02', 'Process', 'How it works', '가입부터 리포트까지, 군더더기 없이.'),
@@ -907,9 +916,12 @@ async function pageSample(type) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
   const btn = h('button', { class: 'btn lg', onclick: submit }, '채점하기');
-  mount(h('div', { class: 'kicker' }, 'Free sample · no login'), h('h2', {}, `${d.title} 무료 샘플`), out,
-    d.questions.map((q, n) => { const boxes = q.choices.map((c, i) => h('label', { class: 'choice', onclick: () => { picked[q.id] = i; boxes.forEach((b, j) => b.classList.toggle('sel', i === j)); } }, h('b', {}, 'ABCD'[i]), choiceNode(c)));
-      return h('div', { class: 'card', 'data-q': q.id }, h('div', { class: 'small muted' }, `#${n + 1} · ${q.section}`), q.listening ? sampleListen(q) : q.passage ? h('div', { class: 'passage' }, rt(q.passage)) : null, q.image_svg ? h('img', { class: 'qimg', src: svgUri(q.image_svg), alt: '' }) : null, h('h3', { class: 'stem' }, rt(q.stem)), boxes); }), btn);
+  const bar = h('i'), cnt = h('b', {}, '0');
+  const tick = () => { const k = Object.keys(picked).length; cnt.textContent = String(k); bar.style.width = `${(k / d.questions.length) * 100}%`; };
+  mount(h('div', { class: 'kicker' }, 'Free sample · no login'), h('h2', {}, `${d.title} 무료 샘플`),
+    h('div', { class: 'sample-progress', 'aria-live': 'polite' }, h('span', {}, cnt, ` / ${d.questions.length} 답함`), h('div', { class: 'bar' }, bar)), out,
+    d.questions.map((q, n) => { const boxes = q.choices.map((c, i) => h('label', { class: 'choice', onclick: () => { picked[q.id] = i; boxes.forEach((b, j) => b.classList.toggle('sel', i === j)); tick(); } }, h('b', {}, 'ABCDE'[i]), choiceNode(c)));
+      return h('div', { class: 'card q-card', 'data-q': q.id }, h('div', { class: 'q-head' }, h('span', { class: 'q-num' }, String(n + 1).padStart(2, '0')), h('span', { class: 'q-sec' }, q.section)), q.listening ? sampleListen(q) : q.passage ? h('div', { class: 'passage' }, rt(q.passage)) : null, q.image_svg ? h('img', { class: 'qimg', src: svgUri(q.image_svg), alt: '' }) : null, h('h3', { class: 'stem' }, rt(q.stem)), boxes); }), btn);
 }
 
 /** Free-sample listening item: play button (max 2, like the real test); the script is revealed only after grading. */
@@ -929,7 +941,7 @@ async function pageMistakes(q = {}) {
   if (retry) return mountRetry(items, sel, qs);
   mount(h('div', { class: 'kicker' }, 'Review'), h('h2', {}, '오답노트'), h('p', { class: 'muted' }, '지금까지 틀린 문제를 최근 순으로 모았습니다. 해설을 읽고 같은 유형을 다시 풀어 보세요.'), h('div', { class: 'row', style: 'margin-bottom:16px' }, sel, h('span', { class: 'muted small' }, `${items.length}문항`), items.length ? h('a', { class: 'btn sm', href: qs({ mode: 'retry' }) }, '다시 풀기 모드 →') : null),
     items.length ? items.map((it, i) => h('div', { class: 'card wrong' }, h('div', { class: 'small muted' }, `${it.exam_type} · ${it.section} · 난이도 ${it.difficulty}`), it.passage ? h('div', { class: 'passage' }, rt(it.passage)) : null, it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, rt(it.stem)),
-      it.kind === 'num' ? h('p', {}, h('span', { class: 'badge bad' }, '내 답'), ' ', it.text || '(무응답)', '  ', h('span', { class: 'badge ok' }, '정답'), ' ', it.choices.join(' 또는 ')) : h('div', {}, it.choices.map((c, j) => h('div', { class: 'choice' + (j === it.answer ? ' right' : j === it.choice ? ' miss' : '') }, h('b', {}, 'ABCD'[j]), choiceNode(c), j === it.choice ? h('span', { class: 'badge bad' }, '내 답') : null, j === it.answer ? h('span', { class: 'badge ok' }, '정답') : null))),
+      it.kind === 'num' ? h('p', {}, h('span', { class: 'badge bad' }, '내 답'), ' ', it.text || '(무응답)', '  ', h('span', { class: 'badge ok' }, '정답'), ' ', it.choices.join(' 또는 ')) : h('div', {}, it.choices.map((c, j) => h('div', { class: 'choice' + (j === it.answer ? ' right' : j === it.choice ? ' miss' : '') }, h('b', {}, 'ABCDE'[j]), choiceNode(c), j === it.choice ? h('span', { class: 'badge bad' }, '내 답') : null, j === it.answer ? h('span', { class: 'badge ok' }, '정답') : null))),
       it.explanation ? h('p', { class: 'small' }, h('b', {}, '해설 '), it.explanation) : null)) : h('div', { class: 'card' }, h('p', { class: 'muted' }, '아직 오답이 없습니다. 시험을 응시하면 틀린 문제가 여기에 쌓입니다.')));
 }
 
