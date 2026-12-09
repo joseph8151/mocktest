@@ -3534,7 +3534,7 @@
    "x = 10"
   ],
   "answer": 3,
-  "explanation": "Subtract −3 from both sides to get 5x = 50, then divide by 5: x = 10."
+  "explanation": "Add 3 to both sides to get 5x = 50, then divide by 5: x = 10."
  },
  {
   "exam_type": "STAR",
@@ -3563,7 +3563,7 @@
    "(6, 1)"
   ],
   "answer": 3,
-  "explanation": "Set the right sides equal: 1x = 6, so x = 6 and y = 1."
+  "explanation": "Set the right sides equal: x = 6, so x = 6 and y = 1."
  },
  {
   "exam_type": "STAR",
@@ -3605,7 +3605,7 @@
    "x < −5"
   ],
   "answer": 1,
-  "explanation": "Subtract −5, then divide by 5: x > −5."
+  "explanation": "Add 5, then divide by 5: x > −5."
  },
  {
   "exam_type": "STAR",
@@ -3626,7 +3626,7 @@
   "exam_type": "STAR",
   "section": "math",
   "difficulty": 4,
-  "stem": "A fair number cube is numbered 1 to 6. What is the probability of rolling greater than 1?",
+  "stem": "A fair number cube is numbered 1 to 6. What is the probability of rolling a number greater than 1?",
   "choices": [
    "1",
    "5/6",
@@ -3643,9 +3643,9 @@
   "stem": "It takes 6 liters of water for 2 plants. At this rate, how many liters of water are needed for 10 plants?",
   "choices": [
    "30",
-   "3.333333",
-   "36",
-   "14"
+   "14",
+   "60",
+   "36"
   ],
   "answer": 0,
   "explanation": "6/2 = x/10, so x = 6 × 10 ÷ 2 = 30."
@@ -3981,7 +3981,7 @@
   "exam_type": "STAR",
   "section": "math",
   "difficulty": 4,
-  "stem": "A pyramid has a square base with sides of 6 in. and a height of 9 in.. What is its volume?",
+  "stem": "A pyramid has a square base with sides of 6 in. and a height of 9 in. What is its volume?",
   "choices": [
    "324 cubic in.",
    "54 cubic in.",
@@ -3995,7 +3995,7 @@
   "exam_type": "STAR",
   "section": "math",
   "difficulty": 4,
-  "stem": "A cylinder has a radius of 4 in. and a height of 5 in.. What is its volume in terms of π?",
+  "stem": "A cylinder has a radius of 4 in. and a height of 5 in. What is its volume in terms of π?",
   "choices": [
    "20π cubic in.",
    "320π cubic in.",
@@ -4137,10 +4137,10 @@
   "difficulty": 4,
   "stem": "The two triangles are similar. What is the value of x?",
   "choices": [
-   "7.5",
+   "15",
    "6",
    "9",
-   "2.666667"
+   "7.5"
   ],
   "answer": 1,
   "explanation": "The scale factor is 15 ÷ 10 = 1.5, so x = 4 × 1.5 = 6.",
@@ -4237,10 +4237,10 @@
   "difficulty": 4,
   "stem": "The two triangles are similar. What is the value of x?",
   "choices": [
-   "2.666667",
+   "27",
    "28",
    "24",
-   "27"
+   "30"
   ],
   "answer": 2,
   "explanation": "The scale factor is 30 ÷ 10 = 3, so x = 8 × 3 = 24.",
@@ -4258,7 +4258,7 @@
    "−3"
   ],
   "answer": 1,
-  "explanation": "Slope = (8 − 6) ÷ (−5 − 1) = 2/−6 = −1/3."
+  "explanation": "Slope = (8 − 6) ÷ (−5 − 1) = 2 ÷ (−6) = −1/3."
  },
  {
   "exam_type": "STAR",
@@ -4279,15 +4279,15 @@
   "exam_type": "STAR",
   "section": "math",
   "difficulty": 4,
-  "stem": "A meal costs $4.60 before tax. The sales tax is 5%. What is the total cost?",
+  "stem": "A meal costs $17.80 before tax. The sales tax is 5%. What is the total cost?",
   "choices": [
-   "$9.60",
-   "$6.90",
-   "$0.23",
-   "$4.83"
+   "$22.80",
+   "$26.70",
+   "$0.89",
+   "$18.69"
   ],
   "answer": 3,
-  "explanation": "Tax = 5% × $4.60 = $0.23, so the total is $4.83."
+  "explanation": "Tax = 5% × $17.80 = $0.89, so the total is $18.69."
  },
  {
   "exam_type": "STAR",
@@ -4337,9 +4337,9 @@
   "difficulty": 4,
   "stem": "A tent costs $37.00. It is on sale for 40% off. What is the sale price?",
   "choices": [
-   "$51.80",
+   "$21.20",
    "$22.20",
-   "$-3.00",
+   "$51.80",
    "$14.80"
   ],
   "answer": 1,
@@ -4357,7 +4357,7 @@
    "−1/2"
   ],
   "answer": 3,
-  "explanation": "Slope = (−6 − (−4)) ÷ (10 − 6) = −2/4 = −1/2."
+  "explanation": "Slope = (−6 − (−4)) ÷ (10 − 6) = −2 ÷ 4 = −1/2."
  },
  {
   "exam_type": "STAR",
@@ -4378,7 +4378,7 @@
   "exam_type": "STAR",
   "section": "math",
   "difficulty": 4,
-  "stem": "A fair number cube is numbered 1 to 6. What is the probability of rolling greater than 5?",
+  "stem": "A fair number cube is numbered 1 to 6. What is the probability of rolling a number greater than 5?",
   "choices": [
    "5/6",
    "1/6",
@@ -4386,7 +4386,7 @@
    "1/3"
   ],
   "answer": 1,
-  "explanation": "1 of the 6 outcomes work, so P = 1/6."
+  "explanation": "1 of the 6 outcomes works, so P = 1/6."
  },
  {
   "exam_type": "STAR",
@@ -4400,7 +4400,7 @@
    "−7/3"
   ],
   "answer": 2,
-  "explanation": "Slope = (1 − (−6)) ÷ (6 − 3) = 7/3 = 7/3."
+  "explanation": "Slope = (1 − (−6)) ÷ (6 − 3) = 7 ÷ 3 = 7/3."
  },
  {
   "exam_type": "STAR",
@@ -4414,7 +4414,7 @@
    "−5/3"
   ],
   "answer": 0,
-  "explanation": "Slope = (−4 − (−1)) ÷ (11 − 6) = −3/5 = −3/5."
+  "explanation": "Slope = (−4 − (−1)) ÷ (11 − 6) = −3 ÷ 5 = −3/5."
  },
  {
   "exam_type": "STAR",
@@ -4456,7 +4456,7 @@
    "x > 5"
   ],
   "answer": 0,
-  "explanation": "Subtract −12, then divide by −6 and reverse the inequality sign: x < 5."
+  "explanation": "Add 12, then divide by −6 and reverse the inequality sign: x < 5."
  },
  {
   "exam_type": "STAR",
@@ -4676,9 +4676,9 @@
   "difficulty": 5,
   "stem": "A substance has a half-life of 11 days. How much of a 340-gram sample remains after 33 days?",
   "choices": [
-   "297.5 g",
-   "56.666667 g",
+   "85 g",
    "21.25 g",
+   "297.5 g",
    "42.5 g"
   ],
   "answer": 3,
@@ -4774,15 +4774,15 @@
   "exam_type": "STAR",
   "section": "math",
   "difficulty": 5,
-  "stem": "A data set of 5 values has a mean of 31. A new value of 40 is added. What is the new mean?",
+  "stem": "The mean of 5 numbers is 16. Then 4 of them are 14, 10, 12, 25. What is the remaining number?",
   "choices": [
-   "33.5",
-   "32.5",
-   "32.8",
-   "35.5"
+   "15",
+   "19",
+   "24",
+   "16"
   ],
   "answer": 1,
-  "explanation": "New total = 155 + 40 = 195; 195 ÷ 6 = 32.5."
+  "explanation": "The total is 16 × 5 = 80; 80 − 61 = 19."
  },
  {
   "exam_type": "STAR",
@@ -4878,7 +4878,7 @@
   "choices": [
    "3,600",
    "4,800",
-   "19,660,800",
+   "9,600",
    "2,400"
   ],
   "answer": 1,
@@ -5031,15 +5031,15 @@
   "exam_type": "STAR",
   "section": "math",
   "difficulty": 5,
-  "stem": "Which is equivalent to √112?",
+  "stem": "What is √250 + √40?",
   "choices": [
-   "16√7",
-   "4√7",
-   "7√4",
-   "4√14"
+   "10√10",
+   "7√10",
+   "√290",
+   "7√20"
   ],
   "answer": 1,
-  "explanation": "112 = 16 × 7, so √112 = 4√7."
+  "explanation": "√250 = 5√10 and √40 = 2√10, so the sum is 7√10."
  },
  {
   "exam_type": "STAR",
@@ -5204,7 +5204,7 @@
   "difficulty": 5,
   "stem": "A population of bacteria starts at 500 and doubles every 6 hours. What will it be after 30 hours?",
   "choices": [
-   "536,870,912,000",
+   "32,000",
    "8,000",
    "5,000",
    "16,000"
@@ -5357,15 +5357,15 @@
   "exam_type": "STAR",
   "section": "math",
   "difficulty": 5,
-  "stem": "What is √44 + √44?",
+  "stem": "Which is equivalent to √112?",
   "choices": [
-   "5√11",
-   "4√22",
-   "√88",
-   "4√11"
+   "4√14",
+   "16√7",
+   "7√4",
+   "4√7"
   ],
   "answer": 3,
-  "explanation": "√44 = 2√11 and √44 = 2√11, so the sum is 4√11."
+  "explanation": "112 = 16 × 7, so √112 = 4√7."
  },
  {
   "exam_type": "STAR",

@@ -3650,15 +3650,15 @@
   "exam_type": "OLSAT",
   "section": "nonverbal",
   "difficulty": 4,
-  "stem": "In each group, the number in the middle is made from the two outside numbers by the same rule. Which number belongs in the blank?   8 (56) 7;   3 (33) 11;   3 (18) 6;   7 (___) 6",
+  "stem": "In each group, the number in the middle is made from the two outside numbers by the same rule. Which number belongs in the blank?   8 (57) 7;   3 (34) 11;   3 (19) 6;   7 (___) 6",
   "choices": [
    "55",
-   "41",
    "42",
-   "49"
+   "43",
+   "50"
   ],
   "answer": 2,
-  "explanation": "The rule is: multiply the two outside numbers, then add 0. For 7 and 6 that gives 42."
+  "explanation": "The rule is: multiply the two outside numbers, then add 1. For 7 and 6 that gives 43."
  },
  {
   "exam_type": "OLSAT",
