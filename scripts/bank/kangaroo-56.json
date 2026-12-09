@@ -1,0 +1,2287 @@
+[
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Mia writes down all the whole numbers from 1 to 60. How many times does she write the digit 5?",
+  "choices": [
+   "6",
+   "10",
+   "11",
+   "15",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "The digit 5 appears as a units digit in 5, 15, 25, 35, 45 and 55 (6 times) and as a tens digit in 50 to 59 (10 times), so 16 times in all."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A kangaroo starts at a tree. It hops 3 m away from the tree, then 1 m back toward it, then 3 m away, then 1 m back, and so on. Each hop, forward or back, counts as one hop. After how many hops is the kangaroo at least 20 m from the tree for the first time?",
+  "choices": [
+   "19",
+   "20",
+   "21",
+   "22",
+   "40"
+  ],
+  "answer": 0,
+  "explanation": "Every two hops gain 2 m, so after 18 hops it is 18 m away; hop 19 takes it 3 m further, to 21 m, the first time it reaches at least 20 m."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "What is the smallest whole number whose digits add up to 25?",
+  "choices": [
+   "589",
+   "799",
+   "889",
+   "979",
+   "997"
+  ],
+  "answer": 1,
+  "explanation": "Two digits can add up to at most 18, so we need three digits; to keep the number small, the last two digits should be as large as possible (9 and 9), leaving 7 for the first: 799."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Today Ana is 4 years old and her grandmother is 64. In how many years will the grandmother be exactly 5 times as old as Ana?",
+  "choices": [
+   "6",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "answer": 4,
+  "explanation": "The age difference is always 60 years. When grandmother is 5 times as old, the difference is 4 times Ana's age, so Ana is 15, which happens in 11 years."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Zoe lays matchsticks to make a row of triangles, as shown. The row of 4 triangles uses 9 matchsticks. How many matchsticks does she need for a row of 20 triangles made the same way?",
+  "choices": [
+   "40",
+   "41",
+   "42",
+   "60",
+   "61"
+  ],
+  "answer": 1,
+  "explanation": "The first triangle needs 3 matchsticks and each further triangle needs only 2 more, so 20 triangles need 3 + 19 × 2 = 41.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 100\" width=\"250\" height=\"100\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"80\" x2=\"100\" y2=\"80\" stroke=\"#0a1f44\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"80\" x2=\"65\" y2=\"20\" stroke=\"#0a1f44\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"80\" x2=\"65\" y2=\"20\" stroke=\"#0a1f44\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"65\" y1=\"20\" x2=\"135\" y2=\"20\" stroke=\"#0a1f44\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"80\" x2=\"135\" y2=\"20\" stroke=\"#0a1f44\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"80\" x2=\"170\" y2=\"80\" stroke=\"#0a1f44\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"80\" x2=\"135\" y2=\"20\" stroke=\"#0a1f44\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"135\" y1=\"20\" x2=\"205\" y2=\"20\" stroke=\"#0a1f44\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"80\" x2=\"205\" y2=\"20\" stroke=\"#0a1f44\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "In how many different ways can Sam pay exactly 30 cents using only 2-cent and 5-cent coins? (He may also use just one kind of coin.)",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "The amount paid in 5-cent coins must be even, so he uses 0, 2, 4 or 6 five-cent coins and fills the rest with 15, 10, 5 or 0 two-cent coins: 4 ways."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A month has 31 days. It has exactly four Thursdays and exactly four Sundays. On which day of the week is the 1st of that month?",
+  "choices": [
+   "Monday",
+   "Tuesday",
+   "Wednesday",
+   "Friday",
+   "Saturday"
+  ],
+  "answer": 0,
+  "explanation": "In a 31-day month the first three weekdays of the month occur five times. Thursday and Sunday must both be missing from those three, which only happens when the month starts on Monday (Monday, Tuesday, Wednesday)."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "3 apples weigh the same as 2 pears, and 4 pears weigh the same as 1 melon. How many apples weigh the same as 2 melons? (All apples weigh the same, and so do all pears and all melons.)",
+  "choices": [
+   "6",
+   "8",
+   "10",
+   "12",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "2 melons weigh as much as 8 pears, and 8 pears = 4 × 2 pears weigh as much as 4 × 3 = 12 apples."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "The shape is drawn on a grid of 1 cm × 1 cm squares. What is the area of the shape in cm²?",
+  "choices": [
+   "13",
+   "14",
+   "15",
+   "16",
+   "17"
+  ],
+  "answer": 4,
+  "explanation": "The shape is a 5 × 4 rectangle (20 cm²) with two corner triangles cut off, of areas 2 cm² and 1 cm², so its area is 20 − 3 = 17 cm².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\" width=\"240\" height=\"200\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"180\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"180\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"180\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"180\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"180\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"180\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"20\" x2=\"220\" y2=\"20\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"60\" x2=\"220\" y2=\"60\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"220\" y2=\"100\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"180\" x2=\"220\" y2=\"180\" stroke=\"#dddddd\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"20,180 220,180 220,100 140,20 60,20 20,100\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "The pages of a book are numbered 1, 2, 3, … in order. Printing all the page numbers used exactly 51 digits. How many pages does the book have?",
+  "choices": [
+   "30",
+   "31",
+   "33",
+   "42",
+   "51"
+  ],
+  "answer": 0,
+  "explanation": "Pages 1 to 9 use 9 digits, leaving 42 digits for two-digit page numbers, which is 21 pages: pages 10 to 30."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Half of the children in a class are girls. One third of the girls and one quarter of the boys wear glasses. Altogether 7 children wear glasses. How many children are in the class?",
+  "choices": [
+   "24",
+   "28",
+   "36",
+   "42",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "With n children, n/6 girls and n/8 boys wear glasses, so 7n/24 = 7 and n = 24."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "The figure is made of 7 identical squares. The perimeter of the figure is 48 cm. What is the area of the figure in cm²?",
+  "choices": [
+   "42",
+   "49",
+   "56",
+   "63",
+   "72"
+  ],
+  "answer": 3,
+  "explanation": "The perimeter consists of 16 sides of the small squares, so each side is 48 ÷ 16 = 3 cm. Each square has area 9 cm², so the figure has area 7 × 9 = 63 cm².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\" width=\"240\" height=\"160\" font-family=\"sans-serif\"><rect x=\"20\" y=\"20\" width=\"40\" height=\"40\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"20\" width=\"40\" height=\"40\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"100\" y=\"20\" width=\"40\" height=\"40\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"140\" y=\"20\" width=\"40\" height=\"40\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"180\" y=\"20\" width=\"40\" height=\"40\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"100\" y=\"60\" width=\"40\" height=\"40\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"100\" y=\"100\" width=\"40\" height=\"40\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A bag holds red and blue marbles in the ratio 3 : 5. After 10 more red marbles are added, the bag holds equally many red and blue marbles. How many marbles were in the bag at first?",
+  "choices": [
+   "24",
+   "30",
+   "32",
+   "35",
+   "40"
+  ],
+  "answer": 4,
+  "explanation": "With 3k red and 5k blue, adding 10 red makes 3k + 10 = 5k, so k = 5 and there were 8 × 5 = 40 marbles."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Lena counts aloud from 1 to 100, but instead of every number that is a multiple of 4 or contains the digit 4, she says \"Hop!\". How many times does she say \"Hop!\"?",
+  "choices": [
+   "37",
+   "39",
+   "40",
+   "41",
+   "44"
+  ],
+  "answer": 0,
+  "explanation": "There are 25 multiples of 4 and 19 numbers containing a 4; 7 numbers (4, 24, 40, 44, 48, 64, 84) are in both groups, so she says \"Hop!\" 25 + 19 − 7 = 37 times."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Pens cost $3 each and notebooks cost $5 each. Max spent exactly $37 and bought at least one pen and at least one notebook. What is the smallest number of items he could have bought?",
+  "choices": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "Spending $37 is possible with 9 pens and 2 notebooks or with 4 pens and 5 notebooks; the fewest items is 4 + 5 = 9."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Tim writes the word JUMPER over and over without spaces: JUMPERJUMPERJUMPER… Which letter is the 2026th letter he writes?",
+  "choices": [
+   "J",
+   "U",
+   "M",
+   "P",
+   "E"
+  ],
+  "answer": 3,
+  "explanation": "The word has 6 letters and 2026 = 6 × 337 + 4, so after 337 complete words the 2026th letter is the 4th letter of JUMPER, which is P."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "How many two-digit numbers have digits whose product is 12?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "The digit pairs with product 12 are 2 and 6 or 3 and 4, giving 26, 62, 34 and 43: four numbers."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "In a chess club, every member played every other member exactly once. Altogether 28 games were played. How many members does the club have?",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "With n members there are n(n − 1)/2 games, and 8 × 7 / 2 = 28, so there are 8 members."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Ana eats one third of a chocolate bar. Ben then eats half of what is left, and after that Cleo eats a quarter of what is left. Now 6 pieces remain. How many pieces did the bar have at the start?",
+  "choices": [
+   "24",
+   "30",
+   "32",
+   "36",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "The part left is 2/3 × 1/2 × 3/4 = 1/4 of the bar, so the bar had 4 × 6 = 24 pieces."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Two squares with sides 6 cm and 4 cm overlap as shown. The overlapping part is a square with side 2 cm. What is the area, in cm², of the whole region covered by the two squares?",
+  "choices": [
+   "48",
+   "50",
+   "52",
+   "54",
+   "56"
+  ],
+  "answer": 0,
+  "explanation": "The two squares have areas 36 and 16 cm², but the 4 cm² overlap is counted twice, so the region has area 36 + 16 − 4 = 48 cm².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 240\" width=\"280\" height=\"240\" font-family=\"sans-serif\"><rect x=\"30\" y=\"20\" width=\"150\" height=\"150\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"130\" y=\"120\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"130\" y=\"120\" width=\"50\" height=\"50\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"14\" y=\"95\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">6</text><text x=\"246\" y=\"170\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">4</text><text x=\"155\" y=\"145\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">2</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Five friends ran a race and no two finished together. Ali finished before Bo. Cy finished after Di. Bo finished before Di. Ed finished after Ali but before Bo. Who finished third?",
+  "choices": [
+   "Ali",
+   "Bo",
+   "Cy",
+   "Di",
+   "Ed"
+  ],
+  "answer": 1,
+  "explanation": "The clues give the order Ali, Ed, Bo, Di, Cy, so Bo was third."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "What is the value of 100 − 99 + 98 − 97 + 96 − 95 + … + 4 − 3 + 2 − 1?",
+  "choices": [
+   "0",
+   "50",
+   "99",
+   "100",
+   "5050"
+  ],
+  "answer": 1,
+  "explanation": "Group the terms in pairs: (100 − 99) + (98 − 97) + … + (2 − 1) is 50 pairs, each worth 1, so the total is 50."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "How many three-digit numbers have digits that add up to 4?",
+  "choices": [
+   "5",
+   "6",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": 4,
+  "explanation": "Listing by first digit: 4 → 400; 3 → 301, 310; 2 → 202, 211, 220; 1 → 103, 112, 121, 130. That is 10 numbers."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "How many squares of any size can you find in this grid of 4 × 3 small squares?",
+  "choices": [
+   "12",
+   "17",
+   "18",
+   "20",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "There are 12 squares of size 1 × 1, 6 of size 2 × 2 and 2 of size 3 × 3, giving 20 squares.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 175\" width=\"220\" height=\"175\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"155\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"65\" y1=\"20\" x2=\"65\" y2=\"155\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"155\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"20\" x2=\"155\" y2=\"155\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"155\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"20\" x2=\"200\" y2=\"20\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"65\" x2=\"200\" y2=\"65\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"155\" x2=\"200\" y2=\"155\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Two triangles and one circle together weigh 14 g. One triangle and two circles together weigh 13 g. All triangles weigh the same and all circles weigh the same. How much do one triangle and one circle weigh together?",
+  "choices": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "Putting both groups together gives 3 triangles and 3 circles weighing 27 g, so one triangle and one circle weigh 9 g."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Four friends share 21 sweets. Each friend gets at least one sweet, no two friends get the same number of sweets, and nobody gets more than 7. How many sweets does the friend with the fewest sweets get?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "The other three get at most 7 + 6 + 5 = 18 sweets, so the smallest share is at least 3; and 7, 6, 5, 3 works, so it is exactly 3."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Children stand in a row. Tom is 5th from the left end. Lin is to the right of Tom and is 8th from the right end. There are exactly 3 children between Tom and Lin. How many children are in the row?",
+  "choices": [
+   "15",
+   "16",
+   "17",
+   "18",
+   "19"
+  ],
+  "answer": 1,
+  "explanation": "Lin is 5 + 3 + 1 = 9th from the left and 8th from the right, so there are 9 + 8 − 1 = 16 children."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "How many four-digit numbers have digits whose product is 15?",
+  "choices": [
+   "4",
+   "6",
+   "8",
+   "12",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "The digits must be 1, 1, 3 and 5 in some order. There are 4 places for the 3, then 3 places for the 5, giving 12 numbers."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A square is divided into three identical rectangles, as shown. Each rectangle has a perimeter of 16 cm. What is the perimeter of the square, in cm?",
+  "choices": [
+   "24",
+   "30",
+   "32",
+   "36",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "If the square has side s, each rectangle is s by s/3 with perimeter 8s/3 = 16, so s = 6 and the square has perimeter 24 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 190\" width=\"200\" height=\"190\" font-family=\"sans-serif\"><rect x=\"25\" y=\"20\" width=\"150\" height=\"150\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"75\" y1=\"20\" x2=\"75\" y2=\"170\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"125\" y1=\"20\" x2=\"125\" y2=\"170\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "How many years from 2001 to 2099 have digits that add up to 10? (For example, 2017 is one of them.)",
+  "choices": [
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "answer": 0,
+  "explanation": "The last two digits must add up to 8: 08, 17, 26, 35, 44, 53, 62, 71, 80. That gives 9 years."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Five different positive odd numbers add up to 35. What is the largest possible value of the biggest of them?",
+  "choices": [
+   "11",
+   "13",
+   "15",
+   "17",
+   "19"
+  ],
+  "answer": 4,
+  "explanation": "To make the biggest number as large as possible, the other four should be as small as possible: 1 + 3 + 5 + 7 = 16, leaving 35 − 16 = 19."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A rope is folded in half, and then folded in half again, so that it has 4 equal layers. Then all the layers are cut through at the same place, in the middle of the folded bundle. Into how many pieces does the rope fall?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "The single cut goes through the rope at 4 different places, and 4 cuts across a rope make 5 pieces."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A square floor is covered with square tiles of the same size. The tiles along the edge of the floor are black and all the others are white. There are 32 black tiles. How many white tiles are there?",
+  "choices": [
+   "49",
+   "56",
+   "64",
+   "72",
+   "81"
+  ],
+  "answer": 0,
+  "explanation": "A floor n tiles wide has 4n − 4 edge tiles, so 4n − 4 = 32 gives n = 9, and the white tiles form a 7 × 7 square: 49 tiles."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Ivy looks at a wall clock in a mirror. The picture shows what she sees in the mirror; there are no numbers on the clock and 12 o'clock is at the top. What time is it really?",
+  "choices": [
+   "2:40",
+   "3:40",
+   "9:20",
+   "9:40",
+   "10:20"
+  ],
+  "answer": 3,
+  "explanation": "A mirror swaps left and right, so the time seen and the real time add up to 12:00. The clock seems to show 2:20, so the real time is 12:00 − 2:20 = 9:40.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 180\" width=\"180\" height=\"180\" font-family=\"sans-serif\"><circle cx=\"90\" cy=\"90\" r=\"70\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"90\" y1=\"32.6\" x2=\"90\" y2=\"23.5\" stroke=\"#000\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"118.7\" y1=\"40.3\" x2=\"123.3\" y2=\"32.4\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"139.7\" y1=\"61.3\" x2=\"147.6\" y2=\"56.7\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"147.4\" y1=\"90\" x2=\"156.5\" y2=\"90\" stroke=\"#000\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"139.7\" y1=\"118.7\" x2=\"147.6\" y2=\"123.2\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"118.7\" y1=\"139.7\" x2=\"123.3\" y2=\"147.6\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"147.4\" x2=\"90\" y2=\"156.5\" stroke=\"#000\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"61.3\" y1=\"139.7\" x2=\"56.8\" y2=\"147.6\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.3\" y1=\"118.7\" x2=\"32.4\" y2=\"123.3\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"32.6\" y1=\"90\" x2=\"23.5\" y2=\"90\" stroke=\"#000\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"40.3\" y1=\"61.3\" x2=\"32.4\" y2=\"56.7\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"61.3\" y1=\"40.3\" x2=\"56.7\" y2=\"32.4\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"90\" x2=\"125.7\" y2=\"77\" stroke=\"#0a1f44\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"90\" x2=\"140.2\" y2=\"119\" stroke=\"#b31942\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"90\" r=\"5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Rita starts saving on a Monday. She puts 1 coin in her piggy bank on the first day, 2 coins on the second day, 3 on the third, and so on, one more each day. On which day of the week does the total in the piggy bank first become more than 50 coins?",
+  "choices": [
+   "Monday",
+   "Tuesday",
+   "Wednesday",
+   "Thursday",
+   "Sunday"
+  ],
+  "answer": 2,
+  "explanation": "After 9 days she has 45 coins and after 10 days 55 coins, so it happens on day 10, which is a Wednesday (day 8 is again a Monday)."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "The big square is made of 16 identical small squares. What fraction of the big square is shaded?",
+  "choices": [
+   "3/8",
+   "1/2",
+   "9/16",
+   "5/8",
+   "3/4"
+  ],
+  "answer": 3,
+  "explanation": "The unshaded part is four right triangles with legs 1 and 3, each of area 1.5 small squares, together 6; the shaded part is 16 − 6 = 10 small squares, which is 10/16 = 5/8.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"180\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"180\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"180\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"180\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"180\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"20\" x2=\"180\" y2=\"20\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"60\" x2=\"180\" y2=\"60\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"140\" x2=\"180\" y2=\"140\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"180\" x2=\"180\" y2=\"180\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"60,20 180,60 140,180 20,140\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"20\" y=\"20\" width=\"160\" height=\"160\" fill=\"none\" stroke=\"#000\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "The same digit is missing from both boxes: □7 + 5□ = 112. Which digit is it?",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "The sum is 10x + 7 + 50 + x = 11x + 57 = 112, so 11x = 55 and x = 5 (check: 57 + 55 = 112)."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A frog sits at 0 on a number line. Each jump takes it either 7 units to the right or 4 units to the left. What is the smallest number of jumps it needs to land on the number 1?",
+  "choices": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "With a jumps right and b jumps left we need 7a − 4b = 1. The smallest solution is a = 3, b = 5 (21 − 20 = 1), which is 8 jumps."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A drawer contains 5 red, 7 blue and 3 green socks. In the dark, Leo takes socks out one at a time. How many socks must he take out to be sure that he has at least two green socks?",
+  "choices": [
+   "3",
+   "4",
+   "12",
+   "14",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "In the worst case he first takes all 12 red and blue socks and then 1 green sock; the next sock must be green, so 14 socks are needed."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A display shows the digits 0 to 9 by lighting up segments, as in the picture (lit segments are dark). How many segments are lit when the display shows the year 2026?",
+  "choices": [
+   "20",
+   "21",
+   "22",
+   "23",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "From the picture, 2 uses 5 segments, 0 uses 6 and 6 uses 6, so 2026 needs 5 + 6 + 5 + 6 = 22 segments.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 90\" width=\"390\" height=\"90\" font-family=\"sans-serif\"><line x1=\"12\" y1=\"14\" x2=\"34\" y2=\"14\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"34\" y1=\"14\" x2=\"34\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"34\" y1=\"36\" x2=\"34\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"58\" x2=\"34\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"36\" x2=\"12\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"14\" x2=\"12\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"36\" x2=\"34\" y2=\"36\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"23\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">0</text><line x1=\"50\" y1=\"14\" x2=\"72\" y2=\"14\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"14\" x2=\"72\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"36\" x2=\"72\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"58\" x2=\"72\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"36\" x2=\"50\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"36\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"36\" x2=\"72\" y2=\"36\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"61\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">1</text><line x1=\"88\" y1=\"14\" x2=\"110\" y2=\"14\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"110\" y1=\"14\" x2=\"110\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"110\" y1=\"36\" x2=\"110\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"58\" x2=\"110\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"36\" x2=\"88\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"14\" x2=\"88\" y2=\"36\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"36\" x2=\"110\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"99\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">2</text><line x1=\"126\" y1=\"14\" x2=\"148\" y2=\"14\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"14\" x2=\"148\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"36\" x2=\"148\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"126\" y1=\"58\" x2=\"148\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"126\" y1=\"36\" x2=\"126\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"126\" y1=\"14\" x2=\"126\" y2=\"36\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"126\" y1=\"36\" x2=\"148\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"137\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">3</text><line x1=\"164\" y1=\"14\" x2=\"186\" y2=\"14\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"14\" x2=\"186\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"36\" x2=\"186\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"58\" x2=\"186\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"36\" x2=\"164\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"14\" x2=\"164\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"36\" x2=\"186\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"175\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">4</text><line x1=\"202\" y1=\"14\" x2=\"224\" y2=\"14\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"14\" x2=\"224\" y2=\"36\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"36\" x2=\"224\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"58\" x2=\"224\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"36\" x2=\"202\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"14\" x2=\"202\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"36\" x2=\"224\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"213\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">5</text><line x1=\"240\" y1=\"14\" x2=\"262\" y2=\"14\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"14\" x2=\"262\" y2=\"36\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"36\" x2=\"262\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"58\" x2=\"262\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"36\" x2=\"240\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"14\" x2=\"240\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"36\" x2=\"262\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"251\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">6</text><line x1=\"278\" y1=\"14\" x2=\"300\" y2=\"14\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"300\" y1=\"14\" x2=\"300\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"300\" y1=\"36\" x2=\"300\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"278\" y1=\"58\" x2=\"300\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"278\" y1=\"36\" x2=\"278\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"278\" y1=\"14\" x2=\"278\" y2=\"36\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"278\" y1=\"36\" x2=\"300\" y2=\"36\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"289\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">7</text><line x1=\"316\" y1=\"14\" x2=\"338\" y2=\"14\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"338\" y1=\"14\" x2=\"338\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"338\" y1=\"36\" x2=\"338\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"316\" y1=\"58\" x2=\"338\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"316\" y1=\"36\" x2=\"316\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"316\" y1=\"14\" x2=\"316\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"316\" y1=\"36\" x2=\"338\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"327\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">8</text><line x1=\"354\" y1=\"14\" x2=\"376\" y2=\"14\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"376\" y1=\"14\" x2=\"376\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"376\" y1=\"36\" x2=\"376\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"354\" y1=\"58\" x2=\"376\" y2=\"58\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"354\" y1=\"36\" x2=\"354\" y2=\"58\" stroke=\"#dddddd\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"354\" y1=\"14\" x2=\"354\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"354\" y1=\"36\" x2=\"376\" y2=\"36\" stroke=\"#b31942\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"365\" y=\"78\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">9</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A two-digit number is called \"falling\" if its tens digit is bigger than its units digit, like 73 or 40. How many falling numbers are there?",
+  "choices": [
+   "36",
+   "40",
+   "45",
+   "50",
+   "55"
+  ],
+  "answer": 2,
+  "explanation": "If the tens digit is t, the units digit can be any of 0 to t − 1, giving 1 + 2 + … + 9 = 45 numbers."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "A square garden has a fence with posts. Each side of the square has exactly 10 posts, counting the posts at both corners. How many posts are there altogether?",
+  "choices": [
+   "32",
+   "36",
+   "38",
+   "40",
+   "44"
+  ],
+  "answer": 1,
+  "explanation": "Counting 10 posts on each of the 4 sides counts each of the 4 corner posts twice, so there are 40 − 4 = 36 posts."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Tara walks up the stairs from the 1st floor to the 3rd floor of a building in 30 seconds. All floors are the same height. At the same speed, how many seconds does it take her to walk from the 1st floor to the 7th floor?",
+  "choices": [
+   "60",
+   "70",
+   "90",
+   "105",
+   "120"
+  ],
+  "answer": 2,
+  "explanation": "From floor 1 to floor 3 she climbs 2 flights in 30 seconds, 15 seconds per flight. From floor 1 to floor 7 is 6 flights, which takes 90 seconds."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "In a quiz, each correct answer earns 5 points and each wrong answer loses 2 points. Leo answered all 20 questions and finished with 51 points. How many of his answers were correct?",
+  "choices": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "With c correct answers the score is 5c − 2(20 − c) = 7c − 40 = 51, so c = 13."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "In the year 2026 the digit 2 appears twice. How many years from 2027 to 2099 have four different digits?",
+  "choices": [
+   "42",
+   "48",
+   "49",
+   "56",
+   "63"
+  ],
+  "answer": 2,
+  "explanation": "The years look like 20ab with a and b different and not 0 or 2. Since the year is at least 2027, a is one of 3 to 9 (7 choices) and then b has 7 choices, giving 49 years."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "There are three bags of sand. Bags A and B together weigh 12 kg, bags B and C together weigh 14 kg, and bags A and C together weigh 10 kg. How many kilograms does the heaviest bag weigh?",
+  "choices": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "Adding the three facts counts every bag twice: 36 kg, so all three weigh 18 kg. Then A = 4, B = 8 and C = 6, and the heaviest is 8 kg."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "An ant walks along the edges of a cube from corner A to the opposite corner B, as in the picture. It uses exactly 3 edges. How many different routes can it take?",
+  "choices": [
+   "3",
+   "4",
+   "6",
+   "8",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "Each of the 3 edges goes in a different direction (left–right, up–down, front–back), and these three directions can be taken in 3 × 2 × 1 = 6 orders.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 225\" width=\"220\" height=\"225\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"195\" x2=\"140\" y2=\"195\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"195\" x2=\"30\" y2=\"85\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"195\" x2=\"80\" y2=\"150\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"140\" y1=\"195\" x2=\"140\" y2=\"85\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"195\" x2=\"190\" y2=\"150\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"85\" x2=\"140\" y2=\"85\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"85\" x2=\"80\" y2=\"40\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"85\" x2=\"190\" y2=\"40\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"150\" x2=\"190\" y2=\"150\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"40\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"190\" y1=\"150\" x2=\"190\" y2=\"40\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"40\" x2=\"190\" y2=\"40\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"195\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"16\" y=\"205\" font-size=\"16\" fill=\"#b31942\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">A</text><circle cx=\"190\" cy=\"40\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"204\" y=\"30\" font-size=\"16\" fill=\"#b31942\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">B</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Every day Nora eats half of the candies in a jar and then one more candy. After the third day the jar is empty. How many candies were in the jar at the start?",
+  "choices": [
+   "10",
+   "12",
+   "14",
+   "16",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "Work backwards: before day 3 there were 2 candies (half is 1, plus 1 more), before day 2 there were 6, and before day 1 there were 14."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "Three squares of the 4 × 4 grid are shaded. What is the smallest number of further squares that must be shaded so that the shaded figure is symmetric about both dashed lines?",
+  "choices": [
+   "5",
+   "6",
+   "8",
+   "9",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Reflecting in both lines, each shaded square brings along 3 partners, and the three shaded squares lie in three different groups of 4. So 12 squares must be shaded, which is 9 more.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" font-family=\"sans-serif\"><rect x=\"20\" y=\"20\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"100\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"140\" y=\"60\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"180\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"180\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"180\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"180\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"180\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"20\" x2=\"180\" y2=\"20\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"60\" x2=\"180\" y2=\"60\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"140\" x2=\"180\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"180\" x2=\"180\" y2=\"180\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"8\" x2=\"100\" y2=\"192\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"8\" y1=\"100\" x2=\"192\" y2=\"100\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 7,
+  "stem": "One square table seats 4 people, one on each side. Ten such tables are pushed together to make one long table in a straight line, and still one person sits at each free side of a table. How many people can sit at the long table?",
+  "choices": [
+   "20",
+   "22",
+   "24",
+   "30",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "Along the long table there are 10 seats on each side, plus one seat at each end: 10 + 10 + 2 = 22 people."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A digital clock shows hours and minutes from 00:00 to 23:59. How many times during one day does it show four digits that read the same forwards and backwards, like 12:21?",
+  "choices": [
+   "16",
+   "18",
+   "20",
+   "22",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "The minutes must be the hour digits reversed, so the second digit of the hour must be at most 5. That allows hours 00–05, 10–15 and 20–23: 6 + 6 + 4 = 16 times."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "On an island every person is either a knight, who always tells the truth, or a knave, who always lies. Four islanders meet. The first says, \"Exactly one of us four is a knave.\" The second says, \"Exactly two of us are knaves.\" The third says, \"Exactly three of us are knaves.\" The fourth says, \"All four of us are knaves.\" How many of them are knights?",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "The statements contradict each other, so at most one is true. \"All four are knaves\" cannot be true, and if no one told the truth the fourth person's statement would be true; so exactly one knight (the third person) and three knaves."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "What is the smaller angle between the hour hand and the minute hand of a clock at 9:20?",
+  "choices": [
+   "120",
+   "140",
+   "150",
+   "155",
+   "160"
+  ],
+  "answer": 4,
+  "explanation": "At 9:20 the minute hand points at 4 (120°) and the hour hand has moved a third of the way from 9 to 10 (280°). The difference is 160°."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A box measuring 4 × 4 × 3 is built from 48 small cubes. The whole outside of the box is painted. How many of the small cubes have paint on exactly one face?",
+  "choices": [
+   "8",
+   "10",
+   "12",
+   "14",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "Cubes with one painted face lie inside the faces, away from the edges: 2 × 2 on each of the two 4 × 4 faces and 2 × 1 on each of the four 4 × 3 faces, giving 8 + 8 = 16."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Kim walks along the lines of the grid from A to B, always moving right or up. She must not pass through the crossing with the puddle (the red spot). How many different routes can she take?",
+  "choices": [
+   "8",
+   "10",
+   "12",
+   "14",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "There are 20 routes from A to B in all. Routes through the puddle: 2 ways to reach it and 6 ways to continue, 12 routes. So 20 − 12 = 8 routes avoid it.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 245\" width=\"250\" height=\"245\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"25\" x2=\"30\" y2=\"205\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"25\" x2=\"90\" y2=\"205\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"205\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"210\" y1=\"25\" x2=\"210\" y2=\"205\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"25\" x2=\"210\" y2=\"25\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"85\" x2=\"210\" y2=\"85\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"145\" x2=\"210\" y2=\"145\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"205\" x2=\"210\" y2=\"205\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"145\" r=\"13\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"205\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"25\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"15\" y=\"220\" font-size=\"16\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">A</text><text x=\"225\" y=\"11\" font-size=\"16\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">B</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "How many triangles of any size can be found in this figure?",
+  "choices": [
+   "12",
+   "15",
+   "16",
+   "18",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "Every triangle uses two of the 5 lines from the top corner together with one of the 2 horizontal lines. There are 10 pairs of slanted lines and 2 horizontal lines, so 20 triangles.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"300\" height=\"215\" font-family=\"sans-serif\"><line x1=\"150\" y1=\"20\" x2=\"20\" y2=\"200\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"20\" x2=\"85\" y2=\"200\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"200\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"20\" x2=\"215\" y2=\"200\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"20\" x2=\"280\" y2=\"200\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"200\" x2=\"280\" y2=\"200\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"110\" x2=\"215\" y2=\"110\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Each shape is made of six identical squares. Which shape can NOT be folded along the lines into a cube?",
+  "choices": [
+   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" width=\"120\" height=\"120\" font-family=\"sans-serif\"><rect x=\"33\" y=\"19.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"6\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"33\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"87\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"33\" y=\"73.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" width=\"120\" height=\"120\" font-family=\"sans-serif\"><rect x=\"6\" y=\"33\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"33\" y=\"33\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"33\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"87\" y=\"33\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"6\" y=\"60\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"87\" y=\"60\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" width=\"120\" height=\"120\" font-family=\"sans-serif\"><rect x=\"6\" y=\"19.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"33\" y=\"19.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"33\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"73.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"87\" y=\"73.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" width=\"120\" height=\"120\" font-family=\"sans-serif\"><rect x=\"5\" y=\"38\" width=\"22\" height=\"22\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"27\" y=\"38\" width=\"22\" height=\"22\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"49\" y=\"38\" width=\"22\" height=\"22\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"49\" y=\"60\" width=\"22\" height=\"22\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"71\" y=\"60\" width=\"22\" height=\"22\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"93\" y=\"60\" width=\"22\" height=\"22\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/></svg>",
+   "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" width=\"120\" height=\"120\" font-family=\"sans-serif\"><rect x=\"6\" y=\"19.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"6\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"33\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"73.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"87\" y=\"46.5\" width=\"27\" height=\"27\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+  ],
+  "answer": 1,
+  "explanation": "In the shape with a row of four squares and one square below each end, the row of four wraps around the cube and both end squares fold onto the same face, leaving the opposite face open. Each of the other shapes folds into a cube."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Three ordinary dice, on which opposite faces always add up to 7, are stacked into a tower standing on a table. The top face of the tower shows 5. What is the total number of dots on the five faces that cannot be seen because they touch another die or the table?",
+  "choices": [
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "The bottom and top faces of the lower two dice are opposite faces, giving 7 + 7 = 14. The top die's bottom face is opposite its 5, so it shows 2. The total is 16."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "The numbers 1 to 9 are to be written in the grid, each number once, so that the three numbers in every row, every column and both diagonals have the same sum. Two numbers are already filled in. Which number goes in the square marked \"?\"",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "The common sum is 45 ÷ 3 = 15, so the top row is 8, 1, 6 and the centre is 5. The diagonal from the 6 through the centre must end in 15 − 6 − 5 = 4.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 205 205\" width=\"205\" height=\"205\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"185\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"75\" y1=\"20\" x2=\"75\" y2=\"185\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130\" y1=\"20\" x2=\"130\" y2=\"185\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"185\" y1=\"20\" x2=\"185\" y2=\"185\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"20\" x2=\"185\" y2=\"20\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"75\" x2=\"185\" y2=\"75\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"130\" x2=\"185\" y2=\"130\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"185\" x2=\"185\" y2=\"185\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"47.5\" y=\"47.5\" font-size=\"22\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">8</text><text x=\"102.5\" y=\"47.5\" font-size=\"22\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">1</text><text x=\"47.5\" y=\"157.5\" font-size=\"22\" fill=\"#b31942\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">?</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "How many three-digit numbers have their digits strictly increasing from left to right and have 5 as the middle digit? (For example, 358 is one of them.)",
+  "choices": [
+   "16",
+   "20",
+   "24",
+   "25",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "The first digit can be 1, 2, 3 or 4 and the last digit 6, 7, 8 or 9, giving 4 × 4 = 16 numbers."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "In a family, each boy has three times as many sisters as brothers, and each girl has twice as many sisters as brothers. How many children are in the family?",
+  "choices": [
+   "7",
+   "9",
+   "11",
+   "12",
+   "13"
+  ],
+  "answer": 4,
+  "explanation": "With b boys and g girls: g = 3(b − 1) and g − 1 = 2b. So 3b − 4 = 2b, giving b = 4, g = 9 and 13 children."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "How many whole numbers from 1 to 100 leave a remainder of 1 when divided by 3 and a remainder of 2 when divided by 4?",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "The smallest such number is 10, and after that they repeat every 12: 10, 22, 34, 46, 58, 70, 82, 94. That is 8 numbers."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A triangle is drawn inside a regular hexagon by joining every second corner of the hexagon. What fraction of the hexagon is shaded?",
+  "choices": [
+   "1/3",
+   "2/5",
+   "1/2",
+   "3/5",
+   "2/3"
+  ],
+  "answer": 2,
+  "explanation": "Each of the three white triangles is the reflection of one third of the shaded triangle (cut from the centre) across a side, so white and shaded parts are equal: 1/2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"220\" height=\"210\" font-family=\"sans-serif\"><polygon points=\"200,105 155,182.9 65,182.9 20,105 65,27.1 155,27.1\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"200,105 65,182.9 65,27.1\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A and B are different non-zero digits with A bigger than B. The two-digit number AB plus the two-digit number BA equals 121. How many different two-digit numbers AB are possible?",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "AB + BA = 11(A + B) = 121, so A + B = 11. With A > B the numbers are 92, 83, 74 and 65: four."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "In a certain year that is not a leap year, January 1st is a Thursday. In how many months of that year does the 13th fall on a Friday?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "January 13 is a Tuesday. Counting forward month by month, the 13th is a Friday in February, March and November: 3 months."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Mo writes the whole numbers 1, 2, 3, … one after another without spaces: 123456789101112… What is the 100th digit he writes?",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "The first 9 digits are 1 to 9. The next 90 digits are the numbers 10 to 54, which brings us to digit 99; the 100th digit is the first digit of 55, which is 5."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "The ring is divided into 4 parts. Each part is to be painted red, blue or yellow so that parts with a common border have different colours. Not all colours have to be used. In how many different ways can the ring be painted?",
+  "choices": [
+   "18",
+   "24",
+   "27",
+   "36",
+   "81"
+  ],
+  "answer": 0,
+  "explanation": "If the two opposite parts on top and bottom get the same colour (3 ways), each side part has 2 choices: 12 ways. If they differ (6 ways), each side part has 1 choice: 6 ways. Total 18.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 190\" width=\"190\" height=\"190\" font-family=\"sans-serif\"><circle cx=\"95\" cy=\"95\" r=\"80\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"95\" cy=\"95\" r=\"38\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"121.9\" y1=\"121.9\" x2=\"151.6\" y2=\"151.6\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"68.1\" y1=\"121.9\" x2=\"38.4\" y2=\"151.6\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"68.1\" y1=\"68.1\" x2=\"38.4\" y2=\"38.4\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"121.9\" y1=\"68.1\" x2=\"151.6\" y2=\"38.4\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A basket holds fewer than 500 eggs. If they are counted in threes, in fours or in fives, there are always 2 left over. If they are counted in sevens, none are left over. How many eggs are in the basket?",
+  "choices": [
+   "62",
+   "122",
+   "142",
+   "162",
+   "182"
+  ],
+  "answer": 4,
+  "explanation": "The number is 2 more than a multiple of 60: 62, 122, 182, 242, 302, 362, 422, 482. Only 182 = 7 × 26 is a multiple of 7."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "From the number 7254938, exactly three digits are erased. The remaining four digits, kept in the same order, form a new number. What is the largest number that can be obtained?",
+  "choices": [
+   "7294",
+   "7498",
+   "7548",
+   "7593",
+   "7938"
+  ],
+  "answer": 4,
+  "explanation": "The first digit must come from 7, 2, 5, 4 (so that three digits remain after it), and 7 is the best. After the 7 the biggest available digit with two digits after it is 9, then 3 and 8: 7938."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "All the angles in the shape are right angles. The bottom side is 7 cm long and the left side is 5 cm long. What is the perimeter of the shape in cm?",
+  "choices": [
+   "24",
+   "26",
+   "28",
+   "30",
+   "35"
+  ],
+  "answer": 0,
+  "explanation": "The horizontal steps together are as long as the bottom side and the vertical steps together as long as the left side, so the perimeter is 2 × (7 + 5) = 24 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 230\" width=\"320\" height=\"230\" font-family=\"sans-serif\"><polygon points=\"40,195 292,195 292,141 220,141 220,87 166,87 166,51 94,51 94,15 40,15\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"166\" y=\"213\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">7 cm</text><text x=\"18\" y=\"105\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">5 cm</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "How many rectangles of any size (squares count as rectangles too) can be found in this grid of 2 × 4 small squares?",
+  "choices": [
+   "18",
+   "24",
+   "27",
+   "30",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "A rectangle is fixed by choosing 2 of the 5 vertical lines (10 ways) and 2 of the 3 horizontal lines (3 ways), giving 30 rectangles.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 140\" width=\"240\" height=\"140\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"120\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"120\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"120\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"20\" x2=\"170\" y2=\"120\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"120\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"20\" x2=\"220\" y2=\"20\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"70\" x2=\"220\" y2=\"70\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Mira writes 11 as a sum of positive whole numbers (she may use any number of parts) and then multiplies the parts together. What is the largest product she can get?",
+  "choices": [
+   "30",
+   "36",
+   "48",
+   "54",
+   "64"
+  ],
+  "answer": 3,
+  "explanation": "Parts of size 3 are best, with 2s to make up the rest: 11 = 3 + 3 + 3 + 2 gives 3 × 3 × 3 × 2 = 54."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "The product 1 × 2 × 3 × … × 29 × 30 is calculated. How many zeros does the result end with?",
+  "choices": [
+   "3",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Each zero needs a factor 5 (twos are plentiful). The multiples of 5 up to 30 give six 5s, and 25 gives one extra, so 7 zeros."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A straight line is drawn from corner A to corner C of this 8 × 6 grid of squares. Through how many of the small squares does the line pass (going through the inside of the square, not just touching a corner)?",
+  "choices": [
+   "10",
+   "12",
+   "13",
+   "14",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "The line rises 3 squares for every 4 across, so it passes through the grid point in the middle. Each half crosses 3 + 4 − 1 = 6 squares, so 12 in all.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"300\" height=\"215\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"20\" x2=\"30\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"210\" y1=\"20\" x2=\"210\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"20\" x2=\"240\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"20\" x2=\"270\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"20\" x2=\"270\" y2=\"20\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"50\" x2=\"270\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"80\" x2=\"270\" y2=\"80\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"110\" x2=\"270\" y2=\"110\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"140\" x2=\"270\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"170\" x2=\"270\" y2=\"170\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"200\" x2=\"270\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"200\" r=\"5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"20\" r=\"5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"16\" y=\"210\" font-size=\"16\" fill=\"#b31942\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">A</text><text x=\"284\" y=\"12\" font-size=\"16\" fill=\"#b31942\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">C</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "How many two-digit numbers are exactly 4 times as large as the sum of their own digits? (For example, 12 is one of them, since 12 = 4 × 3.)",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "10a + b = 4(a + b) gives 6a = 3b, so b = 2a. The numbers are 12, 24, 36 and 48: four."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Jo goes on a trip that lasts 45 days in a row. What is the largest possible number of Mondays during her trip?",
+  "choices": [
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "45 days are 6 full weeks plus 3 days. The 6 weeks contain 6 Mondays, and the 3 extra days can contain one more, so at most 7."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "The numbers 1, 2, 3, 4, 5 and 6 are written in the six circles, one in each, so that the three numbers along each side of the triangle have the same sum. What is the largest possible value of this sum?",
+  "choices": [
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "Adding the three sides counts the corner numbers twice: 3 × sum = 21 + (corners). The corners can be at most 4 + 5 + 6 = 15, giving sum 12, and 6, 2, 4 / 4, 3, 5 / 5, 1, 6 shows it works.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 222\" width=\"260\" height=\"222\" font-family=\"sans-serif\"><polygon points=\"130,20 25,200 235,200\" fill=\"none\" stroke=\"#000\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"130\" cy=\"20\" r=\"16\" fill=\"#ffffff\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"200\" r=\"16\" fill=\"#ffffff\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"235\" cy=\"200\" r=\"16\" fill=\"#ffffff\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"77.5\" cy=\"110\" r=\"16\" fill=\"#ffffff\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"200\" r=\"16\" fill=\"#ffffff\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"182.5\" cy=\"110\" r=\"16\" fill=\"#ffffff\" stroke=\"#0a1f44\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "What is the value of 1/2 + 1/6 + 1/12 + 1/20 + 1/30 + 1/42 ?",
+  "choices": [
+   "5/6",
+   "6/7",
+   "7/8",
+   "41/42",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Each fraction is a difference: 1/2 = 1 − 1/2, 1/6 = 1/2 − 1/3, …, 1/42 = 1/6 − 1/7. Almost everything cancels, leaving 1 − 1/7 = 6/7."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "The average age of the 6 players of a team is 11 years. When the coach is included, the average age of the 7 people is 14 years. How old is the coach?",
+  "choices": [
+   "25",
+   "28",
+   "30",
+   "32",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "The players' ages add up to 66 and all seven ages add up to 98, so the coach is 98 − 66 = 32 years old."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Five cards numbered 1, 2, 3, 4 and 5 lie face down. Ann takes two cards and Bob takes two cards; one card stays on the table. Ann says, \"The sum of my two numbers is 7.\" Bob says, \"The product of my two numbers is 3.\" Which number is on the card left on the table?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Bob's product 3 means he has 1 and 3. Of the cards 2, 4 and 5 left, Ann's sum 7 means she has 2 and 5, so the 4 stays on the table."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "If Ella walks to school at 4 km per hour, she arrives 5 minutes late. If she walks at 6 km per hour, she arrives 5 minutes early. How many kilometres is it from her home to school?",
+  "choices": [
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "The two trips differ by 10 minutes, which is 1/6 of an hour. A distance d takes d/4 − d/6 = d/12 hours longer at the slower speed, so d/12 = 1/6 and d = 2 km."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Three sticks, each 10 cm long, are laid along a line so that neighbouring sticks overlap by the same length, as shown. From end to end they measure 24 cm. How long is each overlap, in cm?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Laid end to end the sticks would measure 30 cm. The two overlaps save 30 − 24 = 6 cm, so each overlap is 3 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 130\" width=\"300\" height=\"130\" font-family=\"sans-serif\"><rect x=\"30\" y=\"20\" width=\"100\" height=\"16\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"100\" y=\"42\" width=\"100\" height=\"16\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"170\" y=\"64\" width=\"100\" height=\"16\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"30\" y1=\"100\" x2=\"270\" y2=\"100\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"93\" x2=\"30\" y2=\"107\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"93\" x2=\"270\" y2=\"107\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"150\" y=\"118\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">24 cm</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "The net is folded into a cube. Which number is on the face opposite the face with the number 1?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Squares 1, 2, 3 and 4 form a Z shape. When it is folded, 2 and 3 become neighbouring faces and the two end squares of the Z land on opposite faces, so 4 is opposite 1.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\" font-family=\"sans-serif\"><rect x=\"20\" y=\"15\" width=\"50\" height=\"50\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"70\" y=\"15\" width=\"50\" height=\"50\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"70\" y=\"65\" width=\"50\" height=\"50\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"120\" y=\"65\" width=\"50\" height=\"50\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"120\" y=\"115\" width=\"50\" height=\"50\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"170\" y=\"115\" width=\"50\" height=\"50\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"45\" y=\"40\" font-size=\"20\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">1</text><text x=\"95\" y=\"40\" font-size=\"20\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">2</text><text x=\"95\" y=\"90\" font-size=\"20\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">3</text><text x=\"145\" y=\"90\" font-size=\"20\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">4</text><text x=\"145\" y=\"140\" font-size=\"20\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">5</text><text x=\"195\" y=\"140\" font-size=\"20\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">6</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Five friends Ana, Bea, Cal, Dan and Eva sit in a row of five chairs. Dan sits at the left end. Ana does not sit at an end and does not sit next to Dan. Eva sits directly to the right of Ana. Bea sits next to Cal, but Cal does not sit next to Dan. Who sits in the middle chair?",
+  "choices": [
+   "Ana",
+   "Bea",
+   "Cal",
+   "Dan",
+   "Eva"
+  ],
+  "answer": 2,
+  "explanation": "Ana must be in chair 3 or 4. In chair 3, Eva is in 4 and Bea and Cal would sit in chairs 2 and 5, not together. So Ana is in 4 and Eva in 5, Bea in 2 and Cal in the middle."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Six points are marked. Four of them lie on one straight line, and no other three of the points lie on a straight line. How many triangles have all three corners at marked points?",
+  "choices": [
+   "10",
+   "12",
+   "14",
+   "15",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "There are 20 ways to choose 3 of the 6 points, but the 4 choices of 3 points from the line give no triangle, so 16 triangles.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\" width=\"290\" height=\"180\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"#888888\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"150\" r=\"7\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"150\" r=\"7\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"150\" r=\"7\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"150\" r=\"7\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"45\" r=\"7\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"215\" cy=\"70\" r=\"7\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A calculator shows the number 1. Each press of a button either doubles the number shown or adds 1 to it. What is the smallest number of presses needed to make the calculator show 100?",
+  "choices": [
+   "7",
+   "8",
+   "9",
+   "10",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Working backwards from 100: halve when even, subtract 1 when odd: 100, 50, 25, 24, 12, 6, 3, 2, 1. That takes 8 steps, and no shorter way exists."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "In a class of 30 children, 18 play soccer, 15 play basketball and 4 play neither. How many children play both soccer and basketball?",
+  "choices": [
+   "3",
+   "5",
+   "7",
+   "9",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "26 children play at least one sport. Adding 18 + 15 = 33 counts the children who play both twice, so 33 − 26 = 7 play both."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A square sheet of paper is folded in half from left to right and then in half from top to bottom. The folded paper is a square with perimeter 20 cm. What was the perimeter of the original sheet, in cm?",
+  "choices": [
+   "20",
+   "30",
+   "40",
+   "60",
+   "80"
+  ],
+  "answer": 2,
+  "explanation": "The folded square has side 5 cm, and both folds halve one side of the sheet, so the original square has side 10 cm and perimeter 40 cm."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "The figures are built from squares following a pattern. Figure 1 has 1 square, Figure 2 has 5 squares and Figure 3 has 13 squares. How many squares does Figure 6 have?",
+  "choices": [
+   "41",
+   "49",
+   "61",
+   "72",
+   "85"
+  ],
+  "answer": 2,
+  "explanation": "Each new figure adds a ring of squares around the previous one: 4, 8, 12, 16, 20 more squares. So Figure 6 has 1 + 4 + 8 + 12 + 16 + 20 = 61 squares.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\" font-family=\"sans-serif\"><rect x=\"31\" y=\"61\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"40\" y=\"140\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">Figure 1</text><rect x=\"103\" y=\"61\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"121\" y=\"43\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"121\" y=\"61\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"121\" y=\"79\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"139\" y=\"61\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"130\" y=\"140\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">Figure 2</text><rect x=\"220\" y=\"61\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"238\" y=\"43\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"238\" y=\"61\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"238\" y=\"79\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"256\" y=\"25\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"256\" y=\"43\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"256\" y=\"61\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"256\" y=\"79\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"256\" y=\"97\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"274\" y=\"43\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"274\" y=\"61\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"274\" y=\"79\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"292\" y=\"61\" width=\"18\" height=\"18\" fill=\"#dddddd\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"265\" y=\"140\" font-size=\"14\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">Figure 3</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Gear A has 12 teeth and gear B has 18 teeth, and the two gears turn together with their teeth meshing. A mark on each gear starts at the point where the gears touch. What is the smallest number of full turns of gear A after which both marks are back at the touching point at the same time?",
+  "choices": [
+   "2",
+   "3",
+   "6",
+   "9",
+   "18"
+  ],
+  "answer": 1,
+  "explanation": "Both marks are back when the number of teeth passed is a multiple of both 12 and 18. The smallest is 36 teeth, which is 3 turns of gear A (and 2 of gear B)."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Two whole numbers have a product of 72. What is the smallest possible value of their sum?",
+  "choices": [
+   "17",
+   "18",
+   "22",
+   "27",
+   "38"
+  ],
+  "answer": 0,
+  "explanation": "The pairs with product 72 are 1 × 72, 2 × 36, 3 × 24, 4 × 18, 6 × 12 and 8 × 9. The closer the numbers, the smaller the sum, so 8 + 9 = 17."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Two rectangles, each 8 cm long and 2 cm wide, are placed on top of each other to form a symmetric cross, as shown. What is the perimeter of the cross, in cm?",
+  "choices": [
+   "28",
+   "32",
+   "36",
+   "40",
+   "44"
+  ],
+  "answer": 1,
+  "explanation": "Each of the four arms sticks out 3 cm beyond the 2 × 2 middle square and contributes 3 + 2 + 3 = 8 cm to the perimeter, so the perimeter is 4 × 8 = 32 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 210\" width=\"230\" height=\"210\" font-family=\"sans-serif\"><rect x=\"25\" y=\"81\" width=\"176\" height=\"44\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"91\" y=\"15\" width=\"44\" height=\"176\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"91\" y=\"81\" width=\"44\" height=\"44\" fill=\"#dddddd\" stroke=\"#dddddd\" stroke-width=\"2\"/><text x=\"213\" y=\"103\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">2</text><text x=\"113\" y=\"205\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">8</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A bus leaves the station every 12 minutes and a tram leaves every 20 minutes. At 6:00 a bus and a tram leave together. How many times from 6:00 to 12:00, including both of these times, do a bus and a tram leave together?",
+  "choices": [
+   "5",
+   "6",
+   "7",
+   "10",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "They leave together every 60 minutes (the smallest common multiple of 12 and 20), so at 6:00, 7:00, …, 12:00: 7 times."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "In the number pyramid, each box contains the sum of the two boxes directly below it. Which number belongs in the box marked \"?\"",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Building up, the top box equals 3 + 3 × ? + 3 × 4 + 7 = 3 × ? + 22. Since the top is 37, 3 × ? = 15 and ? = 5.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255 170\" width=\"255\" height=\"170\" font-family=\"sans-serif\"><rect x=\"101\" y=\"15\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"128\" y=\"33\" font-size=\"17\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">37</text><rect x=\"74\" y=\"49\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"101\" y=\"67\" font-size=\"17\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\"></text><rect x=\"128\" y=\"49\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"155\" y=\"67\" font-size=\"17\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\"></text><rect x=\"47\" y=\"83\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"74\" y=\"101\" font-size=\"17\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\"></text><rect x=\"101\" y=\"83\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"128\" y=\"101\" font-size=\"17\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\"></text><rect x=\"155\" y=\"83\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"182\" y=\"101\" font-size=\"17\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\"></text><rect x=\"20\" y=\"117\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"47\" y=\"135\" font-size=\"17\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">3</text><rect x=\"74\" y=\"117\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"101\" y=\"135\" font-size=\"17\" fill=\"#b31942\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">?</text><rect x=\"128\" y=\"117\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"155\" y=\"135\" font-size=\"17\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">4</text><rect x=\"182\" y=\"117\" width=\"54\" height=\"34\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"209\" y=\"135\" font-size=\"17\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">7</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A water tank is one third full. After 20 litres are poured in, it is three quarters full. How many litres does the full tank hold?",
+  "choices": [
+   "36",
+   "40",
+   "45",
+   "48",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "The 20 litres fill 3/4 − 1/3 = 5/12 of the tank, so 1/12 is 4 litres and the tank holds 48 litres."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "Two identical counters are placed on two different squares of a 3 × 3 board so that they are not in the same row and not in the same column. In how many ways can this be done?",
+  "choices": [
+   "12",
+   "16",
+   "18",
+   "24",
+   "36"
+  ],
+  "answer": 2,
+  "explanation": "The first counter has 9 squares and the second then has 4 squares not in its row or column, giving 36; since the counters are identical, each placement is counted twice: 18."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "The square has sides of 10 cm. A triangle is drawn from the bottom-left corner to the midpoints of the right side and the top side. What is the area of the shaded triangle, in cm²?",
+  "choices": [
+   "25",
+   "30",
+   "35",
+   "37.5",
+   "40"
+  ],
+  "answer": 3,
+  "explanation": "Cut away from the square the three white triangles: two of area 10 × 5 ÷ 2 = 25 and one of area 5 × 5 ÷ 2 = 12.5. The shaded triangle has area 100 − 62.5 = 37.5 cm².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 225\" width=\"240\" height=\"225\" font-family=\"sans-serif\"><rect x=\"30\" y=\"15\" width=\"180\" height=\"180\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"3\"/><polygon points=\"30,195 210,105 120,15\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"210\" cy=\"105\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"15\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"120\" y=\"211\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">10 cm</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "One of four children broke a window. Exactly one of the four statements below is a lie. Pat: \"Quinn did it.\" Quinn: \"Sam did it.\" Rosa: \"I did not do it.\" Sam: \"Quinn is lying.\" Who broke the window?",
+  "choices": [
+   "Pat",
+   "Quinn",
+   "Rosa",
+   "Sam",
+   "It cannot be decided"
+  ],
+  "answer": 1,
+  "explanation": "Quinn and Sam contradict each other, so one of them is the liar and Pat and Rosa tell the truth. Then Quinn did it, which indeed makes Quinn's statement the only lie."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "A rectangle is divided into four smaller rectangles by one vertical and one horizontal line. The areas of three of them, in cm², are shown. What is the area of the fourth rectangle, in cm²?",
+  "choices": [
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "The right column is 9/6 = 1.5 times as wide as the left column, since the top two rectangles have the same height. So the missing area is 1.5 × 10 = 15 cm².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 210\" width=\"170\" height=\"210\" font-family=\"sans-serif\"><rect x=\"20\" y=\"15\" width=\"130\" height=\"176\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"72\" y1=\"15\" x2=\"72\" y2=\"191\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"81\" x2=\"150\" y2=\"81\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"46\" y=\"48\" font-size=\"18\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">6</text><text x=\"111\" y=\"48\" font-size=\"18\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">9</text><text x=\"46\" y=\"136\" font-size=\"18\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">10</text><text x=\"111\" y=\"136\" font-size=\"20\" fill=\"#b31942\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">?</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 8,
+  "stem": "What is the sum of all the digits used in writing the whole numbers from 1 to 100?",
+  "choices": [
+   "900",
+   "901",
+   "950",
+   "1000",
+   "5050"
+  ],
+  "answer": 1,
+  "explanation": "In 1 to 99, each digit 1 to 9 appears 10 times as a tens digit and 10 times as a units digit, giving 20 × 45 = 900. The number 100 adds 1, so the total is 901."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Ten people sit around a round table. Each of them is either a knight, who always tells the truth, or a knave, who always lies. Every one of them says, \"Both of my neighbours are knaves.\" What is the smallest possible number of knights at the table?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Knights cannot sit next to each other, and every knave must have at least one knight beside them. Each knight \"covers\" at most 3 seats (itself and its two neighbours), so at least 4 knights are needed for 10 seats, and 4 is possible, e.g. seats 1, 4, 7 and 9."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many whole numbers from 1 to 1000 have digits that add up to 5?",
+  "choices": [
+   "15",
+   "16",
+   "18",
+   "20",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "Write each number below 1000 with three digits (like 041). We need three digits adding up to 5, which can be done in 21 ways (sharing 5 among 3 places), and 1000 does not qualify. So 21 numbers."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "The pages of a book are numbered 1, 2, 3, … up to the last page. One sheet is torn out of the book; it carries two consecutive page numbers, the smaller of which is odd. The numbers on all the remaining pages add up to exactly 1000. What is the larger page number on the torn sheet?",
+  "choices": [
+   "12",
+   "14",
+   "15",
+   "16",
+   "18"
+  ],
+  "answer": 4,
+  "explanation": "The sum 1 + 2 + … + n must be a little more than 1000: for n = 45 it is 1035, so the sheet carries pages adding up to 35, which are 17 and 18. Other values of n give an impossible sheet (an even sum or pages beyond the book)."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Eight small cubes, 4 white and 4 black, are glued together to make a 2 × 2 × 2 cube. How many different-looking large cubes can be made? (Two large cubes look the same if one can be turned to look exactly like the other.)",
+  "choices": [
+   "7",
+   "8",
+   "9",
+   "10",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Sort by how the 4 black cubes sit: a full layer (1 way), a \"staircase\" through the cube, an L-shape plus one, the 4 corners of a regular tetrahedron, and so on. Checking all 70 colourings under all turns of the cube leaves 7 different-looking cubes."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Ten squares in a row are numbered 1 to 10. A frog sits on square 1 and wants to get to square 10. Each jump takes it forward either 1 square or 3 squares. In how many different ways can it get from square 1 to square 10?",
+  "choices": [
+   "12",
+   "13",
+   "16",
+   "17",
+   "19"
+  ],
+  "answer": 4,
+  "explanation": "Let W(n) be the number of ways to reach square n. Then W(n) = W(n − 1) + W(n − 3), giving 1, 1, 1, 2, 3, 4, 6, 9, 13, 19 for squares 1 to 10, so 19 ways."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many two-digit numbers are equal to the sum of their digits plus the product of their digits? (For example, 29 = 2 + 9 + 2 × 9.)",
+  "choices": [
+   "1",
+   "3",
+   "5",
+   "8",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "10a + b = a + b + ab gives 9a = ab, so b = 9. Every number from 19, 29, … up to 99 works: 9 numbers."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many times in one whole day (from midnight until just before the next midnight) do the hour hand and the minute hand of a clock point in exactly opposite directions?",
+  "choices": [
+   "22",
+   "23",
+   "24",
+   "44",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "The minute hand gains one full lap on the hour hand 11 times every 12 hours, and between two meetings the hands are opposite exactly once. So it happens 11 times in 12 hours and 22 times in a day."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "The numbers 1 to 8 are written at the eight corners of a cube, one number at each corner, so that the four numbers at the corners of every face have the same sum. What is this sum?",
+  "choices": [
+   "18",
+   "20",
+   "21",
+   "24",
+   "36"
+  ],
+  "answer": 0,
+  "explanation": "Adding the six face sums counts each corner 3 times, giving 3 × 36 = 108. So each face sum is 108 ÷ 6 = 18 (such an arrangement does exist)."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "There are 22 sticks on a table. Hana and Leo take turns, and Hana goes first. On each turn a player takes 1, 2, 3 or 4 sticks. The player who takes the last stick wins. How many sticks should Hana take on her first turn to be sure to win, however Leo plays?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "She cannot be sure to win"
+  ],
+  "answer": 1,
+  "explanation": "Whoever leaves a multiple of 5 sticks can always answer the opponent's k sticks by taking 5 − k, and so takes the last stick. Hana should leave 20, so she takes 2."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Grandpa Joe says to Lucy: \"When I was as old as you are now, you were 4 years old. When you are as old as I am now, I will be 40.\" What is the sum of their ages now?",
+  "choices": [
+   "36",
+   "38",
+   "40",
+   "42",
+   "44"
+  ],
+  "answer": 4,
+  "explanation": "Let d be the age difference. Lucy is now 4 + d and Joe is 4 + 2d, and Joe will be 4 + 3d = 40, so d = 12. They are 16 and 28 years old: 44 in total."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "What is the smallest positive whole number that is divisible by 12 and is written using only the digits 0 and 1?",
+  "choices": [
+   "1100",
+   "1110",
+   "10100",
+   "11000",
+   "11100"
+  ],
+  "answer": 4,
+  "explanation": "Divisible by 4 means the last two digits form a multiple of 4, so it must end in 00. Divisible by 3 means the digit sum is a multiple of 3, so it needs three 1s. The smallest is 11100."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Some squares of a 4 × 4 board are to be shaded so that no 2 × 2 block of four squares is completely shaded. What is the largest number of squares that can be shaded?",
+  "choices": [
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "The four 2 × 2 corner blocks do not overlap, and each needs at least one unshaded square, so at most 16 − 4 = 12 squares can be shaded. Leaving just the four central squares unshaded works, because every 2 × 2 block contains one of them."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many squares have all four corners among the 16 dots of this 4 × 4 square grid of dots? (Tilted squares count too.)",
+  "choices": [
+   "14",
+   "17",
+   "18",
+   "20",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "Upright squares: 9 + 4 + 1 = 14. Tilted squares: each of the 4 blocks of 3 × 3 dots holds 1 tilted square, and the whole 4 × 4 grid holds 2 more tilted ones. So 14 + 4 + 2 = 20.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" font-family=\"sans-serif\"><circle cx=\"25\" cy=\"25\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"75\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"125\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"175\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"25\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"75\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"125\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"175\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"25\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"75\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"125\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"175\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"175\" cy=\"25\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"175\" cy=\"75\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"175\" cy=\"125\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"175\" cy=\"175\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "The number 10²⁰ is a 1 followed by twenty zeros. What is the sum of the digits of the number 10²⁰ − 20?",
+  "choices": [
+   "160",
+   "162",
+   "168",
+   "170",
+   "180"
+  ],
+  "answer": 3,
+  "explanation": "10²⁰ − 20 = 999…980 with eighteen 9s followed by 8 and 0. Its digit sum is 18 × 9 + 8 = 170."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Four teams play a tournament in which every team plays every other team once. A win earns 3 points, a draw earns 1 point for each team and a loss earns 0 points. At the end the four teams have 15 points altogether. How many games ended in a draw?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "There are 6 games. A game with a winner gives out 3 points and a draw gives out 2, so 6 wins would give 18 points; each draw reduces the total by 1, so 18 − 15 = 3 draws."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "In a building, every floor has the same number of apartments. The apartments are numbered 1, 2, 3, … starting on the 1st floor and continuing floor by floor upwards. Apartment 30 is on the 4th floor and apartment 52 is on the 7th floor. How many apartments are on each floor?",
+  "choices": [
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "With k apartments per floor, apartment 30 on floor 4 needs 3k < 30 ≤ 4k, so k is 8 or 9. Apartment 52 on floor 7 needs 6k < 52 ≤ 7k, so k is 8. Hence 8."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Ana, Ben and Cleo share a whole pizza. Ana gets one third as much as Ben and Cleo together. Ben gets one quarter as much as Ana and Cleo together. What fraction of the pizza does Cleo get?",
+  "choices": [
+   "9/20",
+   "1/2",
+   "11/20",
+   "3/5",
+   "13/20"
+  ],
+  "answer": 2,
+  "explanation": "Ana's share is 1/3 of the rest, so it is 1/4 of the pizza; likewise Ben's share is 1/5 of the pizza. Cleo gets 1 − 1/4 − 1/5 = 11/20."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Four identical rectangles are placed around a square hole to form a large square with side 10 cm, as shown. The hole is a square with side 4 cm. What is the area of one rectangle, in cm²?",
+  "choices": [
+   "16",
+   "18",
+   "19",
+   "20",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "The large square has area 100 cm² and the hole 16 cm², so the four rectangles together cover 84 cm² and each has area 21 cm² (it measures 7 cm by 3 cm).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 230\" width=\"230\" height=\"230\" font-family=\"sans-serif\"><rect x=\"25\" y=\"20\" width=\"126\" height=\"54\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"151\" y=\"20\" width=\"54\" height=\"126\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"79\" y=\"146\" width=\"126\" height=\"54\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"25\" y=\"74\" width=\"54\" height=\"126\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"79\" y=\"74\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"115\" y=\"216\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">10 cm</text><text x=\"115\" y=\"110\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">4 cm</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A three-digit number is called \"balanced\" if its middle digit is exactly the average of its first and last digits, like 357 or 840. How many balanced numbers are there?",
+  "choices": [
+   "45",
+   "48",
+   "50",
+   "54",
+   "90"
+  ],
+  "answer": 0,
+  "explanation": "The first and last digits must have the same parity (both odd or both even), and then the middle digit is fixed. That gives 5 × 5 = 25 choices with an odd first digit and 4 × 5 = 20 with an even first digit: 45."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Sara wants to choose as many as possible of the numbers 1, 2, 3, …, 20 so that none of the chosen numbers is exactly twice another chosen number. How many numbers can she choose at most?",
+  "choices": [
+   "10",
+   "12",
+   "13",
+   "14",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "Split the numbers into doubling chains: 1-2-4-8-16, 3-6-12, 5-10-20, 7-14, 9-18 and the single numbers 11, 13, 15, 17, 19. From each chain she can take every other number: 3 + 2 + 2 + 1 + 1 + 5 = 14."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "In how many different ways can 45 be written as a sum of two or more consecutive positive whole numbers? (For example, 45 = 22 + 23.)",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "The ways are 22 + 23, 14 + 15 + 16, 7 + 8 + 9 + 10 + 11, 5 + 6 + … + 10 and 1 + 2 + … + 9: five ways in total."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A shape is made of 6 identical squares with side 1 cm, joined so that neighbouring squares share whole sides. What is the difference, in cm, between the largest and the smallest possible perimeter of such a shape?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Each pair of squares sharing a side reduces the total perimeter of 24 cm by 2 cm. At least 5 sides are shared (perimeter 14 cm, e.g. a straight row) and at most 7 (perimeter 10 cm, a 2 × 3 rectangle), so the difference is 4 cm."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "On an island, knights always tell the truth and knaves always lie. 2026 islanders stand in a row facing you. Each of them says, \"At least one of the people to my right is a knave.\" How many knaves are in the row?",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "1013",
+   "2026"
+  ],
+  "answer": 1,
+  "explanation": "The person at the right end has nobody to the right, so the statement is false and that person is a knave. Then everyone else speaks the truth and is a knight, so there is exactly 1 knave."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A full set of dominoes has one domino for every pair of numbers from 0 to 6, including doubles such as 3–3, so there are 28 dominoes. How many dots are there in the whole set?",
+  "choices": [
+   "126",
+   "140",
+   "147",
+   "160",
+   "168"
+  ],
+  "answer": 4,
+  "explanation": "Each number from 0 to 6 appears on 8 domino halves (7 dominoes, with the double counting twice). So the total is 8 × (0 + 1 + … + 6) = 8 × 21 = 168."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many two-digit prime numbers are still prime when their digits are reversed? (For example 13 counts, because 31 is also prime.)",
+  "choices": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "The two-digit primes with only odd digits 1, 3, 7, 9 are the candidates; the ones whose reversal is also prime are 11, 13, 17, 31, 37, 71, 73, 79 and 97: nine."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many of the whole numbers from 1 to 2026 contain at least one digit 7?",
+  "choices": [
+   "452",
+   "516",
+   "542",
+   "544",
+   "560"
+  ],
+  "answer": 3,
+  "explanation": "Among 000 to 999, there are 9 × 9 × 9 = 729 without a 7, so 271 with a 7; the same holds for 1000 to 1999. From 2000 to 2026 only 2007 and 2017 have a 7. Total 271 + 271 + 2 = 544."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many three-digit numbers have only odd digits and a digit sum of 15?",
+  "choices": [
+   "15",
+   "18",
+   "19",
+   "21",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "The digit sets are {1, 5, 9}, {1, 7, 7}, {3, 3, 9}, {3, 5, 7} and {5, 5, 5}. They give 6, 3, 3, 6 and 1 different numbers, together 19."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Seven weights of 1, 2, 3, 4, 5, 6 and 7 kg are all placed on a balance, some on each pan, so that the balance is level. In how many different ways can the weights be shared between the two pans? (Swapping the two pans does not give a new way.)",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "The total is 28 kg, so each pan holds 14 kg. The pan with the 7 kg weight needs 7 kg more from the others: 1+6, 2+5, 3+4 or 1+2+4. That gives 4 ways."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "In how many different ways can the 2 × 6 board shown be completely covered with six 1 × 2 dominoes, each covering exactly two squares?",
+  "choices": [
+   "8",
+   "10",
+   "12",
+   "13",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "Let T(n) be the number of ways for a 2 × n board. The left end is either one upright domino or two lying dominoes, so T(n) = T(n − 1) + T(n − 2), giving 1, 2, 3, 5, 8, 13 for n = 1 to 6.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 120\" width=\"280\" height=\"120\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"20\" x2=\"260\" y2=\"20\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"60\" x2=\"260\" y2=\"60\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"260\" y2=\"100\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many different triangles have whole-number side lengths, in cm, and a perimeter of 12 cm? (Triangles with the same three side lengths count as the same triangle.)",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "The longest side must be less than half the perimeter, so at most 5. The possibilities are 5, 5, 2; 5, 4, 3 and 4, 4, 4: three triangles."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A 3 × 3 × 3 cube is built from 27 small cubes with edge 1 cm. The small cube in the middle of each face and the small cube in the very centre are removed, leaving 20 small cubes. What is the total surface area of the remaining solid, in cm², counting the surfaces inside the tunnels?",
+  "choices": [
+   "54",
+   "60",
+   "64",
+   "72",
+   "80"
+  ],
+  "answer": 3,
+  "explanation": "The outside loses its 6 middle squares: 54 − 6 = 48 cm². Each of the 6 holes is a 1 cm tunnel with 4 walls leading to the empty centre, adding 6 × 4 = 24 cm², so the total is 48 + 24 = 72 cm²."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A positive whole number is exactly 12 times the sum of its own digits. What is that number?",
+  "choices": [
+   "108",
+   "144",
+   "192",
+   "216",
+   "252"
+  ],
+  "answer": 0,
+  "explanation": "The number is a multiple of 12 and at most 12 × 27 = 324, and its digit sum must be one twelfth of it. Checking, only 108 works: 1 + 0 + 8 = 9 and 12 × 9 = 108."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A clock gains 3 minutes every hour (it runs 63 minutes while 60 real minutes pass). It is set to the correct time at 12:00 noon. Later that day it shows 9:27 pm. What is the correct time then?",
+  "choices": [
+   "8:54 pm",
+   "9:00 pm",
+   "9:03 pm",
+   "9:24 pm",
+   "9:30 pm"
+  ],
+  "answer": 1,
+  "explanation": "The clock shows 9 hours 27 minutes = 567 minutes after noon. Since it shows 63 minutes for every 60 real ones, the real time passed is 567 × 60 ÷ 63 = 540 minutes = 9 hours, so it is 9:00 pm."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A robot drives along the lines of the grid from A to B, always moving right or up. It must avoid the two crossings with puddles (the red spots). How many different routes can it take?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "Count routes to every crossing by adding the counts from the crossing below and the crossing to the left, writing 0 at the puddles. Doing this up to B gives 7 routes.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 230\" width=\"285\" height=\"230\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"25\" x2=\"30\" y2=\"190\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"25\" x2=\"85\" y2=\"190\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"25\" x2=\"140\" y2=\"190\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"195\" y1=\"25\" x2=\"195\" y2=\"190\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"250\" y1=\"25\" x2=\"250\" y2=\"190\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"25\" x2=\"250\" y2=\"25\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"80\" x2=\"250\" y2=\"80\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"135\" x2=\"250\" y2=\"135\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"190\" x2=\"250\" y2=\"190\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"85\" cy=\"135\" r=\"12\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"80\" r=\"12\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"190\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"25\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"15\" y=\"205\" font-size=\"16\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">A</text><text x=\"265\" y=\"11\" font-size=\"16\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">B</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "The ages of the four members of a family add up to 73 years. Four years ago, the ages of the family members who were alive then added up to 58 years. How old is the youngest family member now? (All ages are whole numbers of years.)",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "If all four had been alive four years ago, the total would have been 73 − 16 = 57, not 58. So the youngest was born less than 4 years ago: the other three totalled 58 then, i.e. 70 now, and the youngest is 73 − 70 = 3."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Five coins lie on a table, all showing heads. In one move you must turn over exactly three of the coins. What is the smallest number of moves needed to make all five coins show tails?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Each coin must be turned an odd number of times, so the total number of turns is odd, and 3 × moves must be odd and at least 5: so at least 3 moves. Three moves work: turn coins 1, 2, 3, then 1, 2, 4, then 1, 2, 5."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Ali cycles from home to the lake at 30 km per hour and comes back along the same road at 60 km per hour. What is his average speed for the whole trip, in km per hour?",
+  "choices": [
+   "40",
+   "42",
+   "45",
+   "48",
+   "50"
+  ],
+  "answer": 0,
+  "explanation": "Suppose the lake is 60 km away: going takes 2 hours and coming back 1 hour, so 120 km take 3 hours, an average of 40 km per hour."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many of the numbers 1, 2, 3, …, 50 can be written as the difference of two square numbers? (0 counts as a square number, so for example 9 = 9 − 0, and 8 = 9 − 1.)",
+  "choices": [
+   "25",
+   "33",
+   "37",
+   "38",
+   "50"
+  ],
+  "answer": 2,
+  "explanation": "Every odd number n is (n+1)²/4 − (n−1)²/4 in squares of consecutive numbers, and every multiple of 4 works too. Numbers of the form 4k + 2 never work. There are 13 such numbers up to 50, so 50 − 13 = 37."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A rectangle has whole-number side lengths in cm, and the number giving its area in cm² is equal to the number giving its perimeter in cm. How many different such rectangles are there? (Squares count as rectangles; turning a rectangle does not make a new one.)",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "ab = 2a + 2b can be rewritten as (a − 2)(b − 2) = 4, so a − 2 and b − 2 are 1 and 4 or 2 and 2. The rectangles are 3 × 6 and 4 × 4: two."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "In how many years from 2001 to 2100 does February contain five Sundays?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "February has five Sundays only in a leap year (29 days) whose February 1st is a Sunday. In this period the leap years repeat their weekdays every 28 years, and February 1st is a Sunday in 2004, 2032, 2060 and 2088: 4 years."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A corridor has 30 closed doors numbered 1 to 30. Thirty children walk along it one after another. Child number k changes the state (opens it if closed, closes it if open) of every door whose number is a multiple of k. How many doors are open after all 30 children have passed?",
+  "choices": [
+   "3",
+   "5",
+   "6",
+   "10",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "Door n is changed once for each divisor of n, and it ends open when n has an odd number of divisors, which happens exactly for square numbers. The squares up to 30 are 1, 4, 9, 16, 25: five doors."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A box contains red and green balls in the ratio 2 : 3. When 6 red balls and 6 green balls are taken out, the ratio of red to green balls becomes 1 : 2. How many balls were in the box at the start?",
+  "choices": [
+   "20",
+   "25",
+   "30",
+   "35",
+   "40"
+  ],
+  "answer": 2,
+  "explanation": "With 2k red and 3k green balls, (2k − 6) × 2 = 3k − 6, so k = 6. There were 12 red and 18 green balls, 30 in all."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many digits does the number 2¹⁰ × 5⁷ have when it is written out in full?",
+  "choices": [
+   "7",
+   "8",
+   "9",
+   "10",
+   "17"
+  ],
+  "answer": 1,
+  "explanation": "2¹⁰ × 5⁷ = 2³ × (2 × 5)⁷ = 8 × 10 000 000 = 80 000 000, which has 8 digits."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "The big triangle is equilateral. The middle part of it (a triangle joining the midpoints of its sides) was cut out, and then the same was done in each of the three remaining corner triangles. The shaded part is what is left. What fraction of the big triangle is shaded?",
+  "choices": [
+   "1/2",
+   "9/16",
+   "5/8",
+   "2/3",
+   "3/4"
+  ],
+  "answer": 1,
+  "explanation": "Each step keeps 3 of the 4 equal smaller triangles, that is 3/4 of what was there. After two steps the shaded part is 3/4 × 3/4 = 9/16.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 235\" width=\"280\" height=\"235\" font-family=\"sans-serif\"><polygon points=\"140,15 20,222.8 260,222.8\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"140,15 110,67 170,67\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110,67 80,118.9 140,118.9\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"170,67 140,118.9 200,118.9\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"80,118.9 50,170.9 110,170.9\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"200,118.9 170,170.9 230,170.9\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"50,170.9 20,222.8 80,222.8\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110,170.9 80,222.8 140,222.8\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"170,170.9 140,222.8 200,222.8\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"230,170.9 200,222.8 260,222.8\" fill=\"#0a1f44\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "In chess, a knight attacks the squares that are two steps in one direction and one step to the side (an \"L\" shape). What is the largest number of knights that can be placed on a 4 × 4 board so that no knight attacks another?",
+  "choices": [
+   "4",
+   "6",
+   "8",
+   "10",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "A knight always attacks squares of the other colour of a chessboard pattern, so 8 knights on all squares of one colour never attack each other. More is impossible because the 16 squares can be split into 8 pairs of squares a knight's move apart, and each pair holds at most one knight."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "Point P inside the 12 cm × 8 cm rectangle is joined to its four corners, as shown. What is the total area of the two shaded triangles, in cm²?",
+  "choices": [
+   "24",
+   "32",
+   "40",
+   "48",
+   "56"
+  ],
+  "answer": 3,
+  "explanation": "Both shaded triangles have a 12 cm base, and their heights add up to the 8 cm height of the rectangle. So together they cover 12 × 8 ÷ 2 = 48 cm², half the rectangle, wherever P is.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300\" height=\"190\" font-family=\"sans-serif\"><rect x=\"30\" y=\"20\" width=\"216\" height=\"144\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"3\"/><polygon points=\"30,20 246,20 120,110\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"30,164 246,164 120,110\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136\" y=\"108\" font-size=\"16\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">P</text><text x=\"138\" y=\"180\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">12 cm</text><text x=\"272\" y=\"92\" font-size=\"15\" fill=\"#000\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">8 cm</text></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "What is the smallest positive whole number that has exactly 10 divisors (counting 1 and the number itself)?",
+  "choices": [
+   "36",
+   "48",
+   "60",
+   "80",
+   "90"
+  ],
+  "answer": 1,
+  "explanation": "A number with 10 divisors has the form p⁹ or p⁴ × q for primes p and q. The smallest is 2⁴ × 3 = 48, whose divisors are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A sequence starts 2, 3, and from then on every term is the previous term divided by the term before it. So the third term is 3 ÷ 2 = 3/2. What is the 2026th term?",
+  "choices": [
+   "1/3",
+   "1/2",
+   "2/3",
+   "3/2",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "The terms are 2, 3, 3/2, 1/2, 1/3, 2/3, then 2, 3 again, so the pattern repeats every 6 terms. Since 2026 = 6 × 337 + 4, the 2026th term equals the 4th term, 1/2."
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "A large rectangle is made from five identical small rectangles, as shown. Each small rectangle has a perimeter of 20 cm. What is the area of the large rectangle, in cm²?",
+  "choices": [
+   "96",
+   "100",
+   "110",
+   "120",
+   "150"
+  ],
+  "answer": 3,
+  "explanation": "Two long sides equal three short sides, so the sides are in the ratio 3 : 2. A perimeter of 20 cm then means the small rectangles are 6 cm by 4 cm, and the large rectangle is 12 cm by 10 cm, area 120 cm².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 175\" width=\"230\" height=\"175\" font-family=\"sans-serif\"><rect x=\"30\" y=\"15\" width=\"84\" height=\"56\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"114\" y=\"15\" width=\"84\" height=\"56\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"30\" y=\"71\" width=\"56\" height=\"84\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"86\" y=\"71\" width=\"56\" height=\"84\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"142\" y=\"71\" width=\"56\" height=\"84\" fill=\"#dddddd\" stroke=\"#0a1f44\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "KANGAROO",
+  "section": "math",
+  "difficulty": 9,
+  "stem": "How many four-digit numbers have digits that strictly decrease from left to right, like 9520?",
+  "choices": [
+   "126",
+   "180",
+   "210",
+   "252",
+   "504"
+  ],
+  "answer": 2,
+  "explanation": "Any choice of 4 different digits from 0 to 9 can be written in decreasing order in exactly one way, and the first digit is never 0. So the count is the number of ways to choose 4 of 10 digits: 210."
+ }
+]
