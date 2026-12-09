@@ -1545,6 +1545,19 @@ async function adminPayments(b) {
       card.append(h('div', { class: 'row', style: 'margin-top:12px' }, h('button', { class: 'btn sm', onclick: guard(async () => { out.className = 'small'; out.textContent = '보내는 중…'; try { const r = await api('POST', '/admin/mail-test'); out.className = 'small ok-text'; out.textContent = `✓ ${r.to}로 테스트 메일을 보냈습니다. 받은편지함(스팸함 포함)을 확인하세요.`; } catch (e) { out.className = 'small err'; out.textContent = '발송 실패: ' + e.message; } }) }, '내 이메일로 테스트 메일 보내기')), out);
       return card;
     })(),
+    (() => {
+      const al = st.alerts || {}, out = h('p', { class: 'small' });
+      const card = row('운영자 알림 메일 (회원가입 · 주문 · 결제 · 문의)', !!(al.formspree || al.notifyEmail), [['Formspree', al.formspree || '(FORMSPREE_URL 없음)'], ['직접 메일 (Resend)', al.notifyEmail ? 'NOTIFY_EMAIL 설정됨' : '(NOTIFY_EMAIL 없음)'], ['받는 곳', 'Formspree 폼을 만든 계정의 이메일 (스팸함도 확인)']]);
+      const show = (r) => {
+        const lines = [];
+        if (r.formspree) lines.push(r.formspree.ok ? `✓ Formspree 접수됨 (HTTP ${r.formspree.status}). 몇 분 안에 메일이 오지 않으면 Formspree에 로그인해 Submissions/Spam과 폼 이메일 인증(확인 메일)을 확인하세요.` : `✗ Formspree 거부: ${r.formspree.status ? 'HTTP ' + r.formspree.status + ' ' : ''}${r.formspree.error || r.formspree.body || ''}`);
+        if (r.notifyEmail) lines.push(r.notifyEmail.ok ? '✓ NOTIFY_EMAIL로 직접 메일 발송됨' : `✗ 직접 메일 실패: ${r.notifyEmail.error}`);
+        if (!lines.length) lines.push('✗ 알림이 설정되어 있지 않습니다 (FORMSPREE_URL 또는 NOTIFY_EMAIL 필요).');
+        out.className = 'small ' + ((r.formspree?.ok || r.notifyEmail?.ok) ? 'ok-text' : 'err'); out.textContent = lines.join('\n'); out.style.whiteSpace = 'pre-wrap';
+      };
+      card.append(h('div', { class: 'row', style: 'margin-top:12px' }, h('button', { class: 'btn sm', onclick: guard(async () => { out.className = 'small'; out.textContent = '보내는 중…'; try { show(await api('POST', '/admin/alert-test')); } catch (e) { out.className = 'small err'; out.textContent = '실패: ' + e.message; } }) }, '알림 테스트 보내기')), out);
+      return card;
+    })(),
     row('카카오 로그인', st.kakao.login, [['Redirect URI', st.kakao.redirect], ['필요 값', 'KAKAO_REST_KEY (Text), KAKAO_CLIENT_SECRET (Secret, 선택) · 카카오 개발자 콘솔에서 이메일 동의항목 설정']]),
     row('카카오 알림톡 (SOLAPI)', st.kakao.alimtalk, [['템플릿', `결과 알림 ${st.kakao.templates.result ? '✓' : '✗'} · 결제 알림 ${st.kakao.templates.paid ? '✓' : '✗'}`], ['필요 값', 'SOLAPI_API_KEY, SOLAPI_API_SECRET (Secret), SOLAPI_SENDER, KAKAO_PFID, ALIMTALK_TPL_RESULT, ALIMTALK_TPL_PAID']]));
 }

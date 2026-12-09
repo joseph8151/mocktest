@@ -59,6 +59,7 @@ app.get('/payment-status', async (c) => {
     portone: { configured: !!(e.PORTONE_API_SECRET && e.PORTONE_STORE_ID && e.PORTONE_CHANNEL_KEY), webhookSecret: !!e.PORTONE_WEBHOOK_SECRET, webhookUrl: `${site}/api/webhooks/portone` },
     kcp: { configured: kcpEnabled(e), mode: kcpConfig(e).mode, siteCd: e.KCP_SITE_CD ? e.KCP_SITE_CD.slice(0, 2) + '***' : null, returnUrl: `${site}/api/pay/kcp/return` },
     mail: { configured: !!e.RESEND_API_KEY, from: mailFrom(e), testSender: !e.MAIL_FROM },
+    alerts: { formspree: e.FORMSPREE_URL ? e.FORMSPREE_URL.replace(/^https?:\/\//, '') : null, notifyEmail: !!e.NOTIFY_EMAIL },
     kakao: { login: !!e.KAKAO_REST_KEY, redirect: `${site}/api/auth/kakao/callback`, alimtalk: !!(e.SOLAPI_API_KEY && e.SOLAPI_API_SECRET && e.SOLAPI_SENDER && e.KAKAO_PFID), templates: { result: !!e.ALIMTALK_TPL_RESULT, paid: !!e.ALIMTALK_TPL_PAID } },
   });
 });
@@ -66,6 +67,24 @@ app.get('/payment-status', async (c) => {
 app.post('/mail-test', async (c) => {
   const r = await deliver(c.env, c.get('user').email, `[${c.env.SITE_NAME}] 이메일 연결 테스트`, mailTest(c.env));
   return r.ok ? c.json({ ok: true, to: c.get('user').email }) : c.json({ error: r.error }, 502);
+});
+
+/** Operator-alert check: sends one test alert the same way signups/orders do, and shows what Formspree answered. */
+app.post('/alert-test', async (c) => {
+  const e = c.env, out = { formspree: null, notifyEmail: null };
+  if (e.FORMSPREE_URL) {
+    try {
+      const r = await fetch(e.FORMSPREE_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ _subject: `[${e.SITE_NAME || 'MockTest Lab'}] 알림 테스트`, 알림: '알림 테스트 (관리자 화면에서 보냄)', 관리자화면: `${e.SITE_URL}/#/admin` }) });
+      out.formspree = { status: r.status, ok: r.ok, body: (await r.text()).slice(0, 300) };
+    } catch (err) { out.formspree = { ok: false, error: String(err.message || err) }; }
+  }
+  if (e.NOTIFY_EMAIL) {
+    const r = await deliver(e, e.NOTIFY_EMAIL, `[${e.SITE_NAME}] 알림 테스트`, '<p>알림 테스트 (관리자 화면에서 보냄)</p>');
+    out.notifyEmail = r.ok ? { ok: true } : { ok: false, error: r.error };
+  }
+  await audit(c, 'admin.alert_test', null, { formspree: out.formspree?.status ?? out.formspree?.error ?? 'off', notifyEmail: out.notifyEmail?.ok ?? 'off' });
+  return c.json(out);
 });
 
 /* ---- members ---- */
