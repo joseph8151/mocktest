@@ -1,0 +1,406 @@
+[
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "어떤 기약분수를 소수로 나타내려고 합니다. 진우는 분모를 잘못 보아서 0.434343…(43이 반복)으로 나타내었고, 서아는 분자를 잘못 보아서 0.181818…(18이 반복)으로 나타내었습니다. 처음 기약분수를 b/a라 할 때, a + b의 값을 구하시오. (두 사람이 잘못 본 분수도 모두 기약분수입니다.)",
+    "choices": [
+      "54"
+    ],
+    "explanation": "0.4343… = 43/99이므로 분자는 43이고, 0.1818… = 18/99 = 2/11이므로 분모는 11입니다. 처음 분수는 43/11이므로 a + b = 11 + 43 = 54입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "어느 주차장의 주차 요금은 처음 30분까지 1500원이고, 30분이 지나면 10분마다 500원씩 더해집니다. (10분이 안 되는 시간도 10분으로 계산합니다.) 주차 요금을 6000원 이하로 내려면 최대 몇 분까지 주차할 수 있습니까? (주차 시간은 분 단위의 자연수입니다.)",
+    "choices": [
+      "120"
+    ],
+    "explanation": "추가 요금이 6000 − 1500 = 4500원 이하여야 하므로 추가되는 10분 단위는 9번 이하입니다. 따라서 30 + 90 = 120분까지 주차할 수 있습니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "어느 중학교의 작년 학생 수는 1000명이었습니다. 올해는 작년에 비해 남학생이 6 % 늘고 여학생이 4 % 줄어서, 전체 학생 수는 작년보다 10명 늘었습니다. 올해 남학생은 몇 명입니까?",
+    "choices": [
+      "530"
+    ],
+    "explanation": "작년 남학생을 x명이라 하면 0.06x − 0.04(1000 − x) = 10에서 x = 500입니다. 올해 남학생은 500 × 1.06 = 530명입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "길이가 30 cm인 양초 A는 불을 붙이면 1분에 0.5 cm씩, 길이가 20 cm인 양초 B는 1분에 0.25 cm씩 일정하게 줄어듭니다. 두 양초에 동시에 불을 붙일 때, 양초 B의 길이가 양초 A의 길이의 3배가 되는 것은 불을 붙인 지 몇 분 후입니까?",
+    "choices": [
+      "56"
+    ],
+    "explanation": "t분 후 A의 길이는 30 − 0.5t, B의 길이는 20 − 0.25t이므로 20 − 0.25t = 3(30 − 0.5t)에서 1.25t = 70, t = 56입니다. 이때 A는 2 cm, B는 6 cm 남아 있습니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "그림과 같이 AD ∥ BC인 사다리꼴 ABCD에서 AD = 8 cm, BC = 14 cm입니다. 두 변 AB, DC의 중점을 각각 M, N이라 하고, 선분 MN이 두 대각선 BD, AC와 만나는 점을 각각 P, Q라 할 때, 선분 PQ의 길이는 몇 cm입니까?",
+    "choices": [
+      "3"
+    ],
+    "explanation": "삼각형 ABD에서 MP = AD/2 = 4 cm, 삼각형 ABC에서 MQ = BC/2 = 7 cm입니다. 따라서 PQ = 7 − 4 = 3 cm입니다.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" height=\"230\" font-family=\"sans-serif\"><polygon points=\"90,40 40,200 320,200 250,40\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"40\" y1=\"200\" x2=\"250\" y2=\"40\" stroke=\"#777\" stroke-width=\"2\"/><line x1=\"90\" y1=\"40\" x2=\"320\" y2=\"200\" stroke=\"#777\" stroke-width=\"2\"/><line x1=\"65\" y1=\"120\" x2=\"285\" y2=\"120\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"40\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"200\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"320\" cy=\"200\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"40\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"120\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"285\" cy=\"120\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"145\" cy=\"120\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"205\" cy=\"120\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"79.5\" y=\"30.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"27.8\" y=\"206.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"332.2\" y=\"206.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"259.2\" y=\"29.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"51\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">M</text><text x=\"299\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">N</text><text x=\"143\" y=\"104\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">P</text><text x=\"207\" y=\"104\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">Q</text><text x=\"170\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">8 cm</text><text x=\"180\" y=\"218\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">14 cm</text></svg>"
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "직각을 낀 두 변의 길이가 모두 1인 직각삼각형을 첫 번째 삼각형이라 합니다. 첫 번째 삼각형의 빗변과 길이가 1인 선분을 직각을 낀 두 변으로 하는 직각삼각형을 두 번째 삼각형이라 하고, 이와 같이 n번째 삼각형의 빗변과 길이가 1인 선분을 직각을 낀 두 변으로 하여 (n + 1)번째 삼각형을 계속 만듭니다. 첫 번째부터 100번째까지의 삼각형 중에서 빗변의 길이가 자연수인 삼각형은 모두 몇 개입니까?",
+    "choices": [
+      "9"
+    ],
+    "explanation": "n번째 삼각형의 빗변의 길이는 √(n + 1)입니다. n + 1이 2 이상 101 이하의 제곱수 4, 9, 16, …, 100이면 되므로 9개입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "500원짜리 동전 2개와 100원짜리 동전 3개를 동시에 던질 때, 앞면이 나온 동전의 금액의 합이 600원 이상일 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+    "choices": [
+      "27"
+    ],
+    "explanation": "500원짜리가 모두 앞면이면 항상 1000원 이상이므로 8가지, 하나만 앞면이면(2가지) 100원짜리가 적어도 하나 앞면이어야 하므로 2 × 7 = 14가지입니다. 확률은 22/32 = 11/16이므로 p + q = 27입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "수학책과 과학책을 포함한 서로 다른 책 5권을 책꽂이에 한 줄로 꽂으려고 합니다. 수학책과 과학책 사이에 정확히 한 권의 책이 꽂히도록 하는 방법은 모두 몇 가지입니까?",
+    "choices": [
+      "36"
+    ],
+    "explanation": "가운데 들어갈 책을 고르는 방법 3가지, 수학책과 과학책의 순서 2가지이고, 세 권을 한 묶음으로 보아 나머지 2권과 배열하는 방법이 3 × 2 × 1 = 6가지이므로 3 × 2 × 6 = 36가지입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "A 물통에는 물 300 L가 들어 있고 1분에 15 L씩 일정하게 빠져나가며, B 물통에는 물 60 L가 들어 있고 1분에 9 L씩 일정하게 채워집니다. 두 물통에서 동시에 물이 빠지고 채워지기 시작할 때, 두 물통에 든 물의 양의 차가 48 L 이하인 시간은 모두 몇 분 동안입니까? (A 물통의 물이 다 빠질 때까지만 생각합니다.)",
+    "choices": [
+      "4"
+    ],
+    "explanation": "t분 후 두 물통의 물의 양의 차는 |(300 − 15t) − (60 + 9t)| = |240 − 24t|입니다. |240 − 24t| ≤ 48에서 8 ≤ t ≤ 12이므로 4분 동안입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "그림과 같이 ∠BAC = 90°, AB = AC인 직각이등변삼각형 ABC의 꼭짓점 A를 지나는 직선 l이 있습니다. 두 꼭짓점 B, C에서 직선 l에 내린 수선의 발을 각각 D, E라 하면 BD = 5 cm, CE = 12 cm입니다. 선분 DE의 길이는 몇 cm입니까?",
+    "choices": [
+      "17"
+    ],
+    "explanation": "∠DBA = 90° − ∠BAD = ∠EAC이고 AB = CA이므로 직각삼각형 ADB와 CEA는 합동입니다. 따라서 AD = CE = 12 cm, AE = BD = 5 cm이고 DE = 17 cm입니다.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"340\" height=\"260\" font-family=\"sans-serif\"><line x1=\"4\" y1=\"235\" x2=\"326\" y2=\"235\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"334.4\" y=\"222.4\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">l</text><polygon points=\"200,235 32,165 270,67\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"32\" y1=\"165\" x2=\"32\" y2=\"235\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"270\" y1=\"67\" x2=\"270\" y2=\"235\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"32,225 42,225 42,235\" fill=\"none\" stroke=\"#777\" stroke-width=\"2\"/><polyline points=\"270,225 260,225 260,235\" fill=\"none\" stroke=\"#777\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"235\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"165\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"67\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"235\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"235\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"200\" y=\"251\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"32\" y=\"251\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"270\" y=\"251\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text><text x=\"20\" y=\"157\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"280\" y=\"57\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"9.6\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">5</text><text x=\"285.4\" y=\"151\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">12</text></svg>"
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "100 이하의 자연수 n 중에서 3ⁿ의 일의 자리 숫자와 7ⁿ의 일의 자리 숫자가 같은 n은 모두 몇 개입니까?",
+    "choices": [
+      "50"
+    ],
+    "explanation": "3ⁿ의 일의 자리는 3, 9, 7, 1, 7ⁿ의 일의 자리는 7, 9, 3, 1이 반복되므로 n이 짝수일 때만 같습니다. 따라서 50개입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 22,
+    "kind": "num",
+    "stem": "각 자리의 숫자가 모두 홀수인 세 자리 자연수 중에서 3의 배수는 모두 몇 개입니까?",
+    "choices": [
+      "41"
+    ],
+    "explanation": "홀수 숫자를 3으로 나눈 나머지로 나누면 0인 것(3, 9) 2개, 1인 것(1, 7) 2개, 2인 것(5) 1개입니다. 나머지의 합이 3의 배수가 되는 경우를 세면 (0,0,0) 8개, (1,1,1) 8개, (2,2,2) 1개, 0·1·2가 하나씩인 경우 2 × 2 × 1 × 6 = 24개로 모두 41개입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "1 이상 26 이하의 자연수 n에 대하여 분수 n/27을 소수로 나타낼 때, 순환마디가 숫자 3개로 이루어진 것은 모두 몇 개입니까?",
+    "choices": [
+      "18"
+    ],
+    "explanation": "27 × 37 = 999이므로 n/27 = 37n/999이고 기약분수의 분모가 27이면 순환마디는 3자리입니다. n이 3의 배수이면 분모가 9 또는 3이 되어 순환마디가 1자리이므로, 3의 배수가 아닌 26 − 8 = 18개입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "그림과 같이 ∠XOY = 10°입니다. 반직선 OX 위의 점 A₁에서 시작하여 OA₁ = A₁A₂ = A₂A₃ = A₃A₄ = … 가 되도록 점 A₂, A₄, A₆, …은 반직선 OY 위에, 점 A₃, A₅, A₇, …은 반직선 OX 위에 차례로 잡아 나갑니다. (점 Aₖ₊₁은 점 Aₖ₋₁과 다른 점이고, 점 A₂는 점 O와 다른 점입니다.) 이와 같이 길이가 같은 선분 OA₁, A₁A₂, A₂A₃, …을 최대 몇 개까지 그릴 수 있습니까?",
+    "choices": [
+      "9"
+    ],
+    "explanation": "이등변삼각형의 밑각을 차례로 구하면 선분 AₖAₖ₊₁이 반직선과 이루는 각은 10° × k가 됩니다. 이 각이 90°보다 작아야 다음 점을 잡을 수 있으므로 A₈A₉(80°)까지 그릴 수 있고, 선분은 OA₁을 포함하여 9개입니다.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" width=\"400\" height=\"240\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"200\" x2=\"394.4\" y2=\"200\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"20\" y1=\"200\" x2=\"388.7\" y2=\"135\" stroke=\"#222\" stroke-width=\"2\"/><polyline points=\"20,200 72,200 120.9,182.2 169.7,200 209.6,166.6\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"200\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"120.9\" cy=\"182.2\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"169.7\" cy=\"200\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"209.6\" cy=\"166.6\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"12\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">O</text><text x=\"388.4\" y=\"216\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">X</text><text x=\"384.7\" y=\"121\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">Y</text><text x=\"72\" y=\"216\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A₁</text><text x=\"118.9\" y=\"166.2\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A₂</text><text x=\"169.7\" y=\"216\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A₃</text><text x=\"207.6\" y=\"150.6\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A₄</text><text x=\"249.6\" y=\"170.6\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">…</text><text x=\"20\" y=\"30\" font-size=\"14\" text-anchor=\"start\" dominant-baseline=\"middle\" fill=\"#0a1f44\">∠XOY = 10°</text></svg>"
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "세 직선 y = x + 1, y = −x + 5, y = ax + 4가 삼각형을 만들지 않도록 하는 상수 a의 값은 모두 몇 개입니까?",
+    "choices": [
+      "3"
+    ],
+    "explanation": "세 번째 직선이 앞의 두 직선 중 하나와 평행하면(a = 1 또는 a = −1) 삼각형이 생기지 않습니다. 또 앞의 두 직선의 교점 (2, 3)을 지나면(2a + 4 = 3, a = −1/2) 세 직선이 한 점에서 만나므로 모두 3개입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "직각삼각형의 외접원의 반지름의 길이가 13 cm, 내접원의 반지름의 길이가 4 cm일 때, 이 직각삼각형의 넓이는 몇 cm²입니까?",
+    "choices": [
+      "120"
+    ],
+    "explanation": "빗변은 외접원의 지름이므로 26 cm이고, 직각을 낀 두 변을 a, b라 하면 (a + b − 26)/2 = 4에서 a + b = 34입니다. a² + b² = 676이므로 2ab = 34² − 676 = 480, 넓이는 ab/2 = 120 cm²입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "밑면의 둘레의 길이가 8 cm, 높이가 18 cm인 원기둥이 있습니다. 아래쪽 밑면의 둘레 위의 한 점 A에서 출발하여 옆면을 따라 실을 정확히 3바퀴 감아, 점 A의 바로 위에 있는 위쪽 밑면의 둘레 위의 점 B까지 팽팽하게 감았습니다. 실의 길이가 가장 짧을 때, 실의 길이는 몇 cm입니까?",
+    "choices": [
+      "30"
+    ],
+    "explanation": "옆면을 3바퀴 이어 펼치면 가로 8 × 3 = 24 cm, 세로 18 cm인 직사각형의 대각선이 되므로 실의 길이는 √(24² + 18²) = 30 cm입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "그림과 같이 두 대각선이 서로 수직인 사각형 ABCD에서 AB = 6, BC = 7, CD = 9일 때, AD²의 값을 구하시오.",
+    "choices": [
+      "68"
+    ],
+    "explanation": "두 대각선의 교점을 O라 하면 피타고라스 정리에 의해 AB² + CD² = OA² + OB² + OC² + OD² = BC² + AD²입니다. 따라서 AD² = 36 + 81 − 49 = 68입니다.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"330\" height=\"290\" font-family=\"sans-serif\"><polygon points=\"55.7,130 170,64 309.1,130 170,270.9\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"55.7\" y1=\"130\" x2=\"309.1\" y2=\"130\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"170\" y1=\"64\" x2=\"170\" y2=\"270.9\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"170,120 180,120 180,130\" fill=\"none\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"41.7\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"170\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"323.1\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"170\" y=\"284.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"100.7\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">6</text><text x=\"252.2\" y=\"91\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">7</text><text x=\"249.4\" y=\"210.4\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">9</text><text x=\"104\" y=\"211.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">?</text></svg>"
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "주사위 한 개를 두 번 던져서 처음 나온 눈의 수를 a, 두 번째 나온 눈의 수를 b라 할 때, x에 대한 일차방정식 ax = b의 해가 자연수일 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+    "choices": [
+      "25"
+    ],
+    "explanation": "b가 a의 배수이면 됩니다. a = 1, 2, 3, 4, 5, 6일 때 각각 6, 3, 2, 1, 1, 1가지로 모두 14가지이므로 확률은 14/36 = 7/18, p + q = 25입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "길이가 180 m인 기차 A와 길이가 120 m인 기차 B가 나란한 두 선로 위를 각각 일정한 빠르기로 달립니다. 두 기차가 같은 방향으로 달릴 때 A가 B를 따라잡기 시작하여 완전히 앞지르는 데 30초가 걸리고, 서로 마주 보고 달릴 때 만나기 시작하여 완전히 스쳐 지나가는 데 6초가 걸립니다. 기차 A의 빠르기는 초속 몇 m입니까?",
+    "choices": [
+      "30"
+    ],
+    "explanation": "두 기차가 움직여야 하는 상대 거리는 180 + 120 = 300 m입니다. 빠르기의 차는 300 ÷ 30 = 10, 합은 300 ÷ 6 = 50 (m/초)이므로 A의 빠르기는 (50 + 10) ÷ 2 = 30 m/초입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "그림과 같이 AB = 6 cm, BC = 10 cm인 직사각형 ABCD가 있습니다. 점 P는 꼭짓점 B를 출발하여 변을 따라 B → C → D → A의 방향으로 1초에 2 cm씩 일정한 빠르기로 움직이다가 꼭짓점 A에 도착하면 멈춥니다. 삼각형 ABP의 넓이가 24 cm²가 되는 것은 출발한 지 몇 초 후인지 모두 구하여 그 합을 쓰시오.",
+    "choices": [
+      "13"
+    ],
+    "explanation": "P가 변 BC 위에 있을 때 넓이는 ½ × 6 × 2t = 6t이므로 t = 4이고, 변 CD 위에서는 넓이가 30 cm²로 일정합니다. 변 DA 위에서 AP = 26 − 2t이고 넓이는 3(26 − 2t) = 24에서 t = 9이므로 합은 4 + 9 = 13입니다.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"sans-serif\"><polygon points=\"60,50 60,182 148,182\" fill=\"#f3d6de\" stroke=\"#b31942\" stroke-width=\"2\"/><polygon points=\"60,50 60,182 280,182 280,50\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"182\" r=\"3.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"48\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"48\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"292\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"292\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"148\" y=\"198\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">P</text><text x=\"32\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">6 cm</text><text x=\"210\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">10 cm</text><polyline points=\"80,170 120,170\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"120,166 128,170 120,174\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "그림과 같이 삼각형 ABC에서 ∠B의 이등분선과 ∠C의 외각의 이등분선이 만나는 점을 D라 합니다. ∠A = 64°일 때, ∠BDC의 크기는 몇 도입니까?",
+    "choices": [
+      "32"
+    ],
+    "explanation": "∠B = 2x, ∠C의 외각 = 2y라 하면 삼각형 ABC에서 2y = 2x + 64°, 삼각형 DBC에서 y = x + ∠BDC입니다. 따라서 ∠BDC = 64° ÷ 2 = 32°입니다.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" width=\"400\" height=\"230\" font-family=\"sans-serif\"><polygon points=\"71.1,92.2 30,205 180,205\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"180\" y1=\"205\" x2=\"390\" y2=\"205\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"30\" y1=\"205\" x2=\"243.4\" y2=\"55.5\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"180\" y1=\"205\" x2=\"243.4\" y2=\"55.5\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"243.4\" cy=\"55.5\" r=\"3.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"67.1\" y=\"80.2\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"20\" y=\"217\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"180\" y=\"221\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"251.4\" y=\"43.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">D</text><text x=\"73.1\" y=\"118.2\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">64°</text></svg>"
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "일차함수 f(x) = ax + b에 대하여 f(f(x)) = 9x + 8이 모든 x에 대하여 성립합니다. a > 0일 때, f(5)의 값을 구하시오.",
+    "choices": [
+      "17"
+    ],
+    "explanation": "f(f(x)) = a(ax + b) + b = a²x + ab + b이므로 a² = 9, a = 3이고 4b = 8에서 b = 2입니다. 따라서 f(5) = 17입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 23,
+    "kind": "num",
+    "stem": "두 자리 자연수 중에서 그 수를 제곱한 수의 끝 두 자리가 처음 수와 같은 수를 모두 더한 값을 구하시오. (예: 1225의 끝 두 자리는 25입니다.)",
+    "choices": [
+      "101"
+    ],
+    "explanation": "n² − n = n(n − 1)이 100의 배수여야 합니다. 연속하는 두 수 중 하나는 25의 배수, 하나는 4의 배수여야 하므로 n = 25(25 × 24), n = 76(76 × 75)이고 합은 101입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "20문항으로 된 시험에서 한 문항을 맞히면 5점을 얻고, 틀리면 2점을 잃으며, 답을 쓰지 않으면 0점입니다. 이 시험의 점수로 나올 수 있는 값은 모두 몇 가지입니까? (점수는 음수일 수도 있습니다.)",
+    "choices": [
+      "126"
+    ],
+    "explanation": "맞힌 문항 c개, 틀린 문항 w개(c + w ≤ 20)일 때 점수는 5c − 2w입니다. 가능한 점수는 −40점부터 100점까지의 141개 정수 중에서 만들 수 없는 −39, −37, −35와 77, 82, 84, 87, 89, 91, 92, 94, 96, 97, 98, 99의 15개를 뺀 126가지입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "A와 B가 탁구 경기를 하는데, 먼저 3세트를 이기는 사람이 우승합니다. 각 세트에서 A가 이길 확률은 2/3이고 비기는 세트는 없으며, 각 세트의 결과는 서로 영향을 주지 않습니다. A가 우승할 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+    "choices": [
+      "145"
+    ],
+    "explanation": "A가 3 : 0, 3 : 1, 3 : 2로 이길 확률은 각각 8/27, 3 × 8/81 = 8/27, 6 × 8/243 = 16/81입니다. 합은 64/81이므로 p + q = 145입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "2¹⁰ + 2¹³ + 2ⁿ이 어떤 자연수의 제곱이 되도록 하는 자연수 n의 값을 구하시오.",
+    "choices": [
+      "14"
+    ],
+    "explanation": "2¹⁰ + 2¹³ = 9 × 2¹⁰ = 96²이므로 m² − 96² = (m − 96)(m + 96) = 2ⁿ입니다. 두 인수가 모두 2의 거듭제곱이고 차가 192 = 64 × 3이어야 하므로 64와 256, 즉 m = 160이고 2ⁿ = 64 × 256 = 2¹⁴, n = 14입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "민준, 서연, 도윤, 하은, 지호 다섯 명이 달리기를 하였습니다. 같은 등수는 없고, 다섯 명은 각각 다음과 같이 두 가지씩 말하였는데 각자 말한 두 가지 중 정확히 하나만 참입니다.\n민준: \"나는 1등이고, 서연이는 5등이야.\"\n서연: \"나는 5등이고, 지호는 2등이야.\"\n도윤: \"나는 5등이고, 민준이는 1등이야.\"\n하은: \"나는 4등이고, 지호는 2등이야.\"\n지호: \"나는 3등이고, 서연이는 3등이야.\"\n민준, 서연, 도윤, 하은, 지호의 등수를 차례로 이어 써서 만든 다섯 자리 수를 구하시오.",
+    "choices": [
+      "13452"
+    ],
+    "explanation": "모든 등수 배열을 확인하면 조건을 만족하는 것은 민준 1등, 서연 3등, 도윤 4등, 하은 5등, 지호 2등뿐입니다. (예를 들어 민준이가 1등이 아니라면 민준과 도윤의 말에서 서연 5등, 도윤 5등이 동시에 참이 되어 모순입니다.) 따라서 13452입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "칠판에 1, 1/2, 1/3, 1/4, …, 1/20의 20개의 수가 적혀 있습니다. 이 중 두 수 a, b를 골라 지우고 그 대신 a + b + ab를 적는 과정을 수가 하나 남을 때까지 반복합니다. 마지막에 남는 수를 구하시오.",
+    "choices": [
+      "20"
+    ],
+    "explanation": "1 + (a + b + ab) = (1 + a)(1 + b)이므로 칠판의 모든 수에 1을 더하여 곱한 값은 과정 중에 변하지 않습니다. 처음 그 값은 2/1 × 3/2 × … × 21/20 = 21이므로 마지막 수는 21 − 1 = 20입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "그림과 같이 ∠BAC = 90°, AB = AC인 직각이등변삼각형 ABC의 빗변 BC 위에 점 P가 있습니다. BP = 3 cm, PC = 7 cm일 때, AP²의 값을 구하시오.",
+    "choices": [
+      "29"
+    ],
+    "explanation": "BC의 중점을 M이라 하면 AM ⊥ BC이고 AM = BM = 5 cm, PM = 5 − 3 = 2 cm입니다. 따라서 AP² = 5² + 2² = 29입니다.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" width=\"340\" height=\"210\" font-family=\"sans-serif\"><polygon points=\"170,40 40,170 300,170\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"170\" y1=\"40\" x2=\"118\" y2=\"170\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"170\" r=\"3.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><polyline points=\"162,48 170,56 178,48\" fill=\"none\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"170\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"28\" y=\"176\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"312\" y=\"176\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"118\" y=\"186\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">P</text><text x=\"79\" y=\"186\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">3</text><text x=\"209\" y=\"186\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">7</text></svg>"
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "흰 바둑돌과 검은 바둑돌을 합하여 10개를 한 줄로 늘어놓으려고 합니다. 검은 바둑돌끼리는 서로 이웃하지 않도록 늘어놓는 방법은 모두 몇 가지입니까? (같은 색의 바둑돌끼리는 구별하지 않고, 한 가지 색의 바둑돌만 사용해도 됩니다.)",
+    "choices": [
+      "144"
+    ],
+    "explanation": "n개를 늘어놓는 방법의 수를 aₙ이라 하면 맨 끝이 흰 돌인 경우 aₙ₋₁가지, 검은 돌인 경우 그 앞은 흰 돌이므로 aₙ₋₂가지입니다. a₁ = 2, a₂ = 3에서 차례로 5, 8, 13, 21, 34, 55, 89, 144이므로 a₁₀ = 144입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "좌표평면 위의 점 중에서 x좌표와 y좌표가 모두 정수이고 원점과의 거리가 √n인 점이 적어도 하나 있도록 하는 50 이하의 자연수 n은 모두 몇 개입니까?",
+    "choices": [
+      "24"
+    ],
+    "explanation": "n = x² + y²(x, y는 정수)으로 나타낼 수 있어야 합니다. 50 이하에서 이런 수는 1, 2, 4, 5, 8, 9, 10, 13, 16, 17, 18, 20, 25, 26, 29, 32, 34, 36, 37, 40, 41, 45, 49, 50으로 24개입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "그림과 같이 넓이가 120 cm²인 평행사변형 ABCD에서 네 변 AB, BC, CD, DA의 중점을 각각 E, F, G, H라 합니다. 네 선분 AF, BG, CH, DE로 둘러싸인 가운데 사각형(색칠한 부분)의 넓이는 몇 cm²입니까?",
+    "choices": [
+      "24"
+    ],
+    "explanation": "평행사변형을 정사각형으로 바꾸어 생각해도 넓이의 비는 같습니다. 가운데 사각형 주위의 네 직각삼각형을 옮겨 붙이면 가운데 사각형과 같은 사각형 5개로 전체가 채워지므로 넓이는 120 ÷ 5 = 24 cm²입니다.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" font-family=\"sans-serif\"><polygon points=\"248,136 236,72 132,104 144,168\" fill=\"#f3d6de\" stroke=\"#b31942\" stroke-width=\"2\"/><polygon points=\"40,200 260,200 340,40 120,40\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"40\" y1=\"200\" x2=\"300\" y2=\"120\" stroke=\"#777\" stroke-width=\"2\"/><line x1=\"260\" y1=\"200\" x2=\"230\" y2=\"40\" stroke=\"#777\" stroke-width=\"2\"/><line x1=\"340\" y1=\"40\" x2=\"80\" y2=\"120\" stroke=\"#777\" stroke-width=\"2\"/><line x1=\"120\" y1=\"40\" x2=\"150\" y2=\"200\" stroke=\"#777\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"200\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"120\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"40\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"120\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"27.6\" y=\"206.6\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"269.2\" y=\"210.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"352.4\" y=\"33.4\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"110.8\" y=\"29.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"150\" y=\"216\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text><text x=\"314\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">F</text><text x=\"230\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">G</text><text x=\"66\" y=\"118\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">H</text></svg>"
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "한 권에 500원인 공책, 한 자루에 300원인 연필, 3개에 100원인 지우개가 있습니다. 세 가지를 각각 적어도 1개씩 사서 모두 100개를 사고 정확히 10000원을 내려고 합니다. (지우개는 3개 단위로만 살 수 있습니다.) 가능한 모든 경우에서 산 공책의 수를 모두 더하면 얼마입니까?",
+    "choices": [
+      "24"
+    ],
+    "explanation": "공책 x권, 연필 y자루, 지우개 z개라 하면 x + y + z = 100, 1500x + 900y + 100z = 30000에서 14x + 8y = 200, 즉 7x + 4y = 100입니다. x가 4의 배수여야 하므로 (x, y, z) = (4, 18, 78), (8, 11, 81), (12, 4, 84)이고 공책 수의 합은 24입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "일차함수 y = ax + b의 그래프가 점 (2, 3)을 지나고, 그래프의 x절편과 y절편이 모두 자연수입니다. 이러한 그래프 각각에 대하여 그래프와 x축, y축으로 둘러싸인 삼각형의 넓이를 구할 때, 그 넓이를 모두 더하면 얼마입니까?",
+    "choices": [
+      "54"
+    ],
+    "explanation": "x절편을 m, y절편을 n이라 하면 2/m + 3/n = 1에서 (m − 2)(n − 3) = 6입니다. (m, n) = (3, 9), (4, 6), (5, 5), (8, 4)이고 넓이는 27/2, 12, 25/2, 16이므로 합은 54입니다."
+  },
+  {
+    "exam_type": "SKKU",
+    "section": "math",
+    "difficulty": 24,
+    "kind": "num",
+    "stem": "주사위 한 개를 세 번 던져 나온 눈의 수를 차례로 a, b, c라 할 때, 길이가 a, b, c인 세 선분으로 삼각형을 만들 수 있을 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+    "choices": [
+      "109"
+    ],
+    "explanation": "가장 긴 변이 나머지 두 변의 합보다 짧아야 합니다. 세 수가 모두 같은 경우 6가지, 두 수만 같은 경우 21종류 × 3 = 63가지, 모두 다른 경우 (2,3,4), (2,4,5), (2,5,6), (3,4,5), (3,4,6), (3,5,6), (4,5,6)의 7종류 × 6 = 42가지로 모두 111가지입니다. 확률은 111/216 = 37/72이므로 p + q = 109입니다."
+  }
+]
