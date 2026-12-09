@@ -1741,7 +1741,7 @@
   "exam_type": "KR_MATH",
   "section": "geometry",
   "difficulty": 3,
-  "stem": "점 ㅇ에서 반직선 5개를 그었습니다. 그림에서 찾을 수 있는 크고 작은 각은 모두 몇 개인가요? (두 반직선은 모두 한 직선 위에 있지 않습니다.)",
+  "stem": "점 ㅇ에서 반직선 5개를 그었습니다. 그림에서 찾을 수 있는 크고 작은 각은 모두 몇 개인가요? (어느 두 반직선도 한 직선 위에 있지 않습니다.)",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 225\" width=\"345\" height=\"225\" font-family=\"sans-serif\"><line x1=\"170\" y1=\"200\" x2=\"317.72\" y2=\"173.95\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"335.45\" y=\"170.83\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"bold\">ㄱ</text><line x1=\"170\" y1=\"200\" x2=\"276.07\" y2=\"93.93\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"288.79\" y=\"81.21\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"bold\">ㄴ</text><line x1=\"170\" y1=\"200\" x2=\"196.05\" y2=\"52.28\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"199.17\" y=\"34.55\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"bold\">ㄷ</text><line x1=\"170\" y1=\"200\" x2=\"95\" y2=\"70.1\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"86\" y=\"54.51\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"bold\">ㄹ</text><line x1=\"170\" y1=\"200\" x2=\"25.11\" y2=\"161.18\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"7.72\" y=\"156.52\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"bold\">ㅁ</text><circle cx=\"170\" cy=\"200\" r=\"5\" fill=\"#000\"/><text x=\"170\" y=\"216\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"bold\">ㅇ</text></svg>",
   "choices": [
    "4개",
