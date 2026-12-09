@@ -1,0 +1,404 @@
+[
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "1.5 × 1.5 × … × 1.5와 같이 1.5를 □번 곱한 값이 처음으로 10보다 커지게 되는 □를 구하시오. (1.5를 1번 곱한 값은 1.5로 봅니다.)",
+  "choices": [
+   "6"
+  ],
+  "explanation": "1.5, 2.25, 3.375, 5.0625, 7.59375, 11.390625이므로 6번 곱했을 때 처음으로 10보다 커집니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "분수 1/60, 2/60, 3/60, …, 59/60을 각각 기약분수로 나타내었습니다. 이 중 분모가 12인 분수는 모두 몇 개입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "분모가 12가 되려면 분자와 60의 최대공약수가 5여야 합니다. 분자는 5 × 1, 5 × 5, 5 × 7, 5 × 11인 5, 25, 35, 55이므로 4개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "어떤 분수의 분자에 3을 더하면 1/2과 크기가 같아지고, 처음 분수의 분모에 5를 더하면 1/3과 크기가 같아집니다. 처음 분수의 분모와 분자의 합을 구하시오.",
+  "choices": [
+   "39"
+  ],
+  "explanation": "분자를 □라 하면 분모는 (□ + 3) × 2이고, 분모에 5를 더한 수는 □ × 3입니다. (□ + 3) × 2 + 5 = □ × 3에서 □ = 11, 분모는 28이므로 합은 39입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "등대 세 곳의 불빛이 각각 8초, 12초, 20초마다 한 번씩 켜집니다. 세 등대의 불빛이 동시에 켜진 때부터 1시간이 지날 때까지 세 불빛이 동시에 켜지는 것은 모두 몇 번입니까? (처음 동시에 켜진 때와 1시간이 지난 때도 셉니다.)",
+  "choices": [
+   "31"
+  ],
+  "explanation": "8, 12, 20의 최소공배수는 120이므로 120초마다 동시에 켜집니다. 3600 ÷ 120 = 30이고 처음을 더하면 31번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "가로 84 m, 세로 60 m인 직사각형 모양 땅의 둘레에 같은 간격으로 나무를 심으려고 합니다. 네 모퉁이에는 반드시 나무를 심고, 나무를 될 수 있는 대로 적게 심으려고 합니다. 나무는 모두 몇 그루 필요합니까? (간격은 자연수(m)입니다.)",
+  "choices": [
+   "24"
+  ],
+  "explanation": "간격은 84와 60의 최대공약수인 12 m입니다. 둘레가 (84 + 60) × 2 = 288 m이므로 나무는 288 ÷ 12 = 24(그루)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "종이 한 장을 잘라 4조각으로 만들었습니다. 그다음에는 조각 중 하나를 골라 다시 4조각으로 자르는 일을 되풀이합니다. 처음 자른 것을 포함하여 모두 20번 잘랐을 때, 종이 조각은 모두 몇 개입니까?",
+  "choices": [
+   "61"
+  ],
+  "explanation": "한 번 자를 때마다 조각이 1개에서 4개가 되므로 3개씩 늘어납니다. 1 + 3 × 20 = 61(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "서진이는 지금까지 본 수학 시험 4번의 평균이 78점입니다. 앞으로 보는 시험에서 모두 100점을 받는다면, 적어도 몇 번 더 시험을 보아야 전체 평균이 90점 이상이 됩니까?",
+  "choices": [
+   "5"
+  ],
+  "explanation": "100점을 □번 더 받으면 (312 + 100 × □) ÷ (4 + □) ≥ 90이어야 하므로 10 × □ ≥ 48, □ ≥ 4.8입니다. 따라서 적어도 5번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "넓이가 60 cm²이고 가로와 세로가 모두 자연수(cm)인 직사각형을 여러 가지 그리려고 합니다. 이 직사각형들의 둘레가 될 수 있는 길이를 모두 더하면 몇 cm입니까? (같은 길이는 한 번만 더합니다.)",
+  "choices": [
+   "336"
+  ],
+  "explanation": "(가로, 세로)는 (1, 60), (2, 30), (3, 20), (4, 15), (5, 12), (6, 10)이고 둘레는 122, 64, 46, 38, 34, 32 cm입니다. 합은 336 cm입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "정육면체의 꼭짓점 8개에 1부터 8까지의 자연수를 한 번씩 써넣었더니 여섯 면 각각에서 네 꼭짓점에 쓰인 수의 합이 모두 같았습니다. 한 면의 네 꼭짓점에 쓰인 수의 합은 얼마입니까?",
+  "choices": [
+   "18"
+  ],
+  "explanation": "각 꼭짓점은 세 면에 속하므로 여섯 면의 합을 모두 더하면 (1 + 2 + … + 8) × 3 = 108입니다. 한 면의 합은 108 ÷ 6 = 18입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "하루 24시간 중 1/3은 잠을 자고, 남은 시간의 3/8은 학교에서 보내고, 그 나머지 시간의 1/5은 운동을 합니다. 잠, 학교, 운동을 하고 남은 시간은 몇 분입니까?",
+  "choices": [
+   "480"
+  ],
+  "explanation": "잠은 8시간이고 남은 16시간 중 학교는 6시간, 남은 10시간 중 운동은 2시간입니다. 남은 시간은 8시간 = 480분입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "넓이가 120 cm²인 직사각형이 있습니다. 이 직사각형의 가로를 처음 가로의 1/4만큼 늘이고, 세로를 처음 세로의 1/5만큼 줄여서 새 직사각형을 만들었습니다. 새 직사각형의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "120"
+  ],
+  "explanation": "새 가로는 처음의 5/4배, 새 세로는 처음의 4/5배이므로 넓이는 처음의 5/4 × 4/5 = 1(배)입니다. 따라서 120 cm²입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 13,
+  "kind": "num",
+  "stem": "형과 동생이 가진 돈을 합하면 7500원입니다. 형이 가진 돈의 1/3과 동생이 가진 돈의 1/2이 같을 때, 형이 가진 돈은 몇 원입니까?",
+  "choices": [
+   "4500"
+  ],
+  "explanation": "형의 돈의 1/3과 동생의 돈의 1/2이 같으므로 형의 돈을 3칸, 동생의 돈을 2칸으로 나타낼 수 있습니다. 5칸이 7500원이므로 한 칸은 1500원, 형은 4500원입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "어떤 자연수의 약수를 모두 더했더니 31이 되었습니다. 이러한 자연수를 모두 더하면 얼마입니까?",
+  "choices": [
+   "41"
+  ],
+  "explanation": "약수의 합이 31인 수는 16(1 + 2 + 4 + 8 + 16 = 31)과 25(1 + 5 + 25 = 31)뿐입니다. 16 + 25 = 41입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "그림과 같이 한 변이 10 cm인 정사각형 ㄱㄴㄷㄹ과 한 변이 6 cm인 정사각형 ㄷㅁㅂㅅ을 나란히 붙여 놓았습니다. 색칠한 삼각형 ㄴㄹㅂ의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "50"
+  ],
+  "explanation": "선분 ㄴㄹ과 선분 ㄷㅂ은 모두 정사각형의 대각선으로 서로 평행하므로, 삼각형 ㄴㄹㅂ과 삼각형 ㄴㄹㄷ은 밑변이 같고 높이도 같습니다. 따라서 넓이는 10 × 10 ÷ 2 = 50(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"300\" height=\"215\" font-family=\"sans-serif\"><polygon points=\"20,190 180,30 276,94\" fill=\"#f2c4cf\" stroke=\"#b31942\" stroke-width=\"2\"/><polygon points=\"20,30 20,190 180,190 180,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"180,190 276,190 276,94 180,94\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"18\" y=\"18\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄱ</text><text x=\"16\" y=\"206\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄴ</text><text x=\"180\" y=\"206\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄷ</text><text x=\"180\" y=\"18\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄹ</text><text x=\"280\" y=\"206\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㅁ</text><text x=\"288\" y=\"88\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㅂ</text><text x=\"168\" y=\"82\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㅅ</text><text x=\"100\" y=\"206\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"228\" y=\"206\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">6 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "1 □ 2 □ 3 □ 4 □ 5의 네 □ 안에 +, −, × 중 하나씩을 넣어 식을 만들려고 합니다(같은 기호를 여러 번 넣어도 됩니다). 계산 결과가 5가 되는 식은 모두 몇 가지입니까? (곱셈을 덧셈, 뺄셈보다 먼저 계산합니다.)",
+  "choices": [
+   "3"
+  ],
+  "explanation": "1 − 2 − 3 + 4 + 5 = 5, 1 + 2 + 3 + 4 − 5 = 5, 1 × 2 × 3 + 4 − 5 = 5의 3가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "그림의 직사각형 ㄱㄴㄷㄹ은 가로(변 ㄴㄷ)가 12 cm, 세로(변 ㄱㄴ)가 8 cm입니다. 점 ㅁ은 변 ㄱㄴ 위에 선분 ㄱㅁ이 3 cm가 되도록, 점 ㅂ은 변 ㄴㄷ 위에 선분 ㄴㅂ이 8 cm가 되도록 잡았습니다. 색칠한 삼각형 ㄹㅁㅂ의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "42"
+  ],
+  "explanation": "직사각형의 넓이 96 cm²에서 삼각형 ㄱㅁㄹ(12 × 3 ÷ 2 = 18), 삼각형 ㅁㄴㅂ(5 × 8 ÷ 2 = 20), 삼각형 ㅂㄷㄹ(4 × 8 ÷ 2 = 16)의 넓이를 빼면 96 − 54 = 42(cm²)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"300\" height=\"215\" font-family=\"sans-serif\"><polygon points=\"270,30 30,90 190,190\" fill=\"#f2c4cf\" stroke=\"#b31942\" stroke-width=\"2\"/><polygon points=\"30,30 30,190 270,190 270,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"18\" y=\"24\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄱ</text><text x=\"18\" y=\"202\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄴ</text><text x=\"282\" y=\"202\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄷ</text><text x=\"282\" y=\"24\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄹ</text><text x=\"16\" y=\"90\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㅁ</text><text x=\"190\" y=\"206\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㅂ</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "한 변이 10 cm인 정사각형 안에 그림과 같이 합동인 직각삼각형 4개를 놓았더니 가운데에 색칠한 정사각형이 생겼습니다. 직각삼각형의 직각을 낀 두 변의 길이가 3 cm, 7 cm일 때, 색칠한 정사각형의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "58"
+  ],
+  "explanation": "큰 정사각형의 넓이 100 cm²에서 직각삼각형 4개의 넓이 3 × 7 ÷ 2 × 4 = 42(cm²)를 빼면 58 cm²입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"290\" height=\"285\" font-family=\"sans-serif\"><polygon points=\"25,265 265,265 265,25 25,25\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"97,265 265,193 193,25 25,97\" fill=\"#f2c4cf\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"61\" y=\"279\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">3 cm</text><text x=\"181\" y=\"279\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">7 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "가로 10 cm, 세로 6 cm, 높이 4 cm인 직육면체 모양의 나무토막을 가로, 세로, 높이 방향으로 각각 한 번씩, 모두 세 번 면과 평행하게 잘라 작은 직육면체 8개로 나누었습니다. 작은 직육면체 8개의 겉넓이의 합은 처음 나무토막의 겉넓이보다 몇 cm² 늘어납니까?",
+  "choices": [
+   "248"
+  ],
+  "explanation": "한 번 자를 때마다 자른 면과 같은 넓이의 면이 2개 새로 생깁니다. (6 × 4 + 10 × 4 + 10 × 6) × 2 = 124 × 2 = 248(cm²) 늘어납니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "다섯 사람의 몸무게의 평균을 구했습니다. 가장 무거운 사람을 빼고 네 사람의 평균을 구하면 처음 평균보다 2 kg 줄어들고, 가장 가벼운 사람을 빼고 네 사람의 평균을 구하면 처음 평균보다 3 kg 늘어납니다. 가장 무거운 사람과 가장 가벼운 사람의 몸무게의 차는 몇 kg입니까?",
+  "choices": [
+   "20"
+  ],
+  "explanation": "처음 평균을 □ kg이라 하면 가장 무거운 사람은 5 × □ − 4 × (□ − 2) = □ + 8, 가장 가벼운 사람은 5 × □ − 4 × (□ + 3) = □ − 12입니다. 차는 20 kg입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "한 모서리가 3 cm인 정육면체의 모서리 몇 개를 잘라 펼쳐서 한 덩어리로 이어진 전개도를 만들었습니다. 전개도의 모양은 여러 가지가 될 수 있습니다. 어떤 모양의 전개도를 만들더라도 그 둘레는 항상 같습니다. 전개도의 둘레는 몇 cm입니까?",
+  "choices": [
+   "42"
+  ],
+  "explanation": "정육면체의 모서리 12개 중 전개도에서 이어져 있는 모서리는 정사각형 6개를 한 덩어리로 잇는 5개이고, 나머지 7개는 잘린 모서리로 전개도의 둘레에 2번씩 나타납니다. 둘레는 3 × 14 = 42(cm)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "어떤 자연수의 가장 큰 약수와 두 번째로 큰 약수의 합이 63입니다. 이 자연수의 약수를 모두 더하면 얼마입니까?",
+  "choices": [
+   "96"
+  ],
+  "explanation": "가장 큰 약수는 자기 자신이고, 두 번째로 큰 약수는 자기 자신을 가장 작은 (1이 아닌) 약수로 나눈 수입니다. 이를 만족하는 수는 42(42 + 21 = 63)이고, 42의 약수의 합은 1 + 2 + 3 + 6 + 7 + 14 + 21 + 42 = 96입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "4/7에 곱해도, 6/35에 곱해도 계산 결과가 자연수가 되는 분수 중에서 가장 작은 분수를 기약분수로 나타내었을 때, 분모와 분자의 합을 구하시오.",
+  "choices": [
+   "37"
+  ],
+  "explanation": "구하는 분수의 분자는 7과 35의 공배수, 분모는 4와 6의 공약수여야 합니다. 가장 작은 분수는 35/2이므로 2 + 35 = 37입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "숫자 카드 2, 3, 5, 7을 한 번씩 모두 사용하여 진분수 두 개를 만들어 더하려고 합니다. 계산 결과가 가장 작을 때의 값을 기약분수로 나타내면 ㉠/㉡입니다. ㉠ + ㉡의 값을 구하시오.",
+  "choices": [
+   "64"
+  ],
+  "explanation": "작은 숫자 2, 3을 분자에, 큰 숫자 5, 7을 분모에 놓아야 하고, 2/5 + 3/7 = 29/35, 2/7 + 3/5 = 31/35이므로 가장 작은 값은 29/35입니다. 29 + 35 = 64입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 14,
+  "kind": "num",
+  "stem": "1부터 30까지의 각 자연수에 대하여 약수의 개수를 구했습니다. 예를 들어 1의 약수는 1개, 6의 약수는 4개입니다. 이렇게 구한 30개의 수를 모두 더하면 얼마입니까?",
+  "choices": [
+   "111"
+  ],
+  "explanation": "약수의 개수를 모두 더한 값은 1부터 30까지의 수 중 1의 배수, 2의 배수, …, 30의 배수의 개수를 모두 더한 값과 같습니다. 30 + 15 + 10 + 7 + 6 + 5 + 4 + 3 + 3 + 3 + 2 × 5 + 1 × 15 = 111입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "그림과 같이 가로, 세로로 같은 간격으로 놓인 점 9개가 있습니다. 이 중 세 점을 꼭짓점으로 하는 삼각형을 모두 그릴 때, 서로 합동이 아닌 삼각형은 모두 몇 가지입니까?",
+  "choices": [
+   "8"
+  ],
+  "explanation": "삼각형을 세 변의 길이에 따라 분류하면 서로 합동이 아닌 것은 점 사이 간격을 1로 볼 때 넓이가 1/2인 것 2가지, 1인 것 3가지, 3/2인 것 1가지, 2인 것 2가지로 모두 8가지입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 240\" width=\"260\" height=\"240\" font-family=\"sans-serif\"><circle cx=\"40\" cy=\"30\" r=\"6\" fill=\"#000\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"120\" r=\"6\" fill=\"#000\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"210\" r=\"6\" fill=\"#000\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"30\" r=\"6\" fill=\"#000\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"120\" r=\"6\" fill=\"#000\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"210\" r=\"6\" fill=\"#000\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"30\" r=\"6\" fill=\"#000\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"120\" r=\"6\" fill=\"#000\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"210\" r=\"6\" fill=\"#000\" stroke=\"none\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "자기 자신이 자기 약수의 개수의 3배와 같은 자연수가 있습니다. 예를 들어 9의 약수는 1, 3, 9의 3개이고 9 = 3 × 3입니다. 이러한 자연수를 모두 더하면 얼마입니까?",
+  "choices": [
+   "51"
+  ],
+  "explanation": "약수를 곱이 그 수가 되는 두 수끼리 짝 지으면 짝의 작은 수 □는 □ × □가 그 수 이하이므로, 그 수가 36보다 크면 약수의 개수의 3배가 그 수에 미치지 못합니다. 36 이하에서 찾으면 9(약수 3개), 18(약수 6개), 24(약수 8개)뿐이므로 합은 51입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "자연수의 약수 중 가장 큰 홀수를 그 수의 \"홀수 대표\"라고 부르기로 합니다. 예를 들어 12의 홀수 대표는 3, 7의 홀수 대표는 7, 16의 홀수 대표는 1입니다. 1부터 64까지 각 자연수의 홀수 대표를 모두 더하면 얼마입니까?",
+  "choices": [
+   "1366"
+  ],
+  "explanation": "1부터 64까지의 홀수는 자기 자신이 홀수 대표이므로 그 합은 1 + 3 + … + 63 = 1024이고, 짝수 2, 4, …, 64의 홀수 대표는 1, 2, …, 32의 홀수 대표와 같습니다. 이렇게 계속하면 1024 + 256 + 64 + 16 + 4 + 1 + 1 = 1366입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "그림은 한 변이 12 cm인 정사각형 ㄱㄴㄷㄹ입니다. 점 ㅁ은 변 ㄴㄷ의 가운데 점이고, 선분 ㄱㅁ과 대각선 ㄴㄹ이 만나는 점을 ㅂ이라고 합니다. 색칠한 삼각형 ㄱㄴㅂ의 넓이는 몇 cm²입니까?",
+  "choices": [
+   "24"
+  ],
+  "explanation": "삼각형 ㄱㅂㄹ과 삼각형 ㅁㅂㄴ은 모양이 같고 변 ㄱㄹ이 선분 ㄴㅁ의 2배이므로, 점 ㅂ은 대각선 ㄴㄹ을 1 : 2로 나눕니다. 삼각형 ㄱㄴㅂ의 넓이는 삼각형 ㄱㄴㄹ의 넓이 72 cm²의 1/3인 24 cm²입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 270\" width=\"280\" height=\"270\" font-family=\"sans-serif\"><polygon points=\"30,29 30,245 102,173\" fill=\"#f2c4cf\" stroke=\"#b31942\" stroke-width=\"2\"/><polygon points=\"30,29 30,245 246,245 246,29\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"29\" x2=\"138\" y2=\"245\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"245\" x2=\"246\" y2=\"29\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"18\" y=\"23\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄱ</text><text x=\"18\" y=\"257\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄴ</text><text x=\"258\" y=\"257\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄷ</text><text x=\"258\" y=\"23\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㄹ</text><text x=\"138\" y=\"261\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㅁ</text><text x=\"118\" y=\"177\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"middle\">ㅂ</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "그림과 같이 직사각형을 크기가 모두 다른 정사각형 9개로 빈틈없이 나누었습니다. 색칠한 가장 작은 정사각형의 한 변이 1 cm이고, ㉮ 정사각형의 한 변이 4 cm일 때, 큰 직사각형의 둘레는 몇 cm입니까?",
+  "choices": [
+   "130"
+  ],
+  "explanation": "㉮의 오른쪽 위 정사각형의 한 변을 □ cm라 하면 다른 정사각형의 한 변은 □ + 1, □ + 2, □ + 3, □ + 7, □ + 11, □ × 2 + 1로 나타낼 수 있고, 왼쪽 위 정사각형의 변에서 □ + 11 = (□ × 2 + 1) + (□ − 4)이므로 □ = 7입니다. 큰 직사각형은 가로 18 + 15 = 33(cm), 세로 18 + 14 = 32(cm)이므로 둘레는 130 cm입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 335\" width=\"355\" height=\"335\" font-family=\"sans-serif\"><rect x=\"20\" y=\"15\" width=\"171\" height=\"171\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"191\" y=\"15\" width=\"142.5\" height=\"142.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"191\" y=\"157.5\" width=\"66.5\" height=\"66.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"257.5\" y=\"157.5\" width=\"76\" height=\"76\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"153\" y=\"186\" width=\"38\" height=\"38\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"248\" y=\"224\" width=\"9.5\" height=\"9.5\" fill=\"#b31942\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"153\" y=\"224\" width=\"95\" height=\"95\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"248\" y=\"233.5\" width=\"85.5\" height=\"85.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"20\" y=\"186\" width=\"133\" height=\"133\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"172\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" dominant-baseline=\"middle\">㉮</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "1부터 차례로 자연수를 늘어놓되, 3의 배수와 5의 배수는 모두 빼고 1, 2, 4, 7, 8, 11, 13, 14, 16, …과 같이 늘어놓았습니다. 100번째에 놓이는 수를 구하시오.",
+  "choices": [
+   "187"
+  ],
+  "explanation": "1부터 15까지 중 남는 수는 1, 2, 4, 7, 8, 11, 13, 14의 8개이고 15개마다 되풀이됩니다. 100 = 8 × 12 + 4이므로 100번째 수는 15 × 12 + 7 = 187입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "네 자리 수 중에서 각 자리 숫자를 모두 곱한 값과 모두 더한 값이 같은 수는 모두 몇 개입니까? (예: 1124는 1 × 1 × 2 × 4 = 8, 1 + 1 + 2 + 4 = 8)",
+  "choices": [
+   "12"
+  ],
+  "explanation": "0이 있으면 곱이 0이 되어 안 됩니다. 네 숫자를 따져 보면 1, 1, 2, 4로 이루어진 경우만 가능하고, 이 숫자들을 늘어놓는 방법은 12가지이므로 12개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "합이 20이 되도록 자연수 몇 개를 고르고(같은 수를 여러 번 골라도 됩니다), 고른 수를 모두 곱하려고 합니다. 곱이 가장 클 때의 값을 구하시오.",
+  "choices": [
+   "1458"
+  ],
+  "explanation": "5 이상의 수는 2와 3으로 쪼개면 곱이 커지고, 2를 세 번 쓰는 것보다 3을 두 번 쓰는 것이 곱이 큽니다. 따라서 20 = 3 × 6 + 2로 나누어 3을 6번, 2를 1번 쓰면 곱은 729 × 2 = 1458로 가장 큽니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "한 모서리가 1 cm인 정육면체 24개를 빈틈없이 쌓아 직육면체 한 개를 만들려고 합니다. 만들 수 있는 직육면체 중 겉넓이가 가장 작은 것의 겉넓이는 몇 cm²입니까?",
+  "choices": [
+   "52"
+  ],
+  "explanation": "가로, 세로, 높이의 곱이 24인 경우 중 세 길이가 비슷할수록 겉넓이가 작습니다. 2 × 3 × 4일 때 (6 + 12 + 8) × 2 = 52(cm²)로 가장 작습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "1번부터 100번까지 번호가 붙은 전등 100개가 모두 꺼져 있습니다. 먼저 번호가 3의 배수인 전등의 스위치를 모두 한 번씩 누르고, 다음에 4의 배수인 전등의 스위치를 모두 한 번씩 누르고, 마지막으로 5의 배수인 전등의 스위치를 모두 한 번씩 눌렀습니다. 스위치를 누를 때마다 꺼진 전등은 켜지고 켜진 전등은 꺼집니다. 마지막에 켜져 있는 전등은 모두 몇 개입니까?",
+  "choices": [
+   "44"
+  ],
+  "explanation": "3, 4, 5의 배수 중 정확히 1개 또는 3개의 배수인 번호의 전등이 켜집니다. 3의 배수 33개, 4의 배수 25개, 5의 배수 20개, 12의 배수 8개, 15의 배수 6개, 20의 배수 5개, 60의 배수 1개이므로 (33 + 25 + 20) − 2 × (8 + 6 + 5) + 4 × 1 = 44(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "분모와 분자를 곱하면 360이 되는 진분수 중에서 기약분수는 모두 몇 개입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "360 = 8 × 9 × 5이고, 기약분수가 되려면 8, 9, 5를 각각 통째로 분자나 분모 중 한쪽에 보내야 합니다. 나누는 방법은 8가지이고 그중 분자가 분모보다 작은 것은 1/360, 5/72, 8/45, 9/40의 4개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 15,
+  "kind": "num",
+  "stem": "어느 반 학생 40명은 모두 가, 나, 다 세 동아리 중 적어도 한 동아리에 가입하였습니다. 가 동아리 회원은 30명, 나 동아리 회원은 32명, 다 동아리 회원은 35명입니다. 세 동아리에 모두 가입한 학생은 적어도 몇 명입니까?",
+  "choices": [
+   "17"
+  ],
+  "explanation": "세 동아리 회원 수의 합 97은 한 동아리만 가입한 학생은 1번, 두 동아리는 2번, 세 동아리는 3번 센 것입니다. 세 동아리에 모두 가입한 학생을 □명이라 하면 두 동아리에 가입한 학생은 57 − 2 × □명이고, 전체가 40명이므로 □ ≥ 17입니다. 실제로 17명일 때 두 동아리만 가입한 학생을 5, 8, 10명으로 하면 조건이 맞습니다."
+ }
+]
