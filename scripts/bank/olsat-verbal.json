@@ -241,7 +241,7 @@
   "exam_type": "OLSAT",
   "section": "verbal",
   "difficulty": 1,
-  "stem": "We go to the park. Which sentence has the words in the right order?",
+  "stem": "Which sentence has the words in the right order?",
   "choices": [
    "Go we the park to.",
    "To go park we the.",
@@ -1131,7 +1131,7 @@
    "My brother soccer plays after school."
   ],
   "answer": 2,
-  "explanation": "Only the first sentence puts the subject, verb, and object in an order that makes sense."
+  "explanation": "Only \"My brother plays soccer after school.\" puts the subject, verb, and object in an order that makes sense."
  },
  {
   "exam_type": "OLSAT",
@@ -1174,7 +1174,7 @@
   ],
   "answer": 1,
   "explanation": "The order is: mix, pour into a pan, bake, eat. Baking comes third.",
-  "passage": "A. Then she poured the batter into a pan.\nB. First, Rosa mixed flour, eggs, and milk.\nC. Finally, the family ate the warm cake.\nD. Next, she baked it for thirty minutes."
+  "passage": "1. Then she poured the batter into a pan.\n2. First, Rosa mixed flour, eggs, and milk.\n3. Finally, the family ate the warm cake.\n4. Next, she baked it for thirty minutes."
  },
  {
   "exam_type": "OLSAT",
@@ -2057,7 +2057,7 @@
   ],
   "answer": 0,
   "explanation": "The life cycle goes egg, caterpillar, chrysalis, butterfly, so the chrysalis sentence is third.",
-  "passage": "A. The caterpillar then forms a chrysalis around itself.\nB. A butterfly begins life as a tiny egg on a leaf.\nC. Finally, an adult butterfly breaks out and spreads its wings.\nD. When the egg hatches, a hungry caterpillar crawls out."
+  "passage": "1. The caterpillar then forms a chrysalis around itself.\n2. A butterfly begins life as a tiny egg on a leaf.\n3. Finally, an adult butterfly breaks out and spreads its wings.\n4. When the egg hatches, a hungry caterpillar crawls out."
  },
  {
   "exam_type": "OLSAT",
@@ -2072,7 +2072,7 @@
   ],
   "answer": 0,
   "explanation": "The sun heats the water first; then the warm water turns into vapor, which forms clouds and later falls as rain.",
-  "passage": "A. The water vapor rises and cools, forming clouds.\nB. The sun heats water in lakes and oceans.\nC. When the clouds grow heavy, the water falls as rain.\nD. As it warms, some of the water turns into vapor."
+  "passage": "1. The water vapor rises and cools, forming clouds.\n2. The sun heats water in lakes and oceans.\n3. When the clouds grow heavy, the water falls as rain.\n4. As it warms, some of the water turns into vapor."
  },
  {
   "exam_type": "OLSAT",
@@ -2087,7 +2087,7 @@
   ],
   "answer": 2,
   "explanation": "The alarm failed, she woke late, she missed the train, and finally she had to wait for the next one.",
-  "passage": "A. By the time she reached the station, the train had already left.\nB. Maya's alarm clock did not ring on Monday morning.\nC. She woke up late and rushed to get dressed.\nD. She would have to wait an hour for the next one."
+  "passage": "1. By the time she reached the station, the train had already left.\n2. Maya's alarm clock did not ring on Monday morning.\n3. She woke up late and rushed to get dressed.\n4. She would have to wait an hour for the next one."
  },
  {
   "exam_type": "OLSAT",
@@ -2102,7 +2102,7 @@
   ],
   "answer": 3,
   "explanation": "The order is mix, let rise and shape, bake, then slice, so baking is third.",
-  "passage": "A. After it cools, cut the bread into slices.\nB. Mix the flour, yeast, and water into a dough.\nC. Bake the loaf for forty minutes.\nD. Let the dough rise for an hour before shaping it into a loaf."
+  "passage": "1. After it cools, cut the bread into slices.\n2. Mix the flour, yeast, and water into a dough.\n3. Bake the loaf for forty minutes.\n4. Let the dough rise for an hour before shaping it into a loaf."
  },
  {
   "exam_type": "OLSAT",
@@ -2117,7 +2117,7 @@
   ],
   "answer": 0,
   "explanation": "Theo finds the ball first, then brings it to the park; only after that do other kids join and a game begins.",
-  "passage": "A. Soon, other kids at the park wanted to join in.\nB. Theo found an old kickball in his garage.\nC. He brought it to the park and started kicking it against a wall.\nD. By evening, twelve children were playing a full game."
+  "passage": "1. Soon, other kids at the park wanted to join in.\n2. Theo found an old kickball in his garage.\n3. He brought it to the park and started kicking it against a wall.\n4. By evening, twelve children were playing a full game."
  },
  {
   "exam_type": "OLSAT",
@@ -2132,7 +2132,7 @@
   ],
   "answer": 3,
   "explanation": "Jada asks a question, sets up the plants, measures them daily, and then sees the result after two weeks.",
-  "passage": "A. Every day, she measured how tall each plant had grown.\nB. Jada wondered whether plants grow better in sunlight or in shade.\nC. After two weeks, the plant by the window was twice as tall.\nD. She placed one bean plant by a window and another in a dark closet."
+  "passage": "1. Every day, she measured how tall each plant had grown.\n2. Jada wondered whether plants grow better in sunlight or in shade.\n3. After two weeks, the plant by the window was twice as tall.\n4. She placed one bean plant by a window and another in a dark closet."
  },
  {
   "exam_type": "OLSAT",
@@ -3047,7 +3047,7 @@
   ],
   "answer": 1,
   "explanation": "The bee returns to the hive, dances, the dance gives directions, and then the other bees fly to the flowers.",
-  "passage": "A. This dance tells the other bees the direction and distance to the food.\nB. When a honeybee finds a good patch of flowers, it returns to the hive.\nC. There, it performs a special \"waggle dance.\"\nD. The other bees then fly straight to the flowers."
+  "passage": "1. This dance tells the other bees the direction and distance to the food.\n2. When a honeybee finds a good patch of flowers, it returns to the hive.\n3. There, it performs a special \"waggle dance.\"\n4. The other bees then fly straight to the flowers."
  },
  {
   "exam_type": "OLSAT",
