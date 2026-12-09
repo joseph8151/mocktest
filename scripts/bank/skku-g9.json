@@ -1,0 +1,1899 @@
+[
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "√(540×n)이 자연수가 되도록 하는 가장 작은 자연수 n의 값을 구하시오.",
+  "choices": [
+   "15"
+  ],
+  "explanation": "540 = 2²×3³×5이므로 지수가 모두 짝수가 되려면 3×5를 곱해야 합니다. 따라서 가장 작은 n은 15입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "√(200 − n)이 자연수가 되도록 하는 자연수 n은 모두 몇 개입니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "200 − n은 1 이상 199 이하의 제곱수여야 하므로 1², 2², …, 14²의 14개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "자연수 n에 대하여 √n의 정수 부분을 f(n)이라 할 때, f(1) + f(2) + f(3) + … + f(50)의 값을 구하시오.",
+  "choices": [
+   "217"
+  ],
+  "explanation": "f(n) = k인 n은 k²부터 (k+1)² − 1까지 2k + 1개입니다. 따라서 1×3 + 2×5 + 3×7 + 4×9 + 5×11 + 6×13 + 7×2 = 217입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "100² − 99² + 98² − 97² + … + 2² − 1²의 값을 구하시오.",
+  "choices": [
+   "5050"
+  ],
+  "explanation": "(2k)² − (2k − 1)² = 2k + (2k − 1)이므로 전체 값은 1 + 2 + … + 100 = 5050입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "두 실수 x, y에 대하여 x + y = 7, xy = 5일 때, x³ + y³의 값을 구하시오.",
+  "choices": [
+   "238"
+  ],
+  "explanation": "x³ + y³ = (x + y)³ − 3xy(x + y) = 343 − 105 = 238입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "양수 x에 대하여 x − 1/x = 3일 때, x⁴ + 1/x⁴의 값을 구하시오.",
+  "choices": [
+   "119"
+  ],
+  "explanation": "x² + 1/x² = 3² + 2 = 11이고, x⁴ + 1/x⁴ = 11² − 2 = 119입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "x에 대한 이차방정식 x² − ax + 56 = 0의 두 근이 연속하는 두 자연수일 때, 상수 a의 값을 구하시오.",
+  "choices": [
+   "15"
+  ],
+  "explanation": "두 근을 n, n + 1이라 하면 n(n + 1) = 56에서 n = 7입니다. 두 근이 7, 8이므로 a = 7 + 8 = 15입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "이차방정식 x² − 5x + 3 = 0의 두 근을 α, β라 할 때, (α² + 1)(β² + 1)의 값을 구하시오.",
+  "choices": [
+   "29"
+  ],
+  "explanation": "α + β = 5, αβ = 3이므로 α² + β² = 25 − 6 = 19입니다. (α² + 1)(β² + 1) = (αβ)² + (α² + β²) + 1 = 9 + 19 + 1 = 29입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "이차함수 y = x² − 2ax + a² + 2a − 3의 그래프의 꼭짓점이 직선 y = x + 5 위에 있을 때, 상수 a의 값을 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "y = (x − a)² + 2a − 3이므로 꼭짓점은 (a, 2a − 3)입니다. 2a − 3 = a + 5에서 a = 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "∠C = 90°인 직각삼각형 ABC에서 tan A = 3/4일 때, sin A + cos A의 값을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "12"
+  ],
+  "explanation": "세 변의 비가 3 : 4 : 5이므로 sin A = 3/5, cos A = 4/5이고 합은 7/5입니다. 따라서 p + q = 5 + 7 = 12입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "원에 내접하는 사각형 ABCD에서 ∠A : ∠C = 2 : 3이고, ∠B는 ∠D보다 30° 큽니다. ∠B의 크기는 몇 도입니까?",
+  "choices": [
+   "105"
+  ],
+  "explanation": "원에 내접하는 사각형의 대각의 합은 180°이므로 ∠B + ∠D = 180°, ∠B − ∠D = 30°입니다. 따라서 ∠B = 105°입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "네 변량 a, b, c, d의 평균이 5이고 분산이 3일 때, a² + b² + c² + d²의 값을 구하시오.",
+  "choices": [
+   "112"
+  ],
+  "explanation": "분산 = (제곱의 평균) − (평균)²이므로 제곱의 평균은 3 + 25 = 28입니다. 따라서 네 수의 제곱의 합은 4 × 28 = 112입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "서로 다른 두 개의 주사위를 동시에 던질 때, 나오는 두 눈의 수의 합이 소수일 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "17"
+  ],
+  "explanation": "합이 2, 3, 5, 7, 11인 경우는 1 + 2 + 4 + 6 + 2 = 15가지이므로 확률은 15/36 = 5/12입니다. 따라서 p + q = 17입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "각 자리의 숫자의 합이 10인 세 자리 자연수는 모두 몇 개입니까?",
+  "choices": [
+   "54"
+  ],
+  "explanation": "백의 자리가 a(1~9)이면 나머지 두 자리 합이 10 − a이고, 그 방법은 11 − a가지입니다. 10 + 9 + … + 2 = 54개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "7²⁰²⁶ + 3²⁰²⁶의 일의 자리의 숫자를 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "7과 3의 거듭제곱의 일의 자리는 4개씩 반복되고 2026을 4로 나눈 나머지는 2이므로 각각 9, 9입니다. 9 + 9 = 18이므로 일의 자리 숫자는 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "720의 약수 중에서 어떤 자연수의 제곱이 되는 수는 모두 몇 개입니까?",
+  "choices": [
+   "6"
+  ],
+  "explanation": "720 = 2⁴×3²×5이므로 제곱수인 약수는 2의 지수 0, 2, 4와 3의 지수 0, 2를 고른 3 × 2 = 6개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "올해 어머니의 나이는 딸의 나이의 4배입니다. 몇 년 후에는 어머니의 나이가 딸의 나이의 2배가 되고, 그때 두 사람의 나이의 합은 72살입니다. 올해 어머니의 나이는 몇 살입니까?",
+  "choices": [
+   "32"
+  ],
+  "explanation": "딸의 나이를 d, t년 후라 하면 4d + t = 2(d + t)에서 t = 2d이고, 5d + 2t = 9d = 72에서 d = 8입니다. 어머니는 올해 32살입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "좌표평면에서 원점을 중심으로 하고 반지름의 길이가 √65인 원 위에 있는 점 중에서 x좌표와 y좌표가 모두 정수인 점은 모두 몇 개입니까?",
+  "choices": [
+   "16"
+  ],
+  "explanation": "65 = 1² + 8² = 4² + 7²이므로 (±1, ±8), (±8, ±1), (±4, ±7), (±7, ±4)의 16개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "(√3 + 1)/(√3 − 1)의 정수 부분을 a, 소수 부분을 b라 할 때, a² + (b + 1)²의 값을 구하시오.",
+  "choices": [
+   "12"
+  ],
+  "explanation": "분모를 유리화하면 2 + √3 ≈ 3.73이므로 a = 3, b = √3 − 1입니다. a² + (b + 1)² = 9 + 3 = 12입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "하루(24시간) 동안 시계의 시침과 분침이 이루는 각의 크기가 정확히 90°가 되는 경우는 모두 몇 번입니까?",
+  "choices": [
+   "44"
+  ],
+  "explanation": "분침은 시침보다 1분에 5.5°씩 더 돌므로 12시간 동안 시침을 22번 앞지르고, 한 바퀴마다 직각이 2번 생깁니다. 12시간에 22번, 하루에 44번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "2027년 1월 1일은 금요일입니다. 2027년 한 해 동안 13일이 금요일인 달은 모두 몇 개입니까?",
+  "choices": [
+   "1"
+  ],
+  "explanation": "1월 13일은 수요일이고, 각 달의 13일의 요일을 차례로 구하면 금요일인 것은 8월 13일 하나뿐입니다. 따라서 1개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "3×3 모양의 9개의 칸에 1부터 9까지의 자연수를 한 번씩 써넣어 가로, 세로, 대각선에 있는 세 수의 합이 모두 같도록 만들려고 합니다. 만들 수 있는 서로 다른 배열은 모두 몇 가지입니까? (돌리거나 뒤집어서 같아지는 배열도 서로 다른 것으로 봅니다.)",
+  "choices": [
+   "8"
+  ],
+  "explanation": "합은 15이고 가운데는 반드시 5이며, 마방진은 본질적으로 하나뿐입니다. 이를 돌리고 뒤집은 8가지가 모두 다른 배열이므로 8가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "모양과 크기가 같은 동전 81개 중 1개만 다른 동전보다 가벼운 가짜입니다. 양팔 저울만 사용하여 가짜 동전을 반드시 찾아내려면 저울을 최소 몇 번 사용해야 합니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "저울을 한 번 쓰면 결과가 세 가지이므로 후보를 최대 1/3로 줄일 수 있습니다. 3⁴ = 81이므로 최소 4번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "그림과 같은 바둑판 모양의 길에서 A 지점부터 B 지점까지 가장 짧은 길로 가려고 합니다. ● 표시한 교차로 P는 공사 중이라 지날 수 없을 때, 갈 수 있는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "17"
+  ],
+  "explanation": "전체 최단 경로는 7개의 이동 중 위쪽 3번을 고르는 35가지이고, P를 지나는 경로는 3 × 6 = 18가지입니다. 따라서 35 − 18 = 17가지입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 240\" width=\"350\" height=\"240\" font-family=\"sans-serif\"><line x1=\"50\" y1=\"210\" x2=\"50\" y2=\"30\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"30\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"170\" y1=\"210\" x2=\"170\" y2=\"30\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"230\" y1=\"210\" x2=\"230\" y2=\"30\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"290\" y1=\"210\" x2=\"290\" y2=\"30\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"50\" y1=\"210\" x2=\"290\" y2=\"210\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"50\" y1=\"150\" x2=\"290\" y2=\"150\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"50\" y1=\"90\" x2=\"290\" y2=\"90\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"50\" y1=\"30\" x2=\"290\" y2=\"30\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"150\" r=\"7\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"184\" y=\"164\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">P</text><circle cx=\"50\" cy=\"210\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"34\" y=\"222\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><circle cx=\"290\" cy=\"30\" r=\"3.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"306\" y=\"18\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "x에 대한 이차식 x² + kx + 24가 계수가 모두 정수인 두 일차식의 곱으로 인수분해되도록 하는 정수 k는 모두 몇 개입니까?",
+  "choices": [
+   "8"
+  ],
+  "explanation": "곱이 24인 두 정수의 합이 k이므로 k = ±25, ±14, ±11, ±10입니다. 따라서 8개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "이차함수 y = x² − 4x − 12의 그래프가 x축과 만나는 두 점을 A, B, 꼭짓점을 C라 할 때, 삼각형 ABC의 넓이를 구하시오.",
+  "choices": [
+   "64"
+  ],
+  "explanation": "x² − 4x − 12 = (x + 2)(x − 6)이므로 AB = 8이고, 꼭짓점은 (2, −16)입니다. 넓이는 8 × 16 ÷ 2 = 64입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "다섯 개의 자연수의 평균은 7, 중앙값은 8이고, 최빈값은 9 하나뿐입니다. 다섯 수 중 가장 작은 수가 될 수 있는 값을 모두 더하면 얼마입니까?",
+  "choices": [
+   "9"
+  ],
+  "explanation": "크기순으로 a ≤ b ≤ 8 ≤ 9 ≤ 9이고 a + b = 9입니다. 최빈값이 9 하나뿐이려면 a ≠ b, b ≠ 8이어야 하므로 (a, b) = (2, 7), (3, 6), (4, 5)이고 2 + 3 + 4 = 9입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "네 자리 자연수 7□2□가 36의 배수가 되도록 두 개의 □ 안에 숫자를 써넣는 방법은 모두 몇 가지입니까? (두 □ 안의 숫자는 같아도 됩니다.)",
+  "choices": [
+   "4"
+  ],
+  "explanation": "4의 배수이려면 끝 두 자리 2□에서 □는 0, 4, 8이고, 9의 배수이려면 각 자리 합 9 + □ + □가 9의 배수여야 합니다. (□, □) = (0, 0), (9, 0), (5, 4), (1, 8)의 4가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "두 소수 p, q에 대하여 p + q = 99일 때, pq의 값을 구하시오.",
+  "choices": [
+   "194"
+  ],
+  "explanation": "두 소수의 합이 홀수이면 하나는 짝수인 소수 2입니다. 다른 하나는 97이므로 pq = 194입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "√(31 × 32 × 33 × 34 + 1)의 값을 구하시오.",
+  "choices": [
+   "1055"
+  ],
+  "explanation": "n(n + 1)(n + 2)(n + 3) + 1 = (n² + 3n + 1)²입니다. n = 31을 넣으면 961 + 93 + 1 = 1055입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "√(11 + 6√2) + √(11 − 6√2)의 값을 구하시오.",
+  "choices": [
+   "6"
+  ],
+  "explanation": "11 ± 6√2 = (3 ± √2)²이므로 주어진 식은 (3 + √2) + (3 − √2) = 6입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "숫자 카드 0, 1, 2, 3, 4가 한 장씩 있습니다. 이 중 3장을 골라 만들 수 있는 세 자리 짝수는 모두 몇 개입니까?",
+  "choices": [
+   "30"
+  ],
+  "explanation": "일의 자리가 0이면 4 × 3 = 12개, 2 또는 4이면 각각 3 × 3 = 9개입니다. 12 + 9 + 9 = 30개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "동전 한 개를 5번 던질 때, 앞면이 두 번 이상 연속하여 나오는 경우가 있을 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "51"
+  ],
+  "explanation": "앞면이 연속하지 않는 경우는 13가지이므로 구하는 확률은 19/32입니다. 따라서 p + q = 51입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "두 일차함수 y = 2x + 4, y = −x + 7의 그래프와 x축으로 둘러싸인 삼각형의 넓이를 구하시오.",
+  "choices": [
+   "27"
+  ],
+  "explanation": "x절편은 −2와 7이고, 두 직선의 교점은 (1, 6)입니다. 넓이는 9 × 6 ÷ 2 = 27입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "그림의 삼각형 ABC에서 변 DE는 변 BC와 평행하고, AD = 4, DB = 6입니다. 삼각형 ADE의 넓이가 8일 때, 사각형 DBCE의 넓이를 구하시오.",
+  "choices": [
+   "42"
+  ],
+  "explanation": "두 삼각형 ADE와 ABC의 닮음비가 4 : 10 = 2 : 5이므로 넓이의 비는 4 : 25이고, 삼각형 ABC의 넓이는 50입니다. 사각형 DBCE의 넓이는 50 − 8 = 42입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 250\" width=\"350\" height=\"250\" font-family=\"sans-serif\"><polygon points=\"150,25 30,225 320,225\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"102\" y1=\"105\" x2=\"218\" y2=\"105\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"148.3\" y=\"11.1\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"17.4\" y=\"231.2\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"332.8\" y=\"230.6\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"88\" y=\"105\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"232\" y=\"105\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text><text x=\"112\" y=\"65\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text><text x=\"52\" y=\"165\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">6</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "A, B, C, D, E 다섯 사람은 각각 항상 진실만 말하는 사람이거나 항상 거짓만 말하는 사람입니다. A: \"B는 거짓말쟁이야.\" B: \"C는 거짓말쟁이야.\" C: \"D는 거짓말쟁이야.\" D: \"E는 거짓말쟁이야.\" E: \"A와 B는 둘 다 거짓말쟁이야.\" 진실만 말하는 사람은 모두 몇 명입니까?",
+  "choices": [
+   "2"
+  ],
+  "explanation": "A와 B 중 정확히 한 명만 진실을 말하므로 E의 말은 거짓이고, 차례로 D는 진실, C는 거짓, B는 진실, A는 거짓입니다. 진실만 말하는 사람은 B, D의 2명입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "1, 3, 6, 10, 15, …와 같이 n번째 수가 1부터 n까지의 자연수의 합인 수열이 있습니다. 처음으로 1000보다 커지는 수는 몇 번째 수입니까?",
+  "choices": [
+   "45"
+  ],
+  "explanation": "n(n + 1)/2 > 1000에서 44번째 수는 990, 45번째 수는 1035입니다. 따라서 45번째입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "1부터 100까지의 자연수 중에서 2, 3, 5 어느 것으로도 나누어떨어지지 않는 수는 모두 몇 개입니까?",
+  "choices": [
+   "26"
+  ],
+  "explanation": "포함과 배제로 2, 3, 5 중 적어도 하나의 배수는 50 + 33 + 20 − 16 − 10 − 6 + 3 = 74개입니다. 따라서 100 − 74 = 26개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "그림과 같이 한 변의 길이가 12인 정사각형 ABCD에서 점 E는 변 BC의 중점, 점 F는 변 CD의 중점입니다. 삼각형 AEF의 넓이를 구하시오.",
+  "choices": [
+   "54"
+  ],
+  "explanation": "정사각형 넓이 144에서 세 직각삼각형 ABE(36), ECF(18), FDA(36)를 빼면 144 − 90 = 54입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" font-family=\"sans-serif\"><polygon points=\"60,30 60,270 300,270 300,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,30 180,270 300,150\" fill=\"rgba(179,25,66,0.12)\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"48.7\" y=\"18.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"48.7\" y=\"281.3\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"311.3\" y=\"281.3\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"311.3\" y=\"18.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"180\" y=\"288\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text><text x=\"316\" y=\"150\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">F</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "세 변의 길이가 모두 자연수인 직각삼각형 중에서 한 변의 길이가 12인 것은 모두 몇 개입니까? (합동인 삼각형은 한 번만 셉니다.)",
+  "choices": [
+   "4"
+  ],
+  "explanation": "12가 빗변일 수는 없고, 12² = (c − b)(c + b)로 놓으면 (5, 12, 13), (9, 12, 15), (12, 16, 20), (12, 35, 37)의 4개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "그림과 같이 평평한 땅에 수직으로 서 있는 나무의 꼭대기를 지점 A에서 올려본각의 크기는 30°이고, 나무 쪽으로 20 m 걸어간 지점 B에서 올려본각의 크기는 60°입니다. 나무의 높이를 h m라 할 때, h²의 값을 구하시오. (A, B와 나무의 밑동은 한 직선 위에 있고, 눈높이는 생각하지 않습니다.)",
+  "choices": [
+   "300"
+  ],
+  "explanation": "∠ATB = 60° − 30° = 30°이므로 삼각형 ABT는 이등변삼각형이고 BT = 20 m입니다. h = 20 × sin 60° = 10√3이므로 h² = 300입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"340\" height=\"250\" font-family=\"sans-serif\"><line x1=\"10\" y1=\"220\" x2=\"320\" y2=\"220\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"270\" y1=\"220\" x2=\"270\" y2=\"81.4\" stroke=\"#2e7d32\" stroke-width=\"4\"/><line x1=\"30\" y1=\"220\" x2=\"270\" y2=\"81.4\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"190\" y1=\"220\" x2=\"270\" y2=\"81.4\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M66,220 A36,36 0 0 0 61.2,202\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M216,220 A26,26 0 0 0 203,197.5\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"82\" y=\"208\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">30°</text><text x=\"228\" y=\"204\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">60°</text><text x=\"30\" y=\"238\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"190\" y=\"238\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"110\" y=\"238\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">20 m</text><polyline points=\"260,220 260,210 270,210\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "다섯 개의 변량 x, 3, 5, 7, y의 평균이 5이고 분산이 4일 때, xy의 값을 구하시오.",
+  "choices": [
+   "19"
+  ],
+  "explanation": "x + y = 10이고, 제곱의 합 x² + y² = 5 × (4 + 25) − 83 = 62입니다. xy = (100 − 62) ÷ 2 = 19입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "√2 + √8 + √18 + √32 + … + √200 = a√2일 때, 자연수 a의 값을 구하시오. (근호 안의 수는 2×1², 2×2², 2×3², …, 2×10²입니다.)",
+  "choices": [
+   "55"
+  ],
+  "explanation": "√(2k²) = k√2이므로 합은 (1 + 2 + … + 10)√2 = 55√2입니다. 따라서 a = 55입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "그림에서 두 직선 PA, PB는 원 O의 접선이고 두 점 A, B는 접점입니다. ∠APB = 50°이고 점 C가 큰 호 AB 위의 점일 때, ∠ACB의 크기는 몇 도입니까?",
+  "choices": [
+   "65"
+  ],
+  "explanation": "사각형 OAPB에서 ∠OAP = ∠OBP = 90°이므로 ∠AOB = 130°입니다. 원주각 ∠ACB는 중심각의 절반인 65°입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" font-family=\"sans-serif\"><circle cx=\"140\" cy=\"130\" r=\"80\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"329.3\" y1=\"130\" x2=\"173.8\" y2=\"57.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"329.3\" y1=\"130\" x2=\"173.8\" y2=\"202.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"64.8\" y1=\"157.4\" x2=\"173.8\" y2=\"57.5\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"64.8\" y1=\"157.4\" x2=\"173.8\" y2=\"202.5\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"130\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"144\" y=\"146\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">O</text><path d=\"M302.1,117.3 A30,30 0 0 0 302.1,142.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"285.3\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">50°</text><text x=\"180.6\" y=\"43\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"180.6\" y=\"217\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"49.8\" y=\"162.8\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"343.3\" y=\"130\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">P</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "세 변의 길이가 20, 21, 29인 삼각형의 내접원의 반지름의 길이를 구하시오.",
+  "choices": [
+   "6"
+  ],
+  "explanation": "20² + 21² = 29²이므로 직각삼각형이고 넓이는 210입니다. 넓이 = r × (둘레)/2에서 210 = 35r이므로 r = 6입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "길이가 60 m인 울타리로 한쪽이 긴 벽에 붙은 직사각형 모양의 밭을 두르려고 합니다. 벽 쪽에는 울타리를 치지 않고, 벽에 수직인 울타리 하나를 밭 가운데에 더 세워 밭을 두 칸으로 나눕니다. 밭 전체의 넓이의 최댓값은 몇 m²입니까?",
+  "choices": [
+   "300"
+  ],
+  "explanation": "벽에 수직인 울타리 길이를 x라 하면 넓이는 x(60 − 3x) = −3(x − 10)² + 300입니다. 최댓값은 300 m²입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "500원짜리, 100원짜리, 50원짜리 동전이 각각 충분히 많이 있습니다. 이 동전들로 1000원을 만드는 방법은 모두 몇 가지입니까? (사용하지 않는 종류의 동전이 있어도 됩니다.)",
+  "choices": [
+   "18"
+  ],
+  "explanation": "500원짜리가 0개이면 100원짜리 개수 0~10의 11가지, 1개이면 0~5의 6가지, 2개이면 1가지입니다. 모두 18가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "두 자리 자연수 AB와 그 십의 자리 숫자와 일의 자리 숫자를 바꾼 수 BA의 합은 132이고 차는 18입니다. A > B일 때, 두 자리 수 AB를 구하시오.",
+  "choices": [
+   "75"
+  ],
+  "explanation": "AB + BA = 11(A + B) = 132, AB − BA = 9(A − B) = 18이므로 A + B = 12, A − B = 2입니다. A = 7, B = 5이므로 75입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "A, B, C, D, E 다섯 명이 한 줄로 설 때, A와 B는 서로 이웃하고 C는 맨 앞에도 맨 뒤에도 서지 않는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "24"
+  ],
+  "explanation": "A와 B가 이웃하는 경우는 2 × 4! = 48가지이고, 그중 C가 맨 앞 또는 맨 뒤인 경우는 각각 2 × 3! = 12가지입니다. 따라서 48 − 24 = 24가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "함수 f(x) = 2x + 3에 대하여 f(f(f(f(f(0)))))의 값을 구하시오.",
+  "choices": [
+   "93"
+  ],
+  "explanation": "0에서 시작하여 차례로 3, 9, 21, 45, 93이 됩니다. 따라서 값은 93입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "2¹⁰ × 5¹²은 몇 자리 자연수입니까?",
+  "choices": [
+   "12"
+  ],
+  "explanation": "2¹⁰ × 5¹² = (2 × 5)¹⁰ × 5² = 25 × 10¹⁰이므로 12자리 수입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "2¹⁰⁰을 7로 나눈 나머지를 구하시오.",
+  "choices": [
+   "2"
+  ],
+  "explanation": "2³ = 8을 7로 나눈 나머지가 1이므로 2⁹⁹ = (2³)³³을 7로 나눈 나머지는 1입니다. 2¹⁰⁰ = 2 × 2⁹⁹이므로 나머지는 2입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "방정식 3x + 5y = 100을 만족시키는 자연수 x, y의 순서쌍 (x, y)는 모두 몇 개입니까?",
+  "choices": [
+   "6"
+  ],
+  "explanation": "3x = 100 − 5y가 3의 배수여야 하므로 y = 2, 5, 8, 11, 14, 17입니다. 따라서 6개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "축구공 모양의 입체도형은 정오각형 모양의 면 12개와 정육각형 모양의 면 20개로 이루어져 있고, 각 꼭짓점에는 3개의 면이 모입니다. 이 입체도형의 꼭짓점은 모두 몇 개입니까?",
+  "choices": [
+   "60"
+  ],
+  "explanation": "면들의 꼭짓점을 모두 세면 12 × 5 + 20 × 6 = 180개이고, 한 꼭짓점에 3개의 면이 모이므로 180 ÷ 3 = 60개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "√(n² + 40)이 자연수가 되도록 하는 자연수 n의 값을 모두 더하면 얼마입니까?",
+  "choices": [
+   "12"
+  ],
+  "explanation": "m² − n² = (m − n)(m + n) = 40에서 두 인수의 홀짝이 같아야 하므로 (2, 20), (4, 10)입니다. n = 9, 3이므로 합은 12입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "원 위에 10개의 점이 같은 간격으로 놓여 있고, 이웃한 점끼리 이으면 정십각형이 됩니다. 10개의 점 중 3개를 꼭짓점으로 하는 삼각형 중에서 정십각형의 변을 하나도 포함하지 않는 것은 모두 몇 개입니까?",
+  "choices": [
+   "50"
+  ],
+  "explanation": "전체 120개 중 변을 2개 포함하는 것 10개, 변을 정확히 1개 포함하는 것 10 × 6 = 60개를 빼면 120 − 70 = 50개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 25,
+  "kind": "num",
+  "stem": "1부터 100까지의 자연수 중에서 몇 개를 고를 때, 어떻게 고르더라도 합이 101인 두 수가 반드시 포함되려면 최소 몇 개를 골라야 합니까?",
+  "choices": [
+   "51"
+  ],
+  "explanation": "(1, 100), (2, 99), …, (50, 51)의 50쌍에서 한 수씩만 고르면 50개를 골라도 합이 101인 두 수가 없습니다. 51개를 고르면 비둘기집 원리에 의해 반드시 한 쌍이 생기므로 51개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "x에 대한 이차방정식 x² − mx + 2m = 0의 두 근이 모두 정수가 되도록 하는 정수 m의 값을 모두 더하면 얼마입니까?",
+  "choices": [
+   "16"
+  ],
+  "explanation": "두 근을 r, s라 하면 r + s = m, rs = 2m에서 (r − 2)(s − 2) = 4입니다. 가능한 m은 9, 8, 0, −1이므로 합은 16입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "이차방정식 x² − 3x + 1 = 0의 한 근을 α라 할 때, α⁵ + 1/α⁵의 값을 구하시오.",
+  "choices": [
+   "123"
+  ],
+  "explanation": "α + 1/α = 3이므로 α² + 1/α² = 7, α³ + 1/α³ = 27 − 9 = 18입니다. α⁵ + 1/α⁵ = 7 × 18 − 3 = 123입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 이차함수 y = x²의 그래프와 직선 y = x + 6이 두 점 A, B에서 만납니다. 원점 O에 대하여 삼각형 OAB의 넓이를 구하시오. (점 A의 x좌표는 음수입니다.)",
+  "choices": [
+   "15"
+  ],
+  "explanation": "x² = x + 6에서 x = −2, 3이므로 A(−2, 4), B(3, 9)입니다. 직선이 y축과 만나는 점 (0, 6)을 이용하면 넓이는 6 × (3 + 2) ÷ 2 = 15입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 280\" width=\"260\" height=\"280\" font-family=\"sans-serif\"><line x1=\"12\" y1=\"255\" x2=\"240\" y2=\"255\" stroke=\"#777\" stroke-width=\"2\"/><line x1=\"120\" y1=\"262.2\" x2=\"120\" y2=\"7.8\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"236\" y=\"269\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">x</text><text x=\"132\" y=\"11.8\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">y</text><polyline points=\"43.2,9.2 45.8,25.4 48.3,40.9 50.9,55.9 53.4,70.4 56,84.3 58.6,97.7 61.1,110.5 63.7,122.8 66.2,134.6 68.8,145.8 71.4,156.4 73.9,166.5 76.5,176.1 79,185.1 81.6,193.6 84.2,201.5 86.7,208.9 89.3,215.7 91.8,222 94.4,227.7 97,232.9 99.5,237.5 102.1,241.6 104.6,245.2 107.2,248.2 109.8,250.6 112.3,252.5 114.9,253.9 117.4,254.7 120,255 122.6,254.7 125.1,253.9 127.7,252.5 130.2,250.6 132.8,248.2 135.4,245.2 137.9,241.6 140.5,237.5 143,232.9 145.6,227.7 148.2,222 150.7,215.7 153.3,208.9 155.8,201.5 158.4,193.6 161,185.1 163.5,176.1 166.1,166.5 168.6,156.4 171.2,145.8 173.8,134.6 176.3,122.8 178.9,110.5 181.4,97.7 184,84.3 186.6,70.4 189.1,55.9 191.7,40.9 194.2,25.4 196.8,9.2\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"16.8\" y1=\"214.2\" x2=\"216\" y2=\"15\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"120,255 72,159 192,39\" fill=\"rgba(179,25,66,0.12)\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"159\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"58\" y=\"153\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><circle cx=\"192\" cy=\"39\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"207\" y=\"43\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"108\" y=\"269\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">O</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "이차함수 y = x² − 2x + 7의 그래프와 직선 y = 2x + k가 만나도록 하는 정수 k의 최솟값을 구하시오.",
+  "choices": [
+   "3"
+  ],
+  "explanation": "x² − 4x + 7 − k = 0이 실근을 가져야 하므로 판별식 16 − 4(7 − k) ≥ 0, 즉 k ≥ 3입니다. 정수 k의 최솟값은 3입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "삼각형 ABC에서 ∠B = 45°, ∠C = 60°, AB = 6√2입니다. 삼각형 ABC의 넓이가 a + b√3 (a, b는 자연수)일 때, a + b의 값을 구하시오.",
+  "choices": [
+   "24"
+  ],
+  "explanation": "A에서 BC에 수선 AH를 그으면 AH = BH = 6, CH = 6/√3 = 2√3입니다. 넓이는 (6 + 2√3) × 6 ÷ 2 = 18 + 6√3이므로 a + b = 24입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "원에 내접하는 육각형 ABCDEF에서 ∠A = 110°, ∠C = 125°일 때, ∠E의 크기는 몇 도입니까?",
+  "choices": [
+   "125"
+  ],
+  "explanation": "각 내각은 그 꼭짓점의 양옆 두 호를 제외한 호에 대한 원주각이므로 ∠A + ∠C + ∠E = (3 × 360° − 360°) ÷ 2 = 360°입니다. 따라서 ∠E = 360° − 110° − 125° = 125°입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "6명이 원탁에 둘러앉을 때, 특정한 두 사람 A, B가 서로 이웃하지 않게 앉는 방법은 모두 몇 가지입니까? (회전하여 같아지는 것은 같은 방법으로 봅니다.)",
+  "choices": [
+   "72"
+  ],
+  "explanation": "원순열의 수는 5! = 120이고, A와 B가 이웃하는 경우는 4! × 2 = 48가지입니다. 따라서 120 − 48 = 72가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "주머니에 빨간 공 3개와 파란 공 2개가 들어 있습니다. 공을 한 개씩 꺼내어 다시 넣지 않고 모두 꺼낼 때, 파란 공 2개가 빨간 공 3개보다 먼저 모두 나올 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "파란 공이 먼저 모두 나온다는 것은 마지막 공이 빨간 공이라는 뜻입니다. 그 확률은 3/5이므로 p + q = 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "1 × 2 × 3 × … × n의 값의 일의 자리부터 연속하여 0이 정확히 10개 나타나도록 하는 자연수 n은 모두 몇 개입니까?",
+  "choices": [
+   "5"
+  ],
+  "explanation": "끝의 0의 개수는 n/5 + n/25의 정수 부분의 합입니다. 이 값이 10인 n은 45, 46, 47, 48, 49의 5개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "세 자리 자연수 중에서 그 수가 각 자리의 숫자의 합의 19배와 같은 수를 모두 더하면 얼마입니까?",
+  "choices": [
+   "2394"
+  ],
+  "explanation": "100a + 10b + c = 19(a + b + c)에서 9a = b + 2c입니다. 해는 114, 133, 152, 171, 190, 209, 228, 247, 266, 285, 399이고, 이들의 합은 2394입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "연속하는 세 자연수의 제곱의 합이 연속하는 두 자연수의 제곱의 합과 같습니다. 이러한 세 자연수 중 가장 작은 세 수(첫째 수가 가장 작은 경우)의 합을 구하시오.",
+  "choices": [
+   "33"
+  ],
+  "explanation": "작은 수부터 조사하면 10² + 11² + 12² = 365 = 13² + 14²가 처음입니다. 따라서 세 수의 합은 10 + 11 + 12 = 33입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 AB = 8, BC = 10인 직사각형 ABCD를 선분 AE를 접는 선으로 하여 꼭짓점 D가 변 BC 위의 점 F에 오도록 접었습니다. 점 E가 변 CD 위에 있을 때, 삼각형 ECF의 넓이를 구하시오.",
+  "choices": [
+   "6"
+  ],
+  "explanation": "AF = AD = 10이므로 BF = 6, FC = 4입니다. EC = x라 하면 EF = ED = 8 − x이고 x² + 4² = (8 − x)²에서 x = 3이므로 넓이는 3 × 4 ÷ 2 = 6입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"340\" height=\"260\" font-family=\"sans-serif\"><polyline points=\"290,158 290,38 50,38\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"50,38 50,230 290,230 290,158\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"50,38 194,230 290,158\" fill=\"rgba(179,25,66,0.10)\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"50\" y1=\"38\" x2=\"290\" y2=\"158\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"37.5\" y=\"28\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"37.5\" y=\"240\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"302.5\" y=\"240\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"302.5\" y=\"28\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"306\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text><text x=\"194\" y=\"248\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">F</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "2/7 = 1/a + 1/b를 만족시키는 자연수 a, b (a < b)에 대하여 a + b의 값을 구하시오.",
+  "choices": [
+   "32"
+  ],
+  "explanation": "2ab = 7a + 7b를 정리하면 (2a − 7)(2b − 7) = 49입니다. a < b이므로 2a − 7 = 1, 2b − 7 = 49에서 a = 4, b = 28이고 a + b = 32입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 반지름의 길이가 5인 반원 안에 정사각형이 있습니다. 정사각형의 한 변은 반원의 지름 위에 있고, 나머지 두 꼭짓점은 반원의 호 위에 있습니다. 이 정사각형의 넓이를 구하시오.",
+  "choices": [
+   "20"
+  ],
+  "explanation": "정사각형의 한 변을 s라 하면 반원의 중심에서 호 위의 꼭짓점까지의 거리가 5이므로 (s/2)² + s² = 25입니다. s² = 20이므로 넓이는 20입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\" font-family=\"sans-serif\"><path d=\"M30,200 A140,140 0 0 1 310,200 Z\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"107.4,200 232.6,200 232.6,74.8 107.4,74.8\" fill=\"rgba(179,25,66,0.12)\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"200\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170\" y1=\"200\" x2=\"48.8\" y2=\"130\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"94\" y=\"146\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">5</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "1/(√1 + √2) + 1/(√2 + √3) + 1/(√3 + √4) + … + 1/(√99 + √100)의 값을 구하시오.",
+  "choices": [
+   "9"
+  ],
+  "explanation": "1/(√k + √(k + 1)) = √(k + 1) − √k이므로 합은 √100 − √1 = 10 − 1 = 9입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "모든 모서리의 길이가 6인 정사면체의 부피를 V라 할 때, V²의 값을 구하시오.",
+  "choices": [
+   "648"
+  ],
+  "explanation": "밑면의 넓이는 9√3, 높이는 √(6² − (2√3)²) = 2√6이므로 V = 9√3 × 2√6 ÷ 3 = 18√2입니다. V² = 648입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 모선의 길이가 12이고 밑면의 반지름의 길이가 4인 원뿔이 있습니다. 이 원뿔의 전개도에서 옆면인 부채꼴의 중심각의 크기는 몇 도입니까?",
+  "choices": [
+   "120"
+  ],
+  "explanation": "부채꼴의 호의 길이는 밑면의 둘레 8π와 같고 반지름은 12입니다. 중심각은 360° × 8π/(24π) = 120°입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 245\" width=\"300\" height=\"245\" font-family=\"sans-serif\"><path d=\"M80,210 A70,20 0 0 0 220,210\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M80,210 A70,20 0 0 1 220,210\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"150\" y1=\"30\" x2=\"80\" y2=\"210\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"150\" y1=\"30\" x2=\"220\" y2=\"210\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"150\" y1=\"210\" x2=\"220\" y2=\"210\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"150\" cy=\"210\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"185\" y=\"224\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text><text x=\"201\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">12</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "4명이 가위바위보를 한 번 할 때, 승부가 나지 않고 비길 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오. (각자 가위, 바위, 보를 낼 가능성은 같습니다.)",
+  "choices": [
+   "40"
+  ],
+  "explanation": "모두 같은 것을 내는 3가지와 세 가지를 모두 내는 81 − 3 × 2⁴ + 3 = 36가지에서 비기므로 39/81 = 13/27입니다. 따라서 p + q = 40입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "1 g, 3 g, 9 g, 27 g짜리 추가 하나씩 있습니다. 양팔 저울의 양쪽 접시에 추를 자유롭게 올릴 수 있을 때, 한 번의 측정으로 무게를 잴 수 있는 물건의 무게(자연수 g)는 모두 몇 가지입니까?",
+  "choices": [
+   "40"
+  ],
+  "explanation": "각 추를 물건 반대쪽, 물건 쪽, 사용 안 함의 세 가지로 쓰면 1 g부터 1 + 3 + 9 + 27 = 40 g까지 모든 무게를 잴 수 있습니다. 따라서 40가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "두 자리 자연수 중에서 약수가 정확히 6개인 수는 모두 몇 개입니까?",
+  "choices": [
+   "16"
+  ],
+  "explanation": "약수가 6개인 수는 p⁵ 또는 p²q (p, q는 서로 다른 소수) 꼴입니다. 두 자리 수는 32와 12, 18, 20, 28, 44, 45, 50, 52, 63, 68, 75, 76, 92, 98, 99로 16개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "한 모서리의 길이가 5 cm인 정육면체의 겉면에 모두 페인트를 칠한 뒤, 한 모서리의 길이가 1 cm인 정육면체 125개로 잘랐습니다. 페인트가 칠해진 면이 1개 또는 2개인 작은 정육면체는 모두 몇 개입니까?",
+  "choices": [
+   "90"
+  ],
+  "explanation": "한 면만 칠해진 것은 6 × 3² = 54개, 두 면이 칠해진 것은 12 × 3 = 36개입니다. 합은 90개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "좌표평면 위의 세 점 O(0, 0), A(12, 0), B(0, 9)를 꼭짓점으로 하는 삼각형 OAB가 있습니다. 직선 y = ax가 삼각형 OAB를 두 부분으로 나누는데, 점 A를 포함하는 부분의 넓이가 점 B를 포함하는 부분의 넓이의 1/2입니다. a를 기약분수 q/p로 나타낼 때, p + q의 값을 구하시오.",
+  "choices": [
+   "11"
+  ],
+  "explanation": "직선이 AB와 만나는 점을 P라 하면 삼각형 OAP의 넓이가 전체 54의 1/3인 18이므로 P의 y좌표는 3이고 P(8, 3)입니다. a = 3/8이므로 p + q = 11입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "이차방정식 x² − 4x + 1 = 0의 두 근을 α, β라 할 때, (√α + √β)⁴의 값을 구하시오.",
+  "choices": [
+   "36"
+  ],
+  "explanation": "α, β는 모두 양수이고 (√α + √β)² = α + β + 2√(αβ) = 4 + 2 = 6입니다. 따라서 (√α + √β)⁴ = 36입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 ∠C = 90°, AC = 6, BC = 8인 직각삼각형 ABC의 세 변을 각각 지름으로 하는 반원을 그렸습니다. 색칠한 두 초승달 모양의 넓이의 합을 구하시오.",
+  "choices": [
+   "24"
+  ],
+  "explanation": "두 작은 반원의 넓이의 합은 빗변 위 반원의 넓이와 같습니다(피타고라스 정리). 따라서 초승달 넓이의 합은 삼각형의 넓이 6 × 8 ÷ 2 = 24입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" width=\"340\" height=\"280\" font-family=\"sans-serif\"><polygon points=\"110,43 104.8,43.2 99.7,43.8 94.6,44.8 89.6,46.2 84.7,48 80,50.2 75.5,52.7 71.2,55.6 67.1,58.8 63.3,62.3 59.8,66.1 56.6,70.2 53.7,74.5 51.2,79 49,83.7 47.2,88.6 45.8,93.6 44.8,98.7 44.2,103.8 44,109 44.2,114.2 44.8,119.3 45.8,124.4 47.2,129.4 49,134.3 51.2,139 53.7,143.5 56.6,147.8 59.8,151.9 63.3,155.7 67.1,159.2 71.2,162.4 75.5,165.3 80,167.8 84.7,170 89.6,171.8 94.6,173.2 99.7,174.2 104.8,174.8 110,175\" fill=\"rgba(179,25,66,0.25)\" stroke=\"none\" stroke-width=\"2\"/><polygon points=\"110,175 110.3,181.9 111.1,188.8 112.4,195.5 114.3,202.2 116.7,208.7 119.6,215 123,221 126.8,226.7 131.1,232.2 135.8,237.2 140.8,241.9 146.3,246.2 152,250 158,253.4 164.3,256.3 170.8,258.7 177.5,260.6 184.2,261.9 191.1,262.7 198,263 204.9,262.7 211.8,261.9 218.5,260.6 225.2,258.7 231.7,256.3 238,253.4 244,250 249.7,246.2 255.2,241.9 260.2,237.2 264.9,232.2 269.2,226.7 273,221 276.4,215 279.3,208.7 281.7,202.2 283.6,195.5 284.9,188.8 285.7,181.9 286,175\" fill=\"rgba(179,25,66,0.25)\" stroke=\"none\" stroke-width=\"2\"/><polygon points=\"110,43 105.1,50.1 100.8,57.6 97,65.4 93.9,73.4 91.4,81.7 89.6,90.1 88.5,98.7 88,107.3 88.2,116 89.1,124.6 90.7,133.1 92.9,141.4 95.7,149.5 99.2,157.4 103.3,165 108,172.3 113.3,179.2 119,185.6 125.3,191.6 132,197 139.1,201.9 146.6,206.2 154.4,210 162.4,213.1 170.7,215.6 179.1,217.4 187.7,218.5 196.3,219 205,218.8 213.6,217.9 222.1,216.3 230.4,214.1 238.5,211.3 246.4,207.8 254,203.7 261.3,199 268.2,193.7 274.6,188 280.6,181.7 286,175\" fill=\"#fff\" stroke=\"none\" stroke-width=\"2\"/><polyline points=\"110,43 104.8,43.2 99.7,43.8 94.6,44.8 89.6,46.2 84.7,48 80,50.2 75.5,52.7 71.2,55.6 67.1,58.8 63.3,62.3 59.8,66.1 56.6,70.2 53.7,74.5 51.2,79 49,83.7 47.2,88.6 45.8,93.6 44.8,98.7 44.2,103.8 44,109 44.2,114.2 44.8,119.3 45.8,124.4 47.2,129.4 49,134.3 51.2,139 53.7,143.5 56.6,147.8 59.8,151.9 63.3,155.7 67.1,159.2 71.2,162.4 75.5,165.3 80,167.8 84.7,170 89.6,171.8 94.6,173.2 99.7,174.2 104.8,174.8 110,175\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"110,175 110.3,181.9 111.1,188.8 112.4,195.5 114.3,202.2 116.7,208.7 119.6,215 123,221 126.8,226.7 131.1,232.2 135.8,237.2 140.8,241.9 146.3,246.2 152,250 158,253.4 164.3,256.3 170.8,258.7 177.5,260.6 184.2,261.9 191.1,262.7 198,263 204.9,262.7 211.8,261.9 218.5,260.6 225.2,258.7 231.7,256.3 238,253.4 244,250 249.7,246.2 255.2,241.9 260.2,237.2 264.9,232.2 269.2,226.7 273,221 276.4,215 279.3,208.7 281.7,202.2 283.6,195.5 284.9,188.8 285.7,181.9 286,175\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"110,43 105.1,50.1 100.8,57.6 97,65.4 93.9,73.4 91.4,81.7 89.6,90.1 88.5,98.7 88,107.3 88.2,116 89.1,124.6 90.7,133.1 92.9,141.4 95.7,149.5 99.2,157.4 103.3,165 108,172.3 113.3,179.2 119,185.6 125.3,191.6 132,197 139.1,201.9 146.6,206.2 154.4,210 162.4,213.1 170.7,215.6 179.1,217.4 187.7,218.5 196.3,219 205,218.8 213.6,217.9 222.1,216.3 230.4,214.1 238.5,211.3 246.4,207.8 254,203.7 261.3,199 268.2,193.7 274.6,188 280.6,181.7 286,175\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"110,43 286,175 110,175\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"114\" y=\"27\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"302\" y=\"181\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"104\" y=\"193\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><polyline points=\"110,165 120,165 120,175\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "분수 1/7을 소수로 나타낼 때, 소수점 아래 첫째 자리부터 100번째 자리까지의 숫자를 모두 더하면 얼마입니까?",
+  "choices": [
+   "447"
+  ],
+  "explanation": "1/7 = 0.142857142857…이고 한 마디의 합은 27입니다. 100 = 6 × 16 + 4이므로 27 × 16 + (1 + 4 + 2 + 8) = 447입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림의 A, B, C, D, E 다섯 영역을 빨강, 파랑, 노랑, 초록의 4가지 색 중에서 골라 칠하려고 합니다. 경계선을 함께하는 두 영역은 서로 다른 색을 칠하고, 같은 색을 여러 번 써도 되며 쓰지 않는 색이 있어도 됩니다. 칠하는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "72"
+  ],
+  "explanation": "C를 4가지, A를 3가지로 칠합니다. B와 D는 A, C와 다른 두 색 중에서 고르므로, B = D이면 E는 2가지, B ≠ D이면 E는 A와 같은 색 1가지입니다. 4 × 3 × (2 × 2 + 2 × 1) = 72가지입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" font-family=\"sans-serif\"><polygon points=\"30,20 330,20 330,200 30,200\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"240\" y1=\"20\" x2=\"240\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"80\" x2=\"240\" y2=\"80\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"75\" y=\"110\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"180\" y=\"50\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"180\" y=\"110\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"180\" y=\"170\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"285\" y=\"110\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "일정한 속력으로 달리는 기차가 길이 300 m인 다리를 완전히 건너는 데 25초가 걸리고, 길이 800 m인 터널을 지날 때 기차 전체가 터널 안에 완전히 가려져 보이지 않는 시간은 30초입니다. 이 기차의 길이는 몇 m입니까?",
+  "choices": [
+   "200"
+  ],
+  "explanation": "속력을 v, 기차 길이를 L이라 하면 300 + L = 25v, 800 − L = 30v입니다. 더하면 1100 = 55v에서 v = 20 m/초, L = 200 m입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 ∠C = 90°인 직각삼각형 ABC에서 ∠A의 이등분선이 변 BC와 만나는 점을 D라 하면 CD = 3, DB = 5입니다. 삼각형 ABC의 넓이를 구하시오.",
+  "choices": [
+   "24"
+  ],
+  "explanation": "각의 이등분선의 성질에 의해 AC : AB = CD : DB = 3 : 5이므로 AC = 3k, AB = 5k라 하면 (5k)² = (3k)² + 8²에서 k = 2입니다. AC = 6이므로 넓이는 6 × 8 ÷ 2 = 24입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"60,74 268,230 60,230\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"74\" x2=\"138\" y2=\"230\" stroke=\"#b31942\" stroke-width=\"2\"/><polyline points=\"60,220 70,220 70,230\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M60,104 A30,30 0 0 0 73.4,100.8\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M77.9,109.8 A40,40 0 0 0 92,98\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"46\" y=\"74\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"282\" y=\"230\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"46\" y=\"234\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"138\" y=\"248\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"99\" y=\"248\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">3</text><text x=\"203\" y=\"248\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">5</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "한 내각의 크기가 자연수(단위: 도)인 정다각형은 모두 몇 종류입니까?",
+  "choices": [
+   "22"
+  ],
+  "explanation": "정n각형의 한 내각은 180° − 360°/n이므로 n은 360의 약수 중 3 이상인 수입니다. 360의 약수 24개 중 1, 2를 제외한 22종류입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "각 자리의 숫자가 모두 다른 네 자리 자연수 중에서 11의 배수는 모두 몇 개입니까?",
+  "choices": [
+   "504"
+  ],
+  "explanation": "11의 배수 판정법(홀수째 자리 숫자의 합과 짝수째 자리 숫자의 합의 차가 11의 배수)을 이용하여 경우를 나누어 세면 504개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 삼각형 ABC가 원에 내접하고, 점 A에서 원에 그은 접선과 변 BC의 연장선이 점 P에서 만납니다. ∠APB = 30°, ∠BAC = 70°일 때, ∠ABC의 크기는 몇 도입니까?",
+  "choices": [
+   "40"
+  ],
+  "explanation": "접선과 현이 이루는 각의 성질에 의해 ∠PAC = ∠ABC = x입니다. 삼각형 APC에서 ∠ACB = x + 30°이므로 x + (x + 30°) + 70° = 180°에서 x = 40°입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><circle cx=\"140\" cy=\"150\" r=\"95\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"140,55 78.9,222.8 233.6,133.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80\" y1=\"55\" x2=\"384.5\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"233.6\" y1=\"133.5\" x2=\"369.5\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"140\" y=\"39\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"68.7\" y=\"235\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"217.6\" y=\"147.5\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"373.5\" y=\"39\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">P</text><path d=\"M335.5,55 A34,34 0 0 0 340.1,72\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"319.5\" y=\"71\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">30°</text><path d=\"M132.5,75.7 A22,22 0 0 0 156.9,69.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"140\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">70°</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "학생 10명의 수학 점수의 평균은 70점, 표준편차는 6점으로 계산되었습니다. 그런데 두 학생의 점수 60점과 80점이 잘못 기록되었고 실제로는 두 학생 모두 70점이었습니다. 바르게 계산한 표준편차는 몇 점입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "평균은 70점 그대로이고 편차의 제곱의 합은 360에서 100 + 100을 빼고 0 + 0을 더한 160입니다. 분산은 16이므로 표준편차는 4점입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "이차함수 y = x² + bx + c의 그래프가 두 점 (1, 2), (5, 2)를 지납니다. 이 그래프가 x축과 만나는 두 점 사이의 거리를 d라 할 때, d²의 값을 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "축이 x = 3이므로 b = −6이고, (1, 2)를 대입하면 c = 7입니다. x² − 6x + 7 = 0의 두 근의 차의 제곱은 36 − 28 = 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "가로, 세로로 1 cm 간격으로 5개씩 모두 25개의 점이 정사각형 모양으로 놓여 있습니다. 이 점들 중 4개를 꼭짓점으로 하는 정사각형은 모두 몇 개입니까? (기울어진 정사각형도 셉니다.)",
+  "choices": [
+   "50"
+  ],
+  "explanation": "한 변이 축에 평행한 정사각형은 16 + 9 + 4 + 1 = 30개이고, 기울어진 것은 바깥 틀이 k × k인 정사각형마다 k − 1개씩 들어가 9 × 1 + 4 × 2 + 1 × 3 = 20개입니다. 모두 50개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림은 가로 6칸, 세로 4칸의 크기가 같은 정사각형으로 이루어진 격자입니다. 격자의 선을 따라 만들 수 있는 직사각형 중에서 정사각형이 아닌 것은 모두 몇 개입니까?",
+  "choices": [
+   "160"
+  ],
+  "explanation": "직사각형은 세로선 7개 중 2개, 가로선 5개 중 2개를 고르는 21 × 10 = 210개입니다. 정사각형은 24 + 15 + 8 + 3 = 50개이므로 210 − 50 = 160개입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"20\" x2=\"30\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"76\" y1=\"20\" x2=\"76\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"122\" y1=\"20\" x2=\"122\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"168\" y1=\"20\" x2=\"168\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"214\" y1=\"20\" x2=\"214\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"306\" y1=\"20\" x2=\"306\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"20\" x2=\"306\" y2=\"20\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"66\" x2=\"306\" y2=\"66\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"112\" x2=\"306\" y2=\"112\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"158\" x2=\"306\" y2=\"158\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"204\" x2=\"306\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "12개의 계단을 오르는데, 한 번에 1계단 또는 3계단씩 오를 수 있습니다. 계단을 끝까지 오르는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "60"
+  ],
+  "explanation": "n계단을 오르는 방법의 수를 a(n)이라 하면 a(n) = a(n − 1) + a(n − 3)입니다. 1, 1, 1, 2, 3, 4, 6, 9, 13, 19, 28, 41, 60이므로 60가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "좌표평면에서 직선 2x + 3y = 24와 x축, y축으로 둘러싸인 삼각형의 둘레 위 또는 내부에 있는 점 중에서 x좌표와 y좌표가 모두 정수인 점은 모두 몇 개입니까?",
+  "choices": [
+   "61"
+  ],
+  "explanation": "y = 0, 1, …, 8일 때 x의 개수는 각각 13, 11, 10, 8, 7, 5, 4, 2, 1개입니다. 모두 더하면 61개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "√n − √(n − 1) < 0.1을 만족시키는 가장 작은 자연수 n의 값을 구하시오.",
+  "choices": [
+   "26"
+  ],
+  "explanation": "√n − √(n − 1) = 1/(√n + √(n − 1))이므로 √n + √(n − 1) > 10이어야 합니다. n = 25이면 5 + √24 < 10, n = 26이면 √26 + 5 > 10이므로 26입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "n² − 14n + 45의 값이 소수가 되도록 하는 자연수 n의 값을 모두 더하면 얼마입니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "n² − 14n + 45 = (n − 5)(n − 9)가 소수이려면 한 인수가 1이고 다른 인수가 소수이거나, 한 인수가 −1이고 다른 인수가 소수에 −1을 곱한 수여야 합니다. n = 10 (값 5), n = 4 (값 5)이므로 합은 14입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "가로 8, 세로 2인 직사각형을 1×2 크기의 직사각형 타일과 2×2 크기의 정사각형 타일로 빈틈없이 겹치지 않게 덮는 방법은 모두 몇 가지입니까? (1×2 타일은 가로나 세로로 놓을 수 있습니다.)",
+  "choices": [
+   "171"
+  ],
+  "explanation": "왼쪽 끝을 세로 타일 1개로 덮거나, 가로 타일 2개 또는 2×2 타일 1개로 덮으므로 a(n) = a(n − 1) + 2a(n − 2)입니다. 1, 3, 5, 11, 21, 43, 85, 171이므로 171가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "정육각형의 6개의 꼭짓점 중 3개를 꼭짓점으로 하는 삼각형 중에서 직각삼각형은 모두 몇 개입니까?",
+  "choices": [
+   "12"
+  ],
+  "explanation": "직각삼각형의 빗변은 외접원의 지름이어야 하므로 3개의 지름 중 하나와 나머지 4개의 꼭짓점 중 하나를 고르면 됩니다. 3 × 4 = 12개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "1부터 999까지의 자연수를 모두 쓸 때, 쓴 숫자들을 모두 더하면 얼마입니까?",
+  "choices": [
+   "13500"
+  ],
+  "explanation": "000부터 999까지 세 자리로 보면 각 자리에 0부터 9까지가 100번씩 나타나므로 각 자리의 합은 45 × 100입니다. 세 자리이므로 4500 × 3 = 13500입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "2²⁰²⁶을 100으로 나눈 나머지를 구하시오.",
+  "choices": [
+   "64"
+  ],
+  "explanation": "2ⁿ을 100으로 나눈 나머지는 n ≥ 2일 때 20개마다 반복됩니다(2²² ≡ 2² ≡ 4). 2026 = 6 + 20 × 101이므로 2⁶ = 64와 같은 나머지 64입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "(n² + 5n + 30)/(n + 3)이 자연수가 되도록 하는 자연수 n의 값을 모두 더하면 얼마입니까?",
+  "choices": [
+   "39"
+  ],
+  "explanation": "(n² + 5n + 30)/(n + 3) = n + 2 + 24/(n + 3)이므로 n + 3은 24의 약수 중 4 이상인 4, 6, 8, 12, 24입니다. n = 1, 3, 5, 9, 21이고 합은 39입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "이차함수 y = −x² + 10x의 그래프와 x축으로 둘러싸인 부분의 내부(경계선 위는 제외)에 있는 점 중에서 x좌표와 y좌표가 모두 정수인 점은 모두 몇 개입니까?",
+  "choices": [
+   "156"
+  ],
+  "explanation": "x = 1, 2, …, 9일 때 y는 1부터 (−x² + 10x) − 1까지이므로 8, 15, 20, 23, 24, 23, 20, 15, 8개입니다. 모두 156개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "1부터 10까지의 자연수 중에서 서로 다른 세 수를 고를 때, 세 수의 합이 3의 배수가 되는 경우는 모두 몇 가지입니까?",
+  "choices": [
+   "42"
+  ],
+  "explanation": "3으로 나눈 나머지가 0, 1, 2인 수는 3, 4, 3개입니다. 나머지가 모두 같은 경우 1 + 4 + 1 = 6가지, 모두 다른 경우 3 × 4 × 3 = 36가지로 42가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "1 × 2 × 3 × … × 2026이 3ᵏ으로 나누어떨어지도록 하는 자연수 k의 최댓값을 구하시오.",
+  "choices": [
+   "1010"
+  ],
+  "explanation": "3의 배수, 9의 배수, 27의 배수, …의 개수를 더하면 675 + 225 + 75 + 25 + 8 + 2 = 1010입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "1/x + 1/y = 1/12를 만족시키는 자연수 x, y의 순서쌍 (x, y)는 모두 몇 개입니까?",
+  "choices": [
+   "15"
+  ],
+  "explanation": "식을 정리하면 (x − 12)(y − 12) = 144입니다. 144 = 2⁴ × 3²의 약수의 개수는 15이므로 순서쌍은 15개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "첫째 항과 둘째 항이 모두 1이고, 셋째 항부터는 바로 앞의 두 항의 합인 수열 1, 1, 2, 3, 5, 8, …이 있습니다. 이 수열의 2026번째 항을 4로 나눈 나머지를 구하시오.",
+  "choices": [
+   "3"
+  ],
+  "explanation": "각 항을 4로 나눈 나머지는 1, 1, 2, 3, 1, 0이 6개씩 반복됩니다. 2026 = 6 × 337 + 4이므로 넷째 항과 같은 3입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "합이 20인 몇 개의 자연수(같은 수를 여러 번 써도 됩니다)를 모두 곱할 때, 그 곱의 최댓값을 구하시오.",
+  "choices": [
+   "1458"
+  ],
+  "explanation": "4 이상의 수는 2와 나머지로 쪼개도 곱이 줄지 않고, 2가 세 개면 3 두 개로 바꾸는 것이 유리하므로 3을 최대한 많이 씁니다. 20 = 3 × 6 + 2이므로 3⁶ × 2 = 1458입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "5명이 각자 자기 우산을 맡겼다가 하나씩 돌려받았습니다. 5명 모두가 자기 우산이 아닌 다른 사람의 우산을 받는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "44"
+  ],
+  "explanation": "교란순열의 수 D(n) = (n − 1)(D(n − 1) + D(n − 2))에서 D(2) = 1, D(3) = 2, D(4) = 9이므로 D(5) = 4 × 11 = 44가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "x + y + z = 15를 만족시키는 자연수 x, y, z 중 x, y, z가 모두 7 이하인 순서쌍 (x, y, z)는 모두 몇 개입니까?",
+  "choices": [
+   "28"
+  ],
+  "explanation": "자연수 해는 모두 ₁₄C₂ = 91개이고, 어떤 하나가 8 이상인 해는 3 × ₇C₂ = 63개입니다(두 개가 동시에 8 이상일 수는 없음). 91 − 63 = 28개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "세 실수 x, y, z에 대하여 x + y + z = 6, xy + yz + zx = 11, xyz = 6일 때, x⁴ + y⁴ + z⁴의 값을 구하시오.",
+  "choices": [
+   "98"
+  ],
+  "explanation": "x, y, z는 t³ − 6t² + 11t − 6 = (t − 1)(t − 2)(t − 3) = 0의 세 근이므로 1, 2, 3입니다. 1 + 16 + 81 = 98입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "x = √5 + 2일 때, x³ − 4x² − x + 8의 값을 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "x − 2 = √5에서 x² − 4x − 1 = 0입니다. x³ − 4x² − x = x(x² − 4x − 1) = 0이므로 값은 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 한 변의 길이가 4인 정사각형 ABCD에서 점 B를 중심으로 하는 사분원과 점 D를 중심으로 하는 사분원을 그렸습니다. 색칠한 부분의 넓이가 aπ − b일 때, 자연수 a, b에 대하여 a + b의 값을 구하시오.",
+  "choices": [
+   "24"
+  ],
+  "explanation": "색칠한 부분은 두 사분원(각 4π)이 겹치는 부분이므로 2 × (4π − 8) = 8π − 16입니다. a + b = 8 + 16 = 24입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"340\" height=\"260\" font-family=\"sans-serif\"><path d=\"M70,30 A200,200 0 0 1 270,230 A200,200 0 0 1 70,30 Z\" fill=\"rgba(179,25,66,0.25)\" stroke=\"#b31942\" stroke-width=\"2\"/><polygon points=\"70,30 70,230 270,230 270,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"58.7\" y=\"18.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"58.7\" y=\"241.3\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"281.3\" y=\"241.3\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"281.3\" y=\"18.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"170\" y=\"248\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 AD // BC인 사다리꼴 ABCD에서 AD = 4, BC = 6이고, 두 대각선의 교점을 O라 합니다. 삼각형 AOD의 넓이가 8일 때, 사다리꼴 ABCD의 넓이를 구하시오.",
+  "choices": [
+   "50"
+  ],
+  "explanation": "삼각형 AOD와 COB는 닮음비 2 : 3이므로 넓이는 8, 18이고, 삼각형 AOB와 COD의 넓이는 각각 8 × 3/2 = 12입니다. 전체 넓이는 8 + 18 + 12 + 12 = 50입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"sans-serif\"><polygon points=\"120,40 60,200 264,200 256,40\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"40\" x2=\"264\" y2=\"200\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"60\" y1=\"200\" x2=\"256\" y2=\"40\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"120,40 177.6,104 256,40\" fill=\"rgba(179,25,66,0.15)\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"112\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"264\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"48\" y=\"214\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"276\" y=\"214\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"177.6\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">O</text><text x=\"188\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text><text x=\"162\" y=\"218\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">6</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 26,
+  "kind": "num",
+  "stem": "그림과 같이 넓이가 54인 정육각형 ABCDEF에서 꼭짓점을 하나씩 걸러 이어 두 정삼각형 ACE와 BDF를 그렸습니다. 두 정삼각형이 겹치는 부분인 색칠한 육각형의 넓이를 구하시오.",
+  "choices": [
+   "18"
+  ],
+  "explanation": "색칠한 육각형의 한 변은 정육각형 한 변의 1/√3배이므로 넓이는 1/3배입니다. 54 ÷ 3 = 18입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" font-family=\"sans-serif\"><polygon points=\"143.9,87.5 107.8,150 143.9,212.5 216.1,212.5 252.2,150 216.1,87.5\" fill=\"rgba(179,25,66,0.3)\" stroke=\"none\" stroke-width=\"2\"/><polygon points=\"180,25 71.7,87.5 71.7,212.5 180,275 288.3,212.5 288.3,87.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"180,25 71.7,212.5 288.3,212.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"71.7,87.5 180,275 288.3,87.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"180\" y=\"9\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"57.9\" y=\"79.5\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"57.9\" y=\"220.5\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"180\" y=\"291\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"302.1\" y=\"220.5\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text><text x=\"302.1\" y=\"79.5\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">F</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "200 이하의 자연수 n 중에서 √n의 정수 부분이 n의 약수가 되는 것은 모두 몇 개입니까?",
+  "choices": [
+   "40"
+  ],
+  "explanation": "√n의 정수 부분이 k인 n은 k² 이상 (k + 1)² 미만이고, 그중 k의 배수는 k², k² + k, k² + 2k의 3개입니다. k = 1, …, 13에서 39개, k = 14에서 196의 1개이므로 40개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "n² + 2n + 2026이 어떤 자연수의 제곱이 되도록 하는 자연수 n의 값을 모두 더하면 얼마입니까?",
+  "choices": [
+   "1761"
+  ],
+  "explanation": "m² − (n + 1)² = 2025이므로 (m − n − 1)(m + n + 1) = 2025 = 3⁴ × 5²입니다. 앞의 수가 더 작은 쌍 (1, 2025), (3, 675), (5, 405), (9, 225), (15, 135), (25, 81), (27, 75)에서 n = (차)/2 − 1 = 1011, 335, 199, 107, 59, 27, 23이고 합은 1761입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "실수 x에 대하여 [x]는 x보다 크지 않은 최대의 정수를 나타냅니다. 방정식 x² − 10[x] + 9 = 0을 만족시키는 모든 실수 x에 대하여 x²의 값을 모두 더하면 얼마입니까?",
+  "choices": [
+   "214"
+  ],
+  "explanation": "[x] = n이면 x² = 10n − 9 ≥ 0이므로 n ≥ 1, x = √(10n − 9)이고 n ≤ x < n + 1이어야 합니다. n = 1, 7, 8, 9만 가능하므로 x²의 합은 1 + 61 + 71 + 81 = 214입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 넓이가 63인 삼각형 ABC에서 점 D, E, F는 각각 BD : DC = 1 : 2, CE : EA = 1 : 2, AF : FB = 1 : 2가 되는 변 BC, CA, AB 위의 점입니다. 세 선분 AD, BE, CF로 둘러싸인 색칠한 삼각형의 넓이를 구하시오.",
+  "choices": [
+   "9"
+  ],
+  "explanation": "넓이를 계산하면 세 선분으로 둘러싸인 삼각형의 넓이는 전체의 1/7입니다(각 선분이 다른 선분을 3 : 3 : 1로 나눔). 63 ÷ 7 = 9입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 270\" width=\"370\" height=\"270\" font-family=\"sans-serif\"><polygon points=\"135.7,213.6 241.4,182.1 142.9,119.3\" fill=\"rgba(179,25,66,0.35)\" stroke=\"none\" stroke-width=\"2\"/><polygon points=\"150,25 30,245 340,245\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"150\" y1=\"25\" x2=\"133.3\" y2=\"245\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"30\" y1=\"245\" x2=\"276.7\" y2=\"171.7\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"340\" y1=\"245\" x2=\"110\" y2=\"98.3\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"147.8\" y=\"11.2\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"17.5\" y=\"251.4\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"352.8\" y=\"250.6\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"133.3\" y=\"263\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"290.7\" y=\"165.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text><text x=\"96\" y=\"94.3\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">F</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 정삼각형 ABC의 내부의 한 점 P에서 세 변 BC, CA, AB에 내린 수선의 길이가 각각 2, 3, 7입니다. 정삼각형 ABC의 넓이를 k라 할 때, k²의 값을 구하시오.",
+  "choices": [
+   "6912"
+  ],
+  "explanation": "넓이를 세 삼각형 PBC, PCA, PAB로 나누면 (수선의 길이의 합) = (정삼각형의 높이)이므로 높이는 12이고 한 변은 8√3입니다. k = 8√3 × 12 ÷ 2 = 48√3이므로 k² = 6912입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 280\" width=\"350\" height=\"280\" font-family=\"sans-serif\"><polygon points=\"171.6,27 40,255 303.3,255\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"215.5\" y1=\"217\" x2=\"215.5\" y2=\"255\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"215.5\" y1=\"217\" x2=\"264.9\" y2=\"188.5\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"215.5\" y1=\"217\" x2=\"100.3\" y2=\"150.5\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"215.5\" cy=\"217\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"215.5,247 223.5,247 223.5,255\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"257.9,192.5 253.9,185.6 260.9,181.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"107.3,154.5 103.3,161.4 96.3,157.4\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"171.6\" y=\"13\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"27.9\" y=\"262\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"315.4\" y=\"262\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"209.5\" y=\"201\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">P</text><text x=\"227.5\" y=\"238\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">2</text><text x=\"242.2\" y=\"190.8\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">3</text><text x=\"157.9\" y=\"171.8\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">7</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 반지름의 길이가 9, 4인 두 원이 서로 외접하면서 직선 l에 접하고, 작은 원 하나가 두 원에 모두 외접하면서 직선 l에도 접합니다. 이 작은 원의 반지름의 길이를 기약분수 q/p로 나타낼 때, p + q의 값을 구하시오.",
+  "choices": [
+   "61"
+  ],
+  "explanation": "반지름 a, b인 두 원이 외접하며 한 직선에 접하면 접점 사이 거리는 2√(ab)입니다. 2√(9r) + 2√(4r) = 2√36에서 5√r = 6, r = 36/25이므로 p + q = 61입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" font-family=\"sans-serif\"><line x1=\"10\" y1=\"255\" x2=\"370\" y2=\"255\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"360\" y=\"243\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">l</text><circle cx=\"128\" cy=\"138\" r=\"117\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"284\" cy=\"203\" r=\"52\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"221.6\" cy=\"236.3\" r=\"18.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"138\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"284\" cy=\"203\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"128\" y1=\"138\" x2=\"45.3\" y2=\"55.3\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"94\" y=\"86\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">9</text><line x1=\"284\" y1=\"203\" x2=\"336\" y2=\"203\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"310\" y=\"191\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 한 모서리의 길이가 4인 정육면체를 여섯 모서리의 중점을 지나는 평면으로 잘랐더니 단면이 정육각형이 되었습니다. 이 단면의 넓이를 k라 할 때, k²의 값을 구하시오.",
+  "choices": [
+   "432"
+  ],
+  "explanation": "단면은 한 변의 길이가 2√2(이웃한 두 면의 중점을 잇는 선분)인 정육각형입니다. k = 6 × (√3/4) × 8 = 12√3이므로 k² = 432입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" width=\"340\" height=\"280\" font-family=\"sans-serif\"><polygon points=\"80,59.6 200,29.2 280,109.2 240,219.6 120,250 40,170\" fill=\"rgba(179,25,66,0.25)\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"40\" y1=\"250\" x2=\"40\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"250\" x2=\"120\" y2=\"189.2\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"40\" y1=\"250\" x2=\"200\" y2=\"250\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"90\" x2=\"120\" y2=\"29.2\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"90\" x2=\"200\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"189.2\" x2=\"120\" y2=\"29.2\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"120\" y1=\"189.2\" x2=\"280\" y2=\"189.2\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"120\" y1=\"29.2\" x2=\"280\" y2=\"29.2\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200\" y1=\"250\" x2=\"200\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200\" y1=\"250\" x2=\"280\" y2=\"189.2\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200\" y1=\"90\" x2=\"280\" y2=\"29.2\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"280\" y1=\"189.2\" x2=\"280\" y2=\"29.2\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"59.6\" r=\"3.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"29.2\" r=\"3.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"109.2\" r=\"3.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"219.6\" r=\"3.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"250\" r=\"3.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"170\" r=\"3.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "10명이 원탁에 둘러앉아 있습니다. 각 사람은 항상 진실만 말하거나 항상 거짓만 말하며, 10명 모두가 \"내 양옆에 앉은 두 사람은 모두 거짓말쟁이이다.\"라고 말했습니다. 진실만 말하는 사람의 수로 가능한 값을 모두 더하면 얼마입니까?",
+  "choices": [
+   "9"
+  ],
+  "explanation": "진실을 말하는 사람끼리는 이웃할 수 없고, 거짓말쟁이는 옆에 진실을 말하는 사람이 적어도 한 명 있어야 합니다. 따라서 거짓말쟁이는 1명 또는 2명씩 연속하고 진실을 말하는 사람은 4명 또는 5명이므로 합은 9입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "공간에서 점 (0, 0, 0)에서 출발하여 x, y, z 중 한 좌표만 1씩 증가하도록 한 칸씩 움직여 점 (2, 2, 2)까지 가려고 합니다. 점 (1, 1, 1)을 지나지 않는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "54"
+  ],
+  "explanation": "전체 방법은 6!/(2!2!2!) = 90가지이고, (1, 1, 1)을 지나는 방법은 3! × 3! = 36가지입니다. 따라서 90 − 36 = 54가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "정육면체의 8개의 꼭짓점 중에서 서로 다른 3개를 임의로 고를 때, 세 점을 꼭짓점으로 하는 삼각형이 정삼각형일 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "정삼각형은 세 변이 모두 면의 대각선인 경우뿐이며, 각 꼭짓점을 잘라내는 방식으로 8개가 있습니다. 확률은 8/56 = 1/7이므로 p + q = 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "자연수 n에 대하여 n² + 20과 (n + 1)² + 20의 최대공약수를 d(n)이라 할 때, d(n)의 최댓값을 구하시오.",
+  "choices": [
+   "81"
+  ],
+  "explanation": "d(n)은 두 수의 차 2n + 1을 나누고, 4(n² + 20) − (2n + 1)(2n − 1) = 81도 나누므로 81의 약수입니다. n = 40일 때 1620과 1701의 최대공약수가 81이므로 최댓값은 81입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "1부터 6까지의 자연수를 한 번씩 써서 한 줄로 배열할 때, 이웃한 어느 두 수의 차도 1이 아닌 배열은 모두 몇 가지입니까?",
+  "choices": [
+   "90"
+  ],
+  "explanation": "차가 1인 쌍 (1, 2), …, (5, 6) 중 이웃하는 것들을 한 덩어리로 묶어 포함과 배제의 원리를 쓰면 720 − 1200 + 768 − 228 + 32 − 2 = 90가지입니다. 예를 들어 2, 4, 6, 1, 3, 5는 조건을 만족합니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "세 실수 a, b, c에 대하여 a + b + c = 0, a² + b² + c² = 6일 때, a⁴ + b⁴ + c⁴의 값을 구하시오.",
+  "choices": [
+   "18"
+  ],
+  "explanation": "0 = (a + b + c)²에서 ab + bc + ca = −3이고, a²b² + b²c² + c²a² = (ab + bc + ca)² − 2abc(a + b + c) = 9입니다. a⁴ + b⁴ + c⁴ = 6² − 2 × 9 = 18입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "빗변의 길이가 8이고 한 예각의 크기가 15°인 직각삼각형의 넓이를 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "빗변의 중점과 직각인 꼭짓점을 이으면 길이 4인 중선이 빗변과 30°를 이룹니다. 직각인 꼭짓점에서 빗변까지의 높이는 4 × sin 30° = 2이므로 넓이는 8 × 2 ÷ 2 = 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "좌표평면 위의 두 점 A(2, 3), B(6, 1)과 y축 위의 점 Q, x축 위의 점 P에 대하여 AQ + QP + PB의 최솟값을 m이라 할 때, m²의 값을 구하시오.",
+  "choices": [
+   "80"
+  ],
+  "explanation": "A를 y축에 대칭시킨 점 (−2, 3)과 B를 x축에 대칭시킨 점 (6, −1)을 잇는 선분의 길이가 최솟값입니다. m² = 8² + 4² = 80입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "1부터 2026까지의 자연수를 빠짐없이 한 번씩 쓸 때, 숫자 1은 모두 몇 번 쓰게 됩니까?",
+  "choices": [
+   "1613"
+  ],
+  "explanation": "1부터 999까지 각 자리에 1이 100번씩 300번, 1000부터 1999까지는 천의 자리 1000번과 나머지 자리 300번, 2000부터 2026까지는 2001, 2010~2019(11번), 2021로 13번입니다. 300 + 1300 + 13 = 1613번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "주사위를 두 번 던져서 처음 나온 눈의 수를 a, 두 번째 나온 눈의 수를 b라 할 때, 이차방정식 x² + ax + b = 0의 근이 모두 정수일 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오. (중근인 경우 그 근이 정수이면 됩니다.)",
+  "choices": [
+   "43"
+  ],
+  "explanation": "두 근을 −m, −n (m, n은 자연수)이라 하면 a = m + n ≤ 6, b = mn ≤ 6입니다. (a, b) = (2, 1), (3, 2), (4, 3), (4, 4), (5, 4), (5, 6), (6, 5)의 7가지이므로 확률은 7/36이고 p + q = 43입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "실수 a에 대하여 0 ≤ x ≤ 2에서 이차함수 f(x) = x² − 2ax + 2a + 3의 최솟값을 m(a)라 할 때, m(a)의 최댓값을 구하시오.",
+  "choices": [
+   "4"
+  ],
+  "explanation": "a ≤ 0이면 m(a) = 2a + 3, 0 ≤ a ≤ 2이면 m(a) = −a² + 2a + 3, a ≥ 2이면 m(a) = 7 − 2a입니다. 가운데 경우 a = 1에서 4가 최대이고 나머지는 3 이하이므로 최댓값은 4입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "3×3 모양의 9개의 칸에 0 또는 1을 하나씩 써넣으려고 합니다. 2×2 모양으로 이웃한 네 칸을 어디에서 고르더라도 그 네 수의 합이 2가 되도록 하는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "위 행이 010 또는 101처럼 번갈아 나오면 다음 행은 같은 행이나 0과 1을 바꾼 행이 될 수 있고, 그렇지 않으면 0과 1을 바꾼 행만 가능합니다. 첫 행이 번갈아 나오는 2가지는 2 × 2 × 2 = 8가지, 나머지 6가지는 1가지씩이므로 8 + 6 = 14가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "정육면체의 6개의 면에 서로 다른 6가지 색을 하나씩 모두 칠하는 방법은 모두 몇 가지입니까? (정육면체를 돌려서 같아지는 것은 같은 방법으로 봅니다.)",
+  "choices": [
+   "30"
+  ],
+  "explanation": "6! = 720가지 칠하기는 회전 24가지에 의해 같은 것끼리 묶이므로 720 ÷ 24 = 30가지입니다. (어떤 칠하기도 회전으로 자기 자신과 같아지지 않습니다.)"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "정육면체의 6개의 면을 빨강, 파랑, 노랑의 세 가지 색으로 칠하는데, 각 색을 정확히 두 면씩 칠하려고 합니다. 칠하는 방법은 모두 몇 가지입니까? (정육면체를 돌려서 같아지는 것은 같은 방법으로 봅니다.)",
+  "choices": [
+   "6"
+  ],
+  "explanation": "마주 보는 면이 같은 색인 쌍의 개수로 나누면, 3쌍 모두 1가지, 1쌍만인 경우 3가지(어느 색이 마주 보는지), 0쌍인 경우 2가지(거울상)입니다. 따라서 1 + 3 + 2 = 6가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "둥근 접시의 둘레에 같은 간격으로 8개의 자리가 있습니다. 이 자리에 검은 바둑돌 4개와 흰 바둑돌 4개를 하나씩 놓는 방법은 모두 몇 가지입니까? (접시를 돌려서 같아지는 것은 같은 방법으로 보고, 뒤집는 것은 생각하지 않습니다.)",
+  "choices": [
+   "10"
+  ],
+  "explanation": "70가지 배치를 회전으로 묶으면, 8가지씩 묶이는 것이 8묶음, 4번 회전하면 같아지는 것(4가지씩)이 1묶음, 2번 회전하면 같아지는 것(2가지씩)이 1묶음입니다. 64 + 4 + 2 = 70이므로 8 + 1 + 1 = 10가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "정십이각형의 12개의 꼭짓점 중에서 3개를 임의로 골라 삼각형을 만들 때, 둔각삼각형이 될 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "17"
+  ],
+  "explanation": "세 꼭짓점이 모두 어떤 반원(지름 양 끝 제외) 안에 있으면 둔각삼각형입니다. 가장 시계 방향 앞의 꼭짓점을 정하면 나머지 둘을 다음 5개 중에서 고르므로 12 × ₅C₂ = 120개이고, 확률은 120/220 = 6/11이므로 p + q = 17입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "정십이각형의 12개의 꼭짓점 중에서 3개를 꼭짓점으로 하는 삼각형 중 이등변삼각형(정삼각형 포함)은 모두 몇 개입니까?",
+  "choices": [
+   "52"
+  ],
+  "explanation": "꼭지각의 꼭짓점을 12가지로 정하면 양쪽으로 같은 거리의 두 점을 고르는 방법이 5가지씩이므로 60번 세어집니다. 정삼각형 4개는 각각 3번씩 세어졌으므로 60 − 8 = 52개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 한 변의 길이가 12인 정사각형 ABCD에서 점 B를 중심으로 하고 반지름의 길이가 12인 호 AC를 그렸습니다. 두 변 AD, CD에 접하고 호 AC에 외접하는 원의 반지름의 길이가 a − b√2 (a, b는 자연수)일 때, a + b의 값을 구하시오.",
+  "choices": [
+   "60"
+  ],
+  "explanation": "원의 반지름을 r이라 하면 중심은 D에서 두 변까지 거리가 r인 점이고 B까지의 거리는 (12 − r)√2 = 12 + r입니다. r = 12(√2 − 1)/(√2 + 1) = 36 − 24√2이므로 a + b = 60입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" font-family=\"sans-serif\"><polygon points=\"60,30 60,270 300,270 300,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M60,30 A240,240 0 0 1 300,270\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"258.8\" cy=\"71.2\" r=\"41.2\" fill=\"rgba(179,25,66,0.15)\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"48.7\" y=\"18.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"48.7\" y=\"281.3\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"311.3\" y=\"281.3\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"311.3\" y=\"18.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"180\" y=\"288\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">12</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 원의 두 현 AC와 BD가 점 P에서 수직으로 만납니다. PA = 2, PC = 8, PB = 4일 때, 이 원의 반지름의 길이를 구하시오.",
+  "choices": [
+   "5"
+  ],
+  "explanation": "원주각에 의해 삼각형 PAB와 PDC가 닮음이므로 PA × PC = PB × PD에서 PD = 4입니다. 중심은 AC의 수직이등분선 x = 3과 BD의 수직이등분선(P를 지나는 AC) 위에 있으므로 P에서 3만큼 떨어진 점이고, 반지름은 √(3² + 4²) = 5입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"330\" height=\"300\" font-family=\"sans-serif\"><circle cx=\"172\" cy=\"150\" r=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"52\" y1=\"150\" x2=\"292\" y2=\"150\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"54\" x2=\"100\" y2=\"246\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"109,150 109,141 100,141\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"38\" y=\"150\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"306\" y=\"150\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"96\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"96\" y=\"262\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"88\" y=\"164\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">P</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 한 변의 길이가 12인 정사각형 ABCD에서 점 E는 변 AB 위에 AE = 4가 되도록 잡은 점이고, 점 F는 변 BC 위의 점으로 ∠EDF = 45°입니다. 삼각형 DEF의 넓이를 구하시오.",
+  "choices": [
+   "60"
+  ],
+  "explanation": "삼각형 DAE를 D를 중심으로 90° 돌려 DA가 DC에 겹치게 하면 EF = AE + CF임을 알 수 있습니다. CF = x라 하면 (4 + x)² = 8² + (12 − x)²에서 x = 6이므로 넓이는 144 − 24 − 36 − 24 = 60입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 310\" width=\"360\" height=\"310\" font-family=\"sans-serif\"><polygon points=\"60,40 300,40 300,280 60,280\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"60,280 140,40 300,160\" fill=\"rgba(179,25,66,0.12)\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M90.4,264.8 A34,34 0 0 0 70.8,247.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"110\" y=\"236\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">45°</text><text x=\"48.7\" y=\"28.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"311.3\" y=\"28.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"311.3\" y=\"291.3\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"48.7\" y=\"291.3\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"140\" y=\"24\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text><text x=\"316\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">F</text><text x=\"100\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "1/(1×√2 + 2×√1) + 1/(2×√3 + 3×√2) + … + 1/(99×√100 + 100×√99)의 값을 기약분수 q/p로 나타낼 때, p + q의 값을 구하시오.",
+  "choices": [
+   "19"
+  ],
+  "explanation": "1/(n√(n + 1) + (n + 1)√n) = 1/√n − 1/√(n + 1)이므로 합은 1 − 1/10 = 9/10입니다. 따라서 p + q = 19입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "원 위에 6개의 점을 잡고 두 점씩 모두 선분으로 이었습니다. 어떤 세 선분도 원의 내부의 한 점에서 만나지 않을 때, 원의 내부는 모두 몇 개의 부분으로 나누어집니까?",
+  "choices": [
+   "31"
+  ],
+  "explanation": "교점은 4개의 점마다 하나씩 ₆C₄ = 15개입니다. 선분을 하나 그릴 때마다 (그 선분 위의 교점 수 + 1)개씩 부분이 늘어나므로 1 + 15 + 15 = 31개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "자연수 n이 짝수이면 2로 나누고, 홀수이면 3을 곱하고 1을 더하는 과정을 반복합니다. 예를 들어 5는 5 → 16 → 8 → 4 → 2 → 1로 5번 만에 처음 1이 됩니다. 정확히 7번 만에 처음으로 1이 되는 자연수 n은 모두 몇 개입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "1에서 거꾸로 생각하면 각 수 m의 앞 단계는 2m이고, m − 1이 3의 배수이면서 (m − 1)/3이 1이 아닌 홀수이면 그 수도 됩니다. 단계별로 1, 2, 4, 8, 16, {5, 32}, {10, 64}, {3, 20, 21, 128}이므로 4개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "두 실수 x, y가 (x + √(x² + 1))(y + √(y² + 1)) = 1을 만족시킬 때, x + y의 값을 구하시오.",
+  "choices": [
+   "0"
+  ],
+  "explanation": "(x + √(x² + 1))(−x + √(x² + 1)) = 1이므로 y + √(y² + 1) = √(x² + 1) − x이고, 같은 방법으로 x + √(x² + 1) = √(y² + 1) − y입니다. 두 식을 더하면 x + y = −(x + y)이므로 x + y = 0입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "가로, 세로로 같은 간격으로 4개씩 모두 16개의 점이 정사각형 모양으로 놓여 있습니다. 이 점들 중 3개를 꼭짓점으로 하는 삼각형은 모두 몇 개입니까?",
+  "choices": [
+   "516"
+  ],
+  "explanation": "₁₆C₃ = 560에서 한 직선 위의 세 점을 빼면 됩니다. 가로·세로 8줄에서 각 4개씩 32, 4점 대각선 2줄에서 8, 3점 대각선 4줄에서 4로 44개이므로 560 − 44 = 516개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "6×6 크기의 체스판에 퀸 6개를 놓으려고 합니다. 어느 두 퀸도 같은 가로줄, 같은 세로줄, 같은 대각선 위에 있지 않도록 놓는 방법은 모두 몇 가지입니까? (돌리거나 뒤집어서 같아지는 것도 서로 다른 것으로 봅니다.)",
+  "choices": [
+   "4"
+  ],
+  "explanation": "각 가로줄에 하나씩 놓으므로 열 번호의 순열 중 대각선 조건을 만족하는 것을 찾으면 (2, 4, 6, 1, 3, 5), (3, 6, 2, 5, 1, 4), (4, 1, 5, 2, 6, 3), (5, 3, 1, 6, 4, 2)의 4가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "정오각형의 한 꼭짓점에 있는 개구리가 1초마다 이웃한 두 꼭짓점 중 하나로 같은 확률로 뜁니다. 7번 뛴 후 개구리가 처음 꼭짓점에 있을 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "71"
+  ],
+  "explanation": "시계 방향을 +1, 반대 방향을 −1이라 하면 7번 뛴 합이 5의 배수여야 하고, 홀수이므로 ±5뿐입니다. 한 방향 6번, 반대 방향 1번인 2 × 7 = 14가지이므로 확률은 14/128 = 7/64이고 p + q = 71입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "정육면체의 한 꼭짓점에 있는 개미가 모서리를 따라 이웃한 세 꼭짓점 중 하나로 같은 확률로 이동하는 것을 3번 반복합니다. 3번 이동한 후 처음 꼭짓점과 가장 멀리 떨어진 꼭짓점(정반대 꼭짓점)에 있을 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "11"
+  ],
+  "explanation": "세 번 동안 x, y, z 방향을 한 번씩 모두 써야 하므로 3! = 6가지입니다. 확률은 6/27 = 2/9이므로 p + q = 11입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "숫자 1, 2, 3만을 사용하여 만든 일곱 자리 자연수 중에서 1과 3이 서로 이웃하는 곳이 없는 것은 모두 몇 개입니까? (같은 숫자를 여러 번 써도 됩니다.)",
+  "choices": [
+   "577"
+  ],
+  "explanation": "끝자리가 1 또는 3인 개수를 a(n), 2인 개수를 b(n)이라 하면 a(n + 1) = a(n) + 2b(n), b(n + 1) = a(n) + b(n)입니다. (2, 1)에서 시작하여 n = 7일 때 a + b = 408 + 169 = 577개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "100 이하의 자연수 중에서 모든 약수의 합이 홀수인 수는 모두 몇 개입니까?",
+  "choices": [
+   "17"
+  ],
+  "explanation": "약수의 합이 홀수이려면 홀수인 소인수의 지수가 모두 짝수여야 하므로 n은 제곱수이거나 제곱수의 2배입니다. 제곱수 10개, 제곱수의 2배 7개(2, 8, 18, 32, 50, 72, 98)로 17개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 정사각형 ABCD의 두 꼭짓점 A, B는 x축 위에 있고, 두 꼭짓점 C, D는 이차함수 y = −x² + 15의 그래프 위에 있습니다. 정사각형 ABCD의 넓이를 구하시오.",
+  "choices": [
+   "36"
+  ],
+  "explanation": "대칭축이 y축이므로 C(t, 2t)로 놓으면 −t² + 15 = 2t에서 t = 3입니다. 한 변이 6이므로 넓이는 36입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" font-family=\"sans-serif\"><line x1=\"108.5\" y1=\"230\" x2=\"255.4\" y2=\"230\" stroke=\"#777\" stroke-width=\"2\"/><line x1=\"180\" y1=\"243\" x2=\"180\" y2=\"15.5\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"255.4\" y=\"244\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">x</text><text x=\"192\" y=\"19.5\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">y</text><polyline points=\"126.7,253.5 128.5,239.2 130.3,225.4 132,212 133.8,199.1 135.6,186.8 137.4,174.9 139.1,163.4 140.9,152.5 142.7,142.1 144.5,132.1 146.2,122.7 148,113.7 149.8,105.2 151.6,97.2 153.4,89.6 155.1,82.6 156.9,76 158.7,70 160.5,64.4 162.2,59.3 164,54.7 165.8,50.5 167.6,46.9 169.3,43.7 171.1,41.1 172.9,38.9 174.7,37.2 176.4,36 178.2,35.2 180,35 181.8,35.2 183.6,36 185.3,37.2 187.1,38.9 188.9,41.1 190.7,43.7 192.4,46.9 194.2,50.5 196,54.7 197.8,59.3 199.5,64.4 201.3,70 203.1,76 204.9,82.6 206.7,89.6 208.4,97.2 210.2,105.2 212,113.7 213.8,122.7 215.5,132.1 217.3,142.1 219.1,152.5 220.9,163.4 222.6,174.9 224.4,186.8 226.2,199.1 228,212 229.7,225.4 231.5,239.2 233.3,253.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"141,230 219,230 219,152 141,152\" fill=\"rgba(179,25,66,0.15)\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"135\" y=\"246\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"225\" y=\"246\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"235\" y=\"148\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"125\" y=\"148\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "1/a + 1/b + 1/c = 1을 만족시키는 자연수 a, b, c (a ≤ b ≤ c)의 모든 순서쌍 (a, b, c)에 대하여 a + b + c의 값을 모두 더하면 얼마입니까?",
+  "choices": [
+   "30"
+  ],
+  "explanation": "a ≤ b ≤ c이면 1/a ≥ 1/3이므로 a = 2 또는 3이고, 경우를 나누면 (3, 3, 3), (2, 4, 4), (2, 3, 6)뿐입니다. 9 + 10 + 11 = 30입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "1부터 20까지의 자연수 중에서 몇 개를 고르는데, 고른 수 중 어느 한 수도 다른 한 수의 2배가 되지 않게 하려고 합니다. 최대 몇 개까지 고를 수 있습니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "수들을 1-2-4-8-16, 3-6-12, 5-10-20, 7-14, 9-18과 나머지 홀수 11, 13, 15, 17, 19로 나누면 각 사슬에서 이웃하지 않게 최대 3, 2, 2, 1, 1개를 고를 수 있습니다. 3 + 2 + 2 + 1 + 1 + 5 = 14개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "1번부터 100번까지 번호가 붙은 100명이 번호 순서대로 원형으로 서 있습니다. 1번은 남고 2번은 빠지고, 3번은 남고 4번은 빠지는 식으로 남은 사람들 중에서 한 사람씩 건너뛰며 빼는 것을 원을 계속 돌면서 한 사람만 남을 때까지 반복합니다. 마지막에 남는 사람의 번호를 구하시오.",
+  "choices": [
+   "73"
+  ],
+  "explanation": "사람 수가 2의 거듭제곱이면 1번이 마지막에 남습니다. 100 = 64 + 36이므로 36명이 빠진 직후(72번이 빠진 뒤) 73번부터 64명이 남아 73번이 마지막에 남습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "2025를 연속하는 두 개 이상의 자연수의 합으로 나타내는 방법은 모두 몇 가지입니까? (예: 2025 = 1012 + 1013)",
+  "choices": [
+   "14"
+  ],
+  "explanation": "홀수 k개의 연속수 합은 k × (가운데 수), 짝수 k개의 합은 (k/2) × (홀수) 꼴이므로 방법의 수는 홀수 약수의 개수에서 1을 뺀 것입니다. 2025 = 3⁴ × 5²의 약수는 15개이므로 14가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "x² + y² = 2026을 만족시키는 자연수 x, y의 순서쌍 (x, y)는 모두 몇 개입니까?",
+  "choices": [
+   "2"
+  ],
+  "explanation": "x를 1부터 45까지 조사하면 2026 − x²이 제곱수인 것은 x = 1, 45뿐입니다(2026 = 1² + 45²). 순서쌍은 (1, 45), (45, 1)의 2개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "1번부터 100번까지의 사물함이 모두 닫혀 있습니다. 홀수 번호인 학생 1번, 3번, 5번, …, 99번이 차례로 지나가면서, k번 학생은 번호가 k의 배수인 사물함을 모두 열린 것은 닫고 닫힌 것은 엽니다. 50명이 모두 지나간 후 열려 있는 사물함은 몇 개입니까?",
+  "choices": [
+   "17"
+  ],
+  "explanation": "n번 사물함은 n의 홀수 약수의 개수만큼 바뀌므로, n의 홀수 부분이 제곱수일 때 열려 있습니다. n = 2ᵃ × m² (m은 홀수) 꼴이고 m² = 1, 9, 25, 49, 81에 대해 7 + 4 + 3 + 2 + 1 = 17개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "세 변의 길이가 모두 자연수이고 둘레의 길이가 30인 삼각형은 모두 몇 개입니까? (합동인 삼각형은 한 번만 셉니다.)",
+  "choices": [
+   "19"
+  ],
+  "explanation": "가장 긴 변 c는 10 ≤ c ≤ 14이고, c = 10, 11, 12, 13, 14일 때 나머지 두 변의 경우가 1, 3, 4, 5, 6가지입니다. 모두 19개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "세 변의 길이가 모두 자연수인 직각삼각형 중에서 넓이와 둘레의 길이의 수치가 같은 것을 모두 찾아 그 둘레의 길이를 모두 더하면 얼마입니까? (합동인 삼각형은 한 번만 셉니다.)",
+  "choices": [
+   "54"
+  ],
+  "explanation": "ab/2 = a + b + c에 c = √(a² + b²)를 넣어 정리하면 (a − 4)(b − 4) = 8입니다. (5, 12, 13)과 (6, 8, 10)이므로 둘레의 합은 30 + 24 = 54입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "x + 2y + 3z = 30을 만족시키는 0 이상의 정수 x, y, z의 순서쌍 (x, y, z)는 모두 몇 개입니까?",
+  "choices": [
+   "91"
+  ],
+  "explanation": "z = 0, 1, …, 10일 때 y는 0부터 (30 − 3z)/2의 정수 부분까지이므로 16, 14, 13, 11, 10, 8, 7, 5, 4, 2, 1개입니다. 모두 91개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "주사위를 세 번 던져 나온 눈의 수를 차례로 a, b, c라 할 때, a ≤ b ≤ c일 확률을 기약분수로 나타내면 q/p입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "34"
+  ],
+  "explanation": "a ≤ b ≤ c인 경우는 1부터 6까지에서 중복을 허락하여 3개를 고르는 ₈C₃ = 56가지입니다. 확률은 56/216 = 7/27이므로 p + q = 34입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "3²⁰²⁶ + 5²⁰²⁶을 13으로 나눈 나머지를 구하시오.",
+  "choices": [
+   "2"
+  ],
+  "explanation": "3³ = 27 ≡ 1, 5⁴ = 625 ≡ 1 (mod 13)입니다. 2026 = 3 × 675 + 1, 2026 = 4 × 506 + 2이므로 3²⁰²⁶ + 5²⁰²⁶은 3 + 25 = 28과 나머지가 같고, 답은 2입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "각 자리의 숫자의 곱이 24인 네 자리 자연수는 모두 몇 개입니까?",
+  "choices": [
+   "64"
+  ],
+  "explanation": "네 숫자의 묶음은 {1, 1, 3, 8}, {1, 1, 4, 6}, {1, 2, 2, 6}, {1, 2, 3, 4}, {2, 2, 2, 3}의 다섯 가지입니다. 각각의 배열 수 12, 12, 12, 24, 4를 더하면 64개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "1부터 20까지의 자연수 중에서 서로 다른 세 수를 골라 작은 수부터 늘어놓았을 때 등차수열(이웃한 두 수의 차가 일정한 수열)이 되는 경우는 모두 몇 가지입니까?",
+  "choices": [
+   "90"
+  ],
+  "explanation": "첫째 수와 셋째 수의 홀짝이 같으면 가운데 수가 하나로 정해집니다. 홀수끼리 ₁₀C₂ = 45, 짝수끼리 45이므로 90가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "x에 대한 이차방정식 x² − 2ax + a + 6 = 0이 서로 다른 두 실근을 갖고, 두 근이 모두 1보다 크도록 하는 정수 a는 모두 몇 개입니까?",
+  "choices": [
+   "3"
+  ],
+  "explanation": "판별식 a² − a − 6 > 0에서 a > 3 또는 a < −2, 축 x = a > 1, f(1) = 7 − a > 0이어야 합니다. 3 < a < 7이므로 a = 4, 5, 6의 3개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 정삼각형의 각 변을 6등분하고, 각 변에 평행한 선분을 그어 크기가 같은 작은 정삼각형 36개로 나누었습니다. 그림의 선분으로 이루어진 크고 작은 정삼각형은 모두 몇 개입니까?",
+  "choices": [
+   "78"
+  ],
+  "explanation": "위로 향한 정삼각형은 한 변이 k인 것이 (7 − k)(8 − k)/2개씩 21 + 15 + 10 + 6 + 3 + 1 = 56개, 아래로 향한 것은 15 + 6 + 1 = 22개입니다. 모두 78개입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" font-family=\"sans-serif\"><polygon points=\"30,285 330,285 180,25.2\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"55\" y1=\"241.7\" x2=\"305\" y2=\"241.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80\" y1=\"285\" x2=\"205\" y2=\"68.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80\" y1=\"285\" x2=\"55\" y2=\"241.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80\" y1=\"198.4\" x2=\"280\" y2=\"198.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"130\" y1=\"285\" x2=\"230\" y2=\"111.8\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"130\" y1=\"285\" x2=\"80\" y2=\"198.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"105\" y1=\"155.1\" x2=\"255\" y2=\"155.1\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"180\" y1=\"285\" x2=\"255\" y2=\"155.1\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"180\" y1=\"285\" x2=\"105\" y2=\"155.1\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"130\" y1=\"111.8\" x2=\"230\" y2=\"111.8\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230\" y1=\"285\" x2=\"280\" y2=\"198.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230\" y1=\"285\" x2=\"130\" y2=\"111.8\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"155\" y1=\"68.5\" x2=\"205\" y2=\"68.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"280\" y1=\"285\" x2=\"305\" y2=\"241.7\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"280\" y1=\"285\" x2=\"155\" y2=\"68.5\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "두 실수 x, y가 x² − 4xy + 5y² − 2y + 1 = 0을 만족시킬 때, x³ + y³의 값을 구하시오.",
+  "choices": [
+   "9"
+  ],
+  "explanation": "(x − 2y)² + (y − 1)² = 0이므로 y = 1, x = 2입니다. 따라서 x³ + y³ = 8 + 1 = 9입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "그림과 같이 평행사변형 ABCD에서 점 E는 BE : EC = 2 : 1이 되는 변 BC 위의 점이고, 선분 AE와 대각선 BD의 교점을 F라 합니다. 삼각형 BEF의 넓이가 8일 때, 평행사변형 ABCD의 넓이를 구하시오.",
+  "choices": [
+   "60"
+  ],
+  "explanation": "삼각형 FBE와 FDA는 닮음비 BE : DA = 2 : 3이므로 넓이는 8, 18이고, 삼각형 ABF의 넓이는 8 × 3/2 = 12입니다. 삼각형 ABD의 넓이가 12 + 18 = 30이므로 평행사변형의 넓이는 60입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 250\" width=\"370\" height=\"250\" font-family=\"sans-serif\"><polygon points=\"100,50 40,220 280,220 340,50\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"50\" x2=\"200\" y2=\"220\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"40\" y1=\"220\" x2=\"340\" y2=\"50\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"40,220 200,220 160,152\" fill=\"rgba(179,25,66,0.15)\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"94\" y=\"36\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"28\" y=\"232\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"292\" y=\"232\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"348\" y=\"36\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"200\" y=\"238\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">E</text><text x=\"164\" y=\"134\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">F</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 27,
+  "kind": "num",
+  "stem": "이차방정식 x² + ax + b = 0의 두 근이 모두 소수이고 a + b = 59일 때, 가능한 b의 값을 모두 더하면 얼마입니까? (a, b는 정수이고, 두 근은 같을 수도 있습니다.)",
+  "choices": [
+   "292"
+  ],
+  "explanation": "a = −(p + q), b = pq이므로 a + b = (p − 1)(q − 1) − 1 = 59, 즉 (p − 1)(q − 1) = 60입니다. 소수 쌍은 (2, 61), (3, 31), (7, 11)이므로 b = 122, 93, 77이고 합은 292입니다."
+ }
+]
