@@ -126,8 +126,10 @@ async function syncSeed(env, { force = false } = {}) {
     const stale = [...have].filter((id) => !want.has(id));
     if (stale.length) {
       const answered = new Set((await db.prepare('SELECT DISTINCT question_id AS id FROM answers').all()).results.map((r) => r.id));
+      // a test in progress may hold a retired question in its drawn set: keep the row (inactive) so that test still renders
+      const live = (await db.prepare(`SELECT state FROM attempts WHERE status='in_progress'`).all()).results.map((r) => r.state || '').join('\n');
       const ops = [];
-      for (const id of stale) ops.push(db.prepare(answered.has(id) ? 'UPDATE questions SET active=0 WHERE id=?' : 'DELETE FROM questions WHERE id=?').bind(id));
+      for (const id of stale) ops.push(db.prepare(answered.has(id) || live.includes(id) ? 'UPDATE questions SET active=0 WHERE id=?' : 'DELETE FROM questions WHERE id=?').bind(id));
       for (let i = 0; i < ops.length; i += 50) await db.batch(ops.slice(i, i + 50));
     }
     const cols = 'id,exam_type,section,kind,difficulty,passage,stem,image_svg,choices,answer,explanation,active,created_at';
