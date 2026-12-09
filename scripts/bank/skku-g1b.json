@@ -1,0 +1,404 @@
+[
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "그림에 있는 여러 가지 모양에서 뾰족한 부분은 모두 몇 군데입니까?",
+  "choices": [
+   "18"
+  ],
+  "explanation": "△ 모양 2개에 3군데씩 6군데, □ 모양 3개에 4군데씩 12군데가 있고 ○ 모양에는 뾰족한 부분이 없습니다. 따라서 6 + 12 = 18(군데)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 140\" width=\"390\" height=\"140\" font-family=\"sans-serif\"><polygon points=\"40,20 70,80 10,80\" fill=\"#e6e6e6\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"90,25 140,25 140,75 90,75\" fill=\"#e6e6e6\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"185\" cy=\"50\" r=\"30\" fill=\"#e6e6e6\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"230,30 300,30 300,70 230,70\" fill=\"#e6e6e6\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"320,80 345,20 370,80\" fill=\"#e6e6e6\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"150,95 230,95 230,130 150,130\" fill=\"#e6e6e6\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "그림의 공들을 크기와 무늬에 따라 나누어 보려고 합니다. 큰 공이면서 줄무늬가 있는 공은 모두 몇 개입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "큰 공 6개 중에서 줄무늬가 있는 공은 4개이고 나머지 2개는 점무늬입니다. 따라서 4개입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 130\" width=\"380\" height=\"130\" font-family=\"sans-serif\"><circle cx=\"30\" cy=\"35\" r=\"22\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"11.94744111674235\" y1=\"24\" x2=\"48.052558883257646\" y2=\"24\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"9\" y1=\"35\" x2=\"51\" y2=\"35\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"11.94744111674235\" y1=\"46\" x2=\"48.052558883257646\" y2=\"46\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"94\" cy=\"35\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"31\" r=\"2.5\" fill=\"#0a1f44\"/><circle cx=\"98\" cy=\"31\" r=\"2.5\" fill=\"#0a1f44\"/><circle cx=\"94\" cy=\"39\" r=\"2.5\" fill=\"#0a1f44\"/><circle cx=\"158\" cy=\"35\" r=\"22\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"28\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"166\" cy=\"28\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"158\" cy=\"35\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"150\" cy=\"43\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"166\" cy=\"43\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"35\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"211.4674374053292\" y1=\"29\" x2=\"232.5325625946708\" y2=\"29\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"210\" y1=\"35\" x2=\"234\" y2=\"35\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"211.4674374053292\" y1=\"41\" x2=\"232.5325625946708\" y2=\"41\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"286\" cy=\"35\" r=\"22\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"267.94744111674237\" y1=\"24\" x2=\"304.05255888325763\" y2=\"24\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"265\" y1=\"35\" x2=\"307\" y2=\"35\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"267.94744111674237\" y1=\"46\" x2=\"304.05255888325763\" y2=\"46\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"350\" cy=\"35\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"339.4674374053292\" y1=\"29\" x2=\"360.5325625946708\" y2=\"29\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"338\" y1=\"35\" x2=\"362\" y2=\"35\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"339.4674374053292\" y1=\"41\" x2=\"360.5325625946708\" y2=\"41\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"62\" cy=\"95\" r=\"22\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"54\" cy=\"88\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"70\" cy=\"88\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"62\" cy=\"95\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"54\" cy=\"103\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"70\" cy=\"103\" r=\"3\" fill=\"#0a1f44\"/><circle cx=\"126\" cy=\"95\" r=\"22\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"107.94744111674235\" y1=\"84\" x2=\"144.05255888325766\" y2=\"84\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"105\" y1=\"95\" x2=\"147\" y2=\"95\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"107.94744111674235\" y1=\"106\" x2=\"144.05255888325766\" y2=\"106\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"95\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"186\" cy=\"91\" r=\"2.5\" fill=\"#0a1f44\"/><circle cx=\"194\" cy=\"91\" r=\"2.5\" fill=\"#0a1f44\"/><circle cx=\"190\" cy=\"99\" r=\"2.5\" fill=\"#0a1f44\"/><circle cx=\"254\" cy=\"95\" r=\"22\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"235.94744111674234\" y1=\"84\" x2=\"272.05255888325763\" y2=\"84\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"233\" y1=\"95\" x2=\"275\" y2=\"95\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"235.94744111674234\" y1=\"106\" x2=\"272.05255888325763\" y2=\"106\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"318\" cy=\"95\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"307.4674374053292\" y1=\"89\" x2=\"328.5325625946708\" y2=\"89\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"306\" y1=\"95\" x2=\"330\" y2=\"95\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"307.4674374053292\" y1=\"101\" x2=\"328.5325625946708\" y2=\"101\" stroke=\"#b31942\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "어떤 수보다 5만큼 더 큰 수는 12입니다. 어떤 수보다 3만큼 더 작은 수를 구하시오.",
+  "choices": [
+   "4"
+  ],
+  "explanation": "12보다 5만큼 더 작은 수가 어떤 수이므로 어떤 수는 7입니다. 7보다 3만큼 더 작은 수는 4입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "숫자 카드 2, 7, 5, 9 중에서 2장을 골라 두 수를 더하려고 합니다. 나올 수 있는 합 중에서 10보다 큰 수는 모두 몇 가지입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "두 수의 합은 9, 7, 11, 12, 16, 14입니다. 이 중에서 10보다 큰 수는 11, 12, 14, 16으로 4가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "징검다리에 돌이 20개 놓여 있고, 돌에는 차례로 1부터 20까지 번호가 적혀 있습니다. 토끼가 1번 돌 앞에서 출발하여 3번, 6번, 9번, …과 같이 돌을 3개씩 건너뛰며 밟고 건너편으로 갔습니다. 토끼가 밟은 돌은 모두 몇 개입니까?",
+  "choices": [
+   "6"
+  ],
+  "explanation": "토끼가 밟은 돌은 3번, 6번, 9번, 12번, 15번, 18번입니다. 다음은 21번인데 돌은 20번까지만 있으므로 밟은 돌은 6개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "올해 언니는 9살이고 나는 6살입니다. 언니와 나의 나이를 더한 값이 25살이 되는 것은 몇 년 뒤입니까?",
+  "choices": [
+   "5"
+  ],
+  "explanation": "지금 두 사람의 나이의 합은 15살이고, 한 해가 지날 때마다 합이 2살씩 늘어납니다. 15, 17, 19, 21, 23, 25이므로 5년 뒤입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "시계의 긴바늘이 12, 짧은바늘이 3을 가리키고 있습니다. 시간이 흘러 짧은바늘이 처음으로 9를 가리키게 되었을 때 긴바늘도 12를 가리켰습니다. 그동안 긴바늘은 시계를 몇 바퀴 돌았습니까?",
+  "choices": [
+   "6"
+  ],
+  "explanation": "3시에서 9시가 될 때까지 6시간이 지났고, 긴바늘은 1시간에 한 바퀴를 돌므로 6바퀴를 돌았습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "두 □ 안에는 같은 수가 들어갑니다. □ 안에 알맞은 수를 구하시오.\n13 - □ = □ + 3",
+  "choices": [
+   "5"
+  ],
+  "explanation": "□에 수를 넣어 보면 4일 때 9와 7, 5일 때 8과 8로 같아집니다. 따라서 □ = 5입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "다람쥐가 도토리를 아침에 4개 먹었고, 점심에는 아침보다 2개 더 많이, 저녁에는 점심보다 1개 더 적게 먹었습니다. 다람쥐가 하루 동안 먹은 도토리는 모두 몇 개입니까?",
+  "choices": [
+   "15"
+  ],
+  "explanation": "점심에는 4 + 2 = 6(개), 저녁에는 6 - 1 = 5(개)를 먹었으므로 모두 4 + 6 + 5 = 15(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "다음과 같이 2, 4, 6이 차례로 되풀이되도록 수를 늘어놓았습니다. 처음부터 10번째 수까지 모두 더하면 얼마입니까?\n2, 4, 6, 2, 4, 6, 2, …",
+  "choices": [
+   "38"
+  ],
+  "explanation": "2, 4, 6을 더하면 12이고, 10번째 수까지는 2, 4, 6이 3번 되풀이된 뒤 2가 하나 더 있습니다. 따라서 12 + 12 + 12 + 2 = 38입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "숫자 카드 6, 1, 8 중에서 2장을 골라 두 자리 수를 만들려고 합니다. 6이 적힌 카드는 거꾸로 뒤집어 9로 쓸 수도 있습니다. 만들 수 있는 가장 큰 두 자리 수를 구하시오.",
+  "choices": [
+   "98"
+  ],
+  "explanation": "6을 뒤집으면 9가 되므로 가장 큰 숫자 9를 십의 자리에, 그다음 큰 숫자 8을 일의 자리에 놓으면 98입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 1,
+  "kind": "num",
+  "stem": "그림은 크기가 같은 작은 정사각형으로 만든 두 모양 가와 나입니다. 나는 가보다 작은 정사각형 몇 개만큼 더 넓습니까?",
+  "choices": [
+   "2"
+  ],
+  "explanation": "가는 작은 정사각형 7개, 나는 작은 정사각형 9개로 되어 있으므로 나가 9 - 7 = 2(개)만큼 더 넓습니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 130\" width=\"330\" height=\"130\" font-family=\"sans-serif\"><rect x=\"30\" y=\"30\" width=\"26\" height=\"26\" fill=\"#f3d0d9\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"56\" y=\"30\" width=\"26\" height=\"26\" fill=\"#f3d0d9\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"82\" y=\"30\" width=\"26\" height=\"26\" fill=\"#f3d0d9\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"56\" width=\"26\" height=\"26\" fill=\"#f3d0d9\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"30\" y=\"82\" width=\"26\" height=\"26\" fill=\"#f3d0d9\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"56\" y=\"82\" width=\"26\" height=\"26\" fill=\"#f3d0d9\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"82\" y=\"82\" width=\"26\" height=\"26\" fill=\"#f3d0d9\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"190\" y=\"30\" width=\"26\" height=\"26\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"216\" y=\"30\" width=\"26\" height=\"26\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"216\" y=\"56\" width=\"26\" height=\"26\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"242\" y=\"56\" width=\"26\" height=\"26\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"216\" y=\"82\" width=\"26\" height=\"26\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"190\" y=\"82\" width=\"26\" height=\"26\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"242\" y=\"82\" width=\"26\" height=\"26\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"268\" y=\"82\" width=\"26\" height=\"26\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"268\" y=\"56\" width=\"26\" height=\"26\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"69\" y=\"22\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">가</text><text x=\"242\" y=\"22\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">나</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "그림과 같은 9칸에서 출발 칸부터 시작하여 오른쪽이나 아래쪽으로 한 칸씩만 움직여 도착 칸까지 가려고 합니다. 지나는 칸(출발 칸과 도착 칸도 넣습니다)에 적힌 수를 모두 더할 때, 가장 큰 합을 구하시오.",
+  "choices": [
+   "16"
+  ],
+  "explanation": "갈 수 있는 길은 6가지이고, 2 → 3 → 6 → 2 → 3으로 가면 합이 16으로 가장 큽니다. 다른 길로 가면 합이 15 이하입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300\" height=\"190\" font-family=\"sans-serif\"><rect x=\"80\" y=\"20\" width=\"50\" height=\"50\" fill=\"#f3d0d9\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"105\" y=\"52\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\">2</text><rect x=\"130\" y=\"20\" width=\"50\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"155\" y=\"52\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\">4</text><rect x=\"180\" y=\"20\" width=\"50\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"205\" y=\"52\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\">1</text><rect x=\"80\" y=\"70\" width=\"50\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"105\" y=\"102\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\">3</text><rect x=\"130\" y=\"70\" width=\"50\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"155\" y=\"102\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\">1</text><rect x=\"180\" y=\"70\" width=\"50\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"205\" y=\"102\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\">5</text><rect x=\"80\" y=\"120\" width=\"50\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"105\" y=\"152\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\">6</text><rect x=\"130\" y=\"120\" width=\"50\" height=\"50\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"155\" y=\"152\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\">2</text><rect x=\"180\" y=\"120\" width=\"50\" height=\"50\" fill=\"#f3d0d9\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"205\" y=\"152\" font-size=\"20\" text-anchor=\"middle\" fill=\"#000\">3</text><text x=\"40\" y=\"51\" font-size=\"15\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">출발</text><text x=\"260\" y=\"151\" font-size=\"15\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">도착</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "민수네 집은 지우네 집보다 3층 위에 있고, 하나네 집은 민수네 집보다 5층 아래에 있습니다. 하나네 집이 2층이라면 지우네 집은 몇 층입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "하나네 집이 2층이므로 민수네 집은 2 + 5 = 7(층)입니다. 지우네 집은 민수네 집보다 3층 아래이므로 7 - 3 = 4(층)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "상자들에 구슬을 넣습니다. 첫째 상자에는 1개, 둘째 상자에는 2개, 셋째 상자에는 3개, …와 같이 넣습니다. 상자에 넣은 구슬이 모두 합하여 처음으로 20개보다 많아지는 것은 몇째 상자까지 넣었을 때입니까?",
+  "choices": [
+   "6"
+  ],
+  "explanation": "1 + 2 + 3 + 4 + 5 = 15이고, 여섯째 상자까지 넣으면 15 + 6 = 21로 처음으로 20개보다 많아집니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "가위바위보에서 가위는 손가락 2개, 바위는 손가락 0개, 보는 손가락 5개를 폅니다. 다섯 사람이 가위바위보를 한 번 하였더니 편 손가락이 모두 12개였습니다. 바위를 낸 사람은 몇 명입니까?",
+  "choices": [
+   "2"
+  ],
+  "explanation": "보를 2명이 내면 손가락 10개이고 나머지 2개는 가위 1명입니다. 보를 1명이나 0명이 내면 12개를 만들 수 없습니다. 따라서 보 2명, 가위 1명, 바위 2명입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "두 □ 안에는 같은 숫자가 들어갑니다. 0부터 9까지의 숫자 중에서 □ 안에 들어갈 수 있는 숫자는 모두 몇 개입니까?\n4□ < □2",
+  "choices": [
+   "5"
+  ],
+  "explanation": "□가 4이면 44 < 42가 되어 틀립니다. □가 5이면 45 < 52로 맞고, 6, 7, 8, 9도 모두 맞습니다. 따라서 5, 6, 7, 8, 9로 5개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "바구니에 귤이 있었습니다. 엄마가 귤의 절반을 꺼내 갔고, 남은 귤 중에서 동생이 3개를 먹었더니 귤이 4개 남았습니다. 처음 바구니에 있던 귤은 몇 개입니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "거꾸로 생각하면 동생이 먹기 전에는 4 + 3 = 7(개)였고, 이것이 처음의 절반이므로 처음에는 7 + 7 = 14(개)였습니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "한 줄로 붙어 있는 4칸 중에서 2칸에만 빨간색을 칠하려고 합니다. 빨간색을 칠한 두 칸이 서로 붙어 있지 않게 칠하는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "3"
+  ],
+  "explanation": "왼쪽부터 칸을 1, 2, 3, 4라고 하면 (1, 3), (1, 4), (2, 4)에 칠하는 3가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "둥근 연못의 둘레를 따라 나무 8그루를 같은 간격으로 심었습니다. 이웃한 두 나무 사이마다 의자를 하나씩 놓으려고 합니다. 의자는 모두 몇 개 필요합니까?",
+  "choices": [
+   "8"
+  ],
+  "explanation": "둥글게 심으면 마지막 나무와 첫 번째 나무 사이에도 간격이 있으므로 간격의 수는 나무의 수와 같은 8개입니다. 따라서 의자는 8개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "8명이 씨름 시합을 합니다. 두 사람씩 겨루어 진 사람은 바로 빠지고 이긴 사람만 계속 겨룹니다. 우승자 한 명이 정해질 때까지 겨루기는 모두 몇 번 하게 됩니까?",
+  "choices": [
+   "7"
+  ],
+  "explanation": "겨루기를 한 번 할 때마다 한 명씩 빠지고, 우승자를 뺀 7명이 빠져야 하므로 7번 겨룹니다. (4번 + 2번 + 1번 = 7번)"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "큰 컵으로 2번 부은 물의 양은 작은 컵으로 4번 부은 물의 양과 같습니다. 주전자는 큰 컵으로 4번 부으면 가득 차고, 냄비는 작은 컵으로 10번 부으면 가득 찹니다. 빈 주전자와 빈 냄비를 모두 가득 채우려면 작은 컵으로 모두 몇 번 부어야 합니까?",
+  "choices": [
+   "18"
+  ],
+  "explanation": "큰 컵 1번은 작은 컵 2번과 같으므로 주전자는 작은 컵으로 8번입니다. 따라서 8 + 10 = 18(번)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "그림의 빈칸에 1, 2, 3 중 하나를 써넣으려고 합니다. 가로줄 세 칸에도, 세로줄 세 칸에도 1, 2, 3이 한 번씩만 들어가야 합니다. ★에 들어갈 수를 구하시오.",
+  "choices": [
+   "1"
+  ],
+  "explanation": "맨 위 오른쪽 칸은 같은 가로줄에 2, 같은 세로줄에 3이 있으므로 1이고, 맨 위 왼쪽 칸은 3입니다. 둘째 줄 가운데 칸은 2와 3이 될 수 없어 1이고, 둘째 줄 왼쪽 칸은 2입니다. 맨 왼쪽 세로줄에 3과 2가 있으므로 ★은 1입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 190\" width=\"290\" height=\"190\" font-family=\"sans-serif\"><rect x=\"60\" y=\"12\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"116\" y=\"12\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"144\" y=\"48\" font-size=\"22\" text-anchor=\"middle\" fill=\"#000\">2</text><rect x=\"172\" y=\"12\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"60\" y=\"68\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"116\" y=\"68\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"172\" y=\"68\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"200\" y=\"104\" font-size=\"22\" text-anchor=\"middle\" fill=\"#000\">3</text><rect x=\"60\" y=\"124\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"88\" y=\"160\" font-size=\"22\" text-anchor=\"middle\" fill=\"#b31942\">★</text><rect x=\"116\" y=\"124\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"172\" y=\"124\" width=\"56\" height=\"56\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 2,
+  "kind": "num",
+  "stem": "민, 준, 서 세 사람은 사탕을 5개, 7개, 9개 중 서로 다른 개수만큼 가지고 있습니다. 민은 준보다 사탕이 적고, 서는 세 사람 중에서 사탕이 가장 많은 사람이 아닙니다. 민과 서가 가진 사탕은 모두 몇 개입니까?",
+  "choices": [
+   "12"
+  ],
+  "explanation": "가장 많은 9개는 서가 아니고, 민은 준보다 적으므로 민도 아닙니다. 따라서 준이 9개이고, 민과 서는 5개와 7개를 나누어 가졌으므로 합은 5 + 7 = 12(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "1부터 9까지의 수가 하나씩 적힌 카드 9장 중에서 3장을 골랐습니다. 고른 세 수를 작은 수부터 늘어놓았더니 이웃한 두 수의 차가 서로 같았습니다. (예: 2, 5, 8) 이렇게 3장을 고르는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "16"
+  ],
+  "explanation": "차가 1이면 (1, 2, 3)부터 (7, 8, 9)까지 7가지, 차가 2이면 5가지, 차가 3이면 3가지, 차가 4이면 (1, 5, 9) 1가지입니다. 따라서 7 + 5 + 3 + 1 = 16(가지)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "5층짜리 건물의 1층부터 5층까지 각 층에 가, 나, 다, 라, 마가 한 명씩 삽니다.\n• 가는 나보다 2층 위에 삽니다.\n• 다는 나보다 위층, 가보다 아래층에 삽니다.\n• 라는 1층에도, 5층에도 살지 않습니다.\n• 마는 라보다 위층에 삽니다.\n다는 몇 층에 삽니까?",
+  "choices": [
+   "2"
+  ],
+  "explanation": "다는 나와 가 사이에 사므로 나, 다, 가가 연달아 있는 세 층에 삽니다. 라는 2, 3, 4층 중 하나이고 마는 라보다 위층이므로, 나, 다, 가가 1, 2, 3층이고 라가 4층, 마가 5층일 때만 모든 조건이 맞습니다. 따라서 다는 2층입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "어떤 수가 짝수이면 반으로 나누고, 홀수이면 1을 더하는 규칙이 있습니다. 예를 들어 5에서 시작하면 5 → 6 → 3 → 4 → 2 → 1이 됩니다. 어떤 수에서 시작하여 이 규칙을 4번 했을 때 처음으로 1이 되는 수를 모두 더하면 얼마입니까?",
+  "choices": [
+   "29"
+  ],
+  "explanation": "1에서 거꾸로 생각하면 1 앞은 2, 2 앞은 4, 4 앞은 8과 3입니다. 8 앞은 16과 7, 3 앞은 6이므로 4번 만에 처음으로 1이 되는 수는 6, 7, 16이고 합은 29입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "토끼 인형 3개와 거북 인형 2개를 한 줄로 세우려고 합니다. 토끼 인형끼리는 서로 똑같고, 거북 인형끼리도 서로 똑같습니다. 거북 인형 2개가 서로 붙어 있지 않도록 세우는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "6"
+  ],
+  "explanation": "다섯 자리 중 거북 인형이 설 두 자리를 고르면 됩니다. 붙어 있지 않은 두 자리는 (1, 3), (1, 4), (1, 5), (2, 4), (2, 5), (3, 5)로 6가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "그림과 같이 위쪽 직선 위에 점 3개, 아래쪽 직선 위에 점 2개가 있습니다. 이 5개의 점 중에서 3개를 골라 꼭짓점으로 하는 삼각형을 그리려고 합니다. 그릴 수 있는 삼각형은 모두 몇 개입니까?",
+  "choices": [
+   "9"
+  ],
+  "explanation": "위쪽 점 3개는 한 직선 위에 있어 삼각형이 되지 않습니다. 위쪽 2개와 아래쪽 1개를 고르면 3 × 2 = 6(개), 위쪽 1개와 아래쪽 2개를 고르면 3개이므로 모두 9개입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" width=\"360\" height=\"170\" font-family=\"sans-serif\"><line x1=\"40\" y1=\"40\" x2=\"320\" y2=\"40\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"40\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"280\" cy=\"40\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"120\" cy=\"130\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"240\" cy=\"130\" r=\"7\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "쿠키 12개를 접시 여러 개에 남김없이 똑같이 나누어 담으려고 합니다. 접시는 2개 이상 쓰고, 접시마다 쿠키를 2개 이상 담아야 합니다. 쓸 수 있는 접시의 수는 모두 몇 가지입니까?",
+  "choices": [
+   "4"
+  ],
+  "explanation": "접시 2개면 6개씩, 3개면 4개씩, 4개면 3개씩, 6개면 2개씩 담을 수 있습니다. 접시가 5개이면 똑같이 나눌 수 없고, 12개이면 1개씩이 되므로 4가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "구슬이 1개, 2개, 4개, 7개 들어 있는 주머니가 하나씩 있습니다. 주머니는 열지 않고 통째로 1개 이상 골라 친구에게 주려고 합니다. 친구에게 줄 수 있는 구슬의 수는 모두 몇 가지입니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "1개, 2개, 4개 주머니로 1개부터 7개까지 모두 만들 수 있고, 여기에 7개 주머니를 더하면 8개부터 14개까지 만들 수 있습니다. 따라서 1개부터 14개까지 14가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "수직선의 0에서 개구리가, 2에서 토끼가 동시에 출발하여 오른쪽으로 뜁니다. 개구리는 한 번에 3칸씩, 토끼는 한 번에 4칸씩 뜁니다. 30까지의 수 중에서 개구리와 토끼가 모두 뛰어서 닿는 수는 몇 개입니까? (출발한 곳은 뛰어서 닿은 곳이 아닙니다.)",
+  "choices": [
+   "3"
+  ],
+  "explanation": "개구리는 3, 6, 9, …, 30에, 토끼는 6, 10, 14, 18, 22, 26, 30에 닿습니다. 둘 다 닿는 수는 6, 18, 30으로 3개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "정사각형 모양의 종이를 반으로 접고, 접은 채로 다시 반으로 접고, 또 한 번 반으로 접었습니다. 접힌 종이의 가운데에 펀치로 구멍을 1개 뚫은 다음 종이를 펼쳤습니다. 펼친 종이에는 구멍이 모두 몇 개 있습니까? (구멍은 접힌 선에 걸리지 않습니다.)",
+  "choices": [
+   "8"
+  ],
+  "explanation": "한 번 접을 때마다 겹쳐진 종이가 2장, 4장, 8장으로 늘어납니다. 8장이 겹친 곳에 구멍을 뚫었으므로 구멍은 8개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "십의 자리 숫자와 일의 자리 숫자를 더하면 15가 되는 두 자리 수 중에서 가장 큰 수와 가장 작은 수의 차를 구하시오.",
+  "choices": [
+   "27"
+  ],
+  "explanation": "두 숫자의 합이 15인 두 자리 수는 69, 78, 87, 96입니다. 가장 큰 수 96과 가장 작은 수 69의 차는 27입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "십의 자리 숫자와 일의 자리 숫자가 모두 짝수이고, 두 숫자가 서로 다른 두 자리 수는 모두 몇 개입니까? (0도 짝수입니다.)",
+  "choices": [
+   "16"
+  ],
+  "explanation": "십의 자리에는 2, 4, 6, 8, 일의 자리에는 0, 2, 4, 6, 8이 올 수 있어 4 × 5 = 20(개)입니다. 이 중 22, 44, 66, 88을 빼면 16개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 3,
+  "kind": "num",
+  "stem": "십의 자리 숫자가 일의 자리 숫자를 두 번 더한 값과 같거나 그보다 큰 두 자리 수는 모두 몇 개입니까? (예: 63은 6이 3 + 3과 같으므로 들어갑니다.)",
+  "choices": [
+   "29"
+  ],
+  "explanation": "일의 자리 숫자가 0이면 9개, 1이면 십의 자리가 2~9인 8개, 2이면 4~9인 6개, 3이면 6~9인 4개, 4이면 8, 9인 2개입니다. 따라서 9 + 8 + 6 + 4 + 2 = 29(개)입니다."
+ }
+]

@@ -1,0 +1,405 @@
+[
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "가로가 세로보다 6 cm 더 긴 직사각형이 있습니다. 이 직사각형의 네 변의 길이의 합은 44 cm입니다. 네 변의 길이의 합이 이 직사각형과 같은 정사각형의 한 변의 길이는 몇 cm입니까?",
+  "choices": [
+   "11"
+  ],
+  "explanation": "가로와 세로의 합은 44 ÷ 2 = 22(cm)이므로 세로는 8 cm, 가로는 14 cm입니다. 정사각형의 네 변의 길이의 합도 44 cm이므로 한 변은 44 ÷ 4 = 11(cm)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "어느 신호등은 초록불 45초, 노란불 5초, 빨간불 1분 10초가 이 순서대로 쉬지 않고 되풀이됩니다. 오전 9시 정각에 초록불이 켜졌다면, 오전 9시 정각부터 오전 9시 30분이 되기 전까지 초록불이 켜지는 것은 모두 몇 번입니까? (오전 9시 정각에 켜진 것도 셉니다.)",
+  "choices": [
+   "15"
+  ],
+  "explanation": "한 번 되풀이되는 데 45 + 5 + 70 = 120(초), 즉 2분이 걸립니다. 초록불은 9시, 9시 2분, …, 9시 28분에 켜지므로 30 ÷ 2 = 15(번)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "다음 곱셈식에서 두 □ 안에 알맞은 숫자의 합을 구하시오.\n□3 × 7 = 4□1",
+  "choices": [
+   "10"
+  ],
+  "explanation": "곱이 400보다 크고 500보다 작으려면 □3은 58보다 크고 72보다 작아야 하므로 63입니다. 63 × 7 = 441이므로 두 숫자는 6과 4이고 합은 10입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "끈 전체의 1/4이 18 cm입니다. 이 끈 전체의 5/6는 몇 cm입니까?",
+  "choices": [
+   "60"
+  ],
+  "explanation": "끈 전체는 18 × 4 = 72(cm)입니다. 72 cm의 1/6은 12 cm이므로 5/6는 12 × 5 = 60(cm)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "물이 2 L 들어 있는 물통에 1분에 300 mL씩 물을 넣습니다. 그런데 물통 아래에 작은 구멍이 있어서 1분에 180 mL씩 물이 샙니다. 물통의 물이 5 L가 되는 것은 물을 넣기 시작한 지 몇 분 후입니까?",
+  "choices": [
+   "25"
+  ],
+  "explanation": "1분에 300 - 180 = 120(mL)씩 물이 늘어납니다. 늘어나야 하는 물은 3 L = 3000 mL이므로 3000 ÷ 120 = 25(분) 후입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "반지름이 5 cm인 원 4개를 그림과 같이 이웃한 원끼리 서로 맞닿게 놓았습니다. 네 원의 중심을 차례로 이어 정사각형을 그렸을 때, 이 정사각형의 네 변의 길이의 합은 몇 cm입니까?",
+  "choices": [
+   "40"
+  ],
+  "explanation": "맞닿은 두 원의 중심 사이의 거리는 반지름의 2배인 10 cm이므로 정사각형의 한 변은 10 cm입니다. 따라서 네 변의 길이의 합은 10 × 4 = 40(cm)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"330\" height=\"300\" font-family=\"sans-serif\"><circle cx=\"110\" cy=\"75\" r=\"55\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"75\" r=\"55\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"185\" r=\"55\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"185\" r=\"55\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"110,75 220,75 220,185 110,185\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"110\" cy=\"75\" r=\"3.5\" fill=\"#0a1f44\"/><circle cx=\"220\" cy=\"75\" r=\"3.5\" fill=\"#0a1f44\"/><circle cx=\"220\" cy=\"185\" r=\"3.5\" fill=\"#0a1f44\"/><circle cx=\"110\" cy=\"185\" r=\"3.5\" fill=\"#0a1f44\"/><line x1=\"110\" y1=\"75\" x2=\"71.11500000000001\" y2=\"36.115\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"72\" y=\"61\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0a1f44\">5 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "그림그래프는 네 마을에서 수확한 사과 상자 수를 나타낸 것인데, 라 마을의 그림이 얼룩져서 보이지 않습니다. 네 마을에서 수확한 사과가 모두 115상자일 때, 라 마을은 가 마을보다 사과를 몇 상자 적게 수확하였습니까?",
+  "choices": [
+   "15"
+  ],
+  "explanation": "가 마을은 32상자, 나 마을은 25상자, 다 마을은 41상자이므로 라 마을은 115 - 98 = 17(상자)입니다. 따라서 라 마을은 가 마을보다 32 - 17 = 15(상자) 적습니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"380\" height=\"230\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"360\" height=\"190\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"40\" x2=\"370\" y2=\"40\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"45\" y=\"31\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\">마을</text><text x=\"225\" y=\"31\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\">사과 상자 수</text><text x=\"45\" y=\"66\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\">가</text><circle cx=\"100\" cy=\"60\" r=\"12\" fill=\"#b31942\"/><circle cx=\"130\" cy=\"60\" r=\"12\" fill=\"#b31942\"/><circle cx=\"160\" cy=\"60\" r=\"12\" fill=\"#b31942\"/><circle cx=\"190\" cy=\"60\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"207\" cy=\"60\" r=\"6\" fill=\"#0a1f44\"/><line x1=\"10\" y1=\"80\" x2=\"370\" y2=\"80\" stroke=\"#888\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"45\" y=\"106\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\">나</text><circle cx=\"100\" cy=\"100\" r=\"12\" fill=\"#b31942\"/><circle cx=\"130\" cy=\"100\" r=\"12\" fill=\"#b31942\"/><circle cx=\"160\" cy=\"100\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"177\" cy=\"100\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"194\" cy=\"100\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"211\" cy=\"100\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"228\" cy=\"100\" r=\"6\" fill=\"#0a1f44\"/><line x1=\"10\" y1=\"120\" x2=\"370\" y2=\"120\" stroke=\"#888\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"45\" y=\"146\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\">다</text><circle cx=\"100\" cy=\"140\" r=\"12\" fill=\"#b31942\"/><circle cx=\"130\" cy=\"140\" r=\"12\" fill=\"#b31942\"/><circle cx=\"160\" cy=\"140\" r=\"12\" fill=\"#b31942\"/><circle cx=\"190\" cy=\"140\" r=\"12\" fill=\"#b31942\"/><circle cx=\"220\" cy=\"140\" r=\"6\" fill=\"#0a1f44\"/><line x1=\"10\" y1=\"160\" x2=\"370\" y2=\"160\" stroke=\"#888\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"45\" y=\"186\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\">라</text><text x=\"225\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#666\">(얼룩져서 보이지 않음)</text><circle cx=\"30\" cy=\"224\" r=\"12\" fill=\"#b31942\"/><text x=\"48\" y=\"229\" font-size=\"14\" text-anchor=\"start\" fill=\"#000\">10상자</text><circle cx=\"140\" cy=\"224\" r=\"6\" fill=\"#0a1f44\"/><text x=\"152\" y=\"229\" font-size=\"14\" text-anchor=\"start\" fill=\"#000\">1상자</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "바구니에 무게가 같은 사과 6개를 담아 무게를 재었더니 1 kg 650 g이었습니다. 같은 바구니에 같은 사과 10개를 담아 무게를 재었더니 2 kg 450 g이었습니다. 빈 바구니의 무게는 몇 g입니까?",
+  "choices": [
+   "450"
+  ],
+  "explanation": "사과 4개의 무게가 2450 - 1650 = 800(g)이므로 사과 1개는 200 g입니다. 빈 바구니는 1650 - 200 × 6 = 450(g)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "그림은 직사각형 안에 선분 3개를 그은 것입니다. 세로로 그은 두 선분은 직사각형의 위쪽 변과 아래쪽 변에 수직이고, 가로로 그은 선분은 왼쪽 변과 왼쪽 세로 선분에 수직입니다. 그림에서 찾을 수 있는 직각은 모두 몇 개입니까?",
+  "choices": [
+   "16"
+  ],
+  "explanation": "직사각형의 네 꼭짓점에 1개씩 4개가 있습니다. 선분이 변이나 다른 선분과 ㅜ, ㅗ, ㅏ, ㅓ 모양으로 만나는 곳은 6군데이고 각각 직각이 2개씩이므로 12개입니다. 따라서 4 + 12 = 16(개)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"20\" x2=\"330\" y2=\"20\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"20\" x2=\"330\" y2=\"220\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"220\" x2=\"30\" y2=\"220\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"220\" x2=\"30\" y2=\"20\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130\" y1=\"20\" x2=\"130\" y2=\"220\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"20\" x2=\"230\" y2=\"220\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"120\" x2=\"130\" y2=\"120\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "백의 자리 숫자가 십의 자리 숫자와 일의 자리 숫자의 합과 같은 세 자리 수는 모두 몇 개입니까? (예: 532)",
+  "choices": [
+   "54"
+  ],
+  "explanation": "백의 자리 숫자가 1이면 101, 110의 2개, 2이면 3개, …, 9이면 10개입니다. 따라서 2 + 3 + 4 + … + 10 = 54(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "37 × 3 = 111입니다. 이것을 이용하여 다음 □ 안에 알맞은 수를 구하시오.\n37 × □ = 777",
+  "choices": [
+   "21"
+  ],
+  "explanation": "777 = 111 × 7이고 111 = 37 × 3이므로 777 = 37 × 3 × 7 = 37 × 21입니다. 따라서 □ = 21입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 7,
+  "kind": "num",
+  "stem": "하루(0시부터 다음 날 0시가 되기 직전까지) 동안 시계의 짧은바늘이 숫자 3과 숫자 4 사이에 있는 시간은 모두 몇 분입니까? (짧은바늘이 숫자 3을 가리킬 때도 넣습니다.)",
+  "choices": [
+   "120"
+  ],
+  "explanation": "짧은바늘은 3시부터 4시가 되기 전까지 숫자 3과 4 사이에 있습니다. 하루에 3시는 오전과 오후 두 번 있으므로 60 × 2 = 120(분)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "숫자 카드 3, 4, 6, 8 중에서 서로 다른 3장을 골라 (두 자리 수) ÷ (한 자리 수)의 나눗셈식을 만들려고 합니다. 나머지가 0인 나눗셈식은 모두 몇 개입니까?",
+  "choices": [
+   "7"
+  ],
+  "explanation": "나머지가 0인 식은 36 ÷ 4, 48 ÷ 3, 48 ÷ 6, 64 ÷ 8, 68 ÷ 4, 84 ÷ 3, 84 ÷ 6으로 모두 7개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "숫자 카드 0, 3, 5, 8 중에서 3장을 골라 한 번씩만 사용하여 세 자리 수를 만들려고 합니다. 만들 수 있는 수 중에서 7번째로 큰 수를 구하시오.",
+  "choices": [
+   "583"
+  ],
+  "explanation": "백의 자리가 8인 수는 853, 850, 835, 830, 805, 803의 6개입니다. 7번째로 큰 수는 백의 자리가 5인 수 중 가장 큰 583입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "쌓기나무를 맨 위 1층에 1개, 그 아래 2층에 가로 2줄, 세로 2줄로 4개, 그 아래 3층에 가로 3줄, 세로 3줄로 9개를 놓아 3층짜리 탑을 쌓았습니다. 그림은 각 층에 놓인 쌓기나무를 위에서 본 모양입니다. 같은 규칙으로 6층짜리 탑을 쌓으려면 쌓기나무는 모두 몇 개 필요합니까?",
+  "choices": [
+   "91"
+  ],
+  "explanation": "각 층에는 1 × 1, 2 × 2, 3 × 3, 4 × 4, 5 × 5, 6 × 6개가 놓입니다. 따라서 1 + 4 + 9 + 16 + 25 + 36 = 91(개)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 140\" width=\"330\" height=\"140\" font-family=\"sans-serif\"><rect x=\"20\" y=\"52\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"31\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">맨 위 1층</text><rect x=\"92\" y=\"41\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"41\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"92\" y=\"63\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"114\" y=\"63\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"114\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">2층</text><rect x=\"186\" y=\"30\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"208\" y=\"30\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"230\" y=\"30\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"186\" y=\"52\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"208\" y=\"52\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"230\" y=\"52\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"186\" y=\"74\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"208\" y=\"74\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"230\" y=\"74\" width=\"22\" height=\"22\" fill=\"#d5dcea\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">3층</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "8명이 둥근 탁자에 둘러앉았습니다. 모든 사람이 자기 바로 옆에 앉은 두 사람을 뺀 나머지 사람과 한 번씩 악수를 하였습니다. 악수는 모두 몇 번 하였습니까?",
+  "choices": [
+   "20"
+  ],
+  "explanation": "한 사람은 자기와 양옆 두 사람을 뺀 5명과 악수합니다. 8 × 5 = 40에서는 같은 악수를 두 번씩 셌으므로 40 ÷ 2 = 20(번)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "시계의 숫자판에 곧은 선을 하나 그어 1부터 12까지의 숫자를 두 부분으로 나누었습니다. 두 부분에 있는 숫자들의 합이 서로 같을 때, 숫자 5와 같은 부분에 있는 숫자 중에서 가장 큰 숫자를 구하시오.",
+  "choices": [
+   "9"
+  ],
+  "explanation": "1부터 12까지의 합은 78이므로 한 부분의 합은 39입니다. 곧은 선으로 나누면 시계에서 이어져 있는 숫자끼리 한 부분이 되고, 합이 39가 되는 것은 4, 5, 6, 7, 8, 9뿐입니다. 따라서 가장 큰 숫자는 9입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "거북과 토끼가 1 km 달리기를 합니다. 거북은 쉬지 않고 1분에 20 m씩 갑니다. 토끼는 1분에 100 m씩 가는데, 출발하여 2분 동안 달린 뒤 잠을 자고, 깨어나서는 쉬지 않고 같은 빠르기로 달렸습니다. 거북과 토끼가 동시에 도착하였다면 토끼가 잠을 잔 시간은 몇 분입니까?",
+  "choices": [
+   "40"
+  ],
+  "explanation": "거북은 1000 ÷ 20 = 50(분) 만에 도착합니다. 토끼가 달린 시간은 1000 ÷ 100 = 10(분)이므로 잠을 잔 시간은 50 - 10 = 40(분)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "가로 12칸, 세로 9칸으로 이루어진 직사각형 모양의 모눈판이 있습니다. 가장 바깥쪽 테두리에 있는 칸을 한 바퀴 모두 칠하고, 그 바로 안쪽 테두리에 있는 칸을 다시 한 바퀴 모두 칠했습니다. 칠하지 않은 칸은 모두 몇 칸입니까?",
+  "choices": [
+   "40"
+  ],
+  "explanation": "테두리를 한 바퀴 칠할 때마다 칠하지 않은 부분은 가로, 세로가 2칸씩 줄어듭니다. 두 바퀴 칠하면 가로 8칸, 세로 5칸이 남으므로 8 × 5 = 40(칸)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "기차가 1번 역을 출발하여 2번, 3번, 4번, 5번 역을 차례로 지나 6번 역까지 갑니다. 이웃한 두 역 사이를 가는 데 18분이 걸리고, 2번 역부터 5번 역까지는 역마다 3분씩 멈추었다가 출발합니다. 기차가 1번 역을 출발하여 6번 역에 도착할 때까지 걸리는 시간은 몇 분입니까?",
+  "choices": [
+   "102"
+  ],
+  "explanation": "역과 역 사이는 5군데이므로 달리는 시간은 18 × 5 = 90(분)이고, 멈추는 역은 4군데이므로 3 × 4 = 12(분)입니다. 따라서 90 + 12 = 102(분)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "그림과 같이 큰 원의 지름 위에 반지름이 2 cm, 3 cm, 4 cm인 원 3개가 차례로 서로 맞닿아 있습니다. 작은 원 3개의 중심은 모두 큰 원의 지름 위에 있고, 양 끝의 원은 큰 원에 맞닿아 있습니다. 큰 원의 반지름은 몇 cm입니까?",
+  "choices": [
+   "9"
+  ],
+  "explanation": "큰 원의 지름은 작은 원 3개의 지름을 모두 더한 것과 같으므로 4 + 6 + 8 = 18(cm)입니다. 따라서 큰 원의 반지름은 18 ÷ 2 = 9(cm)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" width=\"340\" height=\"280\" font-family=\"sans-serif\"><circle cx=\"170\" cy=\"140\" r=\"126\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"44\" y1=\"140\" x2=\"296\" y2=\"140\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"72\" cy=\"140\" r=\"28\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><circle cx=\"72\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"72\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">2 cm</text><circle cx=\"142\" cy=\"140\" r=\"42\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"142\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"142\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">3 cm</text><circle cx=\"240\" cy=\"140\" r=\"56\" fill=\"none\" stroke=\"#555\" stroke-width=\"2.5\"/><circle cx=\"240\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"240\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">4 cm</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "1부터 차례로 수를 한 줄에 6개씩 쓰는데, 첫째 줄은 왼쪽에서 오른쪽으로, 둘째 줄은 오른쪽에서 왼쪽으로, 셋째 줄은 다시 왼쪽에서 오른쪽으로 쓰는 것처럼 줄마다 방향을 바꾸어 씁니다. 그러면 둘째 줄의 맨 오른쪽 칸에는 7이, 맨 왼쪽 칸에는 12가 쓰입니다. 50이 쓰인 칸의 바로 위 칸에 쓰인 수를 구하시오.",
+  "choices": [
+   "47"
+  ],
+  "explanation": "50은 49부터 54까지 쓰는 아홉째 줄에 있고, 아홉째 줄은 왼쪽에서 오른쪽으로 쓰므로 50은 왼쪽에서 둘째 칸입니다. 바로 위 여덟째 줄은 43부터 48까지를 오른쪽에서 왼쪽으로 쓰므로 왼쪽에서 둘째 칸은 47입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "어느 날 낮의 길이가 밤의 길이보다 2시간 40분 더 길었습니다. 하루는 24시간이고 낮과 밤으로만 나뉜다고 할 때, 이날 낮의 길이는 몇 분입니까?",
+  "choices": [
+   "800"
+  ],
+  "explanation": "하루는 24 × 60 = 1440(분)이고 낮이 밤보다 160분 깁니다. 1440 - 160 = 1280을 둘로 나누면 밤은 640분이므로 낮은 640 + 160 = 800(분)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 8,
+  "kind": "num",
+  "stem": "그림과 같이 작은 정사각형 3개를 붙여 만든 조각 1개를 가로 3칸, 세로 3칸인 판 위에 칸에 꼭 맞게 놓으려고 합니다. 조각은 돌려서 놓아도 됩니다. 조각을 놓는 방법은 모두 몇 가지입니까? (판은 돌리지 않습니다.)",
+  "choices": [
+   "16"
+  ],
+  "explanation": "조각은 항상 가로 2칸, 세로 2칸인 정사각형 부분의 4칸 중 3칸을 덮습니다. 판에서 이런 2칸 × 2칸 부분은 4군데이고, 각 부분에서 덮지 않는 한 칸을 고르는 방법이 4가지이므로 4 × 4 = 16(가지)입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 150\" width=\"340\" height=\"150\" font-family=\"sans-serif\"><rect x=\"30\" y=\"30\" width=\"34\" height=\"34\" fill=\"#f3d0d9\" stroke=\"#b31942\" stroke-width=\"2\"/><rect x=\"64\" y=\"30\" width=\"34\" height=\"34\" fill=\"#f3d0d9\" stroke=\"#b31942\" stroke-width=\"2\"/><rect x=\"30\" y=\"64\" width=\"34\" height=\"34\" fill=\"#f3d0d9\" stroke=\"#b31942\" stroke-width=\"2\"/><rect x=\"200\" y=\"20\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"234\" y=\"20\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"268\" y=\"20\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"200\" y=\"54\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"234\" y=\"54\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"268\" y=\"54\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"200\" y=\"88\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"234\" y=\"88\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"268\" y=\"88\" width=\"34\" height=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"64\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\">조각</text><text x=\"251\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\">판</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "과녁에는 5점짜리 칸과 8점짜리 칸만 있습니다. 화살을 여러 번 쏘아 모두 과녁에 맞혔을 때, 얻은 점수의 합으로 나올 수 없는 수 중에서 가장 큰 수를 구하시오. (화살은 몇 번을 쏘아도 됩니다.)",
+  "choices": [
+   "27"
+  ],
+  "explanation": "8점을 0, 1, 2, 3, 4번 맞히면 0, 8, 16, 24, 32점이고, 여기에 5점을 더해 가면 각각 5로 나눈 나머지가 0, 3, 1, 4, 2인 수를 만들 수 있습니다. 나머지가 2인 수는 32부터 만들 수 있으므로 27은 만들 수 없고, 28 이상은 모두 만들 수 있습니다. 따라서 27입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "화면에 1이 쓰여 있는 계산기가 있습니다. 이 계산기에는 화면의 수에 2를 곱하는 버튼 가와, 화면의 수에 3을 더하는 버튼 나만 있습니다. 화면의 수를 100으로 만들려면 버튼을 적어도 몇 번 눌러야 합니까?",
+  "choices": [
+   "7"
+  ],
+  "explanation": "1 → 4 → 8 → 11 → 22 → 25 → 50 → 100과 같이 나, 가, 나, 가, 나, 가, 가를 누르면 7번 만에 100이 됩니다. 버튼을 6번 이하로 눌러 나올 수 있는 수를 모두 따져 보면 100은 없으므로 적어도 7번 눌러야 합니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "세 자리 수 중에서 백의 자리 숫자보다 십의 자리 숫자가 크고, 십의 자리 숫자보다 일의 자리 숫자가 큰 홀수는 모두 몇 개입니까? (예: 247)",
+  "choices": [
+   "50"
+  ],
+  "explanation": "일의 자리 숫자가 3이면 123의 1개, 5이면 1~4 중 두 숫자를 고르는 6개, 7이면 1~6 중 두 숫자를 고르는 15개, 9이면 1~8 중 두 숫자를 고르는 28개입니다. 따라서 1 + 6 + 15 + 28 = 50(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "가, 나, 다, 라, 마, 바 여섯 명이 1번부터 6번까지의 사물함을 하나씩 사용합니다.\n• 가의 사물함 번호는 짝수입니다.\n• 나의 사물함 번호는 가의 번호보다 큽니다.\n• 가와 나의 사물함 번호의 합은 다의 번호의 2배입니다.\n• 마의 사물함 번호는 라의 번호보다 4 큽니다.\n• 바의 사물함 번호는 홀수입니다.\n라, 마, 바의 사물함 번호를 차례로 이어 쓴 세 자리 수를 구하시오.",
+  "choices": [
+   "153"
+  ],
+  "explanation": "라와 마는 (1, 5) 또는 (2, 6)입니다. (2, 6)이면 가는 4, 나는 5가 되어 가와 나의 합 9가 다의 번호의 2배가 될 수 없습니다. (1, 5)이면 남은 번호는 2, 3, 4, 6이고, 가가 4이면 나는 6, 다는 5가 되어 마와 겹치므로 가는 2입니다. 나가 3이나 4이면 다가 없거나 바가 짝수가 되므로 나는 6, 다는 4, 바는 3입니다. 따라서 153입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "그림과 같이 세 원 가, 나, 다가 서로 겹쳐서 모두 7개의 부분으로 나뉘어 있습니다. 7개의 부분에 1부터 7까지의 수를 한 번씩 써넣어 각 원 안에 있는 네 수의 합이 모두 같게 하려고 합니다. 이 합이 될 수 있는 가장 큰 수를 구하시오.",
+  "choices": [
+   "19"
+  ],
+  "explanation": "세 원의 합을 모두 더하면 1 + 2 + … + 7 = 28에 두 원이 겹친 세 부분의 수를 한 번 더, 가운데 수를 두 번 더 더한 값이 됩니다. 가운데에 7, 두 원이 겹친 부분에 4, 5, 6을 넣으면 (28 + 15 + 14) ÷ 3 = 19이고, 실제로 가운데 7, 겹친 부분 4, 5, 6, 나머지 3, 2, 1을 알맞게 넣으면 합이 19로 같아집니다. 따라서 19입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\"><circle cx=\"115\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><circle cx=\"185\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"160\" r=\"70\" fill=\"none\" stroke=\"#555\" stroke-width=\"2.5\"/><text x=\"70\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">가</text><text x=\"230\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">나</text><text x=\"150\" y=\"252\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">다</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "긴 종이띠를 반으로 접고, 접은 채로 같은 방향으로 다시 반으로 접는 일을 모두 4번 하였습니다. 종이띠를 다시 펼쳤을 때 생긴 접힌 자국은 모두 몇 개입니까?",
+  "choices": [
+   "15"
+  ],
+  "explanation": "접을 때마다 겹친 종이띠의 장수가 2배가 되므로 4번 접으면 16장이 겹쳐지고, 펼치면 종이띠가 16칸으로 나뉩니다. 16칸 사이의 경계가 접힌 자국이므로 16 - 1 = 15(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "1부터 9까지의 숫자 카드 9장을 모두 한 번씩 사용하여 세 자리 수 3개를 만들고, 세 수를 모두 더하려고 합니다. 나올 수 있는 합 중에서 가장 큰 값과 가장 작은 값의 차를 구하시오.",
+  "choices": [
+   "1782"
+  ],
+  "explanation": "합이 가장 크려면 백의 자리에 9, 8, 7, 십의 자리에 6, 5, 4, 일의 자리에 3, 2, 1을 놓아 2400 + 150 + 6 = 2556입니다. 가장 작으려면 반대로 놓아 600 + 150 + 24 = 774입니다. 차는 2556 - 774 = 1782입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "1부터 9까지의 숫자 중에서 서로 다른 숫자 5개를 골라 □ 안에 하나씩 써넣어 다음 곱셈식을 완성하려고 합니다. 곱셈식이 될 수 있는 것 중에서 곱(□□)이 가장 작은 값을 구하시오.\n□□ × □ = □□",
+  "choices": [
+   "34"
+  ],
+  "explanation": "곱하는 수가 1이면 숫자가 겹치고, 3 이상이면 곱이 36 이상입니다. 곱하는 수가 2일 때 12 × 2 = 24, 13 × 2 = 26, 14 × 2 = 28, 16 × 2 = 32는 2가 겹치고, 15 × 2 = 30은 0이 나오므로 가장 작은 곱은 17 × 2 = 34입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "키가 모두 다른 5명이 한 줄로 서려고 합니다. 가장 키가 큰 사람의 왼쪽에 선 사람들은 왼쪽으로 갈수록 키가 작아지고, 오른쪽에 선 사람들은 오른쪽으로 갈수록 키가 작아지도록 서려고 합니다. 가장 키가 큰 사람의 양쪽에 적어도 한 명씩은 서야 할 때, 줄을 서는 방법은 모두 몇 가지입니까?",
+  "choices": [
+   "14"
+  ],
+  "explanation": "가장 키가 큰 사람을 뺀 4명이 각각 왼쪽과 오른쪽 중 어느 쪽에 설지 정하면 줄이 하나로 정해지므로 2 × 2 × 2 × 2 = 16(가지)입니다. 이 중 4명이 모두 한쪽에 서는 2가지를 빼면 14가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "바둑돌을 가로와 세로에 같은 개수만큼 빈틈없이 늘어놓아 꽉 찬 정사각형 모양을 만들었더니 바둑돌이 7개 남았습니다. 그래서 가로와 세로를 한 줄씩 늘려 더 큰 꽉 찬 정사각형 모양을 만들려고 하였더니 바둑돌이 6개 모자랐습니다. 바둑돌은 모두 몇 개입니까?",
+  "choices": [
+   "43"
+  ],
+  "explanation": "가로와 세로를 한 줄씩 늘리는 데 필요한 바둑돌은 7 + 6 = 13(개)입니다. 한 변이 □개에서 한 줄씩 늘리면 □ + □ + 1개가 더 필요하므로 □ = 6입니다. 따라서 바둑돌은 6 × 6 + 7 = 43(개)입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "어른 2명과 어린이 2명이 배 한 척으로 강을 건너려고 합니다. 배에는 어른 1명만 타거나, 어린이 1명 또는 2명만 탈 수 있고, 어른과 어린이가 함께 탈 수는 없습니다. 배는 사람이 타야만 움직입니다. 4명이 모두 강을 건너려면 배가 강을 적어도 몇 번 건너야 합니까? (한쪽 강가에서 반대쪽 강가로 한 번 가는 것을 1번으로 셉니다.)",
+  "choices": [
+   "9"
+  ],
+  "explanation": "어른 한 명을 건네려면 어린이 2명이 건너가 1명이 돌아오고, 어른이 건너간 뒤 다른 어린이가 돌아와야 하므로 4번이 걸립니다. 어른 2명이면 8번이고, 마지막에 어린이 2명이 함께 건너면 1번이 더 필요하므로 적어도 9번입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 9,
+  "kind": "num",
+  "stem": "날짜의 월과 일을 이어 써서 수를 만듭니다. 예를 들어 3월 13일은 313, 12월 21일은 1221이 됩니다. 2월이 28일까지 있는 해의 1월 1일부터 12월 31일까지의 날짜 중에서, 이렇게 만든 수가 앞에서부터 읽어도 뒤에서부터 읽어도 같은 수가 되는 날은 모두 며칠입니까?",
+  "choices": [
+   "33"
+  ],
+  "explanation": "1월은 1일, 11일, 21일, 31일의 4일, 2월부터 9월까지는 각각 □일, 1□일, 2□일의 3일씩 24일입니다. 10월은 1일(101), 11월은 1일(111)과 11일(1111), 12월은 1일(121)과 21일(1221)이므로 모두 4 + 24 + 1 + 2 + 2 = 33(일)입니다."
+ }
+]
