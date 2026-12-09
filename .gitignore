@@ -3,3 +3,4 @@ node_modules
 .dev.vars
 *.log
 wrangler.local.jsonc
+public/index.html.*.tmp
