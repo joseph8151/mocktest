@@ -53,6 +53,8 @@ app.use('/api/*', async (c, next) => {
   if (m !== 'GET' && m !== 'HEAD' && !c.req.path.startsWith('/api/webhooks/') && !c.req.path.includes('/webhooks/') && c.req.path !== '/api/pay/kcp/return') {
     const origin = c.req.header('origin');
     if (origin && new URL(origin).host !== new URL(c.req.url).host) return c.json({ error: 'forbidden origin' }, 403);
+    // Browsers label every request; a write that another site's page triggered is refused even without an Origin header.
+    if (c.req.header('sec-fetch-site') === 'cross-site') return c.json({ error: 'forbidden origin' }, 403);
   }
   // Request size caps (bytes): audio answers and bulk question import are the only large bodies.
   const len = Number(c.req.header('content-length') || 0);

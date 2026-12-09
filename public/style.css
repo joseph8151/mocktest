@@ -589,3 +589,10 @@ body::before{height:2px}
 .exam-card,.step,.mock{border-radius:22px}
 .exam-card .plan .btn.sm{border-radius:999px;padding:5px 14px}
 @media (prefers-color-scheme:dark){:root:not(.pdf-light) .hero h1 .hl{background-image:linear-gradient(100deg,var(--brand),var(--pop))}}
+
+/* exam search (2026-12) */
+.exam-search{position:relative;margin:0 0 18px}
+.exam-search .ico{position:absolute;left:16px;top:13px;font-size:1.25rem;line-height:1;color:var(--muted);pointer-events:none}
+.exam-search input.exam-search-in{width:100%;padding:14px 16px 14px 46px;font-size:1rem;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);border-radius:12px;box-shadow:0 1px 2px rgba(11,26,54,.04)}
+.exam-search input.exam-search-in:focus{outline:none;border-color:var(--gold,#a8844a);box-shadow:0 0 0 3px rgba(168,132,74,.18)}
+.exam-search .search-empty{margin:12px 2px 0}

@@ -173,12 +173,38 @@ const FAQ = [
   ['WIDA 쓰기·말하기 결과는 언제 나오나요?', '교사가 채점을 마치면 이메일로 알려드리고, 리포트에 종합 레벨이 표시됩니다.'],
   ['환불이 가능한가요?', '결제 후 7일 이내 미사용 이용권은 전액 환불됩니다. “내 시험 > 결제 내역”에서 환불을 요청하세요.'],
 ];
+const EXAM_TAGS = { MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'] };
+// Extra words people type when looking for a test (Korean spellings, publishers, purposes).
+const EXAM_ALIASES = {
+  MAP: '맵 맵테스트 nwea growth 미국 학교 학년 적응형 국제학교', CAT4: '캣포 캣4 cat 인지능력 영국 국제학교 gl', COGAT: '코그앳 코갯 영재 인지능력 gifted',
+  SCAT: '스캣 영재 cty 존스홉킨스 johns hopkins gifted', SSAT: '에스에스에이티 사립 보딩 boarding 입시', ISEE: '아이시 아이에스이이 사립 erb 입시',
+  SAT: '에스에이티 sat psat 피샛 대학 입시 칼리지보드', TOEFLJ: '토플 토플주니어 토플프라이머리 primary 프라이머리 ets 영어', TOEICB: '토익 토익브릿지 브릿지 bridge ets 영어',
+  WIDA: '위다 와이다 access ell esl 영어능력 국제학교', KR_ENG: '영어 레테 레벨테스트 학원 리딩 sr 어학원', KR_KOR: '국어 문해력 레테 레벨테스트 독해 어휘', KR_MATH: '수학 사고력 레테 레벨테스트 경시',
+};
+const norm = (x) => String(x).toLowerCase().replace(/[\s·\-–/&()]+/g, '');
+const examHaystack = (type, m) => norm([type, m.name, m.sub, ...(m.points || []), ...(EXAM_TAGS[type] || []), EXAM_ALIASES[type] || ''].join(' '));
+/** Search box over every exam (US + 국내 레테). Empty query → this page's own cards; otherwise matches from both lists. */
+function examSearch(grid, cardsFor, own) {
+  const all = Object.entries(EXAM_META);
+  const msg = h('p', { class: 'muted small search-empty', hidden: true });
+  const input = h('input', { type: 'search', class: 'exam-search-in', placeholder: '시험 검색 — 예: 토플, 사립, 영재, 7세, 국어', 'aria-label': '시험 검색', autocomplete: 'off', maxlength: 40 });
+  const run = () => {
+    const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean).map(norm).filter(Boolean);
+    const list = words.length ? all.filter(([t, m]) => { const hay = examHaystack(t, m); return words.every((w) => hay.includes(w)); }) : all.filter(own);
+    grid.replaceChildren(...cardsFor(list));
+    msg.hidden = !!(list.length || !words.length);
+    msg.textContent = list.length ? '' : `“${input.value.trim()}”에 맞는 시험이 없습니다. 다른 단어로 찾아보세요.`;
+  };
+  input.addEventListener('input', run);
+  input.addEventListener('keydown', (e) => { if (e.key === 'Escape') { input.value = ''; run(); } });
+  return h('div', { class: 'exam-search', role: 'search' }, h('span', { class: 'ico', 'aria-hidden': 'true' }, '⌕'), input, msg);
+}
 function examCard(type, m, i, products, payment) {
   return h('div', { class: 'exam-card', style: `--accent:${m.accent}` },
       h('div', { class: 'idx' }, h('span', {}, h('b', {}), `0${i + 1}`), h('span', {}, m.kr ? '레테' : type)),
       h('h3', {}, m.name), h('div', { class: 'sub' }, m.sub),
       h('div', { class: 'row small', style: 'margin:-6px 0 16px;gap:14px' }, h('a', { href: `#/info/${type}` }, '시험 안내'), h('a', { href: `#/sample/${type}` }, '무료 샘플 5문항')),
-      h('div', { class: 'tags' }, ({ MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'] }[type] || []).map((x) => h('span', {}, x))),
+      h('div', { class: 'tags' }, (EXAM_TAGS[type] || []).map((x) => h('span', {}, x))),
       h('ul', {}, m.points.map((x) => h('li', {}, x))),
       h('div', { class: 'push' }, payment.bank === undefined ? h('p', { class: 'small muted price-loading' }, '가격 불러오는 중…') : null, products.filter((p) => p.exam_type === type).map((p) => h('div', { class: 'plan' },
         h('div', {}, h('div', { class: 'pt' }, p.id === 'p-test' ? '관리자 결제 테스트' : `${p.attempts}회권`, (() => { const one = products.find((x) => x.exam_type === type && x.attempts === 1); const off = one && p.attempts > 1 ? Math.round((1 - p.price_krw / (one.price_krw * p.attempts)) * 100) : 0; return off > 0 ? h('em', { class: 'save' }, `−${off}%`) : null; })()), h('div', { class: 'pd' }, `유효기간 구매일로부터 ${p.valid_days}일`)),
@@ -205,7 +231,7 @@ async function pageKr() {
         h('p', { class: 'small muted' }, 'SR = 미국 학년 기준 독해 수준 (3.5 = 3학년 5개월)'))),
     catTabs('kr'),
     h('div', { id: 'kr-tests' }), head('01', 'Level tests', '레테 고르기', '시험을 시작할 때 아이 나이에 맞는 레벨을 고릅니다. 회원정보에 학년(예: 초3)이나 나이(예: 10세)를 적어 두면 자동으로 추천합니다.'),
-    h('div', { class: 'index kr-index' }, krTypes.map(([type, m], i) => examCard(type, m, i, products, payment))),
+    (() => { const grid = h('div', { class: 'index kr-index' }); const cards = (l) => l.map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(krTypes)); return [examSearch(grid, cards, ([, m]) => m.kr), grid]; })(),
     payment.bank === undefined || products.some((p) => krTypes.some(([t]) => t === p.exam_type)) ? null : h('p', { class: 'notice' }, '레테 문항을 검수하고 있습니다. 곧 구매하실 수 있습니다.'),
     head('02', 'Structure', '구성과 시간'),
     h('div', { class: 'kr-tables' },
@@ -255,7 +281,7 @@ async function pageHome() {
     ),
     h('div', { class: 'marquee', 'aria-hidden': 'true' }, h('div', {}, [0, 1].map(() => ['MAP Growth', 'CAT4', 'CogAT', 'SCAT', 'SSAT', 'ISEE', 'SAT · PSAT', 'TOEFL Primary · Junior', 'WIDA ACCESS'].map((x) => h('span', {}, x, h('i', {}, '★')))))),
     h('div', { id: 'exams' }), catTabs('us'), head('01', 'Exams', 'Choose your test', '원하는 시험과 횟수권을 고르세요. 결제가 확인되면 이용권이 즉시 지급됩니다.'),
-    h('div', { class: 'index' }, Object.entries(EXAM_META).filter(([, m]) => !m.kr).map(([type, m], i) => examCard(type, m, i, products, payment))),
+    (() => { const grid = h('div', { class: 'index' }); const cards = (l) => l.map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(Object.entries(EXAM_META).filter(([, m]) => !m.kr))); return [examSearch(grid, cards, ([, m]) => !m.kr), grid]; })(),
     head('02', 'Process', 'How it works', '가입부터 리포트까지, 군더더기 없이.'),
     h('div', { class: 'steps' }, [['회원가입', '이메일로 가입하고 학년을 입력합니다.'], ['결제', '결제가 확인되면 이용권이 바로 지급됩니다. 무통장입금은 입금 확인 후 지급됩니다.'], ['응시', '영역별 타이머와 함께 실전처럼 응시합니다.'], ['리포트', '점수·해설·성장 추이를 확인하고 PDF로 저장합니다.']].map(([t, d]) => h('div', { class: 'step' }, h('h3', {}, t), h('p', {}, d)))),
     head('03', 'Features', 'What you get'),
