@@ -33,6 +33,13 @@ function evidence(passage, answer) {
 function mcq(exam_type, section, difficulty, stem, correct, distractors, explanation, extra) {
   const uniq = [...new Set(distractors.map(String))].filter((d) => d !== String(correct)).slice(0, 3);
   const all = shuffle([String(correct), ...uniq]);
+  // distractor formulas can collide (e.g. 2s = s + 2 when s = 2): top up numeric answers with near misses so every item
+  // has 4 choices. No random draws here, so every other generated item keeps its values (and its id).
+  const m = /^(\d+(?:\.\d+)?)(π?)$/.exec(String(correct).trim()); // a number, optionally a multiple of π
+  if (all.length < 4 && m) {
+    const n = Number(m[1]);
+    for (const v of [n + 1, n - 1, n * 2, n + 2, n + 10, n - 2, n * 3].filter((x) => x >= 0).map((x) => x + m[2])) if (all.length < 4 && !all.includes(v)) all.splice(stem.length % (all.length + 1), 0, v);
+  }
   add(exam_type, section, difficulty, stem, all, all.indexOf(String(correct)), explanation, extra);
 }
 
