@@ -22,7 +22,7 @@ could not answer with exactly one defensible choice, and anything else that must
    "the last two sentences" when they mean answer options): choices are shuffled when the site is built, so those
    explanations become wrong. Quote the index and the explanation in your final message.
 Family briefs with the level meaning of each difficulty: scripts/bank/US_EXPANSION_BRIEF.md, TOEICB_BRIEF.md,
-KR_ENG_EXPANSION_BRIEF.md, KR_EXPANSION_BRIEF.md, NEW_EXAMS_BRIEF.md.
+KR_ENG_EXPANSION_BRIEF.md, KR_EXPANSION_BRIEF.md, NEW_EXAMS_BRIEF.md, KANGAROO_SKKU_BRIEF.md.
 
 ## Output
 - Write `scripts/bank/<same name>.drop.json`: a JSON array of the item INDICES that must not be used. For a passage

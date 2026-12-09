@@ -153,6 +153,12 @@ EXAMS.KHIST = { // 한국사능력검정시험: 기본 4지선다 · 심화 5지
 };
 EXAMS.AMC8 = { title: 'AMC 8 스타일 모의고사', adaptive: false, amc: 8, sections: [{ key: 'math', name: 'AMC 8 Problems', n: 25, minutes: 40 }] };
 EXAMS.AMC10 = { title: 'AMC 10 스타일 모의고사', adaptive: false, amc: 10, sections: [{ key: 'math', name: 'AMC 10 Problems', n: 25, minutes: 75 }] };
+EXAMS.KANGAROO = { // Math Kangaroo: 5 choices; difficulty = 3·level + tier, tiers worth 3 / 4 / 5 points (no penalty)
+  title: 'Math Kangaroo 스타일 모의고사', adaptive: false, kangaroo: true, tiers: true, sections: [{ key: 'math', name: 'Math Kangaroo', n: 24, minutes: 75 }],
+};
+EXAMS.SKKU = { // 성대경시(성균관대 전국 수학 학력경시) 스타일: 학년별 30문항 단답형, 90분; difficulty = 3·(학년−1) + tier
+  title: '성대경시 스타일 모의고사', category: 'kr', kr: 'skku', adaptive: false, tiers: true, sections: [{ key: 'math', name: '수학', n: 30, minutes: 90 }],
+};
 EXAMS.NNAT = { title: 'NNAT 스타일 모의고사', adaptive: false, ability: { sd: 15, lo: 40, hi: 160, label: 'NAI' }, sections: [{ key: 'nonverbal', name: 'Nonverbal Ability', n: 24, minutes: 15 }] };
 EXAMS.OLSAT = {
   title: 'OLSAT 스타일 모의고사', adaptive: false, ability: { sd: 16, lo: 50, hi: 150, label: 'SAI' },
@@ -225,6 +231,10 @@ EXAMS.TOSEL.levels = [L('ps', 'Pre-Starter', '초등 1–2학년', 1, 2, { cap: 
 EXAMS.KHIST.levels = [L('basic', '기본 (4–6급)', '초등 고학년–중학생', 1, 2, { cap: 2, grades3: ['4급', '5급', '6급'] }), L('adv', '심화 (1–3급)', '고등학생–성인', 3, 4, { cap: 4, grades3: ['1급', '2급', '3급'] })];
 EXAMS.AMC8.levels = [L('std', 'AMC 8', '8학년 이하', 1, 3, { cap: 3 })];
 EXAMS.AMC10.levels = [L('std', 'AMC 10', '10학년 이하', 1, 3, { cap: 3 })];
+EXAMS.KANGAROO.levels = [['12', 'Levels 1–2', '1–2학년'], ['34', 'Levels 3–4', '3–4학년'], ['56', 'Levels 5–6', '5–6학년'], ['78', 'Levels 7–8', '7–8학년'], ['910', 'Levels 9–10', '9–10학년'], ['1112', 'Levels 11–12', '11–12학년']]
+  .map(([k, name, grades], i) => L(`l${k}`, name, grades, 3 * i + 1, 3 * i + 3, { cap: 3 * i + 3, floor: 3 * i + 1 }));
+EXAMS.SKKU.levels = ['초1', '초2', '초3', '초4', '초5', '초6', '중1', '중2', '중3']
+  .map((g, i) => L(`g${i + 1}`, `${g} 성대경시`, g.startsWith('초') ? `초등 ${g.slice(1)}학년` : `중학교 ${g.slice(1)}학년`, 3 * i + 1, 3 * i + 3, { cap: 3 * i + 3, floor: 3 * i + 1 }));
 EXAMS.NNAT.levels = [L('ab', 'Level A–B', '유치원–1학년', 1, 2), L('cd', 'Level C–D', '2–5학년', 2, 3), L('ef', 'Level E–F', '6–9학년', 3, 4), L('g', 'Level G', '10–12학년', 4, 5)];
 EXAMS.OLSAT.levels = [L('ab', 'Level A–B', '유치원–1학년', 1, 2), L('cd', 'Level C–D', '2–3학년', 2, 3), L('ef', 'Level E–F', '4–8학년', 3, 4), L('g', 'Level G', '9–12학년', 4, 5)];
 EXAMS.HSPT.levels = [L('std', 'HSPT', '8학년 (9학년 입학)', 1, 3, { cap: 3 })];
@@ -247,7 +257,8 @@ export function levelForGrade(examType, grade) {
     const ok = lv.find((l) => l.age === age) || (age < lv[0].age ? lv[0] : lv[lv.length - 1]);
     return ok.key;
   }
-  const ranges = { CAT4: [2, 5, 7, 12], COGAT: [2, 5, 8, 12], SCAT: [3, 5, 12], SSAT: [4, 7, 12], ISEE: [4, 6, 12], SAT: [9, 10, 12], TOEFLJ: [4, 6, 12], TOEICB: [12], WIDA: [1, 3, 5, 8, 12], TOSEL: [2, 4, 6, 9, 12], KHIST: [8, 12], NNAT: [1, 5, 9, 12], OLSAT: [1, 3, 8, 12] }[examType] || [];
+  if (examType === 'SKKU') { const gg = /중/.test(grade) ? g + 6 : g; return `g${Math.min(9, Math.max(1, gg || 1))}`; }
+  const ranges = { KANGAROO: [2, 4, 6, 8, 10, 12], CAT4: [2, 5, 7, 12], COGAT: [2, 5, 8, 12], SCAT: [3, 5, 12], SSAT: [4, 7, 12], ISEE: [4, 6, 12], SAT: [9, 10, 12], TOEFLJ: [4, 6, 12], TOEICB: [12], WIDA: [1, 3, 5, 8, 12], TOSEL: [2, 4, 6, 9, 12], KHIST: [8, 12], NNAT: [1, 5, 9, 12], OLSAT: [1, 3, 8, 12] }[examType] || [];
   const i = ranges.findIndex((max) => g <= max);
   return lv[i === -1 ? lv.length - 1 : i]?.key || null;
 }
@@ -255,7 +266,8 @@ export function levelForGrade(examType, grade) {
 export function levelBank(bank, level, need) {
   const cap = level.cap || 5;
   let lo = level.dmin, hi = level.dmax, pool = bank.filter((q) => q.difficulty >= lo && q.difficulty <= hi);
-  while (pool.length < need && (lo > 1 || hi < cap)) { lo = Math.max(1, lo - 1); hi = Math.min(cap, hi + 1); pool = bank.filter((q) => q.difficulty >= lo && q.difficulty <= hi); }
+  const floor = level.floor || 1;
+  while (pool.length < need && (lo > floor || hi < cap)) { lo = Math.max(floor, lo - 1); hi = Math.min(cap, hi + 1); pool = bank.filter((q) => q.difficulty >= lo && q.difficulty <= hi); }
   return { pool, lo, hi };
 }
 
@@ -286,7 +298,8 @@ export function pickNext(examType, st, bank, target = 10, lo = 1, hi = 5) {
     return cands[Math.floor(Math.random() * cands.length)].id;
   }
   // fixed forms: difficulty ramps from the bottom to the top of the level window across the section
-  const want = lo + (st.qi * (hi - lo)) / Math.max(1, target - 1);
+  // tiered contests (Kangaroo, 성대경시): equal thirds of easy / medium / hard, in that order
+  const want = ex.tiers && hi - lo === 2 ? lo + Math.min(2, Math.floor((st.qi * 3) / Math.max(1, target))) : lo + (st.qi * (hi - lo)) / Math.max(1, target - 1);
   const best = Math.min(...pool.map((q) => Math.abs(q.difficulty - want)));
   const cands = pool.filter((q) => Math.abs(q.difficulty - want) <= best + 0.5);
   return shuffle(cands)[0].id;

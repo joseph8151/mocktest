@@ -176,6 +176,10 @@ Object.assign(EXAM_META, {
     points: ['MAA 경시 형식의 사고력 문제 (쉬움 → 어려움)', '정답 1점 채점, 문항별 풀이 해설', '수 이론·경우의 수·기하·확률 고르게'] },
   AMC10: { name: 'AMC 10', ico: '10', accent: 'var(--amc)', sub: '수학경시 · 25문항 · 75분 · 5지선다',
     points: ['정답 6점 · 무응답 1.5점 · 오답 0점 실전 채점', 'AIME 진출을 겨냥한 고난도 문항 포함', '대수·기하·정수론·조합 고르게'] },
+  KANGAROO: { name: 'Math Kangaroo', ico: 'K', accent: 'var(--kangaroo)', sub: '국제 수학경시 · 5지선다 · 75분',
+    points: ['레벨 1–2부터 11–12까지 학년별 6단계', '3점 · 4점 · 5점 문항 묶음으로 실전 채점 (감점 없음)', '그림·논리·경우의 수 중심의 사고력 문제'] },
+  SKKU: { kr: true, label: '경시', name: '성대경시', ico: '成', accent: 'var(--skku)', sub: '초1–중3 학년별 · 30문항 단답형 · 90분',
+    points: ['학년 교육과정 범위의 심화·사고력 문제', '모든 문항 단답형(답을 직접 입력)', '100점 환산 점수와 예상 수상권 (참고)'] },
   NNAT: { name: 'NNAT', ico: 'N', accent: 'var(--nnat)', sub: '영재 선발 · 비언어 도형 추론',
     points: ['패턴 완성·유추·계열·공간 시각화 4가지 유형', '언어 없이 도형만으로 푸는 문항 (모두 그림)', 'NAI(평균 100)와 백분위 추정'] },
   OLSAT: { name: 'OLSAT', ico: 'O', accent: 'var(--olsat)', sub: '영재 선발 · Verbal / Nonverbal',
@@ -197,14 +201,14 @@ const FAQ = [
   ['WIDA 쓰기·말하기 결과는 언제 나오나요?', '교사가 채점을 마치면 이메일로 알려드리고, 리포트에 종합 레벨이 표시됩니다.'],
   ['환불이 가능한가요?', '결제 후 7일 이내 미사용 이용권은 전액 환불됩니다. “내 시험 > 결제 내역”에서 환불을 요청하세요.'],
 ];
-const EXAM_TAGS = { MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'], TOSEL: ['Pre-Starter', 'Starter', 'Basic', 'Junior', 'High Junior'], KHIST: ['기본 4–6급', '심화 1–3급'], AMC8: ['8학년 이하', '25문항'], AMC10: ['10학년 이하', '25문항'], NNAT: ['Level A–B', 'C–D', 'E–F', 'G'], OLSAT: ['Level A–B', 'C–D', 'E–F', 'G'], STAR: ['K–G12', '학년별 13단계'], IREADY: ['K–G12', '학년별 13단계'], HSPT: ['8학년', '5개 영역'], ACT: ['10–12학년', 'Composite 1–36'] };
+const EXAM_TAGS = { MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'], TOSEL: ['Pre-Starter', 'Starter', 'Basic', 'Junior', 'High Junior'], KHIST: ['기본 4–6급', '심화 1–3급'], AMC8: ['8학년 이하', '25문항'], AMC10: ['10학년 이하', '25문항'], KANGAROO: ['Levels 1–2', '3–4', '5–6', '7–8', '9–10', '11–12'], SKKU: ['초1', '초2', '초3', '초4', '초5', '초6', '중1', '중2', '중3'], NNAT: ['Level A–B', 'C–D', 'E–F', 'G'], OLSAT: ['Level A–B', 'C–D', 'E–F', 'G'], STAR: ['K–G12', '학년별 13단계'], IREADY: ['K–G12', '학년별 13단계'], HSPT: ['8학년', '5개 영역'], ACT: ['10–12학년', 'Composite 1–36'] };
 // Extra words people type when looking for a test (Korean spellings, publishers, purposes).
 const EXAM_ALIASES = {
   MAP: '맵 맵테스트 nwea growth 미국 학교 학년 적응형 국제학교', CAT4: '캣포 캣4 cat 인지능력 영국 국제학교 gl', COGAT: '코그앳 코갯 영재 인지능력 gifted',
   SCAT: '스캣 영재 cty 존스홉킨스 johns hopkins gifted', SSAT: '에스에스에이티 사립 보딩 boarding 입시', ISEE: '아이시 아이에스이이 사립 erb 입시',
   SAT: '에스에이티 sat psat 피샛 대학 입시 칼리지보드', TOEFLJ: '토플 토플주니어 토플프라이머리 primary 프라이머리 ets 영어', TOEICB: '토익 토익브릿지 브릿지 bridge ets 영어',
   WIDA: '위다 와이다 access ell esl 영어능력 국제학교', KR_ENG: '영어 레테 레벨테스트 학원 리딩 sr 어학원', KR_KOR: '국어 문해력 레테 레벨테스트 독해 어휘', KR_MATH: '수학 사고력 레테 레벨테스트 경시',
-  TOSEL: '토셀 tosel 국제토셀 영어 인증 초등 중등', KHIST: '한국사 한능검 한국사능력검정 역사 급수 자격증', AMC8: 'amc amc8 수학경시 경시대회 maa 올림피아드', AMC10: 'amc amc10 수학경시 경시대회 maa aime 올림피아드',
+  TOSEL: '토셀 tosel 국제토셀 영어 인증 초등 중등', KHIST: '한국사 한능검 한국사능력검정 역사 급수 자격증', AMC8: 'amc amc8 수학경시 경시대회 maa 올림피아드', AMC10: 'amc amc10 수학경시 경시대회 maa aime 올림피아드', KANGAROO: '캥거루 매스캥거루 수학캥거루 math kangaroo 국제 수학경시 경시대회', SKKU: '성대경시 성대 경시 성균관대 수학경시 학력경시 경시대회 초등 중등',
   NNAT: '엔냇 nnat 나글리에리 naglieri 영재 비언어 gifted', OLSAT: '올샛 olsat 오티스 otis 영재 gifted', STAR: '스타 star renaissance 르네상스 진단 미국 학교 리딩 수학', IREADY: '아이레디 아이레디 iready curriculum 진단 미국 학교',
   HSPT: 'hspt 가톨릭 사립고 고등학교 입시', ACT: '에이씨티 act 대학 입시 칼리지',
 };
@@ -602,6 +606,10 @@ const EXAM_INFO = {
     tips: ['앞 10문항은 빠르고 정확하게 풀어 시간을 남기세요.', '경우의 수는 표나 나무 그림으로 빠짐없이 세세요.', '보기를 대입해 거꾸로 확인하는 것도 좋은 전략입니다.', '감점이 없으므로 모든 문항에 답을 쓰세요.'] },
   AMC10: { about: '미국수학협회(MAA)가 주관하는 고등학생 수학경시 AMC 10 형식입니다. 25문항 5지선다, 75분이며 상위권은 AIME에 진출합니다.', who: '10학년 이하 학생, AIME·수학 올림피아드 준비 학생', score: '정답 6점, 무응답 1.5점, 오답 0점(0–150점)입니다.',
     tips: ['확신이 없는 문제는 비워 두는 것이 기대 점수상 유리할 수 있습니다.', '처음 15문항에서 실수를 줄이는 것이 점수의 핵심입니다.', '기하 문제는 보조선과 닮음을 먼저 찾으세요.', '정수론 문제는 작은 수로 실험해 규칙을 찾으세요.'] },
+  KANGAROO: { about: 'Math Kangaroo(국제 수학 캥거루 경시) 형식의 모의고사입니다. 학년별 레벨(1–2 · 3–4 · 5–6 · 7–8 · 9–10 · 11–12)로 응시하고, 쉬운 문항부터 3점·4점·5점 묶음 순서로 나옵니다. 실제 시험은 75분, 1–4학년 24문항·5학년 이상 30문항이며 이 모의고사는 모든 레벨 24문항입니다.', who: 'Math Kangaroo 참가를 준비하는 1–12학년 학생, 사고력 수학 실력을 점검하려는 학생', score: '3점·4점·5점 문항을 합산합니다(24문항 기준 96점 만점). 오답 감점은 없습니다.',
+    tips: ['감점이 없으니 모든 문항에 답을 고르세요.', '그림 문제는 직접 세거나 그려 보며 확인하세요.', '보기를 대입해 거꾸로 확인하면 빠른 경우가 많습니다.', '5점 문항에 시간을 남기도록 3점 문항은 빠르게 푸세요.'] },
+  SKKU: { about: '성균관대 전국 수학 학력경시(성대경시) 형식의 모의고사입니다. 학년별(초1–중3)로 그 학년 교육과정 범위의 심화·사고력 문제 30문항을 90분 동안 풀며, 모든 문항이 답을 직접 쓰는 단답형입니다.', who: '성대경시 응시를 준비하는 초등 1학년–중학교 3학년 학생, 학년 심화 실력을 점검하려는 학생', score: '100점 만점으로 환산하고 예상 수상권을 참고로 보여 줍니다. 실제 시상은 회차별 상대평가입니다.',
+    tips: ['답은 숫자만 입력하세요(단위·쉼표 없이).', '문제가 묻는 것이 "개수"인지 "합"인지 끝까지 확인하세요.', '경우의 수는 표나 나무 그림으로 빠짐없이 세세요.', '뒤쪽 문항일수록 어려우니 앞쪽에서 실수를 줄이세요.'] },
   NNAT: { about: 'Pearson의 Naglieri Nonverbal Ability Test 형식입니다. 글이나 숫자 없이 도형만으로 패턴 완성·유추·계열·공간 시각화를 평가해 언어 배경과 관계없이 추론 능력을 봅니다.', who: '미국 영재 프로그램(GATE·TAG) 선발을 준비하는 유치원~고등학생', score: 'NAI(Naglieri Ability Index, 평균 100·표준편차 15)와 백분위로 보고합니다.',
     tips: ['가로줄과 세로줄 규칙을 각각 따로 확인하세요.', '모양·색·방향·개수 중 무엇이 바뀌는지 하나씩 점검하세요.', '보기를 모두 대입해 보고 규칙에 어긋나는 것부터 지우세요.', '한 문제에 1분 이상 쓰지 마세요.'] },
   OLSAT: { about: 'Pearson의 Otis-Lennon School Ability Test 형식입니다. 언어(Verbal)와 비언어(Nonverbal) 영역에서 추론 능력을 측정하며 영재 프로그램 선발에 널리 쓰입니다.', who: '미국 영재 프로그램 선발·사립학교 지원 학생(K~12)', score: '영역별·전체 SAI(School Ability Index, 평균 100·표준편차 16)와 백분위로 보고합니다.',
@@ -622,6 +630,8 @@ const SCORE_HELP = {
   KHIST: '문항당 4점, 100점 만점입니다. 심화 80↑ 1급 · 70↑ 2급 · 60↑ 3급, 기본 80↑ 4급 · 70↑ 5급 · 60↑ 6급으로 판정합니다.',
   AMC8: '정답 1점, 0–25점입니다. 문항 번호가 클수록 어려워집니다.',
   AMC10: '정답 6점 · 무응답 1.5점 · 오답 0점, 0–150점입니다.',
+  KANGAROO: '3점·4점·5점 문항 점수의 합입니다(24문항 96점 만점). 오답 감점이 없습니다.',
+  SKKU: '30문항 정답률을 100점 만점으로 환산합니다. 예상 수상권은 참고용입니다.',
   NNAT: 'NAI 100이 평균(표준편차 15)입니다. 영재 프로그램은 보통 백분위 95~98 이상을 기준으로 봅니다.',
   OLSAT: 'SAI 100이 평균(표준편차 16)입니다. 영재 프로그램은 보통 백분위 95~98 이상을 기준으로 봅니다.',
   STAR: 'Scaled Score와 GE(학년 환산)를 함께 보세요. GE 4.5는 4학년 5개월 수준이라는 뜻입니다.',
@@ -1296,7 +1306,7 @@ function renderReport(r, id) {
     }
     return h('div', { class: 'ring' }, svg, h('div', { class: 'c' }, h('b', {}, big), h('span', {}, small)));
   };
-  const accent = { MAP: 'var(--map)', CAT4: 'var(--cat4)', WIDA: 'var(--wida)', SCAT: 'var(--scat)', SSAT: 'var(--ssat)', ISEE: 'var(--isee)', COGAT: 'var(--cogat)', SAT: 'var(--sat)', TOEFLJ: 'var(--toeflj)', TOEICB: 'var(--toeicb)', TOSEL: 'var(--tosel)', KHIST: 'var(--khist)', AMC8: 'var(--amc)', AMC10: 'var(--amc)', NNAT: 'var(--nnat)', OLSAT: 'var(--olsat)', STAR: 'var(--star)', IREADY: 'var(--iready)', HSPT: 'var(--hspt)', ACT: 'var(--act)' }[t];
+  const accent = { MAP: 'var(--map)', CAT4: 'var(--cat4)', WIDA: 'var(--wida)', SCAT: 'var(--scat)', SSAT: 'var(--ssat)', ISEE: 'var(--isee)', COGAT: 'var(--cogat)', SAT: 'var(--sat)', TOEFLJ: 'var(--toeflj)', TOEICB: 'var(--toeicb)', TOSEL: 'var(--tosel)', KHIST: 'var(--khist)', AMC8: 'var(--amc)', AMC10: 'var(--amc)', KANGAROO: 'var(--kangaroo)', SKKU: 'var(--skku)', NNAT: 'var(--nnat)', OLSAT: 'var(--olsat)', STAR: 'var(--star)', IREADY: 'var(--iready)', HSPT: 'var(--hspt)', ACT: 'var(--act)' }[t];
   // Each section arrives formatted the way the real test reports it (main value, sub line, optional chip).
   const cards = Object.entries(sc.sections).map(([key, s]) => h('div', { class: 'ring-card' }, h('div', { class: 'muted small' }, s.name),
     ring(s.ring ?? s.pct ?? 0, s.main ?? '–', '', accent),
@@ -1595,7 +1605,7 @@ async function adminProducts(b) {
   };
   b.append(h('p', {}, h('button', { class: 'btn sm', onclick: () => edit() }, '+ 새 상품')), h('table', {}, products.map((p) => h('tr', {}, h('td', {}, p.exam_type), h('td', {}, p.title), h('td', {}, `${money(p.price_krw, 'KRW')} / ${money(p.price_usd_cents, 'USD')}`), h('td', {}, `${p.attempts}회/${p.valid_days}일`), h('td', {}, p.active ? '판매중' : '중지'), h('td', {}, h('button', { class: 'btn sm alt', onclick: () => edit(p) }, '수정'))))));
 }
-const SECTIONS = { MAP: ['reading', 'language', 'math'], CAT4: ['verbal', 'quantitative', 'nonverbal', 'spatial'], WIDA: ['listening', 'reading', 'writing', 'speaking'], SCAT: ['verbal', 'quantitative'], SSAT: ['writing', 'quantitative', 'reading', 'verbal'], ISEE: ['verbal', 'quantitative', 'reading', 'math', 'essay'], COGAT: ['verbal', 'quantitative', 'nonverbal'], SAT: ['rw', 'math'], TOEFLJ: ['listening', 'lfm', 'reading'], TOEICB: ['listening', 'reading'], TOSEL: ['listening', 'reading'], KHIST: ['history'], AMC8: ['math'], AMC10: ['math'], NNAT: ['nonverbal'], OLSAT: ['verbal', 'nonverbal'], STAR: ['reading', 'math'], IREADY: ['reading', 'math'], HSPT: ['verbal', 'quantitative', 'reading', 'math', 'language'], ACT: ['english', 'math', 'reading', 'science'], KR_ENG: ['reading', 'vocab', 'grammar', 'writing_creative', 'writing_expository'], KR_KOR: ['nonfiction', 'literature', 'vocab', 'writing'], KR_MATH: ['number', 'geometry', 'pattern', 'problem'] };
+const SECTIONS = { MAP: ['reading', 'language', 'math'], CAT4: ['verbal', 'quantitative', 'nonverbal', 'spatial'], WIDA: ['listening', 'reading', 'writing', 'speaking'], SCAT: ['verbal', 'quantitative'], SSAT: ['writing', 'quantitative', 'reading', 'verbal'], ISEE: ['verbal', 'quantitative', 'reading', 'math', 'essay'], COGAT: ['verbal', 'quantitative', 'nonverbal'], SAT: ['rw', 'math'], TOEFLJ: ['listening', 'lfm', 'reading'], TOEICB: ['listening', 'reading'], TOSEL: ['listening', 'reading'], KHIST: ['history'], AMC8: ['math'], AMC10: ['math'], KANGAROO: ['math'], SKKU: ['math'], NNAT: ['nonverbal'], OLSAT: ['verbal', 'nonverbal'], STAR: ['reading', 'math'], IREADY: ['reading', 'math'], HSPT: ['verbal', 'quantitative', 'reading', 'math', 'language'], ACT: ['english', 'math', 'reading', 'science'], KR_ENG: ['reading', 'vocab', 'grammar', 'writing_creative', 'writing_expository'], KR_KOR: ['nonfiction', 'literature', 'vocab', 'writing'], KR_MATH: ['number', 'geometry', 'pattern', 'problem'] };
 async function adminQuestions(b) {
   const fe = h('select', {}, h('option', { value: '' }, '전체 시험'), ...Object.keys(SECTIONS).map((x) => h('option', {}, x)));
   const list = h('div', {});

@@ -74,8 +74,13 @@ export function computeScore(examType, exFull, lv, answers, skip = []) {
       const sas = Math.round(clamp(100 + sd * z, lo, hi)), perc = pr((sas - 100) / sd);
       Object.assign(s, { sas, percentile: perc, stanine: stanine(perc) });
       s.main = sas; s.sub = `${examType === 'CAT4' ? 'NPR' : 'PR'} ${perc} · 스태나인 ${s.stanine}`; s.ring = perc;
-    } else if (ex.kr === 'tosel' || ex.kr === 'khist') { // 100-point section score
+    } else if (ex.kr === 'tosel' || ex.kr === 'khist' || ex.kr === 'skku') { // 100-point section score
       s.score = Math.round(p * 100); s.main = s.score; s.sub = `${s.correct}/${s.total} 정답`; s.ring = s.score;
+    } else if (ex.kangaroo) { // Math Kangaroo: tier 1/2/3 of the level (difficulty − 1) mod 3 → 3/4/5 points, no penalty
+      const pts = (x) => 3 + ((x.difficulty - 1) % 3);
+      const auto = a.filter((x) => x.correct === 0 || x.correct === 1), max = auto.reduce((m, x) => m + pts(x), 0);
+      s.score = auto.filter((x) => x.correct === 1).reduce((m, x) => m + pts(x), 0); s.max = max;
+      s.main = s.score; s.sub = `${max}점 만점 · 정답 ${s.correct}/${s.total}`; s.ring = max ? (s.score / max) * 100 : 0;
     } else if (ex.amc) { // AMC 8: 1 point each · AMC 10: 6 right, 1.5 blank, 0 wrong
       s.score = ex.amc === 8 ? s.correct : r1(6 * s.correct + 1.5 * s.omitted);
       const max = ex.amc === 8 ? s.total : 6 * s.total;
@@ -157,6 +162,16 @@ export function computeScore(examType, exFull, lv, answers, skip = []) {
     const g3 = lv?.grades3 || ['1급', '2급', '3급'];
     if (sc != null) out.extras.push({ label: '인증 급수 (추정)', value: sc >= 80 ? g3[0] : sc >= 70 ? g3[1] : sc >= 60 ? g3[2] : '불합격 (60점 미만)' });
     out.notes.push(`실제 시험과 같은 기준으로 판정합니다: 80점 이상 ${g3[0]} · 70점 이상 ${g3[1]} · 60점 이상 ${g3[2]}.`);
+  } else if (ex.kangaroo) {
+    const m = sections.math; out.overall = m?.score ?? null;
+    out.headline = { label: `Score (0–${m?.max || 96})`, value: m?.score ?? '–' };
+    if (m?.max) { const r = m.score / m.max; out.extras.push({ label: '수준 (추정)', value: r >= 0.85 ? '최상위권 (국가 상위권 수상 가능)' : r >= 0.7 ? '상위권' : r >= 0.5 ? '중상위권' : r >= 0.3 ? '중위권' : '기초 보강 필요' }); }
+    out.notes.push('Math Kangaroo는 문항을 3점·4점·5점 세 묶음으로 나누어 채점하며 오답 감점이 없습니다. 실제 시험은 1–4학년 24문항, 5학년 이상 30문항이며, 이 모의고사는 레벨마다 24문항(묶음별 8문항)입니다.');
+  } else if (ex.kr === 'skku') {
+    const sc = sections.math?.score; out.overall = sc ?? null;
+    out.headline = { label: '점수 (100점 만점)', value: sc ?? '–' };
+    if (sc != null) out.extras.push({ label: '예상 수상권 (참고)', value: sc >= 90 ? '대상·금상권' : sc >= 80 ? '은상권' : sc >= 70 ? '동상권' : sc >= 60 ? '장려상권' : '수상권 밖 — 심화 학습 권장' });
+    out.notes.push('성대경시는 학년별 30문항 단답형, 90분 시험입니다. 실제 시상은 회차별 응시자 분포에 따른 상대평가이므로 예상 수상권은 참고용입니다.');
   } else if (ex.amc) {
     const sc = sections.math?.score; out.overall = sc ?? null;
     out.headline = { label: ex.amc === 8 ? 'Score (0–25)' : 'Score (0–150)', value: sc ?? '–' };

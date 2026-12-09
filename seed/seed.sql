@@ -51112,3 +51112,7 @@ INSERT OR REPLACE INTO products (id,exam_type,title,description,price_krw,price_
 INSERT OR REPLACE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-hspt-3','HSPT','HSPT 모의고사 3회권','3회 응시',115000,8800,3,90,1,57);
 INSERT OR REPLACE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-act-1','ACT','ACT 모의고사 1회권','English · Math · Reading · Science',49000,3800,1,90,1,58);
 INSERT OR REPLACE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-act-3','ACT','ACT 모의고사 3회권','3회 응시',125000,9600,3,90,1,59);
+INSERT OR REPLACE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-kangaroo-1','KANGAROO','Math Kangaroo 모의고사 1회권','레벨 1–2 ~ 11–12 · 5지선다 · 3/4/5점 채점',39000,3000,1,90,1,60);
+INSERT OR REPLACE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-kangaroo-3','KANGAROO','Math Kangaroo 모의고사 3회권','3회 응시',99000,7600,3,90,1,61);
+INSERT OR REPLACE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-skku-1','SKKU','성대경시 모의고사 1회권','초1–중3 학년별 · 30문항 단답형 · 90분',35000,2700,1,90,1,62);
+INSERT OR REPLACE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-skku-3','SKKU','성대경시 모의고사 3회권','3회 응시',89000,6800,3,90,1,63);
