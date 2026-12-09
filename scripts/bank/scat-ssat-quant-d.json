@@ -1,0 +1,2123 @@
+[
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: 9 + 6\nQuantity B: 8 + 8",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "Quantity A = 15; Quantity B = 16."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: 7 × 5\nQuantity B: 6 × 6",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "7 × 5 = 35 and 6 × 6 = 36, so Quantity B is greater."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: 5 × 6\nQuantity B: 3 × 10",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "Both products equal 30."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: The number of days in 3 weeks\nQuantity B: 20",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "3 weeks = 3 × 7 = 21 days, which is more than 20."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: The number of inches in 2 feet\nQuantity B: 24",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "Each foot has 12 inches, so 2 feet = 24 inches."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: 1/4 of 20\nQuantity B: 1/2 of 12",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "1/4 of 20 = 5 and 1/2 of 12 = 6."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: 50 − 18\nQuantity B: 40 − 9",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Quantity A = 32; Quantity B = 31."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: The number of faces on a cube\nQuantity B: 6",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "A cube has 6 square faces."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "The bar graph shows how many books four students read.\nQuantity A: The number of books Kim read\nQuantity B: The number of books Leo read",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Kim read 7 books and Leo read 5 books.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">Books Read</text><line x1=\"56\" y1=\"216\" x2=\"348\" y2=\"216\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"221\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"56\" y1=\"198\" x2=\"348\" y2=\"198\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"203\" text-anchor=\"end\" font-size=\"13\">1</text><line x1=\"56\" y1=\"180\" x2=\"348\" y2=\"180\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"185\" text-anchor=\"end\" font-size=\"13\">2</text><line x1=\"56\" y1=\"162\" x2=\"348\" y2=\"162\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"167\" text-anchor=\"end\" font-size=\"13\">3</text><line x1=\"56\" y1=\"144\" x2=\"348\" y2=\"144\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"149\" text-anchor=\"end\" font-size=\"13\">4</text><line x1=\"56\" y1=\"126\" x2=\"348\" y2=\"126\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"131\" text-anchor=\"end\" font-size=\"13\">5</text><line x1=\"56\" y1=\"108\" x2=\"348\" y2=\"108\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"113\" text-anchor=\"end\" font-size=\"13\">6</text><line x1=\"56\" y1=\"90\" x2=\"348\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"95\" text-anchor=\"end\" font-size=\"13\">7</text><line x1=\"56\" y1=\"72\" x2=\"348\" y2=\"72\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"77\" text-anchor=\"end\" font-size=\"13\">8</text><line x1=\"56\" y1=\"54\" x2=\"348\" y2=\"54\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"59\" text-anchor=\"end\" font-size=\"13\">9</text><line x1=\"56\" y1=\"36\" x2=\"348\" y2=\"36\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"41\" text-anchor=\"end\" font-size=\"13\">10</text><text x=\"14\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" transform=\"rotate(-90 14 126)\">Books</text><rect x=\"70.6\" y=\"90\" width=\"43.8\" height=\"126\" fill=\"#0a1f44\"/><text x=\"92.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Kim</text><rect x=\"143.6\" y=\"126\" width=\"43.8\" height=\"90\" fill=\"#0a1f44\"/><text x=\"165.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Leo</text><rect x=\"216.6\" y=\"54\" width=\"43.8\" height=\"162\" fill=\"#0a1f44\"/><text x=\"238.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Max</text><rect x=\"289.6\" y=\"144\" width=\"43.8\" height=\"72\" fill=\"#0a1f44\"/><text x=\"311.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Nia</text><line x1=\"56\" y1=\"216\" x2=\"348\" y2=\"216\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"56\" y1=\"216\" x2=\"56\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Tom is older than his sister Ella.\nQuantity A: Tom's age (in years)\nQuantity B: 10",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "We only know Tom is older than Ella; Tom could be 8, 10, or 12, so the comparison cannot be determined."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Jen has some nickels and no other coins. She has fewer than 6 nickels.\nQuantity A: The value of Jen's coins (in cents)\nQuantity B: 20",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "Jen could have 1 to 5 nickels, worth 5 to 25 cents, so the value could be less than, equal to, or greater than 20."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "A whole number is between 30 and 40.\nQuantity A: The number\nQuantity B: 35",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "The number could be 31 (less than 35) or 38 (greater than 35), so it cannot be determined."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "A rectangle is 6 cm long.\nQuantity A: The perimeter of the rectangle (in cm)\nQuantity B: 20",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "The width is not given: a width of 2 cm gives a perimeter of 16 cm, but a width of 5 cm gives 22 cm."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: The perimeter of the rectangle (in cm)\nQuantity B: 22",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "Perimeter = 7 + 4 + 7 + 4 = 22 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\" width=\"320\" height=\"170\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"43,25 253,25 253,145 43,145\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"148\" y=\"16\" text-anchor=\"middle\" font-weight=\"700\">7 cm</text><text x=\"267\" y=\"90\" text-anchor=\"middle\" font-weight=\"700\">4 cm</text></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: 300 + 40 + 5\nQuantity B: 335",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "300 + 40 + 5 = 345, which is greater than 335."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Quantity A: The number of minutes in half an hour\nQuantity B: The number of seconds in one minute",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "Half an hour is 30 minutes; one minute is 60 seconds."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: 0.45\nQuantity B: 0.5",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "0.5 = 0.50, which is greater than 0.45."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: 2/3\nQuantity B: 5/8",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Compare 2 × 8 = 16 with 5 × 3 = 15, so 2/3 is greater."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: 3/5\nQuantity B: 0.6",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "3/5 = 6/10 = 0.6."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: 12 × 25\nQuantity B: 3 × 100",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "Both equal 300."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: The least common multiple of 4 and 6\nQuantity B: The greatest common factor of 24 and 36",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "The LCM of 4 and 6 is 12, and the GCF of 24 and 36 is also 12."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: The number of edges of a cube\nQuantity B: 10",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "A cube has 12 edges."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: The perimeter of the triangle (in inches)\nQuantity B: 24",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Perimeter = 10 + 8 + 7 = 25 inches.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"41.3,166 278.7,166 177.8,34\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"160\" y=\"187\" text-anchor=\"middle\" font-weight=\"700\">10 in.</text><text x=\"240.9\" y=\"95.3\" text-anchor=\"middle\" font-weight=\"700\">7 in.</text><text x=\"98.4\" y=\"93.5\" text-anchor=\"middle\" font-weight=\"700\">8 in.</text></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: 4.2 ÷ 6\nQuantity B: 0.8",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "4.2 ÷ 6 = 0.7, which is less than 0.8."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: 48 ÷ 6 + 2\nQuantity B: 48 ÷ (6 + 2)",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Quantity A = 8 + 2 = 10; Quantity B = 48 ÷ 8 = 6."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Quantity A: The number of quarters in $3.00\nQuantity B: The number of dimes in $1.50",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "$3.00 is 12 quarters, and $1.50 is 15 dimes."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "y is a whole number less than 10.\nQuantity A: 2y\nQuantity B: 12",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "If y = 6, the quantities are equal; if y = 2, Quantity B is greater; if y = 8, Quantity A is greater."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Liam scored a total of 18 points in two games. He scored more points in the first game than in the second.\nQuantity A: The number of points Liam scored in the first game\nQuantity B: 10",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "The first game could be 10 points (with 8 in the second) or 12 points (with 6), so the quantities may be equal or A may be greater."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "m is an odd number between 10 and 20.\nQuantity A: m\nQuantity B: 15",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "m could be 11, 13, 15, 17, or 19, so m could be less than, equal to, or greater than 15."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "The bar graph shows how students voted for their favorite lunch.\nQuantity A: The number of votes for Pizza and Tacos combined\nQuantity B: The number of votes for Pasta",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "Pizza and Tacos have 6 + 4 = 10 votes; Pasta has 12.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">Favorite Lunch</text><line x1=\"56\" y1=\"216\" x2=\"348\" y2=\"216\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"221\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"56\" y1=\"190.3\" x2=\"348\" y2=\"190.3\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"195.3\" text-anchor=\"end\" font-size=\"13\">2</text><line x1=\"56\" y1=\"164.6\" x2=\"348\" y2=\"164.6\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"169.6\" text-anchor=\"end\" font-size=\"13\">4</text><line x1=\"56\" y1=\"138.9\" x2=\"348\" y2=\"138.9\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"143.9\" text-anchor=\"end\" font-size=\"13\">6</text><line x1=\"56\" y1=\"113.1\" x2=\"348\" y2=\"113.1\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"118.1\" text-anchor=\"end\" font-size=\"13\">8</text><line x1=\"56\" y1=\"87.4\" x2=\"348\" y2=\"87.4\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"92.4\" text-anchor=\"end\" font-size=\"13\">10</text><line x1=\"56\" y1=\"61.7\" x2=\"348\" y2=\"61.7\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"66.7\" text-anchor=\"end\" font-size=\"13\">12</text><line x1=\"56\" y1=\"36\" x2=\"348\" y2=\"36\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"41\" text-anchor=\"end\" font-size=\"13\">14</text><text x=\"14\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" transform=\"rotate(-90 14 126)\">Votes</text><rect x=\"70.6\" y=\"138.9\" width=\"43.8\" height=\"77.1\" fill=\"#0a1f44\"/><text x=\"92.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Pizza</text><rect x=\"143.6\" y=\"164.6\" width=\"43.8\" height=\"51.4\" fill=\"#0a1f44\"/><text x=\"165.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Tacos</text><rect x=\"216.6\" y=\"61.7\" width=\"43.8\" height=\"154.3\" fill=\"#0a1f44\"/><text x=\"238.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Pasta</text><rect x=\"289.6\" y=\"113.1\" width=\"43.8\" height=\"102.9\" fill=\"#0a1f44\"/><text x=\"311.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Salad</text><line x1=\"56\" y1=\"216\" x2=\"348\" y2=\"216\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"56\" y1=\"216\" x2=\"56\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: −5 × (−4)\nQuantity B: 18",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "A negative times a negative is positive: −5 × (−4) = 20."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: |−9| − |4|\nQuantity B: |−9 + 4|",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "Quantity A = 9 − 4 = 5; Quantity B = |−5| = 5."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: 3/8\nQuantity B: 35%",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "3/8 = 0.375 = 37.5%, which is greater than 35%."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "2x + 5 = 17\nQuantity A: x\nQuantity B: 7",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "2x = 12, so x = 6, which is less than 7."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: x\nQuantity B: 57",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "The angles of a triangle add to 180°: x = 180 − 52 − 71 = 57.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"320\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"75.6,180 244.4,180 192.8,30\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"107.9\" y=\"169.2\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">52°</text><text x=\"216.7\" y=\"165.3\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">71°</text><text x=\"187.2\" y=\"68.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">x°</text></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: The number of prime numbers between 10 and 20\nQuantity B: 4",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "The primes between 10 and 20 are 11, 13, 17, and 19."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "A shirt costs $24 after a 20% discount.\nQuantity A: The original price of the shirt\nQuantity B: $28",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "$24 is 80% of the original price, so the original price is 24 ÷ 0.8 = $30."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: The mean of 4, 7, 10, and 13\nQuantity B: The median of 3, 8, 9, and 14",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "The mean is 34 ÷ 4 = 8.5, and the median is (8 + 9) ÷ 2 = 8.5."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: 0.3 × 0.2\nQuantity B: 0.6",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "0.3 × 0.2 = 0.06, which is less than 0.6."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: (2/3)²\nQuantity B: 2/3",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "(2/3)² = 4/9, and 4/9 is less than 6/9 = 2/3."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "p is a prime number less than 10.\nQuantity A: p\nQuantity B: 4",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "p could be 2 or 3 (less than 4) or 5 or 7 (greater than 4)."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "The ratio of cats to dogs at a shelter is 2 : 3.\nQuantity A: The number of cats at the shelter\nQuantity B: 12",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "The ratio does not give the actual numbers: there could be 4 cats, 12 cats, or 20 cats."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "x is a negative number.\nQuantity A: x + 5\nQuantity B: 2",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "If x = −1, x + 5 = 4; if x = −3, x + 5 = 2; if x = −5, x + 5 = 0."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: The length of segment AB\nQuantity B: The length of segment CD",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "AB goes from x = −3 to x = 3, so it is 6 units long; CD goes from y = −3 to y = 4, so it is 7 units long.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 332 304\" width=\"332\" height=\"304\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"278\" x2=\"26\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"54\" y1=\"278\" x2=\"54\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"82\" y1=\"278\" x2=\"82\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"110\" y1=\"278\" x2=\"110\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"138\" y1=\"278\" x2=\"138\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"166\" y1=\"278\" x2=\"166\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"194\" y1=\"278\" x2=\"194\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"222\" y1=\"278\" x2=\"222\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"250\" y1=\"278\" x2=\"250\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"278\" y1=\"278\" x2=\"278\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"306\" y1=\"278\" x2=\"306\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"278\" x2=\"306\" y2=\"278\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"250\" x2=\"306\" y2=\"250\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"222\" x2=\"306\" y2=\"222\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"194\" x2=\"306\" y2=\"194\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"166\" x2=\"306\" y2=\"166\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"138\" x2=\"306\" y2=\"138\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"110\" x2=\"306\" y2=\"110\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"82\" x2=\"306\" y2=\"82\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"54\" x2=\"306\" y2=\"54\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"26\" x2=\"306\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"166\" x2=\"306\" y2=\"166\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"138\" y1=\"278\" x2=\"138\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"54\" y1=\"110\" x2=\"222\" y2=\"110\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"250\" y1=\"250\" x2=\"250\" y2=\"54\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"54\" cy=\"110\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"50\" y=\"100\" text-anchor=\"end\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">A</text><circle cx=\"222\" cy=\"110\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"226\" y=\"100\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">B</text><circle cx=\"250\" cy=\"250\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"260\" y=\"255\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">C</text><circle cx=\"250\" cy=\"54\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"260\" y=\"59\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">D</text><g class=\"lbl\"><text x=\"302\" y=\"158\" text-anchor=\"end\" font-weight=\"700\">x</text><text x=\"146\" y=\"40\" font-weight=\"700\">y</text><text x=\"26\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−4</text><text x=\"54\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−3</text><text x=\"82\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"110\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"166\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"194\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"222\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"250\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"278\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text><text x=\"132\" y=\"283\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−4</text><text x=\"132\" y=\"255\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−3</text><text x=\"132\" y=\"227\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"132\" y=\"199\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"132\" y=\"143\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"132\" y=\"115\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"132\" y=\"87\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"132\" y=\"59\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"132\" y=\"183\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">0</text></g></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: 7/12 + 1/3\nQuantity B: 5/6",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "7/12 + 4/12 = 11/12, while 5/6 = 10/12."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: √49 + √64\nQuantity B: √(49 + 64)",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Quantity A = 7 + 8 = 15; Quantity B = √113, which is less than √121 = 11."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: 3.2 × 10^−2\nQuantity B: 0.0032",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "3.2 × 10^−2 = 0.032, which is ten times 0.0032."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: The slope of the line 2y = 6x − 4\nQuantity B: 3",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "Divide by 2: y = 3x − 2, so the slope is 3."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "x + y = 11 and x − y = 3\nQuantity A: x\nQuantity B: 2y",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "Adding the equations gives 2x = 14, so x = 7 and y = 4; then 2y = 8."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: The length of the hypotenuse\nQuantity B: 17",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "By the Pythagorean theorem, the hypotenuse is √(8² + 15²) = √289 = 17.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"46.3,166 293.8,166 46.3,34\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"170\" y=\"187\" text-anchor=\"middle\" font-weight=\"700\">15</text><text x=\"30.3\" y=\"105\" text-anchor=\"middle\" font-weight=\"700\">8</text><polyline points=\"59.3,166 59.3,153 46.3,153\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: x\nQuantity B: 80",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "The angles of a quadrilateral add to 360°: x = 360 − 80 − 95 − 110 = 75.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 230\" width=\"320\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"68,196 237.8,196 252,34 91.6,62.3\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"92.6\" y=\"180.4\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">80°</text><text x=\"216.2\" y=\"177.4\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">95°</text><text x=\"230.3\" y=\"62.6\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">x°</text><text x=\"114.3\" y=\"89.9\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">110°</text></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: The number of diagonals of a pentagon\nQuantity B: 5",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "A pentagon has 5 × (5 − 3) ÷ 2 = 5 diagonals."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: 2^−3\nQuantity B: 1/10",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "2^−3 = 1/8, and 1/8 is greater than 1/10."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "k is an integer, and k² < 20.\nQuantity A: k\nQuantity B: 3",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "k can be any integer from −4 to 4, so k could be less than, equal to, or greater than 3."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "A cube has edges 6 inches long.\nQuantity A: The volume of the cube (in cubic inches)\nQuantity B: The surface area of the cube (in square inches)",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "Volume = 6³ = 216, and surface area = 6 × 6² = 216."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "The average of x and 20 is 15.\nQuantity A: x\nQuantity B: 12",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "x + 20 = 30, so x = 10."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "a > 0 and b < 0\nQuantity A: a − b\nQuantity B: a + b",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Since b is negative, −b is positive and b is negative, so a − b is always greater than a + b."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "x and y are positive, and x/y = 3/4.\nQuantity A: x + y\nQuantity B: 7",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "x = 3 and y = 4 give a sum of 7, but x = 6 and y = 8 give 14, and x = 1.5 and y = 2 give 3.5."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: 15% of 15% of 400\nQuantity B: 10",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "15% of 400 is 60, and 15% of 60 is 9."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "n is an integer, and 3n − 2 > 7.\nQuantity A: n\nQuantity B: 4",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "3n > 9, so n > 3; n could be 4 (equal) or 5 (greater)."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "The perimeter of a rectangle is 36 cm.\nQuantity A: The area of the rectangle (in cm²)\nQuantity B: 72",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "Length + width = 18: a 6 × 12 rectangle has area 72, a 9 × 9 square has area 81, and a 2 × 16 rectangle has area 32."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "x² − 9x + 20 = 0\nQuantity A: The greater solution of the equation\nQuantity B: 4.5",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "x² − 9x + 20 = (x − 4)(x − 5), so the solutions are 4 and 5; the greater is 5."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "f(x) = 2x² − 3\nQuantity A: f(−2)\nQuantity B: f(2)",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "f(−2) = 2(4) − 3 = 5 and f(2) = 2(4) − 3 = 5."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "A circle has a circumference of 10π.\nQuantity A: The area of the circle\nQuantity B: 75",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "The radius is 5, so the area is 25π ≈ 78.5, which is greater than 75."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Quantity A: The number of ways to arrange the letters A, B, C, and D in a row\nQuantity B: 4 × 6",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "There are 4 × 3 × 2 × 1 = 24 arrangements, and 4 × 6 = 24."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "A bag holds 3 red marbles and 5 blue marbles. Two marbles are drawn at random without replacement.\nQuantity A: The probability that both marbles are blue\nQuantity B: 1/3",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "P = 5/8 × 4/7 = 20/56 = 5/14, and 5/14 ≈ 0.357 is greater than 1/3 ≈ 0.333."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "0 < x < 1\nQuantity A: x³\nQuantity B: x²",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "For 0 < x < 1, multiplying by x makes a number smaller, so x³ = x² · x is less than x²."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Quantity A: The y-intercept of line ℓ\nQuantity B: The x-intercept of line ℓ",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "Line ℓ passes through (0, −4) and (3, 2), so its equation is y = 2x − 4: the y-intercept is −4 and the x-intercept is 2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 248 276\" width=\"248\" height=\"276\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"250\" x2=\"26\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"54\" y1=\"250\" x2=\"54\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"82\" y1=\"250\" x2=\"82\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"110\" y1=\"250\" x2=\"110\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"138\" y1=\"250\" x2=\"138\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"166\" y1=\"250\" x2=\"166\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"194\" y1=\"250\" x2=\"194\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"222\" y1=\"250\" x2=\"222\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"250\" x2=\"222\" y2=\"250\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"222\" x2=\"222\" y2=\"222\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"194\" x2=\"222\" y2=\"194\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"166\" x2=\"222\" y2=\"166\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"138\" x2=\"222\" y2=\"138\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"110\" x2=\"222\" y2=\"110\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"82\" x2=\"222\" y2=\"82\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"54\" x2=\"222\" y2=\"54\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"26\" x2=\"222\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"110\" x2=\"222\" y2=\"110\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"82\" y1=\"250\" x2=\"82\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"68\" y1=\"250\" x2=\"180\" y2=\"26\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"82\" cy=\"222\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"166\" cy=\"54\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"186\" y=\"42\" font-weight=\"700\" fill=\"#0a1f44\" font-size=\"16\">ℓ</text><g class=\"lbl\"><text x=\"218\" y=\"102\" text-anchor=\"end\" font-weight=\"700\">x</text><text x=\"90\" y=\"40\" font-weight=\"700\">y</text><text x=\"26\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"54\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"110\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"138\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"166\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"194\" y=\"127\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"76\" y=\"255\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−5</text><text x=\"76\" y=\"227\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−4</text><text x=\"76\" y=\"199\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−3</text><text x=\"76\" y=\"171\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"76\" y=\"143\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"76\" y=\"87\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"76\" y=\"59\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"76\" y=\"127\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">0</text></g></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The sum of three consecutive odd integers is 51.\nQuantity A: The greatest of the three integers\nQuantity B: 19",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "The middle integer is 51 ÷ 3 = 17, so the integers are 15, 17, and 19."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "|x − 2| = 5\nQuantity A: x\nQuantity B: 0",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "x − 2 = 5 or x − 2 = −5, so x = 7 or x = −3."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Quantity A: (√3 + √2)²\nQuantity B: 5 + 2√6",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "(√3 + √2)² = 3 + 2√6 + 2 = 5 + 2√6."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "x and y are integers, x > y, and xy = 12.\nQuantity A: x + y\nQuantity B: 0",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "x = 4 and y = 3 give a sum of 7, but x = −3 and y = −4 give a sum of −7."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Quantity A: 8^6\nQuantity B: 4^10",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "8^6 = (2³)^6 = 2^18 and 4^10 = (2²)^10 = 2^20."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "n is a positive integer.\nQuantity A: The remainder when n² is divided by 4\nQuantity B: 1",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "If n is odd, n² leaves a remainder of 1; if n is even, n² leaves a remainder of 0."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Quantity A: The area of triangle ABC\nQuantity B: 13",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "Enclose the triangle in a 6 × 5 rectangle (area 30) and subtract the three corner triangles (6, 7.5, and 4.5): 30 − 18 = 12.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304 248\" width=\"304\" height=\"248\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"222\" x2=\"26\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"54\" y1=\"222\" x2=\"54\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"82\" y1=\"222\" x2=\"82\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"110\" y1=\"222\" x2=\"110\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"138\" y1=\"222\" x2=\"138\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"166\" y1=\"222\" x2=\"166\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"194\" y1=\"222\" x2=\"194\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"222\" y1=\"222\" x2=\"222\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"250\" y1=\"222\" x2=\"250\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"278\" y1=\"222\" x2=\"278\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"222\" x2=\"278\" y2=\"222\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"194\" x2=\"278\" y2=\"194\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"166\" x2=\"278\" y2=\"166\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"138\" x2=\"278\" y2=\"138\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"110\" x2=\"278\" y2=\"110\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"82\" x2=\"278\" y2=\"82\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"54\" x2=\"278\" y2=\"54\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"26\" x2=\"278\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"166\" x2=\"278\" y2=\"166\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"110\" y1=\"222\" x2=\"110\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"54,194 222,138 138,54\" fill=\"rgba(10,31,68,0.12)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"194\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"58\" y=\"214\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">A(−2, −1)</text><circle cx=\"222\" cy=\"138\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"216\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">B(4, 1)</text><circle cx=\"138\" cy=\"54\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"146\" y=\"48\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">C(1, 4)</text><g class=\"lbl\"><text x=\"274\" y=\"158\" text-anchor=\"end\" font-weight=\"700\">x</text><text x=\"118\" y=\"40\" font-weight=\"700\">y</text><text x=\"26\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−3</text><text x=\"54\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"82\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"138\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"166\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"194\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"222\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"250\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text><text x=\"104\" y=\"227\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"104\" y=\"199\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"104\" y=\"143\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"104\" y=\"115\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"104\" y=\"87\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"104\" y=\"59\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"104\" y=\"183\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">0</text></g></svg>"
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "x < y < 0\nQuantity A: x/y\nQuantity B: 1",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Both numbers are negative, so x/y is positive, and since |x| > |y|, x/y is greater than 1."
+ },
+ {
+  "exam_type": "SCAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The mean of five numbers is 10, and their median is 8.\nQuantity A: The greatest of the five numbers\nQuantity B: 16",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "The numbers 8, 8, 8, 13, 13 have greatest value 13, but 8, 8, 8, 8, 18 have greatest value 18; both sets have mean 10 and median 8."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What is 1,000 − 365?",
+  "choices": [
+   "635",
+   "745",
+   "735",
+   "645"
+  ],
+  "answer": 0,
+  "explanation": "1,000 − 365 = 635."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What is 48 × 3?",
+  "choices": [
+   "124",
+   "142",
+   "154",
+   "144"
+  ],
+  "answer": 3,
+  "explanation": "40 × 3 = 120 and 8 × 3 = 24, so 48 × 3 = 144."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What number is 6 hundreds, 3 tens, and 9 ones?",
+  "choices": [
+   "963",
+   "6,309",
+   "639",
+   "693"
+  ],
+  "answer": 2,
+  "explanation": "600 + 30 + 9 = 639."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "A baker makes 96 muffins and puts them in boxes of 8. How many boxes does she fill?",
+  "choices": [
+   "11",
+   "12",
+   "14",
+   "88"
+  ],
+  "answer": 1,
+  "explanation": "96 ÷ 8 = 12 boxes."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Which fraction is greater than 1/2?",
+  "choices": [
+   "2/5",
+   "3/8",
+   "5/9",
+   "4/10"
+  ],
+  "answer": 2,
+  "explanation": "5/9 is greater than 1/2 because 5 is more than half of 9; the others are each less than half."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What is 2.5 + 1.75?",
+  "choices": [
+   "4.25",
+   "3.30",
+   "4.75",
+   "4.20"
+  ],
+  "answer": 0,
+  "explanation": "Line up the decimal points: 2.50 + 1.75 = 4.25."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Ella has $5.00. She buys a juice for $1.35 and a sandwich for $2.40. How much money does she have left?",
+  "choices": [
+   "$1.35",
+   "$2.25",
+   "$3.75",
+   "$1.25"
+  ],
+  "answer": 3,
+  "explanation": "She spends $1.35 + $2.40 = $3.75, and $5.00 − $3.75 = $1.25."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Which number is a multiple of both 3 and 4?",
+  "choices": [
+   "16",
+   "18",
+   "24",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "24 = 3 × 8 and 24 = 4 × 6; 16 is not a multiple of 3, and 18 and 30 are not multiples of 4."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What is 7,849 rounded to the nearest thousand?",
+  "choices": [
+   "7,000",
+   "7,800",
+   "8,000",
+   "7,850"
+  ],
+  "answer": 2,
+  "explanation": "The hundreds digit is 8, which is 5 or more, so 7,849 rounds up to 8,000."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "A train leaves at 9:50 a.m. and arrives at 11:15 a.m. How long is the trip?",
+  "choices": [
+   "1 hour 25 minutes",
+   "1 hour 35 minutes",
+   "1 hour 15 minutes",
+   "2 hours 25 minutes"
+  ],
+  "answer": 0,
+  "explanation": "From 9:50 to 10:50 is 1 hour, and from 10:50 to 11:15 is 25 minutes."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What number makes this sentence true? 8 × ___ = 56",
+  "choices": [
+   "7",
+   "6",
+   "8",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "8 × 7 = 56."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What number comes next in the pattern 64, 32, 16, 8, ___?",
+  "choices": [
+   "4",
+   "0",
+   "2",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Each number is half of the number before it, and half of 8 is 4."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Which of these is equal to 3 feet?",
+  "choices": [
+   "30 inches",
+   "12 inches",
+   "300 inches",
+   "36 inches"
+  ],
+  "answer": 3,
+  "explanation": "Each foot is 12 inches, so 3 feet = 3 × 12 = 36 inches."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "The bar graph shows how many birds visited a feeder each day. How many birds visited on Monday and Wednesday in all?",
+  "choices": [
+   "20",
+   "22",
+   "24",
+   "26"
+  ],
+  "answer": 1,
+  "explanation": "Monday had 12 birds and Wednesday had 10, so 12 + 10 = 22.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">Birds at the Feeder</text><line x1=\"56\" y1=\"216\" x2=\"348\" y2=\"216\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"221\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"56\" y1=\"193.5\" x2=\"348\" y2=\"193.5\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"198.5\" text-anchor=\"end\" font-size=\"13\">2</text><line x1=\"56\" y1=\"171\" x2=\"348\" y2=\"171\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"176\" text-anchor=\"end\" font-size=\"13\">4</text><line x1=\"56\" y1=\"148.5\" x2=\"348\" y2=\"148.5\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"153.5\" text-anchor=\"end\" font-size=\"13\">6</text><line x1=\"56\" y1=\"126\" x2=\"348\" y2=\"126\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"131\" text-anchor=\"end\" font-size=\"13\">8</text><line x1=\"56\" y1=\"103.5\" x2=\"348\" y2=\"103.5\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"108.5\" text-anchor=\"end\" font-size=\"13\">10</text><line x1=\"56\" y1=\"81\" x2=\"348\" y2=\"81\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"86\" text-anchor=\"end\" font-size=\"13\">12</text><line x1=\"56\" y1=\"58.5\" x2=\"348\" y2=\"58.5\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"63.5\" text-anchor=\"end\" font-size=\"13\">14</text><line x1=\"56\" y1=\"36\" x2=\"348\" y2=\"36\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"50\" y=\"41\" text-anchor=\"end\" font-size=\"13\">16</text><text x=\"14\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" transform=\"rotate(-90 14 126)\">Birds</text><rect x=\"70.6\" y=\"81\" width=\"43.8\" height=\"135\" fill=\"#0a1f44\"/><text x=\"92.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Mon</text><rect x=\"143.6\" y=\"126\" width=\"43.8\" height=\"90\" fill=\"#0a1f44\"/><text x=\"165.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Tue</text><rect x=\"216.6\" y=\"103.5\" width=\"43.8\" height=\"112.5\" fill=\"#0a1f44\"/><text x=\"238.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Wed</text><rect x=\"289.6\" y=\"58.5\" width=\"43.8\" height=\"157.5\" fill=\"#0a1f44\"/><text x=\"311.5\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Thu</text><line x1=\"56\" y1=\"216\" x2=\"348\" y2=\"216\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"56\" y1=\"216\" x2=\"56\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Each small square has an area of 1 square unit. What is the area of the shaded figure?",
+  "choices": [
+   "9 square units",
+   "7 square units",
+   "8 square units",
+   "10 square units"
+  ],
+  "answer": 0,
+  "explanation": "Count the shaded squares: there are 9.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 194\" width=\"300\" height=\"194\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"65\" y=\"12\" width=\"34\" height=\"34\" fill=\"#0a1f44\" fill-opacity=\"0.75\"/><rect x=\"65\" y=\"46\" width=\"34\" height=\"34\" fill=\"#0a1f44\" fill-opacity=\"0.75\"/><rect x=\"65\" y=\"80\" width=\"34\" height=\"34\" fill=\"#0a1f44\" fill-opacity=\"0.75\"/><rect x=\"65\" y=\"114\" width=\"34\" height=\"34\" fill=\"#0a1f44\" fill-opacity=\"0.75\"/><rect x=\"99\" y=\"114\" width=\"34\" height=\"34\" fill=\"#0a1f44\" fill-opacity=\"0.75\"/><rect x=\"133\" y=\"114\" width=\"34\" height=\"34\" fill=\"#0a1f44\" fill-opacity=\"0.75\"/><rect x=\"167\" y=\"114\" width=\"34\" height=\"34\" fill=\"#0a1f44\" fill-opacity=\"0.75\"/><rect x=\"99\" y=\"80\" width=\"34\" height=\"34\" fill=\"#0a1f44\" fill-opacity=\"0.75\"/><rect x=\"133\" y=\"80\" width=\"34\" height=\"34\" fill=\"#0a1f44\" fill-opacity=\"0.75\"/><line x1=\"31\" y1=\"12\" x2=\"31\" y2=\"182\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"65\" y1=\"12\" x2=\"65\" y2=\"182\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"99\" y1=\"12\" x2=\"99\" y2=\"182\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"133\" y1=\"12\" x2=\"133\" y2=\"182\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"167\" y1=\"12\" x2=\"167\" y2=\"182\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"201\" y1=\"12\" x2=\"201\" y2=\"182\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"235\" y1=\"12\" x2=\"235\" y2=\"182\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"269\" y1=\"12\" x2=\"269\" y2=\"182\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"31\" y1=\"12\" x2=\"269\" y2=\"12\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"31\" y1=\"46\" x2=\"269\" y2=\"46\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"31\" y1=\"80\" x2=\"269\" y2=\"80\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"31\" y1=\"114\" x2=\"269\" y2=\"114\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"31\" y1=\"148\" x2=\"269\" y2=\"148\" stroke=\"#6b7280\" stroke-width=\"2\"/><line x1=\"31\" y1=\"182\" x2=\"269\" y2=\"182\" stroke=\"#6b7280\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What number does point R show on the number line?",
+  "choices": [
+   "33",
+   "36",
+   "37",
+   "38"
+  ],
+  "answer": 2,
+  "explanation": "Each small tick is 1. Point R is 2 ticks past 35, so it is at 37.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 90\" width=\"360\" height=\"90\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"14\" y1=\"50\" x2=\"346\" y2=\"50\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"24\" y1=\"41\" x2=\"24\" y2=\"59\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"24\" y=\"78\" text-anchor=\"middle\">20</text><line x1=\"39.6\" y1=\"45\" x2=\"39.6\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"55.2\" y1=\"45\" x2=\"55.2\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"70.8\" y1=\"45\" x2=\"70.8\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"86.4\" y1=\"45\" x2=\"86.4\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"102\" y1=\"41\" x2=\"102\" y2=\"59\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"102\" y=\"78\" text-anchor=\"middle\">25</text><line x1=\"117.6\" y1=\"45\" x2=\"117.6\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"133.2\" y1=\"45\" x2=\"133.2\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"148.8\" y1=\"45\" x2=\"148.8\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"164.4\" y1=\"45\" x2=\"164.4\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"180\" y1=\"41\" x2=\"180\" y2=\"59\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"180\" y=\"78\" text-anchor=\"middle\">30</text><line x1=\"195.6\" y1=\"45\" x2=\"195.6\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"211.2\" y1=\"45\" x2=\"211.2\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"226.8\" y1=\"45\" x2=\"226.8\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"242.4\" y1=\"45\" x2=\"242.4\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"258\" y1=\"41\" x2=\"258\" y2=\"59\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"258\" y=\"78\" text-anchor=\"middle\">35</text><line x1=\"273.6\" y1=\"45\" x2=\"273.6\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"289.2\" y1=\"45\" x2=\"289.2\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"304.8\" y1=\"45\" x2=\"304.8\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"320.4\" y1=\"45\" x2=\"320.4\" y2=\"55\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"336\" y1=\"41\" x2=\"336\" y2=\"59\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"336\" y=\"78\" text-anchor=\"middle\">40</text><circle cx=\"289.2\" cy=\"50\" r=\"6\" fill=\"#0a1f44\"/><text x=\"289.2\" y=\"34\" text-anchor=\"middle\" font-weight=\"700\">R</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "The table shows how many tickets three classes sold for a school play. How many more tickets did Class B sell than Class C?",
+  "choices": [
+   "17",
+   "24",
+   "34",
+   "100"
+  ],
+  "answer": 1,
+  "explanation": "62 − 38 = 24.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 124\" width=\"264\" height=\"124\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"2\" y=\"2\" width=\"120\" height=\"30\" fill=\"#e5e7eb\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" font-weight=\"700\">Class</text><rect x=\"122\" y=\"2\" width=\"140\" height=\"30\" fill=\"#e5e7eb\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"192\" y=\"22\" text-anchor=\"middle\" font-weight=\"700\">Tickets Sold</text><rect x=\"2\" y=\"32\" width=\"120\" height=\"30\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"62\" y=\"52\" text-anchor=\"middle\">Class A</text><rect x=\"122\" y=\"32\" width=\"140\" height=\"30\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"192\" y=\"52\" text-anchor=\"middle\">45</text><rect x=\"2\" y=\"62\" width=\"120\" height=\"30\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"62\" y=\"82\" text-anchor=\"middle\">Class B</text><rect x=\"122\" y=\"62\" width=\"140\" height=\"30\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"192\" y=\"82\" text-anchor=\"middle\">62</text><rect x=\"2\" y=\"92\" width=\"120\" height=\"30\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"62\" y=\"112\" text-anchor=\"middle\">Class C</text><rect x=\"122\" y=\"92\" width=\"140\" height=\"30\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"192\" y=\"112\" text-anchor=\"middle\">38</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What is the perimeter of the figure?",
+  "choices": [
+   "20 m",
+   "24 m",
+   "19 m",
+   "30 m"
+  ],
+  "answer": 1,
+  "explanation": "Add all five sides: 6 + 4 + 5 + 5 + 4 = 24 m.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 250\" width=\"280\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"73.3,214 206.8,214 206.8,125 140,36 73.3,125\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"140\" y=\"237\" text-anchor=\"middle\" font-weight=\"700\">6 m</text><text x=\"224.8\" y=\"174.5\" text-anchor=\"middle\" font-weight=\"700\">4 m</text><text x=\"187.8\" y=\"74.7\" text-anchor=\"middle\" font-weight=\"700\">5 m</text><text x=\"92.2\" y=\"74.7\" text-anchor=\"middle\" font-weight=\"700\">5 m</text><text x=\"55.3\" y=\"174.5\" text-anchor=\"middle\" font-weight=\"700\">4 m</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "The pictograph shows how many books each room collected. How many books did Room 3 collect?",
+  "choices": [
+   "24",
+   "6",
+   "10",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "Room 3 has 6 stars, and each star stands for 4 books: 6 × 4 = 24.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"15\">Books Collected</text><text x=\"70\" y=\"61\" text-anchor=\"end\">Room 1</text><polygon points=\"100,45 102.9,52 110.5,52.6 104.7,57.5 106.5,64.9 100,61 93.5,64.9 95.3,57.5 89.5,52.6 97.1,52\" fill=\"#0a1f44\"/><polygon points=\"128,45 130.9,52 138.5,52.6 132.7,57.5 134.5,64.9 128,61 121.5,64.9 123.3,57.5 117.5,52.6 125.1,52\" fill=\"#0a1f44\"/><polygon points=\"156,45 158.9,52 166.5,52.6 160.7,57.5 162.5,64.9 156,61 149.5,64.9 151.3,57.5 145.5,52.6 153.1,52\" fill=\"#0a1f44\"/><line x1=\"10\" y1=\"74\" x2=\"330\" y2=\"74\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"70\" y=\"97\" text-anchor=\"end\">Room 2</text><polygon points=\"100,81 102.9,88 110.5,88.6 104.7,93.5 106.5,100.9 100,97 93.5,100.9 95.3,93.5 89.5,88.6 97.1,88\" fill=\"#0a1f44\"/><polygon points=\"128,81 130.9,88 138.5,88.6 132.7,93.5 134.5,100.9 128,97 121.5,100.9 123.3,93.5 117.5,88.6 125.1,88\" fill=\"#0a1f44\"/><polygon points=\"156,81 158.9,88 166.5,88.6 160.7,93.5 162.5,100.9 156,97 149.5,100.9 151.3,93.5 145.5,88.6 153.1,88\" fill=\"#0a1f44\"/><polygon points=\"184,81 186.9,88 194.5,88.6 188.7,93.5 190.5,100.9 184,97 177.5,100.9 179.3,93.5 173.5,88.6 181.1,88\" fill=\"#0a1f44\"/><polygon points=\"212,81 214.9,88 222.5,88.6 216.7,93.5 218.5,100.9 212,97 205.5,100.9 207.3,93.5 201.5,88.6 209.1,88\" fill=\"#0a1f44\"/><line x1=\"10\" y1=\"110\" x2=\"330\" y2=\"110\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"70\" y=\"133\" text-anchor=\"end\">Room 3</text><polygon points=\"100,117 102.9,124 110.5,124.6 104.7,129.5 106.5,136.9 100,133 93.5,136.9 95.3,129.5 89.5,124.6 97.1,124\" fill=\"#0a1f44\"/><polygon points=\"128,117 130.9,124 138.5,124.6 132.7,129.5 134.5,136.9 128,133 121.5,136.9 123.3,129.5 117.5,124.6 125.1,124\" fill=\"#0a1f44\"/><polygon points=\"156,117 158.9,124 166.5,124.6 160.7,129.5 162.5,136.9 156,133 149.5,136.9 151.3,129.5 145.5,124.6 153.1,124\" fill=\"#0a1f44\"/><polygon points=\"184,117 186.9,124 194.5,124.6 188.7,129.5 190.5,136.9 184,133 177.5,136.9 179.3,129.5 173.5,124.6 181.1,124\" fill=\"#0a1f44\"/><polygon points=\"212,117 214.9,124 222.5,124.6 216.7,129.5 218.5,136.9 212,133 205.5,136.9 207.3,129.5 201.5,124.6 209.1,124\" fill=\"#0a1f44\"/><polygon points=\"240,117 242.9,124 250.5,124.6 244.7,129.5 246.5,136.9 240,133 233.5,136.9 235.3,129.5 229.5,124.6 237.1,124\" fill=\"#0a1f44\"/><line x1=\"10\" y1=\"146\" x2=\"330\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"70\" y=\"169\" text-anchor=\"end\">Room 4</text><polygon points=\"100,153 102.9,160 110.5,160.6 104.7,165.5 106.5,172.9 100,169 93.5,172.9 95.3,165.5 89.5,160.6 97.1,160\" fill=\"#0a1f44\"/><polygon points=\"128,153 130.9,160 138.5,160.6 132.7,165.5 134.5,172.9 128,169 121.5,172.9 123.3,165.5 117.5,160.6 125.1,160\" fill=\"#0a1f44\"/><polygon points=\"156,153 158.9,160 166.5,160.6 160.7,165.5 162.5,172.9 156,169 149.5,172.9 151.3,165.5 145.5,160.6 153.1,160\" fill=\"#0a1f44\"/><polygon points=\"184,153 186.9,160 194.5,160.6 188.7,165.5 190.5,172.9 184,169 177.5,172.9 179.3,165.5 173.5,160.6 181.1,160\" fill=\"#0a1f44\"/><line x1=\"10\" y1=\"182\" x2=\"330\" y2=\"182\" stroke=\"#d1d5db\" stroke-width=\"2\"/><polygon points=\"118,197 120.9,204 128.5,204.6 122.7,209.5 124.5,216.9 118,213 111.5,216.9 113.3,209.5 107.5,204.6 115.1,204\" fill=\"#0a1f44\"/><text x=\"136\" y=\"213\" font-weight=\"700\">= 4 books</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "The rectangle is divided into equal parts. What fraction of the rectangle is shaded?",
+  "choices": [
+   "3/5",
+   "3/8",
+   "5/8",
+   "1/3"
+  ],
+  "answer": 1,
+  "explanation": "3 of the 8 equal parts are shaded, so 3/8 is shaded.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\" width=\"340\" height=\"100\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"10\" y=\"10\" width=\"40\" height=\"80\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"80\" fill=\"#0a1f44\" fill-opacity=\"0.75\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"80\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"80\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"170\" y=\"10\" width=\"40\" height=\"80\" fill=\"#0a1f44\" fill-opacity=\"0.75\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"210\" y=\"10\" width=\"40\" height=\"80\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"250\" y=\"10\" width=\"40\" height=\"80\" fill=\"#0a1f44\" fill-opacity=\"0.75\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"290\" y=\"10\" width=\"40\" height=\"80\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#111\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "What is 0.6 × 0.4?",
+  "choices": [
+   "2.4",
+   "0.24",
+   "0.024",
+   "1.0"
+  ],
+  "answer": 1,
+  "explanation": "6 × 4 = 24, and there are two decimal places in all, so the product is 0.24."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "What is 5/6 − 1/3?",
+  "choices": [
+   "4/3",
+   "2/3",
+   "1/3",
+   "1/2"
+  ],
+  "answer": 3,
+  "explanation": "1/3 = 2/6, so 5/6 − 2/6 = 3/6 = 1/2."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Tickets to a fair cost $7.50 each. How much do 6 tickets cost?",
+  "choices": [
+   "$42.00",
+   "$44.50",
+   "$45.00",
+   "$13.50"
+  ],
+  "answer": 2,
+  "explanation": "6 × $7.50 = $45.00."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Which is the prime factorization of 60?",
+  "choices": [
+   "2 × 2 × 3 × 5",
+   "2 × 3 × 10",
+   "2 × 2 × 15",
+   "3 × 4 × 5"
+  ],
+  "answer": 0,
+  "explanation": "60 = 2 × 30 = 2 × 2 × 15 = 2 × 2 × 3 × 5, and every factor is prime."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "What is the value of 2 + 3 × (8 − 5)²?",
+  "choices": [
+   "45",
+   "83",
+   "11",
+   "29"
+  ],
+  "answer": 3,
+  "explanation": "Parentheses first: 3² = 9; then 3 × 9 = 27; then 2 + 27 = 29."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "A rectangle is 12 meters long and has a perimeter of 40 meters. How wide is it?",
+  "choices": [
+   "28 meters",
+   "16 meters",
+   "4 meters",
+   "8 meters"
+  ],
+  "answer": 3,
+  "explanation": "The two lengths use 24 m, leaving 16 m for the two widths, so each width is 8 m."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Ava has read 3/8 of a 240-page book. How many pages does she have left to read?",
+  "choices": [
+   "90",
+   "120",
+   "160",
+   "150"
+  ],
+  "answer": 3,
+  "explanation": "3/8 of 240 is 90 pages read, so 240 − 90 = 150 pages are left."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "The graph shows the temperature one morning. By how many degrees did the temperature rise from 8 a.m. to noon?",
+  "choices": [
+   "12°F",
+   "16°F",
+   "14°F",
+   "4°F"
+  ],
+  "answer": 2,
+  "explanation": "The temperature went from 54°F to 68°F, a rise of 14 degrees.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">Morning Temperature</text><line x1=\"58\" y1=\"216\" x2=\"340\" y2=\"216\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"221\" text-anchor=\"end\" font-size=\"13\">50</text><line x1=\"58\" y1=\"198\" x2=\"340\" y2=\"198\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"185\" text-anchor=\"end\" font-size=\"13\">54</text><line x1=\"58\" y1=\"162\" x2=\"340\" y2=\"162\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"144\" x2=\"340\" y2=\"144\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"149\" text-anchor=\"end\" font-size=\"13\">58</text><line x1=\"58\" y1=\"126\" x2=\"340\" y2=\"126\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"108\" x2=\"340\" y2=\"108\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"113\" text-anchor=\"end\" font-size=\"13\">62</text><line x1=\"58\" y1=\"90\" x2=\"340\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"72\" x2=\"340\" y2=\"72\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"77\" text-anchor=\"end\" font-size=\"13\">66</text><line x1=\"58\" y1=\"54\" x2=\"340\" y2=\"54\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"36\" x2=\"340\" y2=\"36\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"41\" text-anchor=\"end\" font-size=\"13\">70</text><text x=\"14\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" transform=\"rotate(-90 14 126)\">Degrees (°F)</text><polyline points=\"80,180 142,162 204,126 266,90 328,54\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"80\" cy=\"180\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"80\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">8 a.m.</text><circle cx=\"142\" cy=\"162\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"142\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">9</text><circle cx=\"204\" cy=\"126\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"204\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">10</text><circle cx=\"266\" cy=\"90\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"266\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">11</text><circle cx=\"328\" cy=\"54\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"328\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">Noon</text><line x1=\"58\" y1=\"216\" x2=\"340\" y2=\"216\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"58\" y1=\"216\" x2=\"58\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "In the right triangle shown, what is the value of x?",
+  "choices": [
+   "34",
+   "66",
+   "56",
+   "146"
+  ],
+  "answer": 2,
+  "explanation": "The angles add to 180°: x = 180 − 90 − 34 = 56.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"320\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"48.8,180 271.2,180 48.8,30\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><polyline points=\"61.8,180 61.8,167 48.8,167\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"2\"/><text x=\"227.2\" y=\"171.6\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">34°</text><text x=\"64.8\" y=\"65\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">x°</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Which point on the grid is located at (4, 2)?",
+  "choices": [
+   "Point B",
+   "Point A",
+   "Point C",
+   "Point D"
+  ],
+  "answer": 0,
+  "explanation": "Move 4 units right and 2 units up from the origin to reach Point B. Point A is at (2, 4).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 262 232\" width=\"262\" height=\"232\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"206\" x2=\"26\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"56\" y1=\"206\" x2=\"56\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"86\" y1=\"206\" x2=\"86\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"116\" y1=\"206\" x2=\"116\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"146\" y1=\"206\" x2=\"146\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"176\" y1=\"206\" x2=\"176\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"206\" y1=\"206\" x2=\"206\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"236\" y1=\"206\" x2=\"236\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"206\" x2=\"236\" y2=\"206\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"176\" x2=\"236\" y2=\"176\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"146\" x2=\"236\" y2=\"146\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"116\" x2=\"236\" y2=\"116\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"86\" x2=\"236\" y2=\"86\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"56\" x2=\"236\" y2=\"56\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"26\" x2=\"236\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"206\" x2=\"236\" y2=\"206\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"26\" y1=\"206\" x2=\"26\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"86\" cy=\"86\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"93\" y=\"79\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">A</text><circle cx=\"146\" cy=\"146\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"153\" y=\"139\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">B</text><circle cx=\"176\" cy=\"86\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"183\" y=\"79\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">C</text><circle cx=\"116\" cy=\"176\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"123\" y=\"169\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">D</text><g class=\"lbl\"><text x=\"232\" y=\"198\" text-anchor=\"end\" font-weight=\"700\">x</text><text x=\"34\" y=\"40\" font-weight=\"700\">y</text><text x=\"56\" y=\"223\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"86\" y=\"223\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"116\" y=\"223\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"146\" y=\"223\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"176\" y=\"223\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text><text x=\"206\" y=\"223\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">6</text><text x=\"20\" y=\"181\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"20\" y=\"151\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"20\" y=\"121\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"20\" y=\"91\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"20\" y=\"61\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text><text x=\"20\" y=\"223\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">0</text></g></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "What is the area of the figure, in square feet?",
+  "choices": [
+   "84",
+   "72",
+   "60",
+   "38"
+  ],
+  "answer": 1,
+  "explanation": "The full 12 × 7 rectangle has area 84; the 4 × 3 notch removes 12, leaving 72.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"39.7,186 300.3,186 300.3,34 213.4,34 213.4,99.1 126.6,99.1 126.6,34 39.7,34\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"170\" y=\"206\" text-anchor=\"middle\" font-weight=\"700\">12 ft</text><text x=\"315.3\" y=\"115\" text-anchor=\"middle\" font-weight=\"700\">7 ft</text><text x=\"228.4\" y=\"71.6\" text-anchor=\"middle\" font-weight=\"700\">3 ft</text><text x=\"170\" y=\"119.1\" text-anchor=\"middle\" font-weight=\"700\">4 ft</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "What is 15% of 260?",
+  "choices": [
+   "3.9",
+   "39",
+   "26",
+   "41"
+  ],
+  "answer": 1,
+  "explanation": "10% of 260 is 26 and 5% is 13, so 15% is 26 + 13 = 39."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "If 7 − 2x = −9, what is the value of x?",
+  "choices": [
+   "−1",
+   "1",
+   "8",
+   "−8"
+  ],
+  "answer": 2,
+  "explanation": "Subtract 7: −2x = −16, so x = 8."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "A recipe uses 2/3 cup of sugar to make 12 cookies. How much sugar is needed to make 30 cookies?",
+  "choices": [
+   "1 2/3 cups",
+   "1 1/2 cups",
+   "2 cups",
+   "1 1/3 cups"
+  ],
+  "answer": 0,
+  "explanation": "30 cookies is 30 ÷ 12 = 2.5 batches, and 2.5 × 2/3 = 5/3 = 1 2/3 cups."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "What is the value of (−4)² − 3 × (−5)?",
+  "choices": [
+   "1",
+   "31",
+   "−1",
+   "65"
+  ],
+  "answer": 1,
+  "explanation": "(−4)² = 16 and 3 × (−5) = −15, so 16 − (−15) = 31."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "A store sells pens at 3 for $2.40. At this rate, how much do 8 pens cost?",
+  "choices": [
+   "$7.20",
+   "$5.60",
+   "$19.20",
+   "$6.40"
+  ],
+  "answer": 3,
+  "explanation": "Each pen costs $2.40 ÷ 3 = $0.80, so 8 pens cost 8 × $0.80 = $6.40."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Which value of x makes the inequality 3x + 4 ≤ 19 FALSE?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "3x + 4 ≤ 19 means x ≤ 5. Only x = 6 gives 3(6) + 4 = 22, which is greater than 19."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "The table shows how many goals a soccer team scored in each of its 9 games. What is the median number of goals per game?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "In order the scores are 0, 1, 1, 1, 2, 3, 4, 5, 6; the middle (5th) value is 2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314 228\" width=\"314\" height=\"228\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"2\" y=\"2\" width=\"140\" height=\"28\" fill=\"#e5e7eb\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"21\" text-anchor=\"middle\" font-weight=\"700\">Goals Scored</text><rect x=\"142\" y=\"2\" width=\"170\" height=\"28\" fill=\"#e5e7eb\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"227\" y=\"21\" text-anchor=\"middle\" font-weight=\"700\">Number of Games</text><rect x=\"2\" y=\"30\" width=\"140\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"49\" text-anchor=\"middle\">0</text><rect x=\"142\" y=\"30\" width=\"170\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"227\" y=\"49\" text-anchor=\"middle\">1</text><rect x=\"2\" y=\"58\" width=\"140\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"77\" text-anchor=\"middle\">1</text><rect x=\"142\" y=\"58\" width=\"170\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"227\" y=\"77\" text-anchor=\"middle\">3</text><rect x=\"2\" y=\"86\" width=\"140\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"105\" text-anchor=\"middle\">2</text><rect x=\"142\" y=\"86\" width=\"170\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"227\" y=\"105\" text-anchor=\"middle\">1</text><rect x=\"2\" y=\"114\" width=\"140\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"133\" text-anchor=\"middle\">3</text><rect x=\"142\" y=\"114\" width=\"170\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"227\" y=\"133\" text-anchor=\"middle\">1</text><rect x=\"2\" y=\"142\" width=\"140\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"161\" text-anchor=\"middle\">4</text><rect x=\"142\" y=\"142\" width=\"170\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"227\" y=\"161\" text-anchor=\"middle\">1</text><rect x=\"2\" y=\"170\" width=\"140\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"189\" text-anchor=\"middle\">5</text><rect x=\"142\" y=\"170\" width=\"170\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"227\" y=\"189\" text-anchor=\"middle\">1</text><rect x=\"2\" y=\"198\" width=\"140\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"217\" text-anchor=\"middle\">6</text><rect x=\"142\" y=\"198\" width=\"170\" height=\"28\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"227\" y=\"217\" text-anchor=\"middle\">1</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "In the figure, four angles meet at a point. What is the value of x?",
+  "choices": [
+   "150",
+   "50",
+   "75",
+   "85"
+  ],
+  "answer": 2,
+  "explanation": "Angles around a point add to 360°: 130 + 80 + 2x = 360, so 2x = 150 and x = 75.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"160\" y1=\"120\" x2=\"249.3\" y2=\"87.5\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"164\" y=\"79.2\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">130°</text><line x1=\"160\" y1=\"120\" x2=\"77.7\" y2=\"72.5\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"114.7\" y=\"133\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">80°</text><line x1=\"160\" y1=\"120\" x2=\"98.9\" y2=\"192.8\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"158\" y=\"171\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">x°</text><line x1=\"160\" y1=\"120\" x2=\"214.5\" y2=\"197.8\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"203.9\" y=\"138.8\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">x°</text><circle cx=\"160\" cy=\"120\" r=\"4\" fill=\"#111\"/></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "What is the area of the triangle, in square centimeters?",
+  "choices": [
+   "70",
+   "35",
+   "17.5",
+   "45"
+  ],
+  "answer": 1,
+  "explanation": "Area = 1/2 × base × height = 1/2 × 10 × 7 = 35.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"51.4,186 268.6,186 116.6,34\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"160\" y=\"207\" text-anchor=\"middle\" font-weight=\"700\">10 cm</text><line x1=\"116.6\" y1=\"34\" x2=\"116.6\" y2=\"186\" stroke=\"#6b7280\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><polyline points=\"127.6,186 127.6,175 116.6,175\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"2\"/><text x=\"124.6\" y=\"110\" font-weight=\"700\">7 cm</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "What is (4.2 × 10⁵) ÷ (2.1 × 10²)?",
+  "choices": [
+   "2 × 10⁷",
+   "2 × 10³",
+   "2.1 × 10³",
+   "2 × 10²"
+  ],
+  "answer": 1,
+  "explanation": "4.2 ÷ 2.1 = 2 and 10⁵ ÷ 10² = 10³, so the quotient is 2 × 10³."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "If 5(y − 2) = 3y + 8, what is the value of y?",
+  "choices": [
+   "1",
+   "3",
+   "4",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "5y − 10 = 3y + 8, so 2y = 18 and y = 9."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "What are the coordinates of the midpoint of segment AB?",
+  "choices": [
+   "(4, 3)",
+   "(2, 8)",
+   "(1, 3)",
+   "(1, 4)"
+  ],
+  "answer": 3,
+  "explanation": "A = (−3, 1) and B = (5, 7); the midpoint is ((−3 + 5) ÷ 2, (1 + 7) ÷ 2) = (1, 4).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 286\" width=\"312\" height=\"286\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"260\" x2=\"26\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"52\" y1=\"260\" x2=\"52\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"78\" y1=\"260\" x2=\"78\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"104\" y1=\"260\" x2=\"104\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"130\" y1=\"260\" x2=\"130\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"156\" y1=\"260\" x2=\"156\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"182\" y1=\"260\" x2=\"182\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"208\" y1=\"260\" x2=\"208\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"234\" y1=\"260\" x2=\"234\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"260\" y1=\"260\" x2=\"260\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"286\" y1=\"260\" x2=\"286\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"260\" x2=\"286\" y2=\"260\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"234\" x2=\"286\" y2=\"234\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"208\" x2=\"286\" y2=\"208\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"182\" x2=\"286\" y2=\"182\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"156\" x2=\"286\" y2=\"156\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"130\" x2=\"286\" y2=\"130\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"104\" x2=\"286\" y2=\"104\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"78\" x2=\"286\" y2=\"78\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"52\" x2=\"286\" y2=\"52\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"26\" x2=\"286\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"234\" x2=\"286\" y2=\"234\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"130\" y1=\"260\" x2=\"130\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"52\" y1=\"208\" x2=\"260\" y2=\"52\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"52\" cy=\"208\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"44\" y=\"200\" text-anchor=\"end\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">A</text><circle cx=\"260\" cy=\"52\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"250\" y=\"46\" text-anchor=\"end\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">B</text><g class=\"lbl\"><text x=\"282\" y=\"226\" text-anchor=\"end\" font-weight=\"700\">x</text><text x=\"138\" y=\"40\" font-weight=\"700\">y</text><text x=\"26\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−4</text><text x=\"52\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−3</text><text x=\"78\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"104\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"156\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"182\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"208\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"234\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"260\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text><text x=\"124\" y=\"265\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"124\" y=\"213\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"124\" y=\"187\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"124\" y=\"161\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"124\" y=\"135\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"124\" y=\"109\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text><text x=\"124\" y=\"83\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">6</text><text x=\"124\" y=\"57\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">7</text><text x=\"124\" y=\"251\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">0</text></g></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "The graph shows the distance a cyclist traveled over 4 hours at a steady speed. What was her speed, in miles per hour?",
+  "choices": [
+   "24",
+   "48",
+   "12",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "She rode 48 miles in 4 hours, so her speed was 48 ÷ 4 = 12 miles per hour.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 264\" width=\"360\" height=\"264\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">Bike Ride</text><line x1=\"58\" y1=\"210\" x2=\"340\" y2=\"210\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"215\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"58\" y1=\"192.6\" x2=\"340\" y2=\"192.6\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"175.2\" x2=\"340\" y2=\"175.2\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"180.2\" text-anchor=\"end\" font-size=\"13\">12</text><line x1=\"58\" y1=\"157.8\" x2=\"340\" y2=\"157.8\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"140.4\" x2=\"340\" y2=\"140.4\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"145.4\" text-anchor=\"end\" font-size=\"13\">24</text><line x1=\"58\" y1=\"123\" x2=\"340\" y2=\"123\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"105.6\" x2=\"340\" y2=\"105.6\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"110.6\" text-anchor=\"end\" font-size=\"13\">36</text><line x1=\"58\" y1=\"88.2\" x2=\"340\" y2=\"88.2\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"70.8\" x2=\"340\" y2=\"70.8\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"75.8\" text-anchor=\"end\" font-size=\"13\">48</text><line x1=\"58\" y1=\"53.4\" x2=\"340\" y2=\"53.4\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"58\" y1=\"36\" x2=\"340\" y2=\"36\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"41\" text-anchor=\"end\" font-size=\"13\">60</text><text x=\"14\" y=\"123\" text-anchor=\"middle\" font-size=\"13\" transform=\"rotate(-90 14 123)\">Distance (miles)</text><polyline points=\"80,210 142,175.2 204,140.4 266,105.6 328,70.8\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"80\" cy=\"210\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"80\" y=\"230\" text-anchor=\"middle\" font-size=\"13\">0</text><circle cx=\"142\" cy=\"175.2\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"142\" y=\"230\" text-anchor=\"middle\" font-size=\"13\">1</text><circle cx=\"204\" cy=\"140.4\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"204\" y=\"230\" text-anchor=\"middle\" font-size=\"13\">2</text><circle cx=\"266\" cy=\"105.6\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"266\" y=\"230\" text-anchor=\"middle\" font-size=\"13\">3</text><circle cx=\"328\" cy=\"70.8\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"328\" y=\"230\" text-anchor=\"middle\" font-size=\"13\">4</text><line x1=\"58\" y1=\"210\" x2=\"340\" y2=\"210\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"58\" y1=\"210\" x2=\"58\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"200\" y=\"258\" text-anchor=\"middle\" font-size=\"13\">Time (hours)</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "A jacket costs $36 after a 25% discount. What was the original price?",
+  "choices": [
+   "$45",
+   "$48",
+   "$27",
+   "$44"
+  ],
+  "answer": 1,
+  "explanation": "The sale price is 75% of the original, so the original price is 36 ÷ 0.75 = $48."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "How many different 2-person teams can be chosen from a group of 6 students?",
+  "choices": [
+   "30",
+   "12",
+   "15",
+   "36"
+  ],
+  "answer": 2,
+  "explanation": "There are 6 × 5 = 30 ordered pairs, and each team is counted twice, so there are 30 ÷ 2 = 15 teams."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "What is the sum of the interior angles of a hexagon?",
+  "choices": [
+   "540°",
+   "720°",
+   "1,080°",
+   "360°"
+  ],
+  "answer": 1,
+  "explanation": "The angle sum of an n-sided polygon is (n − 2) × 180°, so a hexagon has 4 × 180° = 720°."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "The rectangle shown has a width of 10 inches and a diagonal of 26 inches. What is its length?",
+  "choices": [
+   "24 in.",
+   "16 in.",
+   "36 in.",
+   "28 in."
+  ],
+  "answer": 0,
+  "explanation": "The diagonal forms a right triangle: length² = 26² − 10² = 676 − 100 = 576, so the length is 24 inches.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"72,140 288,140 288,50 72,50\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"180\" y=\"163\" text-anchor=\"middle\" font-weight=\"700\">?</text><text x=\"306\" y=\"100\" text-anchor=\"middle\" font-weight=\"700\">10 in.</text><line x1=\"72\" y1=\"140\" x2=\"288\" y2=\"50\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"172\" y=\"87\" text-anchor=\"middle\" font-weight=\"700\">26 in.</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "If 2/x = 6/15, what is the value of x?",
+  "choices": [
+   "5",
+   "3",
+   "45",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "Cross-multiply: 6x = 30, so x = 5."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "A whole number from 1 to 20 is chosen at random. What is the probability that it is a multiple of 3 or a multiple of 5?",
+  "choices": [
+   "9/20",
+   "1/2",
+   "2/5",
+   "7/20"
+  ],
+  "answer": 0,
+  "explanation": "The multiples are 3, 5, 6, 9, 10, 12, 15, 18, and 20 — 9 numbers (15 is counted once) — so the probability is 9/20."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "If 3^(2x) = 81, what is the value of x?",
+  "choices": [
+   "4",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "81 = 3⁴, so 2x = 4 and x = 2."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "What is the sum of the solutions of 2x² − 7x + 3 = 0?",
+  "choices": [
+   "3/2",
+   "−7/2",
+   "3",
+   "7/2"
+  ],
+  "answer": 3,
+  "explanation": "2x² − 7x + 3 = (2x − 1)(x − 3), so the solutions are 1/2 and 3, and their sum is 7/2."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "If g(x) = 3x − 2, what is the value of g(g(2))?",
+  "choices": [
+   "4",
+   "12",
+   "16",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "g(2) = 4, and g(4) = 3(4) − 2 = 10."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The length of a rectangle is increased by 20%, and its width is decreased by 20%. How does the area of the rectangle change?",
+  "choices": [
+   "It decreases by 4%.",
+   "It does not change.",
+   "It increases by 4%.",
+   "It decreases by 2%."
+  ],
+  "answer": 0,
+  "explanation": "The new area is 1.2 × 0.8 = 0.96 times the old area, a 4% decrease."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "What is the slope of a line perpendicular to the line 3x − 4y = 12?",
+  "choices": [
+   "3/4",
+   "4/3",
+   "−3/4",
+   "−4/3"
+  ],
+  "answer": 3,
+  "explanation": "The line is y = (3/4)x − 3, with slope 3/4; a perpendicular slope is the negative reciprocal, −4/3."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The average of five numbers is 18. When one of the numbers is removed, the average of the remaining four numbers is 16. What number was removed?",
+  "choices": [
+   "2",
+   "18",
+   "26",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "The five numbers total 90 and the remaining four total 64, so the removed number is 90 − 64 = 26."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "How many positive integers less than 100 are divisible by 6 but NOT divisible by 4?",
+  "choices": [
+   "8",
+   "16",
+   "12",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "There are 16 multiples of 6 below 100; 8 of them (the multiples of 12) are divisible by 4, leaving 8."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "If 3a + 2b = 19 and a − b = 3, what is the value of a + b?",
+  "choices": [
+   "5",
+   "7",
+   "9",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Substitute a = b + 3: 3(b + 3) + 2b = 19, so 5b = 10, b = 2, and a = 5. Then a + b = 7."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "What is √50 + √18 in simplest form?",
+  "choices": [
+   "8√2",
+   "2√17",
+   "15√2",
+   "4√2"
+  ],
+  "answer": 0,
+  "explanation": "√50 = 5√2 and √18 = 3√2, so the sum is 8√2."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Leo deposits $1,000 in an account that earns 10% interest compounded once a year. How much is in the account after 2 years?",
+  "choices": [
+   "$1,200",
+   "$1,100",
+   "$1,210",
+   "$1,221"
+  ],
+  "answer": 2,
+  "explanation": "After 1 year: $1,100; after 2 years: $1,100 × 1.1 = $1,210."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Two fair number cubes, each numbered 1 through 6, are rolled. What is the probability that the sum of the numbers is 8?",
+  "choices": [
+   "1/6",
+   "1/9",
+   "7/36",
+   "5/36"
+  ],
+  "answer": 3,
+  "explanation": "The sums of 8 are (2,6), (3,5), (4,4), (5,3), and (6,2): 5 of the 36 outcomes."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+  "choices": [
+   "25",
+   "23",
+   "27",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Square both sides: x² + 2 + 1/x² = 25, so x² + 1/x² = 23."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "In an arithmetic sequence, the 3rd term is 14 and the 7th term is 30. What is the 1st term?",
+  "choices": [
+   "2",
+   "10",
+   "4",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Four steps raise the value by 16, so the common difference is 4; the 1st term is 14 − 2 × 4 = 6."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "What is the remainder when 2²⁰ is divided by 7?",
+  "choices": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "2³ = 8 leaves remainder 1, so 2¹⁸ = (2³)⁶ leaves remainder 1, and 2²⁰ = 2¹⁸ × 4 leaves remainder 4."
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "What is the area of triangle ABC shown on the coordinate grid?",
+  "choices": [
+   "36",
+   "15",
+   "18",
+   "21"
+  ],
+  "answer": 2,
+  "explanation": "Base AB runs from x = −2 to x = 4, so it is 6 units; the height from C(1, 5) to y = −1 is 6 units. Area = 1/2 × 6 × 6 = 18.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 276 276\" width=\"276\" height=\"276\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"250\" x2=\"26\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"54\" y1=\"250\" x2=\"54\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"82\" y1=\"250\" x2=\"82\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"110\" y1=\"250\" x2=\"110\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"138\" y1=\"250\" x2=\"138\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"166\" y1=\"250\" x2=\"166\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"194\" y1=\"250\" x2=\"194\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"222\" y1=\"250\" x2=\"222\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"250\" y1=\"250\" x2=\"250\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"250\" x2=\"250\" y2=\"250\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"222\" x2=\"250\" y2=\"222\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"194\" x2=\"250\" y2=\"194\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"166\" x2=\"250\" y2=\"166\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"138\" x2=\"250\" y2=\"138\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"110\" x2=\"250\" y2=\"110\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"82\" x2=\"250\" y2=\"82\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"54\" x2=\"250\" y2=\"54\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"26\" x2=\"250\" y2=\"26\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"26\" y1=\"194\" x2=\"250\" y2=\"194\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"110\" y1=\"250\" x2=\"110\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"54,222 222,222 138,54\" fill=\"rgba(10,31,68,0.12)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"222\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"48\" y=\"240\" text-anchor=\"end\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">A</text><circle cx=\"222\" cy=\"222\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"228\" y=\"240\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">B</text><circle cx=\"138\" cy=\"54\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"146\" y=\"48\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">C</text><g class=\"lbl\"><text x=\"246\" y=\"186\" text-anchor=\"end\" font-weight=\"700\">x</text><text x=\"118\" y=\"40\" font-weight=\"700\">y</text><text x=\"26\" y=\"211\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−3</text><text x=\"54\" y=\"211\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"82\" y=\"211\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"138\" y=\"211\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"166\" y=\"211\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"194\" y=\"211\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"222\" y=\"211\" text-anchor=\"middle\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"104\" y=\"255\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"104\" y=\"227\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−1</text><text x=\"104\" y=\"171\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1</text><text x=\"104\" y=\"143\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"104\" y=\"115\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"104\" y=\"87\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"104\" y=\"59\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text><text x=\"104\" y=\"211\" text-anchor=\"end\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">0</text></g></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "In circle O, the radius is 9 and the central angle is 80°. What is the length of the highlighted arc?",
+  "choices": [
+   "4π",
+   "2π",
+   "8π",
+   "18π"
+  ],
+  "answer": 0,
+  "explanation": "The arc is 80/360 = 2/9 of the circumference 18π, and 2/9 × 18π = 4π.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><circle cx=\"150\" cy=\"130\" r=\"100\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M244,164.2 A100,100 0 0 0 200,43.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"5\"/><line x1=\"150\" y1=\"130\" x2=\"244\" y2=\"164.2\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"150\" y1=\"130\" x2=\"200\" y2=\"43.4\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"130\" r=\"4\" fill=\"#111\"/><text x=\"140\" y=\"136\" text-anchor=\"end\" font-weight=\"700\">O</text><text x=\"184.1\" y=\"124.1\" text-anchor=\"middle\" font-weight=\"700\">80°</text><text x=\"201.7\" y=\"168.8\" text-anchor=\"middle\" font-weight=\"700\">9</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "A square with sides of length 6 is inscribed in the circle, as shown. What is the area of the circle?",
+  "choices": [
+   "36π",
+   "9π",
+   "72π",
+   "18π"
+  ],
+  "answer": 3,
+  "explanation": "The diagonal of the square, 6√2, is a diameter, so the radius is 3√2 and the area is π(3√2)² = 18π.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"300\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><circle cx=\"150\" cy=\"120\" r=\"110.3\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><rect x=\"72\" y=\"42\" width=\"156\" height=\"156\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"150\" y=\"62\" text-anchor=\"middle\" font-weight=\"700\">6</text><text x=\"86\" y=\"125\" text-anchor=\"middle\" font-weight=\"700\">6</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "In the figure, lines m and n are parallel. What is the value of x?",
+  "choices": [
+   "25",
+   "15",
+   "22.5",
+   "20"
+  ],
+  "answer": 3,
+  "explanation": "The marked angles are alternate interior angles, so they are equal: 3x + 10 = 5x − 30, which gives x = 20.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"20\" y1=\"70\" x2=\"320\" y2=\"70\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"20\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"326\" y=\"75\" font-weight=\"700\">m</text><text x=\"326\" y=\"165\" font-weight=\"700\">n</text><line x1=\"109.5\" y1=\"216.4\" x2=\"183.3\" y2=\"13.6\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><path d=\"M154,160 A24,24 0 0 0 138.2,137.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><path d=\"M138.8,70 A24,24 0 0 0 154.5,92.6\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"184.8\" y=\"139.1\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">(3x + 10)°</text><text x=\"106\" y=\"100.9\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0a1f44\">(5x − 30)°</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The graph shows the number of members in a club each year. What was the average rate of change in membership per year from 2018 to 2022?",
+  "choices": [
+   "28 members per year",
+   "6 members per year",
+   "7 members per year",
+   "9 members per year"
+  ],
+  "answer": 2,
+  "explanation": "Membership grew from 40 to 68, an increase of 28 over 4 years, or 7 members per year.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">Club Members</text><line x1=\"58\" y1=\"216\" x2=\"340\" y2=\"216\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"221\" text-anchor=\"end\" font-size=\"13\">30</text><line x1=\"58\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"185\" text-anchor=\"end\" font-size=\"13\">40</text><line x1=\"58\" y1=\"144\" x2=\"340\" y2=\"144\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"149\" text-anchor=\"end\" font-size=\"13\">50</text><line x1=\"58\" y1=\"108\" x2=\"340\" y2=\"108\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"113\" text-anchor=\"end\" font-size=\"13\">60</text><line x1=\"58\" y1=\"72\" x2=\"340\" y2=\"72\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"77\" text-anchor=\"end\" font-size=\"13\">70</text><line x1=\"58\" y1=\"36\" x2=\"340\" y2=\"36\" stroke=\"#d1d5db\" stroke-width=\"2\"/><text x=\"52\" y=\"41\" text-anchor=\"end\" font-size=\"13\">80</text><text x=\"14\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" transform=\"rotate(-90 14 126)\">Members</text><polyline points=\"80,180 142,158.4 204,136.8 266,104.4 328,79.2\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"80\" cy=\"180\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"80\" y=\"170\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\">40</text><text x=\"80\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">2018</text><circle cx=\"142\" cy=\"158.4\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"142\" y=\"148.4\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\">46</text><text x=\"142\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">2019</text><circle cx=\"204\" cy=\"136.8\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"204\" y=\"126.8\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\">52</text><text x=\"204\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">2020</text><circle cx=\"266\" cy=\"104.4\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"266\" y=\"94.4\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\">61</text><text x=\"266\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">2021</text><circle cx=\"328\" cy=\"79.2\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"328\" y=\"69.2\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\">68</text><text x=\"328\" y=\"236\" text-anchor=\"middle\" font-size=\"13\">2022</text><line x1=\"58\" y1=\"216\" x2=\"340\" y2=\"216\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"58\" y1=\"216\" x2=\"58\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The cone shown has a radius of 3 and a height of 8. What is its volume?",
+  "choices": [
+   "72π",
+   "24π",
+   "8π",
+   "48π"
+  ],
+  "answer": 1,
+  "explanation": "V = 1/3 × π × r² × h = 1/3 × π × 9 × 8 = 24π.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 236\" width=\"300\" height=\"236\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><path d=\"M75,200 L150,30 L225,200\" fill=\"rgba(10,31,68,0.10)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><ellipse cx=\"150\" cy=\"200\" rx=\"75\" ry=\"20\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"200\" stroke=\"#6b7280\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"150\" y1=\"200\" x2=\"225\" y2=\"200\" stroke=\"#6b7280\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"142\" y=\"135\" text-anchor=\"end\" font-weight=\"700\">8</text><text x=\"187.5\" y=\"194\" text-anchor=\"middle\" font-weight=\"700\">3</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "In triangle ABC, segment DE is parallel to BC. AD = 4, DB = 6, and DE = 6. What is the length of BC?",
+  "choices": [
+   "15",
+   "9",
+   "12",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "Triangles ADE and ABC are similar with AB = 4 + 6 = 10, so BC/6 = 10/4 and BC = 15.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"330\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"150,24 40,200 290,200\" fill=\"rgba(10,31,68,0.08)\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"106\" y1=\"94.4\" x2=\"206\" y2=\"94.4\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"150\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\">A</text><text x=\"32\" y=\"206\" text-anchor=\"end\" font-weight=\"700\">B</text><text x=\"298\" y=\"206\" font-weight=\"700\">C</text><text x=\"98\" y=\"98.4\" text-anchor=\"end\" font-weight=\"700\">D</text><text x=\"214\" y=\"98.4\" font-weight=\"700\">E</text><text x=\"118\" y=\"59.2\" text-anchor=\"end\" font-weight=\"700\">4</text><text x=\"63\" y=\"147.2\" text-anchor=\"end\" font-weight=\"700\">6</text><text x=\"156\" y=\"87.4\" text-anchor=\"middle\" font-weight=\"700\">6</text><text x=\"165\" y=\"222\" text-anchor=\"middle\" font-weight=\"700\">?</text></svg>"
+ },
+ {
+  "exam_type": "SSAT",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The figure shows a square with sides of length 8. At each corner, a quarter circle of radius 4 is cut out. What is the area of the shaded region?",
+  "choices": [
+   "64 − 4π",
+   "64 − 16π",
+   "16π",
+   "64 − 8π"
+  ],
+  "answer": 1,
+  "explanation": "The four quarter circles make one full circle of radius 4, with area 16π, so the shaded area is 64 − 16π.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"60\" y=\"20\" width=\"192\" height=\"192\" fill=\"#0a1f44\" fill-opacity=\"0.75\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M60,20 L156,20 A96,96 0 0 1 60,116 Z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M252,20 L156,20 A96,96 0 0 0 252,116 Z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M252,212 L156,212 A96,96 0 0 1 252,116 Z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M60,212 L156,212 A96,96 0 0 0 60,116 Z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"156\" y=\"230\" text-anchor=\"middle\" font-weight=\"700\">8</text></svg>"
+ }
+]

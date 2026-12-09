@@ -1,0 +1,2829 @@
+[
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "A baker puts 6 muffins in each box. She has 45 muffins. How many boxes can she fill completely?",
+  "choices": [
+   "8",
+   "7",
+   "6",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "6 × 7 = 42 and 6 × 8 = 48, so she can fill 7 boxes (with 3 muffins left over)."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Look at the number pattern: 81, 72, 63, 54, … If the pattern continues, what is the 6th number?",
+  "choices": [
+   "36",
+   "45",
+   "27",
+   "40"
+  ],
+  "answer": 0,
+  "explanation": "Each number is 9 less than the one before, so the 5th number is 45 and the 6th is 36."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "The bar graph shows how many birds Kai saw at a feeder on four days. On which two days did Kai see a total of 16 birds?",
+  "choices": [
+   "Tuesday and Wednesday",
+   "Monday and Wednesday",
+   "Wednesday and Thursday",
+   "Monday and Thursday"
+  ],
+  "answer": 3,
+  "explanation": "Monday (7) + Thursday (9) = 16; the other pairs add to 17, 12, and 14.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"56\" y1=\"190\" x2=\"310\" y2=\"190\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"195\" text-anchor=\"end\">0</text><line x1=\"56\" y1=\"167.1\" x2=\"310\" y2=\"167.1\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"172.1\" text-anchor=\"end\">2</text><line x1=\"56\" y1=\"144.3\" x2=\"310\" y2=\"144.3\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"149.3\" text-anchor=\"end\">4</text><line x1=\"56\" y1=\"121.4\" x2=\"310\" y2=\"121.4\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"126.4\" text-anchor=\"end\">6</text><line x1=\"56\" y1=\"98.6\" x2=\"310\" y2=\"98.6\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"103.6\" text-anchor=\"end\">8</text><line x1=\"56\" y1=\"75.7\" x2=\"310\" y2=\"75.7\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"80.7\" text-anchor=\"end\">10</text><line x1=\"56\" y1=\"52.9\" x2=\"310\" y2=\"52.9\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"57.9\" text-anchor=\"end\">12</text><line x1=\"56\" y1=\"30\" x2=\"310\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"35\" text-anchor=\"end\">14</text><rect x=\"68.7\" y=\"110\" width=\"38.1\" height=\"80\" fill=\"#0a1f44\"/><text x=\"87.8\" y=\"210\" text-anchor=\"middle\">Mon</text><rect x=\"132.2\" y=\"52.9\" width=\"38.1\" height=\"137.1\" fill=\"#0a1f44\"/><text x=\"151.3\" y=\"210\" text-anchor=\"middle\">Tue</text><rect x=\"195.7\" y=\"132.9\" width=\"38.1\" height=\"57.1\" fill=\"#0a1f44\"/><text x=\"214.8\" y=\"210\" text-anchor=\"middle\">Wed</text><rect x=\"259.2\" y=\"87.1\" width=\"38.1\" height=\"102.9\" fill=\"#0a1f44\"/><text x=\"278.3\" y=\"210\" text-anchor=\"middle\">Thu</text><line x1=\"56\" y1=\"190\" x2=\"310\" y2=\"190\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"56\" y1=\"190\" x2=\"56\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"16\" y=\"110\" text-anchor=\"middle\" transform=\"rotate(-90 16 110)\">Birds seen</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Which number is 100 more than 2,958?",
+  "choices": [
+   "2,968",
+   "3,958",
+   "3,058",
+   "3,048"
+  ],
+  "answer": 2,
+  "explanation": "Adding 100 increases the hundreds digit by 1: 2,958 + 100 = 3,058."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Tickets to a play cost $4 for each child and $7 for each adult. A family buys 3 child tickets and 2 adult tickets. What is the total cost?",
+  "choices": [
+   "$22",
+   "$11",
+   "$29",
+   "$26"
+  ],
+  "answer": 3,
+  "explanation": "The child tickets cost 3 × $4 = $12 and the adult tickets cost 2 × $7 = $14, so the total is $26."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Jenna has a ribbon that is 3 feet long. She cuts it into pieces that are each 4 inches long. How many pieces does she get?",
+  "choices": [
+   "12",
+   "7",
+   "9",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "3 feet is 3 × 12 = 36 inches, and 36 ÷ 4 = 9 pieces."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "The table shows the numbers that go in and come out of a number machine. The machine uses the same rule each time. What number comes out when 8 goes in?",
+  "choices": [
+   "19",
+   "16",
+   "17",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "The rule is \"multiply by 2, then add 3\": 2 × 8 + 3 = 19.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314 88\" width=\"314\" height=\"88\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"10\" y=\"10\" width=\"70\" height=\"34\" fill=\"#e8ebf2\"/><text x=\"45\" y=\"32\" text-anchor=\"middle\" font-weight=\"bold\">In</text><text x=\"108\" y=\"32\" text-anchor=\"middle\">2</text><text x=\"164\" y=\"32\" text-anchor=\"middle\">4</text><text x=\"220\" y=\"32\" text-anchor=\"middle\">5</text><text x=\"276\" y=\"32\" text-anchor=\"middle\">8</text><rect x=\"10\" y=\"44\" width=\"70\" height=\"34\" fill=\"#e8ebf2\"/><text x=\"45\" y=\"66\" text-anchor=\"middle\" font-weight=\"bold\">Out</text><text x=\"108\" y=\"66\" text-anchor=\"middle\">7</text><text x=\"164\" y=\"66\" text-anchor=\"middle\">11</text><text x=\"220\" y=\"66\" text-anchor=\"middle\">13</text><text x=\"276\" y=\"66\" text-anchor=\"middle\">?</text><line x1=\"10\" y1=\"10\" x2=\"304\" y2=\"10\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"44\" x2=\"304\" y2=\"44\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"78\" x2=\"304\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"136\" y1=\"10\" x2=\"136\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"248\" y1=\"10\" x2=\"248\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"304\" y1=\"10\" x2=\"304\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "The product of two whole numbers is an odd number. Which statement must be true?",
+  "choices": [
+   "Both numbers are even.",
+   "Both numbers are odd.",
+   "One number is odd and one is even.",
+   "At least one number is even."
+  ],
+  "answer": 1,
+  "explanation": "If either number were even, the product would be even, so both numbers must be odd."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Soccer practice ended at 5:10 P.M. It lasted 1 hour 25 minutes. At what time did practice start?",
+  "choices": [
+   "4:45 P.M.",
+   "6:35 P.M.",
+   "3:45 P.M.",
+   "3:55 P.M."
+  ],
+  "answer": 2,
+  "explanation": "5:10 minus 1 hour is 4:10, and 25 minutes before 4:10 is 3:45 P.M."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Which fraction is greater than 1/2?",
+  "choices": [
+   "3/8",
+   "4/7",
+   "2/5",
+   "5/12"
+  ],
+  "answer": 1,
+  "explanation": "Half of 7 is 3.5, and 4 is more than 3.5, so 4/7 is greater than 1/2; each other numerator is less than half its denominator."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "A school bus holds 48 students. Which is the best estimate of the number of students that 9 of these buses can hold?",
+  "choices": [
+   "400",
+   "500",
+   "4,500",
+   "450"
+  ],
+  "answer": 3,
+  "explanation": "48 is close to 50, and 50 × 9 = 450 (the exact number is 432)."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "A square has a perimeter of 28 centimeters. How long is one side of the square?",
+  "choices": [
+   "7 cm",
+   "14 cm",
+   "4 cm",
+   "24 cm"
+  ],
+  "answer": 0,
+  "explanation": "A square has 4 equal sides, so each side is 28 ÷ 4 = 7 cm."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "How many different two-digit numbers can be made using the digits 3, 5, and 8 if a digit may not be used twice in the same number?",
+  "choices": [
+   "6",
+   "9",
+   "3",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "The numbers are 35, 38, 53, 58, 83, and 85, which is 6 numbers."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "What fraction of the rectangle is shaded?",
+  "choices": [
+   "2/3",
+   "1/4",
+   "3/4",
+   "9/16"
+  ],
+  "answer": 2,
+  "explanation": "9 of the 12 equal squares are shaded, and 9/12 = 3/4.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"180\" height=\"140\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"10\" y=\"90\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"130\" y=\"90\" width=\"40\" height=\"40\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "Omar has 3 quarters, 4 dimes, and 2 nickels. How much money does Omar have?",
+  "choices": [
+   "$1.15",
+   "$0.95",
+   "$1.35",
+   "$1.25"
+  ],
+  "answer": 3,
+  "explanation": "3 quarters = 75¢, 4 dimes = 40¢, and 2 nickels = 10¢; 75 + 40 + 10 = 125¢ = $1.25."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 1,
+  "stem": "A pitcher holds 2 quarts of lemonade. There are 4 cups in 1 quart. How many cups of lemonade does the pitcher hold?",
+  "choices": [
+   "4",
+   "8",
+   "6",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "2 quarts × 4 cups per quart = 8 cups."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Lena is 4 years older than her brother. The sum of their ages is 20. How old is Lena?",
+  "choices": [
+   "8",
+   "12",
+   "16",
+   "13"
+  ],
+  "answer": 1,
+  "explanation": "If her brother is b, then b + (b + 4) = 20, so b = 8 and Lena is 12."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "A recipe uses 2 cups of flour to make 12 pancakes. How many cups of flour are needed to make 30 pancakes?",
+  "choices": [
+   "5",
+   "6",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Each cup makes 6 pancakes, and 30 ÷ 6 = 5 cups."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "The line graph shows the height of a bean plant at the end of each week. During which week did the plant grow the most?",
+  "choices": [
+   "from Week 1 to Week 2",
+   "from Week 2 to Week 3",
+   "from Week 4 to Week 5",
+   "from Week 3 to Week 4"
+  ],
+  "answer": 2,
+  "explanation": "The plant grew 2, 3, 1, and 4 cm in those weeks, so the greatest growth (4 cm) was from Week 4 to Week 5.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"340\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"56\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"195\" text-anchor=\"end\">0</text><line x1=\"56\" y1=\"166.4\" x2=\"320\" y2=\"166.4\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"171.4\" text-anchor=\"end\">2</text><line x1=\"56\" y1=\"142.9\" x2=\"320\" y2=\"142.9\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"147.9\" text-anchor=\"end\">4</text><line x1=\"56\" y1=\"119.3\" x2=\"320\" y2=\"119.3\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"124.3\" text-anchor=\"end\">6</text><line x1=\"56\" y1=\"95.7\" x2=\"320\" y2=\"95.7\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"100.7\" text-anchor=\"end\">8</text><line x1=\"56\" y1=\"72.1\" x2=\"320\" y2=\"72.1\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"77.1\" text-anchor=\"end\">10</text><line x1=\"56\" y1=\"48.6\" x2=\"320\" y2=\"48.6\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"53.6\" text-anchor=\"end\">12</text><line x1=\"56\" y1=\"25\" x2=\"320\" y2=\"25\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"30\" text-anchor=\"end\">14</text><text x=\"82.4\" y=\"210\" text-anchor=\"middle\">1</text><text x=\"135.2\" y=\"210\" text-anchor=\"middle\">2</text><text x=\"188\" y=\"210\" text-anchor=\"middle\">3</text><text x=\"240.8\" y=\"210\" text-anchor=\"middle\">4</text><text x=\"293.6\" y=\"210\" text-anchor=\"middle\">5</text><line x1=\"56\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"56\" y1=\"190\" x2=\"56\" y2=\"25\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"82.4,166.4 135.2,142.9 188,107.5 240.8,95.7 293.6,48.6\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"82.4\" cy=\"166.4\" r=\"5\" fill=\"#b31942\"/><circle cx=\"135.2\" cy=\"142.9\" r=\"5\" fill=\"#b31942\"/><circle cx=\"188\" cy=\"107.5\" r=\"5\" fill=\"#b31942\"/><circle cx=\"240.8\" cy=\"95.7\" r=\"5\" fill=\"#b31942\"/><circle cx=\"293.6\" cy=\"48.6\" r=\"5\" fill=\"#b31942\"/><text x=\"16\" y=\"107.5\" text-anchor=\"middle\" transform=\"rotate(-90 16 107.5)\">Height (cm)</text><text x=\"188\" y=\"240\" text-anchor=\"middle\">Week</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "The mean (average) of Ava's three quiz scores is 8. Her first two scores were 7 and 10. What was her third score?",
+  "choices": [
+   "8",
+   "9",
+   "6",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "The three scores total 3 × 8 = 24, and 24 − 7 − 10 = 7."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Which list shows the numbers in order from least to greatest?",
+  "choices": [
+   "0.07, 0.3, 0.35, 0.5",
+   "0.3, 0.07, 0.35, 0.5",
+   "0.07, 0.35, 0.3, 0.5",
+   "0.5, 0.35, 0.3, 0.07"
+  ],
+  "answer": 0,
+  "explanation": "0.07 < 0.30 < 0.35 < 0.50, so the list 0.07, 0.3, 0.35, 0.5 is in order."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Which number leaves a remainder of 2 when it is divided by 5 AND leaves a remainder of 2 when it is divided by 3?",
+  "choices": [
+   "12",
+   "22",
+   "17",
+   "27"
+  ],
+  "answer": 2,
+  "explanation": "17 = 5 × 3 + 2 and 17 = 3 × 5 + 2; 12 and 27 are multiples of 3, and 22 leaves a remainder of 1 when divided by 3."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "What is the perimeter of the figure? All corners are right angles.",
+  "choices": [
+   "28 ft",
+   "30 ft",
+   "58 ft",
+   "34 ft"
+  ],
+  "answer": 3,
+  "explanation": "Add all six sides: 6 + 3 + 4 + 4 + 10 + 7 = 34 feet.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"330\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"40,20 172,20 172,86 260,86 260,174 40,174\" fill=\"rgba(10,31,68,0.08)\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"106\" y=\"14\" text-anchor=\"middle\">6 ft</text><text x=\"180\" y=\"58\" text-anchor=\"start\">3 ft</text><text x=\"216\" y=\"78\" text-anchor=\"middle\">4 ft</text><text x=\"268\" y=\"135\" text-anchor=\"start\">4 ft</text><text x=\"150\" y=\"194\" text-anchor=\"middle\">10 ft</text><text x=\"32\" y=\"102\" text-anchor=\"end\">7 ft</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "A bag holds 12 tiles. 5 tiles are yellow, 4 tiles are blue, and the rest are white. If one tile is picked without looking, what is the probability that it is white?",
+  "choices": [
+   "1/3",
+   "1/4",
+   "3/4",
+   "1/12"
+  ],
+  "answer": 1,
+  "explanation": "There are 12 − 5 − 4 = 3 white tiles, so the probability is 3/12 = 1/4."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Figure 1 is made of 4 toothpicks, Figure 2 is made of 7 toothpicks, and Figure 3 is made of 10 toothpicks. If the pattern continues, how many toothpicks will Figure 10 have?",
+  "choices": [
+   "30",
+   "34",
+   "31",
+   "40"
+  ],
+  "answer": 2,
+  "explanation": "Each figure uses 3 more toothpicks than the one before, so Figure 10 has 4 + 9 × 3 = 31."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Nico spent half of his money on a book. Then he spent $6 on lunch. He has $9 left. How much money did Nico have at the start?",
+  "choices": [
+   "$24",
+   "$21",
+   "$15",
+   "$30"
+  ],
+  "answer": 3,
+  "explanation": "Work backward: before lunch he had $9 + $6 = $15, which was half of his money, so he started with $30."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "The pictograph shows the number of cans collected by three grades. How many cans did Grade 4 and Grade 5 collect altogether?",
+  "choices": [
+   "54",
+   "9",
+   "48",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "Grade 4 has 5 symbols and Grade 5 has 4 symbols, so (5 + 4) × 6 = 54 cans.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-weight=\"bold\">Cans Collected</text><text x=\"76\" y=\"60\" text-anchor=\"end\">Grade 3</text><circle cx=\"102\" cy=\"55\" r=\"14\" fill=\"#0a1f44\"/><circle cx=\"140\" cy=\"55\" r=\"14\" fill=\"#0a1f44\"/><circle cx=\"178\" cy=\"55\" r=\"14\" fill=\"#0a1f44\"/><text x=\"76\" y=\"102\" text-anchor=\"end\">Grade 4</text><circle cx=\"102\" cy=\"97\" r=\"14\" fill=\"#0a1f44\"/><circle cx=\"140\" cy=\"97\" r=\"14\" fill=\"#0a1f44\"/><circle cx=\"178\" cy=\"97\" r=\"14\" fill=\"#0a1f44\"/><circle cx=\"216\" cy=\"97\" r=\"14\" fill=\"#0a1f44\"/><circle cx=\"254\" cy=\"97\" r=\"14\" fill=\"#0a1f44\"/><text x=\"76\" y=\"144\" text-anchor=\"end\">Grade 5</text><circle cx=\"102\" cy=\"139\" r=\"14\" fill=\"#0a1f44\"/><circle cx=\"140\" cy=\"139\" r=\"14\" fill=\"#0a1f44\"/><circle cx=\"178\" cy=\"139\" r=\"14\" fill=\"#0a1f44\"/><circle cx=\"216\" cy=\"139\" r=\"14\" fill=\"#0a1f44\"/><line x1=\"10\" y1=\"178\" x2=\"330\" y2=\"178\" stroke=\"#999\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"200\" r=\"10\" fill=\"#0a1f44\"/><text x=\"128\" y=\"205\" text-anchor=\"start\">= 6 cans</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "A runner jogs around a 400-meter track 7 times. How many kilometers does she run?",
+  "choices": [
+   "28",
+   "2.8",
+   "0.28",
+   "2.08"
+  ],
+  "answer": 1,
+  "explanation": "7 × 400 = 2,800 meters, and 2,800 ÷ 1,000 = 2.8 kilometers."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "A necklace has 2 red beads for every 7 white beads. The necklace has 36 beads in all. How many red beads are on the necklace?",
+  "choices": [
+   "28",
+   "12",
+   "8",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "Each group of 9 beads has 2 red beads; 36 ÷ 9 = 4 groups, so there are 4 × 2 = 8 red beads."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "What number does point Q represent on the number line?",
+  "choices": [
+   "1 1/4",
+   "1 3/4",
+   "1 2/3",
+   "3/4"
+  ],
+  "answer": 1,
+  "explanation": "Each whole is split into 4 equal parts, and Q is 3 parts past 1, so Q = 1 3/4.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 90\" width=\"360\" height=\"90\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"13\" y1=\"45\" x2=\"347\" y2=\"45\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"9,45 19,39 19,51\" fill=\"#111\"/><polygon points=\"351,45 341,39 341,51\" fill=\"#111\"/><line x1=\"25\" y1=\"35\" x2=\"25\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"25\" y=\"75\" text-anchor=\"middle\">0</text><line x1=\"63.8\" y1=\"39\" x2=\"63.8\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"102.5\" y1=\"39\" x2=\"102.5\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"141.3\" y1=\"39\" x2=\"141.3\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"180\" y=\"75\" text-anchor=\"middle\">1</text><line x1=\"218.8\" y1=\"39\" x2=\"218.8\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"257.5\" y1=\"39\" x2=\"257.5\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"296.3\" y1=\"39\" x2=\"296.3\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"335\" y1=\"35\" x2=\"335\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"335\" y=\"75\" text-anchor=\"middle\">2</text><circle cx=\"296.3\" cy=\"45\" r=\"6\" fill=\"#b31942\"/><text x=\"296.3\" y=\"29\" text-anchor=\"middle\" font-weight=\"bold\">Q</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Chairs for a concert are set up in rows of 8. There are 60 people coming. What is the least number of rows needed so that every person has a seat?",
+  "choices": [
+   "7",
+   "9",
+   "6",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "7 rows seat only 56 people, so an 8th row is needed: 8 rows seat 64."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "In a class of 28 students, 3/7 of the students walk to school. How many students do NOT walk to school?",
+  "choices": [
+   "16",
+   "12",
+   "21",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "3/7 of 28 is 12 students who walk, so 28 − 12 = 16 do not walk."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Using each of the digits 5, 8, 3, and 6 exactly once, what is the greatest EVEN four-digit number that can be made?",
+  "choices": [
+   "8,536",
+   "8,653",
+   "6,538",
+   "8,356"
+  ],
+  "answer": 0,
+  "explanation": "An even number must end in 6 or 8. Ending in 6, the greatest is 8,536; ending in 8, the greatest is 6,538. So 8,536 is greatest."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "A square has the same perimeter as a rectangle that is 10 cm long and 6 cm wide. What is the area of the square?",
+  "choices": [
+   "60 square cm",
+   "32 square cm",
+   "16 square cm",
+   "64 square cm"
+  ],
+  "answer": 3,
+  "explanation": "The rectangle's perimeter is 2 × (10 + 6) = 32 cm, so the square's side is 8 cm and its area is 8 × 8 = 64 square cm."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 2,
+  "stem": "Tess has 9 coins. All of them are dimes or quarters, and together they are worth $1.50. How many quarters does Tess have?",
+  "choices": [
+   "5",
+   "6",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "With 4 quarters (100¢) and 5 dimes (50¢), Tess has 9 coins worth 150¢ = $1.50."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: 5/8\nQuantity B: 0.6",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "5/8 = 0.625, which is greater than 0.6."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "A shirt costs $24. A cap costs 3/4 as much as the shirt.\nQuantity A: The cost of the cap\nQuantity B: $18",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "3/4 of $24 is $18, so the quantities are equal."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "m is a whole number.\nQuantity A: m ÷ 2\nQuantity B: m − 2",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "If m = 0, Quantity A (0) is greater than Quantity B (−2); if m = 6, Quantity B (4) is greater than Quantity A (3)."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: The area of a square with a perimeter of 36 inches\nQuantity B: The area of a rectangle that is 12 inches long and 7 inches wide",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "The square has sides of 9 inches, so its area is 81 square inches; the rectangle's area is 84 square inches."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: The number of minutes in 3 1/2 hours\nQuantity B: The number of seconds in 3 1/2 minutes",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "3.5 × 60 = 210 minutes and 3.5 × 60 = 210 seconds, so the quantities are equal."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "The figure shows a triangle and a square. All lengths are in centimeters.\nQuantity A: The perimeter of the triangle\nQuantity B: The perimeter of the square",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "The triangle's perimeter is 7 + 9 + 10 = 26 cm; the square's perimeter is 4 × 6 = 24 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 200\" width=\"380\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"30,170 190,170 84.4,72.1\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"110\" y=\"191\" text-anchor=\"middle\">10</text><text x=\"43.2\" y=\"118.3\" text-anchor=\"middle\">7</text><text x=\"148.1\" y=\"114.3\" text-anchor=\"middle\">9</text><polygon points=\"240,170 336,170 336,74 240,74\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"288\" y=\"192\" text-anchor=\"middle\">6</text><text x=\"344\" y=\"127\" text-anchor=\"start\">6</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "x and y are positive numbers, and x + y = 10.\nQuantity A: x\nQuantity B: y",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "If x = 7 and y = 3, Quantity A is greater; if x = 2 and y = 8, Quantity B is greater."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: The mean of 4, 9, 11, and 16\nQuantity B: The median of 3, 8, 12, 15, and 20",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "The mean is 40 ÷ 4 = 10, and the median of the five numbers is 12."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Quantity A: 15% of 60\nQuantity B: 60% of 15",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "15% of 60 = 0.15 × 60 = 9 and 60% of 15 = 0.6 × 15 = 9."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Jada's book has 72 pages. She read 3/8 of the book on Monday and 1/4 of the book on Tuesday. How many pages does she have left to read?",
+  "choices": [
+   "45",
+   "27",
+   "18",
+   "30"
+  ],
+  "answer": 1,
+  "explanation": "She read 3/8 + 2/8 = 5/8 of the book, so 3/8 is left, and 3/8 of 72 = 27 pages."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "The bar graph shows the number of tickets a theater sold on three days. What percent of all the tickets were sold on Thursday?",
+  "choices": [
+   "30%",
+   "25%",
+   "50%",
+   "20%"
+  ],
+  "answer": 3,
+  "explanation": "The total is 30 + 45 + 75 = 150 tickets, and 30 ÷ 150 = 0.20 = 20%.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"56\" y1=\"190\" x2=\"310\" y2=\"190\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"195\" text-anchor=\"end\">0</text><line x1=\"56\" y1=\"170\" x2=\"310\" y2=\"170\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"175\" text-anchor=\"end\">10</text><line x1=\"56\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"155\" text-anchor=\"end\">20</text><line x1=\"56\" y1=\"130\" x2=\"310\" y2=\"130\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"135\" text-anchor=\"end\">30</text><line x1=\"56\" y1=\"110\" x2=\"310\" y2=\"110\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"115\" text-anchor=\"end\">40</text><line x1=\"56\" y1=\"90\" x2=\"310\" y2=\"90\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"95\" text-anchor=\"end\">50</text><line x1=\"56\" y1=\"70\" x2=\"310\" y2=\"70\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"75\" text-anchor=\"end\">60</text><line x1=\"56\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"55\" text-anchor=\"end\">70</text><line x1=\"56\" y1=\"30\" x2=\"310\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"35\" text-anchor=\"end\">80</text><rect x=\"72.9\" y=\"130\" width=\"50.8\" height=\"60\" fill=\"#0a1f44\"/><text x=\"98.3\" y=\"210\" text-anchor=\"middle\">Thu</text><rect x=\"157.6\" y=\"100\" width=\"50.8\" height=\"90\" fill=\"#0a1f44\"/><text x=\"183\" y=\"210\" text-anchor=\"middle\">Fri</text><rect x=\"242.3\" y=\"40\" width=\"50.8\" height=\"150\" fill=\"#0a1f44\"/><text x=\"267.7\" y=\"210\" text-anchor=\"middle\">Sat</text><line x1=\"56\" y1=\"190\" x2=\"310\" y2=\"190\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"56\" y1=\"190\" x2=\"56\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"16\" y=\"110\" text-anchor=\"middle\" transform=\"rotate(-90 16 110)\">Tickets sold</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Which point on the number line could represent −1.4?",
+  "choices": [
+   "Point B",
+   "Point A",
+   "Point C",
+   "Point D"
+  ],
+  "answer": 0,
+  "explanation": "−1.4 is between −2 and −1, a little less than halfway from −1 to −2, which is where point B is.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 90\" width=\"360\" height=\"90\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"13\" y1=\"45\" x2=\"347\" y2=\"45\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"9,45 19,39 19,51\" fill=\"#111\"/><polygon points=\"351,45 341,39 341,51\" fill=\"#111\"/><line x1=\"25\" y1=\"35\" x2=\"25\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"25\" y=\"75\" text-anchor=\"middle\">−3</text><line x1=\"37.4\" y1=\"39\" x2=\"37.4\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"49.8\" y1=\"39\" x2=\"49.8\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"62.2\" y1=\"39\" x2=\"62.2\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"74.6\" y1=\"39\" x2=\"74.6\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"87\" y1=\"35\" x2=\"87\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"87\" y=\"75\" text-anchor=\"middle\">−2</text><line x1=\"99.4\" y1=\"39\" x2=\"99.4\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"111.8\" y1=\"39\" x2=\"111.8\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"124.2\" y1=\"39\" x2=\"124.2\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"136.6\" y1=\"39\" x2=\"136.6\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"149\" y1=\"35\" x2=\"149\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"149\" y=\"75\" text-anchor=\"middle\">−1</text><line x1=\"161.4\" y1=\"39\" x2=\"161.4\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"173.8\" y1=\"39\" x2=\"173.8\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"186.2\" y1=\"39\" x2=\"186.2\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"198.6\" y1=\"39\" x2=\"198.6\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"211\" y1=\"35\" x2=\"211\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"211\" y=\"75\" text-anchor=\"middle\">0</text><line x1=\"223.4\" y1=\"39\" x2=\"223.4\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"235.8\" y1=\"39\" x2=\"235.8\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"248.2\" y1=\"39\" x2=\"248.2\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"260.6\" y1=\"39\" x2=\"260.6\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"273\" y1=\"35\" x2=\"273\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"273\" y=\"75\" text-anchor=\"middle\">1</text><line x1=\"285.4\" y1=\"39\" x2=\"285.4\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"297.8\" y1=\"39\" x2=\"297.8\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"310.2\" y1=\"39\" x2=\"310.2\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"322.6\" y1=\"39\" x2=\"322.6\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"335\" y1=\"35\" x2=\"335\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"335\" y=\"75\" text-anchor=\"middle\">2</text><circle cx=\"49.8\" cy=\"45\" r=\"6\" fill=\"#b31942\"/><text x=\"49.8\" y=\"29\" text-anchor=\"middle\" font-weight=\"bold\">A</text><circle cx=\"124.2\" cy=\"45\" r=\"6\" fill=\"#b31942\"/><text x=\"124.2\" y=\"29\" text-anchor=\"middle\" font-weight=\"bold\">B</text><circle cx=\"173.8\" cy=\"45\" r=\"6\" fill=\"#b31942\"/><text x=\"173.8\" y=\"29\" text-anchor=\"middle\" font-weight=\"bold\">C</text><circle cx=\"297.8\" cy=\"45\" r=\"6\" fill=\"#b31942\"/><text x=\"297.8\" y=\"29\" text-anchor=\"middle\" font-weight=\"bold\">D</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "A printer prints 18 pages in 45 seconds. At this rate, how many pages can it print in 3 minutes?",
+  "choices": [
+   "54",
+   "81",
+   "72",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "3 minutes is 180 seconds, which is 4 times 45 seconds, so the printer prints 4 × 18 = 72 pages."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "What is the greatest common factor of 42 and 70?",
+  "choices": [
+   "7",
+   "14",
+   "210",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "42 = 2 × 3 × 7 and 70 = 2 × 5 × 7, so the greatest common factor is 2 × 7 = 14."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "The figure shows a shaded triangle inside a rectangle. The top corner of the triangle lies on the top side of the rectangle. What is the area of the shaded triangle?",
+  "choices": [
+   "84 square meters",
+   "42 square meters",
+   "21 square meters",
+   "38 square meters"
+  ],
+  "answer": 1,
+  "explanation": "The triangle's base is 12 m and its height is the rectangle's height, 7 m, so its area is ½ × 12 × 7 = 42 square meters.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 205\" width=\"340\" height=\"205\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"30\" y=\"20\" width=\"264\" height=\"154\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"30,174 294,174 118,20\" fill=\"rgba(10,31,68,0.35)\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"162\" y=\"194\" text-anchor=\"middle\">12 m</text><text x=\"302\" y=\"102\" text-anchor=\"start\">7 m</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "Which expression has the same value as 6 × 47?",
+  "choices": [
+   "6 × 40 + 6 × 7",
+   "6 × 40 + 7",
+   "6 + 40 × 7",
+   "(6 × 40) × 7"
+  ],
+  "answer": 0,
+  "explanation": "By the distributive property, 6 × 47 = 6 × (40 + 7) = 6 × 40 + 6 × 7 = 282."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 3,
+  "stem": "A café offers 3 kinds of bread and 4 kinds of filling, and each sandwich can be served hot or cold. How many different sandwiches with one bread and one filling are possible?",
+  "choices": [
+   "9",
+   "12",
+   "14",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "There are 3 × 4 = 12 bread-and-filling pairs, and each can be hot or cold, so 12 × 2 = 24."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "3n − 4 = 17\nQuantity A: n\nQuantity B: 2n − 6",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "Solving gives n = 7, so Quantity A is 7 and Quantity B is 2(7) − 6 = 8."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "a < 0 < b\nQuantity A: b − a\nQuantity B: 0",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Subtracting a negative number from a positive number gives a positive result, so b − a > 0."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: (−2)⁴\nQuantity B: −2⁴",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "(−2)⁴ = 16, but −2⁴ means −(2⁴) = −16."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "A circle has a diameter of 7 centimeters.\nQuantity A: The circumference of the circle, in centimeters\nQuantity B: 22",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "The circumference is 7π ≈ 21.99 cm, which is slightly less than 22."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "x and y are positive, and the ratio of x to y is 3 : 4.\nQuantity A: 4x\nQuantity B: 3y",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "x/y = 3/4 means 4x = 3y, so the quantities are equal."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Point P is at (−3, 4) and point Q is at (5, y).\nQuantity A: The distance from P to Q\nQuantity B: 8",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "The horizontal distance is 8, so PQ = 8 if y = 4, but PQ is greater than 8 for any other value of y."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "k is a prime number.\nQuantity A: k ÷ 2\nQuantity B: 1",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "If k = 2, the quantities are equal; if k = 3, Quantity A is 1.5, which is greater."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Quantity A: 2/3 of 3/5\nQuantity B: 0.45",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "2/3 × 3/5 = 6/15 = 2/5 = 0.4, which is less than 0.45."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "After a 15% discount, a backpack costs $51. What was the price before the discount?",
+  "choices": [
+   "$58.65",
+   "$66",
+   "$60",
+   "$76"
+  ],
+  "answer": 2,
+  "explanation": "The sale price is 85% of the original price, so the original price is $51 ÷ 0.85 = $60."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "The table shows the cost c, in dollars, of renting a canoe for h hours. Which equation describes the relationship?",
+  "choices": [
+   "c = 18h",
+   "c = 8h + 10",
+   "c = 10h + 8",
+   "c = 8h + 18"
+  ],
+  "answer": 1,
+  "explanation": "The cost rises $8 for each hour, and 18 − 8 = 10, so c = 8h + 10.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 356 88\" width=\"356\" height=\"88\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"10\" y=\"10\" width=\"96\" height=\"34\" fill=\"#e8ebf2\"/><text x=\"58\" y=\"32\" text-anchor=\"middle\" font-weight=\"bold\">Hours (h)</text><text x=\"136\" y=\"32\" text-anchor=\"middle\">1</text><text x=\"196\" y=\"32\" text-anchor=\"middle\">2</text><text x=\"256\" y=\"32\" text-anchor=\"middle\">3</text><text x=\"316\" y=\"32\" text-anchor=\"middle\">4</text><rect x=\"10\" y=\"44\" width=\"96\" height=\"34\" fill=\"#e8ebf2\"/><text x=\"58\" y=\"66\" text-anchor=\"middle\" font-weight=\"bold\">Cost (c)</text><text x=\"136\" y=\"66\" text-anchor=\"middle\">$18</text><text x=\"196\" y=\"66\" text-anchor=\"middle\">$26</text><text x=\"256\" y=\"66\" text-anchor=\"middle\">$34</text><text x=\"316\" y=\"66\" text-anchor=\"middle\">$42</text><line x1=\"10\" y1=\"10\" x2=\"346\" y2=\"10\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"44\" x2=\"346\" y2=\"44\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"78\" x2=\"346\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"226\" y1=\"10\" x2=\"226\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"286\" y1=\"10\" x2=\"286\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"346\" y1=\"10\" x2=\"346\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "If 2ˣ = 32, what is the value of 3ˣ?",
+  "choices": [
+   "125",
+   "15",
+   "81",
+   "243"
+  ],
+  "answer": 3,
+  "explanation": "2⁵ = 32, so x = 5 and 3⁵ = 243."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Two fair number cubes, each numbered 1 through 6, are rolled. What is the probability that the sum of the two numbers is 8?",
+  "choices": [
+   "1/6",
+   "1/9",
+   "5/36",
+   "2/9"
+  ],
+  "answer": 2,
+  "explanation": "The pairs (2,6), (3,5), (4,4), (5,3), and (6,2) give a sum of 8, so the probability is 5/36."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "At an animal shelter, the ratio of cats to dogs is 5 : 3. After 6 more dogs arrive and no cats leave, the ratio of cats to dogs is 5 : 4. How many cats are at the shelter?",
+  "choices": [
+   "30",
+   "24",
+   "18",
+   "36"
+  ],
+  "answer": 0,
+  "explanation": "Let the cats be 5k and the dogs 3k. Then 5k : (3k + 6) = 5 : 4 gives 20k = 15k + 30, so k = 6 and there are 30 cats."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "In triangle ABC, sides AB and AC have the same length, and the measure of angle A is 40°. What is the value of x?",
+  "choices": [
+   "40",
+   "140",
+   "70",
+   "50"
+  ],
+  "answer": 2,
+  "explanation": "The base angles of an isosceles triangle are equal, so x = (180 − 40) ÷ 2 = 70.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" width=\"360\" height=\"215\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"180,20 120.1,184.4 239.9,184.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M169.7,48.2 A30,30 0 0 0 190.3,48.2\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"180\" y=\"72\" text-anchor=\"middle\">40°</text><path d=\"M129,160 A26,26 0 0 1 146.1,184.4\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"156.1\" y=\"176.4\" text-anchor=\"middle\">x°</text><line x1=\"157.6\" y1=\"105\" x2=\"142.6\" y2=\"99.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"217.4\" y1=\"99.5\" x2=\"202.4\" y2=\"105\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"180\" y=\"16\" text-anchor=\"middle\"></text><text x=\"168\" y=\"22\" text-anchor=\"end\" font-weight=\"bold\">A</text><text x=\"112.1\" y=\"190.4\" text-anchor=\"end\" font-weight=\"bold\">B</text><text x=\"247.9\" y=\"190.4\" text-anchor=\"start\" font-weight=\"bold\">C</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "Pipe A can fill a tank in 6 hours. Pipe B can fill the same tank in 3 hours. How many hours will it take to fill the empty tank if both pipes are used together?",
+  "choices": [
+   "2",
+   "4.5",
+   "9",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Together they fill 1/6 + 1/3 = 1/2 of the tank each hour, so the tank fills in 2 hours."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 4,
+  "stem": "The mean of the five numbers 3, 7, 7, 9, and x is 7. What is the median of the five numbers?",
+  "choices": [
+   "9",
+   "7",
+   "8",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "The total is 5 × 7 = 35, so x = 35 − 26 = 9. In order the numbers are 3, 7, 7, 9, 9, and the median is 7."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "x² = 3x\nQuantity A: x\nQuantity B: 2",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "x² = 3x gives x = 0 or x = 3, so Quantity A could be less than or greater than 2."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Quantity A: 2¹⁰\nQuantity B: 10³",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "2¹⁰ = 1,024 and 10³ = 1,000."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "a and b are positive, and a/b = 0.8.\nQuantity A: a\nQuantity B: b",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "a = 0.8b, and since b is positive, a is less than b."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Quantity A: The number of diagonals of a hexagon\nQuantity B: The number of edges of a triangular prism",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "A hexagon has 6 × 3 ÷ 2 = 9 diagonals, and a triangular prism has 3 + 3 + 3 = 9 edges."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The product of two consecutive positive even integers is 168.\nQuantity A: The greater of the two integers\nQuantity B: 13",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "12 × 14 = 168, so the greater integer is 14, which is more than 13."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The figure shows a square and one of its diagonals. The diagonal has a length of 10.\nQuantity A: The area of the square\nQuantity B: 50",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "If the side is s, then s² + s² = 10² = 100, so the area s² = 50.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"220\" height=\"180\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"40,25 170,25 170,155 40,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"40\" y1=\"155\" x2=\"170\" y2=\"25\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"119\" y=\"92\" text-anchor=\"start\">10</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "−1 < y < 0\nQuantity A: 1/y\nQuantity B: y",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "For y between −1 and 0, 1/y is less than −1 (for example, y = −0.5 gives 1/y = −2), so y is greater."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "A fair coin is tossed 3 times.\nQuantity A: The probability of getting at least one head\nQuantity B: 0.875",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 2,
+  "explanation": "The only outcome with no heads is TTT, so the probability is 1 − 1/8 = 7/8 = 0.875."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "x > 0, y > 0, and x + y = 1\nQuantity A: xy\nQuantity B: 1/4",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 3,
+  "explanation": "If x = y = 1/2, then xy = 1/4 and the quantities are equal; if x = 0.1 and y = 0.9, then xy = 0.09, which is less."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Quantity A: The slope of the line 3x + 4y = 12\nQuantity B: The slope of the line through (0, 0) and (4, −4)",
+  "choices": [
+   "Quantity A is greater",
+   "Quantity B is greater",
+   "The two quantities are equal",
+   "The relationship cannot be determined"
+  ],
+  "answer": 0,
+  "explanation": "Solving for y gives y = −(3/4)x + 3, so the first slope is −0.75; the second slope is −4/4 = −1, and −0.75 > −1."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "A store sets the price of a jacket 40% above what the jacket cost the store. Later, the jacket is sold at 25% off that price. Compared with what the jacket cost the store, the sale price is",
+  "choices": [
+   "15% more",
+   "5% less",
+   "the same",
+   "5% more"
+  ],
+  "answer": 3,
+  "explanation": "1.40 × 0.75 = 1.05, so the sale price is 105% of the store's cost, or 5% more."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "How many three-digit whole numbers have only odd digits?",
+  "choices": [
+   "100",
+   "60",
+   "125",
+   "75"
+  ],
+  "answer": 2,
+  "explanation": "Each of the three digits can be 1, 3, 5, 7, or 9, so there are 5 × 5 × 5 = 125 numbers."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "In an arithmetic sequence, the 4th term is 23 and the 10th term is 53. What is the 1st term?",
+  "choices": [
+   "3",
+   "13",
+   "5",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "From the 4th to the 10th term the sequence increases 30 in 6 steps, so the common difference is 5 and the 1st term is 23 − 3 × 5 = 8."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "What is the area of triangle ABC, in square units?",
+  "choices": [
+   "30",
+   "15",
+   "21",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "The base AB runs from x = 1 to x = 7, so it is 6 units long; the height from C down to AB is 6 − 1 = 5 units; area = ½ × 6 × 5 = 15.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 322 292\" width=\"322\" height=\"292\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"266\" x2=\"26\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"266\" x2=\"56\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"86\" y1=\"266\" x2=\"86\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"116\" y1=\"266\" x2=\"116\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"146\" y1=\"266\" x2=\"146\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"266\" x2=\"176\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"266\" x2=\"206\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"236\" y1=\"266\" x2=\"236\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"266\" y1=\"266\" x2=\"266\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"296\" y1=\"266\" x2=\"296\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"266\" x2=\"296\" y2=\"266\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"236\" x2=\"296\" y2=\"236\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"206\" x2=\"296\" y2=\"206\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"176\" x2=\"296\" y2=\"176\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"146\" x2=\"296\" y2=\"146\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"116\" x2=\"296\" y2=\"116\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"86\" x2=\"296\" y2=\"86\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"56\" x2=\"296\" y2=\"56\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"26\" x2=\"296\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"236\" x2=\"296\" y2=\"236\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"56\" y1=\"266\" x2=\"56\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"298\" y=\"228\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"66\" y=\"38\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"26\" y=\"253\" text-anchor=\"middle\" font-size=\"13\">−1</text><text x=\"86\" y=\"253\" text-anchor=\"middle\" font-size=\"13\">1</text><text x=\"116\" y=\"253\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"146\" y=\"253\" text-anchor=\"middle\" font-size=\"13\">3</text><text x=\"176\" y=\"253\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"206\" y=\"253\" text-anchor=\"middle\" font-size=\"13\">5</text><text x=\"236\" y=\"253\" text-anchor=\"middle\" font-size=\"13\">6</text><text x=\"266\" y=\"253\" text-anchor=\"middle\" font-size=\"13\">7</text><text x=\"296\" y=\"253\" text-anchor=\"middle\" font-size=\"13\">8</text><text x=\"50\" y=\"271\" text-anchor=\"end\" font-size=\"13\">−1</text><text x=\"50\" y=\"211\" text-anchor=\"end\" font-size=\"13\">1</text><text x=\"50\" y=\"181\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"50\" y=\"151\" text-anchor=\"end\" font-size=\"13\">3</text><text x=\"50\" y=\"121\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"50\" y=\"91\" text-anchor=\"end\" font-size=\"13\">5</text><text x=\"50\" y=\"61\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"50\" y=\"31\" text-anchor=\"end\" font-size=\"13\">7</text><text x=\"50\" y=\"253\" text-anchor=\"end\" font-size=\"13\">0</text><polygon points=\"86,206 266,206 176,56\" fill=\"rgba(10,31,68,0.12)\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"86\" cy=\"206\" r=\"5\" fill=\"#b31942\"/><text x=\"80\" y=\"224\" text-anchor=\"end\" font-weight=\"bold\">A</text><circle cx=\"266\" cy=\"206\" r=\"5\" fill=\"#b31942\"/><text x=\"274\" y=\"224\" text-anchor=\"start\" font-weight=\"bold\">B</text><circle cx=\"176\" cy=\"56\" r=\"5\" fill=\"#b31942\"/><text x=\"184\" y=\"50\" text-anchor=\"start\" font-weight=\"bold\">C</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "In a class, 3/5 of the students are girls. One-third of the girls and one-half of the boys joined the science club. What fraction of the whole class joined the science club?",
+  "choices": [
+   "2/5",
+   "5/6",
+   "1/5",
+   "5/12"
+  ],
+  "answer": 0,
+  "explanation": "Girls who joined: 1/3 × 3/5 = 1/5. Boys who joined: 1/2 × 2/5 = 1/5. Together, 1/5 + 1/5 = 2/5."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "Adult tickets to a museum cost $9 and child tickets cost $5. A group bought 40 tickets for a total of $276. How many adult tickets did the group buy?",
+  "choices": [
+   "21",
+   "15",
+   "19",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "If a is the number of adult tickets, 9a + 5(40 − a) = 276, so 4a = 76 and a = 19."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The population of a town is 800. It increases by 10% each year. What will the population be after 2 years?",
+  "choices": [
+   "960",
+   "968",
+   "880",
+   "976"
+  ],
+  "answer": 1,
+  "explanation": "After 1 year: 800 × 1.1 = 880. After 2 years: 880 × 1.1 = 968."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The set {3, 6, 9, 12, x} has a mean equal to its median. If x is greater than 12, what is the value of x?",
+  "choices": [
+   "15",
+   "12",
+   "9",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "Because x > 12, the median is 9. For the mean to be 9, the sum must be 45, so x = 45 − 30 = 15."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "quantitative",
+  "difficulty": 5,
+  "stem": "The length of a rectangle is increased by 20%, and its width is decreased by 20%. How does the area of the new rectangle compare with the area of the original rectangle?",
+  "choices": [
+   "It is the same.",
+   "It is 4% greater.",
+   "It is 20% less.",
+   "It is 4% less."
+  ],
+  "answer": 3,
+  "explanation": "1.2 × 0.8 = 0.96, so the new area is 96% of the original, which is 4% less."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 507 − 238?",
+  "choices": [
+   "279",
+   "269",
+   "331",
+   "369"
+  ],
+  "answer": 1,
+  "explanation": "Regroup to subtract: 507 − 238 = 269."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 23 × 4?",
+  "choices": [
+   "92",
+   "82",
+   "812",
+   "96"
+  ],
+  "answer": 0,
+  "explanation": "20 × 4 = 80 and 3 × 4 = 12, so 23 × 4 = 92."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 156 ÷ 6?",
+  "choices": [
+   "25",
+   "24",
+   "26",
+   "31"
+  ],
+  "answer": 2,
+  "explanation": "6 × 26 = 156, so 156 ÷ 6 = 26."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which number is equal to 5 hundreds + 3 tens + 14 ones?",
+  "choices": [
+   "5,314",
+   "534",
+   "554",
+   "544"
+  ],
+  "answer": 3,
+  "explanation": "500 + 30 + 14 = 544."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What fraction of the circle is shaded?",
+  "choices": [
+   "3/5",
+   "5/8",
+   "1/3",
+   "3/8"
+  ],
+  "answer": 3,
+  "explanation": "The circle has 8 equal parts, and 3 of them are shaded.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><path d=\"M100,100 L100,20 A80,80 0 0 1 156.6,43.4 Z\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M100,100 L156.6,43.4 A80,80 0 0 1 180,100 Z\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M100,100 L180,100 A80,80 0 0 1 156.6,156.6 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M100,100 L156.6,156.6 A80,80 0 0 1 100,180 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M100,100 L100,180 A80,80 0 0 1 43.4,156.6 Z\" fill=\"#0a1f44\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M100,100 L43.4,156.6 A80,80 0 0 1 20,100 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M100,100 L20,100 A80,80 0 0 1 43.4,43.4 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M100,100 L43.4,43.4 A80,80 0 0 1 100,20 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which fraction is equal to 2/3?",
+  "choices": [
+   "4/9",
+   "8/12",
+   "6/8",
+   "3/2"
+  ],
+  "answer": 1,
+  "explanation": "Multiply the top and bottom of 2/3 by 4: 2/3 = 8/12."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What number goes in the box to make the number sentence true?\n7 × ☐ = 63",
+  "choices": [
+   "9",
+   "8",
+   "56",
+   "70"
+  ],
+  "answer": 0,
+  "explanation": "7 × 9 = 63, so the missing number is 9."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 6,451 rounded to the nearest thousand?",
+  "choices": [
+   "7,000",
+   "6,500",
+   "6,000",
+   "6,400"
+  ],
+  "answer": 2,
+  "explanation": "The hundreds digit is 4, which is less than 5, so 6,451 rounds down to 6,000."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A library opens at 9:30 A.M. and closes at 4:15 P.M. How long is the library open?",
+  "choices": [
+   "7 hours 45 minutes",
+   "6 hours 15 minutes",
+   "5 hours 45 minutes",
+   "6 hours 45 minutes"
+  ],
+  "answer": 3,
+  "explanation": "From 9:30 A.M. to 3:30 P.M. is 6 hours, and from 3:30 to 4:15 is 45 more minutes."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "All the sides of the figure are the same length. What is the perimeter of the figure?",
+  "choices": [
+   "20 cm",
+   "30 cm",
+   "25 cm",
+   "10 cm"
+  ],
+  "answer": 2,
+  "explanation": "The figure has 5 sides, each 5 cm long, so the perimeter is 5 × 5 = 25 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"240\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"120,25 196.1,80.3 167,169.7 73,169.7 43.9,80.3\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"153.9\" y1=\"58.3\" x2=\"162.2\" y2=\"47\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"174.9\" y1=\"122.8\" x2=\"188.2\" y2=\"127.2\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"120\" y1=\"162.7\" x2=\"120\" y2=\"176.7\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"65.1\" y1=\"122.8\" x2=\"51.8\" y2=\"127.2\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"86.1\" y1=\"58.3\" x2=\"77.8\" y2=\"47\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"120\" y=\"194.7\" text-anchor=\"middle\">5 cm</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A rug is 8 feet long and 6 feet wide. What is the area of the rug?",
+  "choices": [
+   "28 square feet",
+   "48 square feet",
+   "14 square feet",
+   "42 square feet"
+  ],
+  "answer": 1,
+  "explanation": "Area = length × width = 8 × 6 = 48 square feet."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is $5.00 − $2.65?",
+  "choices": [
+   "$2.35",
+   "$3.35",
+   "$2.45",
+   "$3.65"
+  ],
+  "answer": 0,
+  "explanation": "$5.00 − $2.65 = $2.35."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which number is the greatest?",
+  "choices": [
+   "0.59",
+   "0.065",
+   "0.509",
+   "0.6"
+  ],
+  "answer": 3,
+  "explanation": "Compare tenths first: 0.6 has 6 tenths, while 0.59 and 0.509 have 5 tenths and 0.065 has 0 tenths."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which number sentence is true?",
+  "choices": [
+   "6 × 7 < 40",
+   "3 × 8 > 5 × 4",
+   "45 ÷ 5 = 8",
+   "9 + 9 > 2 × 10"
+  ],
+  "answer": 1,
+  "explanation": "3 × 8 = 24 and 5 × 4 = 20, and 24 > 20. (6 × 7 = 42, 45 ÷ 5 = 9, and 9 + 9 = 18.)"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The bar graph shows the favorite seasons of the students in a class. How many students are in the class?",
+  "choices": [
+   "25",
+   "31",
+   "30",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "Add the bars: 8 + 5 + 11 + 6 = 30 students.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"56\" y1=\"190\" x2=\"310\" y2=\"190\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"195\" text-anchor=\"end\">0</text><line x1=\"56\" y1=\"163.3\" x2=\"310\" y2=\"163.3\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"168.3\" text-anchor=\"end\">2</text><line x1=\"56\" y1=\"136.7\" x2=\"310\" y2=\"136.7\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"141.7\" text-anchor=\"end\">4</text><line x1=\"56\" y1=\"110\" x2=\"310\" y2=\"110\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"115\" text-anchor=\"end\">6</text><line x1=\"56\" y1=\"83.3\" x2=\"310\" y2=\"83.3\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"88.3\" text-anchor=\"end\">8</text><line x1=\"56\" y1=\"56.7\" x2=\"310\" y2=\"56.7\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"61.7\" text-anchor=\"end\">10</text><line x1=\"56\" y1=\"30\" x2=\"310\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"48\" y=\"35\" text-anchor=\"end\">12</text><rect x=\"68.7\" y=\"83.3\" width=\"38.1\" height=\"106.7\" fill=\"#0a1f44\"/><text x=\"87.8\" y=\"210\" text-anchor=\"middle\">Winter</text><rect x=\"132.2\" y=\"123.3\" width=\"38.1\" height=\"66.7\" fill=\"#0a1f44\"/><text x=\"151.3\" y=\"210\" text-anchor=\"middle\">Spring</text><rect x=\"195.7\" y=\"43.3\" width=\"38.1\" height=\"146.7\" fill=\"#0a1f44\"/><text x=\"214.8\" y=\"210\" text-anchor=\"middle\">Summer</text><rect x=\"259.2\" y=\"110\" width=\"38.1\" height=\"80\" fill=\"#0a1f44\"/><text x=\"278.3\" y=\"210\" text-anchor=\"middle\">Fall</text><line x1=\"56\" y1=\"190\" x2=\"310\" y2=\"190\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"56\" y1=\"190\" x2=\"56\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"16\" y=\"110\" text-anchor=\"middle\" transform=\"rotate(-90 16 110)\">Students</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What number does point R represent on the number line?",
+  "choices": [
+   "34",
+   "32",
+   "36",
+   "37"
+  ],
+  "answer": 0,
+  "explanation": "The marks go up by 2. R is 2 marks past 30, so R = 30 + 4 = 34.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 90\" width=\"360\" height=\"90\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"13\" y1=\"45\" x2=\"347\" y2=\"45\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"9,45 19,39 19,51\" fill=\"#111\"/><polygon points=\"351,45 341,39 341,51\" fill=\"#111\"/><line x1=\"25\" y1=\"35\" x2=\"25\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"25\" y=\"75\" text-anchor=\"middle\">20</text><line x1=\"45.7\" y1=\"39\" x2=\"45.7\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"66.3\" y1=\"39\" x2=\"66.3\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"87\" y1=\"39\" x2=\"87\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"107.7\" y1=\"39\" x2=\"107.7\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"128.3\" y1=\"35\" x2=\"128.3\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"128.3\" y=\"75\" text-anchor=\"middle\">30</text><line x1=\"149\" y1=\"39\" x2=\"149\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"169.7\" y1=\"39\" x2=\"169.7\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"190.3\" y1=\"39\" x2=\"190.3\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"211\" y1=\"39\" x2=\"211\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"231.7\" y1=\"35\" x2=\"231.7\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"231.7\" y=\"75\" text-anchor=\"middle\">40</text><line x1=\"252.3\" y1=\"39\" x2=\"252.3\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"273\" y1=\"39\" x2=\"273\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"293.7\" y1=\"39\" x2=\"293.7\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"314.3\" y1=\"39\" x2=\"314.3\" y2=\"51\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"335\" y1=\"35\" x2=\"335\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"335\" y=\"75\" text-anchor=\"middle\">50</text><circle cx=\"169.7\" cy=\"45\" r=\"6\" fill=\"#b31942\"/><text x=\"169.7\" y=\"29\" text-anchor=\"middle\" font-weight=\"bold\">R</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the next number in the pattern?\n1, 2, 4, 8, 16, …",
+  "choices": [
+   "32",
+   "24",
+   "20",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "Each number is double the one before it, and 16 × 2 = 32."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A shape has 4 sides that are all the same length, but it has no right angles. What is the shape?",
+  "choices": [
+   "square",
+   "rectangle",
+   "rhombus",
+   "trapezoid"
+  ],
+  "answer": 2,
+  "explanation": "A rhombus has 4 equal sides; a square also has 4 equal sides but has 4 right angles."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "How many centimeters are in 4 meters?",
+  "choices": [
+   "40",
+   "400",
+   "4,000",
+   "0.4"
+  ],
+  "answer": 1,
+  "explanation": "1 meter = 100 centimeters, so 4 meters = 400 centimeters."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A classroom has 4 tables with 6 chairs at each table. There are also 5 extra chairs by the wall. How many chairs are in the classroom?",
+  "choices": [
+   "24",
+   "30",
+   "15",
+   "29"
+  ],
+  "answer": 3,
+  "explanation": "4 × 6 = 24 chairs at the tables, and 24 + 5 = 29."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "How many lines of symmetry does a square have?",
+  "choices": [
+   "2",
+   "4",
+   "1",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "A square has 2 lines of symmetry through the midpoints of opposite sides and 2 along its diagonals, for 4 in all."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 38 ÷ 5?",
+  "choices": [
+   "7 R2",
+   "6 R8",
+   "8 R3",
+   "7 R3"
+  ],
+  "answer": 3,
+  "explanation": "5 × 7 = 35, and 38 − 35 = 3, so the answer is 7 R3."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 2/9 + 5/9?",
+  "choices": [
+   "7/18",
+   "3/9",
+   "7/9",
+   "10/9"
+  ],
+  "answer": 2,
+  "explanation": "The denominators are the same, so add the numerators: 2 + 5 = 7, giving 7/9."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which fraction is equal to 2 1/4?",
+  "choices": [
+   "9/4",
+   "6/4",
+   "3/4",
+   "8/4"
+  ],
+  "answer": 0,
+  "explanation": "2 wholes = 8/4, and 8/4 + 1/4 = 9/4."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which word best describes the angle shown?",
+  "choices": [
+   "obtuse",
+   "acute",
+   "right",
+   "straight"
+  ],
+  "answer": 0,
+  "explanation": "The angle opens wider than a right angle (90°) but less than a straight line (180°), so it is obtuse.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 180\" width=\"350\" height=\"180\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"170\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"170\" y1=\"150\" x2=\"84\" y2=\"27.1\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M200,150 A30,30 0 0 0 152.8,125.4\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"150\" r=\"4\" fill=\"#111\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The table shows the pets owned by students in a class. How many more students own dogs or cats than own fish or birds?",
+  "choices": [
+   "21",
+   "9",
+   "3",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Dogs and cats: 12 + 9 = 21. Fish and birds: 5 + 4 = 9. 21 − 9 = 12.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"32\" fill=\"#e8ebf2\"/><text x=\"65\" y=\"31\" text-anchor=\"middle\" font-weight=\"bold\">Pet</text><text x=\"215\" y=\"31\" text-anchor=\"middle\" font-weight=\"bold\">Number of Students</text><text x=\"65\" y=\"63\" text-anchor=\"middle\">Dog</text><text x=\"215\" y=\"63\" text-anchor=\"middle\">12</text><text x=\"65\" y=\"95\" text-anchor=\"middle\">Cat</text><text x=\"215\" y=\"95\" text-anchor=\"middle\">9</text><text x=\"65\" y=\"127\" text-anchor=\"middle\">Fish</text><text x=\"215\" y=\"127\" text-anchor=\"middle\">5</text><text x=\"65\" y=\"159\" text-anchor=\"middle\">Bird</text><text x=\"215\" y=\"159\" text-anchor=\"middle\">4</text><line x1=\"10\" y1=\"10\" x2=\"310\" y2=\"10\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"42\" x2=\"310\" y2=\"42\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"74\" x2=\"310\" y2=\"74\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"106\" x2=\"310\" y2=\"106\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"138\" x2=\"310\" y2=\"138\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"170\" x2=\"310\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"310\" y1=\"10\" x2=\"310\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is 3 2/5 + 1 4/5?",
+  "choices": [
+   "4 1/5",
+   "5 1/5",
+   "5 2/5",
+   "4 6/10"
+  ],
+  "answer": 1,
+  "explanation": "3 + 1 = 4 and 2/5 + 4/5 = 6/5 = 1 1/5, so the sum is 5 1/5."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is 5.06 − 2.8?",
+  "choices": [
+   "2.36",
+   "3.26",
+   "2.26",
+   "3.22"
+  ],
+  "answer": 2,
+  "explanation": "Line up the decimal points: 5.06 − 2.80 = 2.26."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is 3/4 × 2/5?",
+  "choices": [
+   "3/10",
+   "5/9",
+   "15/8",
+   "1/2"
+  ],
+  "answer": 0,
+  "explanation": "Multiply the numerators and denominators: 6/20 = 3/10."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is 4.8 ÷ 0.6?",
+  "choices": [
+   "0.8",
+   "80",
+   "8",
+   "4.2"
+  ],
+  "answer": 2,
+  "explanation": "4.8 ÷ 0.6 = 48 ÷ 6 = 8."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the value of 18 − 3 × (4 + 1)?",
+  "choices": [
+   "75",
+   "7",
+   "13",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Parentheses first: 4 + 1 = 5. Then 3 × 5 = 15, and 18 − 15 = 3."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A cube has edges that are each 4 inches long. What is the volume of the cube?",
+  "choices": [
+   "48 cubic inches",
+   "64 cubic inches",
+   "16 cubic inches",
+   "96 cubic inches"
+  ],
+  "answer": 1,
+  "explanation": "Volume = 4 × 4 × 4 = 64 cubic inches."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which point on the coordinate grid is located at (4, 2)?",
+  "choices": [
+   "Point A",
+   "Point B",
+   "Point C",
+   "Point D"
+  ],
+  "answer": 1,
+  "explanation": "Start at the origin, move 4 units right and then 2 units up to reach point B.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 268\" width=\"268\" height=\"268\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"242\" x2=\"26\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"62\" y1=\"242\" x2=\"62\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"98\" y1=\"242\" x2=\"98\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"134\" y1=\"242\" x2=\"134\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"242\" x2=\"170\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"242\" x2=\"206\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"242\" y1=\"242\" x2=\"242\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"242\" x2=\"242\" y2=\"242\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"206\" x2=\"242\" y2=\"206\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"170\" x2=\"242\" y2=\"170\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"134\" x2=\"242\" y2=\"134\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"98\" x2=\"242\" y2=\"98\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"62\" x2=\"242\" y2=\"62\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"26\" x2=\"242\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"242\" x2=\"242\" y2=\"242\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"26\" y1=\"242\" x2=\"26\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"244\" y=\"234\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"36\" y=\"38\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"62\" y=\"259\" text-anchor=\"middle\" font-size=\"13\">1</text><text x=\"98\" y=\"259\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"134\" y=\"259\" text-anchor=\"middle\" font-size=\"13\">3</text><text x=\"170\" y=\"259\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"206\" y=\"259\" text-anchor=\"middle\" font-size=\"13\">5</text><text x=\"242\" y=\"259\" text-anchor=\"middle\" font-size=\"13\">6</text><text x=\"20\" y=\"211\" text-anchor=\"end\" font-size=\"13\">1</text><text x=\"20\" y=\"175\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"20\" y=\"139\" text-anchor=\"end\" font-size=\"13\">3</text><text x=\"20\" y=\"103\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"20\" y=\"67\" text-anchor=\"end\" font-size=\"13\">5</text><text x=\"20\" y=\"31\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"20\" y=\"259\" text-anchor=\"end\" font-size=\"13\">0</text><circle cx=\"98\" cy=\"98\" r=\"5\" fill=\"#b31942\"/><text x=\"106\" y=\"90\" text-anchor=\"start\" font-weight=\"bold\">A</text><circle cx=\"170\" cy=\"170\" r=\"5\" fill=\"#b31942\"/><text x=\"178\" y=\"162\" text-anchor=\"start\" font-weight=\"bold\">B</text><circle cx=\"206\" cy=\"62\" r=\"5\" fill=\"#b31942\"/><text x=\"214\" y=\"54\" text-anchor=\"start\" font-weight=\"bold\">C</text><circle cx=\"62\" cy=\"170\" r=\"5\" fill=\"#b31942\"/><text x=\"70\" y=\"162\" text-anchor=\"start\" font-weight=\"bold\">D</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is 4.37 × 100?",
+  "choices": [
+   "43.7",
+   "4,370",
+   "0.0437",
+   "437"
+  ],
+  "answer": 3,
+  "explanation": "Multiplying by 100 moves the decimal point 2 places to the right: 437."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the area of the triangle?",
+  "choices": [
+   "60 square inches",
+   "16 square inches",
+   "30 square inches",
+   "26 square inches"
+  ],
+  "answer": 2,
+  "explanation": "Area = ½ × base × height = ½ × 10 × 6 = 30 square inches.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 200\" width=\"280\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"30,170 250,170 96,38\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"96\" y1=\"38\" x2=\"96\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"96,159 107,159 107,170\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"140\" y=\"192\" text-anchor=\"middle\">10 in.</text><text x=\"102\" y=\"109\" text-anchor=\"start\">6 in.</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "If x ÷ 4 = 12, what is the value of x?",
+  "choices": [
+   "48",
+   "3",
+   "16",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "Multiply both sides by 4: x = 12 × 4 = 48."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A recipe uses 3/4 cup of oil for each batch of muffins. How many cups of oil are needed for 6 batches?",
+  "choices": [
+   "4 3/4",
+   "6 3/4",
+   "4 1/2",
+   "3 1/2"
+  ],
+  "answer": 2,
+  "explanation": "6 × 3/4 = 18/4 = 4 2/4 = 4 1/2 cups."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The high temperatures for five days were 62°, 58°, 71°, 65°, and 69°. What was the mean (average) high temperature?",
+  "choices": [
+   "64°",
+   "65°",
+   "66°",
+   "13°"
+  ],
+  "answer": 1,
+  "explanation": "The total is 62 + 58 + 71 + 65 + 69 = 325, and 325 ÷ 5 = 65°."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which number is prime?",
+  "choices": [
+   "59",
+   "51",
+   "57",
+   "49"
+  ],
+  "answer": 0,
+  "explanation": "51 = 3 × 17, 57 = 3 × 19, and 49 = 7 × 7, but 59 has no factors other than 1 and itself."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "How many grams are in 2.5 kilograms?",
+  "choices": [
+   "250",
+   "25,000",
+   "25",
+   "2,500"
+  ],
+  "answer": 3,
+  "explanation": "1 kilogram = 1,000 grams, so 2.5 × 1,000 = 2,500 grams."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "In the figure, a ray divides a right angle into two angles. What is the value of x?",
+  "choices": [
+   "146",
+   "56",
+   "66",
+   "34"
+  ],
+  "answer": 1,
+  "explanation": "The two angles together make 90°, so x = 90 − 34 = 56.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 190\" width=\"350\" height=\"190\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"60\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"60\" y1=\"170\" x2=\"60\" y2=\"20\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"60\" y1=\"170\" x2=\"242.4\" y2=\"47\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polyline points=\"74,170 74,156 60,156\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M130,170 A70,70 0 0 0 118,130.9\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"144.2\" y=\"149.3\" text-anchor=\"middle\">34°</text><path d=\"M93.2,147.6 A40,40 0 0 0 60,130\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"87.2\" y=\"123.8\" text-anchor=\"middle\">x°</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is 7.846 rounded to the nearest tenth?",
+  "choices": [
+   "7.9",
+   "7.85",
+   "8.0",
+   "7.8"
+  ],
+  "answer": 3,
+  "explanation": "The hundredths digit is 4, which is less than 5, so 7.846 rounds down to 7.8."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Notebooks cost $3 each, and a pen costs $2. Which expression shows the total cost, in dollars, of n notebooks and one pen?",
+  "choices": [
+   "3n + 2",
+   "2n + 3",
+   "5n",
+   "3(n + 2)"
+  ],
+  "answer": 0,
+  "explanation": "n notebooks cost 3 × n = 3n dollars, and adding the $2 pen gives 3n + 2."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the value of −12 × (−3) ÷ 4?",
+  "choices": [
+   "−9",
+   "12",
+   "9",
+   "−1"
+  ],
+  "answer": 2,
+  "explanation": "A negative times a negative is positive: −12 × (−3) = 36, and 36 ÷ 4 = 9."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "If 5x + 8 = 3x + 20, what is the value of x?",
+  "choices": [
+   "6",
+   "14",
+   "3.5",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Subtract 3x and 8 from both sides: 2x = 12, so x = 6."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is 120% of 45?",
+  "choices": [
+   "9",
+   "57",
+   "54",
+   "540"
+  ],
+  "answer": 2,
+  "explanation": "120% = 1.2, and 1.2 × 45 = 54."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A car uses 12 gallons of gas to travel 312 miles. At this rate, how many gallons of gas will it use to travel 455 miles?",
+  "choices": [
+   "17",
+   "17.5",
+   "18.5",
+   "19"
+  ],
+  "answer": 1,
+  "explanation": "The car travels 312 ÷ 12 = 26 miles per gallon, and 455 ÷ 26 = 17.5 gallons."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The diameter of the circle is 10 centimeters. What is the circumference of the circle?",
+  "choices": [
+   "25π cm",
+   "5π cm",
+   "20π cm",
+   "10π cm"
+  ],
+  "answer": 3,
+  "explanation": "Circumference = π × diameter = π × 10 = 10π cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><circle cx=\"110\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"30\" y1=\"100\" x2=\"190\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"100\" r=\"4\" fill=\"#111\"/><text x=\"110\" y=\"90\" text-anchor=\"middle\">10 cm</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Two straight lines intersect as shown. What is the value of x?",
+  "choices": [
+   "128",
+   "62",
+   "38",
+   "52"
+  ],
+  "answer": 3,
+  "explanation": "Angles that form a straight line add to 180°, so x = 180 − 128 = 52.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 210\" width=\"350\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"290.9\" y1=\"73.9\" x2=\"59.1\" y2=\"136.1\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"79.2\" y1=\"32.8\" x2=\"270.8\" y2=\"177.2\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M207.8,96.2 A34,34 0 0 0 147.8,84.5\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"185.3\" y=\"57\" text-anchor=\"middle\">128°</text><path d=\"M157.4,91.8 A22,22 0 0 0 153.7,110.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"127.9\" y=\"100.8\" text-anchor=\"middle\">x°</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the surface area of the rectangular prism?",
+  "choices": [
+   "30 square cm",
+   "31 square cm",
+   "62 square cm",
+   "52 square cm"
+  ],
+  "answer": 2,
+  "explanation": "Surface area = 2(5 × 3) + 2(5 × 2) + 2(3 × 2) = 30 + 20 + 12 = 62 square cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 200\" width=\"290\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"40,170 210,170 210,102 40,102\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polygon points=\"40,102 210,102 249.3,73.9 79.3,73.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polygon points=\"210,170 249.3,142 249.3,73.9 210,102\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"40\" y1=\"170\" x2=\"79.3\" y2=\"142\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"79.3\" y1=\"142\" x2=\"249.3\" y2=\"142\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"79.3\" y1=\"142\" x2=\"79.3\" y2=\"73.9\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"125\" y=\"192\" text-anchor=\"middle\">5 cm</text><text x=\"241.6\" y=\"166\" text-anchor=\"start\">3 cm</text><text x=\"32\" y=\"141\" text-anchor=\"end\">2 cm</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the value of (−2)³ + 3²?",
+  "choices": [
+   "−17",
+   "1",
+   "17",
+   "−1"
+  ],
+  "answer": 1,
+  "explanation": "(−2)³ = −8 and 3² = 9, so −8 + 9 = 1."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is 2 1/2 ÷ 3/4?",
+  "choices": [
+   "3 1/3",
+   "1 7/8",
+   "2 1/3",
+   "3/10"
+  ],
+  "answer": 0,
+  "explanation": "2 1/2 = 5/2, and 5/2 × 4/3 = 20/6 = 3 1/3."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The spinner is divided into 6 equal sections. If the spinner is spun 120 times, about how many times should it be expected to land on B?",
+  "choices": [
+   "20",
+   "60",
+   "30",
+   "40"
+  ],
+  "answer": 3,
+  "explanation": "2 of the 6 sections are B, so the probability is 1/3, and 1/3 × 120 = 40.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 220\" width=\"220\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><path d=\"M110,110 L110,20 A90,90 0 0 1 187.9,65 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"137.9\" y=\"66.7\" text-anchor=\"middle\" font-size=\"14\">A</text><path d=\"M110,110 L187.9,65 A90,90 0 0 1 187.9,155 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"165.8\" y=\"115\" text-anchor=\"middle\" font-size=\"14\">B</text><path d=\"M110,110 L187.9,155 A90,90 0 0 1 110,200 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"137.9\" y=\"163.3\" text-anchor=\"middle\" font-size=\"14\">A</text><path d=\"M110,110 L110,200 A90,90 0 0 1 32.1,155 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"82.1\" y=\"163.3\" text-anchor=\"middle\" font-size=\"14\">C</text><path d=\"M110,110 L32.1,155 A90,90 0 0 1 32.1,65 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"54.2\" y=\"115\" text-anchor=\"middle\" font-size=\"14\">B</text><path d=\"M110,110 L32.1,65 A90,90 0 0 1 110,20 Z\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"82.1\" y=\"66.7\" text-anchor=\"middle\" font-size=\"14\">A</text><circle cx=\"110\" cy=\"110\" r=\"90\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"110\" y1=\"110\" x2=\"145.5\" y2=\"90.6\" stroke=\"#b31942\" stroke-width=\"4\"/><circle cx=\"110\" cy=\"110\" r=\"5\" fill=\"#b31942\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which value of x makes the inequality 4x − 7 > 13 true?",
+  "choices": [
+   "6",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "4(6) − 7 = 17, which is greater than 13; for x = 5 the left side is exactly 13, which is not greater than 13."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which expression is equivalent to 3(2a − 5) − 4a?",
+  "choices": [
+   "2a − 5",
+   "10a − 15",
+   "2a − 15",
+   "2a + 15"
+  ],
+  "answer": 2,
+  "explanation": "3(2a − 5) = 6a − 15, and 6a − 15 − 4a = 2a − 15."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "If 5 pencils cost $3.40, how much do 8 pencils cost at the same price?",
+  "choices": [
+   "$5.12",
+   "$5.44",
+   "$6.80",
+   "$4.40"
+  ],
+  "answer": 1,
+  "explanation": "One pencil costs $3.40 ÷ 5 = $0.68, and 8 × $0.68 = $5.44."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the median of this set of data?\n7, 3, 9, 3, 8, 5, 6",
+  "choices": [
+   "3",
+   "5",
+   "7",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "In order: 3, 3, 5, 6, 7, 8, 9. The middle (4th) value is 6."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the distance between the points (−4, 2) and (5, 2) on a coordinate plane?",
+  "choices": [
+   "1",
+   "9",
+   "7",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "The points have the same y-coordinate, so the distance is 5 − (−4) = 9."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Mr. Ortiz puts $600 in a savings account that earns 4% simple interest per year. How much interest will he earn in 3 years?",
+  "choices": [
+   "$24",
+   "$672",
+   "$72",
+   "$18"
+  ],
+  "answer": 2,
+  "explanation": "Interest = 600 × 0.04 × 3 = $72."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "How is 0.00072 written in scientific notation?",
+  "choices": [
+   "7.2 × 10⁻⁴",
+   "7.2 × 10⁻³",
+   "7.2 × 10⁻⁵",
+   "7.2 × 10⁴"
+  ],
+  "answer": 0,
+  "explanation": "Move the decimal point 4 places to the right to get 7.2, so 0.00072 = 7.2 × 10⁻⁴."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the area of the parallelogram?",
+  "choices": [
+   "54 square feet",
+   "30 square feet",
+   "27 square feet",
+   "45 square feet"
+  ],
+  "answer": 3,
+  "explanation": "Area = base × height = 9 × 5 = 45 square feet. (The slanted 6-foot side is not the height.)",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 190\" width=\"350\" height=\"190\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"30,160 246,160 325.6,40 109.6,40\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"109.6\" y1=\"40\" x2=\"109.6\" y2=\"160\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"109.6,149 120.6,149 120.6,160\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"138\" y=\"182\" text-anchor=\"middle\">9 ft</text><text x=\"115.6\" y=\"105\" text-anchor=\"start\">5 ft</text><text x=\"300.8\" y=\"114.9\" text-anchor=\"middle\">6 ft</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "If 2(3x − 1) = 4x + 9, what is the value of x?",
+  "choices": [
+   "3.5",
+   "4",
+   "5.5",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "6x − 2 = 4x + 9, so 2x = 11 and x = 5.5."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is the slope of the line shown?",
+  "choices": [
+   "3/2",
+   "2/3",
+   "−3/2",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "The line passes through (−2, −1) and (2, 5). Slope = (5 − (−1)) ÷ (2 − (−2)) = 6/4 = 3/2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 286\" width=\"312\" height=\"286\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"260\" x2=\"26\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"260\" x2=\"52\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"78\" y1=\"260\" x2=\"78\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"104\" y1=\"260\" x2=\"104\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"260\" x2=\"130\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"156\" y1=\"260\" x2=\"156\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"182\" y1=\"260\" x2=\"182\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"208\" y1=\"260\" x2=\"208\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"260\" x2=\"234\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"260\" y1=\"260\" x2=\"260\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"286\" y1=\"260\" x2=\"286\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"260\" x2=\"286\" y2=\"260\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"234\" x2=\"286\" y2=\"234\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"208\" x2=\"286\" y2=\"208\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"182\" x2=\"286\" y2=\"182\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"156\" x2=\"286\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"130\" x2=\"286\" y2=\"130\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"104\" x2=\"286\" y2=\"104\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"78\" x2=\"286\" y2=\"78\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"52\" x2=\"286\" y2=\"52\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"26\" x2=\"286\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"182\" x2=\"286\" y2=\"182\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"182\" y1=\"260\" x2=\"182\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"288\" y=\"174\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"192\" y=\"38\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"26\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">−6</text><text x=\"52\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">−5</text><text x=\"78\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">−4</text><text x=\"104\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">−3</text><text x=\"130\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">−2</text><text x=\"156\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">−1</text><text x=\"208\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">1</text><text x=\"234\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"260\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">3</text><text x=\"286\" y=\"199\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"176\" y=\"265\" text-anchor=\"end\" font-size=\"13\">−3</text><text x=\"176\" y=\"239\" text-anchor=\"end\" font-size=\"13\">−2</text><text x=\"176\" y=\"213\" text-anchor=\"end\" font-size=\"13\">−1</text><text x=\"176\" y=\"161\" text-anchor=\"end\" font-size=\"13\">1</text><text x=\"176\" y=\"135\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"176\" y=\"109\" text-anchor=\"end\" font-size=\"13\">3</text><text x=\"176\" y=\"83\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"176\" y=\"57\" text-anchor=\"end\" font-size=\"13\">5</text><text x=\"176\" y=\"31\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"176\" y=\"199\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"95.3\" y1=\"260\" x2=\"251.3\" y2=\"26\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"208\" r=\"5\" fill=\"#b31942\"/><text x=\"120\" y=\"214\" text-anchor=\"end\" font-weight=\"bold\">(−2, −1)</text><circle cx=\"234\" cy=\"52\" r=\"5\" fill=\"#b31942\"/><text x=\"242\" y=\"58\" text-anchor=\"start\" font-weight=\"bold\">(2, 5)</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A 13-foot ladder leans against a wall. The bottom of the ladder is 5 feet from the base of the wall. How high up the wall does the ladder reach?",
+  "choices": [
+   "8 feet",
+   "12 feet",
+   "18 feet",
+   "14 feet"
+  ],
+  "answer": 1,
+  "explanation": "By the Pythagorean theorem, h² + 5² = 13², so h² = 144 and h = 12 feet."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which expression is equivalent to (x³)² · x⁴?",
+  "choices": [
+   "x⁹",
+   "x²⁴",
+   "x¹⁰",
+   "x¹³"
+  ],
+  "answer": 2,
+  "explanation": "(x³)² = x⁶, and x⁶ · x⁴ = x¹⁰."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A plumber charges a $45 service fee plus $30 for each hour of work. A bill came to $165. How many hours did the plumber work?",
+  "choices": [
+   "5.5",
+   "3",
+   "7",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "45 + 30h = 165, so 30h = 120 and h = 4."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "If x + y = 11 and 2x − y = 4, what is the value of y?",
+  "choices": [
+   "5",
+   "6",
+   "3",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Adding the equations gives 3x = 15, so x = 5 and y = 11 − 5 = 6."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A cone has a radius of 3 inches and a height of 4 inches. What is its volume? (Use V = ⅓πr²h.)",
+  "choices": [
+   "12π cubic inches",
+   "36π cubic inches",
+   "4π cubic inches",
+   "24π cubic inches"
+  ],
+  "answer": 0,
+  "explanation": "V = ⅓ × π × 3² × 4 = ⅓ × 36π = 12π cubic inches."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "The point (2, −3) is translated 4 units to the left and 5 units up. What are the coordinates of the new point?",
+  "choices": [
+   "(6, 2)",
+   "(−2, −8)",
+   "(6, −8)",
+   "(−2, 2)"
+  ],
+  "answer": 3,
+  "explanation": "Moving left subtracts from x and moving up adds to y: (2 − 4, −3 + 5) = (−2, 2)."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Between which two consecutive whole numbers is √90?",
+  "choices": [
+   "8 and 9",
+   "9 and 10",
+   "44 and 46",
+   "10 and 11"
+  ],
+  "answer": 1,
+  "explanation": "9² = 81 and 10² = 100, and 90 is between 81 and 100."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "38 is what percent of 152?",
+  "choices": [
+   "40%",
+   "4%",
+   "25%",
+   "114%"
+  ],
+  "answer": 2,
+  "explanation": "38 ÷ 152 = 0.25 = 25%."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is the measure of each interior angle of a regular octagon?",
+  "choices": [
+   "135°",
+   "120°",
+   "140°",
+   "1,080°"
+  ],
+  "answer": 0,
+  "explanation": "The interior angles add to (8 − 2) × 180 = 1,080°, and 1,080 ÷ 8 = 135°."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "The table shows the favorite sports of seventh and eighth graders at a school. What percent of the eighth graders chose soccer?",
+  "choices": [
+   "54%",
+   "21%",
+   "60%",
+   "40%"
+  ],
+  "answer": 2,
+  "explanation": "There are 21 + 14 = 35 eighth graders, and 21 ÷ 35 = 0.6 = 60%.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 116\" width=\"340\" height=\"116\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"10\" y=\"10\" width=\"320\" height=\"32\" fill=\"#e8ebf2\"/><text x=\"60\" y=\"31\" text-anchor=\"middle\" font-weight=\"bold\"></text><text x=\"160\" y=\"31\" text-anchor=\"middle\" font-weight=\"bold\">Soccer</text><text x=\"270\" y=\"31\" text-anchor=\"middle\" font-weight=\"bold\">Basketball</text><text x=\"60\" y=\"63\" text-anchor=\"middle\">Grade 7</text><text x=\"160\" y=\"63\" text-anchor=\"middle\">18</text><text x=\"270\" y=\"63\" text-anchor=\"middle\">12</text><text x=\"60\" y=\"95\" text-anchor=\"middle\">Grade 8</text><text x=\"160\" y=\"95\" text-anchor=\"middle\">21</text><text x=\"270\" y=\"95\" text-anchor=\"middle\">14</text><line x1=\"10\" y1=\"10\" x2=\"330\" y2=\"10\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"42\" x2=\"330\" y2=\"42\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"74\" x2=\"330\" y2=\"74\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"106\" x2=\"330\" y2=\"106\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"106\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"106\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"210\" y1=\"10\" x2=\"210\" y2=\"106\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"330\" y1=\"10\" x2=\"330\" y2=\"106\" stroke=\"#555\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "If y = −2x + 7, what is the value of y when x = −3?",
+  "choices": [
+   "13",
+   "1",
+   "10",
+   "−13"
+  ],
+  "answer": 0,
+  "explanation": "y = −2(−3) + 7 = 6 + 7 = 13."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which inequality is shown on the number line?",
+  "choices": [
+   "x ≥ −2",
+   "x < −2",
+   "x ≤ −2",
+   "x > −2"
+  ],
+  "answer": 3,
+  "explanation": "The open circle means −2 is not included, and the arrow points to the right, toward greater numbers.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 80\" width=\"360\" height=\"80\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"13\" y1=\"45\" x2=\"347\" y2=\"45\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"9,45 19,39 19,51\" fill=\"#111\"/><line x1=\"25\" y1=\"37\" x2=\"25\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"25\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">−5</text><line x1=\"56\" y1=\"37\" x2=\"56\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"56\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">−4</text><line x1=\"87\" y1=\"37\" x2=\"87\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"87\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">−3</text><line x1=\"118\" y1=\"37\" x2=\"118\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"118\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">−2</text><line x1=\"149\" y1=\"37\" x2=\"149\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"149\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">−1</text><line x1=\"180\" y1=\"37\" x2=\"180\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"180\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">0</text><line x1=\"211\" y1=\"37\" x2=\"211\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"211\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">1</text><line x1=\"242\" y1=\"37\" x2=\"242\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"242\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">2</text><line x1=\"273\" y1=\"37\" x2=\"273\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"273\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">3</text><line x1=\"304\" y1=\"37\" x2=\"304\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"304\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">4</text><line x1=\"335\" y1=\"37\" x2=\"335\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"335\" y=\"73\" text-anchor=\"middle\" font-size=\"13\">5</text><line x1=\"125\" y1=\"45\" x2=\"343\" y2=\"45\" stroke=\"#b31942\" stroke-width=\"5\"/><polygon points=\"355,45 341,36 341,54\" fill=\"#b31942\"/><circle cx=\"118\" cy=\"45\" r=\"7\" fill=\"#fff\" stroke=\"#b31942\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A person who is 6 feet tall casts a shadow 4 feet long. At the same time, a tree casts a shadow 22 feet long. How tall is the tree?",
+  "choices": [
+   "24 feet",
+   "33 feet",
+   "28 feet",
+   "36 feet"
+  ],
+  "answer": 1,
+  "explanation": "Heights and shadows are proportional: 6/4 = h/22, so h = 22 × 1.5 = 33 feet."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A letter is chosen at random from the word MISSISSIPPI. What is the probability that the letter is S?",
+  "choices": [
+   "1/4",
+   "4/7",
+   "4/11",
+   "1/11"
+  ],
+  "answer": 2,
+  "explanation": "MISSISSIPPI has 11 letters, and 4 of them are S."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A circle has a circumference of 10π centimeters. What is the area of the circle?",
+  "choices": [
+   "100π square cm",
+   "25π square cm",
+   "10π square cm",
+   "20π square cm"
+  ],
+  "answer": 1,
+  "explanation": "C = 2πr = 10π, so r = 5, and the area is π × 5² = 25π square cm."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is (6 × 10⁸) ÷ (3 × 10⁻²)?",
+  "choices": [
+   "2 × 10⁶",
+   "3 × 10¹⁰",
+   "2 × 10⁻⁶",
+   "2 × 10¹⁰"
+  ],
+  "answer": 3,
+  "explanation": "6 ÷ 3 = 2, and 10⁸ ÷ 10⁻² = 10⁸⁻⁽⁻²⁾ = 10¹⁰."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A corner was cut off a 10 m by 6 m rectangle to make the shaded figure. The dashed lines show the missing corner. What is the area of the shaded figure?",
+  "choices": [
+   "54 square meters",
+   "60 square meters",
+   "48 square meters",
+   "57 square meters"
+  ],
+  "answer": 0,
+  "explanation": "The cut-off triangle has legs 10 − 6 = 4 m and 6 − 3 = 3 m, so its area is ½ × 4 × 3 = 6; 60 − 6 = 54 square meters.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 205\" width=\"340\" height=\"205\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"40,175 280,175 280,103 184,31 40,31\" fill=\"rgba(10,31,68,0.08)\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"184\" y1=\"31\" x2=\"280\" y2=\"31\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"280\" y1=\"31\" x2=\"280\" y2=\"103\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"160\" y=\"197\" text-anchor=\"middle\">10 m</text><text x=\"32\" y=\"108\" text-anchor=\"end\">6 m</text><text x=\"112\" y=\"23\" text-anchor=\"middle\">6 m</text><text x=\"288\" y=\"144\" text-anchor=\"start\">3 m</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the sum of the solutions of x² + 2x − 24 = 0?",
+  "choices": [
+   "2",
+   "−2",
+   "10",
+   "−10"
+  ],
+  "answer": 1,
+  "explanation": "Factor: (x + 6)(x − 4) = 0, so x = −6 or x = 4, and −6 + 4 = −2."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "If 2ˣ⁺¹ = 64, what is the value of x?",
+  "choices": [
+   "6",
+   "32",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "64 = 2⁶, so x + 1 = 6 and x = 5."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Two numbers have a sum of 31 and a difference of 7. What is their product?",
+  "choices": [
+   "228",
+   "217",
+   "240",
+   "210"
+  ],
+  "answer": 0,
+  "explanation": "The numbers are (31 + 7) ÷ 2 = 19 and 31 − 19 = 12, and 19 × 12 = 228."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "If f(x) = 2x + 1 and g(x) = x², what is the value of f(g(3))?",
+  "choices": [
+   "49",
+   "13",
+   "19",
+   "37"
+  ],
+  "answer": 2,
+  "explanation": "g(3) = 9, and f(9) = 2(9) + 1 = 19."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which equation describes the line shown?",
+  "choices": [
+   "y = −(3/2)x + 4",
+   "y = −(2/3)x + 4",
+   "y = (2/3)x + 4",
+   "y = −(2/3)x + 6"
+  ],
+  "answer": 1,
+  "explanation": "The line crosses the y-axis at 4 and the x-axis at 6, so the slope is −4/6 = −2/3 and y = −(2/3)x + 4.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 332 276\" width=\"332\" height=\"276\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><line x1=\"26\" y1=\"250\" x2=\"26\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"54\" y1=\"250\" x2=\"54\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"250\" x2=\"82\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"250\" x2=\"110\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"138\" y1=\"250\" x2=\"138\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"166\" y1=\"250\" x2=\"166\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"194\" y1=\"250\" x2=\"194\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"222\" y1=\"250\" x2=\"222\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"250\" y1=\"250\" x2=\"250\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"278\" y1=\"250\" x2=\"278\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"306\" y1=\"250\" x2=\"306\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"250\" x2=\"306\" y2=\"250\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"222\" x2=\"306\" y2=\"222\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"194\" x2=\"306\" y2=\"194\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"166\" x2=\"306\" y2=\"166\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"138\" x2=\"306\" y2=\"138\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"110\" x2=\"306\" y2=\"110\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"82\" x2=\"306\" y2=\"82\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"54\" x2=\"306\" y2=\"54\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"26\" x2=\"306\" y2=\"26\" stroke=\"#ddd\" stroke-width=\"1.5\"/><line x1=\"26\" y1=\"194\" x2=\"306\" y2=\"194\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"82\" y1=\"250\" x2=\"82\" y2=\"26\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"308\" y=\"186\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"92\" y=\"38\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"26\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">−2</text><text x=\"54\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">−1</text><text x=\"110\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">1</text><text x=\"138\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"166\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">3</text><text x=\"194\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"222\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">5</text><text x=\"250\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">6</text><text x=\"278\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">7</text><text x=\"306\" y=\"211\" text-anchor=\"middle\" font-size=\"13\">8</text><text x=\"76\" y=\"255\" text-anchor=\"end\" font-size=\"13\">−2</text><text x=\"76\" y=\"227\" text-anchor=\"end\" font-size=\"13\">−1</text><text x=\"76\" y=\"171\" text-anchor=\"end\" font-size=\"13\">1</text><text x=\"76\" y=\"143\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"76\" y=\"115\" text-anchor=\"end\" font-size=\"13\">3</text><text x=\"76\" y=\"87\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"76\" y=\"59\" text-anchor=\"end\" font-size=\"13\">5</text><text x=\"76\" y=\"31\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"76\" y=\"211\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"40\" y1=\"54\" x2=\"292\" y2=\"222\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"82\" cy=\"82\" r=\"5\" fill=\"#b31942\"/><text x=\"90\" y=\"74\" text-anchor=\"start\" font-weight=\"bold\">(0, 4)</text><circle cx=\"250\" cy=\"194\" r=\"5\" fill=\"#b31942\"/><text x=\"256\" y=\"184\" text-anchor=\"start\" font-weight=\"bold\">(6, 0)</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the midpoint of the segment that joins (−3, 7) and (5, −1)?",
+  "choices": [
+   "(4, 4)",
+   "(1, 4)",
+   "(1, 3)",
+   "(−4, 4)"
+  ],
+  "answer": 2,
+  "explanation": "Average the coordinates: ((−3 + 5) ÷ 2, (7 + (−1)) ÷ 2) = (1, 3)."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the product of the solutions of |x − 4| = 9?",
+  "choices": [
+   "65",
+   "8",
+   "−13",
+   "−65"
+  ],
+  "answer": 3,
+  "explanation": "x − 4 = 9 or x − 4 = −9, so x = 13 or x = −5, and 13 × (−5) = −65."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is √72 in simplest radical form?",
+  "choices": [
+   "6√2",
+   "4√3",
+   "9√2",
+   "2√6"
+  ],
+  "answer": 0,
+  "explanation": "√72 = √(36 × 2) = 6√2."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the value of (2/3)⁻²?",
+  "choices": [
+   "4/9",
+   "9/4",
+   "−4/9",
+   "−9/4"
+  ],
+  "answer": 1,
+  "explanation": "A negative exponent means take the reciprocal: (2/3)⁻² = (3/2)² = 9/4."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "For x ≠ −3, which expression is equivalent to (x² − 9)/(x + 3)?",
+  "choices": [
+   "x + 3",
+   "x − 9",
+   "x − 3",
+   "x² − 3"
+  ],
+  "answer": 2,
+  "explanation": "x² − 9 = (x + 3)(x − 3), so dividing by x + 3 leaves x − 3."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "A circle has a radius of 9 centimeters. What is the length of an arc of the circle with a central angle of 80°?",
+  "choices": [
+   "2π cm",
+   "8π cm",
+   "18π cm",
+   "4π cm"
+  ],
+  "answer": 3,
+  "explanation": "The arc is 80/360 = 2/9 of the circumference 18π, and 2/9 × 18π = 4π cm."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "In the right triangle shown, what is the value of x?",
+  "choices": [
+   "5√3",
+   "5",
+   "10√3",
+   "5√2"
+  ],
+  "answer": 0,
+  "explanation": "In a 30°-60°-90° triangle, the side opposite 30° is half the hypotenuse (5), and the other leg is 5√3.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 205\" width=\"300\" height=\"205\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"40,170 265.2,40 265.2,170\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polyline points=\"252.2,170 252.2,157 265.2,157\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M80,170 A40,40 0 0 0 74.6,150\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"94\" y=\"163\" text-anchor=\"middle\">30°</text><text x=\"143.6\" y=\"94.4\" text-anchor=\"middle\">10</text><text x=\"152.6\" y=\"194\" text-anchor=\"middle\" font-style=\"italic\">x</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "In how many different ways can a committee of 3 people be chosen from a group of 7 people?",
+  "choices": [
+   "21",
+   "35",
+   "210",
+   "343"
+  ],
+  "answer": 1,
+  "explanation": "Order does not matter, so the number of committees is (7 × 6 × 5) ÷ (3 × 2 × 1) = 35."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Every value in a data set is increased by 5. Which statement is true?",
+  "choices": [
+   "The mean and the range both increase by 5.",
+   "The mean stays the same, and the range increases by 5.",
+   "The mean increases by 5, and the range stays the same.",
+   "The mean and the range both stay the same."
+  ],
+  "answer": 2,
+  "explanation": "Adding 5 to every value shifts the mean up by 5, but the distance between the greatest and least values does not change."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "A car is bought for $25,000. Its value decreases by 20% each year. What is its value after 2 years?",
+  "choices": [
+   "$15,000",
+   "$20,000",
+   "$12,800",
+   "$16,000"
+  ],
+  "answer": 3,
+  "explanation": "After 1 year it is worth $25,000 × 0.8 = $20,000; after 2 years it is worth $20,000 × 0.8 = $16,000."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What are the coordinates of the vertex of the graph of y = (x − 3)² + 2?",
+  "choices": [
+   "(3, 2)",
+   "(−3, 2)",
+   "(3, −2)",
+   "(2, 3)"
+  ],
+  "answer": 0,
+  "explanation": "In y = (x − h)² + k, the vertex is (h, k), so the vertex is (3, 2)."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which describes all solutions of −3x + 5 ≤ 17?",
+  "choices": [
+   "x ≤ −4",
+   "x ≥ −4",
+   "x ≥ 4",
+   "x ≤ 4"
+  ],
+  "answer": 1,
+  "explanation": "−3x ≤ 12; dividing by −3 reverses the inequality, so x ≥ −4."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the sum of the first 20 positive odd numbers?",
+  "choices": [
+   "400",
+   "441",
+   "210",
+   "380"
+  ],
+  "answer": 0,
+  "explanation": "The sum of the first n odd numbers is n², and 20² = 400."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "In the figure, one side of the triangle is extended. What is the value of x?",
+  "choices": [
+   "55",
+   "132",
+   "77",
+   "67"
+  ],
+  "answer": 2,
+  "explanation": "An exterior angle equals the sum of the two remote interior angles, so 48 + x = 125 and x = 77.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 195\" width=\"360\" height=\"195\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><polygon points=\"40,170 146.9,51.3 230,170\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"230\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M74,170 A34,34 0 0 0 62.8,144.7\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"89.3\" y=\"153\" text-anchor=\"middle\">48°</text><path d=\"M129.5,70.6 A26,26 0 0 0 161.8,72.6\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"144.2\" y=\"100.2\" text-anchor=\"middle\">x°</text><path d=\"M260,170 A30,30 0 0 0 212.8,145.4\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"253.1\" y=\"130.6\" text-anchor=\"middle\">125°</text></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "A sphere has a radius of 3 meters. What is its volume? (Use V = (4/3)πr³.)",
+  "choices": [
+   "12π cubic meters",
+   "27π cubic meters",
+   "108π cubic meters",
+   "36π cubic meters"
+  ],
+  "answer": 3,
+  "explanation": "V = (4/3)π × 3³ = (4/3) × 27π = 36π cubic meters."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "The table shows values of a function. Which equation fits all the values in the table?",
+  "choices": [
+   "y = 3x + 3",
+   "y = 2 · 3ˣ",
+   "y = 6x",
+   "y = 3 · 2ˣ"
+  ],
+  "answer": 3,
+  "explanation": "Each y-value is double the one before it, starting from 3 when x = 0, so y = 3 · 2ˣ.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314 88\" width=\"314\" height=\"88\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#111\"><rect x=\"10\" y=\"10\" width=\"70\" height=\"34\" fill=\"#e8ebf2\"/><text x=\"45\" y=\"32\" text-anchor=\"middle\" font-weight=\"bold\">x</text><text x=\"108\" y=\"32\" text-anchor=\"middle\">0</text><text x=\"164\" y=\"32\" text-anchor=\"middle\">1</text><text x=\"220\" y=\"32\" text-anchor=\"middle\">2</text><text x=\"276\" y=\"32\" text-anchor=\"middle\">3</text><rect x=\"10\" y=\"44\" width=\"70\" height=\"34\" fill=\"#e8ebf2\"/><text x=\"45\" y=\"66\" text-anchor=\"middle\" font-weight=\"bold\">y</text><text x=\"108\" y=\"66\" text-anchor=\"middle\">3</text><text x=\"164\" y=\"66\" text-anchor=\"middle\">6</text><text x=\"220\" y=\"66\" text-anchor=\"middle\">12</text><text x=\"276\" y=\"66\" text-anchor=\"middle\">24</text><line x1=\"10\" y1=\"10\" x2=\"304\" y2=\"10\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"44\" x2=\"304\" y2=\"44\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"78\" x2=\"304\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"136\" y1=\"10\" x2=\"136\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"248\" y1=\"10\" x2=\"248\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"304\" y1=\"10\" x2=\"304\" y2=\"78\" stroke=\"#555\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Ana drives 120 miles to her aunt's house at 40 miles per hour and drives back the same way at 60 miles per hour. What is her average speed for the whole round trip?",
+  "choices": [
+   "48 miles per hour",
+   "50 miles per hour",
+   "45 miles per hour",
+   "52 miles per hour"
+  ],
+  "answer": 0,
+  "explanation": "The trip takes 120 ÷ 40 = 3 hours there and 120 ÷ 60 = 2 hours back, so the average speed is 240 ÷ 5 = 48 miles per hour."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Two triangles are similar, and the ratio of their corresponding sides is 2 : 3. The area of the smaller triangle is 20 square inches. What is the area of the larger triangle?",
+  "choices": [
+   "30 square inches",
+   "40 square inches",
+   "45 square inches",
+   "60 square inches"
+  ],
+  "answer": 2,
+  "explanation": "Areas of similar figures are in the ratio of the squares of the sides, 4 : 9, so the area is 20 × 9/4 = 45 square inches."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "How many liters of a 10% salt solution must be mixed with 30 liters of a 30% salt solution to make a 25% salt solution?",
+  "choices": [
+   "15",
+   "10",
+   "20",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "0.10x + 0.30(30) = 0.25(x + 30) gives 0.10x + 9 = 0.25x + 7.5, so 0.15x = 1.5 and x = 10."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Consider the data set 2, 3, 3, 4, 13. Which statement is true?",
+  "choices": [
+   "The median is greater than the mean.",
+   "The mean and the median are equal.",
+   "The mode is greater than the mean.",
+   "The mean is greater than the median."
+  ],
+  "answer": 3,
+  "explanation": "The mean is 25 ÷ 5 = 5, while the median and the mode are both 3, so the mean is greater than the median."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "A circle has its center at (2, −1) and passes through the point (5, 3). What is the radius of the circle?",
+  "choices": [
+   "4",
+   "7",
+   "5",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "The distance from (2, −1) to (5, 3) is √(3² + 4²) = √25 = 5."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "If 3ᵃ = 5, what is the value of 9ᵃ?",
+  "choices": [
+   "25",
+   "10",
+   "15",
+   "45"
+  ],
+  "answer": 0,
+  "explanation": "9ᵃ = (3²)ᵃ = (3ᵃ)² = 5² = 25."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "A rectangle has a perimeter of 46 centimeters and a diagonal of 17 centimeters. What is its area?",
+  "choices": [
+   "136 square cm",
+   "120 square cm",
+   "391 square cm",
+   "105 square cm"
+  ],
+  "answer": 1,
+  "explanation": "Length + width = 23 and length² + width² = 289. Since (l + w)² = l² + w² + 2lw, 529 = 289 + 2lw, so lw = 120 (the sides are 15 and 8)."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "A hermit crab has a hard covering on the front half of its body, but its back half is soft and curled. To protect that soft body, the crab tucks itself inside an empty snail shell and carries the shell wherever it goes. When danger comes near, the crab pulls all the way in and blocks the opening with its large claw.\n\nLiving in a borrowed home causes one big problem. As the crab grows, its shell does not grow with it. Sooner or later, the shell becomes too tight, and the crab must find a bigger one. Good shells are hard to find, so a crab carefully checks each one it comes across. It taps the shell with its claws, feels inside with its legs, and sometimes even tries it on for a moment before deciding.\n\nScientists have noticed that some hermit crabs do something surprising when they find an empty shell that is too big for them. Instead of leaving, the crab waits beside it. Other crabs arrive, and they line up from largest to smallest, almost like people waiting at a bus stop. When the biggest crab finally moves into the new shell, the next crab takes the shell it left behind. Then the next crab does the same, all the way down the line. In just a few minutes, many crabs may get new homes.\n\nSo the next time you see a hermit crab on the beach, look closely at its shell. The crab may be living in its third or fourth home!",
+  "stem": "The passage is mainly about",
+  "choices": [
+   "why snails leave their shells behind",
+   "how hermit crabs find new shells as they grow",
+   "how hermit crabs catch their food",
+   "where hermit crabs lay their eggs"
+  ],
+  "answer": 1,
+  "explanation": "The passage explains why hermit crabs need shells, why they must keep finding bigger ones, and how they trade shells."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "A hermit crab has a hard covering on the front half of its body, but its back half is soft and curled. To protect that soft body, the crab tucks itself inside an empty snail shell and carries the shell wherever it goes. When danger comes near, the crab pulls all the way in and blocks the opening with its large claw.\n\nLiving in a borrowed home causes one big problem. As the crab grows, its shell does not grow with it. Sooner or later, the shell becomes too tight, and the crab must find a bigger one. Good shells are hard to find, so a crab carefully checks each one it comes across. It taps the shell with its claws, feels inside with its legs, and sometimes even tries it on for a moment before deciding.\n\nScientists have noticed that some hermit crabs do something surprising when they find an empty shell that is too big for them. Instead of leaving, the crab waits beside it. Other crabs arrive, and they line up from largest to smallest, almost like people waiting at a bus stop. When the biggest crab finally moves into the new shell, the next crab takes the shell it left behind. Then the next crab does the same, all the way down the line. In just a few minutes, many crabs may get new homes.\n\nSo the next time you see a hermit crab on the beach, look closely at its shell. The crab may be living in its third or fourth home!",
+  "stem": "According to the passage, why does a hermit crab need to find a new shell?",
+  "choices": [
+   "Its old shell is broken by the waves.",
+   "A snail comes back for its shell.",
+   "Its shell becomes too tight as the crab grows.",
+   "Its shell becomes too heavy to carry."
+  ],
+  "answer": 2,
+  "explanation": "The second paragraph says, \"As the crab grows, its shell does not grow with it,\" so \"the shell becomes too tight.\""
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "A hermit crab has a hard covering on the front half of its body, but its back half is soft and curled. To protect that soft body, the crab tucks itself inside an empty snail shell and carries the shell wherever it goes. When danger comes near, the crab pulls all the way in and blocks the opening with its large claw.\n\nLiving in a borrowed home causes one big problem. As the crab grows, its shell does not grow with it. Sooner or later, the shell becomes too tight, and the crab must find a bigger one. Good shells are hard to find, so a crab carefully checks each one it comes across. It taps the shell with its claws, feels inside with its legs, and sometimes even tries it on for a moment before deciding.\n\nScientists have noticed that some hermit crabs do something surprising when they find an empty shell that is too big for them. Instead of leaving, the crab waits beside it. Other crabs arrive, and they line up from largest to smallest, almost like people waiting at a bus stop. When the biggest crab finally moves into the new shell, the next crab takes the shell it left behind. Then the next crab does the same, all the way down the line. In just a few minutes, many crabs may get new homes.\n\nSo the next time you see a hermit crab on the beach, look closely at its shell. The crab may be living in its third or fourth home!",
+  "stem": "As used in the second paragraph, the word \"borrowed\" most nearly means",
+  "choices": [
+   "first owned by someone else",
+   "brand-new",
+   "cracked",
+   "very large"
+  ],
+  "answer": 0,
+  "explanation": "The crab lives in a shell that once belonged to a snail, so its home is \"borrowed,\" or first owned by someone else."
+ },
+ {
+  "exam_type": "ISEE",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "A hermit crab has a hard covering on the front half of its body, but its back half is soft and curled. To protect that soft body, the crab tucks itself inside an empty snail shell and carries the shell wherever it goes. When danger comes near, the crab pulls all the way in and blocks the opening with its large claw.\n\nLiving in a borrowed home causes one big problem. As the crab grows, its shell does not grow with it. Sooner or later, the shell becomes too tight, and the crab must find a bigger one. Good shells are hard to find, so a crab carefully checks each one it comes across. It taps the shell with its claws, feels inside with its legs, and sometimes even tries it on for a moment before deciding.\n\nScientists have noticed that some hermit crabs do something surprising when they find an empty shell that is too big for them. Instead of leaving, the crab waits beside it. Other crabs arrive, and they line up from largest to smallest, almost like people waiting at a bus stop. When the biggest crab finally moves into the new shell, the next crab takes the shell it left behind. Then the next crab does the same, all the way down the line. In just a few minutes, many crabs may get new homes.\n\nSo the next time you see a hermit crab on the beach, look closely at its shell. The crab may be living in its third or fourth home!",
+  "stem": "Why does the author compare the line of crabs to \"people waiting at a bus stop\"?",
+  "choices": [
+   "to show that crabs like to ride on buses",
+   "to explain why crabs are afraid of people",
+   "to prove that crabs are as smart as people",
+   "to help the reader picture how the crabs wait in order"
+  ],
+  "answer": 3,
+  "explanation": "The comparison helps readers imagine the crabs standing in a line, from largest to smallest, waiting their turn."
+ }
+]

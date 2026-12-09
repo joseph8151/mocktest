@@ -12,13 +12,17 @@ import { sendMail, mailBankOrder } from '../lib/email.js';
 import { operatorAlert, maskTail } from '../lib/notify.js';
 import { manualSettings } from '../lib/sections.js';
 
+import { EXAMS } from '../lib/exam.js';
 const app = new Hono();
 
 // Per-isolate caches for values that change rarely (saves a D1 round trip on every page load).
 let readyCache = { at: 0, v: null }, noticeCache = { at: 0, v: undefined };
-async function readyExams(env) {
+export async function readyExams(env) {
   if (readyCache.v && Date.now() - readyCache.at < 60000) return readyCache.v;
-  const v = new Set((await env.DB.prepare(`SELECT exam_type FROM questions WHERE active=1 GROUP BY exam_type HAVING COUNT(*) >= 20`).all()).results.map((r) => r.exam_type));
+  // sellable only when every scored section can fill at least one full test (a new exam whose bank is half-reviewed stays hidden)
+  const rows = (await env.DB.prepare(`SELECT exam_type, section, COUNT(*) n FROM questions WHERE active=1 GROUP BY exam_type, section`).all()).results;
+  const have = new Map(rows.map((r) => [`${r.exam_type}|${r.section}`, r.n]));
+  const v = new Set(Object.entries(EXAMS).filter(([t, ex]) => ex.sections.filter((x) => !x.manual).every((x) => (have.get(`${t}|${x.key}`) || 0) >= x.n)).map(([t]) => t));
   readyCache = { at: Date.now(), v }; return v;
 }
 async function siteNotice(env) {
@@ -81,7 +85,7 @@ async function newOrder(c, productId, provider, couponCode, gift = false) {
   if (await rateLimited(c.env, `checkout|${user.id}`, 30, 600000)) return { limited: true };
   const gate = accountGate(c.env, user); if (gate) return { gate };
   const product = await c.env.DB.prepare(`SELECT * FROM products WHERE id=?1 AND (active=1 OR (?2 AND id='p-test'))`).bind(productId, user.role === 'admin' ? 1 : 0).first();
-  if (!product) return {};
+  if (!product || (product.id !== 'p-test' && !(await readyExams(c.env)).has(product.exam_type))) return {};
   const price = await applyCoupon(c.env, couponCode, product);
   if (price.error) return { couponError: price.error };
   if (provider === 'bank' && product.id === 'p-test') return { couponError: '테스트 상품은 무통장입금을 쓸 수 없습니다.' };

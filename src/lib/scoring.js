@@ -22,10 +22,10 @@ const MAP_NORMS = {
 const ITEM_RIT = [0, 150, 170, 190, 210, 230]; // difficulty 1..5 -> item RIT
 function rasch(items, prior, sdPrior = 18) { // posterior mode with a normal prior (handles all-right / all-wrong)
   let th = prior;
-  for (let it = 0; it < 40; it++) {
+  for (let it = 0; it < 80; it++) {
     let g = -(th - prior) / (sdPrior * sdPrior), h = -1 / (sdPrior * sdPrior);
     for (const x of items) { const p = 1 / (1 + Math.exp(-(th - ITEM_RIT[x.difficulty]) / 10)); g += ((x.correct ? 1 : 0) - p) / 10; h -= (p * (1 - p)) / 100; }
-    const step = g / h; th -= step; if (Math.abs(step) < 0.01) break;
+    const step = clamp(g / h, -8, 8); th -= step; if (Math.abs(step) < 0.01) break; // damped: an undamped Newton step overshoots when every item has the same difficulty
   }
   let info = 1 / (sdPrior * sdPrior); for (const x of items) { const p = 1 / (1 + Math.exp(-(th - ITEM_RIT[x.difficulty]) / 10)); info += (p * (1 - p)) / 100; }
   return { rit: clamp(Math.round(th), 100, 350), se: Math.max(2, Math.round(1 / Math.sqrt(info))) };
@@ -74,6 +74,34 @@ export function computeScore(examType, exFull, lv, answers, skip = []) {
       const sas = Math.round(clamp(100 + sd * z, lo, hi)), perc = pr((sas - 100) / sd);
       Object.assign(s, { sas, percentile: perc, stanine: stanine(perc) });
       s.main = sas; s.sub = `${examType === 'CAT4' ? 'NPR' : 'PR'} ${perc} · 스태나인 ${s.stanine}`; s.ring = perc;
+    } else if (ex.kr === 'tosel' || ex.kr === 'khist') { // 100-point section score
+      s.score = Math.round(p * 100); s.main = s.score; s.sub = `${s.correct}/${s.total} 정답`; s.ring = s.score;
+    } else if (ex.amc) { // AMC 8: 1 point each · AMC 10: 6 right, 1.5 blank, 0 wrong
+      s.score = ex.amc === 8 ? s.correct : r1(6 * s.correct + 1.5 * s.omitted);
+      const max = ex.amc === 8 ? s.total : 6 * s.total;
+      s.main = s.score; s.sub = ex.amc === 8 ? `${max}점 만점 · 정답 1점` : `${max}점 만점 · 정답 ${s.correct} · 무응답 ${s.omitted}`; s.ring = (s.score / max) * 100;
+    } else if (ex.ability) { // NNAT NAI / OLSAT SAI: mean 100 normal-curve index
+      const { sd, lo, hi, label } = ex.ability;
+      const sas = Math.round(clamp(100 + sd * z, lo, hi)), perc = pr((sas - 100) / sd);
+      Object.assign(s, { sas, percentile: perc, stanine: stanine(perc) });
+      s.main = sas; s.sub = `${label} · 백분위 ${perc} · 스태나인 ${s.stanine}`; s.ring = perc;
+    } else if (ex.growth) { // Star / i-Ready: ability from the adaptive responses, reported on each product's scale
+      const subj = MAP_NORMS[sec.key] || MAP_NORMS.reading, gi = grade ?? 5;
+      const { rit } = rasch(a.filter((x) => x.correct === 0 || x.correct === 1), subj.mean[gi]);
+      const perc = pr((rit - subj.mean[gi]) / subj.sd[gi]);
+      let ge = 0; for (let g = 0; g < 12; g++) if (rit >= subj.mean[g]) ge = g + clamp((rit - subj.mean[g]) / Math.max(1, subj.mean[g + 1] - subj.mean[g]), 0, 1);
+      ge = rit < subj.mean[0] ? 0 : r1(Math.min(12.9, ge));
+      Object.assign(s, { percentile: perc, ge });
+      if (ex.growth === 'star') {
+        s.scaled = Math.round(clamp(600 + (rit - 150) * 5, 200, 1100));
+        s.sub = `GE ${ge.toFixed(1)} · PR ${perc}`;
+      } else {
+        s.scaled = Math.round(clamp(360 + (rit - 152) * 3.6, 100, 800));
+        const gap = grade === null ? 0 : Math.floor(ge) - grade;
+        s.placement = gap >= 0 ? '학년 수준 이상 (On or Above Grade Level)' : gap === -1 ? '1학년 아래 (One Grade Level Below)' : '2학년 이상 아래 (Two or More Grade Levels Below)';
+        s.sub = `${s.placement} · PR ${perc}`;
+      }
+      s.main = s.scaled; s.ring = perc;
     } else if (ex.category === 'kr') { // 레테: 100-point section scores with a placement band
       s.score = Math.round(p * 100); s.main = s.score; s.sub = `${KR_BAND(p)} · ${s.correct}/${s.total}`; s.ring = s.score;
     } else if (examType === 'WIDA') {
@@ -118,6 +146,42 @@ export function computeScore(examType, exFull, lv, answers, skip = []) {
       out.extras.push({ label: 'Ability Profile', value: out.profile });
       out.notes.push('Ability Profile: 숫자 = 세 배터리의 중앙 스태나인, A = 고른 분포, B = 한 영역이 두드러짐, C = 강점과 약점이 공존, E = 24점 이상의 극단적 차이.');
     } else { out.overall = null; out.headline = { label: 'Composite SAS', value: '–' }; }
+  } else if (ex.kr === 'tosel') {
+    const v = vals('score'); out.overall = v.length ? Math.round(v.reduce((m, x) => m + x, 0) / v.length) : null;
+    out.headline = { label: '총점 (100점 만점)', value: out.overall ?? '–' };
+    if (out.overall != null) out.extras.push({ label: `${lv?.name || ''} 레벨 판정`, value: out.overall >= 85 ? '다음 레벨 도전 권장' : out.overall >= 60 ? '현재 레벨에 적합' : '한 단계 아래 레벨 권장' });
+    out.notes.push('TOSEL은 레벨별로 응시하며, 이 모의고사는 영역별 100점 환산 점수와 평균으로 총점을 보여 줍니다.');
+  } else if (ex.kr === 'khist') {
+    const sc = sections.history?.score; out.overall = sc ?? null;
+    out.headline = { label: '점수 (100점 만점)', value: sc ?? '–' };
+    const g3 = lv?.grades3 || ['1급', '2급', '3급'];
+    if (sc != null) out.extras.push({ label: '인증 급수 (추정)', value: sc >= 80 ? g3[0] : sc >= 70 ? g3[1] : sc >= 60 ? g3[2] : '불합격 (60점 미만)' });
+    out.notes.push(`실제 시험과 같은 기준으로 판정합니다: 80점 이상 ${g3[0]} · 70점 이상 ${g3[1]} · 60점 이상 ${g3[2]}.`);
+  } else if (ex.amc) {
+    const sc = sections.math?.score; out.overall = sc ?? null;
+    out.headline = { label: ex.amc === 8 ? 'Score (0–25)' : 'Score (0–150)', value: sc ?? '–' };
+    out.notes.push(ex.amc === 8 ? 'AMC 8은 정답 1개당 1점, 오답·무응답 0점입니다. Honor Roll(상위 5%)·Distinguished Honor Roll(상위 1%) 기준 점수는 해마다 달라집니다.'
+      : 'AMC 10은 정답 6점, 무응답 1.5점, 오답 0점입니다. 확신이 없으면 비워 두는 것도 전략입니다. AIME 진출 기준 점수는 해마다 달라집니다.');
+  } else if (ex.ability) {
+    const v = vals('sas'); out.overall = v.length ? Math.round(v.reduce((m, x) => m + x, 0) / v.length) : null;
+    out.headline = { label: examType === 'NNAT' ? 'NAI (Naglieri Ability Index)' : 'Total SAI (School Ability Index)', value: out.overall ?? '–' };
+    if (out.overall != null) out.extras.push({ label: '백분위 (같은 학년)', value: pr((out.overall - 100) / ex.ability.sd) });
+    out.notes.push(`${ex.ability.label}는 평균 100, 표준편차 ${ex.ability.sd}의 지수입니다. 영재 프로그램은 흔히 백분위 95~98 이상을 기준으로 봅니다.`);
+  } else if (ex.growth) {
+    out.overall = null; out.headline = { label: ex.growth === 'star' ? 'Scaled Score (영역별)' : 'Scale Score (영역별)', value: vals('scaled').join(' · ') || '–' };
+    out.notes.push(ex.growth === 'star' ? 'Star는 영역별 Scaled Score와 학년 환산(GE), 백분위(PR)를 보고합니다. 문항 난이도는 답에 따라 바뀝니다.'
+      : 'i-Ready는 영역별 Scale Score와 학년 대비 배치 수준(Placement)을 보고합니다. 문항 난이도는 답에 따라 바뀝니다.');
+  } else if (examType === 'HSPT') {
+    const v = vals('scaled'); out.overall = v.length ? Math.round(v.reduce((m, x) => m + x, 0) / v.length) : null;
+    out.headline = { label: 'Total Score (200–800)', value: out.overall ?? '–' };
+    if (out.overall != null) out.extras.push({ label: '추정 백분위 (전국)', value: pr((out.overall - 500) / 100) });
+  } else if (examType === 'ACT') {
+    const sc = (k) => sections[k]?.scaled, avg = (ks) => (ks.every((k) => sc(k) != null) ? Math.round(ks.reduce((m, k) => m + sc(k), 0) / ks.length) : null);
+    out.overall = avg(['english', 'math', 'reading']);
+    out.headline = { label: 'Composite (1–36)', value: out.overall ?? '–' };
+    out.extras.push({ label: 'STEM (Math · Science)', value: avg(['math', 'science']) ?? '–' });
+    if (out.overall != null) out.extras.push({ label: '추정 백분위 (전국)', value: pr((out.overall - 19.5) / 5.8) });
+    out.notes.push('2025년 개편 ACT는 English·Math·Reading 평균이 Composite이며, Science는 별도 점수와 STEM 점수에 반영됩니다.');
   } else if (ex.category === 'kr') {
     const auto = ex.sections.filter((x) => !x.manual).map((x) => sections[x.key]).filter((x) => x.total);
     const c = auto.reduce((m, x) => m + x.correct, 0), t = auto.reduce((m, x) => m + x.total, 0), p = t ? c / t : 0;

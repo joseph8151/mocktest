@@ -1,0 +1,2112 @@
+[
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "How many stars are there?",
+  "choices": [
+   "8",
+   "9",
+   "10",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Count each star: there are 9.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 120\" width=\"270\" height=\"120\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"35,15 40.3,27.7 54,28.8 43.6,37.8 46.8,51.2 35,44 23.2,51.2 26.4,37.8 16,28.8 29.7,27.7\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"85,15 90.3,27.7 104,28.8 93.6,37.8 96.8,51.2 85,44 73.2,51.2 76.4,37.8 66,28.8 79.7,27.7\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"135,15 140.3,27.7 154,28.8 143.6,37.8 146.8,51.2 135,44 123.2,51.2 126.4,37.8 116,28.8 129.7,27.7\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"185,15 190.3,27.7 204,28.8 193.6,37.8 196.8,51.2 185,44 173.2,51.2 176.4,37.8 166,28.8 179.7,27.7\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"235,15 240.3,27.7 254,28.8 243.6,37.8 246.8,51.2 235,44 223.2,51.2 226.4,37.8 216,28.8 229.7,27.7\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"35,65 40.3,77.7 54,78.8 43.6,87.8 46.8,101.2 35,94 23.2,101.2 26.4,87.8 16,78.8 29.7,77.7\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"85,65 90.3,77.7 104,78.8 93.6,87.8 96.8,101.2 85,94 73.2,101.2 76.4,87.8 66,78.8 79.7,77.7\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"135,65 140.3,77.7 154,78.8 143.6,87.8 146.8,101.2 135,94 123.2,101.2 126.4,87.8 116,78.8 129.7,77.7\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"185,65 190.3,77.7 204,78.8 193.6,87.8 196.8,101.2 185,94 173.2,101.2 176.4,87.8 166,78.8 179.7,77.7\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What number do the blocks show?",
+  "choices": [
+   "62",
+   "26",
+   "8",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "There are 2 tens (20) and 6 ones (6). 20 + 6 = 26.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 230\" width=\"180\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"20\" y=\"20\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"20\" y=\"39\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"20\" y=\"58\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"20\" y=\"77\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"20\" y=\"96\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"20\" y=\"115\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"20\" y=\"134\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"20\" y=\"153\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"20\" y=\"172\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"20\" y=\"191\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"20\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"39\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"58\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"77\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"96\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"115\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"134\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"153\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"172\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"50\" y=\"191\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"100\" y=\"20\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"122\" y=\"20\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"144\" y=\"20\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"100\" y=\"42\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"122\" y=\"42\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"144\" y=\"42\" width=\"19\" height=\"19\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What number is the arrow pointing to?",
+  "choices": [
+   "6",
+   "8",
+   "7",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Count the marks from 0: the arrow points to 7.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"360\" height=\"100\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"13\" y1=\"60\" x2=\"347\" y2=\"60\" stroke=\"#222\" stroke-width=\"2\" /><path d=\"M349 60 l-8 -5 v10 z\" fill=\"#222\"/><path d=\"M11 60 l8 -5 v10 z\" fill=\"#222\"/><line x1=\"25\" y1=\"52\" x2=\"25\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"25\" y=\"88\" text-anchor=\"middle\" >0</text><line x1=\"56\" y1=\"52\" x2=\"56\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"87\" y1=\"52\" x2=\"87\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"118\" y1=\"52\" x2=\"118\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"149\" y1=\"52\" x2=\"149\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"180\" y1=\"52\" x2=\"180\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"180\" y=\"88\" text-anchor=\"middle\" >5</text><line x1=\"211\" y1=\"52\" x2=\"211\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"242\" y1=\"52\" x2=\"242\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"273\" y1=\"52\" x2=\"273\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"304\" y1=\"52\" x2=\"304\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"335\" y1=\"52\" x2=\"335\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"335\" y=\"88\" text-anchor=\"middle\" >10</text><line x1=\"242\" y1=\"14\" x2=\"242\" y2=\"42\" stroke=\"#b31942\" stroke-width=\"3\" /><path d=\"M242 50 l-7 -10 h14 z\" fill=\"#b31942\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "How many sides does this shape have?",
+  "choices": [
+   "5",
+   "8",
+   "4",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Count the straight sides of the shape: it has 6 sides.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 185\" width=\"200\" height=\"185\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"100,25 160.6,60 160.6,130 100,165 39.4,130 39.4,60\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What time does the clock show?",
+  "choices": [
+   "12:15",
+   "3:00",
+   "3:30",
+   "4:00"
+  ],
+  "answer": 1,
+  "explanation": "The short hand points to 3 and the long hand points to 12, so it is 3:00.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"100\" cy=\"100\" r=\"80\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"132\" y=\"49.6\" text-anchor=\"middle\" font-size=\"15\">1</text><text x=\"155.4\" y=\"73\" text-anchor=\"middle\" font-size=\"15\">2</text><text x=\"164\" y=\"105\" text-anchor=\"middle\" font-size=\"15\">3</text><text x=\"155.4\" y=\"137\" text-anchor=\"middle\" font-size=\"15\">4</text><text x=\"132\" y=\"160.4\" text-anchor=\"middle\" font-size=\"15\">5</text><text x=\"100\" y=\"169\" text-anchor=\"middle\" font-size=\"15\">6</text><text x=\"68\" y=\"160.4\" text-anchor=\"middle\" font-size=\"15\">7</text><text x=\"44.6\" y=\"137\" text-anchor=\"middle\" font-size=\"15\">8</text><text x=\"36\" y=\"105\" text-anchor=\"middle\" font-size=\"15\">9</text><text x=\"44.6\" y=\"73\" text-anchor=\"middle\" font-size=\"15\">10</text><text x=\"68\" y=\"49.6\" text-anchor=\"middle\" font-size=\"15\">11</text><text x=\"100\" y=\"41\" text-anchor=\"middle\" font-size=\"15\">12</text><line x1=\"100\" y1=\"26\" x2=\"100\" y2=\"20\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"137\" y1=\"35.9\" x2=\"140\" y2=\"30.7\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"164.1\" y1=\"63\" x2=\"169.3\" y2=\"60\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"174\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"164.1\" y1=\"137\" x2=\"169.3\" y2=\"140\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"137\" y1=\"164.1\" x2=\"140\" y2=\"169.3\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"100\" y1=\"174\" x2=\"100\" y2=\"180\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"63\" y1=\"164.1\" x2=\"60\" y2=\"169.3\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"35.9\" y1=\"137\" x2=\"30.7\" y2=\"140\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"26\" y1=\"100\" x2=\"20\" y2=\"100\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"35.9\" y1=\"63\" x2=\"30.7\" y2=\"60\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"63\" y1=\"35.9\" x2=\"60\" y2=\"30.7\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"100\" y1=\"100\" x2=\"140\" y2=\"100\" stroke=\"#0a1f44\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"100\" x2=\"100\" y2=\"46\" stroke=\"#b31942\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#222\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The picture graph shows the fruit in a basket. How many more plums than pears are there?",
+  "choices": [
+   "2",
+   "7",
+   "3",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "There are 5 plums and 2 pears. 5 − 2 = 3.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 164\" width=\"340\" height=\"164\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-weight=\"700\">Fruit in a basket</text><text x=\"12\" y=\"55\" >Apples</text><circle cx=\"100\" cy=\"50\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"134\" cy=\"50\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"50\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"202\" cy=\"50\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"10\" y1=\"69\" x2=\"330\" y2=\"69\" stroke=\"#ccc\" stroke-width=\"2\" /><text x=\"12\" y=\"93\" >Pears</text><circle cx=\"100\" cy=\"88\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"134\" cy=\"88\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"10\" y1=\"107\" x2=\"330\" y2=\"107\" stroke=\"#ccc\" stroke-width=\"2\" /><text x=\"12\" y=\"131\" >Plums</text><circle cx=\"100\" cy=\"126\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"134\" cy=\"126\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"126\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"202\" cy=\"126\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"236\" cy=\"126\" r=\"13\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"10\" y1=\"145\" x2=\"330\" y2=\"145\" stroke=\"#ccc\" stroke-width=\"2\" /></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The pencil is how many cubes long?",
+  "choices": [
+   "5",
+   "7",
+   "6",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "The pencil starts at the first cube and ends at the end of the 6th cube.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328 110\" width=\"328\" height=\"110\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"20,20 210,20 236,34 210,48 20,48\" fill=\"#f4d58d\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"210\" y1=\"20\" x2=\"210\" y2=\"48\" stroke=\"#222\" stroke-width=\"2\" /><polygon points=\"229,31 236,34 229,37\" fill=\"#222\"/><rect x=\"20\" y=\"62\" width=\"36\" height=\"36\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"56\" y=\"62\" width=\"36\" height=\"36\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"92\" y=\"62\" width=\"36\" height=\"36\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"128\" y=\"62\" width=\"36\" height=\"36\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"164\" y=\"62\" width=\"36\" height=\"36\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"200\" y=\"62\" width=\"36\" height=\"36\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"236\" y=\"62\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"272\" y=\"62\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "How many triangles are in the picture?",
+  "choices": [
+   "3",
+   "2",
+   "4",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "Count only the shapes with 3 sides: there are 4 triangles.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 158\" width=\"340\" height=\"158\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,16 64,60 16,60\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"40\" r=\"22\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"147\" y=\"19\" width=\"42\" height=\"42\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"232,16 256,60 208,60\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"296\" cy=\"40\" r=\"22\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"40,80 64,124 16,124\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"83\" y=\"83\" width=\"42\" height=\"42\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"147\" y=\"83\" width=\"42\" height=\"42\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"232,80 256,124 208,124\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "How many cents are shown?",
+  "choices": [
+   "8¢",
+   "29¢",
+   "24¢",
+   "30¢"
+  ],
+  "answer": 1,
+  "explanation": "Count the dimes by tens (10, 20), then the nickel (25), then the pennies (26, 27, 28, 29).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 90\" width=\"384\" height=\"90\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"35\" cy=\"45\" r=\"20\" fill=\"#e5e7eb\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"35\" y=\"50\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">10¢</text><circle cx=\"87\" cy=\"45\" r=\"20\" fill=\"#e5e7eb\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"87\" y=\"50\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">10¢</text><circle cx=\"139\" cy=\"45\" r=\"25\" fill=\"#e5e7eb\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"139\" y=\"50\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">5¢</text><circle cx=\"191\" cy=\"45\" r=\"22\" fill=\"#e8c3a8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"191\" y=\"50\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">1¢</text><circle cx=\"243\" cy=\"45\" r=\"22\" fill=\"#e8c3a8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"243\" y=\"50\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">1¢</text><circle cx=\"295\" cy=\"45\" r=\"22\" fill=\"#e8c3a8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"295\" y=\"50\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">1¢</text><circle cx=\"347\" cy=\"45\" r=\"22\" fill=\"#e8c3a8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"347\" y=\"50\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">1¢</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Mia had 9 crayons. She gave 4 crayons to her brother. How many crayons does Mia have now?",
+  "choices": [
+   "13",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "9 − 4 = 5 crayons."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 10 + 7?",
+  "choices": [
+   "70",
+   "3",
+   "107",
+   "17"
+  ],
+  "answer": 3,
+  "explanation": "10 + 7 = 17. That is 1 ten and 7 ones."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which number is the same as 3 tens and 5 ones?",
+  "choices": [
+   "35",
+   "53",
+   "8",
+   "305"
+  ],
+  "answer": 0,
+  "explanation": "3 tens is 30 and 5 ones is 5. 30 + 5 = 35."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Count by tens: 20, 30, 40, ___. What number comes next?",
+  "choices": [
+   "41",
+   "60",
+   "50",
+   "45"
+  ],
+  "answer": 2,
+  "explanation": "Counting by tens, 50 comes after 40."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which number is less than 16?",
+  "choices": [
+   "16",
+   "19",
+   "13",
+   "61"
+  ],
+  "answer": 2,
+  "explanation": "13 comes before 16 when you count, so it is less. The others are 16 or more."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "There are 8 birds on a fence. 6 more birds land on the fence. How many birds are on the fence now?",
+  "choices": [
+   "2",
+   "13",
+   "15",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "8 + 6 = 14 birds."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What number makes this true?\n4 + ___ = 10",
+  "choices": [
+   "6",
+   "14",
+   "5",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "4 + 6 = 10, so the missing number is 6."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which shape has no corners?",
+  "choices": [
+   "square",
+   "triangle",
+   "rectangle",
+   "circle"
+  ],
+  "answer": 3,
+  "explanation": "A circle is round. It has no straight sides and no corners."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which is the same as 7 + 8?",
+  "choices": [
+   "7 − 8",
+   "8 + 8",
+   "7 + 7",
+   "8 + 7"
+  ],
+  "answer": 3,
+  "explanation": "You can add numbers in any order: 7 + 8 and 8 + 7 both make 15."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Ben has 12 stickers. Ana has 5 stickers. How many more stickers does Ben have than Ana?",
+  "choices": [
+   "17",
+   "7",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "12 − 5 = 7, so Ben has 7 more stickers."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 15 − 5?",
+  "choices": [
+   "20",
+   "10",
+   "5",
+   "11"
+  ],
+  "answer": 1,
+  "explanation": "15 − 5 = 10."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which number is 10 more than 43?",
+  "choices": [
+   "44",
+   "53",
+   "33",
+   "143"
+  ],
+  "answer": 1,
+  "explanation": "10 more adds 1 to the tens digit: 43 + 10 = 53."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which list shows the numbers in order from least to greatest?",
+  "choices": [
+   "12, 8, 19, 21",
+   "8, 12, 19, 21",
+   "21, 19, 12, 8",
+   "8, 19, 12, 21"
+  ],
+  "answer": 1,
+  "explanation": "Each number in 8, 12, 19, 21 is bigger than the one before it."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A shape has 4 sides that are all the same length and 4 square corners. What is the shape?",
+  "choices": [
+   "triangle",
+   "circle",
+   "square",
+   "hexagon"
+  ],
+  "answer": 2,
+  "explanation": "A square has 4 equal sides and 4 square corners."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Lily's ribbon is 9 inches long. Max's ribbon is 4 inches long. How much longer is Lily's ribbon?",
+  "choices": [
+   "13 inches",
+   "5 inches",
+   "4 inches",
+   "6 inches"
+  ],
+  "answer": 1,
+  "explanation": "9 − 4 = 5, so Lily's ribbon is 5 inches longer."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "How many tens are in 60?",
+  "choices": [
+   "60",
+   "10",
+   "16",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "60 is 6 tens and 0 ones."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 6 + 6?",
+  "choices": [
+   "66",
+   "12",
+   "11",
+   "13"
+  ],
+  "answer": 1,
+  "explanation": "Double 6 is 12."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "There are 5 frogs on a log. 2 frogs hop away. Which number sentence shows how many frogs are left?",
+  "choices": [
+   "5 + 2 = 7",
+   "3 − 2 = 1",
+   "5 − 1 = 4",
+   "5 − 2 = 3"
+  ],
+  "answer": 3,
+  "explanation": "Frogs hop away, so subtract: 5 − 2 = 3."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the missing number?\n20, 22, 24, ___, 28",
+  "choices": [
+   "25",
+   "27",
+   "26",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "The numbers go up by 2: 24 + 2 = 26."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What time is a half hour after 2:00?",
+  "choices": [
+   "2:50",
+   "2:30",
+   "3:00",
+   "1:30"
+  ],
+  "answer": 1,
+  "explanation": "A half hour is 30 minutes. 30 minutes after 2:00 is 2:30."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "How many days are in one week?",
+  "choices": [
+   "7",
+   "5",
+   "10",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Sunday through Saturday makes 7 days."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "There are 3 plates. Each plate has 2 cookies. How many cookies are there in all?",
+  "choices": [
+   "6",
+   "5",
+   "3",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "2 + 2 + 2 = 6 cookies."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which number has a 4 in the tens place?",
+  "choices": [
+   "74",
+   "4",
+   "47",
+   "104"
+  ],
+  "answer": 2,
+  "explanation": "In 47, the 4 is in the tens place (4 tens = 40)."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 11 − 3?",
+  "choices": [
+   "14",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "11 − 3 = 8."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which object is shaped like a cylinder?",
+  "choices": [
+   "a soup can",
+   "a ball",
+   "a box",
+   "an ice cream cone"
+  ],
+  "answer": 0,
+  "explanation": "A soup can has two flat circle ends and a curved side, like a cylinder."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "How many books did Leo and Kim read altogether?",
+  "choices": [
+   "5",
+   "15",
+   "11",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "Leo read 9 and Kim read 4. 9 + 4 = 13.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-weight=\"700\">Books read in May</text><line x1=\"50\" y1=\"205\" x2=\"345\" y2=\"205\" stroke=\"#ddd\" stroke-width=\"2\" /><text x=\"42\" y=\"210\" text-anchor=\"end\">0</text><line x1=\"50\" y1=\"172\" x2=\"345\" y2=\"172\" stroke=\"#ddd\" stroke-width=\"2\" /><text x=\"42\" y=\"177\" text-anchor=\"end\">2</text><line x1=\"50\" y1=\"139\" x2=\"345\" y2=\"139\" stroke=\"#ddd\" stroke-width=\"2\" /><text x=\"42\" y=\"144\" text-anchor=\"end\">4</text><line x1=\"50\" y1=\"106\" x2=\"345\" y2=\"106\" stroke=\"#ddd\" stroke-width=\"2\" /><text x=\"42\" y=\"111\" text-anchor=\"end\">6</text><line x1=\"50\" y1=\"73\" x2=\"345\" y2=\"73\" stroke=\"#ddd\" stroke-width=\"2\" /><text x=\"42\" y=\"78\" text-anchor=\"end\">8</text><line x1=\"50\" y1=\"40\" x2=\"345\" y2=\"40\" stroke=\"#ddd\" stroke-width=\"2\" /><text x=\"42\" y=\"45\" text-anchor=\"end\">10</text><rect x=\"64.8\" y=\"106\" width=\"44.3\" height=\"99\" fill=\"#0a1f44\"/><text x=\"86.9\" y=\"227\" text-anchor=\"middle\" >Ava</text><rect x=\"138.5\" y=\"56.5\" width=\"44.3\" height=\"148.5\" fill=\"#0a1f44\"/><text x=\"160.6\" y=\"227\" text-anchor=\"middle\" >Leo</text><rect x=\"212.3\" y=\"139\" width=\"44.3\" height=\"66\" fill=\"#0a1f44\"/><text x=\"234.4\" y=\"227\" text-anchor=\"middle\" >Kim</text><rect x=\"286\" y=\"89.5\" width=\"44.3\" height=\"115.5\" fill=\"#0a1f44\"/><text x=\"308.1\" y=\"227\" text-anchor=\"middle\" >Raj</text><line x1=\"50\" y1=\"205\" x2=\"345\" y2=\"205\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"50\" y1=\"205\" x2=\"50\" y2=\"35\" stroke=\"#222\" stroke-width=\"2\" /></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What time does the clock show?",
+  "choices": [
+   "9:35",
+   "7:45",
+   "8:45",
+   "7:09"
+  ],
+  "answer": 1,
+  "explanation": "The long hand points to 9, which is 45 minutes. The short hand is between 7 and 8, so it is 7:45.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"100\" cy=\"100\" r=\"80\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"132\" y=\"49.6\" text-anchor=\"middle\" font-size=\"15\">1</text><text x=\"155.4\" y=\"73\" text-anchor=\"middle\" font-size=\"15\">2</text><text x=\"164\" y=\"105\" text-anchor=\"middle\" font-size=\"15\">3</text><text x=\"155.4\" y=\"137\" text-anchor=\"middle\" font-size=\"15\">4</text><text x=\"132\" y=\"160.4\" text-anchor=\"middle\" font-size=\"15\">5</text><text x=\"100\" y=\"169\" text-anchor=\"middle\" font-size=\"15\">6</text><text x=\"68\" y=\"160.4\" text-anchor=\"middle\" font-size=\"15\">7</text><text x=\"44.6\" y=\"137\" text-anchor=\"middle\" font-size=\"15\">8</text><text x=\"36\" y=\"105\" text-anchor=\"middle\" font-size=\"15\">9</text><text x=\"44.6\" y=\"73\" text-anchor=\"middle\" font-size=\"15\">10</text><text x=\"68\" y=\"49.6\" text-anchor=\"middle\" font-size=\"15\">11</text><text x=\"100\" y=\"41\" text-anchor=\"middle\" font-size=\"15\">12</text><line x1=\"100\" y1=\"26\" x2=\"100\" y2=\"20\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"137\" y1=\"35.9\" x2=\"140\" y2=\"30.7\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"164.1\" y1=\"63\" x2=\"169.3\" y2=\"60\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"174\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"164.1\" y1=\"137\" x2=\"169.3\" y2=\"140\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"137\" y1=\"164.1\" x2=\"140\" y2=\"169.3\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"100\" y1=\"174\" x2=\"100\" y2=\"180\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"63\" y1=\"164.1\" x2=\"60\" y2=\"169.3\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"35.9\" y1=\"137\" x2=\"30.7\" y2=\"140\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"26\" y1=\"100\" x2=\"20\" y2=\"100\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"35.9\" y1=\"63\" x2=\"30.7\" y2=\"60\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"63\" y1=\"35.9\" x2=\"60\" y2=\"30.7\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"100\" y1=\"100\" x2=\"68.3\" y2=\"124.4\" stroke=\"#0a1f44\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"100\" x2=\"46\" y2=\"100\" stroke=\"#b31942\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#222\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the perimeter of the rectangle?",
+  "choices": [
+   "22 cm",
+   "11 cm",
+   "24 cm",
+   "16 cm"
+  ],
+  "answer": 0,
+  "explanation": "Perimeter = 8 + 3 + 8 + 3 = 22 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 160\" width=\"330\" height=\"160\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"45\" y=\"20\" width=\"240\" height=\"90\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"165\" y=\"134\" text-anchor=\"middle\" >8 cm</text><text x=\"293\" y=\"70\" >3 cm</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which number sentence matches the dots?",
+  "choices": [
+   "4 × 6 = 24",
+   "4 + 6 = 10",
+   "5 × 6 = 30",
+   "4 × 7 = 28"
+  ],
+  "answer": 0,
+  "explanation": "There are 4 rows with 6 dots in each row: 4 × 6 = 24.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 180\" width=\"260\" height=\"180\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"30\" cy=\"30\" r=\"12\" fill=\"#b31942\"/><circle cx=\"70\" cy=\"30\" r=\"12\" fill=\"#b31942\"/><circle cx=\"110\" cy=\"30\" r=\"12\" fill=\"#b31942\"/><circle cx=\"150\" cy=\"30\" r=\"12\" fill=\"#b31942\"/><circle cx=\"190\" cy=\"30\" r=\"12\" fill=\"#b31942\"/><circle cx=\"230\" cy=\"30\" r=\"12\" fill=\"#b31942\"/><circle cx=\"30\" cy=\"70\" r=\"12\" fill=\"#b31942\"/><circle cx=\"70\" cy=\"70\" r=\"12\" fill=\"#b31942\"/><circle cx=\"110\" cy=\"70\" r=\"12\" fill=\"#b31942\"/><circle cx=\"150\" cy=\"70\" r=\"12\" fill=\"#b31942\"/><circle cx=\"190\" cy=\"70\" r=\"12\" fill=\"#b31942\"/><circle cx=\"230\" cy=\"70\" r=\"12\" fill=\"#b31942\"/><circle cx=\"30\" cy=\"110\" r=\"12\" fill=\"#b31942\"/><circle cx=\"70\" cy=\"110\" r=\"12\" fill=\"#b31942\"/><circle cx=\"110\" cy=\"110\" r=\"12\" fill=\"#b31942\"/><circle cx=\"150\" cy=\"110\" r=\"12\" fill=\"#b31942\"/><circle cx=\"190\" cy=\"110\" r=\"12\" fill=\"#b31942\"/><circle cx=\"230\" cy=\"110\" r=\"12\" fill=\"#b31942\"/><circle cx=\"30\" cy=\"150\" r=\"12\" fill=\"#b31942\"/><circle cx=\"70\" cy=\"150\" r=\"12\" fill=\"#b31942\"/><circle cx=\"110\" cy=\"150\" r=\"12\" fill=\"#b31942\"/><circle cx=\"150\" cy=\"150\" r=\"12\" fill=\"#b31942\"/><circle cx=\"190\" cy=\"150\" r=\"12\" fill=\"#b31942\"/><circle cx=\"230\" cy=\"150\" r=\"12\" fill=\"#b31942\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What fraction of the bar is shaded?",
+  "choices": [
+   "5/6",
+   "1/6",
+   "6/5",
+   "5/11"
+  ],
+  "answer": 0,
+  "explanation": "The bar has 6 equal parts and 5 are shaded, so 5/6 is shaded.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"360\" height=\"100\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"20\" y=\"20\" width=\"53.3\" height=\"60\" fill=\"#0a1f44\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"73.3\" y=\"20\" width=\"53.3\" height=\"60\" fill=\"#0a1f44\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"126.7\" y=\"20\" width=\"53.3\" height=\"60\" fill=\"#0a1f44\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"180\" y=\"20\" width=\"53.3\" height=\"60\" fill=\"#0a1f44\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"233.3\" y=\"20\" width=\"53.3\" height=\"60\" fill=\"#0a1f44\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"286.7\" y=\"20\" width=\"53.3\" height=\"60\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What number does the point show?",
+  "choices": [
+   "304",
+   "330",
+   "350",
+   "340"
+  ],
+  "answer": 3,
+  "explanation": "The marks count by 20s: 300, 320, 340. The point is on 340.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"360\" height=\"100\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"13\" y1=\"60\" x2=\"347\" y2=\"60\" stroke=\"#222\" stroke-width=\"2\" /><path d=\"M349 60 l-8 -5 v10 z\" fill=\"#222\"/><path d=\"M11 60 l8 -5 v10 z\" fill=\"#222\"/><line x1=\"25\" y1=\"52\" x2=\"25\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"25\" y=\"88\" text-anchor=\"middle\" >300</text><line x1=\"87\" y1=\"52\" x2=\"87\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"149\" y1=\"52\" x2=\"149\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"211\" y1=\"52\" x2=\"211\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"273\" y1=\"52\" x2=\"273\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"335\" y1=\"52\" x2=\"335\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"335\" y=\"88\" text-anchor=\"middle\" >400</text><circle cx=\"149\" cy=\"60\" r=\"7\" fill=\"#b31942\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is 352 + 219?",
+  "choices": [
+   "561",
+   "133",
+   "571",
+   "581"
+  ],
+  "answer": 2,
+  "explanation": "352 + 219 = 571. Regroup 2 + 9 = 11 ones."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is 604 − 238?",
+  "choices": [
+   "434",
+   "376",
+   "366",
+   "466"
+  ],
+  "answer": 2,
+  "explanation": "604 − 238 = 366. You must regroup across the zero."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Round 467 to the nearest ten.",
+  "choices": [
+   "460",
+   "470",
+   "500",
+   "400"
+  ],
+  "answer": 1,
+  "explanation": "The ones digit is 7, which is 5 or more, so round up to 470."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which number is the same as 500 + 8 + 30?",
+  "choices": [
+   "5308",
+   "583",
+   "835",
+   "538"
+  ],
+  "answer": 3,
+  "explanation": "500 + 30 + 8 = 538."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Jada puts 32 pencils equally into 4 cups. How many pencils are in each cup?",
+  "choices": [
+   "28",
+   "8",
+   "36",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "32 ÷ 4 = 8 pencils in each cup."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is 9 × 7?",
+  "choices": [
+   "63",
+   "56",
+   "16",
+   "72"
+  ],
+  "answer": 0,
+  "explanation": "9 × 7 = 63."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which fraction is less than 1/3?",
+  "choices": [
+   "1/2",
+   "1/4",
+   "2/3",
+   "3/4"
+  ],
+  "answer": 1,
+  "explanation": "When the top number is 1, more parts means smaller parts, so 1/4 is less than 1/3."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Soccer practice starts at 3:40 p.m. and lasts 1 hour 15 minutes. What time does practice end?",
+  "choices": [
+   "4:15 p.m.",
+   "5:05 p.m.",
+   "4:45 p.m.",
+   "4:55 p.m."
+  ],
+  "answer": 3,
+  "explanation": "One hour after 3:40 is 4:40. 15 more minutes is 4:55 p.m."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which shape is a quadrilateral with exactly one pair of parallel sides?",
+  "choices": [
+   "rectangle",
+   "trapezoid",
+   "rhombus",
+   "pentagon"
+  ],
+  "answer": 1,
+  "explanation": "A trapezoid has 4 sides and exactly one pair of parallel sides. Rectangles and rhombuses have two pairs."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the value of the 6 in 4,692?",
+  "choices": [
+   "6",
+   "60",
+   "600",
+   "6,000"
+  ],
+  "answer": 2,
+  "explanation": "The 6 is in the hundreds place, so its value is 600."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Ms. Ortiz buys 5 packs of juice boxes. Each pack has 6 juice boxes. She gives out 22 juice boxes. How many are left?",
+  "choices": [
+   "30",
+   "7",
+   "52",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "5 × 6 = 30 juice boxes. 30 − 22 = 8 are left."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which number makes the equation true?\n6 × ___ = 42",
+  "choices": [
+   "36",
+   "8",
+   "7",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "6 × 7 = 42."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Sam has $5.00. He buys a snack for $2.35. How much change does he get?",
+  "choices": [
+   "$2.65",
+   "$3.75",
+   "$2.75",
+   "$3.65"
+  ],
+  "answer": 0,
+  "explanation": "$5.00 − $2.35 = $2.65."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Round each number to the nearest hundred to estimate 398 + 211.",
+  "choices": [
+   "500",
+   "600",
+   "700",
+   "609"
+  ],
+  "answer": 1,
+  "explanation": "398 rounds to 400 and 211 rounds to 200. 400 + 200 = 600."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A garden has 3 rows of 8 tomato plants and 2 rows of 8 pepper plants. How many plants are in the garden?",
+  "choices": [
+   "24",
+   "40",
+   "16",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "3 × 8 = 24 and 2 × 8 = 16. 24 + 16 = 40. (Or 5 rows × 8 = 40.)"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which number is odd?",
+  "choices": [
+   "36",
+   "47",
+   "52",
+   "90"
+  ],
+  "answer": 1,
+  "explanation": "An odd number ends in 1, 3, 5, 7, or 9. 47 ends in 7."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "How many centimeters are in 3 meters?",
+  "choices": [
+   "30",
+   "3,000",
+   "103",
+   "300"
+  ],
+  "answer": 3,
+  "explanation": "1 meter = 100 centimeters, so 3 meters = 300 centimeters."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the value of x in the triangle?",
+  "choices": [
+   "67°",
+   "123°",
+   "47°",
+   "57°"
+  ],
+  "answer": 3,
+  "explanation": "The angles of a triangle add to 180°: 180 − 52 − 71 = 57.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"330\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"60,215 270,215 205.8,28.4\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M84 215 A24 24 0 0 0 74.8 196.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"101.3\" y=\"199.8\" text-anchor=\"middle\" >52°</text><path d=\"M262.2 192.3 A24 24 0 0 0 246 215\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"232.6\" y=\"193.3\" text-anchor=\"middle\" >71°</text><path d=\"M191 47.3 A24 24 0 0 0 213.6 51.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"198.2\" y=\"78.8\" text-anchor=\"middle\" >x°</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the area of the figure? All corners are right angles.",
+  "choices": [
+   "80 square feet",
+   "68 square feet",
+   "36 square feet",
+   "56 square feet"
+  ],
+  "answer": 1,
+  "explanation": "Whole rectangle 10 × 8 = 80, minus the missing 4 × 3 corner: 80 − 12 = 68.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 270\" width=\"370\" height=\"270\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"50,25 206,25 206,103 310,103 310,233 50,233\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"128\" y=\"19\" text-anchor=\"middle\">6 ft</text><text x=\"212\" y=\"69\" text-anchor=\"start\">3 ft</text><text x=\"258\" y=\"97\" text-anchor=\"middle\">4 ft</text><text x=\"316\" y=\"173\" text-anchor=\"start\">5 ft</text><text x=\"180\" y=\"255\" text-anchor=\"middle\">10 ft</text><text x=\"44\" y=\"134\" text-anchor=\"end\">8 ft</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The dot plot shows how many minutes some students read last night. How many students read for more than 15 minutes?",
+  "choices": [
+   "6",
+   "4",
+   "10",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Students who read 20, 25, or 30 minutes: 3 + 1 + 2 = 6.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 226\" width=\"360\" height=\"226\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-weight=\"700\">Minutes spent reading</text><line x1=\"20\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"40\" y1=\"164\" x2=\"40\" y2=\"176\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"40\" y=\"194\" text-anchor=\"middle\" >10</text><circle cx=\"40\" cy=\"152\" r=\"8\" fill=\"#0a1f44\"/><circle cx=\"40\" cy=\"130\" r=\"8\" fill=\"#0a1f44\"/><line x1=\"110\" y1=\"164\" x2=\"110\" y2=\"176\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"110\" y=\"194\" text-anchor=\"middle\" >15</text><circle cx=\"110\" cy=\"152\" r=\"8\" fill=\"#0a1f44\"/><circle cx=\"110\" cy=\"130\" r=\"8\" fill=\"#0a1f44\"/><circle cx=\"110\" cy=\"108\" r=\"8\" fill=\"#0a1f44\"/><circle cx=\"110\" cy=\"86\" r=\"8\" fill=\"#0a1f44\"/><line x1=\"180\" y1=\"164\" x2=\"180\" y2=\"176\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"180\" y=\"194\" text-anchor=\"middle\" >20</text><circle cx=\"180\" cy=\"152\" r=\"8\" fill=\"#0a1f44\"/><circle cx=\"180\" cy=\"130\" r=\"8\" fill=\"#0a1f44\"/><circle cx=\"180\" cy=\"108\" r=\"8\" fill=\"#0a1f44\"/><line x1=\"250\" y1=\"164\" x2=\"250\" y2=\"176\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"250\" y=\"194\" text-anchor=\"middle\" >25</text><circle cx=\"250\" cy=\"152\" r=\"8\" fill=\"#0a1f44\"/><line x1=\"320\" y1=\"164\" x2=\"320\" y2=\"176\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"320\" y=\"194\" text-anchor=\"middle\" >30</text><circle cx=\"320\" cy=\"152\" r=\"8\" fill=\"#0a1f44\"/><circle cx=\"320\" cy=\"130\" r=\"8\" fill=\"#0a1f44\"/><text x=\"180\" y=\"216\" text-anchor=\"middle\" >Minutes</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "How many units apart are points A and B?",
+  "choices": [
+   "5",
+   "4",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "Both points have x-coordinate 2. The distance is 6 − 1 = 5 units.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 288 278\" width=\"288\" height=\"278\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"25\" y1=\"253\" x2=\"25\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"59\" y1=\"253\" x2=\"59\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"93\" y1=\"253\" x2=\"93\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"127\" y1=\"253\" x2=\"127\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"161\" y1=\"253\" x2=\"161\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"195\" y1=\"253\" x2=\"195\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"229\" y1=\"253\" x2=\"229\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"263\" y1=\"253\" x2=\"263\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"253\" x2=\"263\" y2=\"253\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"219\" x2=\"263\" y2=\"219\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"185\" x2=\"263\" y2=\"185\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"151\" x2=\"263\" y2=\"151\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"117\" x2=\"263\" y2=\"117\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"83\" x2=\"263\" y2=\"83\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"49\" x2=\"263\" y2=\"49\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"15\" x2=\"263\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"253\" x2=\"271\" y2=\"253\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"25\" y1=\"253\" x2=\"25\" y2=\"7\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"59\" y=\"271\" text-anchor=\"middle\" font-size=\"13\">1</text><text x=\"93\" y=\"271\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"127\" y=\"271\" text-anchor=\"middle\" font-size=\"13\">3</text><text x=\"161\" y=\"271\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"195\" y=\"271\" text-anchor=\"middle\" font-size=\"13\">5</text><text x=\"229\" y=\"271\" text-anchor=\"middle\" font-size=\"13\">6</text><text x=\"263\" y=\"271\" text-anchor=\"middle\" font-size=\"13\">7</text><text x=\"20\" y=\"224\" text-anchor=\"end\" font-size=\"13\">1</text><text x=\"20\" y=\"190\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"20\" y=\"156\" text-anchor=\"end\" font-size=\"13\">3</text><text x=\"20\" y=\"122\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"20\" y=\"88\" text-anchor=\"end\" font-size=\"13\">5</text><text x=\"20\" y=\"54\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"20\" y=\"20\" text-anchor=\"end\" font-size=\"13\">7</text><text x=\"20\" y=\"270\" text-anchor=\"end\" font-size=\"13\">0</text><text x=\"273\" y=\"258\" font-style=\"italic\">x</text><text x=\"25\" y=\"13\" text-anchor=\"middle\" ></text><text x=\"31\" y=\"27\" font-style=\"italic\">y</text><circle cx=\"93\" cy=\"49\" r=\"5\" fill=\"#b31942\"/><text x=\"101\" y=\"41\" font-weight=\"700\">A</text><circle cx=\"93\" cy=\"219\" r=\"5\" fill=\"#b31942\"/><text x=\"101\" y=\"211\" font-weight=\"700\">B</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the volume of the rectangular prism?",
+  "choices": [
+   "12 cubic inches",
+   "94 cubic inches",
+   "60 cubic inches",
+   "35 cubic inches"
+  ],
+  "answer": 2,
+  "explanation": "Volume = length × width × height = 5 × 3 × 4 = 60 cubic inches.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 245\" width=\"330\" height=\"245\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,79 210,79 266.1,38.2 96.1,38.2\" fill=\"#c8d4e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"210,215 266.1,174.2 266.1,38.2 210,79\" fill=\"#b4c4dc\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"40,215 210,215 210,79 40,79\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"125\" y=\"239\" text-anchor=\"middle\" >5 in.</text><text x=\"32\" y=\"152\" text-anchor=\"end\">4 in.</text><text x=\"248.1\" y=\"202.6\" >3 in.</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What number does point P show on the number line?",
+  "choices": [
+   "1 3/4",
+   "3/8",
+   "1 5/8",
+   "1 3/8"
+  ],
+  "answer": 3,
+  "explanation": "Each whole is split into 8 equal parts. P is 3 parts past 1, so P = 1 3/8.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 100\" width=\"380\" height=\"100\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"13\" y1=\"60\" x2=\"367\" y2=\"60\" stroke=\"#222\" stroke-width=\"2\" /><path d=\"M369 60 l-8 -5 v10 z\" fill=\"#222\"/><path d=\"M11 60 l8 -5 v10 z\" fill=\"#222\"/><line x1=\"25\" y1=\"52\" x2=\"25\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"25\" y=\"88\" text-anchor=\"middle\" >0</text><line x1=\"45.6\" y1=\"52\" x2=\"45.6\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"66.3\" y1=\"52\" x2=\"66.3\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"86.9\" y1=\"52\" x2=\"86.9\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"107.5\" y1=\"52\" x2=\"107.5\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"128.1\" y1=\"52\" x2=\"128.1\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"148.8\" y1=\"52\" x2=\"148.8\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"169.4\" y1=\"52\" x2=\"169.4\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"190\" y1=\"52\" x2=\"190\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"190\" y=\"88\" text-anchor=\"middle\" >1</text><line x1=\"210.6\" y1=\"52\" x2=\"210.6\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"231.3\" y1=\"52\" x2=\"231.3\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"251.9\" y1=\"52\" x2=\"251.9\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"272.5\" y1=\"52\" x2=\"272.5\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"293.1\" y1=\"52\" x2=\"293.1\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"313.8\" y1=\"52\" x2=\"313.8\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"334.4\" y1=\"52\" x2=\"334.4\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"355\" y1=\"52\" x2=\"355\" y2=\"68\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"355\" y=\"88\" text-anchor=\"middle\" >2</text><circle cx=\"251.9\" cy=\"60\" r=\"7\" fill=\"#b31942\"/><text x=\"246.9\" y=\"40\" font-weight=\"700\">P</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The table shows how many cookies a recipe makes. At this rate, how many cookies can be made with 5 cups of flour?",
+  "choices": [
+   "48",
+   "38",
+   "72",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "Each cup of flour makes 24 ÷ 2 = 12 cookies. 5 × 12 = 60.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 156\" width=\"320\" height=\"156\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"10\" y=\"10\" width=\"150\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">Cups of flour</text><rect x=\"160\" y=\"10\" width=\"150\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"235\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">Cookies</text><rect x=\"10\" y=\"44\" width=\"150\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85\" y=\"66\" text-anchor=\"middle\" font-weight=\"700\">2</text><rect x=\"160\" y=\"44\" width=\"150\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"235\" y=\"66\" text-anchor=\"middle\" >24</text><rect x=\"10\" y=\"78\" width=\"150\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85\" y=\"100\" text-anchor=\"middle\" font-weight=\"700\">3</text><rect x=\"160\" y=\"78\" width=\"150\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"235\" y=\"100\" text-anchor=\"middle\" >36</text><rect x=\"10\" y=\"112\" width=\"150\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85\" y=\"134\" text-anchor=\"middle\" font-weight=\"700\">5</text><rect x=\"160\" y=\"112\" width=\"150\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"235\" y=\"134\" text-anchor=\"middle\" >?</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is 3/4 + 5/8?",
+  "choices": [
+   "1 3/8",
+   "8/12",
+   "1 1/8",
+   "15/32"
+  ],
+  "answer": 0,
+  "explanation": "3/4 = 6/8. 6/8 + 5/8 = 11/8 = 1 3/8."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is 2.4 × 0.5?",
+  "choices": [
+   "1.2",
+   "12",
+   "0.12",
+   "2.9"
+  ],
+  "answer": 0,
+  "explanation": "2.4 × 0.5 is half of 2.4, which is 1.2."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is 7 2/3 − 2 5/6?",
+  "choices": [
+   "5 1/2",
+   "4 1/6",
+   "4 5/6",
+   "5 1/6"
+  ],
+  "answer": 2,
+  "explanation": "7 2/3 = 46/6 and 2 5/6 = 17/6. 46/6 − 17/6 = 29/6 = 4 5/6."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the greatest common factor of 36 and 60?",
+  "choices": [
+   "12",
+   "6",
+   "4",
+   "180"
+  ],
+  "answer": 0,
+  "explanation": "Factors common to 36 and 60 include 1, 2, 3, 4, 6, and 12. The greatest is 12."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the value of 18 − 2 × (3 + 4)?",
+  "choices": [
+   "112",
+   "16",
+   "4",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "Parentheses first: 3 + 4 = 7. Multiply: 2 × 7 = 14. Subtract: 18 − 14 = 4."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A recipe uses 3 cups of rice for every 5 cups of water. How many cups of water are needed for 12 cups of rice?",
+  "choices": [
+   "14",
+   "20",
+   "7.2",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "12 is 4 × 3, so use 4 × 5 = 20 cups of water."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which expression means \"6 less than the product of 4 and n\"?",
+  "choices": [
+   "4n − 6",
+   "6 − 4n",
+   "4(n − 6)",
+   "4 + n − 6"
+  ],
+  "answer": 0,
+  "explanation": "The product of 4 and n is 4n. Six less than that is 4n − 6."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "If x ÷ 4 = 9, what is the value of x?",
+  "choices": [
+   "36",
+   "2.25",
+   "13",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Multiply both sides by 4: x = 9 × 4 = 36."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which decimal is equal to 7/20?",
+  "choices": [
+   "0.72",
+   "0.35",
+   "0.7",
+   "0.27"
+  ],
+  "answer": 1,
+  "explanation": "7/20 = 35/100 = 0.35."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The mean of 5 test scores is 84. Four of the scores are 80, 90, 76, and 88. What is the fifth score?",
+  "choices": [
+   "84",
+   "82",
+   "90",
+   "86"
+  ],
+  "answer": 3,
+  "explanation": "The total of 5 scores is 5 × 84 = 420. 80 + 90 + 76 + 88 = 334, and 420 − 334 = 86."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which number is prime?",
+  "choices": [
+   "51",
+   "57",
+   "41",
+   "91"
+  ],
+  "answer": 2,
+  "explanation": "41 has only the factors 1 and 41. 51 = 3 × 17, 57 = 3 × 19, and 91 = 7 × 13."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which number is farthest from 0 on a number line?",
+  "choices": [
+   "7",
+   "−4",
+   "−9",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "Distance from 0 is the absolute value. |−9| = 9 is the greatest."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A store sells 6 granola bars for $4.50. What is the price of one granola bar?",
+  "choices": [
+   "$0.75",
+   "$1.33",
+   "$0.70",
+   "$2.70"
+  ],
+  "answer": 0,
+  "explanation": "$4.50 ÷ 6 = $0.75 per bar."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the area of a triangle with a base of 14 meters and a height of 9 meters?",
+  "choices": [
+   "63 square meters",
+   "126 square meters",
+   "23 square meters",
+   "46 square meters"
+  ],
+  "answer": 0,
+  "explanation": "Area = 1/2 × base × height = 1/2 × 14 × 9 = 63 square meters."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is 15% of 260?",
+  "choices": [
+   "26",
+   "3.9",
+   "41",
+   "39"
+  ],
+  "answer": 3,
+  "explanation": "10% of 260 is 26 and 5% is 13. 26 + 13 = 39."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "How many minutes are in 3 1/4 hours?",
+  "choices": [
+   "180",
+   "325",
+   "205",
+   "195"
+  ],
+  "answer": 3,
+  "explanation": "3 hours = 180 minutes and 1/4 hour = 15 minutes. 180 + 15 = 195."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the least common multiple of 8 and 12?",
+  "choices": [
+   "96",
+   "24",
+   "4",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "Multiples of 8: 8, 16, 24 … Multiples of 12: 12, 24 … The least common one is 24."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Kai rode his bike 2 1/2 miles on Monday and 1 3/4 miles on Tuesday. How many miles did he ride in all?",
+  "choices": [
+   "4 1/4",
+   "3 3/4",
+   "4 3/4",
+   "3 1/4"
+  ],
+  "answer": 0,
+  "explanation": "2 2/4 + 1 3/4 = 3 5/4 = 4 1/4 miles."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A room can hold at least 18 people. Which inequality shows the number of people, p, the room can hold?",
+  "choices": [
+   "p > 18",
+   "p ≤ 18",
+   "p < 18",
+   "p ≥ 18"
+  ],
+  "answer": 3,
+  "explanation": "\"At least 18\" means 18 or more, so p ≥ 18."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "The graph shows the distance a cyclist travels over time. What is the cyclist's speed in miles per hour?",
+  "choices": [
+   "15",
+   "30",
+   "2",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "The line passes through (2, 30), so the rate is 30 ÷ 2 = 15 miles per hour.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 264\" width=\"230\" height=\"264\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"25\" y1=\"239\" x2=\"25\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"53\" y1=\"239\" x2=\"53\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"81\" y1=\"239\" x2=\"81\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"109\" y1=\"239\" x2=\"109\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"137\" y1=\"239\" x2=\"137\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"165\" y1=\"239\" x2=\"165\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"239\" x2=\"165\" y2=\"239\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"211\" x2=\"165\" y2=\"211\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"183\" x2=\"165\" y2=\"183\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"155\" x2=\"165\" y2=\"155\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"127\" x2=\"165\" y2=\"127\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"99\" x2=\"165\" y2=\"99\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"71\" x2=\"165\" y2=\"71\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"43\" x2=\"165\" y2=\"43\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"15\" x2=\"165\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"239\" x2=\"173\" y2=\"239\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"25\" y1=\"239\" x2=\"25\" y2=\"7\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"53\" y=\"257\" text-anchor=\"middle\" font-size=\"13\">1</text><text x=\"81\" y=\"257\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"109\" y=\"257\" text-anchor=\"middle\" font-size=\"13\">3</text><text x=\"137\" y=\"257\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"165\" y=\"257\" text-anchor=\"middle\" font-size=\"13\">5</text><text x=\"20\" y=\"216\" text-anchor=\"end\" font-size=\"13\">10</text><text x=\"20\" y=\"188\" text-anchor=\"end\" font-size=\"13\">20</text><text x=\"20\" y=\"160\" text-anchor=\"end\" font-size=\"13\">30</text><text x=\"20\" y=\"132\" text-anchor=\"end\" font-size=\"13\">40</text><text x=\"20\" y=\"104\" text-anchor=\"end\" font-size=\"13\">50</text><text x=\"20\" y=\"76\" text-anchor=\"end\" font-size=\"13\">60</text><text x=\"20\" y=\"48\" text-anchor=\"end\" font-size=\"13\">70</text><text x=\"20\" y=\"20\" text-anchor=\"end\" font-size=\"13\">80</text><text x=\"20\" y=\"256\" text-anchor=\"end\" font-size=\"13\">0</text><text x=\"175\" y=\"244\" font-style=\"italic\">hours</text><text x=\"25\" y=\"13\" text-anchor=\"middle\" ></text><text x=\"31\" y=\"27\" font-style=\"italic\">miles</text><path d=\"M25 239 L25.7 238 L26.4 236.9 L27.1 235.9 L27.8 234.8 L28.5 233.8 L29.2 232.7 L29.9 231.7 L30.6 230.6 L31.3 229.6 L32 228.5 L32.7 227.5 L33.4 226.4 L34.1 225.4 L34.8 224.3 L35.5 223.3 L36.2 222.2 L36.9 221.2 L37.6 220.1 L38.3 219.1 L39 218 L39.7 217 L40.4 215.9 L41.1 214.9 L41.8 213.8 L42.5 212.8 L43.2 211.7 L43.9 210.7 L44.6 209.6 L45.3 208.6 L46 207.5 L46.7 206.5 L47.4 205.4 L48.1 204.4 L48.8 203.3 L49.5 202.3 L50.2 201.2 L50.9 200.2 L51.6 199.1 L52.3 198 L53 197 L53.7 196 L54.4 194.9 L55.1 193.9 L55.8 192.8 L56.5 191.8 L57.2 190.7 L57.9 189.7 L58.6 188.6 L59.3 187.5 L60 186.5 L60.7 185.5 L61.4 184.4 L62.1 183.4 L62.8 182.3 L63.5 181.3 L64.2 180.2 L64.9 179.2 L65.6 178.1 L66.3 177 L67 176 L67.7 175 L68.4 173.9 L69.1 172.9 L69.8 171.8 L70.5 170.8 L71.2 169.7 L71.9 168.7 L72.6 167.6 L73.3 166.5 L74 165.5 L74.7 164.5 L75.4 163.4 L76.1 162.4 L76.8 161.3 L77.5 160.3 L78.2 159.2 L78.9 158.2 L79.6 157.1 L80.3 156 L81 155 L81.7 154 L82.4 152.9 L83.1 151.8 L83.8 150.8 L84.5 149.8 L85.2 148.7 L85.9 147.7 L86.6 146.6 L87.3 145.5 L88 144.5 L88.7 143.5 L89.4 142.4 L90.1 141.3 L90.8 140.3 L91.5 139.3 L92.2 138.2 L92.9 137.2 L93.6 136.1 L94.3 135 L95 134 L95.7 133 L96.4 131.9 L97.1 130.8 L97.8 129.8 L98.5 128.8 L99.2 127.7 L99.9 126.7 L100.6 125.6 L101.3 124.5 L102 123.5 L102.7 122.5 L103.4 121.4 L104.1 120.3 L104.8 119.3 L105.5 118.3 L106.2 117.2 L106.9 116.2 L107.6 115.1 L108.3 114 L109 113 L109.7 112 L110.4 110.9 L111.1 109.8 L111.8 108.8 L112.5 107.8 L113.2 106.7 L113.9 105.7 L114.6 104.6 L115.3 103.5 L116 102.5 L116.7 101.5 L117.4 100.4 L118.1 99.3 L118.8 98.3 L119.5 97.3 L120.2 96.2 L120.9 95.2 L121.6 94.1 L122.3 93 L123 92 L123.7 91 L124.4 89.9 L125.1 88.8 L125.8 87.8 L126.5 86.8 L127.2 85.7 L127.9 84.7 L128.6 83.6 L129.3 82.5 L130 81.5 L130.7 80.5 L131.4 79.4 L132.1 78.3 L132.8 77.3 L133.5 76.3 L134.2 75.2 L134.9 74.2 L135.6 73.1 L136.3 72 L137 71 L137.7 69.9 L138.4 68.9 L139.1 67.8 L139.8 66.8 L140.5 65.8 L141.2 64.7 L141.9 63.7 L142.6 62.6 L143.3 61.6 L144 60.5 L144.7 59.4 L145.4 58.4 L146.1 57.3 L146.8 56.3 L147.5 55.3 L148.2 54.2 L148.9 53.2 L149.6 52.1 L150.3 51.1 L151 50 L151.7 48.9 L152.4 47.9 L153.1 46.8 L153.8 45.8 L154.5 44.8 L155.2 43.7 L155.9 42.7 L156.6 41.6 L157.3 40.6 L158 39.5 L158.7 38.4 L159.4 37.4 L160.1 36.3 L160.8 35.3 L161.5 34.3 L162.2 33.2 L162.9 32.2 L163.6 31.1 L164.3 30.1 L165 29 \" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"81\" cy=\"155\" r=\"5\" fill=\"#b31942\"/><text x=\"89\" y=\"173\" font-weight=\"700\">(2, 30)</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "The diameter of the circle is 12 cm. What is the area of the circle?",
+  "choices": [
+   "12π cm²",
+   "144π cm²",
+   "36π cm²",
+   "24π cm²"
+  ],
+  "answer": 2,
+  "explanation": "The radius is 12 ÷ 2 = 6 cm. Area = πr² = 36π cm².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"110\" cy=\"100\" r=\"80\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"30\" y1=\"100\" x2=\"190\" y2=\"100\" stroke=\"#b31942\" stroke-width=\"3\" /><circle cx=\"110\" cy=\"100\" r=\"4\" fill=\"#222\"/><text x=\"110\" y=\"92\" text-anchor=\"middle\" >12 cm</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Lines m and n are parallel. What is the value of x?",
+  "choices": [
+   "58",
+   "32",
+   "148",
+   "122"
+  ],
+  "answer": 3,
+  "explanation": "The two marked angles are same-side interior angles, so they add to 180°: 180 − 58 = 122.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"20\" y1=\"70\" x2=\"360\" y2=\"70\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"20\" y1=\"170\" x2=\"360\" y2=\"170\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"98.8\" y1=\"220\" x2=\"223.7\" y2=\"20\" stroke=\"#0a1f44\" stroke-width=\"2\" /><path d=\"M156 170 A26 26 0 0 0 143.8 148\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"164\" y=\"160\" >58°</text><path d=\"M178.7 92 A26 26 0 0 0 218.5 70\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"212.5\" y=\"102\" >x°</text><text x=\"338\" y=\"62\" font-style=\"italic\">m</text><text x=\"338\" y=\"162\" font-style=\"italic\">n</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is the interquartile range (IQR) of the data in the box plot?",
+  "choices": [
+   "29",
+   "23",
+   "12",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "IQR = Q3 − Q1 = 30 − 18 = 12.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 170\" width=\"390\" height=\"170\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"30\" y1=\"130\" x2=\"380\" y2=\"130\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"30\" y1=\"124\" x2=\"30\" y2=\"136\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"30\" y=\"154\" text-anchor=\"middle\" >10</text><line x1=\"80\" y1=\"124\" x2=\"80\" y2=\"136\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"80\" y=\"154\" text-anchor=\"middle\" >15</text><line x1=\"130\" y1=\"124\" x2=\"130\" y2=\"136\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"130\" y=\"154\" text-anchor=\"middle\" >20</text><line x1=\"180\" y1=\"124\" x2=\"180\" y2=\"136\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"180\" y=\"154\" text-anchor=\"middle\" >25</text><line x1=\"230\" y1=\"124\" x2=\"230\" y2=\"136\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"230\" y=\"154\" text-anchor=\"middle\" >30</text><line x1=\"280\" y1=\"124\" x2=\"280\" y2=\"136\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"280\" y=\"154\" text-anchor=\"middle\" >35</text><line x1=\"330\" y1=\"124\" x2=\"330\" y2=\"136\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"330\" y=\"154\" text-anchor=\"middle\" >40</text><line x1=\"380\" y1=\"124\" x2=\"380\" y2=\"136\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"380\" y=\"154\" text-anchor=\"middle\" >45</text><line x1=\"50\" y1=\"70\" x2=\"110\" y2=\"70\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"230\" y1=\"70\" x2=\"340\" y2=\"70\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"50\" y1=\"58\" x2=\"50\" y2=\"82\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"340\" y1=\"58\" x2=\"340\" y2=\"82\" stroke=\"#222\" stroke-width=\"2\" /><rect x=\"110\" y=\"45\" width=\"120\" height=\"50\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"160\" y1=\"45\" x2=\"160\" y2=\"95\" stroke=\"#b31942\" stroke-width=\"3\" /><text x=\"195\" y=\"22\" text-anchor=\"middle\" font-weight=\"700\">Daily high temperatures (°F)</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is the length of the side marked ? in the right triangle?",
+  "choices": [
+   "9",
+   "15",
+   "25",
+   "13"
+  ],
+  "answer": 1,
+  "explanation": "By the Pythagorean theorem, ?² = 17² − 8² = 289 − 64 = 225, so ? = 15.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 230\" width=\"240\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,200 205,200 40,112\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polyline points=\"40,184 56,184 56,200\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"122.5\" y=\"224\" text-anchor=\"middle\" >?</text><text x=\"32\" y=\"161\" text-anchor=\"end\">8</text><text x=\"132.5\" y=\"150\" >17</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which equation fits the values in the table?",
+  "choices": [
+   "y = x + 4",
+   "y = 2x + 3",
+   "y = 3x + 5",
+   "y = 3x + 2"
+  ],
+  "answer": 3,
+  "explanation": "y goes up by 3 each time x goes up by 1, and when x = 1, y = 3(1) + 2 = 5.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 88\" width=\"340\" height=\"88\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"10\" y=\"10\" width=\"64\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"42\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">x</text><rect x=\"74\" y=\"10\" width=\"64\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"106\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">1</text><rect x=\"138\" y=\"10\" width=\"64\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">2</text><rect x=\"202\" y=\"10\" width=\"64\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"234\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">3</text><rect x=\"266\" y=\"10\" width=\"64\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"298\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">4</text><rect x=\"10\" y=\"44\" width=\"64\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"42\" y=\"66\" text-anchor=\"middle\" font-weight=\"700\">y</text><rect x=\"74\" y=\"44\" width=\"64\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"106\" y=\"66\" text-anchor=\"middle\" >5</text><rect x=\"138\" y=\"44\" width=\"64\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"170\" y=\"66\" text-anchor=\"middle\" >8</text><rect x=\"202\" y=\"44\" width=\"64\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"234\" y=\"66\" text-anchor=\"middle\" >11</text><rect x=\"266\" y=\"44\" width=\"64\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"298\" y=\"66\" text-anchor=\"middle\" >14</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "The two triangles are similar. What is the value of x?",
+  "choices": [
+   "15",
+   "12",
+   "9",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "The scale factor is 10 ÷ 4 = 2.5, so x = 6 × 2.5 = 15.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 255\" width=\"340\" height=\"255\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"30,70 102,70 54,28.4\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polygon points=\"130,225 310,225 190,121.1\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"66\" y=\"90\" text-anchor=\"middle\" >6</text><text x=\"32\" y=\"54.2\" text-anchor=\"end\">4</text><text x=\"220\" y=\"245\" text-anchor=\"middle\" >x</text><text x=\"152\" y=\"178.1\" text-anchor=\"end\">10</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Solve for x: 5x − 7 = 3x + 9",
+  "choices": [
+   "8",
+   "1",
+   "2",
+   "−8"
+  ],
+  "answer": 0,
+  "explanation": "Subtract 3x from both sides: 2x − 7 = 9. Add 7: 2x = 16, so x = 8."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which expression is equivalent to 2³ · 2⁴?",
+  "choices": [
+   "2¹²",
+   "4⁷",
+   "2⁷",
+   "4¹²"
+  ],
+  "answer": 2,
+  "explanation": "When multiplying powers with the same base, add the exponents: 2³⁺⁴ = 2⁷."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is 6.2 × 10⁵ written in standard form?",
+  "choices": [
+   "6,200,000",
+   "620,000",
+   "62,000",
+   "0.000062"
+  ],
+  "answer": 1,
+  "explanation": "Multiplying by 10⁵ moves the decimal point 5 places to the right: 620,000."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A shirt costs $36 after a 20% discount. What was the original price?",
+  "choices": [
+   "$43.20",
+   "$45",
+   "$28.80",
+   "$56"
+  ],
+  "answer": 1,
+  "explanation": "The sale price is 80% of the original: 36 ÷ 0.8 = $45."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which number is irrational?",
+  "choices": [
+   "√20",
+   "√49",
+   "0.25",
+   "3/7"
+  ],
+  "answer": 0,
+  "explanation": "20 is not a perfect square, so √20 is irrational. √49 = 7, and 0.25 and 3/7 are ratios of integers."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is the value of |−9| − |4 − 11|?",
+  "choices": [
+   "16",
+   "−16",
+   "0",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "|−9| = 9 and |4 − 11| = |−7| = 7. 9 − 7 = 2."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A fair number cube has faces numbered 1 to 6. What is the probability of rolling a number greater than 4?",
+  "choices": [
+   "1/2",
+   "2/3",
+   "1/6",
+   "1/3"
+  ],
+  "answer": 3,
+  "explanation": "Only 5 and 6 are greater than 4, so the probability is 2/6 = 1/3."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A car travels 228 miles on 6 gallons of gas. At this rate, how many miles can it travel on 10 gallons?",
+  "choices": [
+   "360",
+   "380",
+   "400",
+   "334"
+  ],
+  "answer": 1,
+  "explanation": "The car goes 228 ÷ 6 = 38 miles per gallon. 38 × 10 = 380 miles."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which expression is equivalent to −2(3x − 4) + 5x?",
+  "choices": [
+   "−x + 8",
+   "−x − 8",
+   "11x − 8",
+   "−x + 4"
+  ],
+  "answer": 0,
+  "explanation": "Distribute: −6x + 8 + 5x = −x + 8."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which ordered pair is the solution of the system?\ny = 2x + 1\ny = −x + 7",
+  "choices": [
+   "(5, 2)",
+   "(3, 7)",
+   "(1, 3)",
+   "(2, 5)"
+  ],
+  "answer": 3,
+  "explanation": "Set 2x + 1 = −x + 7, so 3x = 6 and x = 2. Then y = 2(2) + 1 = 5."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "The volume of a cube is 343 cubic inches. What is the length of one edge?",
+  "choices": [
+   "7 inches",
+   "9 inches",
+   "49 inches",
+   "21 inches"
+  ],
+  "answer": 0,
+  "explanation": "7 × 7 × 7 = 343, so each edge is 7 inches."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A circle has a radius of 7 cm. What is its circumference? Use 22/7 for π.",
+  "choices": [
+   "44 cm",
+   "22 cm",
+   "154 cm",
+   "88 cm"
+  ],
+  "answer": 0,
+  "explanation": "C = 2πr = 2 × 22/7 × 7 = 44 cm."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which equation represents a nonlinear function?",
+  "choices": [
+   "y = 3x − 2",
+   "y = −x",
+   "y = x² + 1",
+   "y = x/4 + 5"
+  ],
+  "answer": 2,
+  "explanation": "y = x² + 1 has x squared, so its graph is a curve, not a line."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "In a random sample of 50 students at a school, 18 said soccer is their favorite sport. The school has 600 students. About how many students in the school would you predict choose soccer?",
+  "choices": [
+   "180",
+   "36",
+   "216",
+   "240"
+  ],
+  "answer": 2,
+  "explanation": "18/50 = 36%. 36% of 600 = 216."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is the value of (−3)² − 2³?",
+  "choices": [
+   "−17",
+   "17",
+   "−1",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "(−3)² = 9 and 2³ = 8. 9 − 8 = 1."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is the sum of the interior angles of a hexagon?",
+  "choices": [
+   "540°",
+   "720°",
+   "1,080°",
+   "360°"
+  ],
+  "answer": 1,
+  "explanation": "The sum is (n − 2) × 180° = 4 × 180° = 720°."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which value is equal to 4⁻²?",
+  "choices": [
+   "−16",
+   "1/16",
+   "−8",
+   "1/8"
+  ],
+  "answer": 1,
+  "explanation": "A negative exponent means a reciprocal: 4⁻² = 1/4² = 1/16."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "The equation y = 12x gives the cost y, in dollars, of x tickets to a show. What does the 12 represent?",
+  "choices": [
+   "the cost of one ticket",
+   "the number of tickets bought",
+   "the total cost of the tickets",
+   "the cost of 12 tickets"
+  ],
+  "answer": 0,
+  "explanation": "12 is the unit rate: each ticket adds $12 to the cost."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Which describes all solutions of −3x + 4 ≤ 19?",
+  "choices": [
+   "x ≤ −5",
+   "x ≥ 5",
+   "x ≥ −5",
+   "x ≤ 5"
+  ],
+  "answer": 2,
+  "explanation": "Subtract 4: −3x ≤ 15. Divide by −3 and flip the sign: x ≥ −5."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "Two numbers have a sum of 41 and a difference of 7. What is the larger number?",
+  "choices": [
+   "24",
+   "17",
+   "34",
+   "20.5"
+  ],
+  "answer": 0,
+  "explanation": "Larger = (41 + 7) ÷ 2 = 24. Check: the smaller is 17, and 24 − 17 = 7."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "What is the median of this data set?\n14, 9, 21, 9, 17, 12",
+  "choices": [
+   "12",
+   "9",
+   "13",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "In order: 9, 9, 12, 14, 17, 21. The median is the mean of 12 and 14, which is 13."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 4,
+  "stem": "A map uses the scale 1 inch : 25 miles. Two towns are 3.5 inches apart on the map. What is the actual distance between the towns?",
+  "choices": [
+   "75 miles",
+   "28.5 miles",
+   "87.5 miles",
+   "92.5 miles"
+  ],
+  "answer": 2,
+  "explanation": "3.5 × 25 = 87.5 miles."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "The graph shows a quadratic function. What are its x-intercepts?",
+  "choices": [
+   "1 and −3",
+   "1 and −4",
+   "−3 and 3",
+   "−1 and 3"
+  ],
+  "answer": 3,
+  "explanation": "The graph crosses the x-axis where y = 0, at x = −1 and x = 3.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 326\" width=\"310\" height=\"326\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"25\" y1=\"301\" x2=\"25\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"51\" y1=\"301\" x2=\"51\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"77\" y1=\"301\" x2=\"77\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"103\" y1=\"301\" x2=\"103\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"129\" y1=\"301\" x2=\"129\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"155\" y1=\"301\" x2=\"155\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"181\" y1=\"301\" x2=\"181\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"207\" y1=\"301\" x2=\"207\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"233\" y1=\"301\" x2=\"233\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"259\" y1=\"301\" x2=\"259\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"285\" y1=\"301\" x2=\"285\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"301\" x2=\"285\" y2=\"301\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"275\" x2=\"285\" y2=\"275\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"249\" x2=\"285\" y2=\"249\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"223\" x2=\"285\" y2=\"223\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"197\" x2=\"285\" y2=\"197\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"171\" x2=\"285\" y2=\"171\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"145\" x2=\"285\" y2=\"145\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"119\" x2=\"285\" y2=\"119\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"93\" x2=\"285\" y2=\"93\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"67\" x2=\"285\" y2=\"67\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"41\" x2=\"285\" y2=\"41\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"15\" x2=\"285\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"171\" x2=\"293\" y2=\"171\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"129\" y1=\"301\" x2=\"129\" y2=\"7\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"25\" y=\"189\" text-anchor=\"middle\" font-size=\"13\">−4</text><text x=\"77\" y=\"189\" text-anchor=\"middle\" font-size=\"13\">−2</text><text x=\"181\" y=\"189\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"233\" y=\"189\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"285\" y=\"189\" text-anchor=\"middle\" font-size=\"13\">6</text><text x=\"124\" y=\"280\" text-anchor=\"end\" font-size=\"13\">−4</text><text x=\"124\" y=\"228\" text-anchor=\"end\" font-size=\"13\">−2</text><text x=\"124\" y=\"124\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"124\" y=\"72\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"124\" y=\"20\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"124\" y=\"188\" text-anchor=\"end\" font-size=\"13\">0</text><text x=\"295\" y=\"176\" font-style=\"italic\">x</text><text x=\"129\" y=\"13\" text-anchor=\"middle\" ></text><text x=\"135\" y=\"27\" font-style=\"italic\">y</text><path d=\"M73.1 17 L74.4 25.1 L75.7 33.1 L77 41 L78.3 48.7 L79.6 56.3 L80.9 63.8 L82.2 71.2 L83.5 78.4 L84.8 85.5 L86.1 92.4 L87.4 99.2 L88.7 105.9 L90 112.5 L91.3 118.9 L92.6 125.2 L93.9 131.4 L95.2 137.5 L96.5 143.4 L97.8 149.2 L99.1 154.8 L100.4 160.3 L101.7 165.7 L103 171 L104.3 176.1 L105.6 181.1 L106.9 186 L108.2 190.8 L109.5 195.4 L110.8 199.9 L112.1 204.2 L113.4 208.4 L114.7 212.5 L116 216.5 L117.3 220.3 L118.6 224 L119.9 227.6 L121.2 231.1 L122.5 234.4 L123.8 237.6 L125.1 240.6 L126.4 243.5 L127.7 246.3 L129 249 L130.3 251.5 L131.6 253.9 L132.9 256.2 L134.2 258.4 L135.5 260.4 L136.8 262.3 L138.1 264 L139.4 265.6 L140.7 267.1 L142 268.5 L143.3 269.7 L144.6 270.8 L145.9 271.8 L147.2 272.7 L148.5 273.4 L149.8 274 L151.1 274.4 L152.4 274.7 L153.7 274.9 L155 275 L156.3 274.9 L157.6 274.7 L158.9 274.4 L160.2 274 L161.5 273.4 L162.8 272.7 L164.1 271.8 L165.4 270.8 L166.7 269.7 L168 268.5 L169.3 267.1 L170.6 265.6 L171.9 264 L173.2 262.3 L174.5 260.4 L175.8 258.4 L177.1 256.2 L178.4 253.9 L179.7 251.5 L181 249 L182.3 246.3 L183.6 243.5 L184.9 240.6 L186.2 237.6 L187.5 234.4 L188.8 231.1 L190.1 227.6 L191.4 224 L192.7 220.3 L194 216.5 L195.3 212.5 L196.6 208.4 L197.9 204.2 L199.2 199.9 L200.5 195.4 L201.8 190.8 L203.1 186 L204.4 181.1 L205.7 176.1 L207 171 L208.3 165.7 L209.6 160.3 L210.9 154.8 L212.2 149.2 L213.5 143.4 L214.8 137.5 L216.1 131.4 L217.4 125.2 L218.7 118.9 L220 112.5 L221.3 105.9 L222.6 99.2 L223.9 92.4 L225.2 85.5 L226.5 78.4 L227.8 71.2 L229.1 63.8 L230.4 56.3 L231.7 48.7 L233 41 L234.3 33.1 L235.6 25.1 L236.9 17 \" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which equation represents the line shown?",
+  "choices": [
+   "y = −(1/2)x + 4",
+   "y = −2x + 4",
+   "y = (1/2)x + 4",
+   "y = −(1/2)x + 5"
+  ],
+  "answer": 0,
+  "explanation": "The line passes through (−2, 5) and (4, 2): slope = (2 − 5) ÷ (4 − (−2)) = −1/2. At x = 0, y = 4.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 300\" width=\"362\" height=\"300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"25\" y1=\"275\" x2=\"25\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"51\" y1=\"275\" x2=\"51\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"77\" y1=\"275\" x2=\"77\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"103\" y1=\"275\" x2=\"103\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"129\" y1=\"275\" x2=\"129\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"155\" y1=\"275\" x2=\"155\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"181\" y1=\"275\" x2=\"181\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"207\" y1=\"275\" x2=\"207\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"233\" y1=\"275\" x2=\"233\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"259\" y1=\"275\" x2=\"259\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"285\" y1=\"275\" x2=\"285\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"311\" y1=\"275\" x2=\"311\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"337\" y1=\"275\" x2=\"337\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"275\" x2=\"337\" y2=\"275\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"249\" x2=\"337\" y2=\"249\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"223\" x2=\"337\" y2=\"223\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"197\" x2=\"337\" y2=\"197\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"171\" x2=\"337\" y2=\"171\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"145\" x2=\"337\" y2=\"145\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"119\" x2=\"337\" y2=\"119\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"93\" x2=\"337\" y2=\"93\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"67\" x2=\"337\" y2=\"67\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"41\" x2=\"337\" y2=\"41\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"15\" x2=\"337\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"223\" x2=\"345\" y2=\"223\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"155\" y1=\"275\" x2=\"155\" y2=\"7\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"51\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">−4</text><text x=\"103\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">−2</text><text x=\"207\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"259\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"311\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">6</text><text x=\"150\" y=\"280\" text-anchor=\"end\" font-size=\"13\">−2</text><text x=\"150\" y=\"176\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"150\" y=\"124\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"150\" y=\"72\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"150\" y=\"20\" text-anchor=\"end\" font-size=\"13\">8</text><text x=\"150\" y=\"240\" text-anchor=\"end\" font-size=\"13\">0</text><text x=\"347\" y=\"228\" font-style=\"italic\">x</text><text x=\"155\" y=\"13\" text-anchor=\"middle\" ></text><text x=\"161\" y=\"27\" font-style=\"italic\">y</text><path d=\"M25 54 L26.6 54.8 L28.1 55.6 L29.7 56.3 L31.2 57.1 L32.8 57.9 L34.4 58.7 L35.9 59.5 L37.5 60.2 L39 61 L40.6 61.8 L42.2 62.6 L43.7 63.4 L45.3 64.1 L46.8 64.9 L48.4 65.7 L50 66.5 L51.5 67.3 L53.1 68 L54.6 68.8 L56.2 69.6 L57.8 70.4 L59.3 71.2 L60.9 71.9 L62.4 72.7 L64 73.5 L65.6 74.3 L67.1 75.1 L68.7 75.8 L70.2 76.6 L71.8 77.4 L73.4 78.2 L74.9 79 L76.5 79.7 L78 80.5 L79.6 81.3 L81.2 82.1 L82.7 82.9 L84.3 83.6 L85.8 84.4 L87.4 85.2 L89 86 L90.5 86.8 L92.1 87.5 L93.6 88.3 L95.2 89.1 L96.8 89.9 L98.3 90.7 L99.9 91.4 L101.4 92.2 L103 93 L104.6 93.8 L106.1 94.6 L107.7 95.3 L109.2 96.1 L110.8 96.9 L112.4 97.7 L113.9 98.5 L115.5 99.2 L117 100 L118.6 100.8 L120.2 101.6 L121.7 102.4 L123.3 103.1 L124.8 103.9 L126.4 104.7 L128 105.5 L129.5 106.3 L131.1 107 L132.6 107.8 L134.2 108.6 L135.8 109.4 L137.3 110.2 L138.9 110.9 L140.4 111.7 L142 112.5 L143.6 113.3 L145.1 114.1 L146.7 114.8 L148.2 115.6 L149.8 116.4 L151.4 117.2 L152.9 118 L154.5 118.7 L156 119.5 L157.6 120.3 L159.2 121.1 L160.7 121.9 L162.3 122.6 L163.8 123.4 L165.4 124.2 L167 125 L168.5 125.8 L170.1 126.5 L171.6 127.3 L173.2 128.1 L174.8 128.9 L176.3 129.7 L177.9 130.4 L179.4 131.2 L181 132 L182.6 132.8 L184.1 133.6 L185.7 134.3 L187.2 135.1 L188.8 135.9 L190.4 136.7 L191.9 137.5 L193.5 138.2 L195 139 L196.6 139.8 L198.2 140.6 L199.7 141.4 L201.3 142.1 L202.8 142.9 L204.4 143.7 L206 144.5 L207.5 145.3 L209.1 146 L210.6 146.8 L212.2 147.6 L213.8 148.4 L215.3 149.2 L216.9 149.9 L218.4 150.7 L220 151.5 L221.6 152.3 L223.1 153.1 L224.7 153.8 L226.2 154.6 L227.8 155.4 L229.4 156.2 L230.9 157 L232.5 157.7 L234 158.5 L235.6 159.3 L237.2 160.1 L238.7 160.9 L240.3 161.6 L241.8 162.4 L243.4 163.2 L245 164 L246.5 164.8 L248.1 165.5 L249.6 166.3 L251.2 167.1 L252.8 167.9 L254.3 168.7 L255.9 169.4 L257.4 170.2 L259 171 L260.6 171.8 L262.1 172.6 L263.7 173.3 L265.2 174.1 L266.8 174.9 L268.4 175.7 L269.9 176.5 L271.5 177.2 L273 178 L274.6 178.8 L276.2 179.6 L277.7 180.4 L279.3 181.1 L280.8 181.9 L282.4 182.7 L284 183.5 L285.5 184.3 L287.1 185 L288.6 185.8 L290.2 186.6 L291.8 187.4 L293.3 188.2 L294.9 188.9 L296.4 189.7 L298 190.5 L299.6 191.3 L301.1 192.1 L302.7 192.8 L304.2 193.6 L305.8 194.4 L307.4 195.2 L308.9 196 L310.5 196.7 L312 197.5 L313.6 198.3 L315.2 199.1 L316.7 199.9 L318.3 200.6 L319.8 201.4 L321.4 202.2 L323 203 L324.5 203.8 L326.1 204.5 L327.6 205.3 L329.2 206.1 L330.8 206.9 L332.3 207.7 L333.9 208.4 L335.4 209.2 L337 210 \" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"103\" cy=\"93\" r=\"5\" fill=\"#b31942\"/><text x=\"83\" y=\"81\" font-weight=\"700\">(−2, 5)</text><circle cx=\"259\" cy=\"171\" r=\"5\" fill=\"#b31942\"/><text x=\"263\" y=\"159\" font-weight=\"700\">(4, 2)</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "In the circle, inscribed angle ABC measures 35°. What is the measure of the highlighted arc AC?",
+  "choices": [
+   "35°",
+   "17.5°",
+   "70°",
+   "145°"
+  ],
+  "answer": 2,
+  "explanation": "An inscribed angle is half of its intercepted arc, so arc AC = 2 × 35° = 70°.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 240\" width=\"260\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"130\" cy=\"120\" r=\"90\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"40\" y1=\"120\" x2=\"203.7\" y2=\"68.4\" stroke=\"#0a1f44\" stroke-width=\"3\" /><line x1=\"40\" y1=\"120\" x2=\"203.7\" y2=\"171.6\" stroke=\"#0a1f44\" stroke-width=\"3\" /><path d=\"M203.7 68.4 A90 90 0 0 1 203.7 171.6\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"5\"/><path d=\"M72.4 130.2 A34 34 0 0 0 72.4 109.8\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"80\" y=\"125\" >35°</text><text x=\"209.7\" y=\"62.4\" font-weight=\"700\">A</text><text x=\"209.7\" y=\"187.6\" font-weight=\"700\">C</text><text x=\"22\" y=\"125\" font-weight=\"700\">B</text><circle cx=\"203.7\" cy=\"68.4\" r=\"4\" fill=\"#222\"/><circle cx=\"40\" cy=\"120\" r=\"4\" fill=\"#222\"/><circle cx=\"203.7\" cy=\"171.6\" r=\"4\" fill=\"#222\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "The graph of f(x) = a · bˣ passes through the points shown. What is the value of b?",
+  "choices": [
+   "3",
+   "9",
+   "2",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "f(0) = a = 2. f(2) = 2b² = 18, so b² = 9 and b = 3 (b > 0).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 320\" width=\"240\" height=\"320\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"25\" y1=\"295\" x2=\"25\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"53\" y1=\"295\" x2=\"53\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"81\" y1=\"295\" x2=\"81\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"109\" y1=\"295\" x2=\"109\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"137\" y1=\"295\" x2=\"137\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"165\" y1=\"295\" x2=\"165\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"295\" x2=\"165\" y2=\"295\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"267\" x2=\"165\" y2=\"267\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"239\" x2=\"165\" y2=\"239\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"211\" x2=\"165\" y2=\"211\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"183\" x2=\"165\" y2=\"183\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"155\" x2=\"165\" y2=\"155\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"127\" x2=\"165\" y2=\"127\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"99\" x2=\"165\" y2=\"99\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"71\" x2=\"165\" y2=\"71\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"43\" x2=\"165\" y2=\"43\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"15\" x2=\"165\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"295\" x2=\"173\" y2=\"295\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"81\" y1=\"295\" x2=\"81\" y2=\"7\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"25\" y=\"313\" text-anchor=\"middle\" font-size=\"13\">−2</text><text x=\"53\" y=\"313\" text-anchor=\"middle\" font-size=\"13\">−1</text><text x=\"109\" y=\"313\" text-anchor=\"middle\" font-size=\"13\">1</text><text x=\"137\" y=\"313\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"165\" y=\"313\" text-anchor=\"middle\" font-size=\"13\">3</text><text x=\"76\" y=\"272\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"76\" y=\"244\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"76\" y=\"216\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"76\" y=\"188\" text-anchor=\"end\" font-size=\"13\">8</text><text x=\"76\" y=\"160\" text-anchor=\"end\" font-size=\"13\">10</text><text x=\"76\" y=\"132\" text-anchor=\"end\" font-size=\"13\">12</text><text x=\"76\" y=\"104\" text-anchor=\"end\" font-size=\"13\">14</text><text x=\"76\" y=\"76\" text-anchor=\"end\" font-size=\"13\">16</text><text x=\"76\" y=\"48\" text-anchor=\"end\" font-size=\"13\">18</text><text x=\"76\" y=\"20\" text-anchor=\"end\" font-size=\"13\">20</text><text x=\"76\" y=\"312\" text-anchor=\"end\" font-size=\"13\">0</text><text x=\"175\" y=\"300\" font-style=\"italic\">x</text><text x=\"81\" y=\"13\" text-anchor=\"middle\" ></text><text x=\"87\" y=\"27\" font-style=\"italic\">y</text><path d=\"M25 291.9 L25.7 291.8 L26.4 291.7 L27.1 291.6 L27.8 291.5 L28.5 291.4 L29.2 291.3 L29.9 291.2 L30.6 291.1 L31.3 291 L32 290.9 L32.7 290.8 L33.4 290.7 L34.1 290.6 L34.8 290.4 L35.5 290.3 L36.2 290.2 L36.9 290 L37.6 289.9 L38.3 289.8 L39 289.6 L39.7 289.5 L40.4 289.3 L41.1 289.1 L41.8 289 L42.5 288.8 L43.2 288.6 L43.9 288.5 L44.6 288.3 L45.3 288.1 L46 287.9 L46.7 287.7 L47.4 287.5 L48.1 287.3 L48.8 287.1 L49.5 286.9 L50.2 286.6 L50.9 286.4 L51.6 286.2 L52.3 285.9 L53 285.7 L53.7 285.4 L54.4 285.1 L55.1 284.9 L55.8 284.6 L56.5 284.3 L57.2 284 L57.9 283.7 L58.6 283.4 L59.3 283 L60 282.7 L60.7 282.4 L61.4 282 L62.1 281.7 L62.8 281.3 L63.5 280.9 L64.2 280.5 L64.9 280.1 L65.6 279.7 L66.3 279.3 L67 278.8 L67.7 278.4 L68.4 277.9 L69.1 277.4 L69.8 277 L70.5 276.5 L71.2 275.9 L71.9 275.4 L72.6 274.9 L73.3 274.3 L74 273.7 L74.7 273.1 L75.4 272.5 L76.1 271.9 L76.8 271.3 L77.5 270.6 L78.2 269.9 L78.9 269.2 L79.6 268.5 L80.3 267.8 L81 267 L81.7 266.2 L82.4 265.4 L83.1 264.6 L83.8 263.7 L84.5 262.9 L85.2 262 L85.9 261.1 L86.6 260.1 L87.3 259.1 L88 258.1 L88.7 257.1 L89.4 256.1 L90.1 255 L90.8 253.9 L91.5 252.7 L92.2 251.5 L92.9 250.3 L93.6 249.1 L94.3 247.8 L95 246.5 L95.7 245.2 L96.4 243.8 L97.1 242.3 L97.8 240.9 L98.5 239.4 L99.2 237.8 L99.9 236.2 L100.6 234.6 L101.3 232.9 L102 231.2 L102.7 229.4 L103.4 227.6 L104.1 225.7 L104.8 223.8 L105.5 221.8 L106.2 219.7 L106.9 217.6 L107.6 215.5 L108.3 213.3 L109 211 L109.7 208.7 L110.4 206.3 L111.1 203.8 L111.8 201.2 L112.5 198.6 L113.2 196 L113.9 193.2 L114.6 190.4 L115.3 187.4 L116 184.4 L116.7 181.4 L117.4 178.2 L118.1 175 L118.8 171.6 L119.5 168.2 L120.2 164.6 L120.9 161 L121.6 157.3 L122.3 153.4 L123 149.5 L123.7 145.5 L124.4 141.3 L125.1 137 L125.8 132.6 L126.5 128.1 L127.2 123.4 L127.9 118.7 L128.6 113.8 L129.3 108.7 L130 103.5 L130.7 98.2 L131.4 92.7 L132.1 87.1 L132.8 81.3 L133.5 75.3 L134.2 69.2 L134.9 62.9 L135.6 56.5 L136.3 49.8 L137 43 L137.7 36 L138.4 28.8 L139.1 21.4 \" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"81\" cy=\"267\" r=\"5\" fill=\"#b31942\"/><text x=\"89\" y=\"285\" font-weight=\"700\">(0, 2)</text><circle cx=\"137\" cy=\"43\" r=\"5\" fill=\"#b31942\"/><text x=\"147\" y=\"48\" font-weight=\"700\">(2, 18)</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Students were asked whether they prefer cats or dogs. A student who prefers dogs is chosen at random. What is the probability that the student is in grade 10?",
+  "choices": [
+   "25/43",
+   "25/40",
+   "25/70",
+   "18/43"
+  ],
+  "answer": 0,
+  "explanation": "There are 18 + 25 = 43 students who prefer dogs, and 25 of them are in grade 10.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 156\" width=\"372\" height=\"156\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"10\" y=\"10\" width=\"88\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\"></text><rect x=\"98\" y=\"10\" width=\"88\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"142\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">Cats</text><rect x=\"186\" y=\"10\" width=\"88\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"230\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">Dogs</text><rect x=\"274\" y=\"10\" width=\"88\" height=\"34\" fill=\"#dbe4f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"318\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">Total</text><rect x=\"10\" y=\"44\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"66\" text-anchor=\"middle\" font-weight=\"700\">Grade 9</text><rect x=\"98\" y=\"44\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"142\" y=\"66\" text-anchor=\"middle\" >12</text><rect x=\"186\" y=\"44\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"230\" y=\"66\" text-anchor=\"middle\" >18</text><rect x=\"274\" y=\"44\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"318\" y=\"66\" text-anchor=\"middle\" >30</text><rect x=\"10\" y=\"78\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"100\" text-anchor=\"middle\" font-weight=\"700\">Grade 10</text><rect x=\"98\" y=\"78\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"142\" y=\"100\" text-anchor=\"middle\" >15</text><rect x=\"186\" y=\"78\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"230\" y=\"100\" text-anchor=\"middle\" >25</text><rect x=\"274\" y=\"78\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"318\" y=\"100\" text-anchor=\"middle\" >40</text><rect x=\"10\" y=\"112\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"134\" text-anchor=\"middle\" font-weight=\"700\">Total</text><rect x=\"98\" y=\"112\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"142\" y=\"134\" text-anchor=\"middle\" >27</text><rect x=\"186\" y=\"112\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"230\" y=\"134\" text-anchor=\"middle\" >43</text><rect x=\"274\" y=\"112\" width=\"88\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"318\" y=\"134\" text-anchor=\"middle\" >70</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "In right triangle ABC, what is sin A?",
+  "choices": [
+   "7/25",
+   "24/25",
+   "7/24",
+   "24/7"
+  ],
+  "answer": 0,
+  "explanation": "sin A = opposite ÷ hypotenuse. The side opposite A is BC = 7 and the hypotenuse is 25.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 150\" width=\"330\" height=\"150\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"30,120 294,120 294,43\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polyline points=\"280,120 280,106 294,106\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"26\" y=\"140\" font-weight=\"700\">A</text><text x=\"300\" y=\"138\" font-weight=\"700\">C</text><text x=\"300\" y=\"39\" font-weight=\"700\">B</text><text x=\"162\" y=\"142\" text-anchor=\"middle\" >24</text><text x=\"302\" y=\"86.5\" >7</text><text x=\"156\" y=\"69.5\" text-anchor=\"middle\" >25</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which equation is represented by the graph?",
+  "choices": [
+   "y = |x − 1| + 2",
+   "y = |x + 2| + 1",
+   "y = |x + 1| + 2",
+   "y = −|x + 1| + 2"
+  ],
+  "answer": 2,
+  "explanation": "The V-shaped graph opens up with its vertex at (−1, 2), so y = |x + 1| + 2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 274\" width=\"310\" height=\"274\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"25\" y1=\"249\" x2=\"25\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"51\" y1=\"249\" x2=\"51\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"77\" y1=\"249\" x2=\"77\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"103\" y1=\"249\" x2=\"103\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"129\" y1=\"249\" x2=\"129\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"155\" y1=\"249\" x2=\"155\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"181\" y1=\"249\" x2=\"181\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"207\" y1=\"249\" x2=\"207\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"233\" y1=\"249\" x2=\"233\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"259\" y1=\"249\" x2=\"259\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"285\" y1=\"249\" x2=\"285\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"249\" x2=\"285\" y2=\"249\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"223\" x2=\"285\" y2=\"223\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"197\" x2=\"285\" y2=\"197\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"171\" x2=\"285\" y2=\"171\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"145\" x2=\"285\" y2=\"145\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"119\" x2=\"285\" y2=\"119\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"93\" x2=\"285\" y2=\"93\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"67\" x2=\"285\" y2=\"67\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"41\" x2=\"285\" y2=\"41\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"15\" x2=\"285\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"223\" x2=\"293\" y2=\"223\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"181\" y1=\"249\" x2=\"181\" y2=\"7\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"25\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">−6</text><text x=\"77\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">−4</text><text x=\"129\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">−2</text><text x=\"233\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"285\" y=\"241\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"176\" y=\"176\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"176\" y=\"124\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"176\" y=\"72\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"176\" y=\"20\" text-anchor=\"end\" font-size=\"13\">8</text><text x=\"176\" y=\"240\" text-anchor=\"end\" font-size=\"13\">0</text><text x=\"295\" y=\"228\" font-style=\"italic\">x</text><text x=\"181\" y=\"13\" text-anchor=\"middle\" ></text><text x=\"187\" y=\"27\" font-style=\"italic\">y</text><path d=\"M25 41 L26.3 42.3 L27.6 43.6 L28.9 44.9 L30.2 46.2 L31.5 47.5 L32.8 48.8 L34.1 50.1 L35.4 51.4 L36.7 52.7 L38 54 L39.3 55.3 L40.6 56.6 L41.9 57.9 L43.2 59.2 L44.5 60.5 L45.8 61.8 L47.1 63.1 L48.4 64.4 L49.7 65.7 L51 67 L52.3 68.3 L53.6 69.6 L54.9 70.9 L56.2 72.2 L57.5 73.5 L58.8 74.8 L60.1 76.1 L61.4 77.4 L62.7 78.7 L64 80 L65.3 81.3 L66.6 82.6 L67.9 83.9 L69.2 85.2 L70.5 86.5 L71.8 87.8 L73.1 89.1 L74.4 90.4 L75.7 91.7 L77 93 L78.3 94.3 L79.6 95.6 L80.9 96.9 L82.2 98.2 L83.5 99.5 L84.8 100.8 L86.1 102.1 L87.4 103.4 L88.7 104.7 L90 106 L91.3 107.3 L92.6 108.6 L93.9 109.9 L95.2 111.2 L96.5 112.5 L97.8 113.8 L99.1 115.1 L100.4 116.4 L101.7 117.7 L103 119 L104.3 120.3 L105.6 121.6 L106.9 122.9 L108.2 124.2 L109.5 125.5 L110.8 126.8 L112.1 128.1 L113.4 129.4 L114.7 130.7 L116 132 L117.3 133.3 L118.6 134.6 L119.9 135.9 L121.2 137.2 L122.5 138.5 L123.8 139.8 L125.1 141.1 L126.4 142.4 L127.7 143.7 L129 145 L130.3 146.3 L131.6 147.6 L132.9 148.9 L134.2 150.2 L135.5 151.5 L136.8 152.8 L138.1 154.1 L139.4 155.4 L140.7 156.7 L142 158 L143.3 159.3 L144.6 160.6 L145.9 161.9 L147.2 163.2 L148.5 164.5 L149.8 165.8 L151.1 167.1 L152.4 168.4 L153.7 169.7 L155 171 L156.3 169.7 L157.6 168.4 L158.9 167.1 L160.2 165.8 L161.5 164.5 L162.8 163.2 L164.1 161.9 L165.4 160.6 L166.7 159.3 L168 158 L169.3 156.7 L170.6 155.4 L171.9 154.1 L173.2 152.8 L174.5 151.5 L175.8 150.2 L177.1 148.9 L178.4 147.6 L179.7 146.3 L181 145 L182.3 143.7 L183.6 142.4 L184.9 141.1 L186.2 139.8 L187.5 138.5 L188.8 137.2 L190.1 135.9 L191.4 134.6 L192.7 133.3 L194 132 L195.3 130.7 L196.6 129.4 L197.9 128.1 L199.2 126.8 L200.5 125.5 L201.8 124.2 L203.1 122.9 L204.4 121.6 L205.7 120.3 L207 119 L208.3 117.7 L209.6 116.4 L210.9 115.1 L212.2 113.8 L213.5 112.5 L214.8 111.2 L216.1 109.9 L217.4 108.6 L218.7 107.3 L220 106 L221.3 104.7 L222.6 103.4 L223.9 102.1 L225.2 100.8 L226.5 99.5 L227.8 98.2 L229.1 96.9 L230.4 95.6 L231.7 94.3 L233 93 L234.3 91.7 L235.6 90.4 L236.9 89.1 L238.2 87.8 L239.5 86.5 L240.8 85.2 L242.1 83.9 L243.4 82.6 L244.7 81.3 L246 80 L247.3 78.7 L248.6 77.4 L249.9 76.1 L251.2 74.8 L252.5 73.5 L253.8 72.2 L255.1 70.9 L256.4 69.6 L257.7 68.3 L259 67 L260.3 65.7 L261.6 64.4 L262.9 63.1 L264.2 61.8 L265.5 60.5 L266.8 59.2 L268.1 57.9 L269.4 56.6 L270.7 55.3 L272 54 L273.3 52.7 L274.6 51.4 L275.9 50.1 L277.2 48.8 L278.5 47.5 L279.8 46.2 L281.1 44.9 L282.4 43.6 L283.7 42.3 L285 41 \" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "The circle has a radius of 6. What is the area of the shaded sector?",
+  "choices": [
+   "4π",
+   "36π",
+   "24π",
+   "12π"
+  ],
+  "answer": 3,
+  "explanation": "The sector is 120/360 = 1/3 of the circle. (1/3) × π × 6² = 12π.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 230\" width=\"240\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"120\" cy=\"115\" r=\"90\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M120 115 L120 25 A90 90 0 0 1 197.9 160 Z\" fill=\"#dbe4f0\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M140.8 127 A24 24 0 0 0 120 91\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"146\" y=\"93\" >120°</text><text x=\"98\" y=\"75\" text-anchor=\"middle\">6</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the midpoint of segment AB?",
+  "choices": [
+   "(4, 3)",
+   "(1, 2)",
+   "(2, 1)",
+   "(−4, −3)"
+  ],
+  "answer": 1,
+  "explanation": "Average the coordinates: ((−3 + 5) ÷ 2, (−1 + 5) ÷ 2) = (1, 2).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 300\" width=\"362\" height=\"300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"25\" y1=\"275\" x2=\"25\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"51\" y1=\"275\" x2=\"51\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"77\" y1=\"275\" x2=\"77\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"103\" y1=\"275\" x2=\"103\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"129\" y1=\"275\" x2=\"129\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"155\" y1=\"275\" x2=\"155\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"181\" y1=\"275\" x2=\"181\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"207\" y1=\"275\" x2=\"207\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"233\" y1=\"275\" x2=\"233\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"259\" y1=\"275\" x2=\"259\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"285\" y1=\"275\" x2=\"285\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"311\" y1=\"275\" x2=\"311\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"337\" y1=\"275\" x2=\"337\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"275\" x2=\"337\" y2=\"275\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"249\" x2=\"337\" y2=\"249\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"223\" x2=\"337\" y2=\"223\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"197\" x2=\"337\" y2=\"197\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"171\" x2=\"337\" y2=\"171\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"145\" x2=\"337\" y2=\"145\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"119\" x2=\"337\" y2=\"119\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"93\" x2=\"337\" y2=\"93\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"67\" x2=\"337\" y2=\"67\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"41\" x2=\"337\" y2=\"41\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"15\" x2=\"337\" y2=\"15\" stroke=\"#ddd\" stroke-width=\"1\" /><line x1=\"25\" y1=\"197\" x2=\"345\" y2=\"197\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"155\" y1=\"275\" x2=\"155\" y2=\"7\" stroke=\"#222\" stroke-width=\"2\" /><text x=\"51\" y=\"215\" text-anchor=\"middle\" font-size=\"13\">−4</text><text x=\"103\" y=\"215\" text-anchor=\"middle\" font-size=\"13\">−2</text><text x=\"207\" y=\"215\" text-anchor=\"middle\" font-size=\"13\">2</text><text x=\"259\" y=\"215\" text-anchor=\"middle\" font-size=\"13\">4</text><text x=\"311\" y=\"215\" text-anchor=\"middle\" font-size=\"13\">6</text><text x=\"150\" y=\"254\" text-anchor=\"end\" font-size=\"13\">−2</text><text x=\"150\" y=\"150\" text-anchor=\"end\" font-size=\"13\">2</text><text x=\"150\" y=\"98\" text-anchor=\"end\" font-size=\"13\">4</text><text x=\"150\" y=\"46\" text-anchor=\"end\" font-size=\"13\">6</text><text x=\"150\" y=\"214\" text-anchor=\"end\" font-size=\"13\">0</text><text x=\"347\" y=\"202\" font-style=\"italic\">x</text><text x=\"155\" y=\"13\" text-anchor=\"middle\" ></text><text x=\"161\" y=\"27\" font-style=\"italic\">y</text><line x1=\"77\" y1=\"223\" x2=\"285\" y2=\"67\" stroke=\"#0a1f44\" stroke-width=\"3\" /><circle cx=\"77\" cy=\"223\" r=\"5\" fill=\"#b31942\"/><text x=\"67\" y=\"245\" font-weight=\"700\">A(−3, −1)</text><circle cx=\"285\" cy=\"67\" r=\"5\" fill=\"#b31942\"/><text x=\"255\" y=\"55\" font-weight=\"700\">B(5, 5)</text></svg>"
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the value of x if 2ˣ⁺¹ = 32?",
+  "choices": [
+   "5",
+   "16",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "32 = 2⁵, so x + 1 = 5 and x = 4."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the vertex of the parabola y = x² − 6x + 5?",
+  "choices": [
+   "(−3, −4)",
+   "(3, 5)",
+   "(6, 5)",
+   "(3, −4)"
+  ],
+  "answer": 3,
+  "explanation": "x = −b ÷ 2a = 6 ÷ 2 = 3. y = 9 − 18 + 5 = −4."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which is a factor of x² + 2x − 15?",
+  "choices": [
+   "x + 5",
+   "x − 5",
+   "x + 3",
+   "x − 15"
+  ],
+  "answer": 0,
+  "explanation": "x² + 2x − 15 = (x + 5)(x − 3)."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which expression is equal to (3 + 2i)(1 − i)? (i² = −1)",
+  "choices": [
+   "1 − i",
+   "5 + i",
+   "5 − i",
+   "3 − 2i"
+  ],
+  "answer": 2,
+  "explanation": "3 − 3i + 2i − 2i² = 3 − i + 2 = 5 − i."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the value of log₂ 64?",
+  "choices": [
+   "8",
+   "32",
+   "6",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "2⁶ = 64, so log₂ 64 = 6."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "If f(x) = 3x − 4 and g(x) = x², what is f(g(−2))?",
+  "choices": [
+   "100",
+   "8",
+   "−10",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "g(−2) = 4. f(4) = 3(4) − 4 = 8."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the inverse of f(x) = (x − 5)/2?",
+  "choices": [
+   "f⁻¹(x) = 2x − 5",
+   "f⁻¹(x) = (x + 5)/2",
+   "f⁻¹(x) = 2/(x − 5)",
+   "f⁻¹(x) = 2x + 5"
+  ],
+  "answer": 3,
+  "explanation": "Swap x and y: x = (y − 5)/2. Solve: y = 2x + 5."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What are all solutions of √(x + 7) = x − 5?",
+  "choices": [
+   "x = 2 only",
+   "x = 9 only",
+   "x = 2 and x = 9",
+   "no solution"
+  ],
+  "answer": 1,
+  "explanation": "Squaring gives x² − 11x + 18 = 0, so x = 2 or x = 9. Checking, x = 2 gives √9 = −3, which is false, so only x = 9 works."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "An investment of $2,000 earns 5% interest compounded once a year. Which expression gives its value after 6 years?",
+  "choices": [
+   "2000(0.05)⁶",
+   "2000(1 + 0.05 · 6)",
+   "2000(1.05)⁶",
+   "2000(1.5)⁶"
+  ],
+  "answer": 2,
+  "explanation": "Each year the value is multiplied by 1 + 0.05 = 1.05, for 6 years."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the sum of the first 10 terms of the arithmetic sequence 5, 11, 17, 23, …?",
+  "choices": [
+   "59",
+   "320",
+   "290",
+   "350"
+  ],
+  "answer": 1,
+  "explanation": "The 10th term is 5 + 9 × 6 = 59. Sum = 10 × (5 + 59) ÷ 2 = 320."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the remainder when x³ − 2x² + 4 is divided by x − 3?",
+  "choices": [
+   "13",
+   "−41",
+   "4",
+   "22"
+  ],
+  "answer": 0,
+  "explanation": "By the Remainder Theorem, the remainder is f(3) = 27 − 18 + 4 = 13."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "How many different 3-letter arrangements can be made from the letters A, B, C, D, E if no letter is repeated?",
+  "choices": [
+   "10",
+   "60",
+   "125",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "There are 5 choices for the first letter, 4 for the second, and 3 for the third: 5 × 4 × 3 = 60."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which equation has no real solutions?",
+  "choices": [
+   "x² − 4x − 5 = 0",
+   "x² + 4x + 4 = 0",
+   "x² − 5 = 0",
+   "x² + 4x + 5 = 0"
+  ],
+  "answer": 3,
+  "explanation": "Its discriminant is 4² − 4(1)(5) = −4, which is negative."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "In a 30°-60°-90° triangle, the shorter leg is 6 units long. How long is the hypotenuse?",
+  "choices": [
+   "6√3",
+   "6√2",
+   "3",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "In a 30°-60°-90° triangle, the hypotenuse is twice the shorter leg: 2 × 6 = 12."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which is the equation of a circle with center (2, −3) and radius 5?",
+  "choices": [
+   "(x + 2)² + (y − 3)² = 25",
+   "(x − 2)² + (y + 3)² = 5",
+   "(x − 2)² + (y + 3)² = 25",
+   "(x − 2)² + (y − 3)² = 25"
+  ],
+  "answer": 2,
+  "explanation": "The form is (x − h)² + (y − k)² = r² with h = 2, k = −3, r = 5."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "A data set has a mean of 40 and a standard deviation of 6. What value is 2 standard deviations above the mean?",
+  "choices": [
+   "46",
+   "48",
+   "52",
+   "80"
+  ],
+  "answer": 2,
+  "explanation": "40 + 2 × 6 = 52."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which expression is equivalent to x^(3/2) · x^(1/2) for x > 0?",
+  "choices": [
+   "x^(3/4)",
+   "x³",
+   "x²",
+   "x^(1/2)"
+  ],
+  "answer": 2,
+  "explanation": "Add the exponents: 3/2 + 1/2 = 2, so the product is x²."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the slope of the line 3x − 2y = 8?",
+  "choices": [
+   "−3/2",
+   "2/3",
+   "−4",
+   "3/2"
+  ],
+  "answer": 3,
+  "explanation": "Solve for y: y = (3/2)x − 4, so the slope is 3/2."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which line is perpendicular to y = 4x − 1?",
+  "choices": [
+   "y = 4x + 3",
+   "y = −4x + 3",
+   "y = (1/4)x + 3",
+   "y = −(1/4)x + 3"
+  ],
+  "answer": 3,
+  "explanation": "Perpendicular slopes are negative reciprocals. The negative reciprocal of 4 is −1/4."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What are the solutions of |2x − 3| = 11?",
+  "choices": [
+   "x = 7 only",
+   "x = −7 or x = 4",
+   "x = 4 or x = −4",
+   "x = 7 or x = −4"
+  ],
+  "answer": 3,
+  "explanation": "2x − 3 = 11 gives x = 7, and 2x − 3 = −11 gives x = −4."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "A cone has a radius of 3 cm and a height of 4 cm. What is its volume?",
+  "choices": [
+   "36π cm³",
+   "15π cm³",
+   "12π cm³",
+   "4π cm³"
+  ],
+  "answer": 2,
+  "explanation": "V = (1/3)πr²h = (1/3)π(9)(4) = 12π cm³."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the domain of f(x) = √(x − 4)?",
+  "choices": [
+   "x > 4",
+   "x ≥ −4",
+   "all real numbers",
+   "x ≥ 4"
+  ],
+  "answer": 3,
+  "explanation": "The expression under the square root cannot be negative: x − 4 ≥ 0, so x ≥ 4."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "If sin θ = 3/5 and θ is an acute angle, what is tan θ?",
+  "choices": [
+   "3/4",
+   "4/3",
+   "4/5",
+   "5/3"
+  ],
+  "answer": 0,
+  "explanation": "cos θ = 4/5 (from a 3-4-5 right triangle), so tan θ = (3/5) ÷ (4/5) = 3/4."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "A fair coin is tossed 3 times. What is the probability of getting exactly 2 heads?",
+  "choices": [
+   "3/8",
+   "1/4",
+   "1/2",
+   "2/3"
+  ],
+  "answer": 0,
+  "explanation": "There are 8 equally likely outcomes, and 3 of them (HHT, HTH, THH) have exactly 2 heads."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "What is the solution of the system?\n2x + 3y = 12\nx − y = 1",
+  "choices": [
+   "(2, 3)",
+   "(3, 2)",
+   "(0, 4)",
+   "(5, 4)"
+  ],
+  "answer": 1,
+  "explanation": "From x − y = 1, x = y + 1. Then 2(y + 1) + 3y = 12, so 5y = 10, y = 2, and x = 3."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "A substance has a half-life of 8 days. What fraction of a sample remains after 24 days?",
+  "choices": [
+   "1/3",
+   "1/8",
+   "1/6",
+   "1/16"
+  ],
+  "answer": 1,
+  "explanation": "24 days is 3 half-lives: (1/2)³ = 1/8."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "math",
+  "difficulty": 5,
+  "stem": "Which expression is equivalent to (2x − 3)²?",
+  "choices": [
+   "4x² − 9",
+   "4x² − 12x + 9",
+   "4x² + 9",
+   "4x² − 6x + 9"
+  ],
+  "answer": 1,
+  "explanation": "(2x − 3)(2x − 3) = 4x² − 6x − 6x + 9 = 4x² − 12x + 9."
+ }
+]

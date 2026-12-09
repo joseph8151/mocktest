@@ -139,6 +139,62 @@ EXAMS.KR_MATH = {
   ],
 };
 
+/* ---------- Round N exams (2026-12). Half-length mocks unless noted; scores are estimates on each test's own scale. ---------- */
+EXAMS.TOSEL = { // 국제토셀 — Korean kids' English proficiency test (shown in the 국내 tab)
+  title: 'TOSEL 스타일 모의고사', category: 'kr', kr: 'tosel', adaptive: false,
+  sections: [
+    { key: 'listening', name: 'Listening & Speaking', n: 15, minutes: 15 },
+    { key: 'reading', name: 'Reading & Writing', n: 15, minutes: 25 },
+  ],
+};
+EXAMS.KHIST = { // 한국사능력검정시험: 기본 4지선다 · 심화 5지선다, 100점 만점 급수 판정
+  title: '한국사능력검정 스타일 모의고사', category: 'kr', kr: 'khist', adaptive: false,
+  sections: [{ key: 'history', name: '한국사', n: 25, minutes: 40 }],
+};
+EXAMS.AMC8 = { title: 'AMC 8 스타일 모의고사', adaptive: false, amc: 8, sections: [{ key: 'math', name: 'AMC 8 Problems', n: 25, minutes: 40 }] };
+EXAMS.AMC10 = { title: 'AMC 10 스타일 모의고사', adaptive: false, amc: 10, sections: [{ key: 'math', name: 'AMC 10 Problems', n: 25, minutes: 75 }] };
+EXAMS.NNAT = { title: 'NNAT 스타일 모의고사', adaptive: false, ability: { sd: 15, lo: 40, hi: 160, label: 'NAI' }, sections: [{ key: 'nonverbal', name: 'Nonverbal Ability', n: 24, minutes: 15 }] };
+EXAMS.OLSAT = {
+  title: 'OLSAT 스타일 모의고사', adaptive: false, ability: { sd: 16, lo: 50, hi: 150, label: 'SAI' },
+  sections: [
+    { key: 'verbal', name: 'Verbal', n: 20, minutes: 15 },
+    { key: 'nonverbal', name: 'Nonverbal', n: 20, minutes: 15 },
+  ],
+};
+EXAMS.STAR = {
+  title: 'Star 스타일 진단평가', adaptive: true, growth: 'star',
+  sections: [
+    { key: 'reading', name: 'Star Reading', n: 24, minutes: 20 },
+    { key: 'math', name: 'Star Math', n: 24, minutes: 25 },
+  ],
+};
+EXAMS.IREADY = {
+  title: 'i-Ready 스타일 진단평가', adaptive: true, growth: 'iready',
+  sections: [
+    { key: 'reading', name: 'Reading', n: 24, minutes: 30 },
+    { key: 'math', name: 'Mathematics', n: 24, minutes: 30 },
+  ],
+};
+EXAMS.HSPT = {
+  title: 'HSPT 스타일 모의고사', adaptive: false, scaled: { min: 200, max: 800, total: 'mean' },
+  sections: [
+    { key: 'verbal', name: 'Verbal Skills', n: 20, minutes: 10 },
+    { key: 'quantitative', name: 'Quantitative Skills', n: 20, minutes: 15 },
+    { key: 'reading', name: 'Reading', n: 20, minutes: 17 },
+    { key: 'math', name: 'Mathematics', n: 20, minutes: 20 },
+    { key: 'language', name: 'Language', n: 20, minutes: 16 },
+  ],
+};
+EXAMS.ACT = { // enhanced ACT (2025+): Composite = English · Math · Reading; Science reported separately and in STEM
+  title: 'ACT 스타일 모의고사', adaptive: false, scaled: { min: 1, max: 36, total: 'act' },
+  sections: [
+    { key: 'english', name: 'English', n: 25, minutes: 18 },
+    { key: 'math', name: 'Math', n: 23, minutes: 25 },
+    { key: 'reading', name: 'Reading', n: 18, minutes: 20 },
+    { key: 'science', name: 'Science', n: 18, minutes: 20 },
+  ],
+};
+
 /**
  * Levels / grade bands. The bank is tagged by difficulty (1-5), not by grade, so a level selects a difficulty window
  * (and, where the real test reports on a different scale per level, that scale). Windows widen automatically when a
@@ -162,6 +218,18 @@ EXAMS.KR_KOR.levels = [7, 8, 9, 10, 11, 12].map((age, i) => L(`a${age}`, `${age}
 EXAMS.KR_MATH.levels = [7, 8, 9, 10, 11, 12].map((age, i) => L(`a${age}`, `${age}세 수학 레테`, KR_GRADE[age], i + 1, i + 1, { age, cap: 6 }));
 EXAMS.WIDA.levels = [L('g1', 'Grade 1', '1학년', 1, 2), L('g23', 'Grades 2–3', '2–3학년', 1, 3), L('g45', 'Grades 4–5', '4–5학년', 2, 4), L('g68', 'Grades 6–8', '6–8학년', 2, 5), L('g912', 'Grades 9–12', '9–12학년', 3, 5)];
 
+const GRADE_LEVELS = (g) => L(g === 0 ? 'k' : `g${g}`, g === 0 ? 'Kindergarten' : `Grade ${g}`, g === 0 ? '유치원(K)' : `${g}학년`, ...MAPW[g]);
+EXAMS.STAR.levels = MAPW.map((_, g) => GRADE_LEVELS(g));
+EXAMS.IREADY.levels = MAPW.map((_, g) => GRADE_LEVELS(g));
+EXAMS.TOSEL.levels = [L('ps', 'Pre-Starter', '초등 1–2학년', 1, 2, { cap: 6 }), L('st', 'Starter', '초등 3–4학년', 2, 3, { cap: 6 }), L('ba', 'Basic', '초등 5–6학년', 3, 4, { cap: 6 }), L('ju', 'Junior', '중학생', 4, 5, { cap: 6 }), L('hj', 'High Junior', '고등학생', 5, 6, { cap: 6 })];
+EXAMS.KHIST.levels = [L('basic', '기본 (4–6급)', '초등 고학년–중학생', 1, 2, { cap: 2, grades3: ['4급', '5급', '6급'] }), L('adv', '심화 (1–3급)', '고등학생–성인', 3, 4, { cap: 4, grades3: ['1급', '2급', '3급'] })];
+EXAMS.AMC8.levels = [L('std', 'AMC 8', '8학년 이하', 1, 3, { cap: 3 })];
+EXAMS.AMC10.levels = [L('std', 'AMC 10', '10학년 이하', 1, 3, { cap: 3 })];
+EXAMS.NNAT.levels = [L('ab', 'Level A–B', '유치원–1학년', 1, 2), L('cd', 'Level C–D', '2–5학년', 2, 3), L('ef', 'Level E–F', '6–9학년', 3, 4), L('g', 'Level G', '10–12학년', 4, 5)];
+EXAMS.OLSAT.levels = [L('ab', 'Level A–B', '유치원–1학년', 1, 2), L('cd', 'Level C–D', '2–3학년', 2, 3), L('ef', 'Level E–F', '4–8학년', 3, 4), L('g', 'Level G', '9–12학년', 4, 5)];
+EXAMS.HSPT.levels = [L('std', 'HSPT', '8학년 (9학년 입학)', 1, 3, { cap: 3 })];
+EXAMS.ACT.levels = [L('std', 'ACT', '10–12학년', 1, 3, { cap: 3 })];
+
 /** Resolve a level key (falls back to the middle level). */
 export function getLevel(examType, key) {
   const lv = EXAMS[examType]?.levels || [];
@@ -173,13 +241,13 @@ export function levelForGrade(examType, grade) {
   if (!lv.length || !grade) return null;
   const g = /^\s*(k|kg|kinder(garten)?|유치원)\b/i.test(grade) ? 0 : parseInt(String(grade).replace(/[^0-9]/g, ''), 10);
   if (Number.isNaN(g)) return null;
-  if (examType === 'MAP') return g === 0 ? 'k' : `g${Math.min(12, Math.max(1, g))}`;
-  if (EXAMS[examType]?.category === 'kr') { // "9세" → age 9; "초3"/"3학년"/"G3" → age grade+7 (Korean school age)
+  if (examType === 'MAP' || examType === 'STAR' || examType === 'IREADY') return g === 0 ? 'k' : `g${Math.min(12, Math.max(1, g))}`;
+  if (EXAMS[examType]?.category === 'kr' && lv[0].age) { // "9세" → age 9; "초3"/"3학년"/"G3" → age grade+7 (Korean school age)
     const age = /세/.test(grade) ? g : g === 0 ? 7 : g + 7;
     const ok = lv.find((l) => l.age === age) || (age < lv[0].age ? lv[0] : lv[lv.length - 1]);
     return ok.key;
   }
-  const ranges = { CAT4: [2, 5, 7, 12], COGAT: [2, 5, 8, 12], SCAT: [3, 5, 12], SSAT: [4, 7, 12], ISEE: [4, 6, 12], SAT: [9, 10, 12], TOEFLJ: [4, 6, 12], TOEICB: [12], WIDA: [1, 3, 5, 8, 12] }[examType] || [];
+  const ranges = { CAT4: [2, 5, 7, 12], COGAT: [2, 5, 8, 12], SCAT: [3, 5, 12], SSAT: [4, 7, 12], ISEE: [4, 6, 12], SAT: [9, 10, 12], TOEFLJ: [4, 6, 12], TOEICB: [12], WIDA: [1, 3, 5, 8, 12], TOSEL: [2, 4, 6, 9, 12], KHIST: [8, 12], NNAT: [1, 5, 9, 12], OLSAT: [1, 3, 8, 12] }[examType] || [];
   const i = ranges.findIndex((max) => g <= max);
   return lv[i === -1 ? lv.length - 1 : i]?.key || null;
 }

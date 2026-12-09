@@ -5,15 +5,17 @@ import { buildReport } from './exams.js';
 import { sha256hex, now } from '../lib/util.js';
 import { clientIp, rateLimited, tooMany, audit } from '../lib/security.js';
 import { audioIndex, audioUrl } from '../lib/listening.js';
+import { readyExams } from './shop.js';
 
 const app = new Hono();
 
-app.get('/exam-info', (c) => c.json({
-  exams: Object.entries(EXAMS).map(([type, e]) => ({
+// exams whose bank is still under review stay unlisted (same gate as the shop)
+app.get('/exam-info', async (c) => { const ready = await readyExams(c.env); return c.json({
+  exams: Object.entries(EXAMS).filter(([type]) => ready.has(type)).map(([type, e]) => ({
     type, title: e.title, adaptive: !!e.adaptive, category: e.category || 'us', levels: e.levels || [],
     sections: e.sections.map((s) => ({ key: s.key, name: s.name, n: s.n, minutes: s.minutes, manual: !!s.manual })),
   })),
-}));
+}); });
 
 // The free sample only ever shows and grades the sample pool (ids ending in '0' or '8'); paid attempts never use those questions,
 // so revealing sample answers cannot leak answers of a paid test.
@@ -22,7 +24,7 @@ const publicQ = (q, aud) => ({ id: q.id, section: q.section, listening: /listen/
 /** 5 auto-graded questions: one per difficulty band (1..5 where available) from the exam's graded sections. */
 app.get('/sample/:exam', async (c) => {
   const exam = c.req.param('exam').toUpperCase();
-  if (!EXAMS[exam]) return c.json({ error: 'unknown exam' }, 404);
+  if (!EXAMS[exam] || !(await readyExams(c.env)).has(exam)) return c.json({ error: 'unknown exam' }, 404);
   const secs = EXAMS[exam].sections.filter((s) => !s.manual).map((s) => s.key);
   const { results } = await c.env.DB.prepare(
     `SELECT * FROM questions WHERE exam_type=? AND kind='mcq' AND active=1 AND substr(id,-1) IN ('0','8') AND section IN (${secs.map(() => '?').join(',')}) ORDER BY RANDOM() LIMIT 400`).bind(exam, ...secs).all();

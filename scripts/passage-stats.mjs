@@ -25,7 +25,7 @@ const valid = (it) => {
   const kind = it.kind || 'mcq';
   if (kind === 'text') return !it.choices || it.choices.length === 0;
   if (kind === 'num') return Array.isArray(it.choices) && it.choices.length >= 1 && it.choices.every((c) => /^-?\d+(\.\d+)?$|^-?\d+\/\d+$/.test(String(c).trim()));
-  return Array.isArray(it.choices) && it.choices.length === 4 && new Set(it.choices.map(String)).size === 4 && Number.isInteger(it.answer) && it.answer >= 0 && it.answer < 4
+  return Array.isArray(it.choices) && it.choices.length >= 3 && it.choices.length <= 5 && new Set(it.choices.map(String)).size === it.choices.length && Number.isInteger(it.answer) && it.answer >= 0 && it.answer < it.choices.length
     && (!it.image_svg || /^<svg[\s\S]*viewBox=/.test(it.image_svg));
 };
 const bad = items.map((it, i) => [i, it]).filter(([, it]) => !valid(it));

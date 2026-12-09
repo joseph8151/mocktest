@@ -1,0 +1,4457 @@
+[
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word is an animal?",
+    "choices": [
+      "rabbit",
+      "spoon",
+      "chair",
+      "window"
+    ],
+    "answer": 0,
+    "explanation": "rabbit(토끼)만 동물이고 나머지는 물건입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word is a color?",
+    "choices": [
+      "table",
+      "happy",
+      "seven",
+      "green"
+    ],
+    "answer": 3,
+    "explanation": "green(초록색)이 색깔을 나타내는 단어입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word is a number?",
+    "choices": [
+      "nose",
+      "night",
+      "nine",
+      "name"
+    ],
+    "answer": 2,
+    "explanation": "nine(9)이 숫자입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which one is a fruit?",
+    "choices": [
+      "carrot",
+      "grape",
+      "bread",
+      "milk"
+    ],
+    "answer": 1,
+    "explanation": "grape(포도)가 과일입니다. carrot은 채소입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word is a part of the body?",
+    "choices": [
+      "hat",
+      "hand",
+      "house",
+      "hen"
+    ],
+    "answer": 1,
+    "explanation": "hand(손)가 몸의 한 부분입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word does NOT belong?",
+    "choices": [
+      "pencil",
+      "cat",
+      "dog",
+      "duck"
+    ],
+    "answer": 0,
+    "explanation": "cat, dog, duck은 동물이지만 pencil은 학용품입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word does NOT belong?",
+    "choices": [
+      "red",
+      "blue",
+      "yellow",
+      "banana"
+    ],
+    "answer": 3,
+    "explanation": "red, blue, yellow는 색깔이지만 banana는 과일입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word does NOT belong?",
+    "choices": [
+      "one",
+      "three",
+      "sock",
+      "ten"
+    ],
+    "answer": 2,
+    "explanation": "one, three, ten은 숫자이고 sock(양말)은 옷입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Choose the word that is the opposite of \"big.\"",
+    "choices": [
+      "tall",
+      "long",
+      "small",
+      "fast"
+    ],
+    "answer": 2,
+    "explanation": "big(큰)의 반대말은 small(작은)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Choose the word that is the opposite of \"hot.\"",
+    "choices": [
+      "warm",
+      "cold",
+      "wet",
+      "old"
+    ],
+    "answer": 1,
+    "explanation": "hot(뜨거운)의 반대말은 cold(차가운)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Choose the word that is the opposite of \"up.\"",
+    "choices": [
+      "down",
+      "on",
+      "in",
+      "out"
+    ],
+    "answer": 0,
+    "explanation": "up(위로)의 반대말은 down(아래로)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Choose the word that is the opposite of \"happy.\"",
+    "choices": [
+      "glad",
+      "good",
+      "funny",
+      "sad"
+    ],
+    "answer": 3,
+    "explanation": "happy(행복한)의 반대말은 sad(슬픈)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Choose the word that is the opposite of \"open.\"",
+    "choices": [
+      "push",
+      "stop",
+      "look",
+      "close"
+    ],
+    "answer": 3,
+    "explanation": "open(열다)의 반대말은 close(닫다)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "I ___ a little sister.",
+    "choices": [
+      "has",
+      "am",
+      "have",
+      "is"
+    ],
+    "answer": 2,
+    "explanation": "주어가 I일 때는 have를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "She ___ my friend.",
+    "choices": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "answer": 1,
+    "explanation": "주어가 She일 때 be동사는 is입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "They ___ in the park.",
+    "choices": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "answer": 0,
+    "explanation": "주어가 They일 때 be동사는 are입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "This is ___ apple.",
+    "choices": [
+      "an",
+      "a",
+      "two",
+      "many"
+    ],
+    "answer": 0,
+    "explanation": "apple은 모음 소리로 시작하므로 an을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "I see two ___.",
+    "choices": [
+      "bird",
+      "a bird",
+      "birdy",
+      "birds"
+    ],
+    "answer": 3,
+    "explanation": "two 뒤에는 복수형 birds가 와야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "He ___ a red ball.",
+    "choices": [
+      "have",
+      "are",
+      "has",
+      "am"
+    ],
+    "answer": 2,
+    "explanation": "주어가 He일 때는 has를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "___ is your name?",
+    "choices": [
+      "Who",
+      "What",
+      "Where",
+      "How many"
+    ],
+    "answer": 1,
+    "explanation": "이름을 물을 때는 What is your name?이라고 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "___ old are you?",
+    "choices": [
+      "What",
+      "How",
+      "Who",
+      "Where"
+    ],
+    "answer": 1,
+    "explanation": "나이를 물을 때는 How old are you?라고 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "___ is my bag? Is it on the desk?",
+    "choices": [
+      "Where",
+      "Who",
+      "What color",
+      "How old"
+    ],
+    "answer": 0,
+    "explanation": "물건이 어디 있는지 물을 때는 Where를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Look! The cat is ___ the box.",
+    "choices": [
+      "at",
+      "to",
+      "of",
+      "in"
+    ],
+    "answer": 3,
+    "explanation": "상자 '안에' 있다는 뜻으로 in을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "We eat lunch at ___ o'clock.",
+    "choices": [
+      "yellow",
+      "Monday",
+      "twelve",
+      "spring"
+    ],
+    "answer": 2,
+    "explanation": "o'clock 앞에는 시각을 나타내는 숫자가 옵니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "I drink ___ every morning.",
+    "choices": [
+      "shoes",
+      "a desk",
+      "milk",
+      "a bus"
+    ],
+    "answer": 2,
+    "explanation": "마실 수 있는 것은 milk(우유)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "I wear a ___ on my head.",
+    "choices": [
+      "glove",
+      "hat",
+      "shoe",
+      "ring"
+    ],
+    "answer": 1,
+    "explanation": "머리에 쓰는 것은 hat(모자)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "A fish can ___.",
+    "choices": [
+      "swim",
+      "fly",
+      "run",
+      "climb a ladder"
+    ],
+    "answer": 0,
+    "explanation": "물고기는 헤엄칠(swim) 수 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "A bird can ___.",
+    "choices": [
+      "read",
+      "cook",
+      "drive",
+      "fly"
+    ],
+    "answer": 3,
+    "explanation": "새는 날(fly) 수 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "I brush my ___ before bed.",
+    "choices": [
+      "ears",
+      "knees",
+      "shoes",
+      "teeth"
+    ],
+    "answer": 3,
+    "explanation": "자기 전에 이(teeth)를 닦습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "It is raining. Take your ___.",
+    "choices": [
+      "sunglasses",
+      "swimsuit",
+      "umbrella",
+      "kite"
+    ],
+    "answer": 2,
+    "explanation": "비가 오면 우산(umbrella)을 가져갑니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "I am hungry. I want to ___.",
+    "choices": [
+      "sleep",
+      "eat",
+      "swim",
+      "sing"
+    ],
+    "answer": 1,
+    "explanation": "배가 고프면 먹고(eat) 싶습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "I am tired. I want to ___.",
+    "choices": [
+      "sleep",
+      "run",
+      "jump",
+      "dance"
+    ],
+    "answer": 0,
+    "explanation": "피곤하면 자고(sleep) 싶습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which sentence is correct?",
+    "choices": [
+      "I like dogs.",
+      "I likes dogs.",
+      "I liking dogs.",
+      "I is like dogs."
+    ],
+    "answer": 0,
+    "explanation": "주어 I 뒤에는 동사원형 like를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which sentence is correct?",
+    "choices": [
+      "The sun are hot.",
+      "The sun am hot.",
+      "The sun be hot.",
+      "The sun is hot."
+    ],
+    "answer": 3,
+    "explanation": "단수 주어 The sun에는 is를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which sentence is correct?",
+    "choices": [
+      "We is students.",
+      "We am students.",
+      "We are students.",
+      "We are student."
+    ],
+    "answer": 2,
+    "explanation": "주어 We에는 are, 그리고 복수형 students를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which sentence is correct?",
+    "choices": [
+      "You swim can?",
+      "Can you swim?",
+      "Can swim you?",
+      "Swim can you?"
+    ],
+    "answer": 1,
+    "explanation": "조동사 Can이 문장 맨 앞에 와서 의문문을 만듭니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word comes next? Monday, Tuesday, ___",
+    "choices": [
+      "Sunday",
+      "Wednesday",
+      "Friday",
+      "Thursday"
+    ],
+    "answer": 1,
+    "explanation": "화요일(Tuesday) 다음은 수요일(Wednesday)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word comes next? one, two, three, ___",
+    "choices": [
+      "four",
+      "five",
+      "six",
+      "ten"
+    ],
+    "answer": 0,
+    "explanation": "three 다음 숫자는 four입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word comes next? spring, summer, ___",
+    "choices": [
+      "winter",
+      "snow",
+      "rain",
+      "fall"
+    ],
+    "answer": 3,
+    "explanation": "여름(summer) 다음 계절은 가을(fall)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word has the letters in the right order?",
+    "choices": [
+      "huose",
+      "hosue",
+      "house",
+      "houes"
+    ],
+    "answer": 2,
+    "explanation": "집은 h-o-u-s-e, house로 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word has the letters in the right order?",
+    "choices": [
+      "shcool",
+      "scohol",
+      "school",
+      "schol"
+    ],
+    "answer": 2,
+    "explanation": "학교는 s-c-h-o-o-l, school로 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Which word has the letters in the right order?",
+    "choices": [
+      "freind",
+      "friend",
+      "frend",
+      "friedn"
+    ],
+    "answer": 1,
+    "explanation": "친구는 f-r-i-e-n-d, friend로 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Where do you sleep?",
+    "choices": [
+      "in a bed",
+      "in a sink",
+      "on a bus",
+      "in a cup"
+    ],
+    "answer": 0,
+    "explanation": "사람은 침대(bed)에서 잡니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Where can you buy bread?",
+    "choices": [
+      "at a zoo",
+      "at a pool",
+      "at a library",
+      "at a bakery"
+    ],
+    "answer": 3,
+    "explanation": "빵은 빵집(bakery)에서 삽니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Who helps sick people?",
+    "choices": [
+      "a farmer",
+      "a singer",
+      "a driver",
+      "a doctor"
+    ],
+    "answer": 3,
+    "explanation": "아픈 사람을 돕는 사람은 의사(doctor)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "passage": "NOTICE\nArt Room\nWash your hands after painting.",
+    "stem": "What should you do after painting?",
+    "choices": [
+      "eat a snack",
+      "open the window",
+      "wash your hands",
+      "go home"
+    ],
+    "answer": 2,
+    "explanation": "안내문에 그림을 그린 후 손을 씻으라고 쓰여 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "passage": "NOTICE\nArt Room\nWash your hands after painting.",
+    "stem": "Where is this notice?",
+    "choices": [
+      "in the music room",
+      "in the art room",
+      "in the gym",
+      "on the bus"
+    ],
+    "answer": 1,
+    "explanation": "안내문 제목이 Art Room(미술실)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "passage": "Hi, I am Mina.\nI am eight years old.\nI have a brown dog.\nHis name is Coco.",
+    "stem": "How old is Mina?",
+    "choices": [
+      "eight",
+      "seven",
+      "nine",
+      "ten"
+    ],
+    "answer": 0,
+    "explanation": "Mina는 여덟 살(eight years old)이라고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "passage": "Hi, I am Mina.\nI am eight years old.\nI have a brown dog.\nHis name is Coco.",
+    "stem": "What color is Coco?",
+    "choices": [
+      "brown",
+      "black",
+      "white",
+      "gray"
+    ],
+    "answer": 0,
+    "explanation": "Mina는 갈색 개(a brown dog)가 있다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "passage": "SCHOOL LUNCH\nMonday: rice and chicken\nTuesday: noodles and eggs\nWednesday: rice and fish",
+    "stem": "What can you eat on Tuesday?",
+    "choices": [
+      "rice and chicken",
+      "rice and fish",
+      "bread and milk",
+      "noodles and eggs"
+    ],
+    "answer": 3,
+    "explanation": "화요일 메뉴는 noodles and eggs입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "passage": "SCHOOL LUNCH\nMonday: rice and chicken\nTuesday: noodles and eggs\nWednesday: rice and fish",
+    "stem": "On which day is there fish?",
+    "choices": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "answer": 2,
+    "explanation": "rice and fish는 수요일(Wednesday) 메뉴입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Read the sign: \"No Running.\" What does it mean?",
+    "choices": [
+      "Please run fast.",
+      "Please walk.",
+      "Please sit down.",
+      "Please sing."
+    ],
+    "answer": 1,
+    "explanation": "No Running은 뛰지 말라는 뜻이므로 걸어야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Read the sign: \"Be Quiet.\" Where can you see this sign?",
+    "choices": [
+      "at a soccer game",
+      "in a library",
+      "at a birthday party",
+      "on a playground"
+    ],
+    "answer": 1,
+    "explanation": "조용히 하라는 표지판은 도서관에서 볼 수 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "Read the sign: \"Push.\" What should you do with the door?",
+    "choices": [
+      "push it",
+      "pull it",
+      "kick it",
+      "paint it"
+    ],
+    "answer": 0,
+    "explanation": "Push 표지는 문을 밀라는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 1,
+    "stem": "I have five pencils. I give two to Tom. How many pencils do I have now?",
+    "choices": [
+      "two",
+      "five",
+      "seven",
+      "three"
+    ],
+    "answer": 3,
+    "explanation": "연필 5자루 중 2자루를 주었으므로 3자루가 남습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Yesterday I ___ to the zoo with my uncle.",
+    "choices": [
+      "go",
+      "goes",
+      "went",
+      "going"
+    ],
+    "answer": 2,
+    "explanation": "Yesterday(어제)는 과거이므로 과거형 went를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "My brother ___ soccer every Saturday.",
+    "choices": [
+      "play",
+      "playing",
+      "plays",
+      "to play"
+    ],
+    "answer": 2,
+    "explanation": "주어가 3인칭 단수(My brother)이고 습관을 말하므로 plays를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Look! The baby ___ now.",
+    "choices": [
+      "sleeps",
+      "is sleeping",
+      "slept",
+      "sleep"
+    ],
+    "answer": 1,
+    "explanation": "now(지금)와 Look!이 있으므로 현재진행형 is sleeping을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "There ___ three cookies on the plate.",
+    "choices": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "answer": 0,
+    "explanation": "복수 명사 three cookies 앞에는 There are를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "This bag is ___ than that one.",
+    "choices": [
+      "heavy",
+      "heaviest",
+      "more heavy",
+      "heavier"
+    ],
+    "answer": 3,
+    "explanation": "than이 있으므로 비교급 heavier를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Jun is the ___ boy in our class.",
+    "choices": [
+      "tall",
+      "taller",
+      "more tall",
+      "tallest"
+    ],
+    "answer": 3,
+    "explanation": "the와 in our class가 있으므로 최상급 tallest를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "___ you like to have some juice?",
+    "choices": [
+      "Do",
+      "Are",
+      "Would",
+      "Have"
+    ],
+    "answer": 2,
+    "explanation": "무언가를 권할 때 Would you like ~?를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "I can't find ___ pencil case. Can I use yours?",
+    "choices": [
+      "me",
+      "my",
+      "I",
+      "mine"
+    ],
+    "answer": 1,
+    "explanation": "명사 pencil case 앞에는 소유격 my를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "This hat isn't mine. It's ___.",
+    "choices": [
+      "hers",
+      "her",
+      "she",
+      "herself"
+    ],
+    "answer": 0,
+    "explanation": "'그녀의 것'은 소유대명사 hers입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Mom gave ___ a new book for my birthday.",
+    "choices": [
+      "me",
+      "my",
+      "I",
+      "mine"
+    ],
+    "answer": 0,
+    "explanation": "동사 gave 뒤 목적어 자리에는 me를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "We ___ go to school on Sundays.",
+    "choices": [
+      "doesn't",
+      "isn't",
+      "aren't",
+      "don't"
+    ],
+    "answer": 3,
+    "explanation": "주어 We의 일반동사 부정은 don't입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "___ your sister like pizza?",
+    "choices": [
+      "Do",
+      "Is",
+      "Does",
+      "Are"
+    ],
+    "answer": 2,
+    "explanation": "3인칭 단수 주어(your sister)의 일반동사 의문문은 Does로 시작합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "I was born ___ May.",
+    "choices": [
+      "on",
+      "in",
+      "at",
+      "to"
+    ],
+    "answer": 1,
+    "explanation": "월(month) 앞에는 in을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "The party starts ___ 3 o'clock.",
+    "choices": [
+      "in",
+      "at",
+      "on",
+      "by the"
+    ],
+    "answer": 1,
+    "explanation": "정확한 시각 앞에는 at을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "We have a test ___ Friday.",
+    "choices": [
+      "on",
+      "in",
+      "at",
+      "of"
+    ],
+    "answer": 0,
+    "explanation": "요일 앞에는 on을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "There isn't ___ milk in the fridge.",
+    "choices": [
+      "some",
+      "many",
+      "a",
+      "any"
+    ],
+    "answer": 3,
+    "explanation": "부정문에서 셀 수 없는 명사 앞에는 any를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "How ___ apples do you need?",
+    "choices": [
+      "much",
+      "long",
+      "many",
+      "old"
+    ],
+    "answer": 2,
+    "explanation": "셀 수 있는 명사(apples)의 수를 물을 때는 How many를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "How ___ is this T-shirt? — It's ten dollars.",
+    "choices": [
+      "many",
+      "old",
+      "much",
+      "tall"
+    ],
+    "answer": 2,
+    "explanation": "가격을 물을 때는 How much를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "I like music, ___ I don't like dancing.",
+    "choices": [
+      "and",
+      "but",
+      "so",
+      "or"
+    ],
+    "answer": 1,
+    "explanation": "앞뒤 내용이 반대이므로 but을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "It was very cold, ___ I wore my thick coat.",
+    "choices": [
+      "so",
+      "but",
+      "or",
+      "because of"
+    ],
+    "answer": 0,
+    "explanation": "추워서 그 결과 코트를 입었으므로 so를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Choose the word that means \"a person who teaches.\"",
+    "choices": [
+      "student",
+      "pilot",
+      "baker",
+      "teacher"
+    ],
+    "answer": 3,
+    "explanation": "가르치는 사람은 teacher입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Choose the word that means \"the meal you eat in the morning.\"",
+    "choices": [
+      "dinner",
+      "lunch",
+      "dessert",
+      "breakfast"
+    ],
+    "answer": 3,
+    "explanation": "아침에 먹는 식사는 breakfast입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Choose the word that means \"a place where you can see many old and famous things.\"",
+    "choices": [
+      "hospital",
+      "airport",
+      "museum",
+      "bakery"
+    ],
+    "answer": 2,
+    "explanation": "오래되고 유명한 물건을 볼 수 있는 곳은 museum(박물관)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Choose the word that means \"the day after today.\"",
+    "choices": [
+      "yesterday",
+      "tomorrow",
+      "tonight",
+      "weekend"
+    ],
+    "answer": 1,
+    "explanation": "오늘 다음 날은 tomorrow(내일)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Choose the word that means \"very, very big.\"",
+    "choices": [
+      "huge",
+      "tiny",
+      "short",
+      "thin"
+    ],
+    "answer": 0,
+    "explanation": "아주 큰 것은 huge입니다. tiny는 아주 작다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "You use this to cut paper. What is it?",
+    "choices": [
+      "scissors",
+      "glue",
+      "a ruler",
+      "an eraser"
+    ],
+    "answer": 0,
+    "explanation": "종이를 자르는 도구는 scissors(가위)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "You use this to see the time. What is it?",
+    "choices": [
+      "a mirror",
+      "a map",
+      "a fork",
+      "a clock"
+    ],
+    "answer": 3,
+    "explanation": "시간을 볼 때 쓰는 것은 clock(시계)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Which word goes with \"a ___ of water\"?",
+    "choices": [
+      "slice",
+      "loaf",
+      "glass",
+      "pair"
+    ],
+    "answer": 2,
+    "explanation": "물 한 잔은 a glass of water입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Which word goes with \"a ___ of shoes\"?",
+    "choices": [
+      "glass",
+      "pair",
+      "slice",
+      "bowl"
+    ],
+    "answer": 1,
+    "explanation": "신발 한 켤레는 a pair of shoes입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Choose the word that is different.",
+    "choices": [
+      "piano",
+      "kitchen",
+      "violin",
+      "drum"
+    ],
+    "answer": 1,
+    "explanation": "piano, violin, drum은 악기이고 kitchen은 장소입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Choose the word that is different.",
+    "choices": [
+      "carrot",
+      "tiger",
+      "lion",
+      "zebra"
+    ],
+    "answer": 0,
+    "explanation": "tiger, lion, zebra는 동물이고 carrot은 채소입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Choose the word that is different.",
+    "choices": [
+      "angry",
+      "sleepy",
+      "excited",
+      "library"
+    ],
+    "answer": 3,
+    "explanation": "angry, sleepy, excited는 기분·상태를 나타내고 library는 장소입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Which sentence is correct?",
+    "choices": [
+      "She don't have a bike.",
+      "She doesn't has a bike.",
+      "She doesn't have a bike.",
+      "She not have a bike."
+    ],
+    "answer": 2,
+    "explanation": "3인칭 단수 부정은 doesn't + 동사원형(have)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Which sentence is correct?",
+    "choices": [
+      "Did you ate lunch?",
+      "Do you ate lunch?",
+      "Did you eat lunch?",
+      "Did you eating lunch?"
+    ],
+    "answer": 2,
+    "explanation": "Did 뒤에는 동사원형 eat이 와야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Which sentence is correct?",
+    "choices": [
+      "There is two children in the room.",
+      "There are two children in the room.",
+      "There are two child in the room.",
+      "There are two childs in the room."
+    ],
+    "answer": 1,
+    "explanation": "child의 복수형은 children이고 복수 앞에는 There are를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Which sentence is correct?",
+    "choices": [
+      "I am going to visit my grandma.",
+      "I going to visit my grandma.",
+      "I am go to visit my grandma.",
+      "I am going visit my grandma."
+    ],
+    "answer": 0,
+    "explanation": "미래 계획은 be going to + 동사원형으로 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Which sentence is correct?",
+    "choices": [
+      "My dad can speaks English well.",
+      "My dad cans speak English well.",
+      "My dad can to speak English well.",
+      "My dad can speak English well."
+    ],
+    "answer": 3,
+    "explanation": "조동사 can 뒤에는 동사원형 speak를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Put the words in order: (the / is / where / station)?",
+    "choices": [
+      "Where the station is?",
+      "Is where the station?",
+      "The station where is?",
+      "Where is the station?"
+    ],
+    "answer": 3,
+    "explanation": "의문사 의문문은 Where + is + 주어 순서입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Put the words in order: (to / like / I / draw).",
+    "choices": [
+      "I to like draw.",
+      "Like I to draw.",
+      "I like to draw.",
+      "I draw to like."
+    ],
+    "answer": 2,
+    "explanation": "주어 + 동사 + to부정사 순서로 I like to draw.가 됩니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "A: Thank you for the gift! B: ___",
+    "choices": [
+      "I'm sorry.",
+      "You're welcome.",
+      "Nice to meet you.",
+      "Good night."
+    ],
+    "answer": 1,
+    "explanation": "고맙다는 말에는 You're welcome.으로 답합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "A: What's the weather like today? B: ___",
+    "choices": [
+      "It's sunny and warm.",
+      "It's Tuesday.",
+      "It's my umbrella.",
+      "It's three o'clock."
+    ],
+    "answer": 0,
+    "explanation": "날씨를 물었으므로 It's sunny and warm.이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "A: What do you want to be in the future? B: ___",
+    "choices": [
+      "I want to be a vet.",
+      "I want some water.",
+      "I was at home.",
+      "I'm eleven years old."
+    ],
+    "answer": 0,
+    "explanation": "장래 희망을 물었으므로 직업을 말하는 답이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "passage": "SUMMER CAMP\nDate: July 20 – July 24\nTime: 9:00 a.m. – 2:00 p.m.\nActivities: swimming, cooking, and making robots\nBring: a water bottle and a hat",
+    "stem": "How many days is the camp?",
+    "choices": [
+      "four",
+      "six",
+      "two",
+      "five"
+    ],
+    "answer": 3,
+    "explanation": "7월 20일부터 24일까지이므로 5일입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "passage": "SUMMER CAMP\nDate: July 20 – July 24\nTime: 9:00 a.m. – 2:00 p.m.\nActivities: swimming, cooking, and making robots\nBring: a water bottle and a hat",
+    "stem": "What is NOT an activity at the camp?",
+    "choices": [
+      "swimming",
+      "cooking",
+      "playing basketball",
+      "making robots"
+    ],
+    "answer": 2,
+    "explanation": "농구(basketball)는 활동 목록에 없습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "passage": "Dear Grandpa,\nThank you for the kite. I flew it at the beach last Sunday. The wind was strong, so it went very high. My little sister ran after it and laughed a lot. Can we fly it together next time?\nLove, Daniel",
+    "stem": "What did Grandpa give Daniel?",
+    "choices": [
+      "a ball",
+      "a kite",
+      "a book",
+      "a robot"
+    ],
+    "answer": 1,
+    "explanation": "Daniel은 할아버지께 연을 주셔서 고맙다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "passage": "Dear Grandpa,\nThank you for the kite. I flew it at the beach last Sunday. The wind was strong, so it went very high. My little sister ran after it and laughed a lot. Can we fly it together next time?\nLove, Daniel",
+    "stem": "Where did Daniel fly the kite?",
+    "choices": [
+      "in the park",
+      "at the beach",
+      "at school",
+      "on the roof"
+    ],
+    "answer": 1,
+    "explanation": "지난 일요일 해변(beach)에서 연을 날렸다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "passage": "Dear Grandpa,\nThank you for the kite. I flew it at the beach last Sunday. The wind was strong, so it went very high. My little sister ran after it and laughed a lot. Can we fly it together next time?\nLove, Daniel",
+    "stem": "Why did the kite go very high?",
+    "choices": [
+      "The wind was strong.",
+      "Grandpa held it.",
+      "It was a big kite.",
+      "It was raining."
+    ],
+    "answer": 0,
+    "explanation": "바람이 강해서(The wind was strong) 연이 높이 올라갔습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "passage": "LOST!\nSmall white cat. Name: Snowball.\nShe has a pink collar with a bell.\nLast seen near Green Park on Maple Street.\nPlease call Ji-ho: 010-2345-6789",
+    "stem": "What does Snowball wear?",
+    "choices": [
+      "a blue hat",
+      "a red coat",
+      "a yellow ribbon",
+      "a pink collar"
+    ],
+    "answer": 3,
+    "explanation": "Snowball은 방울이 달린 분홍색 목걸이를 하고 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "passage": "LOST!\nSmall white cat. Name: Snowball.\nShe has a pink collar with a bell.\nLast seen near Green Park on Maple Street.\nPlease call Ji-ho: 010-2345-6789",
+    "stem": "Why did Ji-ho write this notice?",
+    "choices": [
+      "to sell a cat",
+      "to give away a bell",
+      "to find a lost cat",
+      "to invite friends to a park"
+    ],
+    "answer": 2,
+    "explanation": "LOST!라는 제목처럼 잃어버린 고양이를 찾기 위한 안내문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 2,
+    "stem": "Choose the word that means \"to say you are not happy about something.\"",
+    "choices": [
+      "borrow",
+      "whisper",
+      "complain",
+      "agree"
+    ],
+    "answer": 2,
+    "explanation": "무언가가 마음에 들지 않는다고 말하는 것은 complain(불평하다)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "When I got home, my mom ___ dinner in the kitchen.",
+    "choices": [
+      "cooks",
+      "was cooking",
+      "is cooking",
+      "will cook"
+    ],
+    "answer": 1,
+    "explanation": "과거의 특정 순간에 진행 중이던 동작이므로 과거진행형 was cooking을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "I have ___ been to Jeju Island. I really want to go someday.",
+    "choices": [
+      "never",
+      "ever",
+      "already",
+      "yet"
+    ],
+    "answer": 0,
+    "explanation": "아직 가 본 적이 없고 언젠가 가고 싶다는 뜻이므로 never가 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "You ___ wear a helmet when you ride a bike. It keeps you safe.",
+    "choices": [
+      "shouldn't",
+      "don't have",
+      "won't",
+      "should"
+    ],
+    "answer": 3,
+    "explanation": "안전을 위해 헬멧을 써야 한다는 조언이므로 should를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "The movie was so ___ that I fell asleep.",
+    "choices": [
+      "bored",
+      "exciting",
+      "excited",
+      "boring"
+    ],
+    "answer": 3,
+    "explanation": "영화가 지루해서 잠이 들었으므로 사물을 묘사하는 boring이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "My little brother is afraid ___ the dark.",
+    "choices": [
+      "with",
+      "at",
+      "of",
+      "for"
+    ],
+    "answer": 2,
+    "explanation": "be afraid of ~는 '~을 무서워하다'라는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "She finished ___ her homework before dinner.",
+    "choices": [
+      "do",
+      "doing",
+      "to do",
+      "did"
+    ],
+    "answer": 1,
+    "explanation": "finish는 동명사(-ing)를 목적어로 취합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "I hope ___ you again soon.",
+    "choices": [
+      "to see",
+      "seeing",
+      "see",
+      "saw"
+    ],
+    "answer": 0,
+    "explanation": "hope는 to부정사를 목적어로 취합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "This is the boy ___ won the spelling contest.",
+    "choices": [
+      "who",
+      "which",
+      "where",
+      "what"
+    ],
+    "answer": 0,
+    "explanation": "선행사가 사람(the boy)이고 주어 역할을 하므로 who를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "If it rains tomorrow, we ___ the picnic.",
+    "choices": [
+      "cancelled",
+      "cancels",
+      "are cancel",
+      "will cancel"
+    ],
+    "answer": 3,
+    "explanation": "조건절은 현재형, 주절은 미래형(will cancel)을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "The window ___ by the strong wind last night.",
+    "choices": [
+      "broke by",
+      "is breaking",
+      "was broken",
+      "breaks"
+    ],
+    "answer": 2,
+    "explanation": "창문이 바람에 의해 깨진 것이므로 과거 수동태 was broken을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Neither Tom ___ Amy came to the meeting.",
+    "choices": [
+      "or",
+      "nor",
+      "and",
+      "but"
+    ],
+    "answer": 1,
+    "explanation": "neither A nor B는 'A도 B도 아닌'이라는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "I'm looking forward ___ the school trip.",
+    "choices": [
+      "for",
+      "to",
+      "at",
+      "on"
+    ],
+    "answer": 1,
+    "explanation": "look forward to ~는 '~을 고대하다'라는 표현입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Choose the word that best fits: Please ___ the lights when you leave the room.",
+    "choices": [
+      "turn off",
+      "turn up",
+      "look for",
+      "put on"
+    ],
+    "answer": 0,
+    "explanation": "방을 나갈 때 불을 끄는 것이므로 turn off가 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Choose the word that best fits: The bus was ___, so we had to stand the whole way.",
+    "choices": [
+      "empty",
+      "quiet",
+      "clean",
+      "crowded"
+    ],
+    "answer": 3,
+    "explanation": "서서 가야 했으므로 버스가 붐볐다(crowded)는 뜻이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Choose the word that best fits: Mina ___ her friend's phone number, so she couldn't call her.",
+    "choices": [
+      "remembered",
+      "wrote",
+      "forgot",
+      "shared"
+    ],
+    "answer": 2,
+    "explanation": "전화를 걸 수 없었던 이유는 번호를 잊었기(forgot) 때문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Choose the word that best fits: The doctor told me to ___ plenty of rest.",
+    "choices": [
+      "make",
+      "do",
+      "get",
+      "give"
+    ],
+    "answer": 2,
+    "explanation": "'충분히 쉬다'는 get plenty of rest라고 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "What does \"borrow\" mean?",
+    "choices": [
+      "to give something as a present",
+      "to take something and give it back later",
+      "to buy something at a store",
+      "to throw something away"
+    ],
+    "answer": 1,
+    "explanation": "borrow는 나중에 돌려줄 것을 빌리는 것을 뜻합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "What does \"brave\" mean?",
+    "choices": [
+      "not afraid to do difficult or dangerous things",
+      "very tired after hard work",
+      "happy to meet new people",
+      "careful with money"
+    ],
+    "answer": 0,
+    "explanation": "brave는 어렵거나 위험한 일을 두려워하지 않는다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "What does \"exhausted\" mean?",
+    "choices": [
+      "very hungry",
+      "a little nervous",
+      "really surprised",
+      "extremely tired"
+    ],
+    "answer": 3,
+    "explanation": "exhausted는 몹시 지친 상태를 말합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Which word has a similar meaning to \"quick\"?",
+    "choices": [
+      "slow",
+      "late",
+      "quiet",
+      "fast"
+    ],
+    "answer": 3,
+    "explanation": "quick(빠른)과 비슷한 말은 fast입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Which word has a similar meaning to \"begin\"?",
+    "choices": [
+      "finish",
+      "stay",
+      "start",
+      "miss"
+    ],
+    "answer": 2,
+    "explanation": "begin(시작하다)과 비슷한 말은 start입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "He wants to play chess.",
+      "He enjoys to play chess.",
+      "He likes playing chess.",
+      "He decided to play chess."
+    ],
+    "answer": 1,
+    "explanation": "enjoy는 동명사를 목적어로 취하므로 enjoys playing이 맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "I have lived here since three years.",
+      "I have lived here for three years.",
+      "I have lived here since 2020.",
+      "I moved here three years ago."
+    ],
+    "answer": 0,
+    "explanation": "기간(three years) 앞에는 since가 아니라 for를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "The news are very surprising.",
+      "The news is very surprising.",
+      "These shoes are very comfortable.",
+      "My family is very large."
+    ],
+    "answer": 0,
+    "explanation": "news는 단수 취급하므로 is를 써야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "stem": "A: I lost my wallet on the subway. B: ___",
+    "choices": [
+      "Great! Let's go shopping.",
+      "Yes, I take the subway too.",
+      "It's next to the bank.",
+      "Oh no! Did you call the lost and found?"
+    ],
+    "answer": 3,
+    "explanation": "지갑을 잃어버린 상황에 걱정하며 해결책을 묻는 응답이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "GREENVILLE LIBRARY\nSummer Reading Challenge\n• Read 10 books between July 1 and August 15.\n• Write one sentence about each book on your reading card.\n• Bring your card to the front desk to get a free bookmark.\n• Finish all 10 books and get a ticket to the Book Party on August 20!\n* Children ages 7–13 only",
+    "stem": "What do children get when they bring their card to the front desk?",
+    "choices": [
+      "a new book",
+      "a party ticket",
+      "a free bookmark",
+      "a reading card"
+    ],
+    "answer": 2,
+    "explanation": "카드를 안내 데스크에 가져가면 무료 책갈피를 받습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "GREENVILLE LIBRARY\nSummer Reading Challenge\n• Read 10 books between July 1 and August 15.\n• Write one sentence about each book on your reading card.\n• Bring your card to the front desk to get a free bookmark.\n• Finish all 10 books and get a ticket to the Book Party on August 20!\n* Children ages 7–13 only",
+    "stem": "When is the Book Party?",
+    "choices": [
+      "July 1",
+      "August 20",
+      "August 15",
+      "July 20"
+    ],
+    "answer": 1,
+    "explanation": "북 파티는 8월 20일에 열립니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "GREENVILLE LIBRARY\nSummer Reading Challenge\n• Read 10 books between July 1 and August 15.\n• Write one sentence about each book on your reading card.\n• Bring your card to the front desk to get a free bookmark.\n• Finish all 10 books and get a ticket to the Book Party on August 20!\n* Children ages 7–13 only",
+    "stem": "Who can NOT join the challenge?",
+    "choices": [
+      "a 7-year-old boy",
+      "a 15-year-old student",
+      "a 10-year-old girl",
+      "a 13-year-old student"
+    ],
+    "answer": 1,
+    "explanation": "7세에서 13세 어린이만 참여할 수 있으므로 15세는 참여할 수 없습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Hi Yuna,\nAre you free this Saturday? My family is going to the river to have a barbecue, and my mom said I can invite a friend. We will leave at 10 a.m. and come back around 5 p.m. You don't need to bring any food, but please bring a towel because we might play in the water. Let me know by Thursday!\nYour friend,\nHana",
+    "stem": "Why did Hana write this email?",
+    "choices": [
+      "to invite Yuna to a barbecue",
+      "to ask Yuna for some food",
+      "to say sorry to Yuna",
+      "to tell Yuna about a swimming class"
+    ],
+    "answer": 0,
+    "explanation": "토요일 강가 바비큐에 Yuna를 초대하려고 쓴 이메일입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Hi Yuna,\nAre you free this Saturday? My family is going to the river to have a barbecue, and my mom said I can invite a friend. We will leave at 10 a.m. and come back around 5 p.m. You don't need to bring any food, but please bring a towel because we might play in the water. Let me know by Thursday!\nYour friend,\nHana",
+    "stem": "What should Yuna bring?",
+    "choices": [
+      "some food",
+      "a tent",
+      "a swimsuit for Hana",
+      "a towel"
+    ],
+    "answer": 3,
+    "explanation": "물놀이를 할 수도 있으니 수건을 가져오라고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Hi Yuna,\nAre you free this Saturday? My family is going to the river to have a barbecue, and my mom said I can invite a friend. We will leave at 10 a.m. and come back around 5 p.m. You don't need to bring any food, but please bring a towel because we might play in the water. Let me know by Thursday!\nYour friend,\nHana",
+    "stem": "By when should Yuna answer?",
+    "choices": [
+      "Friday",
+      "Saturday",
+      "Thursday",
+      "Sunday"
+    ],
+    "answer": 2,
+    "explanation": "목요일까지 알려 달라고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Sea otters are small animals that live in the ocean. They spend almost their whole lives in the water. Sea otters do not have a thick layer of fat like whales. Instead, they have very thick fur that keeps them warm. They clean their fur many times a day. Sea otters are also smart. They use rocks to open shellfish. When they sleep, they sometimes hold hands so they do not float away from each other.",
+    "stem": "How do sea otters stay warm?",
+    "choices": [
+      "They have a thick layer of fat.",
+      "They sleep on warm rocks.",
+      "They have very thick fur.",
+      "They swim very fast."
+    ],
+    "answer": 2,
+    "explanation": "해달은 지방층 대신 아주 두꺼운 털로 몸을 따뜻하게 유지합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Sea otters are small animals that live in the ocean. They spend almost their whole lives in the water. Sea otters do not have a thick layer of fat like whales. Instead, they have very thick fur that keeps them warm. They clean their fur many times a day. Sea otters are also smart. They use rocks to open shellfish. When they sleep, they sometimes hold hands so they do not float away from each other.",
+    "stem": "What do sea otters use rocks for?",
+    "choices": [
+      "to build homes",
+      "to open shellfish",
+      "to clean their fur",
+      "to fight whales"
+    ],
+    "answer": 1,
+    "explanation": "해달은 조개를 열 때 돌을 사용합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Sea otters are small animals that live in the ocean. They spend almost their whole lives in the water. Sea otters do not have a thick layer of fat like whales. Instead, they have very thick fur that keeps them warm. They clean their fur many times a day. Sea otters are also smart. They use rocks to open shellfish. When they sleep, they sometimes hold hands so they do not float away from each other.",
+    "stem": "Why do sea otters hold hands when they sleep?",
+    "choices": [
+      "so they don't float apart",
+      "so they stay warm",
+      "because they are scared of whales",
+      "because they want to play"
+    ],
+    "answer": 0,
+    "explanation": "잠잘 때 서로 떠내려가지 않도록 손을 잡습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Favorite After-School Activities (Class 5-2, 30 students)\nSports: 12 students\nDrawing: 8 students\nMusic: 6 students\nCoding: 4 students",
+    "stem": "Which activity is the most popular?",
+    "choices": [
+      "drawing",
+      "music",
+      "coding",
+      "sports"
+    ],
+    "answer": 3,
+    "explanation": "운동(Sports)이 12명으로 가장 인기가 많습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Favorite After-School Activities (Class 5-2, 30 students)\nSports: 12 students\nDrawing: 8 students\nMusic: 6 students\nCoding: 4 students",
+    "stem": "How many more students like drawing than coding?",
+    "choices": [
+      "2",
+      "6",
+      "8",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "그리기 8명, 코딩 4명이므로 4명 더 많습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Favorite After-School Activities (Class 5-2, 30 students)\nSports: 12 students\nDrawing: 8 students\nMusic: 6 students\nCoding: 4 students",
+    "stem": "Which statement is true?",
+    "choices": [
+      "More students like music than drawing.",
+      "Half of the class likes music.",
+      "Twice as many students like drawing as coding.",
+      "Coding is more popular than music."
+    ],
+    "answer": 2,
+    "explanation": "그리기 8명은 코딩 4명의 두 배입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Last winter, Minho's family went to a small town in the mountains. On the first morning, Minho looked out the window and shouted, \"Snow!\" Everything was white. He put on his warm jacket and ran outside with his dad. Together they made a snowman as tall as Minho. They used two stones for its eyes and a carrot for its nose. Minho wanted to give it a scarf, but he didn't want to lose his own. So his dad gave the snowman his old red scarf. That afternoon, the sun came out, and the snowman began to melt. Minho was a little sad, but his dad said, \"We'll make another one next winter.\"",
+    "stem": "What did they use for the snowman's eyes?",
+    "choices": [
+      "two buttons",
+      "two stones",
+      "two carrots",
+      "two leaves"
+    ],
+    "answer": 1,
+    "explanation": "눈사람의 눈으로 돌 두 개를 사용했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Last winter, Minho's family went to a small town in the mountains. On the first morning, Minho looked out the window and shouted, \"Snow!\" Everything was white. He put on his warm jacket and ran outside with his dad. Together they made a snowman as tall as Minho. They used two stones for its eyes and a carrot for its nose. Minho wanted to give it a scarf, but he didn't want to lose his own. So his dad gave the snowman his old red scarf. That afternoon, the sun came out, and the snowman began to melt. Minho was a little sad, but his dad said, \"We'll make another one next winter.\"",
+    "stem": "Whose scarf did the snowman wear?",
+    "choices": [
+      "Dad's",
+      "Minho's",
+      "Mom's",
+      "the town's"
+    ],
+    "answer": 0,
+    "explanation": "아빠가 자신의 낡은 빨간 목도리를 눈사람에게 주었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Last winter, Minho's family went to a small town in the mountains. On the first morning, Minho looked out the window and shouted, \"Snow!\" Everything was white. He put on his warm jacket and ran outside with his dad. Together they made a snowman as tall as Minho. They used two stones for its eyes and a carrot for its nose. Minho wanted to give it a scarf, but he didn't want to lose his own. So his dad gave the snowman his old red scarf. That afternoon, the sun came out, and the snowman began to melt. Minho was a little sad, but his dad said, \"We'll make another one next winter.\"",
+    "stem": "Why was Minho sad in the afternoon?",
+    "choices": [
+      "The snowman started to melt.",
+      "He lost his scarf.",
+      "It began to snow again.",
+      "His dad went home."
+    ],
+    "answer": 0,
+    "explanation": "오후에 해가 나와 눈사람이 녹기 시작해서 슬펐습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Last winter, Minho's family went to a small town in the mountains. On the first morning, Minho looked out the window and shouted, \"Snow!\" Everything was white. He put on his warm jacket and ran outside with his dad. Together they made a snowman as tall as Minho. They used two stones for its eyes and a carrot for its nose. Minho wanted to give it a scarf, but he didn't want to lose his own. So his dad gave the snowman his old red scarf. That afternoon, the sun came out, and the snowman began to melt. Minho was a little sad, but his dad said, \"We'll make another one next winter.\"",
+    "stem": "What is the best title for the story?",
+    "choices": [
+      "How to Buy a Warm Jacket",
+      "Minho's Lost Scarf",
+      "A Sunny Day at the Beach",
+      "A Snowman in the Mountains"
+    ],
+    "answer": 3,
+    "explanation": "산속 마을에서 눈사람을 만든 이야기이므로 이 제목이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "RIVERSIDE SWIMMING POOL\nOpen: Tuesday – Sunday, 9:00 a.m. – 8:00 p.m.\nClosed: Mondays\nPrice: Adults $6 / Children (under 12) $3\n• Swimming caps must be worn.\n• No food or drinks near the pool.",
+    "stem": "How much does it cost for one adult and two children?",
+    "choices": [
+      "$9",
+      "$15",
+      "$12",
+      "$18"
+    ],
+    "answer": 2,
+    "explanation": "어른 6달러 + 어린이 3달러×2 = 12달러입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "RIVERSIDE SWIMMING POOL\nOpen: Tuesday – Sunday, 9:00 a.m. – 8:00 p.m.\nClosed: Mondays\nPrice: Adults $6 / Children (under 12) $3\n• Swimming caps must be worn.\n• No food or drinks near the pool.",
+    "stem": "Which is NOT allowed?",
+    "choices": [
+      "wearing a swimming cap",
+      "eating snacks next to the pool",
+      "swimming on Saturday",
+      "visiting at 7:00 p.m."
+    ],
+    "answer": 1,
+    "explanation": "수영장 근처에서는 음식과 음료가 금지되어 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Do you know where chocolate comes from? It comes from the seeds of the cacao tree. These trees grow in hot, rainy places near the equator. The seeds grow inside large pods. Farmers open the pods, take out the seeds, and dry them in the sun. Then the seeds are sent to factories. There, they are roasted and ground into a paste. Sugar and milk are often added to make the sweet chocolate we enjoy.",
+    "stem": "Where do cacao trees grow?",
+    "choices": [
+      "in cold, snowy places",
+      "in hot, rainy places",
+      "in dry deserts",
+      "on high, windy mountains"
+    ],
+    "answer": 1,
+    "explanation": "카카오나무는 적도 근처의 덥고 비가 많은 곳에서 자랍니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Do you know where chocolate comes from? It comes from the seeds of the cacao tree. These trees grow in hot, rainy places near the equator. The seeds grow inside large pods. Farmers open the pods, take out the seeds, and dry them in the sun. Then the seeds are sent to factories. There, they are roasted and ground into a paste. Sugar and milk are often added to make the sweet chocolate we enjoy.",
+    "stem": "What do farmers do with the seeds first?",
+    "choices": [
+      "dry them in the sun",
+      "roast them in factories",
+      "add sugar to them",
+      "plant them again"
+    ],
+    "answer": 0,
+    "explanation": "농부들은 씨앗을 꺼내 햇볕에 말립니다. 볶는 것은 공장에서 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Do you know where chocolate comes from? It comes from the seeds of the cacao tree. These trees grow in hot, rainy places near the equator. The seeds grow inside large pods. Farmers open the pods, take out the seeds, and dry them in the sun. Then the seeds are sent to factories. There, they are roasted and ground into a paste. Sugar and milk are often added to make the sweet chocolate we enjoy.",
+    "stem": "What does \"ground\" mean in the passage?",
+    "choices": [
+      "put on the floor",
+      "covered with dirt",
+      "kept in a cold place",
+      "crushed into very small pieces"
+    ],
+    "answer": 3,
+    "explanation": "여기서 ground는 grind(갈다)의 과거분사로, 잘게 빻았다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "NOTICE TO ALL STUDENTS\nThe school field will be closed from Monday to Wednesday next week because new grass is being planted. P.E. classes will be held in the gym. The soccer club will practice at City Park instead. We are sorry for any trouble.",
+    "stem": "Why will the field be closed?",
+    "choices": [
+      "It is too rainy.",
+      "A soccer game will be held there.",
+      "New grass is being planted.",
+      "The gym is being cleaned."
+    ],
+    "answer": 2,
+    "explanation": "새 잔디를 심기 때문에 운동장이 폐쇄됩니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "NOTICE TO ALL STUDENTS\nThe school field will be closed from Monday to Wednesday next week because new grass is being planted. P.E. classes will be held in the gym. The soccer club will practice at City Park instead. We are sorry for any trouble.",
+    "stem": "Where will the soccer club practice?",
+    "choices": [
+      "in the gym",
+      "on the school field",
+      "at City Park",
+      "in the classroom"
+    ],
+    "answer": 2,
+    "explanation": "축구부는 시립 공원(City Park)에서 연습합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Bake Sale Today!\nAll money will help buy new books for our class library.\nCookies: $1 each\nBrownies: $2 each\nLemonade: $1 per cup\nBuy 3 cookies and get 1 lemonade free!\nPlace: Room 104, after lunch",
+    "stem": "What is the money from the bake sale for?",
+    "choices": [
+      "a class trip",
+      "new books for the class library",
+      "new cookies",
+      "a party in Room 104"
+    ],
+    "answer": 1,
+    "explanation": "판매 수익은 학급 문고에 새 책을 사는 데 쓰입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 3,
+    "passage": "Bake Sale Today!\nAll money will help buy new books for our class library.\nCookies: $1 each\nBrownies: $2 each\nLemonade: $1 per cup\nBuy 3 cookies and get 1 lemonade free!\nPlace: Room 104, after lunch",
+    "stem": "Jisu buys 3 cookies and 1 brownie. She also gets a lemonade. How much does she pay?",
+    "choices": [
+      "$5",
+      "$6",
+      "$4",
+      "$3"
+    ],
+    "answer": 0,
+    "explanation": "쿠키 3개(3달러)를 사면 레모네이드가 무료이고 브라우니 2달러를 더해 5달러입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "By the time we arrived at the theater, the play ___.",
+    "choices": [
+      "has already started",
+      "already starts",
+      "was already start",
+      "had already started"
+    ],
+    "answer": 3,
+    "explanation": "도착한 과거 시점보다 더 먼저 일어난 일이므로 과거완료 had already started를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "I'm not used to ___ up so early in the morning.",
+    "choices": [
+      "get",
+      "got",
+      "be getting",
+      "getting"
+    ],
+    "answer": 3,
+    "explanation": "be used to 뒤에는 동명사(-ing)가 옵니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "The museum ___ we visited last weekend was full of dinosaur fossils.",
+    "choices": [
+      "who",
+      "where",
+      "which",
+      "what"
+    ],
+    "answer": 2,
+    "explanation": "선행사가 사물(The museum)이고 visited의 목적어 역할을 하므로 which를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "If I ___ more free time, I would learn to play the guitar.",
+    "choices": [
+      "have",
+      "had",
+      "will have",
+      "would have"
+    ],
+    "answer": 1,
+    "explanation": "현재 사실의 반대를 가정하는 가정법 과거이므로 had를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "My parents let me ___ up late on Friday nights.",
+    "choices": [
+      "stay",
+      "to stay",
+      "staying",
+      "stayed"
+    ],
+    "answer": 0,
+    "explanation": "사역동사 let 뒤에는 목적격 보어로 동사원형을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "This math problem is too difficult for me ___.",
+    "choices": [
+      "to solve",
+      "solving",
+      "solve",
+      "solved"
+    ],
+    "answer": 0,
+    "explanation": "too ~ to … 구문으로 '너무 ~해서 …할 수 없다'는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "She asked me where ___.",
+    "choices": [
+      "did I live",
+      "do I live",
+      "I do live",
+      "I lived"
+    ],
+    "answer": 3,
+    "explanation": "간접의문문은 '의문사 + 주어 + 동사' 순서입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Not only Sarah but also her brothers ___ good at skiing.",
+    "choices": [
+      "is",
+      "was",
+      "are",
+      "has"
+    ],
+    "answer": 2,
+    "explanation": "not only A but also B는 B(her brothers)에 동사를 맞추므로 are를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "The bridge ___ next year will connect the two towns.",
+    "choices": [
+      "building",
+      "to be built",
+      "built",
+      "builds"
+    ],
+    "answer": 1,
+    "explanation": "앞으로 지어질 다리이므로 to be built가 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "I'd rather stay home ___ go out in this storm.",
+    "choices": [
+      "to",
+      "than",
+      "that",
+      "as"
+    ],
+    "answer": 1,
+    "explanation": "would rather A than B는 'B하느니 차라리 A하겠다'는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Hardly ___ the room when the phone rang.",
+    "choices": [
+      "had I entered",
+      "I had entered",
+      "I entered",
+      "did I entered"
+    ],
+    "answer": 0,
+    "explanation": "부정어 Hardly가 문두에 오면 주어와 조동사가 도치됩니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Choose the best word: The tickets sold out in ten minutes, so the concert was clearly very ___.",
+    "choices": [
+      "expensive",
+      "careful",
+      "private",
+      "popular"
+    ],
+    "answer": 3,
+    "explanation": "10분 만에 매진되었으므로 인기가 많았다(popular)는 뜻이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Choose the best word: Please ___ your seat belt; the plane is about to take off.",
+    "choices": [
+      "loosen",
+      "remove",
+      "fasten",
+      "borrow"
+    ],
+    "answer": 2,
+    "explanation": "이륙 직전이므로 안전벨트를 매라(fasten)는 말이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Choose the best word: The company decided to ___ the meeting until next week because the manager was sick.",
+    "choices": [
+      "attend",
+      "schedule",
+      "postpone",
+      "celebrate"
+    ],
+    "answer": 2,
+    "explanation": "매니저가 아파서 회의를 다음 주로 미룬(postpone) 것입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Choose the best word: Minsu is very ___; he always tells the truth, even when it's hard.",
+    "choices": [
+      "curious",
+      "honest",
+      "jealous",
+      "shy"
+    ],
+    "answer": 1,
+    "explanation": "항상 진실을 말하므로 정직한(honest) 사람입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Choose the best word: The old bridge is not ___ anymore, so cars cannot cross it.",
+    "choices": [
+      "safe",
+      "famous",
+      "crowded",
+      "narrow"
+    ],
+    "answer": 0,
+    "explanation": "차가 건널 수 없는 이유는 다리가 더 이상 안전하지(safe) 않기 때문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Which word is closest in meaning to \"purchase\"?",
+    "choices": [
+      "sell",
+      "return",
+      "repair",
+      "buy"
+    ],
+    "answer": 3,
+    "explanation": "purchase는 '구입하다'로 buy와 의미가 비슷합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Which word is closest in meaning to \"rare\"?",
+    "choices": [
+      "cheap",
+      "ordinary",
+      "fresh",
+      "uncommon"
+    ],
+    "answer": 3,
+    "explanation": "rare(드문)는 uncommon과 의미가 비슷합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Which word is the opposite of \"ancient\"?",
+    "choices": [
+      "historic",
+      "huge",
+      "modern",
+      "broken"
+    ],
+    "answer": 2,
+    "explanation": "ancient(고대의)의 반대말은 modern(현대의)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Which word is the opposite of \"generous\"?",
+    "choices": [
+      "kind",
+      "selfish",
+      "polite",
+      "wealthy"
+    ],
+    "answer": 1,
+    "explanation": "generous(너그러운, 아낌없이 주는)의 반대말은 selfish(이기적인)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "I am interesting in science fiction movies.",
+      "I am interested in science fiction movies.",
+      "Science fiction movies are interesting to me.",
+      "I find science fiction movies interesting."
+    ],
+    "answer": 0,
+    "explanation": "사람이 흥미를 느끼는 것은 interested로 써야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "She has gone to Paris last year.",
+      "She went to Paris last year.",
+      "She has been to Paris twice.",
+      "She has just come back from Paris."
+    ],
+    "answer": 0,
+    "explanation": "last year 같은 명확한 과거 시점은 현재완료와 함께 쓸 수 없습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "Each of the students has a locker.",
+      "All of the students have lockers.",
+      "Every student has a locker.",
+      "Each of the students have a locker."
+    ],
+    "answer": 3,
+    "explanation": "Each of ~는 단수 취급하므로 has를 써야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "Choose the sentence that has the same meaning: \"It was so hot that we couldn't play outside.\"",
+    "choices": [
+      "It was hot enough for us to play outside.",
+      "We played outside although it was hot.",
+      "It was too hot for us to play outside.",
+      "It was hot, but we could play outside."
+    ],
+    "answer": 2,
+    "explanation": "so ~ that … can't는 too ~ to …로 바꿔 쓸 수 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "stem": "A: Would you mind closing the window? B: ___",
+    "choices": [
+      "Yes, I'd love to open it.",
+      "Not at all. I'll do it right away.",
+      "No, it's not my window.",
+      "Sure, I mind it a lot."
+    ],
+    "answer": 1,
+    "explanation": "Would you mind ~?에 수락할 때는 Not at all(전혀 꺼리지 않아요)로 답합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "To: All Members\nFrom: Ms. Park, Photography Club\nSubject: Change to Saturday's Trip\n\nHello everyone,\nBecause of the heavy rain expected this Saturday, our trip to Lotus Lake will be moved to the following Saturday, May 18. Instead, we will meet in the art room this Saturday at 10 a.m. to learn how to edit photos on a computer. Please bring a USB drive with at least five of your own photos. If you cannot come, please let me know by Friday afternoon.\nThanks,\nMs. Park",
+    "stem": "What is the main purpose of this email?",
+    "choices": [
+      "to invite new members to the club",
+      "to announce a change in plans",
+      "to sell photo editing software",
+      "to report the results of a contest"
+    ],
+    "answer": 1,
+    "explanation": "비 때문에 여행 일정이 바뀌었다는 것을 알리는 이메일입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "To: All Members\nFrom: Ms. Park, Photography Club\nSubject: Change to Saturday's Trip\n\nHello everyone,\nBecause of the heavy rain expected this Saturday, our trip to Lotus Lake will be moved to the following Saturday, May 18. Instead, we will meet in the art room this Saturday at 10 a.m. to learn how to edit photos on a computer. Please bring a USB drive with at least five of your own photos. If you cannot come, please let me know by Friday afternoon.\nThanks,\nMs. Park",
+    "stem": "What will the club do this Saturday?",
+    "choices": [
+      "learn photo editing in the art room",
+      "take pictures at Lotus Lake",
+      "visit a computer store",
+      "have a photo exhibition"
+    ],
+    "answer": 0,
+    "explanation": "이번 토요일에는 미술실에서 컴퓨터로 사진 편집을 배웁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "To: All Members\nFrom: Ms. Park, Photography Club\nSubject: Change to Saturday's Trip\n\nHello everyone,\nBecause of the heavy rain expected this Saturday, our trip to Lotus Lake will be moved to the following Saturday, May 18. Instead, we will meet in the art room this Saturday at 10 a.m. to learn how to edit photos on a computer. Please bring a USB drive with at least five of your own photos. If you cannot come, please let me know by Friday afternoon.\nThanks,\nMs. Park",
+    "stem": "What should members bring this Saturday?",
+    "choices": [
+      "a camera and an umbrella",
+      "a printed photo album",
+      "their own laptop",
+      "a USB drive with their photos"
+    ],
+    "answer": 3,
+    "explanation": "본인의 사진을 5장 이상 담은 USB를 가져와야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Have you ever wondered why some people seem to remember everything? Scientists say one useful trick is called \"spaced practice.\" Instead of studying something many times in one night, you review it a little bit over several days. For example, if you have a vocabulary test on Friday, you might study the words for 15 minutes on Monday, Tuesday, Wednesday and Thursday. Each time you review, your brain has to work a little harder to recall the information, and this effort helps the memory last longer. Cramming the night before may help you pass a test, but you will probably forget most of it within a week.",
+    "stem": "What is \"spaced practice\"?",
+    "choices": [
+      "studying everything the night before a test",
+      "taking a short break every five minutes",
+      "reviewing information a little at a time over several days",
+      "studying with many friends at once"
+    ],
+    "answer": 2,
+    "explanation": "여러 날에 걸쳐 조금씩 복습하는 방법을 spaced practice라고 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Have you ever wondered why some people seem to remember everything? Scientists say one useful trick is called \"spaced practice.\" Instead of studying something many times in one night, you review it a little bit over several days. For example, if you have a vocabulary test on Friday, you might study the words for 15 minutes on Monday, Tuesday, Wednesday and Thursday. Each time you review, your brain has to work a little harder to recall the information, and this effort helps the memory last longer. Cramming the night before may help you pass a test, but you will probably forget most of it within a week.",
+    "stem": "According to the passage, why does spaced practice work?",
+    "choices": [
+      "The brain needs more sleep before a test.",
+      "Short study times are less boring.",
+      "The effort of recalling makes memories last longer.",
+      "Tests are easier on Fridays."
+    ],
+    "answer": 2,
+    "explanation": "기억을 떠올리려는 노력이 기억을 오래 지속시킨다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Have you ever wondered why some people seem to remember everything? Scientists say one useful trick is called \"spaced practice.\" Instead of studying something many times in one night, you review it a little bit over several days. For example, if you have a vocabulary test on Friday, you might study the words for 15 minutes on Monday, Tuesday, Wednesday and Thursday. Each time you review, your brain has to work a little harder to recall the information, and this effort helps the memory last longer. Cramming the night before may help you pass a test, but you will probably forget most of it within a week.",
+    "stem": "What does the writer say about cramming?",
+    "choices": [
+      "It is the best way to learn new words.",
+      "It may help on the test but is quickly forgotten.",
+      "It helps the memory last for years.",
+      "It is only useful for math tests."
+    ],
+    "answer": 1,
+    "explanation": "벼락치기는 시험에는 도움이 될 수 있지만 일주일 안에 대부분 잊어버린다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "SUNNYSIDE COMMUNITY CENTER – Weekend Classes\nClass | Day | Time | Fee (per month)\nBeginner Yoga | Saturday | 9:00–10:00 | $40\nKids' Clay Art | Saturday | 11:00–12:30 | $35\nKorean Cooking | Sunday | 10:00–12:00 | $55\nGuitar Basics | Sunday | 1:00–2:30 | $45\n* Members get 10% off all classes.\n* Kids' Clay Art is for ages 6–11.",
+    "stem": "Which class is the longest?",
+    "choices": [
+      "Korean Cooking",
+      "Beginner Yoga",
+      "Kids' Clay Art",
+      "Guitar Basics"
+    ],
+    "answer": 0,
+    "explanation": "한국 요리 수업이 2시간으로 가장 깁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "SUNNYSIDE COMMUNITY CENTER – Weekend Classes\nClass | Day | Time | Fee (per month)\nBeginner Yoga | Saturday | 9:00–10:00 | $40\nKids' Clay Art | Saturday | 11:00–12:30 | $35\nKorean Cooking | Sunday | 10:00–12:00 | $55\nGuitar Basics | Sunday | 1:00–2:30 | $45\n* Members get 10% off all classes.\n* Kids' Clay Art is for ages 6–11.",
+    "stem": "A member signs up for Guitar Basics. How much does she pay per month?",
+    "choices": [
+      "$45",
+      "$40",
+      "$35.50",
+      "$40.50"
+    ],
+    "answer": 3,
+    "explanation": "45달러에서 10% 할인(4.5달러)하면 40.50달러입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "SUNNYSIDE COMMUNITY CENTER – Weekend Classes\nClass | Day | Time | Fee (per month)\nBeginner Yoga | Saturday | 9:00–10:00 | $40\nKids' Clay Art | Saturday | 11:00–12:30 | $35\nKorean Cooking | Sunday | 10:00–12:00 | $55\nGuitar Basics | Sunday | 1:00–2:30 | $45\n* Members get 10% off all classes.\n* Kids' Clay Art is for ages 6–11.",
+    "stem": "Which person can take two classes without a time conflict on the same day?",
+    "choices": [
+      "a 13-year-old who takes Kids' Clay Art and Beginner Yoga",
+      "an adult who takes Beginner Yoga and Korean Cooking on Saturday",
+      "a 5-year-old who takes Kids' Clay Art",
+      "an adult who takes Korean Cooking and Guitar Basics"
+    ],
+    "answer": 3,
+    "explanation": "일요일 요리(10–12시)와 기타(1–2:30)는 시간이 겹치지 않습니다. 13세와 5세는 점토 수업 대상이 아닙니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "When Leo moved to a new city, he didn't know anyone at his school. During lunch, he usually sat alone and read a book. One day, a girl named Priya noticed that he was reading a comic about space. \"I love that series!\" she said. \"Have you read the third one yet?\" Leo shook his head. The next day, Priya brought her copy and lent it to him. Soon they were talking every lunch time about planets and rockets. A month later, Priya invited Leo to join the school's astronomy club. Leo hesitated at first, but he went to the meeting. There, he met five more students who loved space as much as he did. By the end of the year, the lunch table that Leo used to sit at alone was the noisiest one in the cafeteria.",
+    "stem": "How did Leo and Priya become friends?",
+    "choices": [
+      "They lived next door to each other.",
+      "They were in the same astronomy class.",
+      "They both liked the same comic series.",
+      "Priya helped Leo with his homework."
+    ],
+    "answer": 2,
+    "explanation": "Priya가 Leo가 읽던 우주 만화를 좋아해서 이야기를 나누며 친구가 되었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "When Leo moved to a new city, he didn't know anyone at his school. During lunch, he usually sat alone and read a book. One day, a girl named Priya noticed that he was reading a comic about space. \"I love that series!\" she said. \"Have you read the third one yet?\" Leo shook his head. The next day, Priya brought her copy and lent it to him. Soon they were talking every lunch time about planets and rockets. A month later, Priya invited Leo to join the school's astronomy club. Leo hesitated at first, but he went to the meeting. There, he met five more students who loved space as much as he did. By the end of the year, the lunch table that Leo used to sit at alone was the noisiest one in the cafeteria.",
+    "stem": "What does \"hesitated\" mean in the passage?",
+    "choices": [
+      "agreed very quickly",
+      "paused because he was unsure",
+      "felt angry",
+      "laughed loudly"
+    ],
+    "answer": 1,
+    "explanation": "hesitated는 확신이 없어 망설였다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "When Leo moved to a new city, he didn't know anyone at his school. During lunch, he usually sat alone and read a book. One day, a girl named Priya noticed that he was reading a comic about space. \"I love that series!\" she said. \"Have you read the third one yet?\" Leo shook his head. The next day, Priya brought her copy and lent it to him. Soon they were talking every lunch time about planets and rockets. A month later, Priya invited Leo to join the school's astronomy club. Leo hesitated at first, but he went to the meeting. There, he met five more students who loved space as much as he did. By the end of the year, the lunch table that Leo used to sit at alone was the noisiest one in the cafeteria.",
+    "stem": "What does the last sentence suggest?",
+    "choices": [
+      "Leo now has many friends.",
+      "Leo still eats lunch alone.",
+      "The cafeteria is too noisy for Leo.",
+      "Leo moved to another table."
+    ],
+    "answer": 0,
+    "explanation": "혼자 앉던 테이블이 가장 시끄러운 곳이 되었다는 것은 친구가 많아졌다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "When Leo moved to a new city, he didn't know anyone at his school. During lunch, he usually sat alone and read a book. One day, a girl named Priya noticed that he was reading a comic about space. \"I love that series!\" she said. \"Have you read the third one yet?\" Leo shook his head. The next day, Priya brought her copy and lent it to him. Soon they were talking every lunch time about planets and rockets. A month later, Priya invited Leo to join the school's astronomy club. Leo hesitated at first, but he went to the meeting. There, he met five more students who loved space as much as he did. By the end of the year, the lunch table that Leo used to sit at alone was the noisiest one in the cafeteria.",
+    "stem": "What is the best title for the story?",
+    "choices": [
+      "A Comic That Started a Friendship",
+      "How to Build a Rocket",
+      "The Noisiest Cafeteria in Town",
+      "Moving to a New House"
+    ],
+    "answer": 0,
+    "explanation": "만화책 한 권으로 우정이 시작된 이야기입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Plastic straws are small, but they cause a big problem. Because they are light, they are often blown out of trash cans and end up in rivers and oceans. Sea animals such as turtles can mistake them for food. Many cities have now banned plastic straws in restaurants. Some people argue that paper straws get soft too quickly, and that people with certain disabilities need bendable plastic straws. As a result, some cities still allow restaurants to give plastic straws to customers who ask for them.",
+    "stem": "Why do plastic straws often end up in the ocean?",
+    "choices": [
+      "Restaurants throw them into rivers.",
+      "Turtles carry them from the beach.",
+      "They are too big to recycle.",
+      "They are light and blow out of trash cans easily."
+    ],
+    "answer": 3,
+    "explanation": "가벼워서 쓰레기통에서 쉽게 날려 강과 바다로 흘러간다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Plastic straws are small, but they cause a big problem. Because they are light, they are often blown out of trash cans and end up in rivers and oceans. Sea animals such as turtles can mistake them for food. Many cities have now banned plastic straws in restaurants. Some people argue that paper straws get soft too quickly, and that people with certain disabilities need bendable plastic straws. As a result, some cities still allow restaurants to give plastic straws to customers who ask for them.",
+    "stem": "Why do some cities still allow plastic straws on request?",
+    "choices": [
+      "Paper straws are more expensive.",
+      "Turtles are no longer in danger.",
+      "Some people with disabilities need them.",
+      "Restaurants refused to follow the ban."
+    ],
+    "answer": 2,
+    "explanation": "일부 장애가 있는 사람들은 구부러지는 플라스틱 빨대가 필요하기 때문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Dear Customer,\nThank you for ordering from GreenLeaf Online. We are sorry, but the blue backpack you ordered (Item #4471) is currently out of stock. We expect to receive more on June 12. You can choose one of these options:\n1) Wait for the blue backpack. We will ship it on June 13.\n2) Choose the same backpack in black, which can be shipped today.\n3) Cancel your order and receive a full refund within 3 days.\nPlease reply to this email with your choice.\nGreenLeaf Customer Service",
+    "stem": "What problem does the email describe?",
+    "choices": [
+      "The backpack arrived damaged.",
+      "The item the customer ordered is not available now.",
+      "The customer paid the wrong price.",
+      "The order was sent to the wrong address."
+    ],
+    "answer": 1,
+    "explanation": "주문한 파란 가방의 재고가 없다는 문제를 알리고 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Dear Customer,\nThank you for ordering from GreenLeaf Online. We are sorry, but the blue backpack you ordered (Item #4471) is currently out of stock. We expect to receive more on June 12. You can choose one of these options:\n1) Wait for the blue backpack. We will ship it on June 13.\n2) Choose the same backpack in black, which can be shipped today.\n3) Cancel your order and receive a full refund within 3 days.\nPlease reply to this email with your choice.\nGreenLeaf Customer Service",
+    "stem": "If the customer wants the backpack as soon as possible, what should they choose?",
+    "choices": [
+      "option 1",
+      "option 2",
+      "option 3",
+      "They should call the store."
+    ],
+    "answer": 1,
+    "explanation": "검은색 가방은 오늘 바로 배송되므로 2번이 가장 빠릅니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Dear Customer,\nThank you for ordering from GreenLeaf Online. We are sorry, but the blue backpack you ordered (Item #4471) is currently out of stock. We expect to receive more on June 12. You can choose one of these options:\n1) Wait for the blue backpack. We will ship it on June 13.\n2) Choose the same backpack in black, which can be shipped today.\n3) Cancel your order and receive a full refund within 3 days.\nPlease reply to this email with your choice.\nGreenLeaf Customer Service",
+    "stem": "What is NOT offered in the email?",
+    "choices": [
+      "a discount on the next order",
+      "waiting for the blue backpack",
+      "a backpack in a different color",
+      "a full refund"
+    ],
+    "answer": 0,
+    "explanation": "다음 주문 할인은 제안되지 않았습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Mount Everest, the highest mountain in the world, grows a few millimeters taller every year. This happens because two huge plates of the Earth's crust are slowly pushing against each other. The Indian plate is moving north into the Eurasian plate, and the land between them is pushed upward. The same process created the whole Himalaya mountain range millions of years ago.",
+    "stem": "Why does Mount Everest keep getting taller?",
+    "choices": [
+      "Snow keeps piling up on the top.",
+      "Climbers carry rocks to the top.",
+      "The Earth is getting larger every year.",
+      "Two plates of the Earth's crust are pushing together."
+    ],
+    "answer": 3,
+    "explanation": "지각판 두 개가 서로 밀어붙여 땅이 위로 솟기 때문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Mount Everest, the highest mountain in the world, grows a few millimeters taller every year. This happens because two huge plates of the Earth's crust are slowly pushing against each other. The Indian plate is moving north into the Eurasian plate, and the land between them is pushed upward. The same process created the whole Himalaya mountain range millions of years ago.",
+    "stem": "Which direction is the Indian plate moving?",
+    "choices": [
+      "south",
+      "east",
+      "north",
+      "west"
+    ],
+    "answer": 2,
+    "explanation": "인도판은 북쪽으로 유라시아판을 향해 움직이고 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "HELP WANTED – Weekend Dog Walker\nWe are looking for a responsible teenager (age 14 or older) to walk our two friendly dogs on Saturday and Sunday mornings. Each walk takes about one hour. Pay: $10 per hour. Experience with dogs is helpful but not required. Please call Mrs. Lin at 555-0192 after 6 p.m. on weekdays.",
+    "stem": "How much will the dog walker earn in one weekend?",
+    "choices": [
+      "$10",
+      "$40",
+      "$20",
+      "$14"
+    ],
+    "answer": 2,
+    "explanation": "토·일 각 1시간씩 시간당 10달러이므로 20달러입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "HELP WANTED – Weekend Dog Walker\nWe are looking for a responsible teenager (age 14 or older) to walk our two friendly dogs on Saturday and Sunday mornings. Each walk takes about one hour. Pay: $10 per hour. Experience with dogs is helpful but not required. Please call Mrs. Lin at 555-0192 after 6 p.m. on weekdays.",
+    "stem": "Which statement is true about the job?",
+    "choices": [
+      "You must be at least 16 years old.",
+      "You don't need experience with dogs.",
+      "You should call Mrs. Lin on Saturday morning.",
+      "The walks are on weekday evenings."
+    ],
+    "answer": 1,
+    "explanation": "개를 다룬 경험은 도움이 되지만 필수는 아니라고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Many people think bats are blind, but this is not true. All bats can see, and some fruit bats actually see quite well. However, most small bats that hunt insects at night depend more on a skill called echolocation. They make high-pitched sounds and listen for the echoes that bounce back from objects around them. By listening carefully, a bat can tell how far away an insect is, how big it is, and even which way it is flying. Humans cannot hear most of these sounds because they are too high for our ears.",
+    "stem": "What is the passage mainly about?",
+    "choices": [
+      "how most bats find food in the dark",
+      "why bats are blind",
+      "what fruit bats like to eat",
+      "how humans hear high sounds"
+    ],
+    "answer": 0,
+    "explanation": "박쥐가 반향정위로 어둠 속에서 먹이를 찾는 방법을 주로 설명합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Many people think bats are blind, but this is not true. All bats can see, and some fruit bats actually see quite well. However, most small bats that hunt insects at night depend more on a skill called echolocation. They make high-pitched sounds and listen for the echoes that bounce back from objects around them. By listening carefully, a bat can tell how far away an insect is, how big it is, and even which way it is flying. Humans cannot hear most of these sounds because they are too high for our ears.",
+    "stem": "Which belief does the writer say is wrong?",
+    "choices": [
+      "Bats eat insects.",
+      "Bats make high sounds.",
+      "Bats fly at night.",
+      "Bats cannot see."
+    ],
+    "answer": 3,
+    "explanation": "글쓴이는 박쥐가 앞을 못 본다는 생각이 사실이 아니라고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 4,
+    "passage": "Many people think bats are blind, but this is not true. All bats can see, and some fruit bats actually see quite well. However, most small bats that hunt insects at night depend more on a skill called echolocation. They make high-pitched sounds and listen for the echoes that bounce back from objects around them. By listening carefully, a bat can tell how far away an insect is, how big it is, and even which way it is flying. Humans cannot hear most of these sounds because they are too high for our ears.",
+    "stem": "Why can't people hear most bat sounds?",
+    "choices": [
+      "Bats make sounds only underwater.",
+      "The sounds are too quiet.",
+      "Bats stop making sounds near people.",
+      "The sounds are too high for human ears."
+    ],
+    "answer": 3,
+    "explanation": "박쥐의 소리는 사람의 귀로 듣기에 너무 높기 때문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Had I known about the traffic jam, I ___ the subway instead.",
+    "choices": [
+      "would take",
+      "had taken",
+      "would have taken",
+      "will have taken"
+    ],
+    "answer": 2,
+    "explanation": "If I had known의 도치 구문으로 가정법 과거완료이므로 would have taken을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "The scientist, ___ research focuses on coral reefs, will speak at the conference.",
+    "choices": [
+      "who",
+      "whose",
+      "whom",
+      "which"
+    ],
+    "answer": 1,
+    "explanation": "뒤의 research를 수식하는 소유격 관계대명사 whose가 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "It is essential that every participant ___ the safety form before the climb.",
+    "choices": [
+      "sign",
+      "signs",
+      "signed",
+      "will sign"
+    ],
+    "answer": 0,
+    "explanation": "essential that 뒤의 that절에서는 (should) + 동사원형을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "___ from the top of the tower, the city looked like a toy model.",
+    "choices": [
+      "Seen",
+      "Seeing",
+      "To see",
+      "Having seen"
+    ],
+    "answer": 0,
+    "explanation": "도시가 '보여지는' 것이므로 과거분사로 시작하는 분사구문 Seen이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "The number of students who walk to school ___ decreased over the past decade.",
+    "choices": [
+      "have",
+      "are",
+      "were",
+      "has"
+    ],
+    "answer": 3,
+    "explanation": "The number of ~는 단수 취급하므로 has를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "She spoke so quietly that hardly anyone could make ___ what she was saying.",
+    "choices": [
+      "up",
+      "off",
+      "out",
+      "over"
+    ],
+    "answer": 2,
+    "explanation": "make out은 '알아듣다, 이해하다'라는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "I'd appreciate it if you ___ me know by Friday whether you can attend.",
+    "choices": [
+      "can letting",
+      "could let",
+      "let to",
+      "would letting"
+    ],
+    "answer": 1,
+    "explanation": "I'd appreciate it if you could ~는 정중한 요청 표현이며, let 뒤에는 동사원형 know가 옵니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "The more you practice, ___ you will become.",
+    "choices": [
+      "more confident",
+      "the more confident",
+      "the most confident",
+      "most confident"
+    ],
+    "answer": 1,
+    "explanation": "'the 비교급 ~, the 비교급 …' 구문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "No sooner had the game started ___ it began to pour.",
+    "choices": [
+      "than",
+      "when",
+      "that",
+      "then"
+    ],
+    "answer": 0,
+    "explanation": "No sooner ~ than …은 '~하자마자 …하다'라는 구문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "He denied ___ the vase, but his footprints were all over the room.",
+    "choices": [
+      "to have broken",
+      "to break",
+      "break",
+      "having broken"
+    ],
+    "answer": 3,
+    "explanation": "deny는 동명사를 목적어로 취하며, 이전의 일이므로 having broken을 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Choose the best word: The new policy was ___ by most employees, who found it fair and sensible.",
+    "choices": [
+      "rejected",
+      "ignored",
+      "welcomed",
+      "delayed"
+    ],
+    "answer": 2,
+    "explanation": "공정하고 합리적이라고 생각했으므로 환영받았다(welcomed)는 뜻이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Choose the best word: Despite years of research, the cause of the disease remains ___.",
+    "choices": [
+      "obvious",
+      "harmless",
+      "unclear",
+      "popular"
+    ],
+    "answer": 2,
+    "explanation": "Despite가 있으므로 수년간의 연구에도 원인이 여전히 불분명하다는 의미가 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Choose the best word: The hikers had to ___ their plans when a thick fog rolled in.",
+    "choices": [
+      "confirm",
+      "abandon",
+      "advertise",
+      "inherit"
+    ],
+    "answer": 1,
+    "explanation": "짙은 안개 때문에 계획을 포기해야(abandon) 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Choose the best word: The witness gave a ___ account of the accident, describing every detail clearly.",
+    "choices": [
+      "vivid",
+      "vague",
+      "brief",
+      "false"
+    ],
+    "answer": 0,
+    "explanation": "모든 세부 사항을 명확히 묘사했으므로 생생한(vivid) 진술입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Choose the best word: To save energy, the building's lights are ___ controlled by motion sensors.",
+    "choices": [
+      "carelessly",
+      "rarely",
+      "loudly",
+      "automatically"
+    ],
+    "answer": 3,
+    "explanation": "동작 센서로 제어되므로 자동으로(automatically) 켜지고 꺼집니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Which word is closest in meaning to \"reluctant\"?",
+    "choices": [
+      "eager",
+      "grateful",
+      "confident",
+      "unwilling"
+    ],
+    "answer": 3,
+    "explanation": "reluctant(꺼리는)는 unwilling과 의미가 비슷합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Which word is closest in meaning to \"enhance\"?",
+    "choices": [
+      "reduce",
+      "reveal",
+      "improve",
+      "replace"
+    ],
+    "answer": 2,
+    "explanation": "enhance(향상시키다)는 improve와 의미가 비슷합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Which word is the opposite of \"temporary\"?",
+    "choices": [
+      "brief",
+      "permanent",
+      "sudden",
+      "fragile"
+    ],
+    "answer": 1,
+    "explanation": "temporary(일시적인)의 반대말은 permanent(영구적인)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Which word is the opposite of \"scarce\"?",
+    "choices": [
+      "plentiful",
+      "valuable",
+      "expensive",
+      "limited"
+    ],
+    "answer": 0,
+    "explanation": "scarce(부족한)의 반대말은 plentiful(풍부한)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "The report must finish by tomorrow morning.",
+      "The report must be finished by tomorrow morning.",
+      "We must finish the report by tomorrow morning.",
+      "The report has to be done by tomorrow morning."
+    ],
+    "answer": 0,
+    "explanation": "보고서는 '완성되는' 대상이므로 수동태 must be finished를 써야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "She suggested going hiking on Sunday.",
+      "She suggested that we go hiking on Sunday.",
+      "She suggested a hike on Sunday.",
+      "She suggested to go hiking on Sunday."
+    ],
+    "answer": 3,
+    "explanation": "suggest는 to부정사가 아니라 동명사나 that절을 목적어로 취합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "I look forward to hearing from you soon.",
+      "I hope to hear from you soon.",
+      "I look forward to hear from you soon.",
+      "I can't wait to hear from you soon."
+    ],
+    "answer": 2,
+    "explanation": "look forward to의 to는 전치사이므로 뒤에 동명사 hearing이 와야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "Choose the sentence that best combines the two: \"The café is very small. It is always full of customers.\"",
+    "choices": [
+      "Because the café is very small, it is always full of customers.",
+      "Although the café is very small, it is always full of customers.",
+      "The café is very small, so it is always full of customers.",
+      "The café is very small unless it is full of customers."
+    ],
+    "answer": 1,
+    "explanation": "작지만 늘 손님이 많다는 양보 관계이므로 Although가 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "A: I can't decide between the two job offers. B: ___",
+    "choices": [
+      "Congratulations on your graduation!",
+      "Why don't you list the pros and cons of each?",
+      "I'm sorry, but the job is already taken.",
+      "You should have applied earlier."
+    ],
+    "answer": 1,
+    "explanation": "결정을 못 하는 상대에게 장단점을 적어 보라는 조언이 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "stem": "A: The printer's jammed again. B: ___",
+    "choices": [
+      "Let me take a look. It might be a paper issue.",
+      "I printed it yesterday, thanks.",
+      "Sure, I'll jam it for you.",
+      "Yes, it's the newest model in the store."
+    ],
+    "answer": 0,
+    "explanation": "프린터에 종이가 걸렸다는 말에 직접 확인해 보겠다는 응답이 자연스럽습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "For most of history, people believed that the brain stopped changing after childhood. Today, scientists know this is not the case. The brain has a property called neuroplasticity: it can form new connections between nerve cells and even reorganize itself throughout life. When you learn a new skill, such as juggling or a foreign language, the pathways involved are used again and again, and they become stronger and faster. On the other hand, connections that are rarely used tend to weaken. This is one reason why regular practice matters more than occasional, intense effort. Neuroplasticity also helps explain how some patients recover abilities after a brain injury: healthy areas of the brain can gradually take over the work of damaged ones.",
+    "stem": "What is the main idea of the passage?",
+    "choices": [
+      "The brain stops developing after childhood.",
+      "Juggling is the best way to train the brain.",
+      "Brain injuries can never be healed.",
+      "The brain can keep changing and adapting throughout life."
+    ],
+    "answer": 3,
+    "explanation": "뇌는 평생 새로운 연결을 만들고 재조직될 수 있다는 것이 요지입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "For most of history, people believed that the brain stopped changing after childhood. Today, scientists know this is not the case. The brain has a property called neuroplasticity: it can form new connections between nerve cells and even reorganize itself throughout life. When you learn a new skill, such as juggling or a foreign language, the pathways involved are used again and again, and they become stronger and faster. On the other hand, connections that are rarely used tend to weaken. This is one reason why regular practice matters more than occasional, intense effort. Neuroplasticity also helps explain how some patients recover abilities after a brain injury: healthy areas of the brain can gradually take over the work of damaged ones.",
+    "stem": "According to the passage, what happens to brain connections that are rarely used?",
+    "choices": [
+      "They become stronger and faster.",
+      "They move to healthy areas.",
+      "They tend to become weaker.",
+      "They turn into new nerve cells."
+    ],
+    "answer": 2,
+    "explanation": "거의 쓰지 않는 연결은 약해지는 경향이 있다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "For most of history, people believed that the brain stopped changing after childhood. Today, scientists know this is not the case. The brain has a property called neuroplasticity: it can form new connections between nerve cells and even reorganize itself throughout life. When you learn a new skill, such as juggling or a foreign language, the pathways involved are used again and again, and they become stronger and faster. On the other hand, connections that are rarely used tend to weaken. This is one reason why regular practice matters more than occasional, intense effort. Neuroplasticity also helps explain how some patients recover abilities after a brain injury: healthy areas of the brain can gradually take over the work of damaged ones.",
+    "stem": "What can be inferred from the passage?",
+    "choices": [
+      "Adults cannot learn foreign languages.",
+      "Brain injuries always cause permanent damage.",
+      "Studying a little every day is better than studying a lot once a month.",
+      "Learning new skills makes the brain physically larger."
+    ],
+    "answer": 2,
+    "explanation": "규칙적인 연습이 가끔의 집중적인 노력보다 중요하다는 내용에서 추론할 수 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "MEMO\nTo: All Staff\nFrom: Facilities Department\nRe: Elevator Maintenance\n\nPlease be advised that both elevators in the east wing will be out of service on Thursday, October 9, from 7:00 a.m. to 3:00 p.m. for scheduled maintenance. During this time, staff are asked to use the elevators in the west wing or the stairs. Deliveries scheduled for that day should be redirected to the west loading dock. Employees who require accessibility assistance should contact the front desk in advance so that arrangements can be made. We apologize for the inconvenience.",
+    "stem": "What is the purpose of the memo?",
+    "choices": [
+      "to announce the opening of a new west wing",
+      "to inform staff of a temporary service interruption",
+      "to ask staff to help repair the elevators",
+      "to change the company's delivery company"
+    ],
+    "answer": 1,
+    "explanation": "동관 엘리베이터 점검으로 인한 일시적 운행 중단을 알리는 메모입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "MEMO\nTo: All Staff\nFrom: Facilities Department\nRe: Elevator Maintenance\n\nPlease be advised that both elevators in the east wing will be out of service on Thursday, October 9, from 7:00 a.m. to 3:00 p.m. for scheduled maintenance. During this time, staff are asked to use the elevators in the west wing or the stairs. Deliveries scheduled for that day should be redirected to the west loading dock. Employees who require accessibility assistance should contact the front desk in advance so that arrangements can be made. We apologize for the inconvenience.",
+    "stem": "Where should deliveries go on October 9?",
+    "choices": [
+      "the west loading dock",
+      "the east wing",
+      "the front desk",
+      "the stairs"
+    ],
+    "answer": 0,
+    "explanation": "그날 배송은 서쪽 하역장(west loading dock)으로 돌려야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "MEMO\nTo: All Staff\nFrom: Facilities Department\nRe: Elevator Maintenance\n\nPlease be advised that both elevators in the east wing will be out of service on Thursday, October 9, from 7:00 a.m. to 3:00 p.m. for scheduled maintenance. During this time, staff are asked to use the elevators in the west wing or the stairs. Deliveries scheduled for that day should be redirected to the west loading dock. Employees who require accessibility assistance should contact the front desk in advance so that arrangements can be made. We apologize for the inconvenience.",
+    "stem": "What should employees who need accessibility help do?",
+    "choices": [
+      "use the east wing elevators anyway",
+      "stay home on Thursday",
+      "call the Facilities Department after 3 p.m.",
+      "contact the front desk beforehand"
+    ],
+    "answer": 3,
+    "explanation": "접근성 지원이 필요한 직원은 미리 안내 데스크에 연락해야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "My grandmother never threw anything away. Her kitchen drawers were full of rubber bands, twist ties and folded paper bags. As a teenager, I found this embarrassing; my friends' homes looked like pages from a magazine, while hers looked like a museum of things nobody needed. It was only after she passed away, when I helped my mother clear out the house, that I began to understand. In a shoebox at the back of a closet, we found every letter my grandfather had sent her during the war, each one carefully smoothed and dated. Beside them were my own childhood drawings, which I had completely forgotten making. She had not been saving junk. She had been saving the evidence of a life, and of the people she loved.",
+    "stem": "How did the narrator feel about the grandmother's habit as a teenager?",
+    "choices": [
+      "proud",
+      "curious",
+      "frightened",
+      "embarrassed"
+    ],
+    "answer": 3,
+    "explanation": "십대 때 화자는 할머니의 습관을 창피하게(embarrassing) 여겼습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "My grandmother never threw anything away. Her kitchen drawers were full of rubber bands, twist ties and folded paper bags. As a teenager, I found this embarrassing; my friends' homes looked like pages from a magazine, while hers looked like a museum of things nobody needed. It was only after she passed away, when I helped my mother clear out the house, that I began to understand. In a shoebox at the back of a closet, we found every letter my grandfather had sent her during the war, each one carefully smoothed and dated. Beside them were my own childhood drawings, which I had completely forgotten making. She had not been saving junk. She had been saving the evidence of a life, and of the people she loved.",
+    "stem": "What did the narrator find in the shoebox?",
+    "choices": [
+      "rubber bands and paper bags",
+      "magazines and old photos",
+      "letters from the grandfather and childhood drawings",
+      "the grandmother's diary"
+    ],
+    "answer": 2,
+    "explanation": "신발 상자에는 할아버지의 편지와 화자가 어릴 때 그린 그림이 있었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "My grandmother never threw anything away. Her kitchen drawers were full of rubber bands, twist ties and folded paper bags. As a teenager, I found this embarrassing; my friends' homes looked like pages from a magazine, while hers looked like a museum of things nobody needed. It was only after she passed away, when I helped my mother clear out the house, that I began to understand. In a shoebox at the back of a closet, we found every letter my grandfather had sent her during the war, each one carefully smoothed and dated. Beside them were my own childhood drawings, which I had completely forgotten making. She had not been saving junk. She had been saving the evidence of a life, and of the people she loved.",
+    "stem": "What does the narrator realize at the end?",
+    "choices": [
+      "The grandmother had wanted to open a museum.",
+      "The grandmother kept things because they reminded her of loved ones.",
+      "The grandmother's house was too small.",
+      "The narrator should have thrown the box away."
+    ],
+    "answer": 1,
+    "explanation": "할머니가 소중한 사람들과의 삶의 흔적을 간직하고 있었다는 것을 깨달았습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "My grandmother never threw anything away. Her kitchen drawers were full of rubber bands, twist ties and folded paper bags. As a teenager, I found this embarrassing; my friends' homes looked like pages from a magazine, while hers looked like a museum of things nobody needed. It was only after she passed away, when I helped my mother clear out the house, that I began to understand. In a shoebox at the back of a closet, we found every letter my grandfather had sent her during the war, each one carefully smoothed and dated. Beside them were my own childhood drawings, which I had completely forgotten making. She had not been saving junk. She had been saving the evidence of a life, and of the people she loved.",
+    "stem": "Which word best describes the tone of the last two sentences?",
+    "choices": [
+      "reflective",
+      "humorous",
+      "angry",
+      "indifferent"
+    ],
+    "answer": 0,
+    "explanation": "할머니에 대한 이해를 되돌아보는 성찰적인(reflective) 어조입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Household Spending in Rivertown (Average per Month)\nCategory | 2015 | 2025\nHousing | $900 | $1,350\nFood | $450 | $600\nTransportation | $300 | $330\nEntertainment | $150 | $120",
+    "stem": "Which category increased by the largest amount from 2015 to 2025?",
+    "choices": [
+      "Housing",
+      "Food",
+      "Transportation",
+      "Entertainment"
+    ],
+    "answer": 0,
+    "explanation": "주거비가 450달러 증가해 가장 크게 늘었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Household Spending in Rivertown (Average per Month)\nCategory | 2015 | 2025\nHousing | $900 | $1,350\nFood | $450 | $600\nTransportation | $300 | $330\nEntertainment | $150 | $120",
+    "stem": "Which statement is supported by the table?",
+    "choices": [
+      "Food spending doubled from 2015 to 2025.",
+      "Transportation became the largest category.",
+      "Total monthly spending decreased.",
+      "Spending on entertainment fell over the ten years."
+    ],
+    "answer": 3,
+    "explanation": "오락비는 150달러에서 120달러로 줄었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Household Spending in Rivertown (Average per Month)\nCategory | 2015 | 2025\nHousing | $900 | $1,350\nFood | $450 | $600\nTransportation | $300 | $330\nEntertainment | $150 | $120",
+    "stem": "What was the total average monthly spending in 2025?",
+    "choices": [
+      "$1,800",
+      "$2,250",
+      "$2,400",
+      "$2,550"
+    ],
+    "answer": 2,
+    "explanation": "1,350 + 600 + 330 + 120 = 2,400달러입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Urban beekeeping has become popular in many cities around the world. Rooftop hives can be found on hotels, offices and even schools. Supporters say that city bees help pollinate parks and gardens, and that the honey they produce reflects the unique mix of flowers in each neighborhood. However, some ecologists have raised concerns. Honeybees are not the only pollinators; many wild bee species live in cities too, and they compete for the same limited flowers. If too many honeybee hives are added in one area, wild bees may struggle to find enough food. These experts suggest that planting more flowers may do more for urban nature than adding more hives.",
+    "stem": "What concern do some ecologists raise?",
+    "choices": [
+      "City honey is unsafe to eat.",
+      "Honeybees may take food away from wild bees.",
+      "Rooftop hives damage buildings.",
+      "Honeybees cannot survive in cities."
+    ],
+    "answer": 1,
+    "explanation": "꿀벌이 너무 많으면 야생벌이 먹이를 찾기 어려워질 수 있다고 우려합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Urban beekeeping has become popular in many cities around the world. Rooftop hives can be found on hotels, offices and even schools. Supporters say that city bees help pollinate parks and gardens, and that the honey they produce reflects the unique mix of flowers in each neighborhood. However, some ecologists have raised concerns. Honeybees are not the only pollinators; many wild bee species live in cities too, and they compete for the same limited flowers. If too many honeybee hives are added in one area, wild bees may struggle to find enough food. These experts suggest that planting more flowers may do more for urban nature than adding more hives.",
+    "stem": "What do the experts recommend?",
+    "choices": [
+      "removing all wild bees from cities",
+      "planting more flowers in cities",
+      "building more rooftop hives",
+      "banning honey sales"
+    ],
+    "answer": 1,
+    "explanation": "벌집을 늘리기보다 꽃을 더 심는 것이 도시 자연에 도움이 된다고 제안합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Urban beekeeping has become popular in many cities around the world. Rooftop hives can be found on hotels, offices and even schools. Supporters say that city bees help pollinate parks and gardens, and that the honey they produce reflects the unique mix of flowers in each neighborhood. However, some ecologists have raised concerns. Honeybees are not the only pollinators; many wild bee species live in cities too, and they compete for the same limited flowers. If too many honeybee hives are added in one area, wild bees may struggle to find enough food. These experts suggest that planting more flowers may do more for urban nature than adding more hives.",
+    "stem": "The word \"limited\" in the passage is closest in meaning to ___.",
+    "choices": [
+      "restricted in amount",
+      "very colorful",
+      "newly planted",
+      "easily found"
+    ],
+    "answer": 0,
+    "explanation": "limited는 양이 제한된, 한정된이라는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Dear Mr. Alvarez,\nI am writing to apply for the volunteer tour guide position at the Harbor Maritime Museum, which I saw advertised on your website. I am a second-year high school student with a strong interest in history, particularly the history of shipping in our city. Last summer, I completed a two-week internship at the city archives, where I helped organize old harbor photographs. I am comfortable speaking in front of groups, as I regularly present at my school's debate club. I am available on weekends and during the winter vacation. I would welcome the chance to discuss how I could contribute to the museum.\nSincerely,\nJi-woo Kang",
+    "stem": "Why did Ji-woo write this letter?",
+    "choices": [
+      "to complain about a museum tour",
+      "to request old harbor photographs",
+      "to invite Mr. Alvarez to a debate",
+      "to apply for a volunteer position"
+    ],
+    "answer": 3,
+    "explanation": "박물관 자원봉사 가이드 자리에 지원하기 위한 편지입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Dear Mr. Alvarez,\nI am writing to apply for the volunteer tour guide position at the Harbor Maritime Museum, which I saw advertised on your website. I am a second-year high school student with a strong interest in history, particularly the history of shipping in our city. Last summer, I completed a two-week internship at the city archives, where I helped organize old harbor photographs. I am comfortable speaking in front of groups, as I regularly present at my school's debate club. I am available on weekends and during the winter vacation. I would welcome the chance to discuss how I could contribute to the museum.\nSincerely,\nJi-woo Kang",
+    "stem": "Which experience does Ji-woo mention to show public speaking ability?",
+    "choices": [
+      "working at the city archives",
+      "organizing photographs",
+      "presenting at the debate club",
+      "visiting the museum website"
+    ],
+    "answer": 2,
+    "explanation": "토론 동아리에서 정기적으로 발표한다는 점을 언급했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Dear Mr. Alvarez,\nI am writing to apply for the volunteer tour guide position at the Harbor Maritime Museum, which I saw advertised on your website. I am a second-year high school student with a strong interest in history, particularly the history of shipping in our city. Last summer, I completed a two-week internship at the city archives, where I helped organize old harbor photographs. I am comfortable speaking in front of groups, as I regularly present at my school's debate club. I am available on weekends and during the winter vacation. I would welcome the chance to discuss how I could contribute to the museum.\nSincerely,\nJi-woo Kang",
+    "stem": "When is Ji-woo available?",
+    "choices": [
+      "on weekday mornings",
+      "only during the summer",
+      "on weekends and during winter vacation",
+      "every evening after school"
+    ],
+    "answer": 2,
+    "explanation": "주말과 겨울 방학에 시간이 된다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "The Great Wall of China is often said to be visible from space with the naked eye. This claim has been repeated in textbooks and quiz shows for decades, but astronauts have generally reported that it is not true. Although the wall is extremely long, it is quite narrow—usually less than ten meters wide—and its color is similar to the surrounding land. From low Earth orbit, wide highways and large airports are far easier to spot. The myth probably survived because it sounded impressive and was rarely checked.",
+    "stem": "Why is the Great Wall hard to see from space?",
+    "choices": [
+      "It is hidden by clouds all year.",
+      "It is narrow and similar in color to the land around it.",
+      "Most of it has been destroyed.",
+      "It is too short to be noticed."
+    ],
+    "answer": 1,
+    "explanation": "폭이 좁고 주변 땅과 색이 비슷해서 우주에서 보기 어렵습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "The Great Wall of China is often said to be visible from space with the naked eye. This claim has been repeated in textbooks and quiz shows for decades, but astronauts have generally reported that it is not true. Although the wall is extremely long, it is quite narrow—usually less than ten meters wide—and its color is similar to the surrounding land. From low Earth orbit, wide highways and large airports are far easier to spot. The myth probably survived because it sounded impressive and was rarely checked.",
+    "stem": "According to the passage, why did the myth last so long?",
+    "choices": [
+      "It sounded impressive and few people checked it.",
+      "Astronauts confirmed it many times.",
+      "Textbooks were always correct.",
+      "Highways were built to look like the wall."
+    ],
+    "answer": 0,
+    "explanation": "인상적으로 들리고 거의 확인되지 않았기 때문에 오래 살아남았다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "CITY MARATHON – RUNNER INFORMATION\n• Bib pickup: Friday 12–8 p.m. or Saturday 9 a.m.–5 p.m. at the Convention Hall. No pickup on race day.\n• Bring photo ID and your registration email.\n• Race starts Sunday at 7:00 a.m. Runners must be in their starting area by 6:40 a.m.\n• Runners who have not reached the 30 km mark by 11:00 a.m. will be asked to board the sweep bus.",
+    "stem": "When can runners NOT pick up their bibs?",
+    "choices": [
+      "Friday evening",
+      "Saturday afternoon",
+      "Saturday morning",
+      "Sunday morning"
+    ],
+    "answer": 3,
+    "explanation": "대회 당일(일요일)에는 번호표를 받을 수 없습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "CITY MARATHON – RUNNER INFORMATION\n• Bib pickup: Friday 12–8 p.m. or Saturday 9 a.m.–5 p.m. at the Convention Hall. No pickup on race day.\n• Bring photo ID and your registration email.\n• Race starts Sunday at 7:00 a.m. Runners must be in their starting area by 6:40 a.m.\n• Runners who have not reached the 30 km mark by 11:00 a.m. will be asked to board the sweep bus.",
+    "stem": "What happens to runners who are too slow?",
+    "choices": [
+      "They must start again the next day.",
+      "They receive a penalty of 30 minutes.",
+      "They must run to the Convention Hall.",
+      "They must get on a bus if they haven't reached 30 km by 11 a.m."
+    ],
+    "answer": 3,
+    "explanation": "오전 11시까지 30km 지점에 도달하지 못하면 회수 버스에 타야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Most people assume that yawning is simply a sign of tiredness or boredom. Yet researchers have found that people also yawn before stressful events; athletes, for example, often yawn just before a competition. One theory suggests that yawning helps cool the brain. When we yawn, we take in a large amount of air, which may lower the temperature of blood flowing to the head. Supporting this idea, studies have found that people yawn less often in very hot weather, when the outside air would not cool them down.",
+    "stem": "Which example does the writer give to challenge the common belief about yawning?",
+    "choices": [
+      "students yawning in a boring class",
+      "people yawning late at night",
+      "athletes yawning before a competition",
+      "babies yawning after eating"
+    ],
+    "answer": 2,
+    "explanation": "경기 직전에 하품하는 선수들의 예를 들어 하품이 피곤함의 신호라는 통념에 반박합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 5,
+    "passage": "Most people assume that yawning is simply a sign of tiredness or boredom. Yet researchers have found that people also yawn before stressful events; athletes, for example, often yawn just before a competition. One theory suggests that yawning helps cool the brain. When we yawn, we take in a large amount of air, which may lower the temperature of blood flowing to the head. Supporting this idea, studies have found that people yawn less often in very hot weather, when the outside air would not cool them down.",
+    "stem": "Why do people yawn less in very hot weather, according to the theory?",
+    "choices": [
+      "People feel more energetic in the heat.",
+      "The hot air would not help cool the brain.",
+      "Hot weather makes people less stressed.",
+      "People breathe through their noses in summer."
+    ],
+    "answer": 1,
+    "explanation": "바깥 공기가 뜨거우면 뇌를 식히는 효과가 없기 때문이라고 설명합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Were it not for the volunteers' tireless efforts, the festival ___ a success.",
+    "choices": [
+      "would not be",
+      "will not be",
+      "had not been",
+      "is not"
+    ],
+    "answer": 0,
+    "explanation": "If it were not for의 도치 구문(가정법 과거)이므로 would not be를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Only after the data had been checked twice ___ to publish the results.",
+    "choices": [
+      "did the team agree",
+      "the team agreed",
+      "the team did agree",
+      "agreed the team did"
+    ],
+    "answer": 0,
+    "explanation": "Only after ~가 문두에 오면 주절의 주어와 조동사가 도치됩니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "The proposal, ___ was first rejected, was eventually adopted with minor changes.",
+    "choices": [
+      "that",
+      "what",
+      "whom",
+      "which"
+    ],
+    "answer": 3,
+    "explanation": "콤마가 있는 계속적 용법에서는 that을 쓸 수 없고, 사물이 주어이므로 which를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "She is said ___ in Brazil for several years before moving to Seoul.",
+    "choices": [
+      "to live",
+      "living",
+      "to have lived",
+      "having been live"
+    ],
+    "answer": 2,
+    "explanation": "말하는 시점보다 이전의 일이므로 완료부정사 to have lived를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "___ the instructions carefully, the students completed the experiment without errors.",
+    "choices": [
+      "Being read",
+      "Having read",
+      "Having been read",
+      "To have read"
+    ],
+    "answer": 1,
+    "explanation": "학생들이 먼저 지시문을 읽은 것이므로 완료 분사구문 Having read를 씁니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "The committee insisted that the decision ___ until all members could be present.",
+    "choices": [
+      "was postponing",
+      "be postponed",
+      "is postponed",
+      "postpones"
+    ],
+    "answer": 1,
+    "explanation": "insist that(요구)의 that절에서는 (should) + 동사원형을 쓰며, 결정이 미뤄지는 것이므로 수동형 be postponed입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Rarely ___ such a remarkable display of teamwork.",
+    "choices": [
+      "have I seen",
+      "I have seen",
+      "I saw",
+      "seen I have"
+    ],
+    "answer": 0,
+    "explanation": "부정 부사 Rarely가 문두에 오면 have I seen으로 도치됩니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "It was not until she moved abroad ___ she realized how much she missed home.",
+    "choices": [
+      "when",
+      "which",
+      "then",
+      "that"
+    ],
+    "answer": 3,
+    "explanation": "It was not until A that B 구문은 'A하고 나서야 비로소 B하다'라는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "The meeting has been moved to Thursday; ___, please update your calendars.",
+    "choices": [
+      "nevertheless",
+      "for instance",
+      "accordingly",
+      "on the contrary"
+    ],
+    "answer": 2,
+    "explanation": "회의 일정이 바뀌었으니 그에 따라(accordingly) 일정을 수정하라는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Choose the best word: The negotiations reached a ___, with neither side willing to make further concessions.",
+    "choices": [
+      "breakthrough",
+      "consensus",
+      "deadlock",
+      "celebration"
+    ],
+    "answer": 2,
+    "explanation": "양측 모두 양보하지 않았으므로 교착 상태(deadlock)가 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Choose the best word: Her argument was so ___ that even her strongest critics were persuaded.",
+    "choices": [
+      "tedious",
+      "compelling",
+      "ambiguous",
+      "hostile"
+    ],
+    "answer": 1,
+    "explanation": "비판자들까지 설득되었으므로 설득력 있는(compelling) 주장입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Choose the best word: The drug's side effects are ___, so most patients barely notice them.",
+    "choices": [
+      "negligible",
+      "severe",
+      "permanent",
+      "contagious"
+    ],
+    "answer": 0,
+    "explanation": "환자들이 거의 느끼지 못하므로 무시할 만한(negligible) 정도입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Choose the best word: Although the author's early novels were ___, her later works became bestsellers.",
+    "choices": [
+      "celebrated",
+      "translated",
+      "praised",
+      "overlooked"
+    ],
+    "answer": 3,
+    "explanation": "Although가 이끄는 대조 관계이므로 초기 작품은 주목받지 못했다(overlooked)가 알맞습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Choose the best word: The engineer had to ___ the design several times before it met the safety standards.",
+    "choices": [
+      "abolish",
+      "donate",
+      "applaud",
+      "revise"
+    ],
+    "answer": 3,
+    "explanation": "안전 기준을 충족하기 위해 설계를 여러 번 수정해야(revise) 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Choose the best word: Scientists remain ___ about the claim until more evidence is available.",
+    "choices": [
+      "certain",
+      "enthusiastic",
+      "skeptical",
+      "careless"
+    ],
+    "answer": 2,
+    "explanation": "증거가 더 나올 때까지는 회의적인(skeptical) 태도를 유지한다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Which word is closest in meaning to \"meticulous\"?",
+    "choices": [
+      "quick and careless",
+      "extremely careful",
+      "loud and rude",
+      "easily frightened"
+    ],
+    "answer": 1,
+    "explanation": "meticulous는 매우 꼼꼼하고 세심하다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Which word is closest in meaning to \"inevitable\"?",
+    "choices": [
+      "unavoidable",
+      "unbelievable",
+      "unnecessary",
+      "unexpected"
+    ],
+    "answer": 0,
+    "explanation": "inevitable(불가피한)은 unavoidable과 의미가 같습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Which word is closest in meaning to \"mitigate\"?",
+    "choices": [
+      "lessen",
+      "worsen",
+      "predict",
+      "ignore"
+    ],
+    "answer": 0,
+    "explanation": "mitigate는 (피해·고통을) 완화하다, 줄이다라는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Which word is the opposite of \"transparent\"?",
+    "choices": [
+      "obvious",
+      "fragile",
+      "honest",
+      "opaque"
+    ],
+    "answer": 3,
+    "explanation": "transparent(투명한)의 반대말은 opaque(불투명한)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Which word is the opposite of \"abundant\"?",
+    "choices": [
+      "ample",
+      "vast",
+      "sparse",
+      "fertile"
+    ],
+    "answer": 2,
+    "explanation": "abundant(풍부한)의 반대말은 sparse(드문, 희박한)입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "Having finished the report, she turned off the computer.",
+      "Having finished the report, the computer was turned off.",
+      "After she had finished the report, she turned off the computer.",
+      "She turned off the computer once the report was finished."
+    ],
+    "answer": 1,
+    "explanation": "분사구문의 의미상 주어가 the computer가 되어 '컴퓨터가 보고서를 끝냈다'는 잘못된 뜻이 됩니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "Fewer people have visited the park this year.",
+      "The data shows that fewer people has visited the park this year.",
+      "The number of visitors to the park has fallen this year.",
+      "Less traffic has been reported near the park this year."
+    ],
+    "answer": 1,
+    "explanation": "복수 주어 fewer people에는 have를 써야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Which sentence is NOT correct?",
+    "choices": [
+      "He objected to be treated like a child.",
+      "He objected to being treated like a child.",
+      "He refused to be treated like a child.",
+      "He did not want to be treated like a child."
+    ],
+    "answer": 0,
+    "explanation": "object to의 to는 전치사이므로 being treated가 와야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Choose the sentence closest in meaning: \"Had the alarm gone off, I would not have missed the train.\"",
+    "choices": [
+      "The alarm went off, but I still missed the train.",
+      "I didn't miss the train because the alarm went off.",
+      "The alarm will go off so I don't miss the train.",
+      "The alarm didn't go off, so I missed the train."
+    ],
+    "answer": 3,
+    "explanation": "가정법 과거완료이므로 실제로는 알람이 울리지 않아 기차를 놓쳤다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Choose the sentence closest in meaning: \"The manager could hardly have been more supportive.\"",
+    "choices": [
+      "The manager was not supportive at all.",
+      "The manager was supportive only occasionally.",
+      "The manager was extremely supportive.",
+      "The manager should have been more supportive."
+    ],
+    "answer": 2,
+    "explanation": "'이보다 더 지지적일 수 없었다'는 매우 지지적이었다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Which sentence best completes the paragraph? \"Many cities are replacing streetlights with LED bulbs. ___ As a result, cities can save millions of dollars on electricity each year.\"",
+    "choices": [
+      "Some people prefer the warm color of older lights.",
+      "Streetlights were first used in the 1800s.",
+      "These bulbs use far less energy than traditional ones.",
+      "LED stands for light-emitting diode."
+    ],
+    "answer": 2,
+    "explanation": "뒤 문장의 As a result(전기 요금 절약)와 인과 관계를 이루는 문장은 에너지 사용량이 적다는 내용입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "A: I heard the project deadline has been moved up to Monday. B: ___",
+    "choices": [
+      "Great, now we have an extra week.",
+      "Seriously? Then we'll have to work over the weekend.",
+      "I moved it up the stairs myself.",
+      "Monday is my favorite day of the week, too."
+    ],
+    "answer": 1,
+    "explanation": "마감이 앞당겨졌으므로 주말에도 일해야 한다는 반응이 자연스럽습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "stem": "Choose the best word: The city's population has grown so rapidly that its water supply is now under considerable ___.",
+    "choices": [
+      "strain",
+      "relief",
+      "shelter",
+      "applause"
+    ],
+    "answer": 0,
+    "explanation": "인구가 급증해 수도 공급에 큰 부담(strain)이 가해지고 있다는 뜻입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "The phrase \"survival of the fittest\" is often misunderstood. Many people take \"fittest\" to mean the strongest, fastest or most aggressive individuals. In biology, however, fitness refers to how successfully an organism passes on its genes to the next generation. A small, slow animal that hides well and produces many offspring may be far \"fitter\" in this sense than a large predator that rarely reproduces. Moreover, fitness always depends on the environment. A thick coat of fur is an advantage in the Arctic but a burden in the desert. When conditions change—through climate shifts, new diseases, or human activity—traits that were once favorable can quickly become liabilities, and the \"fittest\" individuals may turn out to be those that were previously overlooked.",
+    "stem": "What is the main purpose of the passage?",
+    "choices": [
+      "to argue that strong animals always survive",
+      "to describe animals that live in the Arctic",
+      "to explain how diseases spread among animals",
+      "to clarify what \"fitness\" means in biology"
+    ],
+    "answer": 3,
+    "explanation": "생물학에서 '적합도(fitness)'의 의미에 대한 오해를 바로잡는 것이 목적입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "The phrase \"survival of the fittest\" is often misunderstood. Many people take \"fittest\" to mean the strongest, fastest or most aggressive individuals. In biology, however, fitness refers to how successfully an organism passes on its genes to the next generation. A small, slow animal that hides well and produces many offspring may be far \"fitter\" in this sense than a large predator that rarely reproduces. Moreover, fitness always depends on the environment. A thick coat of fur is an advantage in the Arctic but a burden in the desert. When conditions change—through climate shifts, new diseases, or human activity—traits that were once favorable can quickly become liabilities, and the \"fittest\" individuals may turn out to be those that were previously overlooked.",
+    "stem": "According to the passage, biological fitness is measured by ___.",
+    "choices": [
+      "physical strength and speed",
+      "the size of an animal's body",
+      "how long an individual lives",
+      "success in passing genes to the next generation"
+    ],
+    "answer": 3,
+    "explanation": "적합도는 유전자를 다음 세대에 얼마나 성공적으로 전달하는지를 뜻합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "The phrase \"survival of the fittest\" is often misunderstood. Many people take \"fittest\" to mean the strongest, fastest or most aggressive individuals. In biology, however, fitness refers to how successfully an organism passes on its genes to the next generation. A small, slow animal that hides well and produces many offspring may be far \"fitter\" in this sense than a large predator that rarely reproduces. Moreover, fitness always depends on the environment. A thick coat of fur is an advantage in the Arctic but a burden in the desert. When conditions change—through climate shifts, new diseases, or human activity—traits that were once favorable can quickly become liabilities, and the \"fittest\" individuals may turn out to be those that were previously overlooked.",
+    "stem": "The word \"liabilities\" in the passage is closest in meaning to ___.",
+    "choices": [
+      "benefits",
+      "habits",
+      "disadvantages",
+      "predators"
+    ],
+    "answer": 2,
+    "explanation": "liabilities는 불리한 점, 짐을 뜻하며 앞의 favorable과 대조됩니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "The phrase \"survival of the fittest\" is often misunderstood. Many people take \"fittest\" to mean the strongest, fastest or most aggressive individuals. In biology, however, fitness refers to how successfully an organism passes on its genes to the next generation. A small, slow animal that hides well and produces many offspring may be far \"fitter\" in this sense than a large predator that rarely reproduces. Moreover, fitness always depends on the environment. A thick coat of fur is an advantage in the Arctic but a burden in the desert. When conditions change—through climate shifts, new diseases, or human activity—traits that were once favorable can quickly become liabilities, and the \"fittest\" individuals may turn out to be those that were previously overlooked.",
+    "stem": "Which statement would the author most likely agree with?",
+    "choices": [
+      "Large predators are always the fittest animals.",
+      "A trait's value can change when the environment changes.",
+      "Thick fur is useful in every environment.",
+      "Fitness never depends on surroundings."
+    ],
+    "answer": 1,
+    "explanation": "적합도는 항상 환경에 달려 있으며 조건이 바뀌면 유리한 형질도 불리해질 수 있다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "To the Editor:\nI read with concern your recent article praising the city's plan to replace the Elm Street community garden with a parking garage. The article claimed that the garden is \"rarely used.\" As a volunteer there for six years, I can say this is simply inaccurate. More than eighty families hold plots, a local school uses the garden for weekly science lessons, and our autumn harvest festival draws hundreds of visitors. I understand that parking downtown is difficult, but surely there are alternatives—such as the empty lot behind the old bus depot—that would not require destroying a green space that serves so many. I urge the city council to reconsider before the vote next month.\nMargaret Osei",
+    "stem": "Why did Margaret Osei write this letter?",
+    "choices": [
+      "to oppose a plan to replace a community garden",
+      "to thank the newspaper for its article",
+      "to apply for a plot in the garden",
+      "to complain about parking downtown"
+    ],
+    "answer": 0,
+    "explanation": "공동체 정원을 주차장으로 바꾸려는 계획에 반대하기 위해 쓴 편지입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "To the Editor:\nI read with concern your recent article praising the city's plan to replace the Elm Street community garden with a parking garage. The article claimed that the garden is \"rarely used.\" As a volunteer there for six years, I can say this is simply inaccurate. More than eighty families hold plots, a local school uses the garden for weekly science lessons, and our autumn harvest festival draws hundreds of visitors. I understand that parking downtown is difficult, but surely there are alternatives—such as the empty lot behind the old bus depot—that would not require destroying a green space that serves so many. I urge the city council to reconsider before the vote next month.\nMargaret Osei",
+    "stem": "Which claim in the article does the writer say is wrong?",
+    "choices": [
+      "that the garden is rarely used",
+      "that parking downtown is difficult",
+      "that the vote is next month",
+      "that the bus depot is empty"
+    ],
+    "answer": 0,
+    "explanation": "정원이 '거의 사용되지 않는다'는 주장이 부정확하다고 했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "To the Editor:\nI read with concern your recent article praising the city's plan to replace the Elm Street community garden with a parking garage. The article claimed that the garden is \"rarely used.\" As a volunteer there for six years, I can say this is simply inaccurate. More than eighty families hold plots, a local school uses the garden for weekly science lessons, and our autumn harvest festival draws hundreds of visitors. I understand that parking downtown is difficult, but surely there are alternatives—such as the empty lot behind the old bus depot—that would not require destroying a green space that serves so many. I urge the city council to reconsider before the vote next month.\nMargaret Osei",
+    "stem": "What alternative does the writer suggest?",
+    "choices": [
+      "moving the garden to the school",
+      "canceling the harvest festival",
+      "charging more for parking",
+      "building on the empty lot behind the bus depot"
+    ],
+    "answer": 3,
+    "explanation": "버스 차고지 뒤 빈 부지를 대안으로 제시했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "To the Editor:\nI read with concern your recent article praising the city's plan to replace the Elm Street community garden with a parking garage. The article claimed that the garden is \"rarely used.\" As a volunteer there for six years, I can say this is simply inaccurate. More than eighty families hold plots, a local school uses the garden for weekly science lessons, and our autumn harvest festival draws hundreds of visitors. I understand that parking downtown is difficult, but surely there are alternatives—such as the empty lot behind the old bus depot—that would not require destroying a green space that serves so many. I urge the city council to reconsider before the vote next month.\nMargaret Osei",
+    "stem": "What is the tone of the letter?",
+    "choices": [
+      "humorous and casual",
+      "angry and insulting",
+      "concerned but polite",
+      "uninterested and neutral"
+    ],
+    "answer": 2,
+    "explanation": "우려를 표하면서도 정중하게 재고를 요청하는 어조입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "For years, Daniel had told himself he would visit his father's hometown \"someday.\" It was a small fishing village on the southern coast, a place his father described in stories but never returned to after moving to the city at seventeen. When his father fell ill, Daniel finally booked the trip, intending to bring back photographs. What he did not expect was how many people would recognize his surname. The owner of the harbor café brought out a faded team photo from a 1970s school football match; there, in the back row, squinting into the sun, was his father. An elderly woman at the market insisted on giving him a jar of pickled radish, \"the way your grandmother made it.\" By the end of the week, Daniel's phone held more than photographs. It held voice messages, recipes and a list of names his father had not spoken aloud in forty years.",
+    "stem": "Why did Daniel finally visit the village?",
+    "choices": [
+      "He wanted to move there.",
+      "His father became ill.",
+      "He was invited to a football match.",
+      "He needed to buy fish."
+    ],
+    "answer": 1,
+    "explanation": "아버지가 병에 걸리자 마침내 여행을 예약했습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "For years, Daniel had told himself he would visit his father's hometown \"someday.\" It was a small fishing village on the southern coast, a place his father described in stories but never returned to after moving to the city at seventeen. When his father fell ill, Daniel finally booked the trip, intending to bring back photographs. What he did not expect was how many people would recognize his surname. The owner of the harbor café brought out a faded team photo from a 1970s school football match; there, in the back row, squinting into the sun, was his father. An elderly woman at the market insisted on giving him a jar of pickled radish, \"the way your grandmother made it.\" By the end of the week, Daniel's phone held more than photographs. It held voice messages, recipes and a list of names his father had not spoken aloud in forty years.",
+    "stem": "What surprised Daniel during the trip?",
+    "choices": [
+      "The village had become a large city.",
+      "Many villagers recognized his family name.",
+      "Nobody remembered his father.",
+      "The café was closed for the season."
+    ],
+    "answer": 1,
+    "explanation": "많은 사람들이 그의 성을 알아본 것이 예상 밖이었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "For years, Daniel had told himself he would visit his father's hometown \"someday.\" It was a small fishing village on the southern coast, a place his father described in stories but never returned to after moving to the city at seventeen. When his father fell ill, Daniel finally booked the trip, intending to bring back photographs. What he did not expect was how many people would recognize his surname. The owner of the harbor café brought out a faded team photo from a 1970s school football match; there, in the back row, squinting into the sun, was his father. An elderly woman at the market insisted on giving him a jar of pickled radish, \"the way your grandmother made it.\" By the end of the week, Daniel's phone held more than photographs. It held voice messages, recipes and a list of names his father had not spoken aloud in forty years.",
+    "stem": "What does the last sentence suggest?",
+    "choices": [
+      "Daniel gathered memories that reconnected his father with his past.",
+      "Daniel lost the photographs he took.",
+      "Daniel's father had forgotten the village completely.",
+      "Daniel decided never to return to the village."
+    ],
+    "answer": 0,
+    "explanation": "아버지가 40년간 입에 올리지 않은 이름들까지 담아 와 아버지와 과거를 다시 이어 주게 되었음을 암시합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "For years, Daniel had told himself he would visit his father's hometown \"someday.\" It was a small fishing village on the southern coast, a place his father described in stories but never returned to after moving to the city at seventeen. When his father fell ill, Daniel finally booked the trip, intending to bring back photographs. What he did not expect was how many people would recognize his surname. The owner of the harbor café brought out a faded team photo from a 1970s school football match; there, in the back row, squinting into the sun, was his father. An elderly woman at the market insisted on giving him a jar of pickled radish, \"the way your grandmother made it.\" By the end of the week, Daniel's phone held more than photographs. It held voice messages, recipes and a list of names his father had not spoken aloud in forty years.",
+    "stem": "Which word best describes the overall mood of the story?",
+    "choices": [
+      "tense and frightening",
+      "comic and silly",
+      "bitter and angry",
+      "warm and moving"
+    ],
+    "answer": 3,
+    "explanation": "따뜻하고 감동적인 분위기의 이야기입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "Smartphone Ownership in One Country by Age Group (% of adults)\nAge | 2014 | 2024\n18–29 | 82% | 97%\n30–49 | 68% | 95%\n50–64 | 45% | 88%\n65+ | 18% | 71%",
+    "stem": "Which age group showed the largest increase in ownership?",
+    "choices": [
+      "18–29",
+      "30–49",
+      "65+",
+      "50–64"
+    ],
+    "answer": 2,
+    "explanation": "65세 이상은 18%에서 71%로 53%포인트 증가해 가장 크게 늘었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "Smartphone Ownership in One Country by Age Group (% of adults)\nAge | 2014 | 2024\n18–29 | 82% | 97%\n30–49 | 68% | 95%\n50–64 | 45% | 88%\n65+ | 18% | 71%",
+    "stem": "Which conclusion is best supported by the data?",
+    "choices": [
+      "Older adults now own smartphones more than younger adults.",
+      "Ownership among 18–29-year-olds decreased.",
+      "The gap between younger and older adults has narrowed.",
+      "Fewer than half of all adults owned smartphones in 2024."
+    ],
+    "answer": 2,
+    "explanation": "18–29세와 65세 이상의 격차가 64%포인트에서 26%포인트로 줄었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "Smartphone Ownership in One Country by Age Group (% of adults)\nAge | 2014 | 2024\n18–29 | 82% | 97%\n30–49 | 68% | 95%\n50–64 | 45% | 88%\n65+ | 18% | 71%",
+    "stem": "In 2024, how many percentage points higher was ownership among 30–49-year-olds than among those 65 and over?",
+    "choices": [
+      "26",
+      "24",
+      "17",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "95% − 71% = 24%포인트입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "Online reviews have become one of the most powerful forces in consumer decision-making. A single star difference in a restaurant's average rating can noticeably affect its revenue. Yet the reliability of these reviews is increasingly in question. Some businesses pay for fake positive reviews, while others are targeted by competitors posting false negative ones. Platforms have responded with detection algorithms, but these systems struggle to keep pace with increasingly sophisticated tactics. Consumers, meanwhile, are advised to look beyond the average score: reading several detailed reviews, checking whether reviewers have a history of posts, and paying attention to recurring comments can give a more accurate picture than any single number.",
+    "stem": "What problem does the passage mainly discuss?",
+    "choices": [
+      "the trustworthiness of online reviews",
+      "the high cost of eating at restaurants",
+      "how to write a good review",
+      "why platforms remove all negative reviews"
+    ],
+    "answer": 0,
+    "explanation": "온라인 리뷰의 신뢰성 문제를 주로 다룹니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "Online reviews have become one of the most powerful forces in consumer decision-making. A single star difference in a restaurant's average rating can noticeably affect its revenue. Yet the reliability of these reviews is increasingly in question. Some businesses pay for fake positive reviews, while others are targeted by competitors posting false negative ones. Platforms have responded with detection algorithms, but these systems struggle to keep pace with increasingly sophisticated tactics. Consumers, meanwhile, are advised to look beyond the average score: reading several detailed reviews, checking whether reviewers have a history of posts, and paying attention to recurring comments can give a more accurate picture than any single number.",
+    "stem": "Why do detection algorithms have difficulty?",
+    "choices": [
+      "Too few reviews are posted.",
+      "Consumers refuse to use them.",
+      "Restaurants ask platforms to turn them off.",
+      "Fraud methods keep becoming more sophisticated."
+    ],
+    "answer": 3,
+    "explanation": "점점 더 정교해지는 수법을 따라잡기 어렵기 때문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "Online reviews have become one of the most powerful forces in consumer decision-making. A single star difference in a restaurant's average rating can noticeably affect its revenue. Yet the reliability of these reviews is increasingly in question. Some businesses pay for fake positive reviews, while others are targeted by competitors posting false negative ones. Platforms have responded with detection algorithms, but these systems struggle to keep pace with increasingly sophisticated tactics. Consumers, meanwhile, are advised to look beyond the average score: reading several detailed reviews, checking whether reviewers have a history of posts, and paying attention to recurring comments can give a more accurate picture than any single number.",
+    "stem": "Which advice is NOT given to consumers?",
+    "choices": [
+      "Read several detailed reviews.",
+      "Check reviewers' posting history.",
+      "Look for comments that appear repeatedly.",
+      "Trust only reviews with five stars."
+    ],
+    "answer": 3,
+    "explanation": "별 다섯 개 리뷰만 믿으라는 조언은 없습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "GREENFIELD UNIVERSITY – Library Policy Update\nEffective September 1, the following changes apply:\n• Undergraduate students may borrow up to 15 items (previously 10).\n• Loan periods for books remain 3 weeks; laptops may be borrowed for 4 hours and must be returned to the same desk.\n• Late fees for books will be removed. However, borrowing privileges will be suspended for any account with an item more than 14 days overdue until the item is returned.\n• Group study rooms must now be booked online; walk-in use is no longer permitted.",
+    "stem": "What change is made regarding overdue books?",
+    "choices": [
+      "Late fees will double.",
+      "Overdue books can be kept for 14 more days.",
+      "Late fees are removed, but borrowing can be suspended.",
+      "Students must pay for lost laptops."
+    ],
+    "answer": 2,
+    "explanation": "연체료는 없어지지만 14일 넘게 연체되면 대출 권한이 정지됩니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "GREENFIELD UNIVERSITY – Library Policy Update\nEffective September 1, the following changes apply:\n• Undergraduate students may borrow up to 15 items (previously 10).\n• Loan periods for books remain 3 weeks; laptops may be borrowed for 4 hours and must be returned to the same desk.\n• Late fees for books will be removed. However, borrowing privileges will be suspended for any account with an item more than 14 days overdue until the item is returned.\n• Group study rooms must now be booked online; walk-in use is no longer permitted.",
+    "stem": "How can students now use a group study room?",
+    "choices": [
+      "by walking in at any time",
+      "by reserving it online",
+      "by asking a professor",
+      "by paying a fee at the desk"
+    ],
+    "answer": 1,
+    "explanation": "그룹 스터디룸은 이제 온라인으로 예약해야 합니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "GREENFIELD UNIVERSITY – Library Policy Update\nEffective September 1, the following changes apply:\n• Undergraduate students may borrow up to 15 items (previously 10).\n• Loan periods for books remain 3 weeks; laptops may be borrowed for 4 hours and must be returned to the same desk.\n• Late fees for books will be removed. However, borrowing privileges will be suspended for any account with an item more than 14 days overdue until the item is returned.\n• Group study rooms must now be booked online; walk-in use is no longer permitted.",
+    "stem": "Which statement about the new policy is true?",
+    "choices": [
+      "Undergraduates can borrow five more items than before.",
+      "Book loan periods have been shortened.",
+      "Laptops can be returned to any desk.",
+      "The changes began in January."
+    ],
+    "answer": 0,
+    "explanation": "대출 한도가 10권에서 15권으로 5권 늘었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "The octopus is often described as one of the most intelligent invertebrates. Its nervous system is unusual: of its roughly 500 million neurons, about two-thirds are located not in its central brain but in its eight arms. This means each arm can, to some extent, process information and react on its own—an arm that has been separated from the body can still reach for and grasp food for a short time. Researchers believe this distributed system allows the octopus to coordinate complex movements without overwhelming its brain. It may also explain why octopuses are so skilled at tasks such as opening jars, which require many small, simultaneous adjustments.",
+    "stem": "According to the passage, where are most of an octopus's neurons?",
+    "choices": [
+      "in its arms",
+      "in its central brain",
+      "in its eyes",
+      "in its skin"
+    ],
+    "answer": 0,
+    "explanation": "약 5억 개 뉴런 중 3분의 2가 다리(팔)에 있습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "The octopus is often described as one of the most intelligent invertebrates. Its nervous system is unusual: of its roughly 500 million neurons, about two-thirds are located not in its central brain but in its eight arms. This means each arm can, to some extent, process information and react on its own—an arm that has been separated from the body can still reach for and grasp food for a short time. Researchers believe this distributed system allows the octopus to coordinate complex movements without overwhelming its brain. It may also explain why octopuses are so skilled at tasks such as opening jars, which require many small, simultaneous adjustments.",
+    "stem": "What does the example of the separated arm show?",
+    "choices": [
+      "Octopuses can regrow lost arms instantly.",
+      "The brain controls every movement directly.",
+      "Octopuses cannot eat without all eight arms.",
+      "The arms can respond partly independently of the brain."
+    ],
+    "answer": 3,
+    "explanation": "몸에서 분리된 팔도 먹이를 잡을 수 있다는 것은 팔이 어느 정도 독립적으로 반응함을 보여 줍니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "The octopus is often described as one of the most intelligent invertebrates. Its nervous system is unusual: of its roughly 500 million neurons, about two-thirds are located not in its central brain but in its eight arms. This means each arm can, to some extent, process information and react on its own—an arm that has been separated from the body can still reach for and grasp food for a short time. Researchers believe this distributed system allows the octopus to coordinate complex movements without overwhelming its brain. It may also explain why octopuses are so skilled at tasks such as opening jars, which require many small, simultaneous adjustments.",
+    "stem": "Why might the octopus's nervous system help it open jars?",
+    "choices": [
+      "It makes the octopus's arms stronger than a human's.",
+      "It lets the octopus see through glass.",
+      "It allows many small movements to be controlled at once.",
+      "It helps the octopus remember where food is hidden."
+    ],
+    "answer": 2,
+    "explanation": "분산된 신경계 덕분에 동시에 여러 미세한 조정을 할 수 있기 때문입니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "When the town of Millbrook proposed a four-day school week to cut costs, opinions were sharply divided. Supporters pointed to savings on buses, heating and cafeteria staff, and argued that teachers could use the fifth day for planning. Many parents, however, worried about childcare on the extra day off, especially families in which both parents work. A study of similar programs elsewhere found that savings were often smaller than expected—usually around two percent of the total budget—while effects on student achievement were mixed.",
+    "stem": "What was the main reason for the proposal?",
+    "choices": [
+      "to improve test scores",
+      "to reduce costs",
+      "to give students more homework",
+      "to hire more teachers"
+    ],
+    "answer": 1,
+    "explanation": "비용을 절감하기 위해 주 4일 수업이 제안되었습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "When the town of Millbrook proposed a four-day school week to cut costs, opinions were sharply divided. Supporters pointed to savings on buses, heating and cafeteria staff, and argued that teachers could use the fifth day for planning. Many parents, however, worried about childcare on the extra day off, especially families in which both parents work. A study of similar programs elsewhere found that savings were often smaller than expected—usually around two percent of the total budget—while effects on student achievement were mixed.",
+    "stem": "What did the study of similar programs find?",
+    "choices": [
+      "Students' grades improved greatly.",
+      "The savings were usually smaller than expected.",
+      "Parents strongly supported the change.",
+      "The programs saved about half of the budget."
+    ],
+    "answer": 1,
+    "explanation": "절감액은 예상보다 적은 약 2%였고 학업 성취 효과는 엇갈렸습니다."
+  },
+  {
+    "exam_type": "TOSEL",
+    "section": "reading",
+    "difficulty": 6,
+    "passage": "When the town of Millbrook proposed a four-day school week to cut costs, opinions were sharply divided. Supporters pointed to savings on buses, heating and cafeteria staff, and argued that teachers could use the fifth day for planning. Many parents, however, worried about childcare on the extra day off, especially families in which both parents work. A study of similar programs elsewhere found that savings were often smaller than expected—usually around two percent of the total budget—while effects on student achievement were mixed.",
+    "stem": "Why were many parents concerned?",
+    "choices": [
+      "They would need childcare on the extra day off.",
+      "Their children would have longer bus rides.",
+      "Teachers would have less time to plan.",
+      "Cafeteria food would become more expensive."
+    ],
+    "answer": 0,
+    "explanation": "쉬는 날이 하루 더 생기면 아이를 맡길 곳이 필요하기 때문입니다."
+  }
+]

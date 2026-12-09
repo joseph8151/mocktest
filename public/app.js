@@ -76,7 +76,9 @@ const toast = (m) => { const t = document.getElementById('toast'); t.textContent
 const money = (n, cur) => (cur === 'USD' ? `$${(n / 100).toFixed(2)}` : `${n.toLocaleString()}원`);
 const date = (ms) => (ms ? new Date(ms).toLocaleString('ko-KR', { dateStyle: 'medium', timeStyle: 'short' }) : '-');
 const svgUri = (s) => 'data:image/svg+xml;utf8,' + encodeURIComponent(s);
-const choiceNode = (c) => (c.startsWith('svg:') ? h('img', { src: svgUri(c.slice(4)), alt: 'option' }) : h('span', {}, c));
+// Question text: `__words__` marks an underlined part (ACT English, HSPT, vocabulary-in-context). Built from text nodes only.
+const rt = (t) => String(t ?? '').split(/__(.+?)__/).map((x, i) => (i % 2 ? h('u', {}, x) : x));
+const choiceNode = (c) => (c.startsWith('svg:') ? h('img', { src: svgUri(c.slice(4)), alt: 'option' }) : h('span', {}, rt(c)));
 const mount = (...n) => { clearInterval(timerInt); if (window._kh) { document.removeEventListener('keydown', window._kh); window._kh = null; } stopSpeech(); $app.replaceChildren(...n.flat(Infinity).filter((x) => x != null && x !== false)); window.scrollTo(0, 0); };
 const guard = (fn) => async (...a) => { try { await fn(...a); } catch (e) { toast(e.message); } };
 const examName = { MAP: 'MAP', CAT4: 'CAT4', WIDA: 'WIDA' };
@@ -165,6 +167,28 @@ Object.assign(EXAM_META, {
   TOEICB: { name: 'TOEIC Bridge', ico: 'B', accent: 'var(--toeicb)', sub: '기초 실용 영어 · Listening / Reading',
     points: ['듣기 4파트(사진 고르기·응답·대화·담화)와 읽기 3파트(문장·글 완성·독해)', '듣기는 음성으로 재생(최대 2회)', '영역별 15–50 척도 점수와 합산 점수(30–100) 추정'] },
 });
+Object.assign(EXAM_META, {
+  TOSEL: { kr: true, label: '검정', name: 'TOSEL', ico: 'T', accent: 'var(--tosel)', sub: '국제토셀 · Listening & Speaking / Reading & Writing',
+    points: ['Pre-Starter부터 High Junior까지 레벨별 응시', '듣기는 음성으로 재생(최대 2회)', '영역별 100점 환산 점수와 레벨 적합도 판정'] },
+  KHIST: { kr: true, label: '검정', name: '한국사능력검정', ico: '史', accent: 'var(--khist)', sub: '기본(4–6급) 4지선다 · 심화(1–3급) 5지선다',
+    points: ['선사·고대부터 현대까지 실제 출제 비율대로', '사료·연표·인물·문화유산 제시형 문항', '100점 만점 · 실제 기준으로 급수 판정'] },
+  AMC8: { name: 'AMC 8', ico: '8', accent: 'var(--amc)', sub: '수학경시 · 25문항 · 40분 · 5지선다',
+    points: ['MAA 경시 형식의 사고력 문제 (쉬움 → 어려움)', '정답 1점 채점, 문항별 풀이 해설', '수 이론·경우의 수·기하·확률 고르게'] },
+  AMC10: { name: 'AMC 10', ico: '10', accent: 'var(--amc)', sub: '수학경시 · 25문항 · 75분 · 5지선다',
+    points: ['정답 6점 · 무응답 1.5점 · 오답 0점 실전 채점', 'AIME 진출을 겨냥한 고난도 문항 포함', '대수·기하·정수론·조합 고르게'] },
+  NNAT: { name: 'NNAT', ico: 'N', accent: 'var(--nnat)', sub: '영재 선발 · 비언어 도형 추론',
+    points: ['패턴 완성·유추·계열·공간 시각화 4가지 유형', '언어 없이 도형만으로 푸는 문항 (모두 그림)', 'NAI(평균 100)와 백분위 추정'] },
+  OLSAT: { name: 'OLSAT', ico: 'O', accent: 'var(--olsat)', sub: '영재 선발 · Verbal / Nonverbal',
+    points: ['언어 이해·언어 추론, 도형·수량 추론', '레벨 A–G 학년별 난이도', 'SAI(평균 100)와 백분위 추정'] },
+  STAR: { name: 'Star', ico: '★', accent: 'var(--star)', sub: '적응형 진단 · Star Reading / Star Math',
+    points: ['정답이면 어려워지는 적응형 출제', 'Scaled Score · 학년 환산(GE) · 백분위(PR)', '미국 학교 정기 진단평가 대비'] },
+  IREADY: { name: 'i-Ready', ico: 'i', accent: 'var(--iready)', sub: '적응형 진단 · Reading / Math',
+    points: ['정답이면 어려워지는 적응형 출제', 'Scale Score와 학년 대비 배치 수준(Placement)', '파닉스부터 고등 수준 독해·수학까지'] },
+  HSPT: { name: 'HSPT', ico: 'H', accent: 'var(--hspt)', sub: '가톨릭 사립고 입시 · 5개 영역',
+    points: ['Verbal · Quantitative · Reading · Math · Language', '논리·수열·비교 등 HSPT 고유 유형', '영역별 200–800 점수와 종합 점수 추정'] },
+  ACT: { name: 'ACT', ico: 'A', accent: 'var(--act)', sub: '대학입시 · English / Math / Reading / Science',
+    points: ['2025년 개편 ACT 형식 (모두 4지선다)', '밑줄 수정형 English, 데이터 해석 Science', 'Composite(1–36)·STEM 점수 추정'] },
+});
 const FAQ = [
   ['결제하면 바로 시험을 볼 수 있나요?', '결제가 확인되면 이용권이 지급되어 “내 시험”에서 바로 시작할 수 있습니다. 무통장입금은 입금 후 30분~1시간 안에 확인해 지급하고, 지급되면 이메일로 알려 드립니다.'],
   ['어떤 결제 방법이 있나요?', '현재는 무통장입금만 가능합니다 (카드 결제는 준비 중입니다). 주문하면 입금 계좌와 금액이 화면과 이메일로 안내되고, 3일 안에 입금하시면 됩니다. 현금영수증도 신청할 수 있습니다.'],
@@ -173,13 +197,16 @@ const FAQ = [
   ['WIDA 쓰기·말하기 결과는 언제 나오나요?', '교사가 채점을 마치면 이메일로 알려드리고, 리포트에 종합 레벨이 표시됩니다.'],
   ['환불이 가능한가요?', '결제 후 7일 이내 미사용 이용권은 전액 환불됩니다. “내 시험 > 결제 내역”에서 환불을 요청하세요.'],
 ];
-const EXAM_TAGS = { MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'] };
+const EXAM_TAGS = { MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'], TOSEL: ['Pre-Starter', 'Starter', 'Basic', 'Junior', 'High Junior'], KHIST: ['기본 4–6급', '심화 1–3급'], AMC8: ['8학년 이하', '25문항'], AMC10: ['10학년 이하', '25문항'], NNAT: ['Level A–B', 'C–D', 'E–F', 'G'], OLSAT: ['Level A–B', 'C–D', 'E–F', 'G'], STAR: ['K–G12', '학년별 13단계'], IREADY: ['K–G12', '학년별 13단계'], HSPT: ['8학년', '5개 영역'], ACT: ['10–12학년', 'Composite 1–36'] };
 // Extra words people type when looking for a test (Korean spellings, publishers, purposes).
 const EXAM_ALIASES = {
   MAP: '맵 맵테스트 nwea growth 미국 학교 학년 적응형 국제학교', CAT4: '캣포 캣4 cat 인지능력 영국 국제학교 gl', COGAT: '코그앳 코갯 영재 인지능력 gifted',
   SCAT: '스캣 영재 cty 존스홉킨스 johns hopkins gifted', SSAT: '에스에스에이티 사립 보딩 boarding 입시', ISEE: '아이시 아이에스이이 사립 erb 입시',
   SAT: '에스에이티 sat psat 피샛 대학 입시 칼리지보드', TOEFLJ: '토플 토플주니어 토플프라이머리 primary 프라이머리 ets 영어', TOEICB: '토익 토익브릿지 브릿지 bridge ets 영어',
   WIDA: '위다 와이다 access ell esl 영어능력 국제학교', KR_ENG: '영어 레테 레벨테스트 학원 리딩 sr 어학원', KR_KOR: '국어 문해력 레테 레벨테스트 독해 어휘', KR_MATH: '수학 사고력 레테 레벨테스트 경시',
+  TOSEL: '토셀 tosel 국제토셀 영어 인증 초등 중등', KHIST: '한국사 한능검 한국사능력검정 역사 급수 자격증', AMC8: 'amc amc8 수학경시 경시대회 maa 올림피아드', AMC10: 'amc amc10 수학경시 경시대회 maa aime 올림피아드',
+  NNAT: '엔냇 nnat 나글리에리 naglieri 영재 비언어 gifted', OLSAT: '올샛 olsat 오티스 otis 영재 gifted', STAR: '스타 star renaissance 르네상스 진단 미국 학교 리딩 수학', IREADY: '아이레디 아이레디 iready curriculum 진단 미국 학교',
+  HSPT: 'hspt 가톨릭 사립고 고등학교 입시', ACT: '에이씨티 act 대학 입시 칼리지',
 };
 const norm = (x) => String(x).toLowerCase().replace(/[\s·\-–/&()]+/g, '');
 const examHaystack = (type, m) => norm([type, m.name, m.sub, ...(m.points || []), ...(EXAM_TAGS[type] || []), EXAM_ALIASES[type] || ''].join(' '));
@@ -199,9 +226,11 @@ function examSearch(grid, cardsFor, own) {
   input.addEventListener('keydown', (e) => { if (e.key === 'Escape') { input.value = ''; run(); } });
   return h('div', { class: 'exam-search', role: 'search' }, h('span', { class: 'ico', 'aria-hidden': 'true' }, '⌕'), input, msg);
 }
+// An exam appears once something is on sale for it (new exams stay hidden until their question bank is live). While prices are loading, show all.
+const onSale = (list, products) => (products.length ? list.filter(([t]) => products.some((p) => p.exam_type === t)) : list);
 function examCard(type, m, i, products, payment) {
   return h('div', { class: 'exam-card', style: `--accent:${m.accent}` },
-      h('div', { class: 'idx' }, h('span', {}, h('b', {}), `0${i + 1}`), h('span', {}, m.kr ? '레테' : type)),
+      h('div', { class: 'idx' }, h('span', {}, h('b', {}), `0${i + 1}`), h('span', {}, m.label || (m.kr ? '레테' : type))),
       h('h3', {}, m.name), h('div', { class: 'sub' }, m.sub),
       h('div', { class: 'row small', style: 'margin:-6px 0 16px;gap:14px' }, h('a', { href: `#/info/${type}` }, '시험 안내'), h('a', { href: `#/sample/${type}` }, '무료 샘플 5문항')),
       h('div', { class: 'tags' }, (EXAM_TAGS[type] || []).map((x) => h('span', {}, x))),
@@ -212,7 +241,7 @@ function examCard(type, m, i, products, payment) {
     );
 }
 
-const catTabs = (cur) => h('div', { class: 'cattabs', role: 'tablist' }, [['us', '#/', '미국 시험', 'MAP · SSAT · ISEE · SAT …'], ['kr', '#/kr', '국내 레테', '영어 · 국어 · 수학 레벨테스트']].map(([k, href, t, d]) => h('a', { href, class: k === cur ? 'on' : '', role: 'tab', 'aria-selected': k === cur ? 'true' : 'false' }, h('b', {}, t), h('span', {}, d))));
+const catTabs = (cur) => h('div', { class: 'cattabs', role: 'tablist' }, [['us', '#/', '미국 시험', 'MAP · SSAT · ISEE · SAT …'], ['kr', '#/kr', '국내 레테 · 검정', '영어 · 국어 · 수학 레테 · TOSEL · 한국사']].map(([k, href, t, d]) => h('a', { href, class: k === cur ? 'on' : '', role: 'tab', 'aria-selected': k === cur ? 'true' : 'false' }, h('b', {}, t), h('span', {}, d))));
 
 async function pageKr() {
   const { products, payment } = await getProducts();
@@ -221,8 +250,8 @@ async function pageKr() {
   mount(
     h('section', { class: 'hero kr-hero' },
       h('div', {},
-        h('span', { class: 'eyebrow' }, '★ 국내 학원 레벨테스트'),
-        h('h1', {}, '레테, ', h('span', { class: 'hl' }, '미리'), ' 보고 가세요.', h('em', {}, '영어 9–12세 · 국어 문해력 7–12세 · 수학 사고력 7–12세')),
+        h('span', { class: 'eyebrow' }, '★ 국내 학원 레벨테스트 · 검정 시험'),
+        h('h1', {}, '레테, ', h('span', { class: 'hl' }, '미리'), ' 보고 가세요.', h('em', {}, '영어 9–12세 · 국어 문해력 7–12세 · 수학 사고력 7–12세 · TOSEL · 한국사능력검정')),
         h('p', { class: 'lead' }, '학원 입학 레벨테스트와 같은 구성과 시간으로 미리 풀어 보고, 나이별 기준에 맞춘 판정과 보완할 영역을 바로 확인하세요. ' + (essayOn() ? '라이팅·서술형은 선생님이 채점합니다.' : '결과는 시험이 끝나는 즉시 확인할 수 있습니다.')),
         h('div', { class: 'row' }, h('a', { class: 'btn lg', href: '#kr-tests', onclick: (e) => { e.preventDefault(); document.getElementById('kr-tests')?.scrollIntoView({ behavior: 'smooth' }); } }, '레테 고르기 →'), me ? h('a', { class: 'btn lg alt', href: '#/me' }, '내 시험') : h('a', { class: 'btn lg alt', href: '#/register' }, '회원가입'))),
       h('div', { class: 'kr-levels', 'aria-hidden': 'true' },
@@ -230,8 +259,8 @@ async function pageKr() {
         [[9, '3.5'], [10, '4.5'], [11, '5.5'], [12, '6.5']].map(([a, sr], i) => h('div', { class: 'krl' }, h('b', {}, `${a}세`), h('span', { class: 'bar' }, h('i', { style: `width:${30 + i * 22}%` })), h('em', {}, `SR ${sr}`))),
         h('p', { class: 'small muted' }, 'SR = 미국 학년 기준 독해 수준 (3.5 = 3학년 5개월)'))),
     catTabs('kr'),
-    h('div', { id: 'kr-tests' }), head('01', 'Level tests', '레테 고르기', '시험을 시작할 때 아이 나이에 맞는 레벨을 고릅니다. 회원정보에 학년(예: 초3)이나 나이(예: 10세)를 적어 두면 자동으로 추천합니다.'),
-    (() => { const grid = h('div', { class: 'index kr-index' }); const cards = (l) => l.map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(krTypes)); return [examSearch(grid, cards, ([, m]) => m.kr), grid]; })(),
+    h('div', { id: 'kr-tests' }), head('01', 'Level tests', '레테 · 검정 고르기', '시험을 시작할 때 아이 나이에 맞는 레벨을 고릅니다. 회원정보에 학년(예: 초3)이나 나이(예: 10세)를 적어 두면 자동으로 추천합니다.'),
+    (() => { const grid = h('div', { class: 'index kr-index' }); const cards = (l) => onSale(l, products).map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(krTypes)); return [examSearch(grid, cards, ([, m]) => m.kr), grid]; })(),
     payment.bank === undefined || products.some((p) => krTypes.some(([t]) => t === p.exam_type)) ? null : h('p', { class: 'notice' }, '레테 문항을 검수하고 있습니다. 곧 구매하실 수 있습니다.'),
     head('02', 'Structure', '구성과 시간'),
     h('div', { class: 'kr-tables' },
@@ -269,19 +298,19 @@ async function pageHome() {
     h('section', { class: 'hero' },
       h('div', {},
         h('span', { class: 'eyebrow' }, '★ U.S. admissions test prep'),
-        h('h1', {}, 'Practice like', h('br'), 'it\'s ', h('span', { class: 'hl it' }, 'test day'), '.', h('em', {}, 'MAP / CAT4 / CogAT / SCAT / SSAT / ISEE / SAT / TOEFL Junior / TOEIC Bridge / WIDA')),
+        h('h1', {}, 'Practice like', h('br'), 'it\'s ', h('span', { class: 'hl it' }, 'test day'), '.', h('em', {}, 'MAP / Star / i-Ready / CAT4 / CogAT / NNAT / OLSAT / SCAT / SSAT / ISEE / HSPT / SAT / ACT / AMC / TOEFL Junior / TOEIC Bridge / WIDA')),
         h('p', { class: 'lead' }, '실제 시험과 같은 형식, 같은 시간 압박. 결제하면 곧바로 응시할 수 있고, 끝나는 즉시 영역별 점수와 문항별 해설이 나옵니다.'),
         h('div', { class: 'row' }, h('button', { class: 'btn lg', onclick: toExams }, 'Browse tests →'), me ? h('a', { class: 'btn lg alt', href: '#/me' }, '내 시험') : h('a', { class: 'btn lg alt', href: '#/register' }, '회원가입')),
-        h('div', { class: 'chips' }, [['5,000+', 'original questions'], ['13', 'test types'], ['0s', 'wait for your score']].map(([b, t]) => h('div', {}, h('b', {}, b), t)))),
+        h('div', { class: 'chips' }, [['10,000+', 'original questions'], [String(Object.keys(EXAM_META).length), 'test types'], ['0s', 'wait for your score']].map(([b, t]) => h('div', {}, h('b', {}, b), t)))),
       h('div', { class: 'mock', 'aria-hidden': 'true' },
         h('div', { class: 'mrow' }, h('b', { style: 'font-weight:500' }, 'Verbal / 03'), h('span', {}, '08:42')),
         h('div', { class: 'mq' }, 'Author is to book as composer is to ___'),
         [['A', 'song', true], ['B', 'piano'], ['C', 'concert'], ['D', 'singer']].map(([l, t, sel]) => h('div', { class: 'mc' + (sel ? ' sel' : '') }, h('b', {}, l), t)),
         h('div', { class: 'mbar' }, h('i'))),
     ),
-    h('div', { class: 'marquee', 'aria-hidden': 'true' }, h('div', {}, [0, 1].map(() => ['MAP Growth', 'CAT4', 'CogAT', 'SCAT', 'SSAT', 'ISEE', 'SAT · PSAT', 'TOEFL Primary · Junior', 'WIDA ACCESS'].map((x) => h('span', {}, x, h('i', {}, '★')))))),
+    h('div', { class: 'marquee', 'aria-hidden': 'true' }, h('div', {}, [0, 1].map(() => ['MAP Growth', 'Star', 'i-Ready', 'CAT4', 'CogAT', 'NNAT', 'OLSAT', 'SCAT', 'SSAT', 'ISEE', 'HSPT', 'SAT · PSAT', 'ACT', 'AMC 8 · 10', 'TOEFL Primary · Junior', 'TOEIC Bridge', 'WIDA ACCESS'].map((x) => h('span', {}, x, h('i', {}, '★')))))),
     h('div', { id: 'exams' }), catTabs('us'), head('01', 'Exams', 'Choose your test', '원하는 시험과 횟수권을 고르세요. 결제가 확인되면 이용권이 즉시 지급됩니다.'),
-    (() => { const grid = h('div', { class: 'index' }); const cards = (l) => l.map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(Object.entries(EXAM_META).filter(([, m]) => !m.kr))); return [examSearch(grid, cards, ([, m]) => !m.kr), grid]; })(),
+    (() => { const grid = h('div', { class: 'index' }); const cards = (l) => onSale(l, products).map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(Object.entries(EXAM_META).filter(([, m]) => !m.kr))); return [examSearch(grid, cards, ([, m]) => !m.kr), grid]; })(),
     head('02', 'Process', 'How it works', '가입부터 리포트까지, 군더더기 없이.'),
     h('div', { class: 'steps' }, [['회원가입', '이메일로 가입하고 학년을 입력합니다.'], ['결제', '결제가 확인되면 이용권이 바로 지급됩니다. 무통장입금은 입금 확인 후 지급됩니다.'], ['응시', '영역별 타이머와 함께 실전처럼 응시합니다.'], ['리포트', '점수·해설·성장 추이를 확인하고 PDF로 저장합니다.']].map(([t, d]) => h('div', { class: 'step' }, h('h3', {}, t), h('p', {}, d)))),
     head('03', 'Features', 'What you get'),
@@ -556,10 +585,40 @@ const EXAM_INFO = {
     tips: ['듣기는 음성이 나오기 전에 보기를 먼저 훑어 무엇을 들어야 할지 정하세요.', '질문-응답 파트는 의문사(When/Where/Who)를 놓치지 마세요. 같은 단어가 반복되는 보기는 함정인 경우가 많습니다.', '빈칸 채우기는 빈칸 앞뒤 단어로 품사·시제를 먼저 정하세요.', '독해는 질문을 먼저 읽고 지문에서 근거 문장을 찾아 표시하세요.'] },
   TOEFLJ: { about: 'ETS의 중등용 영어 숙달도 평가(TOEFL Junior Standard). 듣기 · 언어 형식과 의미(문법·어휘) · 읽기로 구성됩니다.', who: '만 11~15세 영어 학습자, 영어 성적 제출이 필요한 국제학교 지원자', score: '영역별 200~300, 합산 600~900과 CEFR(A2~B2) 수준으로 해석합니다. 이 사이트는 영역별 정답률을 환산한 추정치입니다.',
     tips: ['듣기는 질문 유형(주제·세부·의도)을 미리 떠올리고 들으세요. (이 사이트는 최대 2회 재생)', '문법 문제는 빈칸의 품사를 먼저 판단하세요.', '독해는 공지·이메일·기사 등 글의 목적을 먼저 파악하세요.'] },
+  TOSEL: { about: '국제토셀위원회가 주관하는 한국 학생용 영어 능력 시험입니다. 나이와 실력에 맞춘 레벨(Pre-Starter·Starter·Basic·Junior·High Junior)별로 Listening & Speaking과 Reading & Writing을 평가합니다. 이 모의고사는 레벨별 실전 형식의 축약판(영역별 15문항)입니다.', who: '초등~고등학생, 영어 인증 점수나 학원 레벨 확인이 필요한 학생', score: '영역별 100점 환산 점수와 평균 총점, 레벨 적합도(다음 레벨 도전 · 현재 레벨 적합 · 아래 레벨 권장)를 보여 줍니다.',
+    tips: ['듣기는 보기를 먼저 읽고 무엇을 들어야 할지 정하세요. (최대 2회 재생)', '대화형 문항은 마지막 말에 대한 "가장 자연스러운 응답"을 고르는 것입니다.', '읽기는 질문을 먼저 보고 지문에서 근거를 찾으세요.', '모르는 단어는 앞뒤 문장으로 뜻을 짐작해 보세요.'] },
+  KHIST: { about: '국사편찬위원회가 주관하는 한국사능력검정시험 형식의 모의고사입니다. 기본(4–6급)은 4지선다, 심화(1–3급)는 5지선다이며 선사 시대부터 현대까지 실제 출제 비율대로 구성했습니다. 실제 시험은 50문항이며 이 모의고사는 25문항(문항당 4점)입니다.', who: '한능검 급수가 필요한 초·중·고등학생과 성인(공무원·공기업·교원 임용 준비 등)', score: '100점 만점으로 채점하고 실제 기준대로 급수를 판정합니다(심화 80↑ 1급 · 70↑ 2급 · 60↑ 3급 / 기본 80↑ 4급 · 70↑ 5급 · 60↑ 6급).',
+    tips: ['사료 제시형은 사료 속 핵심어(인물·제도·사건)로 시대를 먼저 확정하세요.', '순서 배열 문항은 큰 사건의 연도를 기준점으로 삼으세요.', '"옳은 것"과 "옳지 않은 것"을 묻는 문항을 구분해 표시하세요.', '근현대사는 연표로 흐름을 정리해 두면 점수가 빠르게 오릅니다.'] },
+  AMC8: { about: '미국수학협회(MAA)가 주관하는 중학생 수학경시 AMC 8 형식입니다. 25문항 5지선다, 40분이며 뒤로 갈수록 어려워집니다.', who: '8학년 이하 학생, 수학경시·영재 프로그램 준비 학생', score: '정답 1개당 1점(0–25점)입니다. 오답 감점은 없습니다.',
+    tips: ['앞 10문항은 빠르고 정확하게 풀어 시간을 남기세요.', '경우의 수는 표나 나무 그림으로 빠짐없이 세세요.', '보기를 대입해 거꾸로 확인하는 것도 좋은 전략입니다.', '감점이 없으므로 모든 문항에 답을 쓰세요.'] },
+  AMC10: { about: '미국수학협회(MAA)가 주관하는 고등학생 수학경시 AMC 10 형식입니다. 25문항 5지선다, 75분이며 상위권은 AIME에 진출합니다.', who: '10학년 이하 학생, AIME·수학 올림피아드 준비 학생', score: '정답 6점, 무응답 1.5점, 오답 0점(0–150점)입니다.',
+    tips: ['확신이 없는 문제는 비워 두는 것이 기대 점수상 유리할 수 있습니다.', '처음 15문항에서 실수를 줄이는 것이 점수의 핵심입니다.', '기하 문제는 보조선과 닮음을 먼저 찾으세요.', '정수론 문제는 작은 수로 실험해 규칙을 찾으세요.'] },
+  NNAT: { about: 'Pearson의 Naglieri Nonverbal Ability Test 형식입니다. 글이나 숫자 없이 도형만으로 패턴 완성·유추·계열·공간 시각화를 평가해 언어 배경과 관계없이 추론 능력을 봅니다.', who: '미국 영재 프로그램(GATE·TAG) 선발을 준비하는 유치원~고등학생', score: 'NAI(Naglieri Ability Index, 평균 100·표준편차 15)와 백분위로 보고합니다.',
+    tips: ['가로줄과 세로줄 규칙을 각각 따로 확인하세요.', '모양·색·방향·개수 중 무엇이 바뀌는지 하나씩 점검하세요.', '보기를 모두 대입해 보고 규칙에 어긋나는 것부터 지우세요.', '한 문제에 1분 이상 쓰지 마세요.'] },
+  OLSAT: { about: 'Pearson의 Otis-Lennon School Ability Test 형식입니다. 언어(Verbal)와 비언어(Nonverbal) 영역에서 추론 능력을 측정하며 영재 프로그램 선발에 널리 쓰입니다.', who: '미국 영재 프로그램 선발·사립학교 지원 학생(K~12)', score: '영역별·전체 SAI(School Ability Index, 평균 100·표준편차 16)와 백분위로 보고합니다.',
+    tips: ['유추 문제는 두 단어(도형)의 관계를 문장으로 말해 보세요.', '수 계열은 차이 → 비율 → 두 칸 건너뛰기 순서로 규칙을 찾으세요.', '분류 문제는 "나머지 셋의 공통점"을 먼저 찾으세요.', '모르는 문제는 표시하고 넘어갔다가 돌아오세요.'] },
+  STAR: { about: 'Renaissance의 Star Reading·Star Math 형식의 적응형 진단평가입니다. 정답이면 더 어려운 문제, 오답이면 더 쉬운 문제가 나옵니다.', who: '미국 학교에서 Star 진단을 보는 K–12 학생, 국제학교 학생', score: '영역별 Scaled Score, 학년 환산 점수(GE), 백분위(PR)를 추정합니다.',
+    tips: ['빈칸 문항은 문장 전체 뜻이 통하는 단어를 고르세요.', '한 문항에 오래 머물지 마세요. 난이도는 정답률로 조정됩니다.', '수학은 단위와 질문(무엇을 구하는지)을 꼭 다시 확인하세요.', '같은 영역을 반복 응시해 GE 변화를 보세요.'] },
+  IREADY: { about: 'Curriculum Associates의 i-Ready Diagnostic 형식의 적응형 진단평가입니다. 파닉스부터 고등 수준 독해, 수와 연산부터 대수·기하까지 학년을 넘나들며 수준을 찾습니다.', who: '미국 학교에서 i-Ready 진단을 보는 K–12 학생, 국제학교 학생', score: '영역별 Scale Score(100–800)와 학년 대비 배치 수준(On grade level, 1 grade below …)을 추정합니다.',
+    tips: ['지문 문항은 질문을 먼저 읽고 근거 문장을 찾으세요.', '모르는 문제가 나오면 가장 그럴듯한 답을 고르고 넘어가세요.', '수학 서술형은 식을 세운 뒤 계산하세요.', '어렵게 느껴지는 것은 정답을 잘 맞히고 있다는 신호입니다.'] },
+  HSPT: { about: 'Scholastic Testing Service의 HSPT(High School Placement Test) 형식입니다. 미국 가톨릭 사립고 입학·반 배치에 쓰이며 Verbal·Quantitative·Reading·Mathematics·Language 5개 영역입니다. 실제 시험(298문항)의 축약판으로 영역별 20문항입니다.', who: '미국 가톨릭 사립고 진학을 준비하는 8학년 학생', score: '영역별 200–800 표준 점수와 종합 점수, 백분위를 추정합니다.',
+    tips: ['Verbal 논리 문항은 앞의 두 문장만으로 판단하세요(상식 금지).', '수량 비교는 계산 전에 같은 부분을 지우세요.', 'Language는 "No mistakes"도 정답일 수 있습니다.', '영역마다 시간이 짧으니 쉬운 문제부터 빠르게 푸세요.'] },
+  ACT: { about: 'ACT 형식의 대학 입학 시험 모의고사입니다(2025년 개편 형식, 모두 4지선다). English·Math·Reading과 선택 영역 Science로 구성되며, 이 모의고사는 각 영역의 약 절반 분량입니다.', who: '미국 대학 지원을 준비하는 고등학생', score: '영역별 1–36점, Composite(English·Math·Reading 평균)와 STEM(Math·Science 평균)을 추정합니다.',
+    tips: ['English는 밑줄 부분을 바꿀 필요가 없으면 NO CHANGE를 고르세요. 짧고 명확한 표현이 대개 정답입니다.', 'Science는 배경지식보다 그래프·표 읽기가 핵심입니다. 축과 단위를 먼저 보세요.', 'Reading은 지문 하나에 9분 안팎으로 시간을 나누세요.', 'Math는 오답 감점이 없으니 모든 문항에 답하세요.'] },
   WIDA: { about: 'WIDA ACCESS는 미국 K-12 영어 학습자의 영어 숙달도를 듣기·말하기·읽기·쓰기로 평가합니다.', who: '미국 공립학교 영어 학습자(ELL/EL), 영어 숙달도를 확인하려는 학생', score: '영역별 Proficiency Level 1~6. 종합 레벨은 읽기·쓰기 35%씩, 듣기·말하기 15%씩 가중합니다. 쓰기·말하기는 교사가 채점합니다.',
     tips: ['듣기는 핵심어(누가·언제·어디)를 메모하듯 들으세요.', '말하기는 완전한 문장으로 이유와 예시를 덧붙여 말해 보세요.', '쓰기는 첫 문장에 주제를 쓰고 연결어(first, then, because)를 활용하세요.'] },
 };
 const SCORE_HELP = {
+  TOSEL: '영역별 100점 환산 점수의 평균이 총점입니다. 85점 이상이면 다음 레벨 도전을, 60점 미만이면 아래 레벨을 권합니다.',
+  KHIST: '문항당 4점, 100점 만점입니다. 심화 80↑ 1급 · 70↑ 2급 · 60↑ 3급, 기본 80↑ 4급 · 70↑ 5급 · 60↑ 6급으로 판정합니다.',
+  AMC8: '정답 1점, 0–25점입니다. 문항 번호가 클수록 어려워집니다.',
+  AMC10: '정답 6점 · 무응답 1.5점 · 오답 0점, 0–150점입니다.',
+  NNAT: 'NAI 100이 평균(표준편차 15)입니다. 영재 프로그램은 보통 백분위 95~98 이상을 기준으로 봅니다.',
+  OLSAT: 'SAI 100이 평균(표준편차 16)입니다. 영재 프로그램은 보통 백분위 95~98 이상을 기준으로 봅니다.',
+  STAR: 'Scaled Score와 GE(학년 환산)를 함께 보세요. GE 4.5는 4학년 5개월 수준이라는 뜻입니다.',
+  IREADY: 'Scale Score와 배치 수준(Placement)을 함께 보세요. 같은 영역을 반복 응시해 변화를 확인하세요.',
+  HSPT: '영역별 200–800 점수입니다. 500이 평균이며 종합 점수는 영역 평균입니다.',
+  ACT: '영역별 1–36점이며 Composite는 English·Math·Reading 평균입니다. Science는 STEM 점수에 반영됩니다.',
   KR_ENG: '추정 SR은 객관식 정답률을 해당 나이 기준 SR에 맞춰 환산한 값입니다. 정답률 70% 이상이면 입학 기준 충족, 85% 이상이면 상위 반을 추천합니다.',
   KR_KOR: '영역별 점수는 100점 환산입니다. 90점↑ 최상위 · 75↑ 상위 · 55↑ 중위 · 35↑ 기본 · 그 아래 기초로 판정합니다.',
   KR_MATH: '영역별 점수는 100점 환산입니다. 90점↑ 최상위 · 75↑ 상위 · 55↑ 중위 · 35↑ 기본 · 그 아래 기초로 판정합니다.',
@@ -687,7 +746,7 @@ async function pagePractice(q = {}) {
     area.replaceChildren(h('div', { class: 'row sticky-score' }, h('span', {}, '이번 세트 ', score), h('button', { class: 'btn sm alt', onclick: start }, '새 10문항')),
       ...[].concat(questions.length ? questions.map((qq, i) => {
         const expl = h('p', { class: 'small', hidden: true });
-        const box = h('div', { class: 'card' }, h('div', { class: 'small muted' }, `${i + 1}. 난이도 ${qq.difficulty}`), qq.passage ? h('div', { class: 'passage' }, qq.passage) : null, qq.image_svg ? h('img', { class: 'qimg', src: svgUri(qq.image_svg), alt: '' }) : null, h('b', {}, qq.stem));
+        const box = h('div', { class: 'card' }, h('div', { class: 'small muted' }, `${i + 1}. 난이도 ${qq.difficulty}`), qq.passage ? h('div', { class: 'passage' }, rt(qq.passage)) : null, qq.image_svg ? h('img', { class: 'qimg', src: svgUri(qq.image_svg), alt: '' }) : null, h('b', {}, rt(qq.stem)));
         const mark = (r) => { done++; if (r.correct) ok++; score.textContent = `${ok} / ${done}`; box.classList.add(r.correct ? 'good' : 'wrong'); expl.hidden = false; expl.replaceChildren(h('b', {}, r.correct ? '정답! ' : '오답 '), r.accepted ? `정답: ${r.accepted.join(' 또는 ')} · ` : '', r.explanation || ''); };
         if (qq.kind === 'num') {
           const inp = h('input', { class: 'gridin', inputmode: 'decimal' });
@@ -816,7 +875,9 @@ async function pageInfo(type) {
   type = (type || '').toUpperCase(); const meta = EXAM_META[type], inf = EXAM_INFO[type];
   if (!meta || !inf) return mount(h('div', { class: 'card' }, h('h2', {}, '시험을 찾을 수 없습니다.')));
   const [{ exams }, { products, payment }] = await Promise.all([api('GET', '/exam-info'), api('GET', '/products')]);
-  const e0 = exams.find((x) => x.type === type), e = { ...e0, sections: e0.sections.filter((x) => !x.manual || (x.key === 'speaking' ? speakingOn() : essayOn())) }, mine = products.filter((p) => p.exam_type === type && p.id !== 'p-test');
+  const e0 = exams.find((x) => x.type === type);
+  if (!e0) return mount(h('div', { class: 'card' }, h('h2', {}, `${meta.name} 문제은행을 준비하고 있습니다.`), h('p', { class: 'muted' }, '검수가 끝나는 대로 응시할 수 있도록 열어 드릴게요.')));
+  const e = { ...e0, sections: e0.sections.filter((x) => !x.manual || (x.key === 'speaking' ? speakingOn() : essayOn())) }, mine = products.filter((p) => p.exam_type === type && p.id !== 'p-test');
   const totalMin = e.sections.reduce((a, s) => a + s.minutes, 0), totalQ = e.sections.reduce((a, s) => a + s.n, 0);
   mount(
     h('div', { class: 'kicker' }, 'Test guide'), h('h1', { style: 'font-family:var(--serif);font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.05em;margin:6px 0 10px' }, meta.name),
@@ -848,7 +909,7 @@ async function pageSample(type) {
   const btn = h('button', { class: 'btn lg', onclick: submit }, '채점하기');
   mount(h('div', { class: 'kicker' }, 'Free sample · no login'), h('h2', {}, `${d.title} 무료 샘플`), out,
     d.questions.map((q, n) => { const boxes = q.choices.map((c, i) => h('label', { class: 'choice', onclick: () => { picked[q.id] = i; boxes.forEach((b, j) => b.classList.toggle('sel', i === j)); } }, h('b', {}, 'ABCD'[i]), choiceNode(c)));
-      return h('div', { class: 'card', 'data-q': q.id }, h('div', { class: 'small muted' }, `#${n + 1} · ${q.section}`), q.listening ? sampleListen(q) : q.passage ? h('div', { class: 'passage' }, q.passage) : null, q.image_svg ? h('img', { class: 'qimg', src: svgUri(q.image_svg), alt: '' }) : null, h('h3', { class: 'stem' }, q.stem), boxes); }), btn);
+      return h('div', { class: 'card', 'data-q': q.id }, h('div', { class: 'small muted' }, `#${n + 1} · ${q.section}`), q.listening ? sampleListen(q) : q.passage ? h('div', { class: 'passage' }, rt(q.passage)) : null, q.image_svg ? h('img', { class: 'qimg', src: svgUri(q.image_svg), alt: '' }) : null, h('h3', { class: 'stem' }, rt(q.stem)), boxes); }), btn);
 }
 
 /** Free-sample listening item: play button (max 2, like the real test); the script is revealed only after grading. */
@@ -867,7 +928,7 @@ async function pageMistakes(q = {}) {
   const sel = h('select', { onchange: () => (location.hash = qs({ exam: sel.value })) }, h('option', { value: '' }, '전체 시험'), ...Object.keys(EXAM_META).map((x) => h('option', { value: x, selected: x === exam }, x)));
   if (retry) return mountRetry(items, sel, qs);
   mount(h('div', { class: 'kicker' }, 'Review'), h('h2', {}, '오답노트'), h('p', { class: 'muted' }, '지금까지 틀린 문제를 최근 순으로 모았습니다. 해설을 읽고 같은 유형을 다시 풀어 보세요.'), h('div', { class: 'row', style: 'margin-bottom:16px' }, sel, h('span', { class: 'muted small' }, `${items.length}문항`), items.length ? h('a', { class: 'btn sm', href: qs({ mode: 'retry' }) }, '다시 풀기 모드 →') : null),
-    items.length ? items.map((it, i) => h('div', { class: 'card wrong' }, h('div', { class: 'small muted' }, `${it.exam_type} · ${it.section} · 난이도 ${it.difficulty}`), it.passage ? h('div', { class: 'passage' }, it.passage) : null, it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, it.stem),
+    items.length ? items.map((it, i) => h('div', { class: 'card wrong' }, h('div', { class: 'small muted' }, `${it.exam_type} · ${it.section} · 난이도 ${it.difficulty}`), it.passage ? h('div', { class: 'passage' }, rt(it.passage)) : null, it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, rt(it.stem)),
       it.kind === 'num' ? h('p', {}, h('span', { class: 'badge bad' }, '내 답'), ' ', it.text || '(무응답)', '  ', h('span', { class: 'badge ok' }, '정답'), ' ', it.choices.join(' 또는 ')) : h('div', {}, it.choices.map((c, j) => h('div', { class: 'choice' + (j === it.answer ? ' right' : j === it.choice ? ' miss' : '') }, h('b', {}, 'ABCD'[j]), choiceNode(c), j === it.choice ? h('span', { class: 'badge bad' }, '내 답') : null, j === it.answer ? h('span', { class: 'badge ok' }, '정답') : null))),
       it.explanation ? h('p', { class: 'small' }, h('b', {}, '해설 '), it.explanation) : null)) : h('div', { class: 'card' }, h('p', { class: 'muted' }, '아직 오답이 없습니다. 시험을 응시하면 틀린 문제가 여기에 쌓입니다.')));
 }
@@ -879,8 +940,8 @@ function mountRetry(items, sel, qs) {
   const tick = (ok) => { done++; if (ok) right++; score.textContent = `${right} / ${done}`; };
   const card = (it, i) => {
     const expl = h('p', { class: 'small', hidden: true }, h('b', {}, '해설 '), it.explanation || '해설이 없습니다.');
-    const box = h('div', { class: 'card' }, h('div', { class: 'small muted' }, `${i + 1}. ${it.exam_type} · ${it.section} · 난이도 ${it.difficulty}`), it.passage ? h('div', { class: 'passage' }, it.passage) : null,
-      it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, it.stem));
+    const box = h('div', { class: 'card' }, h('div', { class: 'small muted' }, `${i + 1}. ${it.exam_type} · ${it.section} · 난이도 ${it.difficulty}`), it.passage ? h('div', { class: 'passage' }, rt(it.passage)) : null,
+      it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, rt(it.stem)));
     if (it.kind === 'num') {
       const inp = h('input', { class: 'gridin', inputmode: 'decimal', placeholder: '답 입력' });
       const res = h('p', {});
@@ -1009,11 +1070,11 @@ function pageExamSection(id, state) {
       body.push(h('div', { class: 'passage' }, play));
     } else if (q.passage) {
       const grp = qs.map((x, i) => (x.passage === q.passage ? i : -1)).filter((i) => i >= 0); // questions sharing this passage (kept together)
-      body.push(h('div', { class: 'passage' }, grp.length > 1 ? h('div', { class: 'pnote' }, `Questions ${grp[0] + 1}–${grp[grp.length - 1] + 1} refer to the following passage.`) : null, q.passage));
+      body.push(h('div', { class: 'passage' }, grp.length > 1 ? h('div', { class: 'pnote' }, `Questions ${grp[0] + 1}–${grp[grp.length - 1] + 1} refer to the following passage.`) : null, rt(q.passage)));
     }
     const longP = !!q.passage && sec.key !== 'listening' && q.passage.split(/\s+/).length >= 110;
     if (q.image_svg) body.push(h('img', { class: 'qimg', src: svgUri(q.image_svg), alt: '문제 그림' }));
-    body.push(h('h3', { class: 'stem' }, q.stem));
+    body.push(h('h3', { class: 'stem' }, rt(q.stem)));
     let kh = null;
     if (q.kind === 'mcq') {
       const pickC = (i) => { state.saved[q.id] = { choice: i }; boxes.forEach((b, j) => b.classList.toggle('sel', i === j)); palette.children[cur].classList.add('done'); counter.textContent = `${qs.filter(answered).length}/${qs.length} 답함`; save(q, { choice: i }); };
@@ -1094,10 +1155,10 @@ async function pageExamAdaptive(id, state) {
     if (q.kind === 'mcq' && sec.key === 'listening') {
       const play = h('button', { class: 'btn alt', onclick: () => { if (listens >= 2) return toast('최대 2번까지 들을 수 있습니다.'); if (!playListening(q)) return; listens++; play.textContent = `▶ 다시 듣기 (${2 - listens}회 남음)`; } }, '▶ 듣기 (최대 2회)');
       body.push(h('div', { class: 'passage' }, play));
-    } else if (q.passage) body.push(h('div', { class: 'passage' }, q.passage));
+    } else if (q.passage) body.push(h('div', { class: 'passage' }, rt(q.passage)));
     const longP = !!q.passage && sec.key !== 'listening' && q.passage.split(/\s+/).length >= 110;
     if (q.image_svg) body.push(h('img', { class: 'qimg', src: svgUri(q.image_svg), alt: '문제 그림' }));
-    body.push(h('h3', { class: 'stem' }, q.stem));
+    body.push(h('h3', { class: 'stem' }, rt(q.stem)));
     if (q.kind === 'mcq') {
       const pick = (i) => { selected = i; boxes.forEach((b, j) => b.classList.toggle('sel', i === j)); next.disabled = false; };
       const boxes = q.choices.map((c, i) => h('label', { class: 'choice', onclick: () => pick(i) }, h('b', {}, 'ABCDEFGH'[i]), choiceNode(c)));
@@ -1223,7 +1284,7 @@ function renderReport(r, id) {
     }
     return h('div', { class: 'ring' }, svg, h('div', { class: 'c' }, h('b', {}, big), h('span', {}, small)));
   };
-  const accent = { MAP: 'var(--map)', CAT4: 'var(--cat4)', WIDA: 'var(--wida)', SCAT: 'var(--scat)', SSAT: 'var(--ssat)', ISEE: 'var(--isee)', COGAT: 'var(--cogat)', SAT: 'var(--sat)', TOEFLJ: 'var(--toeflj)', TOEICB: 'var(--toeicb)' }[t];
+  const accent = { MAP: 'var(--map)', CAT4: 'var(--cat4)', WIDA: 'var(--wida)', SCAT: 'var(--scat)', SSAT: 'var(--ssat)', ISEE: 'var(--isee)', COGAT: 'var(--cogat)', SAT: 'var(--sat)', TOEFLJ: 'var(--toeflj)', TOEICB: 'var(--toeicb)', TOSEL: 'var(--tosel)', KHIST: 'var(--khist)', AMC8: 'var(--amc)', AMC10: 'var(--amc)', NNAT: 'var(--nnat)', OLSAT: 'var(--olsat)', STAR: 'var(--star)', IREADY: 'var(--iready)', HSPT: 'var(--hspt)', ACT: 'var(--act)' }[t];
   // Each section arrives formatted the way the real test reports it (main value, sub line, optional chip).
   const cards = Object.entries(sc.sections).map(([key, s]) => h('div', { class: 'ring-card' }, h('div', { class: 'muted small' }, s.name),
     ring(s.ring ?? s.pct ?? 0, s.main ?? '–', '', accent),
@@ -1234,8 +1295,8 @@ function renderReport(r, id) {
   const head = sc.headline || { label: '종합', value: sc.overall ?? '–' };
   const items = r.items.map((it, i) => h('div', { class: 'card ' + (it.correct === 1 ? 'good' : it.correct === 0 ? 'wrong' : '') },
     h('div', { class: 'small muted' }, `#${i + 1} · ${it.section} · 난이도 ${it.difficulty}`),
-    it.passage ? h('div', { class: 'passage' }, it.passage) : null,
-    it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, it.stem),
+    it.passage ? h('div', { class: 'passage' }, rt(it.passage)) : null,
+    it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, rt(it.stem)),
     it.kind === 'num' ? h('div', {}, h('p', {}, h('span', { class: 'badge ' + (it.correct ? 'ok' : 'bad') }, '내 답'), ' ', it.text || '(무응답)', '  ', h('span', { class: 'badge ok' }, '정답'), ' ', (it.choices || []).join(' 또는 ')), it.explanation ? h('p', { class: 'small muted' }, `해설: ${it.explanation}`) : null) :
     it.kind === 'mcq' ? h('div', {}, it.choices.map((c, j) => h('div', { class: 'choice' + (j === it.answer ? ' right' : j === it.choice ? ' miss' : '') }, h('b', {}, 'ABCDEFGH'[j]), choiceNode(c), j === it.choice ? h('span', { class: 'badge ' + (j === it.answer ? 'ok' : 'bad') }, '내 답') : null, j === it.answer ? h('span', { class: 'badge ok' }, '정답') : null)), it.explanation ? h('p', { class: 'small muted' }, `해설: ${it.explanation}`) : null)
       : h('div', {}, it.text ? h('div', { class: 'passage' }, it.text) : h('p', { class: 'muted' }, '(녹음 응답)'), h('p', {}, it.manual_score ? `${it.graded_by === 'ai' ? 'AI 채점' : it.graded_by === 'ai+teacher' ? '채점 (AI·선생님 확인)' : '선생님 채점'}: ${it.manual_score}/6` : '채점 대기 중', it.feedback ? ` · ${it.feedback}` : ''))));
@@ -1522,7 +1583,7 @@ async function adminProducts(b) {
   };
   b.append(h('p', {}, h('button', { class: 'btn sm', onclick: () => edit() }, '+ 새 상품')), h('table', {}, products.map((p) => h('tr', {}, h('td', {}, p.exam_type), h('td', {}, p.title), h('td', {}, `${money(p.price_krw, 'KRW')} / ${money(p.price_usd_cents, 'USD')}`), h('td', {}, `${p.attempts}회/${p.valid_days}일`), h('td', {}, p.active ? '판매중' : '중지'), h('td', {}, h('button', { class: 'btn sm alt', onclick: () => edit(p) }, '수정'))))));
 }
-const SECTIONS = { MAP: ['reading', 'language', 'math'], CAT4: ['verbal', 'quantitative', 'nonverbal', 'spatial'], WIDA: ['listening', 'reading', 'writing', 'speaking'], SCAT: ['verbal', 'quantitative'], SSAT: ['writing', 'quantitative', 'reading', 'verbal'], ISEE: ['verbal', 'quantitative', 'reading', 'math', 'essay'], COGAT: ['verbal', 'quantitative', 'nonverbal'], SAT: ['rw', 'math'], TOEFLJ: ['listening', 'lfm', 'reading'], TOEICB: ['listening', 'reading'] , KR_ENG: ['reading', 'vocab', 'grammar', 'writing_creative', 'writing_expository'], KR_KOR: ['nonfiction', 'literature', 'vocab', 'writing'], KR_MATH: ['number', 'geometry', 'pattern', 'problem'] };
+const SECTIONS = { MAP: ['reading', 'language', 'math'], CAT4: ['verbal', 'quantitative', 'nonverbal', 'spatial'], WIDA: ['listening', 'reading', 'writing', 'speaking'], SCAT: ['verbal', 'quantitative'], SSAT: ['writing', 'quantitative', 'reading', 'verbal'], ISEE: ['verbal', 'quantitative', 'reading', 'math', 'essay'], COGAT: ['verbal', 'quantitative', 'nonverbal'], SAT: ['rw', 'math'], TOEFLJ: ['listening', 'lfm', 'reading'], TOEICB: ['listening', 'reading'], TOSEL: ['listening', 'reading'], KHIST: ['history'], AMC8: ['math'], AMC10: ['math'], NNAT: ['nonverbal'], OLSAT: ['verbal', 'nonverbal'], STAR: ['reading', 'math'], IREADY: ['reading', 'math'], HSPT: ['verbal', 'quantitative', 'reading', 'math', 'language'], ACT: ['english', 'math', 'reading', 'science'], KR_ENG: ['reading', 'vocab', 'grammar', 'writing_creative', 'writing_expository'], KR_KOR: ['nonfiction', 'literature', 'vocab', 'writing'], KR_MATH: ['number', 'geometry', 'pattern', 'problem'] };
 async function adminQuestions(b) {
   const fe = h('select', {}, h('option', { value: '' }, '전체 시험'), ...Object.keys(SECTIONS).map((x) => h('option', {}, x)));
   const list = h('div', {});
@@ -1618,7 +1679,7 @@ async function adminGrading(b) {
       : it.ai_status === 'running' ? h('p', { class: 'small muted' }, 'AI 채점 중…')
       : it.ai_status === 'error' ? h('p', { class: 'small muted' }, `AI 채점 실패: ${aiFb.error || ''}`) : null;
     const f = h('form', { class: 'card', onsubmit: (e) => save(f.score.value, f.fb.value, it.ai_status === 'done' && +f.score.value === it.ai_score)(e) },
-      h('div', { class: 'small muted' }, `${it.name} (${it.email}) · ${it.exam_type} ${it.section}`, it.graded_by ? ` · ${BY[it.graded_by] || it.graded_by}` : ''), h('b', {}, it.stem),
+      h('div', { class: 'small muted' }, `${it.name} (${it.email}) · ${it.exam_type} ${it.section}`, it.graded_by ? ` · ${BY[it.graded_by] || it.graded_by}` : ''), h('b', {}, rt(it.stem)),
       it.kind === 'text' ? h('div', { class: 'passage' }, it.text || '(무응답)') : (it.audio_key ? h('audio', { controls: true, src: '/api/admin/audio/' + encodeURIComponent(it.audio_key) }) : h('p', { class: 'muted' }, '(녹음 없음)')),
       suggestion,
       h('div', { class: 'row' },

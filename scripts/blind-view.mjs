@@ -11,5 +11,5 @@ for (let i = +start; i < Math.min(items.length, +start + +count); i++) {
   if (q.image_svg) console.log('  [FIGURE: this item has an image — render its image_svg to look at it]');
   if (q.kind === 'num') console.log('  (short answer: give a number — accepted answers are hidden)');
   else if (q.kind === 'text') console.log('  (writing prompt — teacher-graded, nothing to solve)');
-  else q.choices.forEach((c, j) => console.log(`  ${'ABCD'[j]}) ${c}`));
+  else q.choices.forEach((c, j) => console.log(`  ${'ABCDE'[j]}) ${String(c).startsWith('svg:') ? '[PICTURE CHOICE — render it]' : c}`));
 }

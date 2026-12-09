@@ -1,0 +1,3134 @@
+[
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word in this sentence needs a capital letter? \"I went to the park with ella.\"",
+  "choices": [
+   "went",
+   "with",
+   "park",
+   "ella"
+  ],
+  "answer": 3,
+  "explanation": "Ella is a person's name, so it must begin with a capital letter."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which sentence uses capital letters correctly?",
+  "choices": [
+   "Sam and I like to read.",
+   "Sam and i like to read.",
+   "sam and I like to read.",
+   "Sam And I like to read."
+  ],
+  "answer": 0,
+  "explanation": "The first word, the name Sam, and the word I always begin with capital letters."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which mark should go at the end? \"Can we go to the pool\"",
+  "choices": [
+   "a question mark (?)",
+   "an apostrophe (')",
+   "a period (.)",
+   "a comma (,)"
+  ],
+  "answer": 0,
+  "explanation": "The sentence asks something, so it ends with a question mark."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which sentence tells something and ends with the correct mark?",
+  "choices": [
+   "The sun is hot.",
+   "The sun is hot,",
+   "the sun is hot.",
+   "The sun is hot?"
+  ],
+  "answer": 0,
+  "explanation": "A telling sentence starts with a capital letter and ends with a period."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word means more than one cup?",
+  "choices": [
+   "cups",
+   "cupps",
+   "cup",
+   "cupes"
+  ],
+  "answer": 0,
+  "explanation": "To make cup mean more than one, just add -s to get cups."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word best completes the sentence? \"I can see two ___ in the tree.\"",
+  "choices": [
+   "bird",
+   "birdes",
+   "birdss",
+   "birds"
+  ],
+  "answer": 3,
+  "explanation": "Two means more than one, so add -s to make birds."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word best completes the sentence? \"Mom washed all the ___.\"",
+  "choices": [
+   "dish",
+   "dishes",
+   "dishs",
+   "dishies"
+  ],
+  "answer": 1,
+  "explanation": "Words that end in sh add -es to mean more than one, so dish becomes dishes."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word best completes the sentence? \"The ducks ___ in the pond.\"",
+  "choices": [
+   "swims",
+   "swimming",
+   "is swim",
+   "swim"
+  ],
+  "answer": 3,
+  "explanation": "Ducks means more than one, so the sentence uses swim."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word best completes the sentence? \"My mom ___ a blue car.\"",
+  "choices": [
+   "drived",
+   "drives",
+   "driving",
+   "drive"
+  ],
+  "answer": 1,
+  "explanation": "Mom is one person, so the action word needs an -s: drives."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word best completes the sentence? \"I ___ happy today.\"",
+  "choices": [
+   "is",
+   "be",
+   "are",
+   "am"
+  ],
+  "answer": 3,
+  "explanation": "The word I goes with am."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word best completes the sentence? \"Yesterday, we ___ a game.\"",
+  "choices": [
+   "playing",
+   "play",
+   "played",
+   "plays"
+  ],
+  "answer": 2,
+  "explanation": "Yesterday tells about the past, so add -ed: played."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Choose the correct word: Last week, Kim ____ a new bike.",
+  "choices": [
+   "got",
+   "getted",
+   "gets",
+   "getting"
+  ],
+  "answer": 0,
+  "explanation": "Last week tells about the past, and the past tense of get is got."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word comes first in ABC order?",
+  "choices": [
+   "sun",
+   "nut",
+   "egg",
+   "pig"
+  ],
+  "answer": 2,
+  "explanation": "E comes before n, p, and s in the alphabet, so egg comes first."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word comes last in ABC order?",
+  "choices": [
+   "top",
+   "rug",
+   "map",
+   "bell"
+  ],
+  "answer": 0,
+  "explanation": "T comes after b, m, and r in the alphabet, so top comes last."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which group of words is a complete sentence?",
+  "choices": [
+   "The big cow.",
+   "eats grass the",
+   "Cow grass.",
+   "The cow eats grass."
+  ],
+  "answer": 3,
+  "explanation": "The cow eats grass tells who and what it does, so it is a complete sentence."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word names a thing?",
+  "choices": [
+   "apple",
+   "jump",
+   "sing",
+   "soft"
+  ],
+  "answer": 0,
+  "explanation": "An apple is a thing, so apple is a naming word (noun)."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word is an action word?",
+  "choices": [
+   "bed",
+   "cup",
+   "red",
+   "hop"
+  ],
+  "answer": 3,
+  "explanation": "Hop is something you can do, so it is an action word (verb)."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word in this sentence describes the ball? \"Tim has a red ball.\"",
+  "choices": [
+   "ball",
+   "has",
+   "red",
+   "Tim"
+  ],
+  "answer": 2,
+  "explanation": "Red tells what the ball looks like, so it is a describing word."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word best completes the sentence? \"Dad is home. ___ is making soup.\"",
+  "choices": [
+   "It",
+   "She",
+   "He",
+   "They"
+  ],
+  "answer": 2,
+  "explanation": "Dad is one boy or man, so the word He takes his place."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word best completes the sentence? \"Lily and Ann are sisters. ___ like to sing.\"",
+  "choices": [
+   "They",
+   "It",
+   "He",
+   "She"
+  ],
+  "answer": 0,
+  "explanation": "Lily and Ann are two people, so the word They takes their place."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word is spelled correctly?",
+  "choices": [
+   "gren",
+   "grean",
+   "green",
+   "grene"
+  ],
+  "answer": 2,
+  "explanation": "Green is spelled g-r-e-e-n."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word is spelled correctly?",
+  "choices": [
+   "frog",
+   "forg",
+   "frogg",
+   "frug"
+  ],
+  "answer": 0,
+  "explanation": "Frog is spelled f-r-o-g."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which sentence asks a question?",
+  "choices": [
+   "The dog is here.",
+   "Where is the dog?",
+   "I see the dog.",
+   "The dog can run."
+  ],
+  "answer": 1,
+  "explanation": "Where is the dog? asks something and ends with a question mark."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which two words make the word \"sunset\"?",
+  "choices": [
+   "sung + set",
+   "sun + set",
+   "sun + sat",
+   "sun + seat"
+  ],
+  "answer": 1,
+  "explanation": "Sunset is a compound word made from sun and set."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which word is a short way to write \"do not\"?",
+  "choices": [
+   "do'nt",
+   "dont",
+   "dont'",
+   "don't"
+  ],
+  "answer": 3,
+  "explanation": "In don't, the apostrophe takes the place of the missing o in not."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 1,
+  "stem": "Which sentence is written correctly?",
+  "choices": [
+   "Can i have a snack?",
+   "Can I have a snack?",
+   "Can I have a snack.",
+   "can I have a snack?"
+  ],
+  "answer": 1,
+  "explanation": "It begins with a capital letter, uses a capital I, and ends with a question mark because it asks something."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which word best completes the sentence? \"The dentist checked all of my ___.\"",
+  "choices": [
+   "toothes",
+   "tooths",
+   "teeths",
+   "teeth"
+  ],
+  "answer": 3,
+  "explanation": "The word for more than one tooth is teeth."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which word means more than one leaf?",
+  "choices": [
+   "leaves",
+   "leafes",
+   "leavs",
+   "leafs"
+  ],
+  "answer": 0,
+  "explanation": "For leaf, change the f to v and add -es to get leaves."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which sentence shows that the bone belongs to the dog?",
+  "choices": [
+   "That is the dog's bone.",
+   "That is the dogs bone.",
+   "That is the dog bone's.",
+   "That is the dogs' bone."
+  ],
+  "answer": 0,
+  "explanation": "To show that something belongs to one dog, add an apostrophe and s: dog's."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which word best completes the sentence? \"Yesterday, Ana ___ a letter to her aunt.\"",
+  "choices": [
+   "writes",
+   "written",
+   "writed",
+   "wrote"
+  ],
+  "answer": 3,
+  "explanation": "Yesterday tells about the past, and the past tense of write is wrote."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which word best completes the sentence? \"This morning, the baby ___ for an hour.\"",
+  "choices": [
+   "slept",
+   "sleeping",
+   "sleeps",
+   "sleeped"
+  ],
+  "answer": 0,
+  "explanation": "This morning has already happened, and the past tense of sleep is slept."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which word best completes the sentence? \"Of all the dogs in the show, Rex was the ___.\"",
+  "choices": [
+   "smaller",
+   "most small",
+   "smallest",
+   "small"
+  ],
+  "answer": 2,
+  "explanation": "When comparing more than two things, add -est: smallest."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which word in this sentence tells how? \"The baby giggled loudly at the puppet.\"",
+  "choices": [
+   "puppet",
+   "loudly",
+   "giggled",
+   "baby"
+  ],
+  "answer": 1,
+  "explanation": "Loudly tells how the baby giggled, so it is an adverb."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Choose the correct word: We ate ____ slices of pizza.",
+  "choices": [
+   "eat",
+   "ate",
+   "eight",
+   "ait"
+  ],
+  "answer": 2,
+  "explanation": "Eight is the number 8; ate is the past tense of eat."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Choose the correct word: The wind ____ the leaves off the tree.",
+  "choices": [
+   "blue",
+   "blew",
+   "blewed",
+   "blow"
+  ],
+  "answer": 1,
+  "explanation": "Blew is the past tense of blow; blue is a color."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which shows the correct way to begin a friendly letter?",
+  "choices": [
+   "Dear Grandpa,",
+   "dear Grandpa,",
+   "Dear, Grandpa",
+   "Dear Grandpa."
+  ],
+  "answer": 0,
+  "explanation": "The greeting of a letter starts with a capital letter and ends with a comma."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which word is a short way to write \"we will\"?",
+  "choices": [
+   "well",
+   "we'll",
+   "wel'l",
+   "we'ill"
+  ],
+  "answer": 1,
+  "explanation": "In we'll, the apostrophe takes the place of the letters wi in will."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which group of words is NOT a complete sentence?",
+  "choices": [
+   "Birds can fly.",
+   "The fox ran away.",
+   "Under the old bridge.",
+   "We ate lunch."
+  ],
+  "answer": 2,
+  "explanation": "Under the old bridge does not tell who did something or what happened."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which is the best way to combine these sentences? \"Jen has a cat. Jen has a dog.\"",
+  "choices": [
+   "Has Jen a cat and dog.",
+   "Jen has a cat a dog.",
+   "Jen has a cat and a dog.",
+   "Jen has a cat, Jen has a dog."
+  ],
+  "answer": 2,
+  "explanation": "Using and joins the two things Jen has in one clear sentence."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "What does the word \"unhappy\" mean?",
+  "choices": [
+   "very happy",
+   "not happy",
+   "happy again",
+   "happy before"
+  ],
+  "answer": 1,
+  "explanation": "The prefix un- means \"not,\" so unhappy means not happy."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "The word \"helpful\" means",
+  "choices": [
+   "help again",
+   "not able to help",
+   "full of help",
+   "without help"
+  ],
+  "answer": 2,
+  "explanation": "The suffix -ful means \"full of,\" so helpful means full of help."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which book title is written correctly?",
+  "choices": [
+   "the cat in the garden",
+   "The Cat in the Garden",
+   "The Cat In The garden",
+   "The cat in the Garden"
+  ],
+  "answer": 1,
+  "explanation": "Capitalize the first word and important words in a title, but not small words like \"in\" and \"the\" in the middle."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which word is a noun in this sentence? \"The tall girl kicked the ball.\"",
+  "choices": [
+   "girl",
+   "the",
+   "tall",
+   "kicked"
+  ],
+  "answer": 0,
+  "explanation": "Girl names a person, so it is a noun."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Which word best completes the sentence? \"Every morning, the birds ___ outside my window.\"",
+  "choices": [
+   "sings",
+   "sing",
+   "singing",
+   "is singing"
+  ],
+  "answer": 1,
+  "explanation": "Birds means more than one, so the sentence uses sing."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 2,
+  "stem": "Choose the correct word: Ms. Ruiz gave ____ and Ben a gold star.",
+  "choices": [
+   "I",
+   "mine",
+   "my",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Me receives the action of gave, so the object pronoun me is correct (\"gave me a gold star\")."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Choose the correct word: That is the boy ____ bike was left in the rain.",
+  "choices": [
+   "whose",
+   "who's",
+   "whom",
+   "who"
+  ],
+  "answer": 0,
+  "explanation": "Whose shows that the bike belongs to the boy; who's means \"who is.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Choose the correct verb: By noon, the snow had ____ completely.",
+  "choices": [
+   "melted",
+   "melt",
+   "melting",
+   "melts"
+  ],
+  "answer": 0,
+  "explanation": "With \"had,\" use the past participle melted."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which sentence uses the past progressive tense?",
+  "choices": [
+   "We were baking bread when the power went out.",
+   "We will bake bread tomorrow.",
+   "We have baked bread before.",
+   "We bake bread every Sunday."
+  ],
+  "answer": 0,
+  "explanation": "The past progressive uses was or were plus an -ing verb: were baking."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which words in this sentence form a prepositional phrase? \"The kitten hid under the porch.\"",
+  "choices": [
+   "kitten hid",
+   "hid under",
+   "under the porch",
+   "The kitten"
+  ],
+  "answer": 2,
+  "explanation": "A prepositional phrase begins with a preposition (under) and ends with a noun (porch)."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which word best completes the sentence? \"I wanted to play outside, ___ it was too cold.\"",
+  "choices": [
+   "because",
+   "so",
+   "or",
+   "but"
+  ],
+  "answer": 3,
+  "explanation": "But shows a contrast between wanting to play and the cold weather."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which word best completes the sentence? \"We stayed inside ___ it was raining.\"",
+  "choices": [
+   "unless",
+   "so that",
+   "although",
+   "because"
+  ],
+  "answer": 3,
+  "explanation": "Because tells the reason they stayed inside."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which sentence uses a comma correctly?",
+  "choices": [
+   "Yes I finished my, homework.",
+   "Yes I finished, my homework.",
+   "Yes I, finished my homework.",
+   "Yes, I finished my homework."
+  ],
+  "answer": 3,
+  "explanation": "A comma follows an introductory word such as yes."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which sentence is punctuated correctly?",
+  "choices": [
+   "\"Are you coming with us\"? asked Leo.",
+   "\"Are you coming with us,\" asked Leo?",
+   "\"Are you coming with us?\" asked Leo.",
+   "Are you coming with us? \"asked Leo.\""
+  ],
+  "answer": 2,
+  "explanation": "The question mark belongs to the spoken question, so it goes inside the closing quotation mark."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which choice best fixes this sentence fragment? \"Because the store was closed.\"",
+  "choices": [
+   "Because the store, was closed.",
+   "Because the store was closed?",
+   "The store because was closed.",
+   "We went home because the store was closed."
+  ],
+  "answer": 3,
+  "explanation": "Adding a main clause (\"We went home\") turns the fragment into a complete sentence."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Read the paragraph.\n\n(1) Maple syrup comes from the sap of maple trees. (2) In early spring, farmers drill small holes in the trunks to collect the sap. (3) My favorite breakfast is scrambled eggs with toast. (4) The sap is boiled for hours until it becomes thick and sweet.\n\nWhich sentence does NOT belong in the paragraph?",
+  "choices": [
+   "Sentence 1",
+   "Sentence 2",
+   "Sentence 3",
+   "Sentence 4"
+  ],
+  "answer": 2,
+  "explanation": "Sentence 3 is about the writer's breakfast, not about how maple syrup is made."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which transition word best completes the sentences? \"First, mix the flour and sugar. ___, add the eggs.\"",
+  "choices": [
+   "Finally",
+   "Next",
+   "However",
+   "Instead"
+  ],
+  "answer": 1,
+  "explanation": "Next shows the second step in the order of directions."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Choose the correct word: The hikers could not decide ____ to turn left or right.",
+  "choices": [
+   "weather",
+   "wether",
+   "whether",
+   "wheather"
+  ],
+  "answer": 2,
+  "explanation": "Whether introduces a choice; weather means rain, sun, or wind."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Choose the correct word: Hold the leash tightly so you don't ____ the puppy.",
+  "choices": [
+   "loss",
+   "loose",
+   "lost",
+   "lose"
+  ],
+  "answer": 3,
+  "explanation": "Lose means to fail to keep something; loose means not tight."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Choose the correct word: Carlos and Pedro built the treehouse by ____.",
+  "choices": [
+   "themself",
+   "themselves",
+   "theirselves",
+   "himself"
+  ],
+  "answer": 1,
+  "explanation": "Themselves is the correct reflexive pronoun for two people; theirselves is not a standard word."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Choose the correct word: My cold is ____ today than it was yesterday.",
+  "choices": [
+   "badder",
+   "worst",
+   "more bad",
+   "worse"
+  ],
+  "answer": 3,
+  "explanation": "Worse is the form of bad used to compare two things."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Choose the correct word: Nora played the piano ____ at the recital.",
+  "choices": [
+   "beautifully",
+   "beauty",
+   "beautiful",
+   "beautifuller"
+  ],
+  "answer": 0,
+  "explanation": "The adverb beautifully tells how Nora played."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which sentence would be the best concluding sentence for a paragraph about the benefits of riding a bike to school?",
+  "choices": [
+   "Bikes were invented more than two hundred years ago.",
+   "Some students take the bus to school.",
+   "Riding a bike to school is a healthy, fun, and earth-friendly choice.",
+   "My bike is green with silver stripes."
+  ],
+  "answer": 2,
+  "explanation": "A concluding sentence sums up the main idea of the paragraph: the benefits of biking to school."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which word best replaces \"said\" to show that Ella spoke very quietly? \"'I'm scared,' Ella said.\"",
+  "choices": [
+   "announced",
+   "whispered",
+   "giggled",
+   "shouted"
+  ],
+  "answer": 1,
+  "explanation": "Whispered means spoke very softly."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which sentence uses capital letters correctly?",
+  "choices": [
+   "Last summer we visited the Grand canyon in arizona.",
+   "Last Summer we visited the grand canyon in Arizona.",
+   "Last summer we visited the Grand Canyon in Arizona.",
+   "last summer we visited the Grand Canyon in Arizona."
+  ],
+  "answer": 2,
+  "explanation": "Names of places like the Grand Canyon and Arizona are capitalized, but seasons like summer are not."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 3,
+  "stem": "Which sentence is a compound sentence?",
+  "choices": [
+   "The tired children ran outside.",
+   "The rain stopped, and the children ran outside.",
+   "The children ran outside after the rain.",
+   "After the rain stopped."
+  ],
+  "answer": 1,
+  "explanation": "A compound sentence joins two complete sentences with a comma and a conjunction such as and."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which sentence uses commas correctly between adjectives?",
+  "choices": [
+   "It was a, long exhausting hike.",
+   "It was a long exhausting, hike.",
+   "It was a long, exhausting, hike.",
+   "It was a long, exhausting hike."
+  ],
+  "answer": 3,
+  "explanation": "Coordinate adjectives (long and exhausting each describe the hike) are separated by a comma, with no comma before the noun."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which sentence is in the imperative mood?",
+  "choices": [
+   "If I were taller, I could reach the shelf.",
+   "Did you close the window?",
+   "Close the window before the storm arrives.",
+   "The storm arrived after dinner."
+  ],
+  "answer": 2,
+  "explanation": "The imperative mood gives a command or request."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which sentence is written in the passive voice?",
+  "choices": [
+   "Students in the art club painted the mural.",
+   "The art club students will paint a mural.",
+   "The students are painting a colorful mural.",
+   "The mural was painted by students in the art club."
+  ],
+  "answer": 3,
+  "explanation": "In the passive voice, the subject (the mural) receives the action instead of performing it."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "In the sentence \"Swimming is my favorite way to relax,\" what is the function of \"Swimming\"?",
+  "choices": [
+   "It is an infinitive showing purpose.",
+   "It is a gerund used as the subject.",
+   "It is the main verb of the sentence.",
+   "It is an adjective describing \"way.\""
+  ],
+  "answer": 1,
+  "explanation": "Swimming is an -ing verb form acting as a noun, the subject of \"is.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which sentence contains an infinitive?",
+  "choices": [
+   "Maya visited Japan last spring.",
+   "Maya is visiting Japan next spring.",
+   "Maya hopes to visit Japan next spring.",
+   "Maya has visited Japan twice."
+  ],
+  "answer": 2,
+  "explanation": "\"To visit\" is an infinitive: to plus the base form of a verb."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which choice best completes the sentence without creating a dangling modifier?\n\nRunning to catch the bus, ______",
+  "choices": [
+   "the lunch slipped out of Omar's hand.",
+   "Omar dropped his lunch on the sidewalk.",
+   "the sidewalk was covered with Omar's lunch.",
+   "Omar's lunch fell on the sidewalk."
+  ],
+  "answer": 1,
+  "explanation": "The opening phrase describes someone running, so the subject right after it must be Omar."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which choice correctly completes the sentence?\n\nMy brother and ______ painted the fence last weekend.",
+  "choices": [
+   "I",
+   "me",
+   "mine",
+   "myself"
+  ],
+  "answer": 0,
+  "explanation": "The pronoun is part of the subject, so the subject pronoun \"I\" is needed."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which choice correctly completes the sentence?\n\nThe volunteer ______ organized the food drive received a certificate.",
+  "choices": [
+   "who",
+   "which",
+   "whom",
+   "whose"
+  ],
+  "answer": 0,
+  "explanation": "\"Who\" is the subject of \"organized\" and refers to a person."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which choice correctly completes the sentence?\n\nEveryone on the debate teams ______ required to attend the practice.",
+  "choices": [
+   "were",
+   "is",
+   "have been",
+   "are"
+  ],
+  "answer": 1,
+  "explanation": "\"Everyone\" is singular, so it takes the singular verb \"is\"; \"teams\" is part of a prepositional phrase."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which choice correctly completes the sentence?\n\nThe box of old photographs ______ in the attic last spring.",
+  "choices": [
+   "were found",
+   "are found",
+   "have been found",
+   "was found"
+  ],
+  "answer": 3,
+  "explanation": "The subject is the singular \"box,\" and \"last spring\" calls for the past tense \"was found.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which word most precisely replaces \"went\" to show that the runner moved slowly and with great effort?\n\nAfter mile twenty, the runner went up the final hill.",
+  "choices": [
+   "wandered",
+   "trudged",
+   "sprinted",
+   "glided"
+  ],
+  "answer": 1,
+  "explanation": "Trudged means walked slowly and heavily, as when very tired."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which sentence correctly uses commas to set off a nonessential phrase?",
+  "choices": [
+   "Mount Rainier, an active volcano, rises above Seattle.",
+   "Mount Rainier, an active volcano rises above Seattle.",
+   "Mount Rainier an active, volcano rises above Seattle.",
+   "Mount Rainier an active volcano, rises above Seattle."
+  ],
+  "answer": 0,
+  "explanation": "The appositive \"an active volcano\" adds extra information, so it needs a comma on both sides."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which sentence uses a dash correctly to show a sudden break in thought?",
+  "choices": [
+   "I left my keys—on the table.",
+   "I—left my keys on the table.",
+   "I left—my keys on the table.",
+   "I left my keys on the—wait, here they are."
+  ],
+  "answer": 3,
+  "explanation": "The dash marks the point where the speaker suddenly stops and changes thought."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which word is spelled correctly?",
+  "choices": [
+   "necesary",
+   "necessary",
+   "neccesary",
+   "neccessary"
+  ],
+  "answer": 1,
+  "explanation": "Necessary has one c and two s's."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which transition best completes the passage?\n\nThe river rose six feet overnight. ______, the town closed the low bridge until the water went down.",
+  "choices": [
+   "In contrast",
+   "For example",
+   "As a result",
+   "Nevertheless"
+  ],
+  "answer": 2,
+  "explanation": "Closing the bridge is an effect of the rising river, so a cause-and-effect transition is needed."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "A student is writing a letter to the city council. Which sentence best fits the formal tone of the letter?",
+  "choices": [
+   "Hey, you guys really need to put a crosswalk on Elm Street.",
+   "I respectfully request that the council consider adding a crosswalk on Elm Street.",
+   "Seriously, a crosswalk on Elm Street would be awesome.",
+   "Elm Street is super dangerous, so just fix it already."
+  ],
+  "answer": 1,
+  "explanation": "It is polite and precise and avoids slang such as \"you guys,\" \"super,\" and \"awesome.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "A student claims that school libraries should stay open after school. Which sentence best supports this claim?",
+  "choices": [
+   "The librarian has worked at the school for six years.",
+   "Some students prefer to read magazines.",
+   "The library has more than ten thousand books.",
+   "Many students do not have quiet places to study or reliable internet at home."
+  ],
+  "answer": 3,
+  "explanation": "It gives a reason why students need the library after school hours."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which sentence places the modifier correctly?",
+  "choices": [
+   "Bowed to the audience, the magician wearing a red cape.",
+   "The magician bowed to the audience wearing a red cape.",
+   "Wearing a red cape, the magician bowed to the audience.",
+   "The audience, wearing a red cape, was bowed to by the magician."
+  ],
+  "answer": 2,
+  "explanation": "\"Wearing a red cape\" sits next to \"the magician,\" the person wearing it; the other choices place it beside the audience or create a fragment."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Choose the correct word: The blue scarf will ____ your gray coat nicely.",
+  "choices": [
+   "complament",
+   "complimint",
+   "complement",
+   "compliment"
+  ],
+  "answer": 2,
+  "explanation": "Complement means to go well with something; compliment means to praise."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Which sentence makes a logical comparison?",
+  "choices": [
+   "Jada's essay was the longer of all the essays.",
+   "Jada's essay was longer than any other essay in the class.",
+   "Jada's essay was more longer than the others.",
+   "Jada's essay was longer than any essay in the class."
+  ],
+  "answer": 1,
+  "explanation": "Jada's essay is one of the essays in the class, so it must be compared with \"any other\" essay."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 4,
+  "stem": "Choose the correct word: Please ____ the heavy box on the table.",
+  "choices": [
+   "sit",
+   "sat",
+   "setted",
+   "set"
+  ],
+  "answer": 3,
+  "explanation": "Set means to place something; sit means to be seated and does not take an object."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which choice correctly completes the sentence?\n\nIt is essential that every passenger ______ a seat belt during takeoff.",
+  "choices": [
+   "wore",
+   "is wearing",
+   "wear",
+   "wears"
+  ],
+  "answer": 2,
+  "explanation": "After \"It is essential that,\" formal English uses the base-form subjunctive \"wear.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which choice correctly completes the sentence?\n\nEither the manager or the assistants ______ responsible for locking the store each night.",
+  "choices": [
+   "has been",
+   "was",
+   "are",
+   "is"
+  ],
+  "answer": 2,
+  "explanation": "With \"either...or,\" the verb agrees with the nearer subject, the plural \"assistants.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which choice correctly completes the sentence?\n\nNone of the evidence ______ consistent with the witness's account.",
+  "choices": [
+   "was",
+   "are",
+   "have been",
+   "were"
+  ],
+  "answer": 0,
+  "explanation": "\"Evidence\" is a noncount noun, so \"none of the evidence\" is singular and takes \"was.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which choice correctly completes the sentence?\n\nAmong the items recovered from the shipwreck ______ a brass compass and a set of silver spoons.",
+  "choices": [
+   "is",
+   "were",
+   "has been",
+   "was"
+  ],
+  "answer": 1,
+  "explanation": "The sentence is inverted; the true subject, \"a brass compass and a set of silver spoons,\" is plural."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "In formal written English, which choice correctly completes the sentence?\n\nMy younger cousin is already taller than ______.",
+  "choices": [
+   "mine",
+   "me",
+   "myself",
+   "I"
+  ],
+  "answer": 3,
+  "explanation": "The sentence means \"taller than I am,\" so the subject pronoun \"I\" is correct in formal writing."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which choice correctly completes the sentence?\n\nPlease give the extra tickets to ______ arrives first.",
+  "choices": [
+   "whom",
+   "who's",
+   "whomever",
+   "whoever"
+  ],
+  "answer": 3,
+  "explanation": "The pronoun is the subject of \"arrives,\" so the subject form \"whoever\" is needed even after \"to.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which sentence uses parallel structure correctly?",
+  "choices": [
+   "The new policy not only is intended to reduce costs but also safety.",
+   "The new policy is intended not only to reduce costs but also improving safety.",
+   "The new policy is intended to not only reduce costs but also for improving safety.",
+   "The new policy is intended not only to reduce costs but also to improve safety."
+  ],
+  "answer": 3,
+  "explanation": "\"Not only to reduce\" is balanced by \"but also to improve,\" two matching infinitive phrases."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which sentence uses a colon correctly?",
+  "choices": [
+   "The decision was: simple, the bridge was no longer safe.",
+   "The decision was simple because: the bridge was no longer safe.",
+   "The decision was simple: the bridge was no longer safe.",
+   "The decision: was simple because the bridge was no longer safe."
+  ],
+  "answer": 2,
+  "explanation": "A colon may follow a complete independent clause to introduce an explanation of it."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which sentence uses hyphens correctly?",
+  "choices": [
+   "The well-known-author signed copies of her new book.",
+   "The well-known author signed copies of her new book.",
+   "The well known-author signed copies of her new book.",
+   "The author, who is well-known signed copies of her new-book."
+  ],
+  "answer": 1,
+  "explanation": "A compound adjective before a noun (\"well-known author\") is hyphenated, but the noun itself is not joined to it."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which revision corrects the dangling modifier?\n\nAfter reviewing the data, the hypothesis was rejected.",
+  "choices": [
+   "After reviewing the data, the scientists rejected the hypothesis.",
+   "The hypothesis, after reviewing the data, was rejected.",
+   "After the data reviewing, the hypothesis was rejected.",
+   "After reviewing the data, the hypothesis was rejected by the scientists."
+  ],
+  "answer": 0,
+  "explanation": "The people who reviewed the data must be the subject right after the introductory phrase."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which revision makes the comparison clear?\n\nOwen admires his coach more than his father.",
+  "choices": [
+   "Owen admires his coach more than his father admiring.",
+   "Owen admires his coach, more than his father.",
+   "Owen more admires his coach than his father.",
+   "Owen admires his coach more than his father does."
+  ],
+  "answer": 3,
+  "explanation": "Adding \"does\" shows that Owen and his father are being compared as admirers of the coach."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which sentence contains no redundant wording?",
+  "choices": [
+   "The committee will meet at 3 p.m. in the afternoon to review the budget.",
+   "The committee will meet at 3 p.m. to review the budget again a second time.",
+   "The committee will meet together at 3 p.m. to review the budget.",
+   "The committee will meet at 3 p.m. to review the budget."
+  ],
+  "answer": 3,
+  "explanation": "The other choices repeat ideas: \"p.m.\" already means afternoon, \"meet\" implies together, and \"again\" means a second time."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which transition best completes the sentence?\n\n______ the evidence was largely circumstantial, the jury found it persuasive.",
+  "choices": [
+   "Although",
+   "Since",
+   "Unless",
+   "Because"
+  ],
+  "answer": 0,
+  "explanation": "\"Although\" signals a concession: the evidence was weak, yet the jury was persuaded."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "A writer argues that cities should replace some parking lots with parks. Which sentence best acknowledges and responds to a counterclaim?",
+  "choices": [
+   "Parks provide shade, recreation, and habitat for birds.",
+   "Some residents worry that removing parking will hurt nearby businesses, but studies show foot traffic often increases near parks.",
+   "I have always enjoyed spending time in parks.",
+   "Many cities have more parking than they need."
+  ],
+  "answer": 1,
+  "explanation": "It states an opposing concern and then answers it with evidence."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which choice best maintains the precise, academic style of a lab report?\n\nThe experiment showed that the plants ______ when exposed to more light.",
+  "choices": [
+   "went up a bunch",
+   "got way bigger",
+   "did a lot better",
+   "grew significantly taller"
+  ],
+  "answer": 3,
+  "explanation": "\"Grew significantly taller\" is specific and formal; the others are vague or casual."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which sentence is punctuated correctly?",
+  "choices": [
+   "Did the coach really say, \"Practice is canceled\"?",
+   "Did the coach really say, \"Practice is canceled?\"",
+   "Did the coach really say, \"Practice is canceled\".",
+   "Did the coach really say \"Practice is canceled.\"?"
+  ],
+  "answer": 0,
+  "explanation": "The whole sentence is the question, while the quotation is a statement, so the question mark goes outside the quotation marks."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which choice correctly completes the sentence?\n\nBy the time the rescue team arrives, the hikers ______ on the mountain for two days.",
+  "choices": [
+   "were",
+   "had been",
+   "will have been",
+   "have been"
+  ],
+  "answer": 2,
+  "explanation": "The future perfect \"will have been\" describes an action completed before a future moment (when the team arrives)."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which choice correctly completes the sentence?\n\nFrom the author's tone, readers can ______ that she disapproves of the plan.",
+  "choices": [
+   "imply",
+   "infer",
+   "inflict",
+   "insure"
+  ],
+  "answer": 1,
+  "explanation": "Readers infer (draw a conclusion); writers imply (suggest)."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which revision eliminates the vague pronoun reference?\n\nThe council delayed the vote and cut the library budget, which angered many residents.",
+  "choices": [
+   "The council delayed the vote and cut the library budget, and this angered many residents.",
+   "The council delayed the vote and cut the library budget; the budget cut angered many residents.",
+   "The council delayed the vote and cut the library budget, which it angered many residents.",
+   "Delaying the vote and cutting the library budget, which angered many residents."
+  ],
+  "answer": 1,
+  "explanation": "Naming \"the budget cut\" makes clear what angered residents; \"which\" and \"this\" could refer to either action."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which sentence contains an absolute phrase?",
+  "choices": [
+   "Her hands trembling, Rosa opened the envelope.",
+   "Rosa opened the envelope and read the letter.",
+   "Rosa opened the envelope with trembling hands.",
+   "Rosa, who was nervous, opened the envelope."
+  ],
+  "answer": 0,
+  "explanation": "\"Her hands trembling\" is an absolute phrase: a noun plus a participle that modifies the whole sentence."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Which revision corrects the faulty parallelism?\n\nThe job requires attention to detail, working long hours, and that employees communicate clearly.",
+  "choices": [
+   "The job requires attention to detail, to work long hours, and clear communication.",
+   "The job requires attention to detail, long hours, and clear communication.",
+   "The job requires being attentive to detail, long hours, and that employees communicate clearly.",
+   "The job requires attention to detail, working long hours, and to communicate clearly."
+  ],
+  "answer": 1,
+  "explanation": "All three items become noun phrases: attention, hours, and communication."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "language",
+  "difficulty": 5,
+  "stem": "Choose the correct word: The express lane is for customers with ____ than ten items.",
+  "choices": [
+   "lesser",
+   "fewer",
+   "few",
+   "less"
+  ],
+  "answer": 1,
+  "explanation": "Use \"fewer\" with things that can be counted, such as items."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Moss is a gray cat. Moss likes boxes.\n\nOne day, a big box came to the house. Inside the box was a new lamp. Dad took out the lamp.\n\nMoss jumped into the empty box. She turned around two times. Then she curled up and went to sleep. \"I think Moss likes the box more than the lamp!\" Dad said.",
+  "stem": "What came inside the big box?",
+  "choices": [
+   "a soft bed",
+   "a gray cat",
+   "a new lamp",
+   "a red ball"
+  ],
+  "answer": 2,
+  "explanation": "The story says, \"Inside the box was a new lamp.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Moss is a gray cat. Moss likes boxes.\n\nOne day, a big box came to the house. Inside the box was a new lamp. Dad took out the lamp.\n\nMoss jumped into the empty box. She turned around two times. Then she curled up and went to sleep. \"I think Moss likes the box more than the lamp!\" Dad said.",
+  "stem": "What did Moss do right after she jumped into the box?",
+  "choices": [
+   "She ate her food.",
+   "She turned around two times.",
+   "She played with the lamp.",
+   "She ran outside."
+  ],
+  "answer": 1,
+  "explanation": "After Moss jumped into the box, \"She turned around two times.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Moss is a gray cat. Moss likes boxes.\n\nOne day, a big box came to the house. Inside the box was a new lamp. Dad took out the lamp.\n\nMoss jumped into the empty box. She turned around two times. Then she curled up and went to sleep. \"I think Moss likes the box more than the lamp!\" Dad said.",
+  "stem": "Why does Dad say Moss likes the box more than the lamp?",
+  "choices": [
+   "Moss went to sleep in the box.",
+   "Moss hid the lamp.",
+   "Moss broke the lamp.",
+   "Moss was scared of the box."
+  ],
+  "answer": 0,
+  "explanation": "Moss curled up and slept in the empty box, so she seemed to like it best."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Ladybugs are small bugs. Most ladybugs are red with black spots. Some are orange or yellow.\n\nLadybugs help gardens. They eat tiny bugs that hurt plants. One ladybug can eat many of these bugs in a day.\n\nWhen a bird comes near, a ladybug can make a bad smell. Then the bird stays away.",
+  "stem": "What color are most ladybugs?",
+  "choices": [
+   "red with black spots",
+   "brown with no spots",
+   "green with white spots",
+   "blue with red spots"
+  ],
+  "answer": 0,
+  "explanation": "The text says, \"Most ladybugs are red with black spots.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Ladybugs are small bugs. Most ladybugs are red with black spots. Some are orange or yellow.\n\nLadybugs help gardens. They eat tiny bugs that hurt plants. One ladybug can eat many of these bugs in a day.\n\nWhen a bird comes near, a ladybug can make a bad smell. Then the bird stays away.",
+  "stem": "How do ladybugs help gardens?",
+  "choices": [
+   "They eat tiny bugs that hurt plants.",
+   "They water the plants.",
+   "They plant new seeds.",
+   "They chase birds away from flowers."
+  ],
+  "answer": 0,
+  "explanation": "The text says ladybugs \"eat tiny bugs that hurt plants.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Ladybugs are small bugs. Most ladybugs are red with black spots. Some are orange or yellow.\n\nLadybugs help gardens. They eat tiny bugs that hurt plants. One ladybug can eat many of these bugs in a day.\n\nWhen a bird comes near, a ladybug can make a bad smell. Then the bird stays away.",
+  "stem": "What is this text mostly about?",
+  "choices": [
+   "birds",
+   "ladybugs",
+   "gardens",
+   "spots"
+  ],
+  "answer": 1,
+  "explanation": "Every part of the text tells something about ladybugs."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Tess and her brother went to the beach. They made a sand castle. It had four towers and a wall. Tess put shells on top.\n\nThen a big wave came. Swish! The wave knocked down the castle.\n\nTess felt sad. Her brother said, \"We can make a new one.\" So they did. This time they built it far from the water.",
+  "stem": "What did Tess put on top of the castle?",
+  "choices": [
+   "sticks",
+   "shells",
+   "rocks",
+   "flags"
+  ],
+  "answer": 1,
+  "explanation": "The story says, \"Tess put shells on top.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Tess and her brother went to the beach. They made a sand castle. It had four towers and a wall. Tess put shells on top.\n\nThen a big wave came. Swish! The wave knocked down the castle.\n\nTess felt sad. Her brother said, \"We can make a new one.\" So they did. This time they built it far from the water.",
+  "stem": "What knocked down the sand castle?",
+  "choices": [
+   "a big wave",
+   "a dog",
+   "the wind",
+   "her brother"
+  ],
+  "answer": 0,
+  "explanation": "The story says, \"The wave knocked down the castle.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Tess and her brother went to the beach. They made a sand castle. It had four towers and a wall. Tess put shells on top.\n\nThen a big wave came. Swish! The wave knocked down the castle.\n\nTess felt sad. Her brother said, \"We can make a new one.\" So they did. This time they built it far from the water.",
+  "stem": "Why did they build the new castle far from the water?",
+  "choices": [
+   "so a wave would not knock it down",
+   "so they could find more shells",
+   "so the sun would dry it",
+   "so it would get wet"
+  ],
+  "answer": 0,
+  "explanation": "The first castle was knocked down by a wave, so they built the new one away from the water."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Jay and Mom made muffins. First, they put flour and milk in a bowl. Next, Jay added blueberries. Mom mixed it all up.\n\nThey put the mix into a pan. Then the pan went into the hot oven. Jay waited and waited.\n\nAt last, the muffins were done. They smelled so good! Jay ate one with a glass of milk.",
+  "stem": "What did Jay add to the bowl?",
+  "choices": [
+   "blueberries",
+   "nuts",
+   "apples",
+   "eggs"
+  ],
+  "answer": 0,
+  "explanation": "The story says, \"Next, Jay added blueberries.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Jay and Mom made muffins. First, they put flour and milk in a bowl. Next, Jay added blueberries. Mom mixed it all up.\n\nThey put the mix into a pan. Then the pan went into the hot oven. Jay waited and waited.\n\nAt last, the muffins were done. They smelled so good! Jay ate one with a glass of milk.",
+  "stem": "What happened right after they put the mix into a pan?",
+  "choices": [
+   "The pan went into the oven.",
+   "Mom mixed it all up.",
+   "Jay added blueberries.",
+   "Jay ate a muffin."
+  ],
+  "answer": 0,
+  "explanation": "After the mix went into the pan, \"the pan went into the hot oven.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Jay and Mom made muffins. First, they put flour and milk in a bowl. Next, Jay added blueberries. Mom mixed it all up.\n\nThey put the mix into a pan. Then the pan went into the hot oven. Jay waited and waited.\n\nAt last, the muffins were done. They smelled so good! Jay ate one with a glass of milk.",
+  "stem": "What is the story mostly about?",
+  "choices": [
+   "cleaning the oven",
+   "picking blueberries",
+   "Jay and Mom baking muffins",
+   "Jay drinking milk"
+  ],
+  "answer": 2,
+  "explanation": "The whole story tells how Jay and Mom made muffins."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "A turtle has a hard shell on its back. The shell is like a little house. The turtle takes it everywhere it goes.\n\nWhen a turtle is scared, it pulls its head and legs into the shell. The hard shell keeps it safe.\n\nSome turtles live in ponds. Others live on land. All turtles lay eggs.",
+  "stem": "What does a turtle do when it is scared?",
+  "choices": [
+   "It climbs a tree.",
+   "It lays an egg.",
+   "It runs very fast.",
+   "It pulls its head and legs into its shell."
+  ],
+  "answer": 3,
+  "explanation": "The text says a scared turtle pulls its head and legs into the shell."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "A turtle has a hard shell on its back. The shell is like a little house. The turtle takes it everywhere it goes.\n\nWhen a turtle is scared, it pulls its head and legs into the shell. The hard shell keeps it safe.\n\nSome turtles live in ponds. Others live on land. All turtles lay eggs.",
+  "stem": "The text says the shell is \"like a little house.\" What does this tell you?",
+  "choices": [
+   "The shell is a safe place for the turtle.",
+   "The shell has a door.",
+   "The turtle builds a house.",
+   "The turtle lives with people."
+  ],
+  "answer": 0,
+  "explanation": "A house keeps you safe, and the shell keeps the turtle safe."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "A turtle has a hard shell on its back. The shell is like a little house. The turtle takes it everywhere it goes.\n\nWhen a turtle is scared, it pulls its head and legs into the shell. The hard shell keeps it safe.\n\nSome turtles live in ponds. Others live on land. All turtles lay eggs.",
+  "stem": "What do ALL turtles do?",
+  "choices": [
+   "lay eggs",
+   "live on land",
+   "live in ponds",
+   "eat bugs"
+  ],
+  "answer": 0,
+  "explanation": "The last sentence says, \"All turtles lay eggs.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Ray had a loose tooth. It wiggled when he ate. It wiggled when he talked.\n\nAt lunch, Ray bit into a crunchy apple. Pop! His tooth came out. Ray held it up and smiled a big smile. Now there was a gap in his teeth.\n\nHis teacher gave him a tiny box. Ray put the tooth inside to take home.",
+  "stem": "When did Ray's tooth come out?",
+  "choices": [
+   "when he brushed his teeth",
+   "when he was asleep",
+   "when he bit into an apple",
+   "when he talked to his teacher"
+  ],
+  "answer": 2,
+  "explanation": "At lunch, Ray bit into a crunchy apple, and the tooth came out."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Ray had a loose tooth. It wiggled when he ate. It wiggled when he talked.\n\nAt lunch, Ray bit into a crunchy apple. Pop! His tooth came out. Ray held it up and smiled a big smile. Now there was a gap in his teeth.\n\nHis teacher gave him a tiny box. Ray put the tooth inside to take home.",
+  "stem": "What does the word \"loose\" mean in the story?",
+  "choices": [
+   "very sharp",
+   "not held in tight",
+   "not there at all",
+   "very clean"
+  ],
+  "answer": 1,
+  "explanation": "The tooth wiggled, so it was not held in tight."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Ray had a loose tooth. It wiggled when he ate. It wiggled when he talked.\n\nAt lunch, Ray bit into a crunchy apple. Pop! His tooth came out. Ray held it up and smiled a big smile. Now there was a gap in his teeth.\n\nHis teacher gave him a tiny box. Ray put the tooth inside to take home.",
+  "stem": "Why did the teacher give Ray a tiny box?",
+  "choices": [
+   "so he could take his tooth home",
+   "so he could hold his pencils",
+   "so he could hide his lunch",
+   "so he could eat his apple"
+  ],
+  "answer": 0,
+  "explanation": "Ray put the tooth inside the box to take home."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Ms. Green's class went to a farm. First they saw the cows. The cows said, \"Moo!\"\n\nNext they saw a goat. The goat came to the fence. It grabbed Nick's hat and chewed it! Everyone laughed. The farmer got the hat back.\n\nLast, the class picked pumpkins. Each child got to take one home.",
+  "stem": "What did the class see first?",
+  "choices": [
+   "pumpkins",
+   "a goat",
+   "cows",
+   "a farmer"
+  ],
+  "answer": 2,
+  "explanation": "The story says, \"First they saw the cows.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Ms. Green's class went to a farm. First they saw the cows. The cows said, \"Moo!\"\n\nNext they saw a goat. The goat came to the fence. It grabbed Nick's hat and chewed it! Everyone laughed. The farmer got the hat back.\n\nLast, the class picked pumpkins. Each child got to take one home.",
+  "stem": "What did the goat do?",
+  "choices": [
+   "It ate a pumpkin.",
+   "It said, \"Moo!\"",
+   "It chewed Nick's hat.",
+   "It jumped over the fence."
+  ],
+  "answer": 2,
+  "explanation": "The goat grabbed Nick's hat and chewed it."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Ms. Green's class went to a farm. First they saw the cows. The cows said, \"Moo!\"\n\nNext they saw a goat. The goat came to the fence. It grabbed Nick's hat and chewed it! Everyone laughed. The farmer got the hat back.\n\nLast, the class picked pumpkins. Each child got to take one home.",
+  "stem": "How did the class feel when the goat took the hat?",
+  "choices": [
+   "They were scared.",
+   "They thought it was funny.",
+   "They were angry.",
+   "They were sleepy."
+  ],
+  "answer": 1,
+  "explanation": "The story says, \"Everyone laughed.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Look up at night. You may see the moon. The moon is a big ball of rock. It has no light of its own. The sun shines on it and makes it bright.\n\nThe moon seems to change shape. Some nights it looks round. Some nights it looks thin, like a smile. On some nights you can not see it at all.",
+  "stem": "What is the moon made of?",
+  "choices": [
+   "ice",
+   "rock",
+   "fire",
+   "clouds"
+  ],
+  "answer": 1,
+  "explanation": "The text says, \"The moon is a big ball of rock.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Look up at night. You may see the moon. The moon is a big ball of rock. It has no light of its own. The sun shines on it and makes it bright.\n\nThe moon seems to change shape. Some nights it looks round. Some nights it looks thin, like a smile. On some nights you can not see it at all.",
+  "stem": "What makes the moon look bright?",
+  "choices": [
+   "Stars sit on top of it.",
+   "The sun shines on it.",
+   "It has its own light.",
+   "Clouds light it up."
+  ],
+  "answer": 1,
+  "explanation": "The text says the moon has no light of its own and the sun shines on it."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Look up at night. You may see the moon. The moon is a big ball of rock. It has no light of its own. The sun shines on it and makes it bright.\n\nThe moon seems to change shape. Some nights it looks round. Some nights it looks thin, like a smile. On some nights you can not see it at all.",
+  "stem": "The text says the moon can look \"like a smile.\" What shape is that?",
+  "choices": [
+   "very large",
+   "round and full",
+   "thin and curved",
+   "square"
+  ],
+  "answer": 2,
+  "explanation": "A smile is thin and curved, like a thin moon."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Jo got a new bike. She wanted to ride it, but she kept falling. Dad held the back of the seat. Jo pushed the pedals. Dad ran next to her.\n\n\"Don't let go!\" Jo said. She rode to the end of the street. Then she looked back. Dad was far away, waving. He had let go a long time ago!",
+  "stem": "What did Dad hold?",
+  "choices": [
+   "the back of the seat",
+   "the bell",
+   "the pedals",
+   "Jo's hand"
+  ],
+  "answer": 0,
+  "explanation": "The story says, \"Dad held the back of the seat.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Jo got a new bike. She wanted to ride it, but she kept falling. Dad held the back of the seat. Jo pushed the pedals. Dad ran next to her.\n\n\"Don't let go!\" Jo said. She rode to the end of the street. Then she looked back. Dad was far away, waving. He had let go a long time ago!",
+  "stem": "What did Jo find out when she looked back?",
+  "choices": [
+   "Dad had fallen down.",
+   "Her bike was broken.",
+   "She had been riding by herself.",
+   "Dad was still holding the seat."
+  ],
+  "answer": 2,
+  "explanation": "Dad was far away, so Jo had been riding on her own."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Jo got a new bike. She wanted to ride it, but she kept falling. Dad held the back of the seat. Jo pushed the pedals. Dad ran next to her.\n\n\"Don't let go!\" Jo said. She rode to the end of the street. Then she looked back. Dad was far away, waving. He had let go a long time ago!",
+  "stem": "How does Jo most likely feel at the end?",
+  "choices": [
+   "bored",
+   "angry",
+   "sleepy",
+   "proud"
+  ],
+  "answer": 3,
+  "explanation": "Jo learned she could ride by herself, so she most likely feels proud."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Owls are birds that hunt at night. Their big eyes help them see in the dark. They can also hear very well.\n\nAn owl can turn its head far around to look behind it. Its soft feathers let it fly with almost no sound. This helps the owl catch mice before they hear it coming.",
+  "stem": "When do owls hunt?",
+  "choices": [
+   "in the morning",
+   "only in winter",
+   "at lunchtime",
+   "at night"
+  ],
+  "answer": 3,
+  "explanation": "The text says, \"Owls are birds that hunt at night.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Owls are birds that hunt at night. Their big eyes help them see in the dark. They can also hear very well.\n\nAn owl can turn its head far around to look behind it. Its soft feathers let it fly with almost no sound. This helps the owl catch mice before they hear it coming.",
+  "stem": "How do soft feathers help an owl?",
+  "choices": [
+   "They make it look big.",
+   "They keep it dry in the rain.",
+   "They let it fly with almost no sound.",
+   "They help it swim."
+  ],
+  "answer": 2,
+  "explanation": "The text says soft feathers let the owl fly with almost no sound."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 1,
+  "passage": "Owls are birds that hunt at night. Their big eyes help them see in the dark. They can also hear very well.\n\nAn owl can turn its head far around to look behind it. Its soft feathers let it fly with almost no sound. This helps the owl catch mice before they hear it coming.",
+  "stem": "Which detail tells how owls can see in the dark?",
+  "choices": [
+   "They catch mice.",
+   "They can turn their heads.",
+   "They have soft feathers.",
+   "They have big eyes."
+  ],
+  "answer": 3,
+  "explanation": "The text says, \"Their big eyes help them see in the dark.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "After the storm, the gutter on Pine Street turned into a rushing little river. Theo and his neighbor June decided to have a boat race.\n\nTheo folded a boat out of newspaper. June made hers from a flat piece of bark and stuck a leaf on top for a sail. They set their boats in the water at the corner and ran alongside them.\n\nAt first, Theo's paper boat zoomed ahead. But soon it grew soggy, sagged, and sank near the mailbox. June's bark boat bobbed along all the way to the storm drain.\n\n\"Paper is fast,\" Theo said, wringing out his soggy boat, \"but bark lasts. Next time, I'm using bark.\"",
+  "stem": "Why did Theo's boat sink?",
+  "choices": [
+   "June pushed it under.",
+   "It was too heavy to float.",
+   "It hit the mailbox.",
+   "The paper got soaked with water."
+  ],
+  "answer": 3,
+  "explanation": "The paper boat \"grew soggy, sagged, and sank.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "After the storm, the gutter on Pine Street turned into a rushing little river. Theo and his neighbor June decided to have a boat race.\n\nTheo folded a boat out of newspaper. June made hers from a flat piece of bark and stuck a leaf on top for a sail. They set their boats in the water at the corner and ran alongside them.\n\nAt first, Theo's paper boat zoomed ahead. But soon it grew soggy, sagged, and sank near the mailbox. June's bark boat bobbed along all the way to the storm drain.\n\n\"Paper is fast,\" Theo said, wringing out his soggy boat, \"but bark lasts. Next time, I'm using bark.\"",
+  "stem": "What did June use for a sail?",
+  "choices": [
+   "a leaf",
+   "a piece of bark",
+   "a piece of newspaper",
+   "a stick"
+  ],
+  "answer": 0,
+  "explanation": "June \"stuck a leaf on top for a sail.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "After the storm, the gutter on Pine Street turned into a rushing little river. Theo and his neighbor June decided to have a boat race.\n\nTheo folded a boat out of newspaper. June made hers from a flat piece of bark and stuck a leaf on top for a sail. They set their boats in the water at the corner and ran alongside them.\n\nAt first, Theo's paper boat zoomed ahead. But soon it grew soggy, sagged, and sank near the mailbox. June's bark boat bobbed along all the way to the storm drain.\n\n\"Paper is fast,\" Theo said, wringing out his soggy boat, \"but bark lasts. Next time, I'm using bark.\"",
+  "stem": "What does Theo learn from the race?",
+  "choices": [
+   "It is better to race alone.",
+   "A boat that lasts can beat a boat that is fast at first.",
+   "Paper boats always win races.",
+   "Boat races are only fun in the sun."
+  ],
+  "answer": 1,
+  "explanation": "His paper boat was faster at first but sank, while the bark boat lasted all the way."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "Camels live in hot, dry deserts. They can walk for days with very little food or water.\n\nMany people think a camel's hump is full of water, but it is not. The hump is mostly fat. When food is hard to find, a camel's body uses the fat for energy. If a camel goes a long time without eating, its hump can shrink and flop over to one side.\n\nCamels have other helpful parts, too. Long eyelashes keep sand out of their eyes. Wide, padded feet help them walk on soft sand without sinking.",
+  "stem": "What is a camel's hump mostly made of?",
+  "choices": [
+   "water",
+   "bone",
+   "fat",
+   "sand"
+  ],
+  "answer": 2,
+  "explanation": "The text says, \"The hump is mostly fat.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "Camels live in hot, dry deserts. They can walk for days with very little food or water.\n\nMany people think a camel's hump is full of water, but it is not. The hump is mostly fat. When food is hard to find, a camel's body uses the fat for energy. If a camel goes a long time without eating, its hump can shrink and flop over to one side.\n\nCamels have other helpful parts, too. Long eyelashes keep sand out of their eyes. Wide, padded feet help them walk on soft sand without sinking.",
+  "stem": "Why might a camel's hump flop over to one side?",
+  "choices": [
+   "The camel has long eyelashes.",
+   "The camel drank too much water.",
+   "The camel walked on soft sand.",
+   "The camel has gone a long time without eating."
+  ],
+  "answer": 3,
+  "explanation": "The text says the hump can shrink and flop over if a camel goes a long time without eating."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "Camels live in hot, dry deserts. They can walk for days with very little food or water.\n\nMany people think a camel's hump is full of water, but it is not. The hump is mostly fat. When food is hard to find, a camel's body uses the fat for energy. If a camel goes a long time without eating, its hump can shrink and flop over to one side.\n\nCamels have other helpful parts, too. Long eyelashes keep sand out of their eyes. Wide, padded feet help them walk on soft sand without sinking.",
+  "stem": "What is the main idea of the text?",
+  "choices": [
+   "Deserts are hot and dry places.",
+   "Camels are the fastest animals in the desert.",
+   "A camel's hump is full of water.",
+   "Camels have body parts that help them live in the desert."
+  ],
+  "answer": 3,
+  "explanation": "The text explains how the hump, eyelashes, and feet help camels survive in deserts."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "Turtle's New Hat\n\nTurtle found a fancy red hat by the pond. He put it on and walked slowly through the woods. \"Look at me!\" he called.\n\nSquirrel laughed. \"That hat is too big. It covers your eyes!\"\n\nTurtle did not listen. He bumped into a log. He bumped into a rock. Then he walked right into the pond. Splash! The red hat floated away.\n\nTurtle climbed back onto the bank, dripping wet. Squirrel handed him a small green leaf. \"Try this,\" she said. Turtle put the leaf on his head. It was not fancy, but he could see where he was going.",
+  "stem": "What problem does the red hat cause?",
+  "choices": [
+   "It falls off in the wind.",
+   "It is too small for Turtle.",
+   "It covers Turtle's eyes so he cannot see.",
+   "It makes Turtle walk too fast."
+  ],
+  "answer": 2,
+  "explanation": "Squirrel says the hat covers Turtle's eyes, and then he bumps into things."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "Turtle's New Hat\n\nTurtle found a fancy red hat by the pond. He put it on and walked slowly through the woods. \"Look at me!\" he called.\n\nSquirrel laughed. \"That hat is too big. It covers your eyes!\"\n\nTurtle did not listen. He bumped into a log. He bumped into a rock. Then he walked right into the pond. Splash! The red hat floated away.\n\nTurtle climbed back onto the bank, dripping wet. Squirrel handed him a small green leaf. \"Try this,\" she said. Turtle put the leaf on his head. It was not fancy, but he could see where he was going.",
+  "stem": "What lesson does Turtle learn?",
+  "choices": [
+   "Squirrels do not like hats.",
+   "Hats should always be red.",
+   "Something useful can be better than something fancy.",
+   "It is fun to swim in the pond."
+  ],
+  "answer": 2,
+  "explanation": "The leaf was not fancy, but it let Turtle see where he was going."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "Turtle's New Hat\n\nTurtle found a fancy red hat by the pond. He put it on and walked slowly through the woods. \"Look at me!\" he called.\n\nSquirrel laughed. \"That hat is too big. It covers your eyes!\"\n\nTurtle did not listen. He bumped into a log. He bumped into a rock. Then he walked right into the pond. Splash! The red hat floated away.\n\nTurtle climbed back onto the bank, dripping wet. Squirrel handed him a small green leaf. \"Try this,\" she said. Turtle put the leaf on his head. It was not fancy, but he could see where he was going.",
+  "stem": "Which word best describes Squirrel at the end of the story?",
+  "choices": [
+   "sleepy",
+   "helpful",
+   "scared",
+   "rude"
+  ],
+  "answer": 1,
+  "explanation": "Squirrel hands Turtle a leaf that he can wear safely."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "How to Make Fruit Ice Pops\n\nOn a hot day, a cold treat is just right. You can make your own fruit ice pops.\n\nYou will need: two cups of fruit juice, a handful of berries, small paper cups, and wooden sticks.\n\n1. Drop a few berries into each paper cup.\n2. Pour juice into each cup until it is almost full.\n3. Put the cups in the freezer for one hour.\n4. Push a stick into the middle of each cup.\n5. Freeze the cups for three more hours.\n\nWhen the pops are hard, peel off the paper cups and enjoy!",
+  "stem": "Why does the writer say to wait one hour before adding the sticks?",
+  "choices": [
+   "So the juice is firm enough to hold the sticks up",
+   "So the juice can get warm",
+   "So the paper cups can dry",
+   "So the berries can grow bigger"
+  ],
+  "answer": 0,
+  "explanation": "After an hour in the freezer, the juice has started to freeze, so a stick can stand in the middle."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "How to Make Fruit Ice Pops\n\nOn a hot day, a cold treat is just right. You can make your own fruit ice pops.\n\nYou will need: two cups of fruit juice, a handful of berries, small paper cups, and wooden sticks.\n\n1. Drop a few berries into each paper cup.\n2. Pour juice into each cup until it is almost full.\n3. Put the cups in the freezer for one hour.\n4. Push a stick into the middle of each cup.\n5. Freeze the cups for three more hours.\n\nWhen the pops are hard, peel off the paper cups and enjoy!",
+  "stem": "What should you do right after you drop berries into the cups?",
+  "choices": [
+   "Pour in the juice.",
+   "Push in the sticks.",
+   "Freeze them for three hours.",
+   "Peel off the cups."
+  ],
+  "answer": 0,
+  "explanation": "Step 2, right after adding berries, is to pour juice into each cup."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 2,
+  "passage": "How to Make Fruit Ice Pops\n\nOn a hot day, a cold treat is just right. You can make your own fruit ice pops.\n\nYou will need: two cups of fruit juice, a handful of berries, small paper cups, and wooden sticks.\n\n1. Drop a few berries into each paper cup.\n2. Pour juice into each cup until it is almost full.\n3. Put the cups in the freezer for one hour.\n4. Push a stick into the middle of each cup.\n5. Freeze the cups for three more hours.\n\nWhen the pops are hard, peel off the paper cups and enjoy!",
+  "stem": "How long do the ice pops stay in the freezer in all?",
+  "choices": [
+   "one hour",
+   "five hours",
+   "four hours",
+   "three hours"
+  ],
+  "answer": 2,
+  "explanation": "One hour plus three more hours is four hours."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "A Long Trip on Thin Wings\n\nEvery fall, millions of monarch butterflies in the United States and Canada begin a remarkable journey. They fly south, some traveling more than two thousand miles, to spend the winter in the mountain forests of central Mexico.\n\nThe trip is especially amazing because no monarch has ever made it before. The butterflies that fly south in the fall are the great-great-grandchildren of the ones that left Mexico the spring before. Somehow, they find their way to the same forests, and sometimes even the same trees.\n\nScientists are still studying how monarchs navigate. They believe the butterflies use the position of the sun to stay on course, along with a kind of inner compass that senses Earth's magnetic field.\n\nWhen they arrive, the monarchs crowd together on fir trees by the thousands, so many that branches sag under their weight. Packed tightly, they stay warm through the cool mountain winter. In early spring, they mate, fly north, and lay eggs on milkweed plants. A new generation hatches, and the cycle begins again.",
+  "stem": "Why does the author call the trip \"especially amazing\"?",
+  "choices": [
+   "The butterflies only fly at night.",
+   "The butterflies carry their eggs the whole way.",
+   "The butterflies that fly south have never been to Mexico before.",
+   "The butterflies fly faster than birds."
+  ],
+  "answer": 2,
+  "explanation": "The passage says \"no monarch has ever made it before,\" yet they find the same forests."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "A Long Trip on Thin Wings\n\nEvery fall, millions of monarch butterflies in the United States and Canada begin a remarkable journey. They fly south, some traveling more than two thousand miles, to spend the winter in the mountain forests of central Mexico.\n\nThe trip is especially amazing because no monarch has ever made it before. The butterflies that fly south in the fall are the great-great-grandchildren of the ones that left Mexico the spring before. Somehow, they find their way to the same forests, and sometimes even the same trees.\n\nScientists are still studying how monarchs navigate. They believe the butterflies use the position of the sun to stay on course, along with a kind of inner compass that senses Earth's magnetic field.\n\nWhen they arrive, the monarchs crowd together on fir trees by the thousands, so many that branches sag under their weight. Packed tightly, they stay warm through the cool mountain winter. In early spring, they mate, fly north, and lay eggs on milkweed plants. A new generation hatches, and the cycle begins again.",
+  "stem": "Which word is closest in meaning to \"navigate\" as it is used in the passage?",
+  "choices": [
+   "stay warm",
+   "fly slowly",
+   "lay eggs",
+   "find their way"
+  ],
+  "answer": 3,
+  "explanation": "The next sentence explains how the butterflies \"stay on course,\" which means finding their way."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "A Long Trip on Thin Wings\n\nEvery fall, millions of monarch butterflies in the United States and Canada begin a remarkable journey. They fly south, some traveling more than two thousand miles, to spend the winter in the mountain forests of central Mexico.\n\nThe trip is especially amazing because no monarch has ever made it before. The butterflies that fly south in the fall are the great-great-grandchildren of the ones that left Mexico the spring before. Somehow, they find their way to the same forests, and sometimes even the same trees.\n\nScientists are still studying how monarchs navigate. They believe the butterflies use the position of the sun to stay on course, along with a kind of inner compass that senses Earth's magnetic field.\n\nWhen they arrive, the monarchs crowd together on fir trees by the thousands, so many that branches sag under their weight. Packed tightly, they stay warm through the cool mountain winter. In early spring, they mate, fly north, and lay eggs on milkweed plants. A new generation hatches, and the cycle begins again.",
+  "stem": "According to the passage, why do monarchs crowd together on the fir trees?",
+  "choices": [
+   "to stay warm during the winter",
+   "to break the branches",
+   "to find milkweed",
+   "to hide from scientists"
+  ],
+  "answer": 0,
+  "explanation": "The passage says, \"Packed tightly, they stay warm through the cool mountain winter.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Wheel That Answered a Challenge\n\nIn 1889, Paris amazed the world with the Eiffel Tower, built for a great fair. Four years later, Chicago was getting ready to host its own world's fair, and its planners wanted something even more astonishing. They asked engineers for ideas.\n\nA young bridge builder named George Ferris sketched a giant wheel that would carry people high into the air. Many people laughed. They were sure such a huge wheel would collapse or blow over in the wind off Lake Michigan.\n\nFerris did not give up. He raised money, hired workers, and had the steel parts made. His wheel stood about 264 feet tall. It had 36 cars, each the size of a small bus, and each able to hold about 60 riders.\n\nWhen the wheel opened in June 1893, people lined up for a ride. From the top, they could see across the whole city and far over the lake. More than a million people rode Ferris's wheel during the fair. Today, wheels like it turn at fairs and parks around the world, and they still carry his name.",
+  "stem": "Why did the Chicago planners want something astonishing for their fair?",
+  "choices": [
+   "They wanted to test the wind off the lake.",
+   "They wanted to build a new bridge.",
+   "They wanted to top the Eiffel Tower in Paris.",
+   "They wanted to sell more steel."
+  ],
+  "answer": 2,
+  "explanation": "The passage says Paris had the Eiffel Tower and Chicago wanted something \"even more astonishing.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Wheel That Answered a Challenge\n\nIn 1889, Paris amazed the world with the Eiffel Tower, built for a great fair. Four years later, Chicago was getting ready to host its own world's fair, and its planners wanted something even more astonishing. They asked engineers for ideas.\n\nA young bridge builder named George Ferris sketched a giant wheel that would carry people high into the air. Many people laughed. They were sure such a huge wheel would collapse or blow over in the wind off Lake Michigan.\n\nFerris did not give up. He raised money, hired workers, and had the steel parts made. His wheel stood about 264 feet tall. It had 36 cars, each the size of a small bus, and each able to hold about 60 riders.\n\nWhen the wheel opened in June 1893, people lined up for a ride. From the top, they could see across the whole city and far over the lake. More than a million people rode Ferris's wheel during the fair. Today, wheels like it turn at fairs and parks around the world, and they still carry his name.",
+  "stem": "Which detail best shows that George Ferris was determined?",
+  "choices": [
+   "\"Ferris did not give up. He raised money, hired workers, and had the steel parts made.\"",
+   "\"From the top, they could see across the whole city.\"",
+   "\"A young bridge builder named George Ferris sketched a giant wheel.\"",
+   "\"It had 36 cars, each the size of a small bus.\""
+  ],
+  "answer": 0,
+  "explanation": "Even when people laughed, Ferris kept working to build his wheel."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Wheel That Answered a Challenge\n\nIn 1889, Paris amazed the world with the Eiffel Tower, built for a great fair. Four years later, Chicago was getting ready to host its own world's fair, and its planners wanted something even more astonishing. They asked engineers for ideas.\n\nA young bridge builder named George Ferris sketched a giant wheel that would carry people high into the air. Many people laughed. They were sure such a huge wheel would collapse or blow over in the wind off Lake Michigan.\n\nFerris did not give up. He raised money, hired workers, and had the steel parts made. His wheel stood about 264 feet tall. It had 36 cars, each the size of a small bus, and each able to hold about 60 riders.\n\nWhen the wheel opened in June 1893, people lined up for a ride. From the top, they could see across the whole city and far over the lake. More than a million people rode Ferris's wheel during the fair. Today, wheels like it turn at fairs and parks around the world, and they still carry his name.",
+  "stem": "How is the passage mainly organized?",
+  "choices": [
+   "as a problem with no solution",
+   "as a list of reasons fairs are fun",
+   "as a comparison of Paris and Chicago today",
+   "in time order, from the idea to the wheel's success"
+  ],
+  "answer": 3,
+  "explanation": "The passage moves from 1889, to Ferris's plan, to the wheel opening in 1893 and its lasting fame."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Rosie had practiced her line for the class play a hundred times. \"The castle gate is locked, my lord, but I know a secret way in!\" She said it to the mirror, to her little brother, and even to the cat.\n\nBut on the night of the play, as she stepped into the bright lights, her mind went completely blank. The audience was quiet. Rosie's heart pounded. She could hear someone's chair creak.\n\nThen she glanced at the paper castle behind her and noticed a small painted door in the corner that the art club had added. An idea came to her. She pointed at it and said, \"My lord, the gate is locked, but look—there's another way in!\"\n\nThe prince, played by her friend Dev, grinned and followed her lead. The scene went on, and nobody in the audience knew anything had gone wrong.\n\nAfterward, Ms. Ortiz found Rosie backstage. \"That wasn't quite the line,\" she said with a wink, \"but it was exactly what the scene needed.\"",
+  "stem": "What is Rosie's main problem in the story?",
+  "choices": [
+   "Dev forgets his line.",
+   "She does not want to be in the play.",
+   "Her costume does not fit.",
+   "She forgets her line during the play."
+  ],
+  "answer": 3,
+  "explanation": "On the night of the play, \"her mind went completely blank.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Rosie had practiced her line for the class play a hundred times. \"The castle gate is locked, my lord, but I know a secret way in!\" She said it to the mirror, to her little brother, and even to the cat.\n\nBut on the night of the play, as she stepped into the bright lights, her mind went completely blank. The audience was quiet. Rosie's heart pounded. She could hear someone's chair creak.\n\nThen she glanced at the paper castle behind her and noticed a small painted door in the corner that the art club had added. An idea came to her. She pointed at it and said, \"My lord, the gate is locked, but look—there's another way in!\"\n\nThe prince, played by her friend Dev, grinned and followed her lead. The scene went on, and nobody in the audience knew anything had gone wrong.\n\nAfterward, Ms. Ortiz found Rosie backstage. \"That wasn't quite the line,\" she said with a wink, \"but it was exactly what the scene needed.\"",
+  "stem": "Which detail helps Rosie solve her problem?",
+  "choices": [
+   "her little brother in the audience",
+   "the bright stage lights",
+   "the creaking of a chair",
+   "a small painted door on the paper castle"
+  ],
+  "answer": 3,
+  "explanation": "Seeing the painted door gives Rosie the idea for her new line."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Rosie had practiced her line for the class play a hundred times. \"The castle gate is locked, my lord, but I know a secret way in!\" She said it to the mirror, to her little brother, and even to the cat.\n\nBut on the night of the play, as she stepped into the bright lights, her mind went completely blank. The audience was quiet. Rosie's heart pounded. She could hear someone's chair creak.\n\nThen she glanced at the paper castle behind her and noticed a small painted door in the corner that the art club had added. An idea came to her. She pointed at it and said, \"My lord, the gate is locked, but look—there's another way in!\"\n\nThe prince, played by her friend Dev, grinned and followed her lead. The scene went on, and nobody in the audience knew anything had gone wrong.\n\nAfterward, Ms. Ortiz found Rosie backstage. \"That wasn't quite the line,\" she said with a wink, \"but it was exactly what the scene needed.\"",
+  "stem": "What does Ms. Ortiz most likely mean when she says the line was \"exactly what the scene needed\"?",
+  "choices": [
+   "The art club should repaint the castle.",
+   "Rosie's new words worked well even though they were not in the script.",
+   "Rosie should practice more before the next play.",
+   "The scene should be cut from the play."
+  ],
+  "answer": 1,
+  "explanation": "Ms. Ortiz winks and praises Rosie for keeping the scene going with her own words."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Old Oak Remembers\n\nI was an acorn, small and brown,\nWhen wagons rumbled into town.\nA squirrel buried me one fall\nAnd then forgot me after all.\n\nI pushed a root into the clay,\nI reached a little every day,\nAnd while the town grew roads and towers,\nI counted summers, not the hours.\n\nThe children who once climbed my knees\nNow bring their children to my trees.\nThey spread their blankets in my shade,\nAnd eat the picnics they have made.\n\nMy bark is rough, my limbs are slow,\nBut I still have a ways to grow.\nSo climb, and rest, and stay a while—\nI'll hold you up for one more mile.",
+  "stem": "Who is the speaker in the poem?",
+  "choices": [
+   "a wagon driver",
+   "a child at a picnic",
+   "an old oak tree",
+   "a squirrel"
+  ],
+  "answer": 2,
+  "explanation": "The speaker says, \"I was an acorn,\" and tells how it grew into a tree."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Old Oak Remembers\n\nI was an acorn, small and brown,\nWhen wagons rumbled into town.\nA squirrel buried me one fall\nAnd then forgot me after all.\n\nI pushed a root into the clay,\nI reached a little every day,\nAnd while the town grew roads and towers,\nI counted summers, not the hours.\n\nThe children who once climbed my knees\nNow bring their children to my trees.\nThey spread their blankets in my shade,\nAnd eat the picnics they have made.\n\nMy bark is rough, my limbs are slow,\nBut I still have a ways to grow.\nSo climb, and rest, and stay a while—\nI'll hold you up for one more mile.",
+  "stem": "What does the line \"I counted summers, not the hours\" suggest about the tree?",
+  "choices": [
+   "It measures time in years because it grows slowly.",
+   "It cannot count very well.",
+   "It only grows in the summer.",
+   "It is in a hurry to grow."
+  ],
+  "answer": 0,
+  "explanation": "Counting summers means counting years, which shows the tree's long, slow life."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Old Oak Remembers\n\nI was an acorn, small and brown,\nWhen wagons rumbled into town.\nA squirrel buried me one fall\nAnd then forgot me after all.\n\nI pushed a root into the clay,\nI reached a little every day,\nAnd while the town grew roads and towers,\nI counted summers, not the hours.\n\nThe children who once climbed my knees\nNow bring their children to my trees.\nThey spread their blankets in my shade,\nAnd eat the picnics they have made.\n\nMy bark is rough, my limbs are slow,\nBut I still have a ways to grow.\nSo climb, and rest, and stay a while—\nI'll hold you up for one more mile.",
+  "stem": "Which line shows that many years have passed?",
+  "choices": [
+   "\"I pushed a root into the clay,\"",
+   "\"Now bring their children to my trees.\"",
+   "\"They spread their blankets in my shade,\"",
+   "\"A squirrel buried me one fall\""
+  ],
+  "answer": 1,
+  "explanation": "The children who once climbed the tree are now grown and bring their own children."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Islands Built by Fire\n\nThe Hawaiian Islands were not always there. Millions of years ago, the ocean floor in that part of the Pacific was flat and deep. Below it, deep inside Earth, was a \"hot spot,\" a place where melted rock, called magma, rises toward the surface.\n\nWhen magma breaks through the ocean floor, it cools into rock. Eruption after eruption, layer after layer, the rock piles higher. After a very long time, the pile of rock rises above the waves and becomes an island.\n\nHere is the surprising part: the hot spot stays in one place, but the ocean floor above it slowly moves, a few inches each year. As the floor slides along, an island is carried away from the hot spot, and its volcanoes go quiet. Then a new volcano begins to grow over the hot spot.\n\nThat is why the Hawaiian Islands form a long chain. The oldest islands, in the northwest, have worn down over time. The Big Island, in the southeast, is the youngest, and its volcanoes are still active today.",
+  "stem": "According to the passage, what is a \"hot spot\"?",
+  "choices": [
+   "an area where the ocean is shallow",
+   "the top of an island",
+   "a place deep in Earth where melted rock rises",
+   "a beach with very warm sand"
+  ],
+  "answer": 2,
+  "explanation": "The passage defines a hot spot as \"a place where melted rock, called magma, rises toward the surface.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Islands Built by Fire\n\nThe Hawaiian Islands were not always there. Millions of years ago, the ocean floor in that part of the Pacific was flat and deep. Below it, deep inside Earth, was a \"hot spot,\" a place where melted rock, called magma, rises toward the surface.\n\nWhen magma breaks through the ocean floor, it cools into rock. Eruption after eruption, layer after layer, the rock piles higher. After a very long time, the pile of rock rises above the waves and becomes an island.\n\nHere is the surprising part: the hot spot stays in one place, but the ocean floor above it slowly moves, a few inches each year. As the floor slides along, an island is carried away from the hot spot, and its volcanoes go quiet. Then a new volcano begins to grow over the hot spot.\n\nThat is why the Hawaiian Islands form a long chain. The oldest islands, in the northwest, have worn down over time. The Big Island, in the southeast, is the youngest, and its volcanoes are still active today.",
+  "stem": "Why do the volcanoes on older Hawaiian islands go quiet?",
+  "choices": [
+   "The moving ocean floor carries those islands away from the hot spot.",
+   "The islands sink under the waves.",
+   "The hot spot moves to a new place.",
+   "The ocean water cools the hot spot."
+  ],
+  "answer": 0,
+  "explanation": "The passage says the hot spot stays put while the ocean floor moves, carrying islands away from it."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Islands Built by Fire\n\nThe Hawaiian Islands were not always there. Millions of years ago, the ocean floor in that part of the Pacific was flat and deep. Below it, deep inside Earth, was a \"hot spot,\" a place where melted rock, called magma, rises toward the surface.\n\nWhen magma breaks through the ocean floor, it cools into rock. Eruption after eruption, layer after layer, the rock piles higher. After a very long time, the pile of rock rises above the waves and becomes an island.\n\nHere is the surprising part: the hot spot stays in one place, but the ocean floor above it slowly moves, a few inches each year. As the floor slides along, an island is carried away from the hot spot, and its volcanoes go quiet. Then a new volcano begins to grow over the hot spot.\n\nThat is why the Hawaiian Islands form a long chain. The oldest islands, in the northwest, have worn down over time. The Big Island, in the southeast, is the youngest, and its volcanoes are still active today.",
+  "stem": "Which conclusion is best supported by the passage?",
+  "choices": [
+   "The Hawaiian Islands formed all at the same time.",
+   "A new island may someday form southeast of the Big Island.",
+   "The oldest islands are in the southeast.",
+   "No volcanoes in Hawaii are active today."
+  ],
+  "answer": 1,
+  "explanation": "The youngest island is in the southeast, over the hot spot, so new islands would grow there next."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Lucas had kicked his soccer ball over Mrs. Abara's fence so many times that she had stopped giving it back. Now the ball sat on her porch, and Lucas was too nervous to knock on her door.\n\nOne Saturday, he noticed that the bottom of her fence was rotting and that a board had fallen into the grass. That afternoon, he asked his dad for a hammer, some nails, and a spare board from the garage.\n\nMrs. Abara came outside while he was working. She folded her arms and watched without a word. Lucas measured the gap, sawed the board to fit, and nailed it into place. He was sweaty and his thumb was sore, but the fence stood straight.\n\nWhen he finished, Mrs. Abara went inside. Lucas's heart sank. But a minute later she came back carrying his ball and a glass of lemonade.\n\n\"A fence is easier to fix than a broken window,\" she said, handing him both. \"Next time you kick, aim the other way.\"",
+  "stem": "Why was Lucas nervous to knock on Mrs. Abara's door at the beginning?",
+  "choices": [
+   "His dad told him not to.",
+   "He had broken her window.",
+   "He had kicked his ball into her yard many times.",
+   "He did not know who lived there."
+  ],
+  "answer": 2,
+  "explanation": "The passage says he had kicked the ball over her fence so many times that she stopped giving it back."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Lucas had kicked his soccer ball over Mrs. Abara's fence so many times that she had stopped giving it back. Now the ball sat on her porch, and Lucas was too nervous to knock on her door.\n\nOne Saturday, he noticed that the bottom of her fence was rotting and that a board had fallen into the grass. That afternoon, he asked his dad for a hammer, some nails, and a spare board from the garage.\n\nMrs. Abara came outside while he was working. She folded her arms and watched without a word. Lucas measured the gap, sawed the board to fit, and nailed it into place. He was sweaty and his thumb was sore, but the fence stood straight.\n\nWhen he finished, Mrs. Abara went inside. Lucas's heart sank. But a minute later she came back carrying his ball and a glass of lemonade.\n\n\"A fence is easier to fix than a broken window,\" she said, handing him both. \"Next time you kick, aim the other way.\"",
+  "stem": "Why did Lucas's heart sink when Mrs. Abara went inside?",
+  "choices": [
+   "He had hurt his thumb.",
+   "He was thirsty.",
+   "He had run out of nails.",
+   "He thought she was still upset with him."
+  ],
+  "answer": 3,
+  "explanation": "She left without a word, so Lucas worried that fixing the fence had not changed her feelings."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Lucas had kicked his soccer ball over Mrs. Abara's fence so many times that she had stopped giving it back. Now the ball sat on her porch, and Lucas was too nervous to knock on her door.\n\nOne Saturday, he noticed that the bottom of her fence was rotting and that a board had fallen into the grass. That afternoon, he asked his dad for a hammer, some nails, and a spare board from the garage.\n\nMrs. Abara came outside while he was working. She folded her arms and watched without a word. Lucas measured the gap, sawed the board to fit, and nailed it into place. He was sweaty and his thumb was sore, but the fence stood straight.\n\nWhen he finished, Mrs. Abara went inside. Lucas's heart sank. But a minute later she came back carrying his ball and a glass of lemonade.\n\n\"A fence is easier to fix than a broken window,\" she said, handing him both. \"Next time you kick, aim the other way.\"",
+  "stem": "What is a theme of the story?",
+  "choices": [
+   "Hard work is never noticed.",
+   "Neighbors should always build tall fences.",
+   "Taking responsibility can help repair a relationship.",
+   "It is never safe to play soccer."
+  ],
+  "answer": 2,
+  "explanation": "By fixing the fence, Lucas earns back his ball and Mrs. Abara's goodwill."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Every School Needs a Garden\n\nOur school has a gym for exercise and a library for reading. I think it is time we added a garden for learning outdoors.\n\nFirst, a garden is a living science lab. Students can measure how fast bean plants grow, test which soil holds water best, and watch bees carry pollen from flower to flower. These lessons are easier to remember when you can touch them.\n\nSecond, gardens can change what students like to eat. Kids who grow their own carrots and peas are often more willing to try vegetables. Our cafeteria could even serve salads made with lettuce grown just steps away.\n\nSome people say a garden would cost too much and take too much work. However, seeds and tools are inexpensive, and many parents have already offered to help on weekends. Each class could take a week to water and weed.\n\nA garden would give us fresh food, hands-on lessons, and a reason to work together. Let's start digging this spring.",
+  "stem": "What is the author's main purpose in this passage?",
+  "choices": [
+   "to tell a story about a class trip",
+   "to describe the school's gym and library",
+   "to convince readers that the school should have a garden",
+   "to explain how to grow carrots and peas"
+  ],
+  "answer": 2,
+  "explanation": "The author gives reasons and ends with \"Let's start digging this spring.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Every School Needs a Garden\n\nOur school has a gym for exercise and a library for reading. I think it is time we added a garden for learning outdoors.\n\nFirst, a garden is a living science lab. Students can measure how fast bean plants grow, test which soil holds water best, and watch bees carry pollen from flower to flower. These lessons are easier to remember when you can touch them.\n\nSecond, gardens can change what students like to eat. Kids who grow their own carrots and peas are often more willing to try vegetables. Our cafeteria could even serve salads made with lettuce grown just steps away.\n\nSome people say a garden would cost too much and take too much work. However, seeds and tools are inexpensive, and many parents have already offered to help on weekends. Each class could take a week to water and weed.\n\nA garden would give us fresh food, hands-on lessons, and a reason to work together. Let's start digging this spring.",
+  "stem": "How does the author respond to people who say a garden would cost too much?",
+  "choices": [
+   "by agreeing that the garden is a bad idea",
+   "by asking students to pay for the garden",
+   "by saying seeds and tools are cheap and parents will help",
+   "by suggesting the school close the library"
+  ],
+  "answer": 2,
+  "explanation": "The author answers that \"seeds and tools are inexpensive, and many parents have already offered to help.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Every School Needs a Garden\n\nOur school has a gym for exercise and a library for reading. I think it is time we added a garden for learning outdoors.\n\nFirst, a garden is a living science lab. Students can measure how fast bean plants grow, test which soil holds water best, and watch bees carry pollen from flower to flower. These lessons are easier to remember when you can touch them.\n\nSecond, gardens can change what students like to eat. Kids who grow their own carrots and peas are often more willing to try vegetables. Our cafeteria could even serve salads made with lettuce grown just steps away.\n\nSome people say a garden would cost too much and take too much work. However, seeds and tools are inexpensive, and many parents have already offered to help on weekends. Each class could take a week to water and weed.\n\nA garden would give us fresh food, hands-on lessons, and a reason to work together. Let's start digging this spring.",
+  "stem": "Which sentence from the passage is an opinion?",
+  "choices": [
+   "\"Many parents have already offered to help on weekends.\"",
+   "\"Our school has a gym for exercise and a library for reading.\"",
+   "\"I think it is time we added a garden for learning outdoors.\"",
+   "\"Students can measure how fast bean plants grow.\""
+  ],
+  "answer": 2,
+  "explanation": "\"I think\" signals the author's belief, which cannot be proved true or false."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Girl Who Read the Cliffs\n\nMary Anning was born in 1799 in Lyme Regis, a small town on the southern coast of England. The cliffs near her home were full of fossils, the stony remains of ancient sea creatures. Mary's father taught her to hunt for them, and the family sold the best ones to visitors.\n\nWhen Mary was about twelve, she and her brother found the skull of a strange creature in the cliffs. Over the next months, Mary carefully dug out the rest of its skeleton. It was an ichthyosaur, a sea reptile that had lived millions of years earlier. Later, she found the first nearly complete skeleton of another sea reptile, the plesiosaur.\n\nMary's work was dangerous. She searched the cliffs after storms, when rocks loosened and fresh fossils were exposed, and she once nearly died in a landslide.\n\nScientists from all over Europe studied her finds. Yet because she was a woman and not wealthy, she was rarely given credit in their reports. Today, she is honored as one of the most important fossil hunters in history.",
+  "stem": "Why did Mary search the cliffs after storms?",
+  "choices": [
+   "The beach was empty after storms.",
+   "Storms loosened rocks and uncovered new fossils.",
+   "Visitors bought more fossils after storms.",
+   "Her father only let her go out after storms."
+  ],
+  "answer": 1,
+  "explanation": "The passage says that after storms \"rocks loosened and fresh fossils were exposed.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Girl Who Read the Cliffs\n\nMary Anning was born in 1799 in Lyme Regis, a small town on the southern coast of England. The cliffs near her home were full of fossils, the stony remains of ancient sea creatures. Mary's father taught her to hunt for them, and the family sold the best ones to visitors.\n\nWhen Mary was about twelve, she and her brother found the skull of a strange creature in the cliffs. Over the next months, Mary carefully dug out the rest of its skeleton. It was an ichthyosaur, a sea reptile that had lived millions of years earlier. Later, she found the first nearly complete skeleton of another sea reptile, the plesiosaur.\n\nMary's work was dangerous. She searched the cliffs after storms, when rocks loosened and fresh fossils were exposed, and she once nearly died in a landslide.\n\nScientists from all over Europe studied her finds. Yet because she was a woman and not wealthy, she was rarely given credit in their reports. Today, she is honored as one of the most important fossil hunters in history.",
+  "stem": "What does the word \"exposed\" mean in the passage?",
+  "choices": [
+   "uncovered",
+   "hidden",
+   "broken",
+   "sold"
+  ],
+  "answer": 0,
+  "explanation": "Fresh fossils were uncovered when the rocks loosened."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Girl Who Read the Cliffs\n\nMary Anning was born in 1799 in Lyme Regis, a small town on the southern coast of England. The cliffs near her home were full of fossils, the stony remains of ancient sea creatures. Mary's father taught her to hunt for them, and the family sold the best ones to visitors.\n\nWhen Mary was about twelve, she and her brother found the skull of a strange creature in the cliffs. Over the next months, Mary carefully dug out the rest of its skeleton. It was an ichthyosaur, a sea reptile that had lived millions of years earlier. Later, she found the first nearly complete skeleton of another sea reptile, the plesiosaur.\n\nMary's work was dangerous. She searched the cliffs after storms, when rocks loosened and fresh fossils were exposed, and she once nearly died in a landslide.\n\nScientists from all over Europe studied her finds. Yet because she was a woman and not wealthy, she was rarely given credit in their reports. Today, she is honored as one of the most important fossil hunters in history.",
+  "stem": "Which sentence best states the main idea of the passage?",
+  "choices": [
+   "Mary Anning made important fossil discoveries even though she was often not given credit.",
+   "Ichthyosaurs and plesiosaurs were the same kind of animal.",
+   "Lyme Regis is a popular town for visitors.",
+   "Fossils are easy to find on English beaches."
+  ],
+  "answer": 0,
+  "explanation": "The passage describes Mary's discoveries and notes that she was rarely credited until later."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Cities Under the Sea\n\nA coral reef may look like a garden of colorful rocks, but it is actually built by animals. Each coral is made of thousands of tiny creatures called polyps. A polyp is soft, about the size of a pencil eraser, and it builds a hard cup of limestone around its body for protection. When polyps die, their cups remain, and new polyps grow on top. Over hundreds of years, these cups add up to enormous reefs.\n\nReefs cover less than one percent of the ocean floor, yet about a quarter of all ocean fish species depend on them. The reef's nooks and caves give small fish places to hide, feed, and lay eggs.\n\nCorals also have a partner. Tiny algae live inside the polyps and use sunlight to make food, sharing some of it with the coral. This is why most reefs grow in shallow, clear water where sunlight can reach.\n\nWhen ocean water becomes too warm, the algae leave the coral. The coral turns white, a change called bleaching. If the water cools in time, the algae can return.",
+  "stem": "Why do most coral reefs grow in shallow, clear water?",
+  "choices": [
+   "The algae inside the coral need sunlight to make food.",
+   "Fish only live in shallow water.",
+   "Limestone floats near the surface.",
+   "The polyps cannot swim in deep water."
+  ],
+  "answer": 0,
+  "explanation": "The passage says the algae use sunlight, \"This is why most reefs grow in shallow, clear water.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Cities Under the Sea\n\nA coral reef may look like a garden of colorful rocks, but it is actually built by animals. Each coral is made of thousands of tiny creatures called polyps. A polyp is soft, about the size of a pencil eraser, and it builds a hard cup of limestone around its body for protection. When polyps die, their cups remain, and new polyps grow on top. Over hundreds of years, these cups add up to enormous reefs.\n\nReefs cover less than one percent of the ocean floor, yet about a quarter of all ocean fish species depend on them. The reef's nooks and caves give small fish places to hide, feed, and lay eggs.\n\nCorals also have a partner. Tiny algae live inside the polyps and use sunlight to make food, sharing some of it with the coral. This is why most reefs grow in shallow, clear water where sunlight can reach.\n\nWhen ocean water becomes too warm, the algae leave the coral. The coral turns white, a change called bleaching. If the water cools in time, the algae can return.",
+  "stem": "Which detail best supports the idea that reefs are important to ocean life?",
+  "choices": [
+   "About a quarter of all ocean fish species depend on reefs.",
+   "Reefs can look like gardens of colorful rocks.",
+   "Each polyp is about the size of a pencil eraser.",
+   "The coral turns white when it bleaches."
+  ],
+  "answer": 0,
+  "explanation": "This fact shows how many kinds of fish need reefs to survive."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Cities Under the Sea\n\nA coral reef may look like a garden of colorful rocks, but it is actually built by animals. Each coral is made of thousands of tiny creatures called polyps. A polyp is soft, about the size of a pencil eraser, and it builds a hard cup of limestone around its body for protection. When polyps die, their cups remain, and new polyps grow on top. Over hundreds of years, these cups add up to enormous reefs.\n\nReefs cover less than one percent of the ocean floor, yet about a quarter of all ocean fish species depend on them. The reef's nooks and caves give small fish places to hide, feed, and lay eggs.\n\nCorals also have a partner. Tiny algae live inside the polyps and use sunlight to make food, sharing some of it with the coral. This is why most reefs grow in shallow, clear water where sunlight can reach.\n\nWhen ocean water becomes too warm, the algae leave the coral. The coral turns white, a change called bleaching. If the water cools in time, the algae can return.",
+  "stem": "Why does the author compare a reef to a city in the title?",
+  "choices": [
+   "A reef is noisy and crowded with people.",
+   "A reef has roads and buildings.",
+   "A reef was built by human workers.",
+   "A reef is a large structure where many living things make their homes."
+  ],
+  "answer": 3,
+  "explanation": "Like a city, a reef is built up over time and is home to huge numbers of creatures."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Mei's Rain Alarm\n\nFor the science fair, Mei built a rain alarm. It was simple: two strips of foil, a battery, and a small buzzer. When rain fell on the strips, the water would connect them and make the buzzer sound. Her grandmother could use it to know when to bring in the laundry.\n\nOn the day of the fair, Mei set up her table and poured a little water from a cup onto the foil. Nothing happened. She tried again. Silence. A judge was only three tables away.\n\nMei's hands shook, but she made herself slow down and check each part, one at a time. The battery was fine. The buzzer was fine. Then she saw it: a piece of tape had slipped between one of the wires and the foil, so electricity could not flow through.\n\nShe peeled off the tape and pressed the wire back into place. When she poured the water again, the buzzer let out a loud beep just as the judge walked up.\n\nMei did not win first place, but she smiled all the way home. She had learned that staying calm is part of being a scientist.",
+  "stem": "Why did the rain alarm not work at first?",
+  "choices": [
+   "Mei used too little water.",
+   "A piece of tape was blocking the electricity.",
+   "The buzzer was broken.",
+   "The battery was dead."
+  ],
+  "answer": 1,
+  "explanation": "Mei found that \"a piece of tape had slipped between one of the wires and the foil.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Mei's Rain Alarm\n\nFor the science fair, Mei built a rain alarm. It was simple: two strips of foil, a battery, and a small buzzer. When rain fell on the strips, the water would connect them and make the buzzer sound. Her grandmother could use it to know when to bring in the laundry.\n\nOn the day of the fair, Mei set up her table and poured a little water from a cup onto the foil. Nothing happened. She tried again. Silence. A judge was only three tables away.\n\nMei's hands shook, but she made herself slow down and check each part, one at a time. The battery was fine. The buzzer was fine. Then she saw it: a piece of tape had slipped between one of the wires and the foil, so electricity could not flow through.\n\nShe peeled off the tape and pressed the wire back into place. When she poured the water again, the buzzer let out a loud beep just as the judge walked up.\n\nMei did not win first place, but she smiled all the way home. She had learned that staying calm is part of being a scientist.",
+  "stem": "What does Mei do that helps her find the problem?",
+  "choices": [
+   "She starts over with new foil.",
+   "She asks the judge for help.",
+   "She buys a new battery.",
+   "She calmly checks each part one at a time."
+  ],
+  "answer": 3,
+  "explanation": "The story says she \"made herself slow down and check each part, one at a time.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "Mei's Rain Alarm\n\nFor the science fair, Mei built a rain alarm. It was simple: two strips of foil, a battery, and a small buzzer. When rain fell on the strips, the water would connect them and make the buzzer sound. Her grandmother could use it to know when to bring in the laundry.\n\nOn the day of the fair, Mei set up her table and poured a little water from a cup onto the foil. Nothing happened. She tried again. Silence. A judge was only three tables away.\n\nMei's hands shook, but she made herself slow down and check each part, one at a time. The battery was fine. The buzzer was fine. Then she saw it: a piece of tape had slipped between one of the wires and the foil, so electricity could not flow through.\n\nShe peeled off the tape and pressed the wire back into place. When she poured the water again, the buzzer let out a loud beep just as the judge walked up.\n\nMei did not win first place, but she smiled all the way home. She had learned that staying calm is part of being a scientist.",
+  "stem": "Why does Mei smile all the way home even though she did not win first place?",
+  "choices": [
+   "Her grandmother bought her a gift.",
+   "She is happy the fair is over.",
+   "She is proud that she stayed calm and solved the problem.",
+   "She won a different prize."
+  ],
+  "answer": 2,
+  "explanation": "The last sentence says she learned that staying calm is part of being a scientist."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Missing Map\n(A play in one scene)\n\nCHARACTERS: AVA, her older brother NOAH, and GRANDPA\n\n(A cabin by a lake. AVA digs through a backpack. NOAH sits on the steps.)\n\nAVA: (frantic) It's gone! Grandpa's trail map is gone. We'll never find the waterfall now.\n\nNOAH: Calm down. When did you last have it?\n\nAVA: At lunch. I used it as a placemat for my sandwich. Then I . . . (She stops.) Oh no. I threw away the trash.\n\nNOAH: (jumping up) The trash bag is still by the picnic table!\n\n(They rush to the table. NOAH pulls out a crumpled, peanut-butter-smeared paper.)\n\nAVA: (holding it up) It's sticky, but you can still read it.\n\n(GRANDPA enters, carrying fishing poles.)\n\nGRANDPA: Ready for the hike? (He sees the map and chuckles.) Well, I see the map has had an adventure of its own.\n\nAVA: (embarrassed) Sorry, Grandpa. I'll be more careful.\n\nGRANDPA: Maps can be replaced. But I'm glad you two figured it out together. Now, which way to the waterfall?",
+  "stem": "What do the words in parentheses, such as \"(frantic),\" tell the reader?",
+  "choices": [
+   "the names of the characters",
+   "what happens after the play ends",
+   "how the characters act or speak",
+   "what the characters say aloud"
+  ],
+  "answer": 2,
+  "explanation": "Stage directions in parentheses describe actions and feelings, not spoken lines."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Missing Map\n(A play in one scene)\n\nCHARACTERS: AVA, her older brother NOAH, and GRANDPA\n\n(A cabin by a lake. AVA digs through a backpack. NOAH sits on the steps.)\n\nAVA: (frantic) It's gone! Grandpa's trail map is gone. We'll never find the waterfall now.\n\nNOAH: Calm down. When did you last have it?\n\nAVA: At lunch. I used it as a placemat for my sandwich. Then I . . . (She stops.) Oh no. I threw away the trash.\n\nNOAH: (jumping up) The trash bag is still by the picnic table!\n\n(They rush to the table. NOAH pulls out a crumpled, peanut-butter-smeared paper.)\n\nAVA: (holding it up) It's sticky, but you can still read it.\n\n(GRANDPA enters, carrying fishing poles.)\n\nGRANDPA: Ready for the hike? (He sees the map and chuckles.) Well, I see the map has had an adventure of its own.\n\nAVA: (embarrassed) Sorry, Grandpa. I'll be more careful.\n\nGRANDPA: Maps can be replaced. But I'm glad you two figured it out together. Now, which way to the waterfall?",
+  "stem": "How did the map end up in the trash?",
+  "choices": [
+   "Noah hid it as a joke.",
+   "Grandpa threw it away by mistake.",
+   "The wind blew it into the trash bag.",
+   "Ava used it as a placemat and threw it away with her lunch trash."
+  ],
+  "answer": 3,
+  "explanation": "Ava says she used the map as a placemat at lunch and then threw away the trash."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 3,
+  "passage": "The Missing Map\n(A play in one scene)\n\nCHARACTERS: AVA, her older brother NOAH, and GRANDPA\n\n(A cabin by a lake. AVA digs through a backpack. NOAH sits on the steps.)\n\nAVA: (frantic) It's gone! Grandpa's trail map is gone. We'll never find the waterfall now.\n\nNOAH: Calm down. When did you last have it?\n\nAVA: At lunch. I used it as a placemat for my sandwich. Then I . . . (She stops.) Oh no. I threw away the trash.\n\nNOAH: (jumping up) The trash bag is still by the picnic table!\n\n(They rush to the table. NOAH pulls out a crumpled, peanut-butter-smeared paper.)\n\nAVA: (holding it up) It's sticky, but you can still read it.\n\n(GRANDPA enters, carrying fishing poles.)\n\nGRANDPA: Ready for the hike? (He sees the map and chuckles.) Well, I see the map has had an adventure of its own.\n\nAVA: (embarrassed) Sorry, Grandpa. I'll be more careful.\n\nGRANDPA: Maps can be replaced. But I'm glad you two figured it out together. Now, which way to the waterfall?",
+  "stem": "What does Grandpa care about most at the end of the scene?",
+  "choices": [
+   "that they go fishing instead",
+   "that Ava and Noah solved the problem together",
+   "that Ava buys a new map",
+   "that the map is clean"
+  ],
+  "answer": 1,
+  "explanation": "Grandpa says, \"Maps can be replaced. But I'm glad you two figured it out together.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "Elena had volunteered at the animal shelter for three weeks before anyone let her near Biscuit. The brown mixed-breed dog had been found tied to a gas station sign, and since then he had spent his days pressed into the back corner of his kennel, flinching whenever the gate rattled.\n\n\"Don't push him,\" warned Mr. Tran, the shelter manager. \"He'll decide when he's ready. Or he won't.\"\n\nSo Elena did something that felt almost silly. Every afternoon, she sat on the floor outside Biscuit's kennel with her back to him and read aloud from whatever book she had in her bag: a mystery novel, her science textbook, once even a cookbook. She never looked at him and never reached through the bars. She simply read until her hour was up, then left a small biscuit by the gate.\n\nFor the first week, nothing changed. During the second, the treats began to disappear after she left. On the ninth day, she heard the soft click of nails on concrete behind her, and then a warm weight settled against her back through the wire. Elena kept her voice steady and turned the page, even though her eyes stung.\n\nBy the end of the month, Biscuit would walk beside her on a leash around the yard, his tail swinging low but steady. When a young couple came to meet him, Elena showed them how to sit with their backs turned and wait.\n\n\"You trained him,\" Mr. Tran said as the couple filled out the adoption papers.\n\nElena shook her head. \"I didn't train him,\" she said. \"I just gave him time to trust me.\"",
+  "stem": "Why does Elena sit with her back to Biscuit while she reads?",
+  "choices": [
+   "to seem less threatening so the frightened dog can approach on his own",
+   "because she is afraid Biscuit might bite her",
+   "because Mr. Tran told her not to read to the dogs",
+   "to keep the light out of her eyes while she reads"
+  ],
+  "answer": 0,
+  "explanation": "Biscuit flinches at any sudden attention, so Elena avoids looking at him and lets him decide when to come close."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "Elena had volunteered at the animal shelter for three weeks before anyone let her near Biscuit. The brown mixed-breed dog had been found tied to a gas station sign, and since then he had spent his days pressed into the back corner of his kennel, flinching whenever the gate rattled.\n\n\"Don't push him,\" warned Mr. Tran, the shelter manager. \"He'll decide when he's ready. Or he won't.\"\n\nSo Elena did something that felt almost silly. Every afternoon, she sat on the floor outside Biscuit's kennel with her back to him and read aloud from whatever book she had in her bag: a mystery novel, her science textbook, once even a cookbook. She never looked at him and never reached through the bars. She simply read until her hour was up, then left a small biscuit by the gate.\n\nFor the first week, nothing changed. During the second, the treats began to disappear after she left. On the ninth day, she heard the soft click of nails on concrete behind her, and then a warm weight settled against her back through the wire. Elena kept her voice steady and turned the page, even though her eyes stung.\n\nBy the end of the month, Biscuit would walk beside her on a leash around the yard, his tail swinging low but steady. When a young couple came to meet him, Elena showed them how to sit with their backs turned and wait.\n\n\"You trained him,\" Mr. Tran said as the couple filled out the adoption papers.\n\nElena shook her head. \"I didn't train him,\" she said. \"I just gave him time to trust me.\"",
+  "stem": "Which detail best shows that Biscuit is beginning to trust Elena?",
+  "choices": [
+   "\"He'll decide when he's ready. Or he won't.\"",
+   "\"The brown mixed-breed dog had been found tied to a gas station sign.\"",
+   "\"She never looked at him and never reached through the bars.\"",
+   "\"During the second, the treats began to disappear after she left.\""
+  ],
+  "answer": 3,
+  "explanation": "Eating the treats Elena leaves is the first sign that Biscuit is accepting her."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "Elena had volunteered at the animal shelter for three weeks before anyone let her near Biscuit. The brown mixed-breed dog had been found tied to a gas station sign, and since then he had spent his days pressed into the back corner of his kennel, flinching whenever the gate rattled.\n\n\"Don't push him,\" warned Mr. Tran, the shelter manager. \"He'll decide when he's ready. Or he won't.\"\n\nSo Elena did something that felt almost silly. Every afternoon, she sat on the floor outside Biscuit's kennel with her back to him and read aloud from whatever book she had in her bag: a mystery novel, her science textbook, once even a cookbook. She never looked at him and never reached through the bars. She simply read until her hour was up, then left a small biscuit by the gate.\n\nFor the first week, nothing changed. During the second, the treats began to disappear after she left. On the ninth day, she heard the soft click of nails on concrete behind her, and then a warm weight settled against her back through the wire. Elena kept her voice steady and turned the page, even though her eyes stung.\n\nBy the end of the month, Biscuit would walk beside her on a leash around the yard, his tail swinging low but steady. When a young couple came to meet him, Elena showed them how to sit with their backs turned and wait.\n\n\"You trained him,\" Mr. Tran said as the couple filled out the adoption papers.\n\nElena shook her head. \"I didn't train him,\" she said. \"I just gave him time to trust me.\"",
+  "stem": "What does Elena's final statement reveal about her view of what happened?",
+  "choices": [
+   "She believes patience, not training, changed Biscuit.",
+   "She regrets that Biscuit is being adopted.",
+   "She believes Biscuit was never really afraid.",
+   "She thinks Mr. Tran deserves the credit."
+  ],
+  "answer": 0,
+  "explanation": "Elena says she \"just gave him time to trust\" her, crediting patience rather than training."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "Seeing With Sound\n\nImagine flying through a pitch-black forest at full speed, snatching insects out of the air without ever hitting a branch. Many bats do exactly this every night, and they do it largely by listening.\n\nThe skill is called echolocation. As a bat flies, it sends out a stream of high-pitched calls, most of them far too high for human ears to detect. When the sound waves strike an object, such as a tree trunk or a moth, they bounce back as echoes. The bat's large, sensitive ears collect these echoes, and its brain uses them to build a detailed picture of its surroundings.\n\nThe information packed into each echo is remarkable. The time it takes an echo to return tells the bat how far away an object is. Slight differences between the echo arriving at the left ear and the right ear reveal the object's direction. Changes in the pitch of the echo can even show whether an insect is flying toward the bat or away from it.\n\nAs a bat closes in on its prey, it speeds up its calls, sometimes to nearly two hundred per second. Scientists call this final burst the \"feeding buzz.\" The rapid calls give the bat constantly updated information during the last split second before capture.\n\nSome insects have developed defenses. Certain moths can hear bat calls and drop suddenly toward the ground to escape. Others produce clicking sounds of their own that may jam the bat's sonar or warn that they taste bad.\n\nEngineers have studied echolocation to improve sonar systems and to design tools that help people who are blind sense obstacles around them.",
+  "stem": "According to the passage, how does a bat know how far away an object is?",
+  "choices": [
+   "by the difference between its left and right ears",
+   "by the color of the object",
+   "by changes in the pitch of the echo",
+   "by the time it takes the echo to return"
+  ],
+  "answer": 3,
+  "explanation": "The passage states, \"The time it takes an echo to return tells the bat how far away an object is.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "Seeing With Sound\n\nImagine flying through a pitch-black forest at full speed, snatching insects out of the air without ever hitting a branch. Many bats do exactly this every night, and they do it largely by listening.\n\nThe skill is called echolocation. As a bat flies, it sends out a stream of high-pitched calls, most of them far too high for human ears to detect. When the sound waves strike an object, such as a tree trunk or a moth, they bounce back as echoes. The bat's large, sensitive ears collect these echoes, and its brain uses them to build a detailed picture of its surroundings.\n\nThe information packed into each echo is remarkable. The time it takes an echo to return tells the bat how far away an object is. Slight differences between the echo arriving at the left ear and the right ear reveal the object's direction. Changes in the pitch of the echo can even show whether an insect is flying toward the bat or away from it.\n\nAs a bat closes in on its prey, it speeds up its calls, sometimes to nearly two hundred per second. Scientists call this final burst the \"feeding buzz.\" The rapid calls give the bat constantly updated information during the last split second before capture.\n\nSome insects have developed defenses. Certain moths can hear bat calls and drop suddenly toward the ground to escape. Others produce clicking sounds of their own that may jam the bat's sonar or warn that they taste bad.\n\nEngineers have studied echolocation to improve sonar systems and to design tools that help people who are blind sense obstacles around them.",
+  "stem": "Why does a bat speed up its calls as it closes in on prey?",
+  "choices": [
+   "to frighten the insect into stopping",
+   "to warn other bats away from its food",
+   "to get constantly updated information just before the catch",
+   "to rest its ears between calls"
+  ],
+  "answer": 2,
+  "explanation": "The passage says the rapid calls \"give the bat constantly updated information during the last split second before capture.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "Seeing With Sound\n\nImagine flying through a pitch-black forest at full speed, snatching insects out of the air without ever hitting a branch. Many bats do exactly this every night, and they do it largely by listening.\n\nThe skill is called echolocation. As a bat flies, it sends out a stream of high-pitched calls, most of them far too high for human ears to detect. When the sound waves strike an object, such as a tree trunk or a moth, they bounce back as echoes. The bat's large, sensitive ears collect these echoes, and its brain uses them to build a detailed picture of its surroundings.\n\nThe information packed into each echo is remarkable. The time it takes an echo to return tells the bat how far away an object is. Slight differences between the echo arriving at the left ear and the right ear reveal the object's direction. Changes in the pitch of the echo can even show whether an insect is flying toward the bat or away from it.\n\nAs a bat closes in on its prey, it speeds up its calls, sometimes to nearly two hundred per second. Scientists call this final burst the \"feeding buzz.\" The rapid calls give the bat constantly updated information during the last split second before capture.\n\nSome insects have developed defenses. Certain moths can hear bat calls and drop suddenly toward the ground to escape. Others produce clicking sounds of their own that may jam the bat's sonar or warn that they taste bad.\n\nEngineers have studied echolocation to improve sonar systems and to design tools that help people who are blind sense obstacles around them.",
+  "stem": "What is the main purpose of the paragraph about moths?",
+  "choices": [
+   "to describe how engineers build sonar",
+   "to argue that bats should not eat moths",
+   "to explain how moths find their food",
+   "to show that some prey have ways to defend against echolocation"
+  ],
+  "answer": 3,
+  "explanation": "The paragraph describes moth defenses such as diving and making clicking sounds."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "The Day the Street Turned Sticky\n\nJanuary 15, 1919, was unusually mild in Boston, and people in the crowded North End neighborhood were enjoying the break from winter. Near the waterfront stood an enormous steel tank, fifty feet tall, holding more than two million gallons of molasses. The thick, sweet syrup was used to make industrial alcohol.\n\nShortly after noon, witnesses heard a deep rumble and a sound like machine-gun fire as the rivets holding the tank together popped loose. Then the tank burst open. A wave of molasses, at times reported to be about twenty-five feet high, swept through the streets at an estimated thirty-five miles per hour. It knocked buildings off their foundations, bent the steel supports of an elevated railway, and trapped people and horses in its path.\n\nRescuers rushed to help, but the molasses made their work agonizing. The syrup was so heavy and sticky that it was nearly impossible to wade through, and as the afternoon cooled, it grew even thicker. Twenty-one people died, and about 150 were injured.\n\nCleanup took weeks. Workers sprayed the streets with salt water from the harbor to break down the syrup, and for months afterward residents said the area still smelled sweet on warm days.\n\nAn investigation found that the tank had been poorly built and never properly tested. Residents had complained for years that it leaked, but the company had painted it brown so the leaks would be harder to see. The disaster led to stricter rules requiring engineers to check and approve the plans for large construction projects, rules that still help keep the public safe today.",
+  "stem": "Why did the rescue work become harder as the afternoon went on?",
+  "choices": [
+   "Rescuers ran out of salt water.",
+   "The molasses thickened as the air cooled.",
+   "More of the tank collapsed.",
+   "The elevated railway fell onto the street."
+  ],
+  "answer": 1,
+  "explanation": "The passage says that \"as the afternoon cooled, it grew even thicker.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "The Day the Street Turned Sticky\n\nJanuary 15, 1919, was unusually mild in Boston, and people in the crowded North End neighborhood were enjoying the break from winter. Near the waterfront stood an enormous steel tank, fifty feet tall, holding more than two million gallons of molasses. The thick, sweet syrup was used to make industrial alcohol.\n\nShortly after noon, witnesses heard a deep rumble and a sound like machine-gun fire as the rivets holding the tank together popped loose. Then the tank burst open. A wave of molasses, at times reported to be about twenty-five feet high, swept through the streets at an estimated thirty-five miles per hour. It knocked buildings off their foundations, bent the steel supports of an elevated railway, and trapped people and horses in its path.\n\nRescuers rushed to help, but the molasses made their work agonizing. The syrup was so heavy and sticky that it was nearly impossible to wade through, and as the afternoon cooled, it grew even thicker. Twenty-one people died, and about 150 were injured.\n\nCleanup took weeks. Workers sprayed the streets with salt water from the harbor to break down the syrup, and for months afterward residents said the area still smelled sweet on warm days.\n\nAn investigation found that the tank had been poorly built and never properly tested. Residents had complained for years that it leaked, but the company had painted it brown so the leaks would be harder to see. The disaster led to stricter rules requiring engineers to check and approve the plans for large construction projects, rules that still help keep the public safe today.",
+  "stem": "What does the detail about the company painting the tank brown suggest?",
+  "choices": [
+   "The company wanted the tank to match the molasses.",
+   "The company tried to hide a known problem instead of fixing it.",
+   "The company spent a great deal of money on safety.",
+   "The residents asked for the tank to be painted."
+  ],
+  "answer": 1,
+  "explanation": "Painting the tank so leaks would be \"harder to see\" shows the company covered up the problem."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "The Day the Street Turned Sticky\n\nJanuary 15, 1919, was unusually mild in Boston, and people in the crowded North End neighborhood were enjoying the break from winter. Near the waterfront stood an enormous steel tank, fifty feet tall, holding more than two million gallons of molasses. The thick, sweet syrup was used to make industrial alcohol.\n\nShortly after noon, witnesses heard a deep rumble and a sound like machine-gun fire as the rivets holding the tank together popped loose. Then the tank burst open. A wave of molasses, at times reported to be about twenty-five feet high, swept through the streets at an estimated thirty-five miles per hour. It knocked buildings off their foundations, bent the steel supports of an elevated railway, and trapped people and horses in its path.\n\nRescuers rushed to help, but the molasses made their work agonizing. The syrup was so heavy and sticky that it was nearly impossible to wade through, and as the afternoon cooled, it grew even thicker. Twenty-one people died, and about 150 were injured.\n\nCleanup took weeks. Workers sprayed the streets with salt water from the harbor to break down the syrup, and for months afterward residents said the area still smelled sweet on warm days.\n\nAn investigation found that the tank had been poorly built and never properly tested. Residents had complained for years that it leaked, but the company had painted it brown so the leaks would be harder to see. The disaster led to stricter rules requiring engineers to check and approve the plans for large construction projects, rules that still help keep the public safe today.",
+  "stem": "Which statement best describes a lasting effect of the disaster?",
+  "choices": [
+   "It made the North End smell sweet for many years.",
+   "It led to rules requiring engineers to approve plans for large projects.",
+   "It caused Boston to ban the use of molasses.",
+   "It ended the use of elevated railways in Boston."
+  ],
+  "answer": 1,
+  "explanation": "The final paragraph says the disaster led to stricter construction rules \"that still help keep the public safe today.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "Middle Schoolers Need Recess, Too\n\nAt most elementary schools, recess is a given. Then students reach sixth grade, and the playground disappears from the schedule. The assumption seems to be that older students no longer need a break. The evidence suggests otherwise.\n\nConsider attention. Researchers who study learning have found that students of all ages focus better after short periods of physical activity. A twenty-minute break in the middle of the day is not time taken away from learning; it is time that makes the afternoon's learning possible. Teachers at schools that have added middle school recess often report fewer students who seem restless or distracted after lunch.\n\nRecess also builds skills that a classroom cannot easily teach. On a basketball court or around a game of four square, students must invent rules, settle disagreements, and include newcomers, all without an adult directing every move. These are the same skills that employers say they look for in workers.\n\nThen there is health. Many middle school students spend six hours sitting at desks and several more hours sitting in front of screens at home. Health experts recommend that young people get at least an hour of physical activity each day, and far too many fall short.\n\nCritics argue that schools cannot spare the time, especially with so much material to cover before state tests. But a break that improves focus may actually help students learn more in fewer minutes. Recess does not have to replace an entire class period; a short block after lunch would do.\n\nOur district should give middle schoolers twenty minutes of recess every day. Their minds and bodies will be better for it.",
+  "stem": "Which statement best expresses the author's central claim?",
+  "choices": [
+   "Students learn best when they sit at desks all day.",
+   "Elementary schools should shorten recess.",
+   "Middle schools should include daily recess for their students.",
+   "State tests should be removed from middle schools."
+  ],
+  "answer": 2,
+  "explanation": "The author argues for recess throughout and concludes that the district should provide twenty minutes daily."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "Middle Schoolers Need Recess, Too\n\nAt most elementary schools, recess is a given. Then students reach sixth grade, and the playground disappears from the schedule. The assumption seems to be that older students no longer need a break. The evidence suggests otherwise.\n\nConsider attention. Researchers who study learning have found that students of all ages focus better after short periods of physical activity. A twenty-minute break in the middle of the day is not time taken away from learning; it is time that makes the afternoon's learning possible. Teachers at schools that have added middle school recess often report fewer students who seem restless or distracted after lunch.\n\nRecess also builds skills that a classroom cannot easily teach. On a basketball court or around a game of four square, students must invent rules, settle disagreements, and include newcomers, all without an adult directing every move. These are the same skills that employers say they look for in workers.\n\nThen there is health. Many middle school students spend six hours sitting at desks and several more hours sitting in front of screens at home. Health experts recommend that young people get at least an hour of physical activity each day, and far too many fall short.\n\nCritics argue that schools cannot spare the time, especially with so much material to cover before state tests. But a break that improves focus may actually help students learn more in fewer minutes. Recess does not have to replace an entire class period; a short block after lunch would do.\n\nOur district should give middle schoolers twenty minutes of recess every day. Their minds and bodies will be better for it.",
+  "stem": "How does the author respond to the critics' concern about time?",
+  "choices": [
+   "by agreeing that recess should be removed",
+   "by arguing that a break can improve focus so students learn more efficiently",
+   "by recommending that recess replace an entire class",
+   "by suggesting that state tests be canceled"
+  ],
+  "answer": 1,
+  "explanation": "The author says a break \"may actually help students learn more in fewer minutes.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "Middle Schoolers Need Recess, Too\n\nAt most elementary schools, recess is a given. Then students reach sixth grade, and the playground disappears from the schedule. The assumption seems to be that older students no longer need a break. The evidence suggests otherwise.\n\nConsider attention. Researchers who study learning have found that students of all ages focus better after short periods of physical activity. A twenty-minute break in the middle of the day is not time taken away from learning; it is time that makes the afternoon's learning possible. Teachers at schools that have added middle school recess often report fewer students who seem restless or distracted after lunch.\n\nRecess also builds skills that a classroom cannot easily teach. On a basketball court or around a game of four square, students must invent rules, settle disagreements, and include newcomers, all without an adult directing every move. These are the same skills that employers say they look for in workers.\n\nThen there is health. Many middle school students spend six hours sitting at desks and several more hours sitting in front of screens at home. Health experts recommend that young people get at least an hour of physical activity each day, and far too many fall short.\n\nCritics argue that schools cannot spare the time, especially with so much material to cover before state tests. But a break that improves focus may actually help students learn more in fewer minutes. Recess does not have to replace an entire class period; a short block after lunch would do.\n\nOur district should give middle schoolers twenty minutes of recess every day. Their minds and bodies will be better for it.",
+  "stem": "Why does the author mention basketball and four square?",
+  "choices": [
+   "to show which sports are most popular",
+   "to argue that schools need new gyms",
+   "to explain the rules of common games",
+   "to give examples of how recess builds social skills"
+  ],
+  "answer": 3,
+  "explanation": "The games illustrate how students invent rules, settle disagreements, and include others."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "My Grandmother's Hands\n\nThey are mapped with veins like rivers seen from planes,\nbrown-spotted, creased at every knuckle-bend,\nthe hands that braided my hair for school on rainy mornings\nand shelled a bushel of peas without looking down.\n\nOnce, I watched them knead a mound of dough\nas if they were calming a restless animal,\npressing, folding, turning it a quarter-turn,\nuntil it lay quiet and smooth beneath the towel.\n\nNow they tremble when she lifts her teacup,\nand I hold the saucer steady without a word.\nShe laughs and says her fingers have retired,\nthat they've done enough work for two lifetimes.\n\nBut when I knead the dough on Sunday afternoons,\npressing, folding, turning it a quarter-turn,\nI feel them moving somewhere inside my own,\nthe way a river keeps the shape of the land it crossed.",
+  "stem": "In the first stanza, the comparison of the veins to \"rivers seen from planes\" suggests that the hands are",
+  "choices": [
+   "always cold and wet",
+   "marked by long years of life and work",
+   "badly injured",
+   "unusually large"
+  ],
+  "answer": 1,
+  "explanation": "Like rivers on a map, the veins and creases show a long, lived-in history."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "My Grandmother's Hands\n\nThey are mapped with veins like rivers seen from planes,\nbrown-spotted, creased at every knuckle-bend,\nthe hands that braided my hair for school on rainy mornings\nand shelled a bushel of peas without looking down.\n\nOnce, I watched them knead a mound of dough\nas if they were calming a restless animal,\npressing, folding, turning it a quarter-turn,\nuntil it lay quiet and smooth beneath the towel.\n\nNow they tremble when she lifts her teacup,\nand I hold the saucer steady without a word.\nShe laughs and says her fingers have retired,\nthat they've done enough work for two lifetimes.\n\nBut when I knead the dough on Sunday afternoons,\npressing, folding, turning it a quarter-turn,\nI feel them moving somewhere inside my own,\nthe way a river keeps the shape of the land it crossed.",
+  "stem": "Why does the poet repeat the line \"pressing, folding, turning it a quarter-turn\"?",
+  "choices": [
+   "to show that the dough was difficult to make",
+   "to show that the speaker has learned the grandmother's way of working",
+   "to suggest that the speaker dislikes baking",
+   "to explain a recipe step by step"
+  ],
+  "answer": 1,
+  "explanation": "The repeated line connects the grandmother's kneading to the speaker's own, showing the skill was passed down."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "My Grandmother's Hands\n\nThey are mapped with veins like rivers seen from planes,\nbrown-spotted, creased at every knuckle-bend,\nthe hands that braided my hair for school on rainy mornings\nand shelled a bushel of peas without looking down.\n\nOnce, I watched them knead a mound of dough\nas if they were calming a restless animal,\npressing, folding, turning it a quarter-turn,\nuntil it lay quiet and smooth beneath the towel.\n\nNow they tremble when she lifts her teacup,\nand I hold the saucer steady without a word.\nShe laughs and says her fingers have retired,\nthat they've done enough work for two lifetimes.\n\nBut when I knead the dough on Sunday afternoons,\npressing, folding, turning it a quarter-turn,\nI feel them moving somewhere inside my own,\nthe way a river keeps the shape of the land it crossed.",
+  "stem": "Which statement best expresses a theme of the poem?",
+  "choices": [
+   "Growing old is something to be feared.",
+   "Baking bread is the most important family tradition.",
+   "Hands are the most useful part of the body.",
+   "The skills and love of older generations live on in younger ones."
+  ],
+  "answer": 3,
+  "explanation": "The speaker feels the grandmother's hands \"moving somewhere inside my own,\" suggesting that her legacy continues."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "The Snowflake Man\n\nWilson Bentley grew up on a farm in Jericho, Vermont, in the 1870s, where winters were long and snow was everywhere. Most farm families saw snow as a chore to shovel. Bentley saw it as a mystery. When he was a teenager, his mother gave him an old microscope, and he spent hours peering at individual snowflakes, trying to draw them before they melted. The flakes always vanished before he could finish.\n\nBentley became convinced that a camera was the answer. He persuaded his parents to buy him an expensive camera that could be attached to a microscope. His father thought the purchase was a waste of money, and neighbors considered the boy odd for spending winter days in a cold shed instead of working.\n\nFor two years, every attempt failed. The photographs came out blurry, or the flakes melted from the warmth of his breath. Bentley adjusted his methods. He caught falling snow on a black velvet tray, chose the best crystals, and moved them with a thin wooden splint so his fingers would not warm them. On January 15, 1885, he took the first known photograph of a single snow crystal.\n\nOver the next forty-six years, Bentley photographed more than five thousand snowflakes. He noticed that he never found two that were exactly alike, an idea that became widely known through his work. In 1931, a collection of his photographs was published as a book, and scientists who study weather and crystals still find his images valuable.\n\nThat same winter, Bentley walked home through a blizzard, caught pneumonia, and died. He was remembered by his neighbors, who once had laughed at him, as \"the Snowflake Man.\"",
+  "stem": "What problem did Bentley face when he tried to draw snowflakes?",
+  "choices": [
+   "His parents would not let him go outside.",
+   "There was not enough snow in Vermont.",
+   "His microscope was broken.",
+   "The flakes melted before he could finish."
+  ],
+  "answer": 3,
+  "explanation": "The passage says, \"The flakes always vanished before he could finish.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "The Snowflake Man\n\nWilson Bentley grew up on a farm in Jericho, Vermont, in the 1870s, where winters were long and snow was everywhere. Most farm families saw snow as a chore to shovel. Bentley saw it as a mystery. When he was a teenager, his mother gave him an old microscope, and he spent hours peering at individual snowflakes, trying to draw them before they melted. The flakes always vanished before he could finish.\n\nBentley became convinced that a camera was the answer. He persuaded his parents to buy him an expensive camera that could be attached to a microscope. His father thought the purchase was a waste of money, and neighbors considered the boy odd for spending winter days in a cold shed instead of working.\n\nFor two years, every attempt failed. The photographs came out blurry, or the flakes melted from the warmth of his breath. Bentley adjusted his methods. He caught falling snow on a black velvet tray, chose the best crystals, and moved them with a thin wooden splint so his fingers would not warm them. On January 15, 1885, he took the first known photograph of a single snow crystal.\n\nOver the next forty-six years, Bentley photographed more than five thousand snowflakes. He noticed that he never found two that were exactly alike, an idea that became widely known through his work. In 1931, a collection of his photographs was published as a book, and scientists who study weather and crystals still find his images valuable.\n\nThat same winter, Bentley walked home through a blizzard, caught pneumonia, and died. He was remembered by his neighbors, who once had laughed at him, as \"the Snowflake Man.\"",
+  "stem": "Why did Bentley move the crystals with a thin wooden splint?",
+  "choices": [
+   "so he could break them into smaller pieces",
+   "so the warmth of his fingers would not melt them",
+   "so they would stick to the velvet",
+   "because his father told him to"
+  ],
+  "answer": 1,
+  "explanation": "He used the splint \"so his fingers would not warm them.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 4,
+  "passage": "The Snowflake Man\n\nWilson Bentley grew up on a farm in Jericho, Vermont, in the 1870s, where winters were long and snow was everywhere. Most farm families saw snow as a chore to shovel. Bentley saw it as a mystery. When he was a teenager, his mother gave him an old microscope, and he spent hours peering at individual snowflakes, trying to draw them before they melted. The flakes always vanished before he could finish.\n\nBentley became convinced that a camera was the answer. He persuaded his parents to buy him an expensive camera that could be attached to a microscope. His father thought the purchase was a waste of money, and neighbors considered the boy odd for spending winter days in a cold shed instead of working.\n\nFor two years, every attempt failed. The photographs came out blurry, or the flakes melted from the warmth of his breath. Bentley adjusted his methods. He caught falling snow on a black velvet tray, chose the best crystals, and moved them with a thin wooden splint so his fingers would not warm them. On January 15, 1885, he took the first known photograph of a single snow crystal.\n\nOver the next forty-six years, Bentley photographed more than five thousand snowflakes. He noticed that he never found two that were exactly alike, an idea that became widely known through his work. In 1931, a collection of his photographs was published as a book, and scientists who study weather and crystals still find his images valuable.\n\nThat same winter, Bentley walked home through a blizzard, caught pneumonia, and died. He was remembered by his neighbors, who once had laughed at him, as \"the Snowflake Man.\"",
+  "stem": "How does the author develop the idea that Bentley's neighbors changed their view of him?",
+  "choices": [
+   "by explaining how a microscope works",
+   "by listing the number of photographs he took",
+   "by contrasting their early laughter with the nickname they later gave him",
+   "by describing the weather in Vermont"
+  ],
+  "answer": 2,
+  "explanation": "At first neighbors thought him odd, but in the end they remembered him fondly as \"the Snowflake Man.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "For eleven years, Mr. Halvorsen's studio had smelled of rosin and radiator heat, and for eleven years Anya had arrived every Thursday at four o'clock with her violin case knocking against her knees. Now the shelves were half empty, and cardboard boxes stood in a crooked tower by the door.\n\n\"Play me the Bach,\" he said, settling into the chair whose cushion had long ago taken the shape of him. \"Not for a grade. Just once more, for the room.\"\n\nAnya lifted the bow and began. She had performed the piece in competitions, in a recital hall with velvet seats, once even for a judge who had frowned through the entire second movement. But she had never played it the way she did now, slowly, almost carefully, as if each phrase were something she was setting down rather than throwing forward. She noticed things she had always rushed past: a pause where the melody seemed to catch its breath, a low note that hummed against the window glass.\n\nWhen she finished, Mr. Halvorsen did not say anything for a long moment. He had always had something to say. \"Your third finger is flat on the F-sharp.\" \"You are playing at the audience instead of to them.\" Anya waited for the correction.\n\nInstead he took off his glasses and rubbed his eyes. \"Eleven years,\" he said, \"I have been telling you what was wrong. Today I have nothing.\" He laughed, a short, surprised sound. \"I suppose that means my job is finished.\"\n\n\"It doesn't feel finished,\" Anya said.\n\n\"No,\" he agreed. \"It never does. That is how you know it was worth doing.\"\n\nHe stood, slid a thin book of music from the last shelf, and pressed it into her hands. The cover was soft with age, the margins crowded with penciled notes in a handwriting she did not recognize.\n\n\"My teacher's,\" he said. \"Now yours. Add your own notes. Someday you will give it to someone else.\"\n\nAnya walked to the bus stop holding the book against her coat, the case knocking against her knees the way it always had.",
+  "stem": "What is the most likely reason Mr. Halvorsen does not correct Anya after she plays?",
+  "choices": [
+   "He realizes that she has mastered the piece and no longer needs his corrections.",
+   "He is too tired to listen carefully.",
+   "He has forgotten how the piece should sound.",
+   "He is upset that she played the piece too slowly."
+  ],
+  "answer": 0,
+  "explanation": "He says, \"Today I have nothing,\" meaning he finds nothing to fix, and concludes his job is finished."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "For eleven years, Mr. Halvorsen's studio had smelled of rosin and radiator heat, and for eleven years Anya had arrived every Thursday at four o'clock with her violin case knocking against her knees. Now the shelves were half empty, and cardboard boxes stood in a crooked tower by the door.\n\n\"Play me the Bach,\" he said, settling into the chair whose cushion had long ago taken the shape of him. \"Not for a grade. Just once more, for the room.\"\n\nAnya lifted the bow and began. She had performed the piece in competitions, in a recital hall with velvet seats, once even for a judge who had frowned through the entire second movement. But she had never played it the way she did now, slowly, almost carefully, as if each phrase were something she was setting down rather than throwing forward. She noticed things she had always rushed past: a pause where the melody seemed to catch its breath, a low note that hummed against the window glass.\n\nWhen she finished, Mr. Halvorsen did not say anything for a long moment. He had always had something to say. \"Your third finger is flat on the F-sharp.\" \"You are playing at the audience instead of to them.\" Anya waited for the correction.\n\nInstead he took off his glasses and rubbed his eyes. \"Eleven years,\" he said, \"I have been telling you what was wrong. Today I have nothing.\" He laughed, a short, surprised sound. \"I suppose that means my job is finished.\"\n\n\"It doesn't feel finished,\" Anya said.\n\n\"No,\" he agreed. \"It never does. That is how you know it was worth doing.\"\n\nHe stood, slid a thin book of music from the last shelf, and pressed it into her hands. The cover was soft with age, the margins crowded with penciled notes in a handwriting she did not recognize.\n\n\"My teacher's,\" he said. \"Now yours. Add your own notes. Someday you will give it to someone else.\"\n\nAnya walked to the bus stop holding the book against her coat, the case knocking against her knees the way it always had.",
+  "stem": "How does Anya's playing of the Bach differ from her earlier performances?",
+  "choices": [
+   "She plays faster to impress her teacher.",
+   "She plays from memory for the first time.",
+   "She plays slowly and attentively, noticing details she had once rushed past.",
+   "She plays a different version of the piece."
+  ],
+  "answer": 2,
+  "explanation": "The passage says she played \"slowly, almost carefully\" and noticed things \"she had always rushed past.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "For eleven years, Mr. Halvorsen's studio had smelled of rosin and radiator heat, and for eleven years Anya had arrived every Thursday at four o'clock with her violin case knocking against her knees. Now the shelves were half empty, and cardboard boxes stood in a crooked tower by the door.\n\n\"Play me the Bach,\" he said, settling into the chair whose cushion had long ago taken the shape of him. \"Not for a grade. Just once more, for the room.\"\n\nAnya lifted the bow and began. She had performed the piece in competitions, in a recital hall with velvet seats, once even for a judge who had frowned through the entire second movement. But she had never played it the way she did now, slowly, almost carefully, as if each phrase were something she was setting down rather than throwing forward. She noticed things she had always rushed past: a pause where the melody seemed to catch its breath, a low note that hummed against the window glass.\n\nWhen she finished, Mr. Halvorsen did not say anything for a long moment. He had always had something to say. \"Your third finger is flat on the F-sharp.\" \"You are playing at the audience instead of to them.\" Anya waited for the correction.\n\nInstead he took off his glasses and rubbed his eyes. \"Eleven years,\" he said, \"I have been telling you what was wrong. Today I have nothing.\" He laughed, a short, surprised sound. \"I suppose that means my job is finished.\"\n\n\"It doesn't feel finished,\" Anya said.\n\n\"No,\" he agreed. \"It never does. That is how you know it was worth doing.\"\n\nHe stood, slid a thin book of music from the last shelf, and pressed it into her hands. The cover was soft with age, the margins crowded with penciled notes in a handwriting she did not recognize.\n\n\"My teacher's,\" he said. \"Now yours. Add your own notes. Someday you will give it to someone else.\"\n\nAnya walked to the bus stop holding the book against her coat, the case knocking against her knees the way it always had.",
+  "stem": "What does the worn book of music most likely symbolize?",
+  "choices": [
+   "the difficulty of reading old handwriting",
+   "knowledge and care passed from one generation of musicians to the next",
+   "the end of Anya's interest in the violin",
+   "Mr. Halvorsen's wish to keep his music private"
+  ],
+  "answer": 1,
+  "explanation": "The book passed from Halvorsen's teacher to him, then to Anya, who will \"someday give it to someone else.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "The Vanishing Night\n\nFor nearly all of human history, a clear night revealed a sky crowded with stars, and the pale band of the Milky Way arched overhead. Today, by some estimates, roughly a third of humanity, including a large majority of people in North America, cannot see the Milky Way from where they live. The cause is not clouds or smog but something we created deliberately: artificial light.\n\nLight pollution, the excessive or poorly directed use of outdoor lighting, is often dismissed as a minor inconvenience for astronomers. That view badly underestimates its reach. Many living things depend on predictable cycles of light and darkness. Sea turtle hatchlings, which instinctively crawl toward the brightest horizon, have long relied on moonlight reflecting off the ocean to guide them to the water; near brightly lit beaches, many wander inland instead. Migrating birds that navigate by the stars can become disoriented by illuminated buildings, sometimes circling them until they are exhausted. Even in humans, exposure to bright light at night can disrupt the body's production of melatonin, a hormone that helps regulate sleep.\n\nLight pollution also represents waste. Fixtures that scatter light sideways and upward illuminate nothing useful; they simply spend energy, and money, brightening the sky.\n\nUnlike many environmental problems, however, this one has remarkably simple solutions. Shielded fixtures direct light downward, where it is needed. Motion sensors and timers ensure that lights burn only when someone is present. Warmer-colored bulbs scatter less in the atmosphere than harsh blue-white ones. Several towns have adopted such measures and have been certified as \"dark sky communities,\" often while cutting their energy bills.\n\nPerhaps most encouraging, light pollution is reversible almost instantly. A polluted river may take decades to recover, but a night sky begins to return the moment a light is switched off or redirected. The stars, in other words, have not gone anywhere. We have simply drowned them out, and we can choose to let them back in.",
+  "stem": "What is the author's primary purpose in this passage?",
+  "choices": [
+   "to argue that light pollution is a serious but easily solved problem",
+   "to explain how astronomers study the Milky Way",
+   "to describe the life cycle of sea turtles",
+   "to argue that all outdoor lighting should be banned"
+  ],
+  "answer": 0,
+  "explanation": "The author shows that light pollution has wide effects and then emphasizes its \"remarkably simple solutions.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "The Vanishing Night\n\nFor nearly all of human history, a clear night revealed a sky crowded with stars, and the pale band of the Milky Way arched overhead. Today, by some estimates, roughly a third of humanity, including a large majority of people in North America, cannot see the Milky Way from where they live. The cause is not clouds or smog but something we created deliberately: artificial light.\n\nLight pollution, the excessive or poorly directed use of outdoor lighting, is often dismissed as a minor inconvenience for astronomers. That view badly underestimates its reach. Many living things depend on predictable cycles of light and darkness. Sea turtle hatchlings, which instinctively crawl toward the brightest horizon, have long relied on moonlight reflecting off the ocean to guide them to the water; near brightly lit beaches, many wander inland instead. Migrating birds that navigate by the stars can become disoriented by illuminated buildings, sometimes circling them until they are exhausted. Even in humans, exposure to bright light at night can disrupt the body's production of melatonin, a hormone that helps regulate sleep.\n\nLight pollution also represents waste. Fixtures that scatter light sideways and upward illuminate nothing useful; they simply spend energy, and money, brightening the sky.\n\nUnlike many environmental problems, however, this one has remarkably simple solutions. Shielded fixtures direct light downward, where it is needed. Motion sensors and timers ensure that lights burn only when someone is present. Warmer-colored bulbs scatter less in the atmosphere than harsh blue-white ones. Several towns have adopted such measures and have been certified as \"dark sky communities,\" often while cutting their energy bills.\n\nPerhaps most encouraging, light pollution is reversible almost instantly. A polluted river may take decades to recover, but a night sky begins to return the moment a light is switched off or redirected. The stars, in other words, have not gone anywhere. We have simply drowned them out, and we can choose to let them back in.",
+  "stem": "The author mentions sea turtle hatchlings and migrating birds mainly to",
+  "choices": [
+   "compare the navigation skills of two species",
+   "prove that animals prefer bright places",
+   "explain why beaches should be closed at night",
+   "show that light pollution affects living things beyond astronomers' concerns"
+  ],
+  "answer": 3,
+  "explanation": "These examples challenge the view that light pollution is \"a minor inconvenience for astronomers.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "The Vanishing Night\n\nFor nearly all of human history, a clear night revealed a sky crowded with stars, and the pale band of the Milky Way arched overhead. Today, by some estimates, roughly a third of humanity, including a large majority of people in North America, cannot see the Milky Way from where they live. The cause is not clouds or smog but something we created deliberately: artificial light.\n\nLight pollution, the excessive or poorly directed use of outdoor lighting, is often dismissed as a minor inconvenience for astronomers. That view badly underestimates its reach. Many living things depend on predictable cycles of light and darkness. Sea turtle hatchlings, which instinctively crawl toward the brightest horizon, have long relied on moonlight reflecting off the ocean to guide them to the water; near brightly lit beaches, many wander inland instead. Migrating birds that navigate by the stars can become disoriented by illuminated buildings, sometimes circling them until they are exhausted. Even in humans, exposure to bright light at night can disrupt the body's production of melatonin, a hormone that helps regulate sleep.\n\nLight pollution also represents waste. Fixtures that scatter light sideways and upward illuminate nothing useful; they simply spend energy, and money, brightening the sky.\n\nUnlike many environmental problems, however, this one has remarkably simple solutions. Shielded fixtures direct light downward, where it is needed. Motion sensors and timers ensure that lights burn only when someone is present. Warmer-colored bulbs scatter less in the atmosphere than harsh blue-white ones. Several towns have adopted such measures and have been certified as \"dark sky communities,\" often while cutting their energy bills.\n\nPerhaps most encouraging, light pollution is reversible almost instantly. A polluted river may take decades to recover, but a night sky begins to return the moment a light is switched off or redirected. The stars, in other words, have not gone anywhere. We have simply drowned them out, and we can choose to let them back in.",
+  "stem": "How does the comparison to a polluted river support the author's argument?",
+  "choices": [
+   "It explains how water reflects artificial light.",
+   "It suggests that light pollution is impossible to fix.",
+   "It highlights how quickly light pollution can be reversed compared with other kinds of pollution.",
+   "It shows that rivers are more polluted than the sky."
+  ],
+  "answer": 2,
+  "explanation": "A river \"may take decades to recover,\" but the night sky \"begins to return the moment a light is switched off.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "The Day of Two Noons\n\nBefore the 1880s, Americans set their clocks by the sun. In each town, noon was the moment the sun stood highest in the sky, which meant that noon in Boston arrived several minutes before noon in New York and about a quarter of an hour before noon in Philadelphia. For centuries this system, known as local solar time, worked perfectly well. A farmer had little reason to care what time it was two hundred miles away.\n\nThe railroads changed that. As tracks stretched across the continent, each railroad kept its own time, usually the local time of its headquarters city. By some counts there were more than fifty different railroad times in use across the country. A traveler changing trains might face a station with several clocks on the wall, each showing a different hour. Schedules were bewildering, and confusion over timing contributed to dangerous situations on shared tracks.\n\nGovernment officials debated reforms, but it was the railroads themselves that finally acted. Railroad managers agreed to divide the country into four time zones, each roughly fifteen degrees of longitude wide, with every clock in a zone set to the same hour. On November 18, 1883, at noon in each new zone, station clocks were reset. In cities east of a zone's central line, clocks had to be turned back, and residents experienced noon twice, once by the sun and once by the new standard. Newspapers called it \"the day of two noons.\"\n\nNot everyone welcomed the change. Some critics complained that private companies had no right to dictate the time to the public, and a few cities stubbornly kept their local time for years. Yet the convenience of a shared standard proved hard to resist. Most Americans quickly adapted to railroad time, and in 1918 Congress made the zones official by law.\n\nToday we rarely think about time zones at all, which is perhaps the best evidence of the system's success. A solution to a nineteenth-century transportation problem quietly became the framework for modern life.",
+  "stem": "Why did local solar time become a problem in the 1880s?",
+  "choices": [
+   "Farmers needed more accurate clocks for planting.",
+   "Cities began to disagree about when the sun was highest.",
+   "Railroads connected distant places, so differences in local time created confusion.",
+   "Congress passed a law requiring a single national time."
+  ],
+  "answer": 2,
+  "explanation": "The passage says \"the railroads changed that,\" because travel between towns made each town's different noon confusing."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "The Day of Two Noons\n\nBefore the 1880s, Americans set their clocks by the sun. In each town, noon was the moment the sun stood highest in the sky, which meant that noon in Boston arrived several minutes before noon in New York and about a quarter of an hour before noon in Philadelphia. For centuries this system, known as local solar time, worked perfectly well. A farmer had little reason to care what time it was two hundred miles away.\n\nThe railroads changed that. As tracks stretched across the continent, each railroad kept its own time, usually the local time of its headquarters city. By some counts there were more than fifty different railroad times in use across the country. A traveler changing trains might face a station with several clocks on the wall, each showing a different hour. Schedules were bewildering, and confusion over timing contributed to dangerous situations on shared tracks.\n\nGovernment officials debated reforms, but it was the railroads themselves that finally acted. Railroad managers agreed to divide the country into four time zones, each roughly fifteen degrees of longitude wide, with every clock in a zone set to the same hour. On November 18, 1883, at noon in each new zone, station clocks were reset. In cities east of a zone's central line, clocks had to be turned back, and residents experienced noon twice, once by the sun and once by the new standard. Newspapers called it \"the day of two noons.\"\n\nNot everyone welcomed the change. Some critics complained that private companies had no right to dictate the time to the public, and a few cities stubbornly kept their local time for years. Yet the convenience of a shared standard proved hard to resist. Most Americans quickly adapted to railroad time, and in 1918 Congress made the zones official by law.\n\nToday we rarely think about time zones at all, which is perhaps the best evidence of the system's success. A solution to a nineteenth-century transportation problem quietly became the framework for modern life.",
+  "stem": "Based on the passage, why did people in some cities experience \"two noons\" on November 18, 1883?",
+  "choices": [
+   "They refused to reset their clocks.",
+   "They followed two different railroads.",
+   "The sun rose twice in those cities.",
+   "Their clocks were set back at noon, so the hour of noon was repeated."
+  ],
+  "answer": 3,
+  "explanation": "East of a zone's central line, clocks were turned back at noon, so residents lived through noon a second time."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "The Day of Two Noons\n\nBefore the 1880s, Americans set their clocks by the sun. In each town, noon was the moment the sun stood highest in the sky, which meant that noon in Boston arrived several minutes before noon in New York and about a quarter of an hour before noon in Philadelphia. For centuries this system, known as local solar time, worked perfectly well. A farmer had little reason to care what time it was two hundred miles away.\n\nThe railroads changed that. As tracks stretched across the continent, each railroad kept its own time, usually the local time of its headquarters city. By some counts there were more than fifty different railroad times in use across the country. A traveler changing trains might face a station with several clocks on the wall, each showing a different hour. Schedules were bewildering, and confusion over timing contributed to dangerous situations on shared tracks.\n\nGovernment officials debated reforms, but it was the railroads themselves that finally acted. Railroad managers agreed to divide the country into four time zones, each roughly fifteen degrees of longitude wide, with every clock in a zone set to the same hour. On November 18, 1883, at noon in each new zone, station clocks were reset. In cities east of a zone's central line, clocks had to be turned back, and residents experienced noon twice, once by the sun and once by the new standard. Newspapers called it \"the day of two noons.\"\n\nNot everyone welcomed the change. Some critics complained that private companies had no right to dictate the time to the public, and a few cities stubbornly kept their local time for years. Yet the convenience of a shared standard proved hard to resist. Most Americans quickly adapted to railroad time, and in 1918 Congress made the zones official by law.\n\nToday we rarely think about time zones at all, which is perhaps the best evidence of the system's success. A solution to a nineteenth-century transportation problem quietly became the framework for modern life.",
+  "stem": "What does the final paragraph suggest about the time zone system?",
+  "choices": [
+   "Its success is shown by how little people notice it today.",
+   "It solved problems for farmers but not for railroads.",
+   "It is no longer used in modern life.",
+   "It was unpopular until very recently."
+  ],
+  "answer": 0,
+  "explanation": "The author says that rarely thinking about time zones \"is perhaps the best evidence of the system's success.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "In Defense of Boredom\n\nWe have become extraordinarily efficient at eliminating boredom. A wait at the dentist's office, a ride on the bus, even the thirty seconds before a microwave beeps can now be filled instantly with videos, games, and messages. Most of us would consider this progress. After all, who wants to be bored?\n\nYet there is reason to suspect that in banishing boredom, we may be losing something valuable. Boredom is uncomfortable precisely because it is a signal: it tells us that our current situation is not engaging us, and it pushes us to seek something better. Historically, that push has been productive. A bored child with nothing but a cardboard box invents a spaceship. A bored adult on a long walk finally works out the problem that has nagged at her for weeks.\n\nResearchers who study creativity have offered some support for this idea. In several experiments, participants who first completed a deliberately dull task, such as copying numbers from a phone book, later generated more inventive ideas on a creative challenge than participants who had not been bored. The findings are preliminary, and boredom is hardly a guaranteed path to genius. Still, the results suggest that the restless, wandering state of mind we work so hard to avoid may be where new connections form.\n\nThe problem with constant stimulation is not that screens are harmful in themselves. It is that they answer boredom's signal before we have a chance to hear it. Every time we reach for a phone the instant we feel restless, we trade a moment of discomfort for a moment of distraction, and we never discover what our own minds might have produced.\n\nNone of this means we should seek out tedium for its own sake. But we might occasionally let an empty moment stay empty. Leave the phone in your pocket on the bus. Stare out the window. Let your mind wander somewhere unplanned. You may find that boredom, given a little room, has something to say.",
+  "stem": "Which statement best summarizes the author's central argument?",
+  "choices": [
+   "Children are more creative than adults.",
+   "Allowing ourselves to be bored occasionally may encourage creativity and reflection.",
+   "Boredom is a guaranteed path to genius.",
+   "Screens are harmful and should be avoided completely."
+  ],
+  "answer": 1,
+  "explanation": "The author argues that letting \"an empty moment stay empty\" may let the mind produce new ideas."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "In Defense of Boredom\n\nWe have become extraordinarily efficient at eliminating boredom. A wait at the dentist's office, a ride on the bus, even the thirty seconds before a microwave beeps can now be filled instantly with videos, games, and messages. Most of us would consider this progress. After all, who wants to be bored?\n\nYet there is reason to suspect that in banishing boredom, we may be losing something valuable. Boredom is uncomfortable precisely because it is a signal: it tells us that our current situation is not engaging us, and it pushes us to seek something better. Historically, that push has been productive. A bored child with nothing but a cardboard box invents a spaceship. A bored adult on a long walk finally works out the problem that has nagged at her for weeks.\n\nResearchers who study creativity have offered some support for this idea. In several experiments, participants who first completed a deliberately dull task, such as copying numbers from a phone book, later generated more inventive ideas on a creative challenge than participants who had not been bored. The findings are preliminary, and boredom is hardly a guaranteed path to genius. Still, the results suggest that the restless, wandering state of mind we work so hard to avoid may be where new connections form.\n\nThe problem with constant stimulation is not that screens are harmful in themselves. It is that they answer boredom's signal before we have a chance to hear it. Every time we reach for a phone the instant we feel restless, we trade a moment of discomfort for a moment of distraction, and we never discover what our own minds might have produced.\n\nNone of this means we should seek out tedium for its own sake. But we might occasionally let an empty moment stay empty. Leave the phone in your pocket on the bus. Stare out the window. Let your mind wander somewhere unplanned. You may find that boredom, given a little room, has something to say.",
+  "stem": "Why does the author describe the research findings as \"preliminary\"?",
+  "choices": [
+   "to show that the experiments are outdated",
+   "to suggest that the research was poorly done",
+   "to prove that boredom always leads to creativity",
+   "to acknowledge that the evidence is limited and not yet conclusive"
+  ],
+  "answer": 3,
+  "explanation": "By calling the findings preliminary and noting boredom is \"hardly a guaranteed path to genius,\" the author qualifies the claim."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "In Defense of Boredom\n\nWe have become extraordinarily efficient at eliminating boredom. A wait at the dentist's office, a ride on the bus, even the thirty seconds before a microwave beeps can now be filled instantly with videos, games, and messages. Most of us would consider this progress. After all, who wants to be bored?\n\nYet there is reason to suspect that in banishing boredom, we may be losing something valuable. Boredom is uncomfortable precisely because it is a signal: it tells us that our current situation is not engaging us, and it pushes us to seek something better. Historically, that push has been productive. A bored child with nothing but a cardboard box invents a spaceship. A bored adult on a long walk finally works out the problem that has nagged at her for weeks.\n\nResearchers who study creativity have offered some support for this idea. In several experiments, participants who first completed a deliberately dull task, such as copying numbers from a phone book, later generated more inventive ideas on a creative challenge than participants who had not been bored. The findings are preliminary, and boredom is hardly a guaranteed path to genius. Still, the results suggest that the restless, wandering state of mind we work so hard to avoid may be where new connections form.\n\nThe problem with constant stimulation is not that screens are harmful in themselves. It is that they answer boredom's signal before we have a chance to hear it. Every time we reach for a phone the instant we feel restless, we trade a moment of discomfort for a moment of distraction, and we never discover what our own minds might have produced.\n\nNone of this means we should seek out tedium for its own sake. But we might occasionally let an empty moment stay empty. Leave the phone in your pocket on the bus. Stare out the window. Let your mind wander somewhere unplanned. You may find that boredom, given a little room, has something to say.",
+  "stem": "According to the author, what is the real problem with constant stimulation?",
+  "choices": [
+   "It causes people to forget how to read.",
+   "It makes people too efficient at their jobs.",
+   "Screens are harmful in themselves.",
+   "It answers boredom's signal before we have a chance to respond to it ourselves."
+  ],
+  "answer": 3,
+  "explanation": "The author says screens \"answer boredom's signal before we have a chance to hear it.\""
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "Ferry at Dusk\n\nThe last ferry shoulders off from the pier,\nits engine a low hymn beneath our shoes,\nand the city loosens behind us, gear by gear,\nits towers turning from gold to bruise.\n\nCommuters lean on the rail in their tired coats,\nties unknotted, phones gone dark in their palms;\nno one speaks. The gulls ride the wake like notes\non a staff that keeps erasing its psalms.\n\nHalfway across, the water forgets\nwhich shore it belongs to; the lights on both sides\nhang equally distant, like debts\nno one has asked us yet to repay. The tide\n\npulls at the hull with a patient hand.\nFor twelve minutes we belong to no one,\nneither the office nor the waiting land,\nsuspended between what's finished and what's begun.\n\nThen the far dock rises, ropes are thrown,\na horn says home, and we gather our things,\nand each of us steps off, again alone,\ncarrying the quiet the crossing brings.",
+  "stem": "What does the phrase \"its towers turning from gold to bruise\" most likely describe?",
+  "choices": [
+   "city lights being switched on one by one",
+   "buildings being damaged in a storm",
+   "the city buildings darkening as the sun sets",
+   "the ferry passengers becoming injured"
+  ],
+  "answer": 2,
+  "explanation": "At dusk, sunlit towers shift from gold to dark purple-blue, the color of a bruise."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "Ferry at Dusk\n\nThe last ferry shoulders off from the pier,\nits engine a low hymn beneath our shoes,\nand the city loosens behind us, gear by gear,\nits towers turning from gold to bruise.\n\nCommuters lean on the rail in their tired coats,\nties unknotted, phones gone dark in their palms;\nno one speaks. The gulls ride the wake like notes\non a staff that keeps erasing its psalms.\n\nHalfway across, the water forgets\nwhich shore it belongs to; the lights on both sides\nhang equally distant, like debts\nno one has asked us yet to repay. The tide\n\npulls at the hull with a patient hand.\nFor twelve minutes we belong to no one,\nneither the office nor the waiting land,\nsuspended between what's finished and what's begun.\n\nThen the far dock rises, ropes are thrown,\na horn says home, and we gather our things,\nand each of us steps off, again alone,\ncarrying the quiet the crossing brings.",
+  "stem": "In the fourth stanza, the speaker suggests that during the crossing the passengers",
+  "choices": [
+   "are unsure which ferry they boarded",
+   "feel briefly free from the demands of both work and home",
+   "regret leaving the city",
+   "are anxious to reach the far shore"
+  ],
+  "answer": 1,
+  "explanation": "\"We belong to no one, / neither the office nor the waiting land\" shows a pause between obligations."
+ },
+ {
+  "exam_type": "MAP",
+  "section": "reading",
+  "difficulty": 5,
+  "passage": "Ferry at Dusk\n\nThe last ferry shoulders off from the pier,\nits engine a low hymn beneath our shoes,\nand the city loosens behind us, gear by gear,\nits towers turning from gold to bruise.\n\nCommuters lean on the rail in their tired coats,\nties unknotted, phones gone dark in their palms;\nno one speaks. The gulls ride the wake like notes\non a staff that keeps erasing its psalms.\n\nHalfway across, the water forgets\nwhich shore it belongs to; the lights on both sides\nhang equally distant, like debts\nno one has asked us yet to repay. The tide\n\npulls at the hull with a patient hand.\nFor twelve minutes we belong to no one,\nneither the office nor the waiting land,\nsuspended between what's finished and what's begun.\n\nThen the far dock rises, ropes are thrown,\na horn says home, and we gather our things,\nand each of us steps off, again alone,\ncarrying the quiet the crossing brings.",
+  "stem": "Which statement best describes the overall mood of the poem?",
+  "choices": [
+   "quiet and reflective",
+   "joyful and celebratory",
+   "tense and fearful",
+   "angry and bitter"
+  ],
+  "answer": 0,
+  "explanation": "Images of silence, a \"low hymn,\" and \"the quiet the crossing brings\" create a calm, thoughtful mood."
+ }
+]

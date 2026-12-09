@@ -1,0 +1,1877 @@
+[
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "In the number 47,382.16, which digit is in the hundreds place?",
+  "choices": [
+   "3",
+   "8",
+   "7",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Reading left of the decimal point: 2 is in the ones place, 8 in the tens, and 3 in the hundreds place."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 6,847.39 rounded to the nearest hundred?",
+  "choices": [
+   "6,847.4",
+   "6,900",
+   "6,850",
+   "6,800"
+  ],
+  "answer": 3,
+  "explanation": "The tens digit is 4, which is less than 5, so 6,847.39 rounds down to 6,800."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which of the following is a prime number?",
+  "choices": [
+   "63",
+   "57",
+   "59",
+   "51"
+  ],
+  "answer": 2,
+  "explanation": "51 = 3 × 17, 57 = 3 × 19, and 63 = 7 × 9, but 59 has no factors other than 1 and itself."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the greatest common factor of 36 and 60?",
+  "choices": [
+   "180",
+   "12",
+   "4",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "36 = 2² × 3² and 60 = 2² × 3 × 5, so the GCF is 2² × 3 = 12."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the least common multiple of 8 and 12?",
+  "choices": [
+   "4",
+   "24",
+   "96",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "Multiples of 12 are 12, 24, …; 24 is the first one that 8 also divides, so the LCM is 24."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "3/4 + 2/3 =",
+  "choices": [
+   "1 5/12",
+   "5/7",
+   "5/12",
+   "1 1/12"
+  ],
+  "answer": 0,
+  "explanation": "With a common denominator of 12: 9/12 + 8/12 = 17/12 = 1 5/12."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which fraction in lowest terms is equal to 0.45?",
+  "choices": [
+   "45/10",
+   "4/5",
+   "9/25",
+   "9/20"
+  ],
+  "answer": 3,
+  "explanation": "0.45 = 45/100, and dividing both parts by 5 gives 9/20."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 30% of 80?",
+  "choices": [
+   "26",
+   "240",
+   "24",
+   "2.4"
+  ],
+  "answer": 2,
+  "explanation": "30% of 80 = 0.30 × 80 = 24."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the perimeter of the rectangle shown?",
+  "choices": [
+   "37 cm",
+   "126 cm",
+   "46 cm",
+   "23 cm"
+  ],
+  "answer": 2,
+  "explanation": "Perimeter = 2 × (14 + 9) = 2 × 23 = 46 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"320\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,25 280,25 280,175 40,175\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"160\" y=\"198\" text-anchor=\"middle\">14 cm</text><text x=\"30\" y=\"104\" text-anchor=\"end\">9 cm</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the area of the triangle shown?",
+  "choices": [
+   "70 square inches",
+   "35 square inches",
+   "17 square inches",
+   "34 square inches"
+  ],
+  "answer": 1,
+  "explanation": "Area = ½ × base × height = ½ × 10 × 7 = 35 square inches.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,165 280,165 190,30\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"165\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"178,165 178,153 190,153\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"160\" y=\"188\" text-anchor=\"middle\">10 in</text><text x=\"198\" y=\"105\" text-anchor=\"start\">7 in</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Maria buys 3 notebooks that cost $2.35 each. She pays with a $10 bill. How much change should she receive?",
+  "choices": [
+   "$2.95",
+   "$7.05",
+   "$7.65",
+   "$3.95"
+  ],
+  "answer": 0,
+  "explanation": "3 × $2.35 = $7.05, and $10.00 − $7.05 = $2.95."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The ratio of boys to girls in a class of 40 students is 3 : 5. How many girls are in the class?",
+  "choices": [
+   "24",
+   "15",
+   "8",
+   "25"
+  ],
+  "answer": 3,
+  "explanation": "There are 3 + 5 = 8 equal parts, each worth 40 ÷ 8 = 5 students, so there are 5 × 5 = 25 girls."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "4 + 6 × 3 − 8 ÷ 2 =",
+  "choices": [
+   "13",
+   "11",
+   "26",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "Multiply and divide first: 4 + 18 − 4 = 18."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "If x + 17 = 42, what is the value of x?",
+  "choices": [
+   "59",
+   "35",
+   "25",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "Subtract 17 from both sides: x = 42 − 17 = 25."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the mean (average) of 12, 15, 9, 20, and 14?",
+  "choices": [
+   "11",
+   "14",
+   "70",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "The sum is 70, and 70 ÷ 5 = 14."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "How many inches are in 3.5 feet?",
+  "choices": [
+   "42",
+   "38",
+   "45",
+   "35"
+  ],
+  "answer": 0,
+  "explanation": "There are 12 inches in a foot, so 3.5 × 12 = 42 inches."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the reciprocal of 2 3/5?",
+  "choices": [
+   "5/13",
+   "5/2",
+   "3/2",
+   "13/5"
+  ],
+  "answer": 0,
+  "explanation": "2 3/5 = 13/5, so its reciprocal is 5/13."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which of the following has the greatest value?",
+  "choices": [
+   "0.61",
+   "0.6",
+   "0.59",
+   "5/8"
+  ],
+  "answer": 3,
+  "explanation": "5/8 = 0.625, which is greater than 0.61, 0.6, and 0.59."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the measure of an angle that is supplementary to a 68° angle?",
+  "choices": [
+   "292°",
+   "102°",
+   "112°",
+   "22°"
+  ],
+  "answer": 2,
+  "explanation": "Supplementary angles add to 180°, so the angle is 180° − 68° = 112°."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "The graph shows how many books Leo's class borrowed from the library each month. How many more books were borrowed in April than in May?",
+  "choices": [
+   "42",
+   "24",
+   "60",
+   "18"
+  ],
+  "answer": 1,
+  "explanation": "About 42 books were borrowed in April and 18 in May, so 42 − 18 = 24 more.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 215\" width=\"390\" height=\"215\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"55\" y1=\"185\" x2=\"375\" y2=\"185\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"47\" y=\"190\" text-anchor=\"end\">0</text><line x1=\"55\" y1=\"149\" x2=\"375\" y2=\"149\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"47\" y=\"154\" text-anchor=\"end\">12</text><line x1=\"55\" y1=\"113\" x2=\"375\" y2=\"113\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"47\" y=\"118\" text-anchor=\"end\">24</text><line x1=\"55\" y1=\"77\" x2=\"375\" y2=\"77\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"47\" y=\"82\" text-anchor=\"end\">36</text><line x1=\"55\" y1=\"41\" x2=\"375\" y2=\"41\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"47\" y=\"46\" text-anchor=\"end\">48</text><rect x=\"73\" y=\"113\" width=\"38\" height=\"72\" fill=\"#0a1f44\"/><text x=\"92\" y=\"205\" text-anchor=\"middle\">Jan</text><rect x=\"135\" y=\"77\" width=\"38\" height=\"108\" fill=\"#0a1f44\"/><text x=\"154\" y=\"205\" text-anchor=\"middle\">Feb</text><rect x=\"197\" y=\"95\" width=\"38\" height=\"90\" fill=\"#0a1f44\"/><text x=\"216\" y=\"205\" text-anchor=\"middle\">Mar</text><rect x=\"259\" y=\"59\" width=\"38\" height=\"126\" fill=\"#b31942\"/><text x=\"278\" y=\"205\" text-anchor=\"middle\">Apr</text><rect x=\"321\" y=\"131\" width=\"38\" height=\"54\" fill=\"#b31942\"/><text x=\"340\" y=\"205\" text-anchor=\"middle\">May</text><line x1=\"55\" y1=\"185\" x2=\"375\" y2=\"185\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"55\" y1=\"185\" x2=\"55\" y2=\"30\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"215\" y=\"20\" text-anchor=\"middle\">Books Borrowed Each Month</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A store sells 6 pens for $4.50. At the same price per pen, how much would 10 pens cost?",
+  "choices": [
+   "$0.75",
+   "$7.50",
+   "$6.50",
+   "$9.00"
+  ],
+  "answer": 1,
+  "explanation": "Each pen costs $4.50 ÷ 6 = $0.75, so 10 pens cost $7.50."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "√144 + 5² =",
+  "choices": [
+   "37",
+   "82",
+   "169",
+   "22"
+  ],
+  "answer": 0,
+  "explanation": "√144 = 12 and 5² = 25, so the sum is 37."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "−7 + 12 − (−3) =",
+  "choices": [
+   "-2",
+   "22",
+   "2",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "−7 + 12 = 5, and subtracting −3 is the same as adding 3, so the result is 8."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which of the following is 45,000 written in scientific notation?",
+  "choices": [
+   "0.45 × 10⁵",
+   "45 × 10³",
+   "4.5 × 10⁴",
+   "4.5 × 10³"
+  ],
+  "answer": 2,
+  "explanation": "Move the decimal point 4 places left to get a number between 1 and 10: 45,000 = 4.5 × 10⁴."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A movie starts at 7:45 p.m. and lasts 2 hours 20 minutes. At what time does it end?",
+  "choices": [
+   "9:65 p.m.",
+   "9:05 p.m.",
+   "10:05 p.m.",
+   "10:25 p.m."
+  ],
+  "answer": 2,
+  "explanation": "7:45 + 2 hours = 9:45, and 20 more minutes is 10:05 p.m.."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the value of 2⁵?",
+  "choices": [
+   "25",
+   "32",
+   "16",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which number is a multiple of both 6 and 9?",
+  "choices": [
+   "54",
+   "42",
+   "60",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "54 = 6 × 9 = 9 × 6, so it is a multiple of both; 42, 48, and 60 are not divisible by 9."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the circumference of the circle shown? (Use the radius given.)",
+  "choices": [
+   "25π m",
+   "20π m",
+   "5π m",
+   "10π m"
+  ],
+  "answer": 3,
+  "explanation": "Circumference = 2πr = 2 × π × 5 = 10π meters.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"300\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"150\" cy=\"110\" r=\"85\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"#0a1f44\"/><line x1=\"150\" y1=\"110\" x2=\"235\" y2=\"110\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"192\" y=\"102\" text-anchor=\"middle\">5 m</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What number is represented by point P on the number line?",
+  "choices": [
+   "2 1/2",
+   "3 1/4",
+   "2.3",
+   "2 3/4"
+  ],
+  "answer": 3,
+  "explanation": "Each unit is split into 4 equal parts, and P is 3 parts past 2, so P = 2 3/4.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 92\" width=\"370\" height=\"92\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"25\" y1=\"50\" x2=\"345\" y2=\"50\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"35\" y1=\"38\" x2=\"35\" y2=\"62\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"35\" y=\"82\" text-anchor=\"middle\">0</text><line x1=\"60\" y1=\"43\" x2=\"60\" y2=\"57\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"85\" y1=\"43\" x2=\"85\" y2=\"57\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"110\" y1=\"43\" x2=\"110\" y2=\"57\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"135\" y1=\"38\" x2=\"135\" y2=\"62\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"135\" y=\"82\" text-anchor=\"middle\">1</text><line x1=\"160\" y1=\"43\" x2=\"160\" y2=\"57\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"185\" y1=\"43\" x2=\"185\" y2=\"57\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"210\" y1=\"43\" x2=\"210\" y2=\"57\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"235\" y1=\"38\" x2=\"235\" y2=\"62\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"235\" y=\"82\" text-anchor=\"middle\">2</text><line x1=\"260\" y1=\"43\" x2=\"260\" y2=\"57\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"285\" y1=\"43\" x2=\"285\" y2=\"57\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"310\" y1=\"43\" x2=\"310\" y2=\"57\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"335\" y1=\"38\" x2=\"335\" y2=\"62\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"335\" y=\"82\" text-anchor=\"middle\">3</text><circle cx=\"310\" cy=\"50\" r=\"7\" fill=\"#b31942\"/><text x=\"310\" y=\"28\" text-anchor=\"middle\">P</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the mode of the data set 4, 7, 3, 7, 9, 2, 7, 5, 3?",
+  "choices": [
+   "9",
+   "5",
+   "7",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "7 appears three times, more often than any other value, so the mode is 7."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A car travels 180 miles in 3 hours. At the same rate, how far will it travel in 5 hours?",
+  "choices": [
+   "240 miles",
+   "300 miles",
+   "108 miles",
+   "360 miles"
+  ],
+  "answer": 1,
+  "explanation": "The rate is 180 ÷ 3 = 60 miles per hour, so in 5 hours it travels 60 × 5 = 300 miles."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "15 is what percent of 60?",
+  "choices": [
+   "25%",
+   "45%",
+   "40%",
+   "15%"
+  ],
+  "answer": 0,
+  "explanation": "15 ÷ 60 = 0.25 = 25%."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the volume of the rectangular box shown?",
+  "choices": [
+   "120 cubic feet",
+   "60 cubic feet",
+   "148 cubic feet",
+   "15 cubic feet"
+  ],
+  "answer": 0,
+  "explanation": "Volume = length × width × height = 6 × 5 × 4 = 120 cubic feet.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,85 220,85 220,195 40,195\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polygon points=\"40,85 110,40 290,40 220,85\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polygon points=\"220,85 290,40 290,150 220,195\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"130\" y=\"217\" text-anchor=\"middle\">6 ft</text><text x=\"32\" y=\"145\" text-anchor=\"end\">4 ft</text><text x=\"265\" y=\"184.5\" text-anchor=\"start\">5 ft</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which expression means \"7 less than twice a number n\"?",
+  "choices": [
+   "7 − 2n",
+   "2n + 7",
+   "2(n − 7)",
+   "2n − 7"
+  ],
+  "answer": 3,
+  "explanation": "\"Twice a number\" is 2n, and \"7 less than\" that means subtract 7: 2n − 7."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which number is divisible by both 3 and 4?",
+  "choices": [
+   "114",
+   "124",
+   "132",
+   "142"
+  ],
+  "answer": 2,
+  "explanation": "A number divisible by 3 and 4 is divisible by 12; 132 = 12 × 11."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "0.3 × 0.02 =",
+  "choices": [
+   "0.6",
+   "0.006",
+   "0.0006",
+   "0.06"
+  ],
+  "answer": 1,
+  "explanation": "3 × 2 = 6, and the factors have 1 + 2 = 3 decimal places in all, so the product is 0.006."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is 2/5 of 35?",
+  "choices": [
+   "21",
+   "14",
+   "7",
+   "87.5"
+  ],
+  "answer": 1,
+  "explanation": "35 ÷ 5 = 7, and 7 × 2 = 14."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "A recipe uses 2 cups of flour to make 12 muffins. How many cups of flour are needed to make 30 muffins?",
+  "choices": [
+   "5",
+   "2.5",
+   "6",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "30 muffins is 30 ÷ 12 = 2.5 batches, and 2.5 × 2 = 5 cups."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "In the triangle shown, what is the value of x?",
+  "choices": [
+   "47",
+   "67",
+   "123",
+   "57"
+  ],
+  "answer": 3,
+  "explanation": "The angles of a triangle add to 180°, so x = 180 − 52 − 71 = 57.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 255\" width=\"290\" height=\"255\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"30,230 250,230 182.7,34.6\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"68\" y=\"222\" text-anchor=\"middle\">52°</text><text x=\"220\" y=\"222\" text-anchor=\"middle\">71°</text><text x=\"182.7\" y=\"68.6\" text-anchor=\"middle\">x°</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "What is the median of the data set 13, 8, 21, 17, 10, 25, 16?",
+  "choices": [
+   "13",
+   "15.7",
+   "16",
+   "17"
+  ],
+  "answer": 2,
+  "explanation": "In order: 8, 10, 13, 16, 17, 21, 25. The middle (4th) value is 16."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "(18 − 6) ÷ 3 × 2 =",
+  "choices": [
+   "16",
+   "6",
+   "8",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "18 − 6 = 12; then working left to right, 12 ÷ 3 = 4 and 4 × 2 = 8."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which percent is equal to 7/8?",
+  "choices": [
+   "87%",
+   "87.5%",
+   "8.75%",
+   "78%"
+  ],
+  "answer": 1,
+  "explanation": "7 ÷ 8 = 0.875, which is 87.5%."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "Which property is shown by the equation 8 + 15 = 15 + 8?",
+  "choices": [
+   "Commutative property of addition",
+   "Distributive property",
+   "Associative property of addition",
+   "Identity property of addition"
+  ],
+  "answer": 0,
+  "explanation": "Changing the order of the addends without changing the sum is the commutative property of addition."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 1,
+  "stem": "1.25 + 0.8 + 3.06 =",
+  "choices": [
+   "4.11",
+   "5.02",
+   "4.39",
+   "5.11"
+  ],
+  "answer": 3,
+  "explanation": "Line up the decimal points: 1.25 + 0.80 + 3.06 = 5.11."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "If 5x − 8 = 27, what is the value of x?",
+  "choices": [
+   "4",
+   "3.8",
+   "35",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "Add 8 to both sides to get 5x = 35, then divide by 5: x = 7."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The number of members in a chess club grew from 40 to 52. What was the percent increase?",
+  "choices": [
+   "25%",
+   "23%",
+   "30%",
+   "12%"
+  ],
+  "answer": 2,
+  "explanation": "The increase is 12, and 12 ÷ 40 = 0.30 = 30%."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A jacket regularly priced at $60 is on sale for 25% off. A sales tax of 8% is then added to the sale price. What is the total cost?",
+  "choices": [
+   "$50.40",
+   "$48.60",
+   "$49.80",
+   "$45.00"
+  ],
+  "answer": 1,
+  "explanation": "The sale price is $60 × 0.75 = $45.00, and with tax it is $45.00 × 1.08 = $48.60."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "All angles in the figure are right angles. What is the area of the figure?",
+  "choices": [
+   "68 m²",
+   "72 m²",
+   "80 m²",
+   "58 m²"
+  ],
+  "answer": 0,
+  "explanation": "Split it into a 10 × 5 rectangle (50 m²) and a 6 × 3 rectangle (18 m²) on top: 50 + 18 = 68 m².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,215 280,215 280,95 184,95 184,23 40,23\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"160\" y=\"235\" text-anchor=\"middle\">10 m</text><text x=\"32\" y=\"124\" text-anchor=\"end\">8 m</text><text x=\"288\" y=\"160\" text-anchor=\"start\">5 m</text><text x=\"112\" y=\"15\" text-anchor=\"middle\">6 m</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the area of a circle with a diameter of 12 inches?",
+  "choices": [
+   "36π square inches",
+   "24π square inches",
+   "144π square inches",
+   "12π square inches"
+  ],
+  "answer": 0,
+  "explanation": "The radius is 6 inches, so the area is π × 6² = 36π square inches."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the length of the hypotenuse of the right triangle shown?",
+  "choices": [
+   "13 ft",
+   "21 ft",
+   "10.5 ft",
+   "15 ft"
+  ],
+  "answer": 3,
+  "explanation": "By the Pythagorean theorem, 9² + 12² = 81 + 144 = 225, and √225 = 15 ft.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"50,190 290,190 50,30\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polyline points=\"62,190 62,178 50,178\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"170\" y=\"212\" text-anchor=\"middle\">12 ft</text><text x=\"40\" y=\"115\" text-anchor=\"end\">9 ft</text><text x=\"185\" y=\"100\" text-anchor=\"start\" font-weight=\"bold\">?</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A bag holds 4 red, 6 blue, and 5 green marbles. If one marble is chosen at random, what is the probability that it is NOT blue?",
+  "choices": [
+   "2/5",
+   "1/3",
+   "3/5",
+   "9/10"
+  ],
+  "answer": 2,
+  "explanation": "9 of the 15 marbles are not blue, and 9/15 = 3/5."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "On a map, 1 inch represents 25 miles. Two towns are 3.4 inches apart on the map. What is the actual distance between them?",
+  "choices": [
+   "8.5 miles",
+   "85 miles",
+   "28.4 miles",
+   "75 miles"
+  ],
+  "answer": 1,
+  "explanation": "3.4 × 25 = 85 miles."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "How much simple interest is earned on $800 at an annual rate of 4.5% for 3 years?",
+  "choices": [
+   "$36.00",
+   "$108.00",
+   "$1,080.00",
+   "$908.00"
+  ],
+  "answer": 1,
+  "explanation": "Interest = principal × rate × time = $800 × 0.045 × 3 = $108.00."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "3⁴ ÷ 3² × 3 =",
+  "choices": [
+   "27",
+   "81",
+   "3",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "3⁴ ÷ 3² = 3² = 9, and 9 × 3 = 27."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "(3 × 10⁴)(2.5 × 10³) =",
+  "choices": [
+   "7.5 × 10¹",
+   "5.5 × 10⁷",
+   "7.5 × 10¹²",
+   "7.5 × 10⁷"
+  ],
+  "answer": 3,
+  "explanation": "Multiply 3 × 2.5 = 7.5 and add exponents 4 + 3 = 7: 7.5 × 10⁷."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Priya's first three test scores were 84, 90, and 78. What score does she need on the fourth test to have an average of exactly 85?",
+  "choices": [
+   "85",
+   "92",
+   "88",
+   "86"
+  ],
+  "answer": 2,
+  "explanation": "She needs a total of 4 × 85 = 340 points; 340 − 252 = 88."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The sum of three consecutive integers is 87. What is the largest of the three integers?",
+  "choices": [
+   "29",
+   "28",
+   "30",
+   "31"
+  ],
+  "answer": 2,
+  "explanation": "The middle integer is 87 ÷ 3 = 29, so the integers are 28, 29, 30 and the largest is 30."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which inequality is equivalent to 4x + 3 > 23?",
+  "choices": [
+   "x > 6.5",
+   "x > 5",
+   "x < 5",
+   "x > 20"
+  ],
+  "answer": 1,
+  "explanation": "Subtract 3: 4x > 20. Divide by 4: x > 5."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the slope of the line that passes through the points (2, 3) and (6, 11)?",
+  "choices": [
+   "2",
+   "1/2",
+   "-2",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "Slope = (11 − 3) ÷ (6 − 2) = 8 ÷ 4 = 2."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "If a = −3 and b = 4, what is the value of a² − 2ab?",
+  "choices": [
+   "-15",
+   "15",
+   "-33",
+   "33"
+  ],
+  "answer": 3,
+  "explanation": "a² = 9 and −2ab = −2(−3)(4) = 24, so the value is 9 + 24 = 33."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which expression is equivalent to 3(2x − 4) − (x − 5)?",
+  "choices": [
+   "5x − 17",
+   "7x − 7",
+   "5x − 9",
+   "5x − 7"
+  ],
+  "answer": 3,
+  "explanation": "3(2x − 4) = 6x − 12, and −(x − 5) = −x + 5, so the sum is 5x − 7."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "In the figure, line ℓ is parallel to line m, and they are cut by a transversal. What is the measure of the angle labeled (4x + 10)°?",
+  "choices": [
+   "110°",
+   "50°",
+   "130°",
+   "30°"
+  ],
+  "answer": 2,
+  "explanation": "The marked angles are alternate interior angles, so 4x + 10 = 6x − 50, giving x = 30 and an angle of 4(30) + 10 = 130°.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 210\" width=\"370\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"20\" y1=\"60\" x2=\"340\" y2=\"60\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"20\" y1=\"150\" x2=\"340\" y2=\"150\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"100\" y1=\"200\" x2=\"260\" y2=\"10\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"350\" y=\"65\" text-anchor=\"start\">ℓ</text><text x=\"350\" y=\"155\" text-anchor=\"start\">m</text><text x=\"332\" y=\"51\" text-anchor=\"middle\" font-size=\"22\">›</text><text x=\"332\" y=\"141\" text-anchor=\"middle\" font-size=\"22\">›</text><text x=\"228\" y=\"84\" text-anchor=\"start\">(6x − 50)°</text><text x=\"132\" y=\"138\" text-anchor=\"end\">(4x + 10)°</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A punch recipe mixes juice concentrate and water in a ratio of 2 : 7. How many cups of concentrate are in 36 cups of punch?",
+  "choices": [
+   "10",
+   "8",
+   "4",
+   "28"
+  ],
+  "answer": 1,
+  "explanation": "2 + 7 = 9 parts, so each part is 36 ÷ 9 = 4 cups, and the concentrate is 2 × 4 = 8 cups."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "One hose can fill a pool in 6 hours, and a second hose can fill it in 3 hours. How many hours will it take to fill the pool if both hoses are used together?",
+  "choices": [
+   "2 hours",
+   "4.5 hours",
+   "9 hours",
+   "1.5 hours"
+  ],
+  "answer": 0,
+  "explanation": "Together they fill 1/6 + 1/3 = 1/2 of the pool per hour, so it takes 2 hours."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A car is traveling at 60 miles per hour. What is its speed in feet per second? (1 mile = 5,280 feet)",
+  "choices": [
+   "88 feet per second",
+   "1 foot per second",
+   "5,280 feet per second",
+   "316,800 feet per second"
+  ],
+  "answer": 0,
+  "explanation": "60 mph is 60 × 5,280 = 316,800 feet per 3,600 seconds, and 316,800 ÷ 3,600 = 88."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The circle graph shows the favorite sports of 600 students. How many more students chose soccer than chose tennis?",
+  "choices": [
+   "210",
+   "25",
+   "60",
+   "150"
+  ],
+  "answer": 3,
+  "explanation": "Soccer is 35% and tennis is 10%, a difference of 25%; 25% of 600 = 150.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"380\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><path d=\"M110,110 L110.0,20.0 A90,90 0 0 1 182.8,162.9 Z\" fill=\"#0a1f44\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"228\" y=\"32\" width=\"18\" height=\"18\" fill=\"#0a1f44\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"254\" y=\"47\" text-anchor=\"start\">Soccer 35%</text><path d=\"M110,110 L182.8,162.9 A90,90 0 0 1 57.1,182.8 Z\" fill=\"#b31942\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"228\" y=\"64\" width=\"18\" height=\"18\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"254\" y=\"79\" text-anchor=\"start\">Basketball 25%</text><path d=\"M110,110 L57.1,182.8 A90,90 0 0 1 20.0,110.0 Z\" fill=\"#888\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"228\" y=\"96\" width=\"18\" height=\"18\" fill=\"#888\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"254\" y=\"111\" text-anchor=\"start\">Swimming 15%</text><path d=\"M110,110 L20.0,110.0 A90,90 0 0 1 37.2,57.1 Z\" fill=\"#c8c8c8\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"228\" y=\"128\" width=\"18\" height=\"18\" fill=\"#c8c8c8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"254\" y=\"143\" text-anchor=\"start\">Tennis 10%</text><path d=\"M110,110 L37.2,57.1 A90,90 0 0 1 110.0,20.0 Z\" fill=\"#555\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"228\" y=\"160\" width=\"18\" height=\"18\" fill=\"#555\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"254\" y=\"175\" text-anchor=\"start\">Other 15%</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the volume of the cylinder shown? (V = πr²h)",
+  "choices": [
+   "900π cm³",
+   "60π cm³",
+   "90π cm³",
+   "30π cm³"
+  ],
+  "answer": 2,
+  "explanation": "V = π × 3² × 10 = 90π cubic centimeters.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"300\" height=\"215\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><ellipse cx=\"150\" cy=\"50\" rx=\"70\" ry=\"18\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"80\" y1=\"50\" x2=\"80\" y2=\"185\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"220\" y1=\"50\" x2=\"220\" y2=\"185\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M80,185 A70,18 0 0 0 220,185\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M80,185 A70,18 0 0 1 220,185\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"150\" y1=\"50\" x2=\"220\" y2=\"50\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"50\" r=\"3\" fill=\"#b31942\"/><text x=\"185\" y=\"26\" text-anchor=\"middle\">3 cm</text><text x=\"230\" y=\"117.5\" text-anchor=\"start\">10 cm</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Ana spent 1/3 of her money on a book. Then she spent 1/4 of what was left on lunch. She had $18 left. How much money did she have at the start?",
+  "choices": [
+   "$72.00",
+   "$36.00",
+   "$24.00",
+   "$43.20"
+  ],
+  "answer": 1,
+  "explanation": "Before lunch she had $18 ÷ 3/4 = $24, which was 2/3 of her money, so she started with $24 ÷ 2/3 = $36.00."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "√90 lies between which two consecutive whole numbers?",
+  "choices": [
+   "10 and 11",
+   "9 and 10",
+   "44 and 46",
+   "8 and 9"
+  ],
+  "answer": 1,
+  "explanation": "9² = 81 and 10² = 100, and 90 is between 81 and 100, so √90 is between 9 and 10."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Triangle ABC is drawn on the grid. Each grid square is 1 unit on a side. What is the area of triangle ABC in square units?",
+  "choices": [
+   "15",
+   "18",
+   "12",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "The base AB is 6 units and the height from C to AB is 5 units, so the area is ½ × 6 × 5 = 15.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 230\" width=\"250\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"200\" x2=\"216\" y2=\"200\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"62\" y1=\"200\" x2=\"62\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"178\" x2=\"216\" y2=\"178\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"84\" y1=\"200\" x2=\"84\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"156\" x2=\"216\" y2=\"156\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"106\" y1=\"200\" x2=\"106\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"134\" x2=\"216\" y2=\"134\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"128\" y1=\"200\" x2=\"128\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"112\" x2=\"216\" y2=\"112\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"150\" y1=\"200\" x2=\"150\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"90\" x2=\"216\" y2=\"90\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"172\" y1=\"200\" x2=\"172\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"68\" x2=\"216\" y2=\"68\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"194\" y1=\"200\" x2=\"194\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"46\" x2=\"216\" y2=\"46\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"216\" y1=\"200\" x2=\"216\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"24\" x2=\"216\" y2=\"24\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"200\" x2=\"216\" y2=\"200\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"24\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"40\" y=\"218\" text-anchor=\"middle\">0</text><text x=\"84\" y=\"218\" text-anchor=\"middle\">2</text><text x=\"32\" y=\"161\" text-anchor=\"end\">2</text><text x=\"128\" y=\"218\" text-anchor=\"middle\">4</text><text x=\"32\" y=\"117\" text-anchor=\"end\">4</text><text x=\"172\" y=\"218\" text-anchor=\"middle\">6</text><text x=\"32\" y=\"73\" text-anchor=\"end\">6</text><text x=\"216\" y=\"218\" text-anchor=\"middle\">8</text><text x=\"32\" y=\"29\" text-anchor=\"end\">8</text><polygon points=\"62,178 194,178 128,68\" fill=\"rgba(179,25,66,0.15)\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"58\" y=\"172\" text-anchor=\"end\">A</text><text x=\"200\" y=\"172\" text-anchor=\"start\">B</text><text x=\"128\" y=\"60\" text-anchor=\"middle\">C</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Jamal has 4 shirts, 3 pairs of pants, and 2 pairs of shoes. How many different outfits of one shirt, one pair of pants, and one pair of shoes can he make?",
+  "choices": [
+   "18",
+   "9",
+   "12",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "By the counting principle, 4 × 3 × 2 = 24 outfits."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the measure of each interior angle of a regular hexagon?",
+  "choices": [
+   "60°",
+   "108°",
+   "120°",
+   "135°"
+  ],
+  "answer": 2,
+  "explanation": "The interior angles of a hexagon add to (6 − 2) × 180° = 720°, and 720° ÷ 6 = 120°."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "For the data set 3, 5, 5, 6, 8, 9, 13, how much greater is the mean than the median?",
+  "choices": [
+   "2",
+   "0",
+   "1",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "The mean is 49 ÷ 7 = 7 and the median is 6, so the mean is 1 greater."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The formula for the area of a triangle is A = ½bh. Which equation is solved for h?",
+  "choices": [
+   "h = A/(2b)",
+   "h = 2A/b",
+   "h = 2b/A",
+   "h = Ab/2"
+  ],
+  "answer": 1,
+  "explanation": "Multiply both sides by 2 to get 2A = bh, then divide by b: h = 2A/b."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A rectangle on a scale drawing is 4 cm by 6 cm. The scale is 1 cm : 3 m. What is the actual area of the rectangle?",
+  "choices": [
+   "216 m²",
+   "30 m²",
+   "24 m²",
+   "72 m²"
+  ],
+  "answer": 0,
+  "explanation": "The actual rectangle is 12 m by 18 m, so its area is 12 × 18 = 216 m²."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A salesperson earns $300 per week plus a 6% commission on sales. How much does she earn in a week when her sales total $4,500?",
+  "choices": [
+   "$270.00",
+   "$327.00",
+   "$570.60",
+   "$570.00"
+  ],
+  "answer": 3,
+  "explanation": "The commission is 0.06 × $4,500 = $270, so she earns $300 + $270 = $570.00."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Tom is 3 times as old as his cousin Ann. In 6 years, Tom will be twice as old as Ann. How old is Tom now?",
+  "choices": [
+   "24",
+   "12",
+   "6",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "If Ann is a, then 3a + 6 = 2(a + 6), so a = 6 and Tom is 18."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which property is illustrated by 3(x + 4) = 3x + 12?",
+  "choices": [
+   "Associative property of multiplication",
+   "Commutative property of multiplication",
+   "Distributive property",
+   "Identity property of multiplication"
+  ],
+  "answer": 2,
+  "explanation": "Multiplying 3 by each term inside the parentheses is the distributive property."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which is the complete factorization of 12x² + 18x?",
+  "choices": [
+   "6x(2x + 18)",
+   "6x(2x + 3)",
+   "3x(4x + 6)",
+   "6(2x² + 3x)"
+  ],
+  "answer": 1,
+  "explanation": "The greatest common factor of 12x² and 18x is 6x, and 12x² + 18x = 6x(2x + 3)."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Two cars leave the same place at the same time and drive in opposite directions, one at 55 mph and the other at 65 mph. After how many hours will they be 420 miles apart?",
+  "choices": [
+   "3.5 hours",
+   "4 hours",
+   "3 hours",
+   "7 hours"
+  ],
+  "answer": 0,
+  "explanation": "The distance between them grows by 55 + 65 = 120 miles each hour, and 420 ÷ 120 = 3.5 hours."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "A square has an area of 81 square centimeters. What is its perimeter?",
+  "choices": [
+   "36 cm",
+   "324 cm",
+   "20.25 cm",
+   "9 cm"
+  ],
+  "answer": 0,
+  "explanation": "Each side is √81 = 9 cm, so the perimeter is 4 × 9 = 36 cm."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "3 1/2 ÷ 1 3/4 =",
+  "choices": [
+   "3 2/7",
+   "1/2",
+   "6 1/8",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "3 1/2 ÷ 1 3/4 = 7/2 × 4/7 = 28/14 = 2."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which decimal is equal to 5/11?",
+  "choices": [
+   "0.45",
+   "0.511111…",
+   "0.454545…",
+   "2.2"
+  ],
+  "answer": 2,
+  "explanation": "5 ÷ 11 = 0.4545…, with the digits 45 repeating."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which inequality is represented by the graph?",
+  "choices": [
+   "x ≤ −2",
+   "x ≥ −2",
+   "x > −2",
+   "x < −2"
+  ],
+  "answer": 1,
+  "explanation": "The closed dot means −2 is included, and the shading goes to the right, so x ≥ −2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 85\" width=\"360\" height=\"85\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"15\" y1=\"45\" x2=\"345\" y2=\"45\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"30\" y1=\"37\" x2=\"30\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"30\" y=\"74\" text-anchor=\"middle\">−5</text><line x1=\"60\" y1=\"37\" x2=\"60\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"60\" y=\"74\" text-anchor=\"middle\">−4</text><line x1=\"90\" y1=\"37\" x2=\"90\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"90\" y=\"74\" text-anchor=\"middle\">−3</text><line x1=\"120\" y1=\"37\" x2=\"120\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"120\" y=\"74\" text-anchor=\"middle\">−2</text><line x1=\"150\" y1=\"37\" x2=\"150\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"150\" y=\"74\" text-anchor=\"middle\">−1</text><line x1=\"180\" y1=\"37\" x2=\"180\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"180\" y=\"74\" text-anchor=\"middle\">0</text><line x1=\"210\" y1=\"37\" x2=\"210\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"210\" y=\"74\" text-anchor=\"middle\">1</text><line x1=\"240\" y1=\"37\" x2=\"240\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"240\" y=\"74\" text-anchor=\"middle\">2</text><line x1=\"270\" y1=\"37\" x2=\"270\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"270\" y=\"74\" text-anchor=\"middle\">3</text><line x1=\"300\" y1=\"37\" x2=\"300\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"300\" y=\"74\" text-anchor=\"middle\">4</text><line x1=\"330\" y1=\"37\" x2=\"330\" y2=\"53\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"330\" y=\"74\" text-anchor=\"middle\">5</text><line x1=\"120\" y1=\"45\" x2=\"342\" y2=\"45\" stroke=\"#b31942\" stroke-width=\"5\"/><polygon points=\"352,45 338,37 338,53\" fill=\"#b31942\"/><circle cx=\"120\" cy=\"45\" r=\"7\" fill=\"#b31942\"/></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "The table shows how many pets each student in a club has. What is the mean number of pets per student?",
+  "choices": [
+   "1.5",
+   "1.4",
+   "5",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "There are 20 students with 28 pets in all, and 28 ÷ 20 = 1.4.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"20\" y=\"10\" width=\"280\" height=\"180\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"20\" y=\"10\" width=\"280\" height=\"36\" fill=\"#e8ebf2\"/><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"190\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"90\" y=\"33\" text-anchor=\"middle\" font-weight=\"bold\">Pets</text><text x=\"230\" y=\"33\" text-anchor=\"middle\" font-weight=\"bold\">Students</text><line x1=\"20\" y1=\"46\" x2=\"300\" y2=\"46\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"90\" y=\"69\" text-anchor=\"middle\">0</text><text x=\"230\" y=\"69\" text-anchor=\"middle\">4</text><line x1=\"20\" y1=\"82\" x2=\"300\" y2=\"82\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"90\" y=\"105\" text-anchor=\"middle\">1</text><text x=\"230\" y=\"105\" text-anchor=\"middle\">7</text><line x1=\"20\" y1=\"118\" x2=\"300\" y2=\"118\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"90\" y=\"141\" text-anchor=\"middle\">2</text><text x=\"230\" y=\"141\" text-anchor=\"middle\">6</text><line x1=\"20\" y1=\"154\" x2=\"300\" y2=\"154\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"90\" y=\"177\" text-anchor=\"middle\">3</text><text x=\"230\" y=\"177\" text-anchor=\"middle\">3</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "What is the area of the trapezoid shown?",
+  "choices": [
+   "55 m²",
+   "70 m²",
+   "27 m²",
+   "110 m²"
+  ],
+  "answer": 0,
+  "explanation": "Area = ½ × (8 + 14) × 5 = ½ × 22 × 5 = 55 m².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"320\" height=\"190\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"30,160 290,160 215,40 85,40\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"160\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"122,160 122,148 110,148\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"150\" y=\"30\" text-anchor=\"middle\">8 m</text><text x=\"160\" y=\"182\" text-anchor=\"middle\">14 m</text><text x=\"118\" y=\"105\" text-anchor=\"start\">5 m</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Which shows the numbers −1/4, 0.3, −4, and −0.5 in order from least to greatest?",
+  "choices": [
+   "0.3, −1/4, −0.5, −4",
+   "−0.5, −1/4, −4, 0.3",
+   "−1/4, −0.5, −4, 0.3",
+   "−4, −0.5, −1/4, 0.3"
+  ],
+  "answer": 3,
+  "explanation": "−4 is the least, then −0.5, then −0.25, and 0.3 is the only positive number."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 2,
+  "stem": "Kenji types 336 words in 8 minutes. At that rate, how many words can he type in 15 minutes?",
+  "choices": [
+   "42",
+   "560",
+   "630",
+   "672"
+  ],
+  "answer": 2,
+  "explanation": "His rate is 336 ÷ 8 = 42 words per minute, so in 15 minutes he types 42 × 15 = 630 words."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "If x + y = 14 and 3x − y = 10, what is the value of xy?",
+  "choices": [
+   "33",
+   "24",
+   "48",
+   "40"
+  ],
+  "answer": 2,
+  "explanation": "Adding the equations gives 4x = 24, so x = 6 and y = 8; xy = 48."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the positive solution of x² − 5x − 24 = 0?",
+  "choices": [
+   "4",
+   "8",
+   "6",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "x² − 5x − 24 = (x − 8)(x + 3) = 0, so x = 8 or x = −3."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The price of a bike was raised by 20%. Later, the new price was lowered by 20%. Compared with the original price, the final price is",
+  "choices": [
+   "4% lower",
+   "2% lower",
+   "4% higher",
+   "the same"
+  ],
+  "answer": 0,
+  "explanation": "The final price is 1.20 × 0.80 = 0.96 of the original, which is 4% lower."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "How many liters of a 30% salt solution must be added to 10 liters of a 10% salt solution to make a 20% salt solution?",
+  "choices": [
+   "20 liters",
+   "5 liters",
+   "15 liters",
+   "10 liters"
+  ],
+  "answer": 3,
+  "explanation": "(0.10)(10) + 0.30x = 0.20(10 + x) gives 1 + 0.3x = 2 + 0.2x, so x = 10 liters."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A circle is inscribed in a square with sides of 10 cm, as shown. What is the area of the shaded region outside the circle and inside the square?",
+  "choices": [
+   "(40 − 10π) cm²",
+   "(100 − 100π) cm²",
+   "(100 − 10π) cm²",
+   "(100 − 25π) cm²"
+  ],
+  "answer": 3,
+  "explanation": "The square's area is 100 cm² and the circle's radius is 5 cm, so its area is 25π; the shaded area is 100 − 25π cm².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 232\" width=\"300\" height=\"232\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"60\" y=\"20\" width=\"180\" height=\"180\" fill=\"#0a1f44\" fill-opacity=\"0.25\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"110\" r=\"90\" fill=\"#fff\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"150\" y=\"222\" text-anchor=\"middle\">10 cm</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the distance between the points (−2, 3) and (4, 11)?",
+  "choices": [
+   "8",
+   "6",
+   "10",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "The horizontal change is 6 and the vertical change is 8, so the distance is √(36 + 64) = 10."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A box has 5 red pens and 3 blue pens. Two pens are taken out at random without replacement. What is the probability that both are red?",
+  "choices": [
+   "25/64",
+   "5/14",
+   "5/8",
+   "5/28"
+  ],
+  "answer": 1,
+  "explanation": "P = 5/8 × 4/7 = 20/56 = 5/14."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A cyclist rides to a lake at 15 miles per hour and returns along the same route at 10 miles per hour. What is her average speed for the whole trip?",
+  "choices": [
+   "12 miles per hour",
+   "13 miles per hour",
+   "12.5 miles per hour",
+   "11 miles per hour"
+  ],
+  "answer": 0,
+  "explanation": "For a 30-mile route the trip takes 2 + 3 = 5 hours to cover 60 miles, so the average is 60 ÷ 5 = 12 mph."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Painter A can paint a room in 4 hours. Working together, Painter A and Painter B can paint the room in 2.4 hours. How long would Painter B take alone?",
+  "choices": [
+   "6 hours",
+   "8 hours",
+   "1.6 hours",
+   "3.2 hours"
+  ],
+  "answer": 0,
+  "explanation": "B's rate is 1/2.4 − 1/4 = 5/12 − 3/12 = 1/6 room per hour, so B alone takes 6 hours."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which expression is equivalent to (2x³y²)³?",
+  "choices": [
+   "2x⁹y⁶",
+   "8x⁶y⁵",
+   "6x⁹y⁶",
+   "8x⁹y⁶"
+  ],
+  "answer": 3,
+  "explanation": "Cube each factor: 2³ = 8, (x³)³ = x⁹, and (y²)³ = y⁶."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A line passes through (−1, 4) and is perpendicular to the line y = 2x + 1. What is the y-intercept of the line?",
+  "choices": [
+   "4.5",
+   "6",
+   "3.5",
+   "−3.5"
+  ],
+  "answer": 2,
+  "explanation": "The perpendicular slope is −1/2, so 4 = −1/2(−1) + b and b = 3.5."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "If each edge of a cube is doubled in length, the volume of the cube is multiplied by",
+  "choices": [
+   "6",
+   "8",
+   "4",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "Volume = s³, so doubling s multiplies the volume by 2³ = 8."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "At the same time of day, a 6-foot-tall person casts a 4-foot shadow and a tree casts a 22-foot shadow, as shown. How tall is the tree?",
+  "choices": [
+   "14.7 feet",
+   "33 feet",
+   "24 feet",
+   "36 feet"
+  ],
+  "answer": 1,
+  "explanation": "The triangles are similar, so h/22 = 6/4 and h = 22 × 1.5 = 33 feet.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"400\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"10\" y1=\"190\" x2=\"390\" y2=\"190\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"30,190 30,136 66,190\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><polyline points=\"40,190 40,180 30,180\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"22\" y=\"168\" text-anchor=\"end\">6 ft</text><text x=\"48\" y=\"210\" text-anchor=\"middle\">4 ft</text><polygon points=\"170,190 170,40 370,190\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"3\"/><polyline points=\"180,190 180,180 170,180\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"160\" y=\"120\" text-anchor=\"end\" font-style=\"italic\">h</text><text x=\"270\" y=\"210\" text-anchor=\"middle\">22 ft</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The interior angles of a polygon add up to 1,440°. How many sides does the polygon have?",
+  "choices": [
+   "10",
+   "12",
+   "8",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "(n − 2) × 180 = 1,440 gives n − 2 = 8, so n = 10."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The circle has a radius of 10 cm. What is the area of the shaded sector?",
+  "choices": [
+   "10π cm²",
+   "4π cm²",
+   "72π cm²",
+   "20π cm²"
+  ],
+  "answer": 3,
+  "explanation": "The sector is 72/360 = 1/5 of the circle, and 1/5 × π × 10² = 20π cm².",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"300\" height=\"225\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><circle cx=\"150\" cy=\"120\" r=\"95\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><path d=\"M150,120 L150.0,25.0 A95,95 0 0 1 240.4,90.6 Z\" fill=\"#b31942\" fill-opacity=\"0.35\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"166\" y=\"98\" text-anchor=\"start\">72°</text><text x=\"100\" y=\"138\" text-anchor=\"middle\">10 cm</text><line x1=\"150\" y1=\"120\" x2=\"55\" y2=\"120\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"120\" r=\"3\" fill=\"#222\"/></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The average of six numbers is 15. When one of the numbers is removed, the average of the remaining five numbers is 14. What number was removed?",
+  "choices": [
+   "1",
+   "15",
+   "20",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "The six numbers total 90 and the five remaining total 70, so the removed number is 20."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "$1,000 is invested at 10% interest compounded once a year. How much is in the account after 2 years?",
+  "choices": [
+   "$1,221.00",
+   "$1,100.00",
+   "$1,210.00",
+   "$1,200.00"
+  ],
+  "answer": 2,
+  "explanation": "After year 1 it is $1,100; after year 2 it is $1,100 × 1.1 = $1,210.00."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the sum of all solutions of |2x − 3| = 11?",
+  "choices": [
+   "10",
+   "3",
+   "11",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "2x − 3 = 11 gives x = 7, and 2x − 3 = −11 gives x = −4; 7 + (−4) = 3."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "How many integers x satisfy −3 < 2x + 1 ≤ 9?",
+  "choices": [
+   "6",
+   "5",
+   "7",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "The inequality simplifies to −2 < x ≤ 4, which includes the integers -1, 0, 1, 2, 3, 4."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "If f(x) = 3x² − 2x, what is f(−2)?",
+  "choices": [
+   "40",
+   "8",
+   "-16",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "f(−2) = 3(4) − 2(−2) = 12 + 4 = 16."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which equation describes the relationship between x and y in the table?",
+  "choices": [
+   "y = 4x + 1",
+   "y = 3x − 2",
+   "y = x + 2",
+   "y = 4x − 3"
+  ],
+  "answer": 3,
+  "explanation": "y increases by 4 each time x increases by 1, and when x = 1, y = 4 − 3 = 1, so y = 4x − 3.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\" width=\"340\" height=\"100\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"20\" y=\"10\" width=\"300\" height=\"80\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"20\" y=\"10\" width=\"60\" height=\"80\" fill=\"#e8ebf2\"/><line x1=\"20\" y1=\"50\" x2=\"320\" y2=\"50\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"90\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"90\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"200\" y1=\"10\" x2=\"200\" y2=\"90\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"260\" y1=\"10\" x2=\"260\" y2=\"90\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"50\" y=\"36\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"bold\">x</text><text x=\"50\" y=\"76\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"bold\">y</text><text x=\"110\" y=\"36\" text-anchor=\"middle\">1</text><text x=\"110\" y=\"76\" text-anchor=\"middle\">1</text><text x=\"170\" y=\"36\" text-anchor=\"middle\">2</text><text x=\"170\" y=\"76\" text-anchor=\"middle\">5</text><text x=\"230\" y=\"36\" text-anchor=\"middle\">3</text><text x=\"230\" y=\"76\" text-anchor=\"middle\">9</text><text x=\"290\" y=\"36\" text-anchor=\"middle\">4</text><text x=\"290\" y=\"76\" text-anchor=\"middle\">13</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "On a map with a scale of 1 : 50,000, a park covers 6 square centimeters. What is the actual area of the park?",
+  "choices": [
+   "0.75 km²",
+   "30 km²",
+   "1.5 km²",
+   "3 km²"
+  ],
+  "answer": 2,
+  "explanation": "1 cm on the map is 50,000 cm = 0.5 km, so 1 cm² is 0.25 km², and 6 × 0.25 = 1.5 km²."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A 25-foot ladder leans against a wall with its base 7 feet from the wall. If the top of the ladder slides down 4 feet, how far does the base slide away from the wall?",
+  "choices": [
+   "5 feet",
+   "8 feet",
+   "15 feet",
+   "4 feet"
+  ],
+  "answer": 1,
+  "explanation": "At first the top is √(625 − 49) = 24 ft high; at 20 ft high the base is √(625 − 400) = 15 ft out, so it slides 15 − 7 = 8 ft."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The figure is made of a rectangle and a semicircle. What is the perimeter of the figure? (The dashed segment is not part of the perimeter.)",
+  "choices": [
+   "(28 + 6π) in",
+   "(40 + 6π) in",
+   "(28 + 12π) in",
+   "(96 + 18π) in"
+  ],
+  "answer": 0,
+  "explanation": "The straight sides are 12 + 8 + 8 = 28 in, and the semicircle's arc is ½ × π × 12 = 6π in.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"300\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><path d=\"M70,104 L70,200 L214,200 L214,104 A72,72 0 0 0 70,104 Z\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"70\" y1=\"104\" x2=\"214\" y2=\"104\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"142\" y=\"220\" text-anchor=\"middle\">12 in</text><text x=\"62\" y=\"157\" text-anchor=\"end\">8 in</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The triangle has vertices at (0, 0), (6, 2), and (2, 6). What is its area in square units?",
+  "choices": [
+   "16",
+   "20",
+   "18",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "The enclosing 6 × 6 square has area 36; subtract the three outside right triangles (6 + 6 + 8 = 20) to get 16.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 245\" width=\"250\" height=\"245\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"40\" y1=\"215\" x2=\"40\" y2=\"33\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"215\" x2=\"222\" y2=\"215\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"66\" y1=\"215\" x2=\"66\" y2=\"33\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"189\" x2=\"222\" y2=\"189\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"92\" y1=\"215\" x2=\"92\" y2=\"33\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"163\" x2=\"222\" y2=\"163\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"118\" y1=\"215\" x2=\"118\" y2=\"33\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"137\" x2=\"222\" y2=\"137\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"144\" y1=\"215\" x2=\"144\" y2=\"33\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"111\" x2=\"222\" y2=\"111\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"170\" y1=\"215\" x2=\"170\" y2=\"33\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"85\" x2=\"222\" y2=\"85\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"196\" y1=\"215\" x2=\"196\" y2=\"33\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"59\" x2=\"222\" y2=\"59\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"222\" y1=\"215\" x2=\"222\" y2=\"33\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"33\" x2=\"222\" y2=\"33\" stroke=\"#ddd\" stroke-width=\"2\"/><line x1=\"40\" y1=\"215\" x2=\"222\" y2=\"215\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"40\" y1=\"215\" x2=\"40\" y2=\"33\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"40\" y=\"233\" text-anchor=\"middle\">0</text><text x=\"66\" y=\"233\" text-anchor=\"middle\">1</text><text x=\"32\" y=\"194\" text-anchor=\"end\">1</text><text x=\"92\" y=\"233\" text-anchor=\"middle\">2</text><text x=\"32\" y=\"168\" text-anchor=\"end\">2</text><text x=\"118\" y=\"233\" text-anchor=\"middle\">3</text><text x=\"32\" y=\"142\" text-anchor=\"end\">3</text><text x=\"144\" y=\"233\" text-anchor=\"middle\">4</text><text x=\"32\" y=\"116\" text-anchor=\"end\">4</text><text x=\"170\" y=\"233\" text-anchor=\"middle\">5</text><text x=\"32\" y=\"90\" text-anchor=\"end\">5</text><text x=\"196\" y=\"233\" text-anchor=\"middle\">6</text><text x=\"32\" y=\"64\" text-anchor=\"end\">6</text><text x=\"222\" y=\"233\" text-anchor=\"middle\">7</text><text x=\"32\" y=\"38\" text-anchor=\"end\">7</text><polygon points=\"40,215 196,163 92,59\" fill=\"rgba(10,31,68,0.15)\" stroke=\"#0a1f44\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The box-and-whisker plot shows the number of points scored by a basketball team in each game of a season. What is the interquartile range of the scores?",
+  "choices": [
+   "7",
+   "25",
+   "28",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "The interquartile range is Q3 − Q1 = 31 − 18 = 13.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" width=\"380\" height=\"160\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"30\" y1=\"120\" x2=\"350\" y2=\"120\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"30\" y1=\"114\" x2=\"30\" y2=\"128\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"30\" y=\"146\" text-anchor=\"middle\">10</text><line x1=\"50\" y1=\"114\" x2=\"50\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"70\" y1=\"114\" x2=\"70\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"90\" y1=\"114\" x2=\"90\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"110\" y1=\"114\" x2=\"110\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"130\" y1=\"114\" x2=\"130\" y2=\"128\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"130\" y=\"146\" text-anchor=\"middle\">20</text><line x1=\"150\" y1=\"114\" x2=\"150\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"170\" y1=\"114\" x2=\"170\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"190\" y1=\"114\" x2=\"190\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"210\" y1=\"114\" x2=\"210\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"230\" y1=\"114\" x2=\"230\" y2=\"128\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"230\" y=\"146\" text-anchor=\"middle\">30</text><line x1=\"250\" y1=\"114\" x2=\"250\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"270\" y1=\"114\" x2=\"270\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"290\" y1=\"114\" x2=\"290\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"310\" y1=\"114\" x2=\"310\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"330\" y1=\"114\" x2=\"330\" y2=\"128\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"330\" y=\"146\" text-anchor=\"middle\">40</text><line x1=\"350\" y1=\"114\" x2=\"350\" y2=\"122\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"50\" y1=\"60\" x2=\"110\" y2=\"60\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"240\" y1=\"60\" x2=\"330\" y2=\"60\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"50\" y1=\"48\" x2=\"50\" y2=\"72\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"330\" y1=\"48\" x2=\"330\" y2=\"72\" stroke=\"#0a1f44\" stroke-width=\"3\"/><rect x=\"110\" y=\"35\" width=\"130\" height=\"50\" fill=\"#e8ebf2\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"85\" stroke=\"#b31942\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The graph shows the amount of water in a tank as it drains at a steady rate. If the pattern continues, after how many hours will the tank be empty?",
+  "choices": [
+   "12",
+   "24",
+   "16",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "The water drops 6 gallons every 2 hours (3 gallons per hour), so 48 gallons last 48 ÷ 3 = 16 hours.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><line x1=\"50\" y1=\"190\" x2=\"354\" y2=\"190\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"42\" y=\"195\" text-anchor=\"end\">0</text><line x1=\"50\" y1=\"154\" x2=\"354\" y2=\"154\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"42\" y=\"159\" text-anchor=\"end\">12</text><line x1=\"50\" y1=\"118\" x2=\"354\" y2=\"118\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"42\" y=\"123\" text-anchor=\"end\">24</text><line x1=\"50\" y1=\"82\" x2=\"354\" y2=\"82\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"42\" y=\"87\" text-anchor=\"end\">36</text><line x1=\"50\" y1=\"46\" x2=\"354\" y2=\"46\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"42\" y=\"51\" text-anchor=\"end\">48</text><text x=\"50\" y=\"210\" text-anchor=\"middle\">0</text><text x=\"126\" y=\"210\" text-anchor=\"middle\">2</text><text x=\"202\" y=\"210\" text-anchor=\"middle\">4</text><text x=\"278\" y=\"210\" text-anchor=\"middle\">6</text><text x=\"354\" y=\"210\" text-anchor=\"middle\">8</text><line x1=\"50\" y1=\"190\" x2=\"354\" y2=\"190\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"34\" stroke=\"#222\" stroke-width=\"2\"/><polyline points=\"50,46 126,64 202,82 278,100 354,118\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"46\" r=\"5\" fill=\"#b31942\"/><circle cx=\"126\" cy=\"64\" r=\"5\" fill=\"#b31942\"/><circle cx=\"202\" cy=\"82\" r=\"5\" fill=\"#b31942\"/><circle cx=\"278\" cy=\"100\" r=\"5\" fill=\"#b31942\"/><circle cx=\"354\" cy=\"118\" r=\"5\" fill=\"#b31942\"/><text x=\"202\" y=\"230\" text-anchor=\"middle\">Hours</text><text x=\"14\" y=\"118\" text-anchor=\"middle\" transform=\"rotate(-90 14 118)\">Gallons</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The Venn diagram shows how many of 40 surveyed students play soccer, basketball, or both. What percent of the 40 students play exactly one of the two sports?",
+  "choices": [
+   "82.5%",
+   "65%",
+   "55%",
+   "17.5%"
+  ],
+  "answer": 1,
+  "explanation": "15 + 11 = 26 students play exactly one sport, and 26 ÷ 40 = 65%.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><rect x=\"10\" y=\"10\" width=\"360\" height=\"190\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"145\" cy=\"110\" r=\"75\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"235\" cy=\"110\" r=\"75\" fill=\"#b31942\" fill-opacity=\"0.12\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"110\" y=\"115\" text-anchor=\"middle\">15</text><text x=\"190\" y=\"115\" text-anchor=\"middle\">7</text><text x=\"270\" y=\"115\" text-anchor=\"middle\">11</text><text x=\"110\" y=\"30\" text-anchor=\"middle\">Soccer</text><text x=\"270\" y=\"30\" text-anchor=\"middle\">Basketball</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "In triangle ABC, AB = AC. Side BC is extended past C, forming a 118° exterior angle at C. What is the measure of angle A?",
+  "choices": [
+   "118°",
+   "56°",
+   "62°",
+   "64°"
+  ],
+  "answer": 1,
+  "explanation": "Angle ACB = 180° − 118° = 62°, so angle B is also 62° and angle A = 180° − 124° = 56°.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 212\" width=\"360\" height=\"212\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,180 200,180 120,29.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"200\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"120\" y=\"21.5\" text-anchor=\"middle\">A</text><text x=\"34\" y=\"198\" text-anchor=\"middle\">B</text><text x=\"200\" y=\"200\" text-anchor=\"middle\">C</text><text x=\"224\" y=\"168\" text-anchor=\"start\">118°</text><line x1=\"73\" y1=\"100.8\" x2=\"87\" y2=\"108.8\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"153\" y1=\"108.8\" x2=\"167\" y2=\"100.8\" stroke=\"#b31942\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A rectangle has a perimeter of 46 cm and an area of 120 cm². What is the length of its diagonal?",
+  "choices": [
+   "17 cm",
+   "13 cm",
+   "23 cm",
+   "19 cm"
+  ],
+  "answer": 0,
+  "explanation": "The sides satisfy l + w = 23 and lw = 120, so they are 15 cm and 8 cm, and the diagonal is √(225 + 64) = 17 cm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\"><polygon points=\"40,30 280,30 280,158 40,158\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"40\" y1=\"158\" x2=\"280\" y2=\"30\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"160\" y=\"82\" text-anchor=\"middle\" font-weight=\"bold\">?</text></svg>"
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "√50 + √18 =",
+  "choices": [
+   "√68",
+   "2√17",
+   "34√2",
+   "8√2"
+  ],
+  "answer": 3,
+  "explanation": "√50 = 5√2 and √18 = 3√2, so the sum is 8√2."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Which expression is equivalent to (x² − 9)/(x² + 5x + 6) for all values of x where both are defined?",
+  "choices": [
+   "(x + 3)/(x + 2)",
+   "(x − 3)/(x − 2)",
+   "(x − 3)/(x + 2)",
+   "−9/(5x + 6)"
+  ],
+  "answer": 2,
+  "explanation": "x² − 9 = (x − 3)(x + 3) and x² + 5x + 6 = (x + 2)(x + 3); cancel x + 3."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "(6.4 × 10⁵) ÷ (1.6 × 10⁻²) =",
+  "choices": [
+   "4 × 10⁻⁷",
+   "4 × 10⁻¹⁰",
+   "4 × 10⁷",
+   "4 × 10³"
+  ],
+  "answer": 2,
+  "explanation": "6.4 ÷ 1.6 = 4, and 10⁵ ÷ 10⁻² = 10⁷."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A jar holds 30 coins, all dimes and quarters, worth $5.40 in all. How many quarters are in the jar?",
+  "choices": [
+   "18",
+   "16",
+   "12",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "With q quarters, 25q + 10(30 − q) = 540, so 15q = 240 and q = 16."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "The digits of a two-digit number add up to 11. When the digits are reversed, the new number is 27 more than the original. What is the original number?",
+  "choices": [
+   "47",
+   "56",
+   "74",
+   "38"
+  ],
+  "answer": 0,
+  "explanation": "Let the digits be t and u: t + u = 11 and 9(u − t) = 27, so u − t = 3, giving t = 4, u = 7 and the number 47."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "After a 15% discount, a pair of headphones costs $68. What was the original price?",
+  "choices": [
+   "$78.20",
+   "$83.00",
+   "$57.80",
+   "$80.00"
+  ],
+  "answer": 3,
+  "explanation": "$68 is 85% of the original price, so the original was $68 ÷ 0.85 = $80.00."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A class of 20 students averaged 80 on a test, and a class of 30 students averaged 90 on the same test. What is the average for all 50 students?",
+  "choices": [
+   "85",
+   "88",
+   "84",
+   "86"
+  ],
+  "answer": 3,
+  "explanation": "The total is 20 × 80 + 30 × 90 = 4,300 points, and 4,300 ÷ 50 = 86."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the total surface area of a closed cylinder with radius 4 cm and height 6 cm?",
+  "choices": [
+   "48π cm²",
+   "64π cm²",
+   "80π cm²",
+   "96π cm²"
+  ],
+  "answer": 2,
+  "explanation": "The two bases have area 2 × π × 4² = 32π, and the side has area 2π × 4 × 6 = 48π; the total is 80π cm²."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A room is 12 feet long, 15 feet wide, and 9 feet high. What is its volume in cubic yards?",
+  "choices": [
+   "180",
+   "60",
+   "540",
+   "1620"
+  ],
+  "answer": 1,
+  "explanation": "The volume is 1,620 cubic feet, and 1 cubic yard = 27 cubic feet, so 1,620 ÷ 27 = 60 cubic yards."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "What is the 40th term of the arithmetic sequence 7, 12, 17, 22, …?",
+  "choices": [
+   "202",
+   "207",
+   "200",
+   "197"
+  ],
+  "answer": 0,
+  "explanation": "The nth term is 7 + 5(n − 1), so the 40th term is 7 + 5 × 39 = 202."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A truck leaves a depot traveling at 50 mph. Two hours later, a car leaves the same depot on the same road traveling at 70 mph. How many hours after the car leaves will it catch up to the truck?",
+  "choices": [
+   "5 hours",
+   "2.5 hours",
+   "3 hours",
+   "7 hours"
+  ],
+  "answer": 0,
+  "explanation": "The truck has a 100-mile head start, and the car gains 20 miles each hour, so it takes 100 ÷ 20 = 5 hours."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Phone Plan A costs $25 per month plus $0.10 per minute. Plan B costs $40 per month plus $0.04 per minute. For how many minutes in a month do the plans cost the same?",
+  "choices": [
+   "150 minutes",
+   "375 minutes",
+   "214 minutes",
+   "250 minutes"
+  ],
+  "answer": 3,
+  "explanation": "25 + 0.10m = 40 + 0.04m gives 0.06m = 15, so m = 250."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "Each exterior angle of a regular polygon measures 24°. How many sides does the polygon have?",
+  "choices": [
+   "24",
+   "156",
+   "15",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "The exterior angles of any convex polygon add to 360°, so n = 360 ÷ 24 = 15."
+ },
+ {
+  "exam_type": "HSPT",
+  "section": "math",
+  "difficulty": 3,
+  "stem": "A fair number cube is rolled twice. What is the probability that at least one of the rolls is a 6?",
+  "choices": [
+   "1/3",
+   "11/36",
+   "1/36",
+   "25/36"
+  ],
+  "answer": 1,
+  "explanation": "The chance of no 6 is (5/6)² = 25/36, so the chance of at least one 6 is 1 − 25/36 = 11/36."
+ }
+]

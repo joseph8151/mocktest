@@ -5,3 +5,5 @@ INSERT OR IGNORE INTO products (id,exam_type,title,description,price_krw,price_u
 INSERT OR IGNORE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-sat-3','SAT','SAT 모의고사 3회권','3회 응시',125000,9900,3,90,1,16);
 INSERT OR IGNORE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-toeflj-1','TOEFLJ','TOEFL Junior 모의고사 1회권','Listening · Language Form & Meaning · Reading',45000,3500,1,90,1,17);
 INSERT OR IGNORE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-toeflj-3','TOEFLJ','TOEFL Junior 모의고사 3회권','3회 응시',115000,8900,3,90,1,18);
+INSERT OR IGNORE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-olsat-1','OLSAT','OLSAT 모의고사 1회권','Verbal · Nonverbal (Level A–G)',39000,3000,1,90,1,50);
+INSERT OR IGNORE INTO products (id,exam_type,title,description,price_krw,price_usd_cents,attempts,valid_days,active,sort) VALUES ('p-olsat-3','OLSAT','OLSAT 모의고사 3회권','3회 응시',99000,7600,3,90,1,51);
