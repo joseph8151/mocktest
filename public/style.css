@@ -632,3 +632,7 @@ body::before{height:2px}
 /* phone menu: a backdrop-filter on the header would trap the fixed menu panel inside the 60px header */
 .top.nav-on,.top:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}
 @media (max-width:900px){nav.open{top:60px}}
+
+/* tiny phones (320px): keep the logo on one line */
+.brand{white-space:nowrap;flex-shrink:0}
+@media (max-width:360px){.brand{font-size:.92rem;gap:7px}.top .btn.sm{padding-left:10px;padding-right:10px}}
