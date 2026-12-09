@@ -1295,7 +1295,7 @@
   "exam_type": "IREADY",
   "section": "math",
   "difficulty": 2,
-  "stem": "There are 7 spiders and each has 7 stickers on its web card. How many stickers are there in all?",
+  "stem": "There are 7 cards with 7 stickers on each card. How many stickers are there in all?",
   "choices": [
    "14",
    "56",
@@ -1403,7 +1403,7 @@
    "1/8 < 1/4"
   ],
   "answer": 3,
-  "explanation": "With the same number of parts, the fraction with fewer, larger pieces is greater: 1/8 < 1/4."
+  "explanation": "When the numerators are the same, the fraction with the smaller denominator (fewer, larger pieces) is greater: 1/8 < 1/4."
  },
  {
   "exam_type": "IREADY",
@@ -1417,7 +1417,7 @@
    "3/5 < 3/3"
   ],
   "answer": 3,
-  "explanation": "With the same number of parts, the fraction with fewer, larger pieces is greater: 3/5 < 3/3."
+  "explanation": "When the numerators are the same, the fraction with the smaller denominator (fewer, larger pieces) is greater: 3/5 < 3/3."
  },
  {
   "exam_type": "IREADY",
@@ -2033,7 +2033,7 @@
    "1/7"
   ],
   "answer": 1,
-  "explanation": "1 of the 6 equal parts are shaded, so 1/6 is shaded.",
+  "explanation": "1 of the 6 equal parts is shaded, so 1/6 is shaded.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 140 100\" width=\"140\" height=\"100\" font-family=\"sans-serif\" font-size=\"14\"><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#b31942\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/></svg>"
  },
  {
@@ -3565,7 +3565,7 @@
   "exam_type": "IREADY",
   "section": "math",
   "difficulty": 4,
-  "stem": "About how many times greater is 6 × 10⁴ than 6 × 10¹?",
+  "stem": "How many times greater is 6 × 10⁴ than 6 × 10¹?",
   "choices": [
    "3",
    "100",
@@ -3769,7 +3769,7 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "Collect x-terms on one side and numbers on the other: x = 1, so x = 1."
+  "explanation": "Subtract 3x and 3 from both sides: x = 1."
  },
  {
   "exam_type": "IREADY",
@@ -3783,7 +3783,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "Collect x-terms on one side and numbers on the other: x = −3, so x = −3."
+  "explanation": "Subtract x from both sides and add 3: x = −3."
  },
  {
   "exam_type": "IREADY",
