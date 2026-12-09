@@ -89,18 +89,17 @@ app.post('/attempts', async (c) => {
     }
   }
   if (!ent) return c.json({ error: '응시 가능한 이용권이 없습니다. 먼저 결제해 주세요.' }, 402);
-  const claim = await c.env.DB.prepare('UPDATE entitlements SET attempts_used=attempts_used+1 WHERE id=? AND attempts_used<attempts_total').bind(ent.id).run();
-  if (!claim.meta.changes) return c.json({ error: '이용권이 소진되었습니다.' }, 402);
   const id = uid();
-  try {
+  try { // the unique open-attempt index makes this the race winner; a parallel loser resumes the winner's attempt
     await c.env.DB.prepare('INSERT INTO attempts (id,user_id,entitlement_id,exam_type,state,started_at,session_hash) VALUES (?,?,?,?,?,?,?)')
       .bind(id, u.id, ent.id, examType, JSON.stringify(initialState(examType, now(), levelKey, skipKeys(examType, await manualSettings(c.env)))), now(), c.get('sid') || null).run();
-  } catch (e) { // a parallel request already opened one: return the ticket and resume that attempt
-    await c.env.DB.prepare('UPDATE entitlements SET attempts_used=attempts_used-1 WHERE id=? AND attempts_used>0').bind(ent.id).run();
+  } catch (e) {
     const again = await c.env.DB.prepare(`SELECT id FROM attempts WHERE user_id=? AND exam_type=? AND status='in_progress'`).bind(u.id, examType).first();
     if (again) return c.json({ id: again.id, resumed: true });
     throw e;
   }
+  const claim = await c.env.DB.prepare('UPDATE entitlements SET attempts_used=attempts_used+1 WHERE id=? AND attempts_used<attempts_total').bind(ent.id).run();
+  if (!claim.meta.changes) { await c.env.DB.prepare('DELETE FROM attempts WHERE id=?').bind(id).run(); return c.json({ error: '이용권이 소진되었습니다.' }, 402); }
   await audit(c, 'exam.start', id, { exam: examType, level: levelKey, entitlement: ent.id, trial: !!ent.id && u.role === 'admin' });
   return c.json({ id });
 });

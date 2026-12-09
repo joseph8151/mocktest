@@ -117,9 +117,9 @@ const copyText = async (t) => { try { await navigator.clipboard.writeText(t); to
 const uaName = (ua = '') => `${/iPhone|iPad/.test(ua) ? 'iOS' : /Android/.test(ua) ? 'Android' : /Mac OS/.test(ua) ? 'Mac' : /Windows/.test(ua) ? 'Windows' : /Linux/.test(ua) ? 'Linux' : '기기'} · ${/Edg\//.test(ua) ? 'Edge' : /Chrome\//.test(ua) ? 'Chrome' : /Safari\//.test(ua) ? 'Safari' : /Firefox\//.test(ua) ? 'Firefox' : '브라우저'}`;
 
 function renderNav() {
-  $nav.classList.remove('open');
+  $nav.classList.remove('open'); $nav.parentElement.classList.remove('nav-on');
   $nav.replaceChildren(...[
-    h('button', { class: 'menu-toggle', 'aria-label': '메뉴', onclick: (e) => { e.stopPropagation(); $nav.classList.toggle('open'); } }, h('span'), h('span'), h('span')),
+    h('button', { class: 'menu-toggle', 'aria-label': '메뉴', onclick: (e) => { e.stopPropagation(); $nav.parentElement.classList.toggle('nav-on', $nav.classList.toggle('open')); } }, h('span'), h('span'), h('span')),
     h('a', { href: '#/' }, '미국 시험'),
     h('a', { href: '#/kr' }, '레테'),
     ...(me ? [
@@ -1769,7 +1769,7 @@ function pageLegal(kind) {
 /* ---------- router ---------- */
 async function route() {
   document.querySelectorAll('.modal').forEach((m) => m.remove()); // never leave a dialog open across pages
-  $nav.classList.remove('open'); // close the phone menu after navigating
+  $nav.classList.remove('open'); $nav.parentElement.classList.remove('nav-on'); // close the phone menu after navigating
   const [path, qs] = (location.hash.slice(1) || '/').split('?'); const q = Object.fromEntries(new URLSearchParams(qs || ''));
   const seg = path.split('/').filter(Boolean);
   try {
