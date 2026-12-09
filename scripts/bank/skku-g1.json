@@ -1207,7 +1207,7 @@
   "choices": [
    "10"
   ],
-  "explanation": "거울에서는 왼쪽과 오른쪽이 바뀌므로 2와 마주 보는 자리인 10을 가리킵니다. 실제 시각은 10시입니다."
+  "explanation": "거울에서는 왼쪽과 오른쪽이 바뀌므로 2와 좌우가 바뀐 자리인 10을 가리킵니다. 실제 시각은 10시입니다."
  },
  {
   "exam_type": "SKKU",
@@ -1441,7 +1441,7 @@
   "section": "math",
   "difficulty": 3,
   "kind": "num",
-  "stem": "1점, 2점, 5점짜리 칭찬 스티커가 있습니다. 스티커를 모아 합이 정확히 10점이 되게 하는 방법은 모두 몇 가지입니까? (쓰지 않는 스티커가 있어도 됩니다. 모으는 순서는 생각하지 않습니다.)",
+  "stem": "1점, 2점, 5점짜리 칭찬 스티커가 종류마다 충분히 많이 있습니다. 스티커를 모아 합이 정확히 10점이 되게 하는 방법은 모두 몇 가지입니까? (쓰지 않는 스티커가 있어도 됩니다. 모으는 순서는 생각하지 않습니다.)",
   "choices": [
    "10"
   ],
@@ -1467,7 +1467,7 @@
   "choices": [
    "10"
   ],
-  "explanation": "일의 자리가 0이면 4개, 2이면 3개(10, 30, 40의 십의 자리), 4이면 3개이므로 4 + 3 + 3 = 10(개)입니다."
+  "explanation": "일의 자리가 0이면 4개, 2이면 3개, 4이면 3개이므로 4 + 3 + 3 = 10(개)입니다."
  },
  {
   "exam_type": "SKKU",
@@ -1791,7 +1791,7 @@
   "choices": [
    "18"
   ],
-  "explanation": "작은 위쪽 삼각형마다 막대 3개가 들고 겹치지 않습니다. 한 변이 3개이면 위쪽 삼각형이 1 + 2 + 3 = 6(개)이므로 막대는 6 × 3 = 18(개)입니다.",
+  "explanation": "작은 위쪽 삼각형마다 막대 3개가 들어가고 겹치지 않습니다. 한 변이 3개이면 위쪽 삼각형이 1 + 2 + 3 = 6(개)이므로 막대는 6 × 3 = 18(개)입니다.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 130\" width=\"150\" height=\"130\" font-family=\"sans-serif\"><line x1=\"72\" y1=\"12\" x2=\"42\" y2=\"64\" stroke=\"#a0703c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"12\" x2=\"102\" y2=\"64\" stroke=\"#a0703c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"64\" x2=\"102\" y2=\"64\" stroke=\"#a0703c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"64\" x2=\"12\" y2=\"115.9\" stroke=\"#a0703c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"64\" x2=\"72\" y2=\"115.9\" stroke=\"#a0703c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"115.9\" x2=\"72\" y2=\"115.9\" stroke=\"#a0703c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"102\" y1=\"64\" x2=\"72\" y2=\"115.9\" stroke=\"#a0703c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"102\" y1=\"64\" x2=\"132\" y2=\"115.9\" stroke=\"#a0703c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"115.9\" x2=\"132\" y2=\"115.9\" stroke=\"#a0703c\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
  },
  {
