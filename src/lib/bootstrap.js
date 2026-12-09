@@ -123,12 +123,11 @@ async function syncSeed(env, { force = false } = {}) {
     const curSvg = (await db.prepare(`SELECT id,image_svg FROM questions WHERE id LIKE 'seed-%' AND image_svg IS NOT NULL`).all()).results;
     const redraw = curSvg.filter((r) => wantSvg.has(r.id) && wantSvg.get(r.id) !== r.image_svg).map((r) => db.prepare('UPDATE questions SET image_svg=? WHERE id=?').bind(wantSvg.get(r.id), r.id));
     for (let i = 0; i < redraw.length; i += 50) await db.batch(redraw.slice(i, i + 50));
-    // re-rendered figure choices and corrected explanations: neither changes the id (figure choices are resized after hashing)
-    const wantCE = new Map(seed.questions.map((q) => [q[0], [q[8], q[10]]]));
-    const curCE = (await db.prepare(`SELECT id,choices,explanation FROM questions WHERE id LIKE 'seed-%'`).all()).results;
-    const fixCE = curCE.filter((r) => { const w = wantCE.get(r.id); return w && (w[0] !== r.choices || (w[1] ?? null) !== (r.explanation ?? null)); })
-      .map((r) => db.prepare('UPDATE questions SET choices=?, explanation=? WHERE id=?').bind(wantCE.get(r.id)[0], wantCE.get(r.id)[1] ?? null, r.id));
-    for (let i = 0; i < fixCE.length; i += 50) await db.batch(fixCE.slice(i, i + 50));
+    // resized figure choices (sized after hashing, so the id stays): only picture choices, so admin text edits are never overwritten
+    const wantCh = new Map(seed.questions.filter((q) => q[8] && q[8].includes('"svg:')).map((q) => [q[0], q[8]]));
+    const curCh = (await db.prepare(`SELECT id,choices FROM questions WHERE id LIKE 'seed-%' AND choices LIKE '%"svg:%'`).all()).results;
+    const refit = curCh.filter((r) => wantCh.has(r.id) && wantCh.get(r.id) !== r.choices).map((r) => db.prepare('UPDATE questions SET choices=? WHERE id=?').bind(wantCh.get(r.id), r.id));
+    for (let i = 0; i < refit.length; i += 50) await db.batch(refit.slice(i, i + 50));
     const want = new Set(seed.questions.map((q) => q[0]));
     const stale = [...have].filter((id) => !want.has(id));
     if (stale.length) {
