@@ -883,6 +883,23 @@ function calibrateReading() {
 }
 calibrateReading();
 
+/* ---------- figure choices drawn as one framed matrix cell (CAT4 / OLSAT): show them at the cell's size ----------
+   Those option SVGs are a cell scaled up to 120×120, so shown at full size the shapes looked ~1.5× bigger than in the
+   question and size-based items misled. Only the width/height attributes change (viewBox and ids stay). */
+function fitFigureChoices() {
+  let n = 0;
+  for (const q of Q) {
+    if (!q.image_svg || !q.choices?.some((c) => String(c).startsWith('svg:'))) continue;
+    const cells = [...q.image_svg.matchAll(/<rect [^>]*width="(\d+(?:\.\d+)?)" height="\1" rx="\d+" fill="#f+" stroke="#9ca3af"/g)].map((m) => +m[1]);
+    if (!cells.length) continue;
+    const S = Math.min(...cells); if (S >= 110) continue;
+    q.choices = q.choices.map((c) => (String(c).startsWith('svg:') && /viewBox="0 0 120 120" width="120" height="120"/.test(c) ? c.replace('width="120" height="120"', `width="${S}" height="${S}"`) : c));
+    n++;
+  }
+  console.log('figure choices fitted to cell size:', n);
+}
+fitFigureChoices();
+
 /* ---------- review export (REVIEW_DIR=...): sets for blind verification of generated questions ---------- */
 if (process.env.REVIEW_DIR) {
   const dir = process.env.REVIEW_DIR; mkdirSync(dir + '/keys', { recursive: true });
