@@ -3563,7 +3563,7 @@
    "(6, 1)"
   ],
   "answer": 3,
-  "explanation": "Set the right sides equal: x = 6, so x = 6 and y = 1."
+  "explanation": "Set the right sides equal: 4x − 23 = 3x − 17, so x = 6 and y = 4(6) − 23 = 1."
  },
  {
   "exam_type": "STAR",
@@ -5275,7 +5275,7 @@
   "stem": "Each grid square is 1 unit. Which equation could represent the parabola shown?",
   "choices": [
    "y = (1/2)(x + 3)² − 4",
-   "y = −0.5(x − 3)² − 4",
+   "y = −(1/2)(x − 3)² − 4",
    "y = (1/2)(x − 3)² + 4",
    "y = (1/2)(x − 3)² − 4"
   ],
@@ -5304,12 +5304,12 @@
   "stem": "What is the length of the shaded arc? Give the answer in terms of π.",
   "choices": [
    "6π cm",
-   "1π/4 cm",
+   "π/4 cm",
    "3π/4 cm",
-   "1π/2 cm"
+   "π/2 cm"
   ],
   "answer": 3,
-  "explanation": "Arc length = (30/360) × 2π × 3 = 1π/2 cm.",
+  "explanation": "Arc length = (30/360) × 2π × 3 = π/2 cm.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"300\" height=\"240\" font-family=\"sans-serif\"><circle cx=\"150\" cy=\"120\" r=\"95\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M150 120 L245 120 A95 95 0 0 0 232.3 72.5 Z\" fill=\"#f3d6dd\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"180.9\" y=\"116.7\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">30°</text><text x=\"197.5\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">3 cm</text></svg>"
  },
  {

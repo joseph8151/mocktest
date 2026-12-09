@@ -756,7 +756,7 @@
   "exam_type": "KR_MATH",
   "section": "pattern",
   "difficulty": 4,
-  "stem": "각 가로줄에서 첫째 그림과 둘째 그림을 겹쳐 셋째 그림을 만드는 규칙이 있습니다. ?에 알맞은 그림은 어느 것인가요?",
+  "stem": "각 가로줄에서 첫째 그림과 둘째 그림으로 셋째 그림을 만드는 규칙이 있습니다. ?에 알맞은 그림은 어느 것인가요?",
   "choices": [
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"12\" y1=\"68\" x2=\"68\" y2=\"12\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"18.7\" x2=\"68\" y2=\"18.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
    "svg:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\" font-family=\"sans-serif\"><rect x=\"12\" y=\"12\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"2\"/><line x1=\"12\" y1=\"68\" x2=\"68\" y2=\"12\" stroke=\"#111111\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"18.7\" x2=\"68\" y2=\"18.7\" stroke=\"#b31942\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
@@ -1398,7 +1398,7 @@
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 1,
-  "stem": "주머니에 빨간 공 4개와 파란 공 4개가 있어요. 보지 않고 공을 꺼낼 때, 같은 색 공이 2개 나오게 하려면 적어도 몇 개를 꺼내야 꼭 나올까요?",
+  "stem": "주머니에 빨간 공 4개와 파란 공 4개가 있어요. 보지 않고 공을 꺼낼 때, 같은 색 공 2개를 꼭 꺼내려면 공을 적어도 몇 개 꺼내야 할까요?",
   "choices": [
    "2개",
    "5개",
@@ -1762,7 +1762,7 @@
   "exam_type": "KR_MATH",
   "section": "problem",
   "difficulty": 3,
-  "stem": "오후 2시 30분에 시작한 영화가 1시간 45분 동안 상영되고, 중간에 쉬는 시간이 15분 있었습니다. 영화가 끝난 시각은 언제인가요?",
+  "stem": "오후 2시 30분에 시작한 영화는 상영 시간만 1시간 45분이고, 이와 별도로 중간에 쉬는 시간이 15분 있었습니다. 영화가 끝난 시각은 언제인가요?",
   "choices": [
    "오후 4시 15분",
    "오후 4시 45분",
