@@ -1,0 +1,2279 @@
+[
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The number 10²⁰²⁶ − 2026 is written out in full. What is the sum of its digits?",
+    "choices": [
+      "18198",
+      "18207",
+      "18225",
+      "18234",
+      "18243"
+    ],
+    "answer": 2,
+    "explanation": "10²⁰²⁶ − 2026 = 99…97974: 2022 nines followed by 7974. The digit sum is 9·2022 + 7 + 9 + 7 + 4 = 18225."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "On an ordinary analogue clock, how many times from 00:00 up to (but not including) 12:00 are the hour hand and the minute hand perpendicular?",
+    "choices": [
+      "11",
+      "12",
+      "22",
+      "24",
+      "44"
+    ],
+    "answer": 2,
+    "explanation": "The minute hand gains 330° per hour on the hour hand, so in 12 hours it gains exactly 11 full turns. During each turn the hands are perpendicular twice, giving 22 times."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Rectangle ABCD has AB = 8 and BC = 6. E and F are the feet of the perpendiculars from B and from D to the diagonal AC. How long is EF?",
+    "choices": [
+      "1.4",
+      "2",
+      "2.8",
+      "3.2",
+      "3.6"
+    ],
+    "answer": 2,
+    "explanation": "AC = 10. The projection of AB onto AC gives AE = AB²/AC = 6.4, and similarly AF = AD²/AC = 3.6, so EF = 6.4 − 3.6 = 2.8.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\"><polygon points=\"60,215 300,215 300,35 60,35\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60\" y1=\"215\" x2=\"300\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"300\" y1=\"215\" x2=\"213.6\" y2=\"99.8\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"60\" y1=\"35\" x2=\"146.4\" y2=\"150.2\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"213.6\" cy=\"99.8\" r=\"4\" fill=\"#b31942\"/><circle cx=\"146.4\" cy=\"150.2\" r=\"4\" fill=\"#b31942\"/><text x=\"47.2\" y=\"224.6\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"312.8\" y=\"224.6\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"312.8\" y=\"25.4\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"47.2\" y=\"25.4\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text><text x=\"219.6\" y=\"115.8\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">E</text><text x=\"140.4\" y=\"134.2\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">F</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Let f(x) = (x + 1)/(x − 1). Starting with the number 3, the function f is applied 2027 times in a row: f(f(…f(3)…)). What is the result?",
+    "choices": [
+      "1/3",
+      "1/2",
+      "1",
+      "3/2",
+      "2"
+    ],
+    "answer": 4,
+    "explanation": "f(3) = 2 and f(2) = 3 (in fact f(f(x)) = x for every x ≠ 1), so the values alternate 2, 3, 2, …; after an odd number of steps the result is 2."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Which of the following numbers is the largest?",
+    "choices": [
+      "10³⁰",
+      "2¹⁰⁰",
+      "3⁶³",
+      "5⁴³",
+      "7³⁶"
+    ],
+    "answer": 4,
+    "explanation": "Compare the common logarithms: 30, 100·0.301 ≈ 30.10, 63·0.477 ≈ 30.06, 43·0.699 ≈ 30.06 and 36·0.845 ≈ 30.42. The largest is 7³⁶."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "What is the last digit of 2²⁰²⁶ + 3²⁰²⁶ + 4²⁰²⁶?",
+    "choices": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": 4,
+    "explanation": "Last digits of powers repeat with period 4: since 2026 leaves remainder 2 on division by 4, the three powers end in 4, 9 and 6, and 4 + 9 + 6 = 19 ends in 9."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "P is a point inside rectangle ABCD. The triangles PAB, PBC and PCD have areas 17, 29 and 31, as shown. What is the area of triangle PDA?",
+    "choices": [
+      "15",
+      "17",
+      "18",
+      "19",
+      "21"
+    ],
+    "answer": 3,
+    "explanation": "Triangles PAB and PCD together cover half the rectangle (their heights add up to the side BC), and so do PBC and PDA. Hence PDA = 17 + 31 − 29 = 19.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 260\" width=\"370\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"40,230 328,230 328,38 40,38\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"154,162 40,230 328,230\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"154,162 328,38 40,38\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"154\" y1=\"162\" x2=\"328\" y2=\"38\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"154\" y1=\"162\" x2=\"40\" y2=\"38\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"162\" r=\"3.5\" fill=\"#111\"/><text x=\"26.7\" y=\"238.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"341.3\" y=\"238.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"341.3\" y=\"29.1\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"26.7\" y=\"29.1\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text><text x=\"158\" y=\"148\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">P</text><text x=\"174\" y=\"207.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">17</text><text x=\"270\" y=\"143.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">29</text><text x=\"174\" y=\"79.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">31</text><text x=\"78\" y=\"143.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\" font-weight=\"bold\">?</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "In how many different ways can the six letters of the word TOMATO be arranged so that the two letters O are next to each other?",
+    "choices": [
+      "20",
+      "30",
+      "40",
+      "60",
+      "120"
+    ],
+    "answer": 3,
+    "explanation": "Glue the two O’s into one block OO. Then 5 blocks T, T, M, A, OO are arranged, with the two T’s identical: 5!/2 = 60 ways."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Two fair dice are rolled. What is the probability that the product of the two numbers shown is a perfect square?",
+    "choices": [
+      "1/12",
+      "1/9",
+      "1/6",
+      "7/36",
+      "2/9"
+    ],
+    "answer": 4,
+    "explanation": "The square products come from the six doubles and from 1·4 and 4·1: 8 of the 36 outcomes, i.e. 2/9."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Five numbers are written on a board. For each of the five ways of choosing four of them, the average of the four chosen numbers is computed. The results are 10, 11, 12, 13 and 14. What is the largest of the five numbers?",
+    "choices": [
+      "12",
+      "16",
+      "20",
+      "24",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "Adding the five sums of four numbers counts every number four times: 4·(10 + 11 + 12 + 13 + 14) = 240 = 4S, so the total is S = 60. The largest number is the one missing from the smallest average: 60 − 4·10 = 20."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A regular pentagon ABCDE and a square ABFG lie on opposite sides of their common side AB, as shown. What is the size of angle AEG?",
+    "choices": [
+      "6°",
+      "9°",
+      "12°",
+      "15°",
+      "18°"
+    ],
+    "answer": 1,
+    "explanation": "At A the pentagon’s 108° and the square’s 90° leave 360° − 198° = 162° for angle EAG. Since AE = AG, triangle AEG is isosceles and ∠AEG = (180° − 162°)/2 = 9°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"340\" height=\"290\" font-family=\"sans-serif\"><polygon points=\"130,178 220,178 247.8,92.4 175,39.5 102.2,92.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"130,178 220,178 220,268 130,268\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"102.2\" y1=\"92.4\" x2=\"130\" y2=\"268\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M 110.8 119 A 28 28 0 0 1 106.6 120.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"263\" y=\"87.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"175\" y=\"23.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text><text x=\"87\" y=\"87.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">E</text><text x=\"144\" y=\"164\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"236\" y=\"178\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"231.3\" y=\"279.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">F</text><text x=\"118.7\" y=\"279.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">G</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "What is the smallest positive integer n such that n! = 1·2·3·…·n is divisible by 2026?",
+    "choices": [
+      "2",
+      "46",
+      "1013",
+      "2025",
+      "2026"
+    ],
+    "answer": 2,
+    "explanation": "2026 = 2·1013 and 1013 is prime, so n! must contain the prime factor 1013. The smallest such n is 1013."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "In a sequence a₁ = 1, a₂ = 2, and from the third term on, each term equals the sum of all the terms before it. What is a₁₀?",
+    "choices": [
+      "128",
+      "192",
+      "256",
+      "384",
+      "512"
+    ],
+    "answer": 3,
+    "explanation": "a₃ = 3, and from then on each term equals the previous term plus the sum before it, that is, twice the previous term: 3, 6, 12, … so a₁₀ = 3·2⁷ = 384."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A 4 × 5 × 6 box is built from 120 unit cubes and then painted on the outside. How many unit cubes have exactly one painted face?",
+    "choices": [
+      "36",
+      "44",
+      "48",
+      "52",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "On each face only the inner part (one row shorter at each edge) has exactly one painted face: 2(2·3 + 2·4 + 3·4) = 52."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Pencils cost 7 cents each and erasers cost 11 cents each. Leo bought at least one pencil and at least one eraser and paid exactly $1.00. How many items did he buy in total?",
+    "choices": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "We need 7p + 11e = 100. Trying e = 1, 2, 3, … only e = 4 leaves a multiple of 7 (100 − 44 = 56 = 7·8), so he bought 8 + 4 = 12 items."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Two circles with radii 1 and 3 touch each other externally. A common tangent line touches them at P and Q, as shown. How long is PQ?",
+    "choices": [
+      "3",
+      "2√3",
+      "√13",
+      "4",
+      "2√5"
+    ],
+    "answer": 1,
+    "explanation": "The radii to P and Q are perpendicular to the tangent. The centres are 1 + 3 = 4 apart and their distances from the line differ by 3 − 1 = 2, so PQ = √(4² − 2²) = 2√3.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"340\" height=\"240\" font-family=\"sans-serif\"><line x1=\"40\" y1=\"215\" x2=\"330\" y2=\"215\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"181\" r=\"34\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"207.8\" cy=\"113\" r=\"102\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"215\" r=\"3.5\" fill=\"#111\"/><circle cx=\"207.8\" cy=\"215\" r=\"3.5\" fill=\"#111\"/><text x=\"90\" y=\"230\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">P</text><text x=\"207.8\" y=\"230\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">Q</text><line x1=\"90\" y1=\"215\" x2=\"207.8\" y2=\"215\" stroke=\"#b31942\" stroke-width=\"3\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The function f(x) = ax + b, where a > 0, satisfies f(f(x)) = 4x + 9 for every x. What is f(1)?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "9",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "f(f(x)) = a²x + ab + b, so a² = 4, hence a = 2, and 3b = 9 gives b = 3. Then f(1) = 2 + 3 = 5."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "How many of the integers 1, 2, 3, …, 2026 are divisible by 6 or by 9, but not by both?",
+    "choices": [
+      "112",
+      "225",
+      "337",
+      "338",
+      "450"
+    ],
+    "answer": 3,
+    "explanation": "There are 337 multiples of 6 and 225 multiples of 9; the 112 multiples of 18 are counted in both lists. Exactly one property: 337 + 225 − 2·112 = 338."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "In a certain month there are exactly five Saturdays and exactly five Mondays. Which other day of the week also occurs exactly five times in that month?",
+    "choices": [
+      "Sunday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "answer": 0,
+    "explanation": "A month has at most 31 days, so at most three consecutive weekdays occur five times. Saturday and Monday are both among three consecutive days only as Saturday, Sunday, Monday, so Sunday is the third."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The dots in the figure form a square grid with neighbouring dots 1 unit apart. What is the area of the shaded quadrilateral?",
+    "choices": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 1,
+    "explanation": "The quadrilateral is a square whose side is the hypotenuse of a 3-by-1 right triangle, so its area is 3² + 1² = 10 (equivalently, the 4 × 4 square minus four triangles of area 3/2).",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"60,175 195,220 240,85 105,40\" fill=\"#0a1f44\" fill-opacity=\"0.18\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"220\" r=\"4\" fill=\"#111\"/><circle cx=\"60\" cy=\"175\" r=\"4\" fill=\"#111\"/><circle cx=\"60\" cy=\"130\" r=\"4\" fill=\"#111\"/><circle cx=\"60\" cy=\"85\" r=\"4\" fill=\"#111\"/><circle cx=\"60\" cy=\"40\" r=\"4\" fill=\"#111\"/><circle cx=\"105\" cy=\"220\" r=\"4\" fill=\"#111\"/><circle cx=\"105\" cy=\"175\" r=\"4\" fill=\"#111\"/><circle cx=\"105\" cy=\"130\" r=\"4\" fill=\"#111\"/><circle cx=\"105\" cy=\"85\" r=\"4\" fill=\"#111\"/><circle cx=\"105\" cy=\"40\" r=\"4\" fill=\"#111\"/><circle cx=\"150\" cy=\"220\" r=\"4\" fill=\"#111\"/><circle cx=\"150\" cy=\"175\" r=\"4\" fill=\"#111\"/><circle cx=\"150\" cy=\"130\" r=\"4\" fill=\"#111\"/><circle cx=\"150\" cy=\"85\" r=\"4\" fill=\"#111\"/><circle cx=\"150\" cy=\"40\" r=\"4\" fill=\"#111\"/><circle cx=\"195\" cy=\"220\" r=\"4\" fill=\"#111\"/><circle cx=\"195\" cy=\"175\" r=\"4\" fill=\"#111\"/><circle cx=\"195\" cy=\"130\" r=\"4\" fill=\"#111\"/><circle cx=\"195\" cy=\"85\" r=\"4\" fill=\"#111\"/><circle cx=\"195\" cy=\"40\" r=\"4\" fill=\"#111\"/><circle cx=\"240\" cy=\"220\" r=\"4\" fill=\"#111\"/><circle cx=\"240\" cy=\"175\" r=\"4\" fill=\"#111\"/><circle cx=\"240\" cy=\"130\" r=\"4\" fill=\"#111\"/><circle cx=\"240\" cy=\"85\" r=\"4\" fill=\"#111\"/><circle cx=\"240\" cy=\"40\" r=\"4\" fill=\"#111\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The real numbers x, y, z, w satisfy 2ˣ = 3, 3ʸ = 4, 4ᶻ = 5 and 5ʷ = 8. What is the value of the product xyzw?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "2^(xyzw) = ((2ˣ)ʸ)^(zw) = (3ʸ)^(zw) = (4ᶻ)ʷ = 5ʷ = 8 = 2³, so xyzw = 3."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "What number is formed by the last two digits of the product 1·3·5·7·…·2023·2025 of all odd numbers from 1 to 2025?",
+    "choices": [
+      "5",
+      "15",
+      "20",
+      "25",
+      "75"
+    ],
+    "answer": 3,
+    "explanation": "The product is odd and a multiple of 25, so it ends in 25 or 75. It contains 506 factors of the form 4k + 3, an even number, so the product leaves remainder 1 when divided by 4; 25 does, 75 does not. The answer is 25."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Three different numbers are chosen at random from 1, 2, 3, 4, 5, 6. What is the probability that they are the side lengths of a triangle?",
+    "choices": [
+      "1/5",
+      "1/4",
+      "3/10",
+      "1/3",
+      "7/20"
+    ],
+    "answer": 4,
+    "explanation": "Of the 20 possible triples, those in which the two smaller numbers add up to more than the largest are 234, 245, 256, 345, 346, 356 and 456. The probability is 7/20."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A cube has edges of length 2. What is the distance from a vertex of the cube to the centre of a face that does not contain this vertex?",
+    "choices": [
+      "√5",
+      "√6",
+      "2√2",
+      "3",
+      "2√3"
+    ],
+    "answer": 1,
+    "explanation": "Put the vertex at (0, 0, 0). A face not containing it is, for example, x = 2, with centre (2, 1, 1). The distance is √(4 + 1 + 1) = √6."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "All the integers from 1 to 2026 are written one after another: 123456789101112…20252026. How many digits are written?",
+    "choices": [
+      "6997",
+      "7001",
+      "7105",
+      "7997",
+      "8104"
+    ],
+    "answer": 0,
+    "explanation": "9 one-digit, 90 two-digit, 900 three-digit and 1027 four-digit numbers: 9 + 180 + 2700 + 4108 = 6997 digits."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A train travelling at constant speed passes a lamp post in 10 seconds. From the moment its front enters a 400 m tunnel until the moment its rear leaves it, 30 seconds pass. How long is the train?",
+    "choices": [
+      "100 m",
+      "150 m",
+      "180 m",
+      "200 m",
+      "240 m"
+    ],
+    "answer": 3,
+    "explanation": "In 30 seconds the train covers its own length plus 400 m, and in 10 seconds its own length. So 400 m takes 20 seconds, the speed is 20 m/s, and the train is 200 m long."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Two squares stand side by side on a line, as shown. The smaller square has side 3; the side of the larger square is not given. What is the area of the shaded triangle?",
+    "choices": [
+      "9/4",
+      "3",
+      "9/2",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "One side of the triangle is the diagonal of the small square (length 3√2). The third vertex lies on the line through the bottom-right corner of the small square parallel to that diagonal, at distance 3/√2 from it. The area is ½·3√2·3/√2 = 9/2, whatever the size of the larger square.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"340\" height=\"240\" font-family=\"sans-serif\"><polygon points=\"40,215 142,215 142,113 40,113\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"142,215 312,215 312,45 142,45\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"40,215 142,113 312,45\" fill=\"#b31942\" fill-opacity=\"0.25\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"23\" y1=\"215\" x2=\"329\" y2=\"215\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"91\" y=\"230.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">3</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "How many of the integers from 1 to 1 000 000 are both perfect squares and perfect cubes?",
+    "choices": [
+      "10",
+      "100",
+      "110",
+      "1000",
+      "1090"
+    ],
+    "answer": 0,
+    "explanation": "A number that is both a square and a cube is a sixth power k⁶, and k⁶ ≤ 10⁶ exactly for k = 1, 2, …, 10."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Ten people stand in a row. Each of them is either a knight, who always tells the truth, or a liar, who always lies. For k = 1, 2, …, 10, the k-th person says: “Exactly k of us ten are liars.” How many knights are there?",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "5",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "The statements contradict each other, so at most one is true. If all ten lied, there would be 10 liars and the tenth statement would be true. So exactly one is true: there are 9 liars and 1 knight (the ninth person)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Two circles have the same centre. A chord of the larger circle that touches the smaller circle has length 10. What is the area of the ring between the two circles?",
+    "choices": [
+      "25π",
+      "36π",
+      "50π",
+      "64π",
+      "100π"
+    ],
+    "answer": 0,
+    "explanation": "The radius of the small circle to the point of tangency bisects the chord, so R² = r² + 5² and the ring has area π(R² − r²) = 25π.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"300\" height=\"250\" font-family=\"sans-serif\"><circle cx=\"150\" cy=\"125\" r=\"105.5\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"125\" r=\"55\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60\" y1=\"180\" x2=\"240\" y2=\"180\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"125\" r=\"3.5\" fill=\"#111\"/><text x=\"150\" y=\"166\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">10</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The figure shows a grid of streets. Moving only right or up along the streets, how many routes lead from A to B without passing through the closed crossing X?",
+    "choices": [
+      "20",
+      "21",
+      "24",
+      "26",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "Without restrictions there are C(8, 3) = 56 routes (5 steps right and 3 up in some order). Through X there are C(3, 1)·C(5, 2) = 3·10 = 30. So 56 − 30 = 26 routes avoid X.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"320\" height=\"210\" font-family=\"sans-serif\"><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"30\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"90\" y1=\"180\" x2=\"90\" y2=\"30\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"140\" y1=\"180\" x2=\"140\" y2=\"30\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"190\" y1=\"180\" x2=\"190\" y2=\"30\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"240\" y1=\"180\" x2=\"240\" y2=\"30\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"290\" y1=\"180\" x2=\"290\" y2=\"30\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"40\" y1=\"180\" x2=\"290\" y2=\"180\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"290\" y2=\"130\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"40\" y1=\"80\" x2=\"290\" y2=\"80\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"40\" y1=\"30\" x2=\"290\" y2=\"30\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"180\" r=\"5\" fill=\"#111\"/><circle cx=\"290\" cy=\"30\" r=\"5\" fill=\"#111\"/><text x=\"26\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"304\" y=\"18\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><circle cx=\"140\" cy=\"130\" r=\"7\" fill=\"#b31942\"/><text x=\"154\" y=\"116\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\" font-weight=\"bold\">X</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "For how many integers k does the equation |x² − 4x| = k have exactly four different real solutions?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The graph of y = |x² − 4x| touches 0 at x = 0 and x = 4 and has a bump of height 4 at x = 2. A horizontal line y = k crosses it four times exactly when 0 < k < 4, i.e. for k = 1, 2, 3."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The numbers 1, 2, 3, …, 10 are written on a board. In each step, two numbers a and b are erased and the number a + b − 1 is written instead. After nine steps only one number is left. What is it?",
+    "choices": [
+      "46",
+      "47",
+      "50",
+      "54",
+      "55"
+    ],
+    "answer": 0,
+    "explanation": "Each step lowers the sum of the numbers on the board by exactly 1. The sum starts at 55 and there are 9 steps, so the last number is 55 − 9 = 46."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "There is exactly one three-digit number that equals 11 times the sum of its digits. Which number is it?",
+    "choices": [
+      "132",
+      "165",
+      "187",
+      "198",
+      "209"
+    ],
+    "answer": 3,
+    "explanation": "100a + 10b + c = 11(a + b + c) gives 89a = b + 10c ≤ 99, so a = 1 and b + 10c = 89, i.e. c = 8 and b = 9: the number is 198 (and 11·18 = 198)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A regular hexagon has area 60. Joining every second vertex gives the triangle shown. What is its area?",
+    "choices": [
+      "20",
+      "24",
+      "25",
+      "30",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "Each of the three corner pieces outside the triangle has the same area as one of the six equilateral triangles that make up the hexagon, i.e. 10. So the triangle has area 60 − 3·10 = 30.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"255,130 202.5,39.1 97.5,39.1 45,130 97.5,220.9 202.5,220.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"255,130 97.5,39.1 97.5,220.9\" fill=\"#0a1f44\" fill-opacity=\"0.2\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Ann tosses 3 fair coins and Bob tosses 2 fair coins. What is the probability that Ann gets more heads than Bob?",
+    "choices": [
+      "1/2",
+      "9/16",
+      "5/8",
+      "11/16",
+      "3/4"
+    ],
+    "answer": 0,
+    "explanation": "Ann has one coin more, so she gets either more heads than Bob or more tails than Bob, but never both. By symmetry these two events are equally likely, so each has probability 1/2."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The triangular numbers are 1, 3, 6, 10, 15, …, where the n-th one is 1 + 2 + … + n. How many of the first 100 triangular numbers are odd?",
+    "choices": [
+      "50",
+      "51",
+      "66",
+      "67",
+      "75"
+    ],
+    "answer": 0,
+    "explanation": "n(n + 1)/2 is odd exactly when n leaves remainder 1 or 2 on division by 4, i.e. for two out of every four consecutive n: 50 of the first 100."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Three faces of a rectangular box that meet at a corner have areas 12, 15 and 20. What is the volume of the box?",
+    "choices": [
+      "24",
+      "30",
+      "60",
+      "72",
+      "120"
+    ],
+    "answer": 2,
+    "explanation": "(ab)(bc)(ca) = (abc)², so the volume squared is 12·15·20 = 3600 and the volume is 60 (the edges are 4, 3 and 5)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A right triangle has legs 6 and 8. Semicircles are drawn outwards on the two legs, and a semicircle is drawn on the hypotenuse on the same side as the triangle, as shown. What is the total area of the two shaded regions?",
+    "choices": [
+      "6",
+      "12",
+      "18",
+      "24",
+      "8π"
+    ],
+    "answer": 3,
+    "explanation": "Shaded area = two small semicircles + triangle − semicircle on the hypotenuse. Since 6² + 8² = 10², the semicircles cancel, leaving the triangle’s area ½·6·8 = 24.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"340\" height=\"270\" font-family=\"sans-serif\"><path d=\"M 110 160 A 88 88 0 0 0 286 160 A 110 110 0 0 1 110 160 Z\" fill=\"#b31942\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M 110 160 A 66 66 0 0 1 110 28 A 110 110 0 0 0 110 160 Z\" fill=\"#b31942\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M 110 160 A 88 88 0 0 0 286 160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 110 160 A 66 66 0 0 1 110 28\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 110 28 A 110 110 0 0 0 286 160\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polygon points=\"110,160 286,160 110,28\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"198\" y=\"175.4\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">8</text><text x=\"125.4\" y=\"94\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">6</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "What is the value of 1/(1·2) + 1/(2·3) + 1/(3·4) + … + 1/(2025·2026)?",
+    "choices": [
+      "1/2026",
+      "2024/2025",
+      "2025/2026",
+      "1",
+      "2026/2025"
+    ],
+    "answer": 2,
+    "explanation": "Since 1/(k(k + 1)) = 1/k − 1/(k + 1), the sum telescopes to 1 − 1/2026 = 2025/2026."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "How many triangles have their vertices among the vertices of a regular octagon and have no side in common with the octagon?",
+    "choices": [
+      "8",
+      "16",
+      "24",
+      "32",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "Of the C(8, 3) = 56 triangles, 8 contain two sides of the octagon and 8·4 = 32 contain exactly one side. That leaves 56 − 8 − 32 = 16."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Today Mia is three times as old as her son. In 12 years she will be twice as old as he will be then. In how many years from today will the sum of their ages be 100?",
+    "choices": [
+      "13",
+      "26",
+      "28",
+      "32",
+      "52"
+    ],
+    "answer": 1,
+    "explanation": "3s + 12 = 2(s + 12) gives s = 12, so the ages are now 12 and 36, with sum 48. The sum grows by 2 each year, reaching 100 after 26 years."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The figure shows a five-pointed star drawn with five straight segments (it is not regular). What is the sum of the five angles marked at its tips?",
+    "choices": [
+      "120°",
+      "180°",
+      "270°",
+      "360°",
+      "540°"
+    ],
+    "answer": 1,
+    "explanation": "Each tip triangle has two base angles that are exterior angles of the inner pentagon, and every exterior angle is used twice. So the five tips add up to 5·180° − 2·360° = 180°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"150,18 228,238 30,92 272,110 66,230\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 157.4 38.7 A 22 22 0 0 1 141.9 38.5\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M 253 121.1 A 22 22 0 0 1 250.1 108.4\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M 210.3 224.9 A 22 22 0 0 1 220.6 217.3\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M 74.1 209.5 A 22 22 0 0 1 85 218.9\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M 51.9 93.6 A 22 22 0 0 1 47.7 105.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "How many positive divisors of 2⁴·3³·5² are perfect squares?",
+    "choices": [
+      "6",
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "A square divisor 2ᵃ3ᵇ5ᶜ needs even exponents: a ∈ {0, 2, 4}, b ∈ {0, 2}, c ∈ {0, 2}. That gives 3·2·2 = 12."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "What is the smallest value of f(x) = |x − 1| + |x − 2| + |x − 3| + … + |x − 9| for real x?",
+    "choices": [
+      "20",
+      "24",
+      "25",
+      "36",
+      "45"
+    ],
+    "answer": 0,
+    "explanation": "The sum of distances from x to the nine points 1, …, 9 is smallest at the middle point x = 5, where it equals 2(1 + 2 + 3 + 4) = 20."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A rectangular sheet of paper measuring 8 by 6 is folded once so that two opposite corners meet. How long is the crease?",
+    "choices": [
+      "6",
+      "7",
+      "7.2",
+      "15/2",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "The crease is the perpendicular bisector of the diagonal, which has length 10. By similar triangles, half of the crease is 5·(6/8) = 3.75, so the crease is 7.5 long."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "How many rectangles of all sizes (squares included) can be found in the 2 × 4 grid shown?",
+    "choices": [
+      "20",
+      "24",
+      "27",
+      "28",
+      "30"
+    ],
+    "answer": 4,
+    "explanation": "A rectangle is determined by choosing 2 of the 3 horizontal lines and 2 of the 5 vertical lines: 3·10 = 30.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"300\" height=\"180\" font-family=\"sans-serif\"><line x1=\"30\" y1=\"150\" x2=\"30\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"150\" y1=\"150\" x2=\"150\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"210\" y1=\"150\" x2=\"210\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"270\" y1=\"150\" x2=\"270\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"30\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"30\" y1=\"90\" x2=\"270\" y2=\"90\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"30\" y1=\"30\" x2=\"270\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A bag contains only red and blue balls, more than 4 balls in total. When two balls are drawn at random without replacement, the probability that both are red is exactly 1/2. What is the smallest possible number of balls in the bag?",
+    "choices": [
+      "10",
+      "15",
+      "16",
+      "20",
+      "21"
+    ],
+    "answer": 4,
+    "explanation": "We need 2r(r − 1) = n(n − 1). Checking n = 5, 6, … the first solution after r = 3, n = 4 is r = 15, n = 21: (15·14)/(21·20) = 1/2."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A coin of radius 1 rolls once around the outside of a square with side 4, always touching the square. How long is the path travelled by the centre of the coin?",
+    "choices": [
+      "16 + 2π",
+      "20 + π",
+      "24",
+      "16 + 4π",
+      "24 + 2π"
+    ],
+    "answer": 0,
+    "explanation": "Along each side the centre moves 4 units; at each corner it swings around the vertex on a quarter circle of radius 1. Total: 4·4 + 4·(π/2) = 16 + 2π.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"300\" height=\"250\" font-family=\"sans-serif\"><polygon points=\"90,65 210,65 210,185 90,185\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 90 35 L 210 35 A 30 30 0 0 1 240 65 L 240 185 A 30 30 0 0 1 210 215 L 90 215 A 30 30 0 0 1 60 185 L 60 65 A 30 30 0 0 1 90 35\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"240\" cy=\"125\" r=\"30\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"125\" r=\"3.5\" fill=\"#111\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "For how many positive integers n is (n + 24)/n an integer?",
+    "choices": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "(n + 24)/n = 1 + 24/n is an integer exactly when n divides 24 = 2³·3, which has 4·2 = 8 positive divisors."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Ten people sit around a round table. Each is either a knight, who always tells the truth, or a liar, who always lies. Every one of them says: “Both of my neighbours are liars.” What is the smallest possible number of knights at the table?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Knights must sit between two liars, and every liar needs at least one knight beside them, so between consecutive knights there are one or two liars. With k knights there are at most 2k liars, so 3k ≥ 10 and k ≥ 4; the pattern K L L K L L K L K L works."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "How many four-digit numbers have the property that the product of their digits is 12?",
+    "choices": [
+      "36",
+      "40",
+      "44",
+      "48",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": "The digits must be 1, 1, 2, 6 or 1, 1, 3, 4 or 1, 2, 2, 3. Each of these multisets can be arranged in 4!/2 = 12 ways, giving 36 numbers."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "How many ordered pairs (x, y) of positive integers satisfy 1/x + 1/y = 1/6?",
+    "choices": [
+      "4",
+      "5",
+      "8",
+      "9",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "The equation is equivalent to (x − 6)(y − 6) = 36 with both factors positive, so the pairs correspond to the 9 positive divisors of 36."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "ABCD is a square and E is a point inside it such that triangle ABE is equilateral. What is the size of angle ADE?",
+    "choices": [
+      "60°",
+      "67.5°",
+      "70°",
+      "75°",
+      "80°"
+    ],
+    "answer": 3,
+    "explanation": "AD = AB = AE, so triangle ADE is isosceles with apex angle DAE = 90° − 60° = 30°. Its base angles are (180° − 30°)/2 = 75°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" width=\"320\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"60,230 260,230 260,30 60,30\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"60,230 260,230 160,56.8\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60\" y1=\"30\" x2=\"160\" y2=\"56.8\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 60 56 A 26 26 0 0 0 85.1 36.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"48.7\" y=\"241.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"271.3\" y=\"241.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"271.3\" y=\"18.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"48.7\" y=\"18.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text><text x=\"160\" y=\"40.8\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">E</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Three points are chosen independently and at random on a circle. What is the probability that the triangle they form contains the centre of the circle?",
+    "choices": [
+      "1/4",
+      "1/3",
+      "3/8",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 0,
+    "explanation": "The triangle contains the centre exactly when no semicircle contains all three points. For each point, the probability that the other two lie in the semicircle starting at it (clockwise) is 1/4; these three events are disjoint, so the answer is 1 − 3/4 = 1/4."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "P(x) is a polynomial with integer coefficients and P(2) = 5. Which of the following could be the value of P(7)?",
+    "choices": [
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030"
+    ],
+    "answer": 4,
+    "explanation": "For integer coefficients, a − b always divides P(a) − P(b); so 5 divides P(7) − 5, i.e. P(7) is a multiple of 5. Only 2030 works, e.g. for P(x) = 405x − 805."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "What is the smallest positive integer that has exactly 10 positive divisors?",
+    "choices": [
+      "36",
+      "48",
+      "60",
+      "80",
+      "512"
+    ],
+    "answer": 1,
+    "explanation": "A number with 10 divisors is p⁹ or p⁴q for primes p ≠ q. The smallest candidates are 2⁹ = 512 and 2⁴·3 = 48, so the answer is 48."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Three circles of radius 1 touch each other, and each of them touches a larger circle from the inside, as shown. What is the radius of the large circle?",
+    "choices": [
+      "2",
+      "1 + 2√3/3",
+      "√3 + 1/2",
+      "1 + √2",
+      "5/2"
+    ],
+    "answer": 1,
+    "explanation": "The centres of the small circles form an equilateral triangle of side 2, whose centre is at distance 2/√3 from each vertex. The large radius is 1 + 2/√3 = 1 + 2√3/3.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 265\" width=\"300\" height=\"265\" font-family=\"sans-serif\"><circle cx=\"150\" cy=\"132\" r=\"112\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"72\" r=\"52\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"98\" cy=\"162\" r=\"52\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"202\" cy=\"162\" r=\"52\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"132\" r=\"3.5\" fill=\"#111\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "In how many ways can a 2 × 8 rectangle be completely covered by eight 1 × 2 dominoes (without overlaps)?",
+    "choices": [
+      "34",
+      "55",
+      "64",
+      "89",
+      "128"
+    ],
+    "answer": 0,
+    "explanation": "Let tₙ be the number of tilings of a 2 × n strip. The left end is either one vertical domino or two stacked horizontal ones, so tₙ = tₙ₋₁ + tₙ₋₂ with t₁ = 1, t₂ = 2. This gives 1, 2, 3, 5, 8, 13, 21, 34."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A function f satisfies f(x) + 2f(1/x) = 3x for every x ≠ 0. What is f(2)?",
+    "choices": [
+      "−3",
+      "−2",
+      "−3/2",
+      "−4/3",
+      "−1"
+    ],
+    "answer": 4,
+    "explanation": "With x = 2 and x = 1/2: f(2) + 2f(1/2) = 6 and f(1/2) + 2f(2) = 3/2. Doubling the second and subtracting the first gives 3f(2) = −3, so f(2) = −1. (Indeed f(x) = 2/x − x.)"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "What is the sum of all three-digit palindromes (numbers such as 121 or 707 that read the same forwards and backwards)?",
+    "choices": [
+      "45000",
+      "49500",
+      "50000",
+      "54450",
+      "99000"
+    ],
+    "answer": 1,
+    "explanation": "The 90 palindromes aba pair up with (10 − a)(9 − b)(10 − a), and each pair sums to 101·10 + 10·9 = 1100. The 45 pairs give 45·1100 = 49500."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "All six edges of a tetrahedron have length 6. What is the distance between two opposite (non-intersecting) edges?",
+    "choices": [
+      "3",
+      "2√3",
+      "3√2",
+      "3√3",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Place the tetrahedron in a cube of edge a so that its edges are face diagonals: a√2 = 6. Opposite edges lie on opposite faces of the cube, so their distance is a = 6/√2 = 3√2."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A fair die is rolled repeatedly until the first 6 appears. What is the probability that the number of rolls needed is odd?",
+    "choices": [
+      "1/3",
+      "5/11",
+      "1/2",
+      "6/11",
+      "5/9"
+    ],
+    "answer": 3,
+    "explanation": "Let p be the answer. Either the first roll is a 6 (probability 1/6), or the first two rolls are not 6 and the game starts afresh: p = 1/6 + (25/36)p, so p = 6/11."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "What is the smallest number of different integers from 1 to 20 that must be chosen to be sure that two of the chosen numbers add up to 21?",
+    "choices": [
+      "5",
+      "6",
+      "10",
+      "11",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "The numbers form 10 pairs {1, 20}, {2, 19}, …, {10, 11} with sum 21. Ten numbers, one from each pair, avoid the sum 21; with 11 numbers two must come from the same pair."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "The real numbers x and y satisfy x + y = 2 and xy = −1. What is x⁵ + y⁵?",
+    "choices": [
+      "32",
+      "58",
+      "76",
+      "82",
+      "98"
+    ],
+    "answer": 3,
+    "explanation": "x and y are the roots of t² = 2t + 1, so sₙ = xⁿ + yⁿ satisfies sₙ = 2sₙ₋₁ + sₙ₋₂ with s₀ = 2, s₁ = 2. Then s₂ = 6, s₃ = 14, s₄ = 34, s₅ = 82."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "For how many integers n from 1 to 100 is n² + 1 divisible by 5?",
+    "choices": [
+      "10",
+      "20",
+      "25",
+      "40",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "Squares leave remainders 0, 1, 4, 4, 1 when n ≡ 0, 1, 2, 3, 4 (mod 5). n² + 1 is a multiple of 5 exactly when n² ≡ 4, i.e. n ≡ 2 or 3 (mod 5): 2 numbers in every 5, so 40."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "In a square ABCD of side 6, quarter circles of radius 6 are drawn with centres A and B, as shown. What is the area of the shaded region, which lies inside both quarter circles?",
+    "choices": [
+      "12π − 9√3",
+      "12π − 6√3",
+      "9π",
+      "12π",
+      "24π − 18√3"
+    ],
+    "answer": 0,
+    "explanation": "The arcs meet at the point P with ABP equilateral. The region consists of two 60° sectors of radius 6 that overlap in triangle ABP: 2·6π − 9√3 = 12π − 9√3.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" height=\"280\" font-family=\"sans-serif\"><path d=\"M 50 245 L 266 245 A 216 216 0 0 0 158.0 57.9 A 216 216 0 0 0 50 245 Z\" fill=\"#b31942\" fill-opacity=\"0.25\" stroke=\"none\" stroke-width=\"2\"/><polygon points=\"50,245 266,245 266,29 50,29\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 266 245 A 216 216 0 0 0 50 29\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 266 29 A 216 216 0 0 0 50 245\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"36\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"280\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"280\" y=\"19\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"36\" y=\"19\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "How many subsets of {1, 2, 3, …, 10}, including the empty set, contain no two consecutive integers?",
+    "choices": [
+      "144",
+      "233",
+      "256",
+      "377",
+      "512"
+    ],
+    "answer": 0,
+    "explanation": "If aₙ counts such subsets of {1, …, n}, then either n is not used (aₙ₋₁ ways) or n is used and n − 1 is not (aₙ₋₂ ways). Starting from a₁ = 2, a₂ = 3 we get Fibonacci numbers: a₁₀ = 144."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "What is the sum of all the digits used in writing the integers 1, 2, 3, …, 1000?",
+    "choices": [
+      "4500",
+      "9001",
+      "12001",
+      "13500",
+      "13501"
+    ],
+    "answer": 4,
+    "explanation": "Writing 000 to 999 with three digits each, every digit 0–9 appears 300 times, giving 300·45 = 13500. The number 1000 adds 1: total 13501."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Two numbers x and y are chosen independently and uniformly at random from the interval [0, 2]. What is the probability that there is a triangle with side lengths x, y and 1?",
+    "choices": [
+      "5/8",
+      "2/3",
+      "3/4",
+      "7/8",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "In the 2 × 2 square of outcomes we need |x − y| < 1 and x + y > 1. The band |x − y| < 1 has area 4 − 1 = 3, and the triangle x + y ≤ 1 inside it has area 1/2, leaving 5/2. The probability is (5/2)/4 = 5/8."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "In triangle ABC, AB = AC = 10 and BC = 12. How far is the centre of the circumscribed circle from the side BC?",
+    "choices": [
+      "3/2",
+      "7/4",
+      "2",
+      "9/4",
+      "5/2"
+    ],
+    "answer": 1,
+    "explanation": "The height from A is 8. The circumcentre O lies on it at height y above BC with OB = OA: 36 + y² = (8 − y)², so 16y = 28 and y = 7/4."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "How many real numbers x satisfy (x² − x − 1)^(x + 2) = 1?",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "Either the base is 1 (x = 2 or x = −1), or the exponent is 0 with a non-zero base (x = −2, base 5), or the base is −1 with an even exponent (x = 0; x = 1 gives exponent 3). That makes 4 solutions."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "What are the last two digits of 7²⁰²⁶?",
+    "choices": [
+      "01",
+      "07",
+      "21",
+      "43",
+      "49"
+    ],
+    "answer": 4,
+    "explanation": "7⁴ = 2401 ends in 01, so 7²⁰²⁴ = (7⁴)⁵⁰⁶ ends in 01 and 7²⁰²⁶ ends like 7² = 49."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A disc is divided into 6 equal sectors arranged in a ring. Each sector is coloured red, green or blue so that neighbouring sectors have different colours. In how many ways can this be done? (Colourings that differ by a rotation count as different.)",
+    "choices": [
+      "66",
+      "72",
+      "81",
+      "96",
+      "729"
+    ],
+    "answer": 0,
+    "explanation": "For a ring of n sectors and 3 colours the count is 2ⁿ + 2·(−1)ⁿ (paint around the ring: 3·2·2·… and correct for the last sector). For n = 6 this is 64 + 2 = 66."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "In a square of side 2, a quarter circle of radius 2 is drawn with centre at one corner. A small circle in the opposite corner touches two sides of the square and the quarter circle, as shown. What is its radius?",
+    "choices": [
+      "3 − 2√2",
+      "1/3",
+      "6 − 4√2",
+      "√2 − 1",
+      "2 − √2"
+    ],
+    "answer": 2,
+    "explanation": "Put the quarter circle’s centre at the origin. The small circle has centre (2 − r, 2 − r), at distance √2(2 − r) from the origin, which must equal 2 + r. Hence r = 2(√2 − 1)/(√2 + 1) = 6 − 4√2.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\" width=\"300\" height=\"280\" font-family=\"sans-serif\"><polygon points=\"40,250 260,250 260,30 40,30\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 260 250 A 220 220 0 0 0 40 30\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"222.3\" cy=\"67.7\" r=\"37.7\" fill=\"#b31942\" fill-opacity=\"0.25\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"250\" r=\"3.5\" fill=\"#111\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Let f(x) = x² − 2x. How many different real numbers x satisfy f(f(x)) = 3?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "f(y) = 3 gives y = 3 or y = −1. f(x) = 3 has two solutions (3 and −1), while f(x) = −1 means (x − 1)² = 0, only x = 1. Total: 3."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "From a unit cube, each of the 8 corners is cut off by a plane through the midpoints of the three edges meeting at that corner. What is the volume of the remaining solid?",
+    "choices": [
+      "1/2",
+      "2/3",
+      "3/4",
+      "4/5",
+      "5/6"
+    ],
+    "answer": 4,
+    "explanation": "Each corner piece is a tetrahedron with three perpendicular edges of length 1/2, of volume (1/6)(1/2)³ = 1/48. Removing 8 of them leaves 1 − 8/48 = 5/6."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "One of four boxes contains a prize. The labels say — Box 1: “The prize is not in this box.” Box 2: “The prize is in box 1.” Box 3: “The prize is not in box 2.” Box 4: “The label on box 3 is true.” Exactly one of the four labels is true. Where is the prize?",
+    "choices": [
+      "Box 1",
+      "Box 2",
+      "Box 3",
+      "Box 4",
+      "This cannot be determined"
+    ],
+    "answer": 1,
+    "explanation": "Labels 3 and 4 are both true or both false, so both are false: the prize is in box 2. Then label 1 is the only true one, as required."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A sequence starts with a₁ = 3 and a₂ = 7, and from then on each term is the previous term minus the one before it: aₙ₊₂ = aₙ₊₁ − aₙ. What is the sum of the first 2026 terms?",
+    "choices": [
+      "0",
+      "3",
+      "7",
+      "10",
+      "11"
+    ],
+    "answer": 4,
+    "explanation": "The sequence is 3, 7, 4, −3, −7, −4, 3, 7, … with period 6 and sum 0 over each period. Since 2026 = 6·337 + 4, the sum is 3 + 7 + 4 − 3 = 11."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Ann and Ben take turns rolling a fair die, Ann first. Ann wins as soon as she rolls a 6; Ben wins as soon as he rolls a 5 or a 6. What is the probability that Ann wins?",
+    "choices": [
+      "1/4",
+      "1/3",
+      "3/8",
+      "2/5",
+      "1/2"
+    ],
+    "answer": 2,
+    "explanation": "In each round Ann wins with probability 1/6, and nobody wins with probability (5/6)(4/6) = 5/9. So Ann wins with probability (1/6)/(1 − 5/9) = 3/8."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A₁A₂…A₉ is a regular nonagon. What is the acute angle between the diagonals A₁A₅ and A₃A₈?",
+    "choices": [
+      "40°",
+      "50°",
+      "60°",
+      "70°",
+      "80°"
+    ],
+    "answer": 4,
+    "explanation": "The vertices divide the circumcircle into arcs of 40°. The angle between two intersecting chords is half the sum of the arcs they cut off: arc A₁A₃ = 80° and arc A₅A₈ = 120°, so the angle is (80° + 120°)/2 = 100°, and the acute angle is 80°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 275\" width=\"300\" height=\"275\" font-family=\"sans-serif\"><polygon points=\"150,25 220.7,50.7 258.3,115.9 245.3,190 187.6,238.4 112.4,238.4 54.7,190 41.7,115.9 79.3,50.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"150\" y1=\"25\" x2=\"187.6\" y2=\"238.4\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"258.3\" y1=\"115.9\" x2=\"41.7\" y2=\"115.9\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"150\" y=\"8\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A₁</text><text x=\"231.6\" y=\"37.7\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A₂</text><text x=\"275.1\" y=\"112.9\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A₃</text><text x=\"260\" y=\"198.5\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A₄</text><text x=\"193.4\" y=\"254.3\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A₅</text><text x=\"106.6\" y=\"254.3\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A₆</text><text x=\"40\" y=\"198.5\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A₇</text><text x=\"24.9\" y=\"112.9\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A₈</text><text x=\"68.4\" y=\"37.7\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A₉</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "How many positive integers less than 1000 are equal to 7 times the sum of their digits?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "A three-digit number would need 100a + 10b + c = 7(a + b + c), i.e. 93a + 3b = 6c, impossible for a ≥ 1. Two-digit numbers need 10a + b = 7a + 7b, i.e. a = 2b: 21, 42, 63 and 84. So there are 4."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A line through the origin meets the parabola y = x² − 2x + 4 at two points whose x-coordinates have average 3. What is the slope of the line?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "The intersection points satisfy x² − (2 + m)x + 4 = 0, whose roots have sum 2 + m. Average 3 means 2 + m = 6, so m = 4 (and then the roots 3 ± √5 are real)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "In how many ways can three identical rooks be placed on a 4 × 4 chessboard so that no two of them are in the same row or the same column?",
+    "choices": [
+      "96",
+      "144",
+      "192",
+      "288",
+      "576"
+    ],
+    "answer": 0,
+    "explanation": "Choose the 3 rows (4 ways) and the 3 columns (4 ways), then match rows with columns (3! = 6 ways): 4·4·6 = 96."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A triangle has area 1. A second triangle has sides equal in length to the three medians of the first triangle. What is the area of the second triangle?",
+    "choices": [
+      "1/3",
+      "1/2",
+      "9/16",
+      "2/3",
+      "3/4"
+    ],
+    "answer": 4,
+    "explanation": "Reflect the centroid G in the midpoint of BC to get G′. Triangle BGG′ has sides equal to 2/3 of the three medians and the same area as triangle BGC, namely 1/3. Scaling by 3/2 gives the median triangle, of area (9/4)·(1/3) = 3/4."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Four equal right isosceles triangles are cut off the corners of a square with side 1 so that a regular octagon remains, as shown. What is the side length of the octagon?",
+    "choices": [
+      "1/3",
+      "√2 − 1",
+      "1/2",
+      "2 − √2",
+      "√2/2"
+    ],
+    "answer": 1,
+    "explanation": "If the cut-off legs are x, the octagon side is x√2 and the remaining middle of each square side is 1 − 2x. Setting x√2 = 1 − 2x gives x = 1/(2 + √2), so the side is √2/(2 + √2) = √2 − 1.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"50,230 250,230 250,30 50,30\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polygon points=\"108.6,230 191.4,230 250,171.4 250,88.6 191.4,30 108.6,30 50,88.6 50,171.4\" fill=\"#0a1f44\" fill-opacity=\"0.15\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"150\" y=\"244\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">1</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A positive divisor of 720 is chosen at random, all divisors being equally likely. What is the probability that it is a perfect square?",
+    "choices": [
+      "1/10",
+      "1/6",
+      "1/5",
+      "1/4",
+      "3/10"
+    ],
+    "answer": 2,
+    "explanation": "720 = 2⁴·3²·5 has 5·3·2 = 30 divisors. Square divisors need even exponents: 3·2·1 = 6 of them. The probability is 6/30 = 1/5."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "For how many integers n (positive, negative or zero) is (n² − 9)/(n − 1) an integer?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "(n² − 9)/(n − 1) = n + 1 − 8/(n − 1), so n − 1 must divide 8. It can be ±1, ±2, ±4, ±8: 8 values of n."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A digital clock shows hours and minutes from 00:00 to 23:59. How many times during one day are the four digits shown in strictly increasing order from left to right (as in 01:23)?",
+    "choices": [
+      "60",
+      "72",
+      "84",
+      "87",
+      "90"
+    ],
+    "answer": 3,
+    "explanation": "The tens digit of the minutes is at most 5, so the time is a b : c d with a < b < c ≤ 5 < … and d > c. If c = 5 there are 4 choices of d, if c = 4 there are 5, c = 3 gives 6, c = 2 gives 7. Counting the hours a b below c: hours 01 (c = 2…5): 7 + 6 + 5 + 4 = 22; 02: 15; 03: 9; 04: 4; 12: 15; 13: 9; 14: 4; 23: 9. Total 87."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A cylindrical glass with inner radius 3 cm and height 10 cm contains water up to a height of 8 cm. A solid ball of radius 3 cm is put into the glass. How much water spills over, in cm³?",
+    "choices": [
+      "6π",
+      "9π",
+      "12π",
+      "15π",
+      "18π"
+    ],
+    "answer": 4,
+    "explanation": "The ball (diameter 6 cm) ends up fully under water and has volume (4/3)π·27 = 36π. The glass has room for only π·9·2 = 18π more, so 36π − 18π = 18π spills over."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "What is the greatest common divisor of 2³⁰ − 1 and 2²⁴ − 1?",
+    "choices": [
+      "1",
+      "3",
+      "7",
+      "63",
+      "4095"
+    ],
+    "answer": 3,
+    "explanation": "gcd(2ᵃ − 1, 2ᵇ − 1) = 2^gcd(a,b) − 1, as in the Euclidean algorithm on the exponents. Here gcd(30, 24) = 6, so the answer is 2⁶ − 1 = 63."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Three different numbers a, b, c are chosen from 1, 2, 3, 4, 5. How many different values can the expression ab + c take?",
+    "choices": [
+      "12",
+      "13",
+      "15",
+      "17",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "The products ab of two different numbers are 2, 3, 4, 5, 6, 8, 10, 12, 15, 20; adding an allowed third number c gives exactly the values 5, 6, …, 11, 13, 14, 16, 17, 19, 21, 22, 23, which is 15 values."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "What is the area of the region of the coordinate plane where |x| + |y − 1| ≤ 2 and y ≥ 0?",
+    "choices": [
+      "6",
+      "7",
+      "15/2",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "The first condition describes a square (a “diamond”) centred at (0, 1) with diagonals 4, area 8. The part below y = 0 is a triangle with base 2 and height 1, area 1. Remaining: 7."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "What is the ratio of the area of the circle inscribed in a regular hexagon to the area of the circle circumscribed about it?",
+    "choices": [
+      "3/4",
+      "4/5",
+      "5/6",
+      "6/7",
+      "8/9"
+    ],
+    "answer": 0,
+    "explanation": "With side 1, the circumradius is 1 and the inradius is the height of an equilateral triangle, √3/2. The area ratio is (√3/2)² = 3/4."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Five letters are put at random into five addressed envelopes, one letter in each envelope. What is the probability that no letter is in its correct envelope?",
+    "choices": [
+      "1/3",
+      "11/30",
+      "3/8",
+      "2/5",
+      "9/20"
+    ],
+    "answer": 1,
+    "explanation": "By inclusion–exclusion the number of arrangements with no letter in place is 5!(1 − 1 + 1/2 − 1/6 + 1/24 − 1/120) = 44, so the probability is 44/120 = 11/30."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "The numbers 1 to 9 are placed in a 3 × 3 grid so that every row, every column and both diagonals have the same sum. What is the sum of the four corner numbers?",
+    "choices": [
+      "12",
+      "15",
+      "16",
+      "18",
+      "20"
+    ],
+    "answer": 4,
+    "explanation": "Each line sums to 15 and the centre must be 5. The two diagonals contain all four corners and the centre twice: 30 = corners + 2·5, so the corners add up to 20."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "The real numbers a, b, c satisfy a + b + c = 0 and a² + b² + c² = 6. What is a⁴ + b⁴ + c⁴?",
+    "choices": [
+      "12",
+      "18",
+      "24",
+      "30",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "From (a + b + c)² = 0 we get ab + bc + ca = −3, and then a²b² + b²c² + c²a² = (ab + bc + ca)² − 2abc(a + b + c) = 9. So a⁴ + b⁴ + c⁴ = 6² − 2·9 = 18."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "ABCD is a square with side 4. A circle passes through A and B and touches the side CD, as shown. What is its radius?",
+    "choices": [
+      "2",
+      "9/4",
+      "5/2",
+      "8/3",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Put A = (0, 0), B = (4, 0); the centre is (2, y) and the radius is 4 − y (distance to CD). Then 4 + y² = (4 − y)², so y = 3/2 and the radius is 5/2.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 300\" width=\"300\" height=\"300\" font-family=\"sans-serif\"><polygon points=\"50,240 250,240 250,40 50,40\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"165\" r=\"125\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"165\" r=\"3.5\" fill=\"#111\"/><text x=\"38.7\" y=\"251.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"261.3\" y=\"251.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"261.3\" y=\"28.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"38.7\" y=\"28.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "How many terms of the sequence 5, 12, 19, 26, 33, … (each term 7 more than the previous one) are perfect squares?",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "infinitely many"
+    ],
+    "answer": 0,
+    "explanation": "Every term leaves remainder 5 when divided by 7, but squares only leave remainders 0, 1, 2 or 4. So no term is a square."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "How many five-digit numbers have digit sum 43?",
+    "choices": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "The maximum digit sum is 45, so the digits fall short of 99999 by a total of 2: either one digit is 7 (5 ways) or two digits are 8 (C(5,2) = 10 ways). Total 15."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Twelve people sit around a round table. Each is either a knight, who always tells the truth, or a liar, who always lies. Each of them says: “Exactly one of my two neighbours is a knight.” There is at least one knight at the table. How many knights are there?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 4,
+    "explanation": "A knight has exactly one knight neighbour, so knights come in adjacent pairs. A liar next to a pair has one knight neighbour, so his other neighbour must be a knight too; hence the seating is KKL repeated four times, and there are 8 knights."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many real numbers x satisfy sin x = x/10?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 4,
+    "explanation": "All solutions lie in [−10, 10]. For x > 0 the line y = x/10 meets the arch of sin x on (0, π) once and the arch on (2π, 3π) twice (there sin x reaches 1 while x/10 < 1); the arch on (4π, 5π) starts beyond 10. With x = 0 and symmetry: 3 + 3 + 1 = 7."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Three different real numbers a, b, c satisfy a + 1/b = b + 1/c = c + 1/a = t. What is the value of t²?",
+    "choices": [
+      "−1",
+      "0",
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "answer": 4,
+    "explanation": "From ab = tb − 1 and bc = tc − 1 we get abc = t·bc − c = (t² − 1)c − t, so abc + t = (t² − 1)c, and by symmetry this also equals (t² − 1)a and (t² − 1)b. As a, b, c are different, t² − 1 = 0, so t² = 1 (for example a = 2, b = −1, c = 1/2 with t = 1)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "The number 2026 can be written as a sum of at least two consecutive positive integers in exactly one way. How many terms does this sum have?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "11",
+      "1013"
+    ],
+    "answer": 2,
+    "explanation": "k terms starting at a give k(2a + k − 1) = 4052 = 2²·1013, where the two factors have opposite parity and k is the smaller one. The only option is k = 4, 2a + 3 = 1013: 505 + 506 + 507 + 508 = 2026."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "For how many positive integers n does n! end in exactly 2026 zeros?",
+    "choices": [
+      "0",
+      "1",
+      "4",
+      "5",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "The number of zeros ⌊n/5⌋ + ⌊n/25⌋ + … only changes at multiples of 5, so each attained value is attained by exactly five consecutive n. The value 2026 is attained: for n = 8120 we get 1624 + 324 + 64 + 12 + 2 = 2026. So n = 8120, …, 8124."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "ABCD is a square with side 1. Points P on BC and Q on CD are chosen so that angle PAQ = 45°. What is the perimeter of triangle CPQ?",
+    "choices": [
+      "√2",
+      "3/2",
+      "√3",
+      "2",
+      "2√2"
+    ],
+    "answer": 3,
+    "explanation": "Rotate triangle ABP by 90° about A so that B goes to D and P goes to P′ on line CD. Then triangles APQ and AP′Q are congruent (both have the 45° angle at A), so PQ = BP + DQ. The perimeter is CP + PQ + QC = CB + CD = 2.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 270\" width=\"310\" height=\"270\" font-family=\"sans-serif\"><polygon points=\"50,235 250,235 250,35 50,35\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"250,165 250,35 146.3,35\" fill=\"#b31942\" fill-opacity=\"0.2\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"50\" y1=\"235\" x2=\"250\" y2=\"165\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"50\" y1=\"235\" x2=\"146.3\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 87.8 221.8 A 40 40 0 0 0 67.4 199\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"90\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">45°</text><text x=\"38.7\" y=\"246.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"261.3\" y=\"246.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"261.3\" y=\"23.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"38.7\" y=\"23.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text><text x=\"264\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">P</text><text x=\"146.3\" y=\"21\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">Q</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Three fair dice are rolled. What is the probability that the largest number shown exceeds the smallest number shown by exactly 2?",
+    "choices": [
+      "1/6",
+      "2/9",
+      "1/4",
+      "5/18",
+      "1/3"
+    ],
+    "answer": 1,
+    "explanation": "The smallest value m can be 1, 2, 3 or 4. The outcomes using only m, m + 1, m + 2 and containing both m and m + 2 number 3³ − 2·2³ + 1 = 12. So 4·12 = 48 of the 216 outcomes qualify: 2/9."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A function f from the integers to the integers satisfies f(f(n)) = n + 2 for every integer n, and f(0) = 1. What is f(2026)?",
+    "choices": [
+      "2025",
+      "2026",
+      "2027",
+      "2028",
+      "4053"
+    ],
+    "answer": 2,
+    "explanation": "Applying f to both sides of f(f(n)) = n + 2 gives f(n + 2) = f(n) + 2. Also f(1) = f(f(0)) = 2. Hence f(n) = n + 1 for every n ≥ 0, and f(2026) = 2027."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A triangle has sides 5, 5 and 6. What is the distance between the centre of its inscribed circle and the centre of its circumscribed circle?",
+    "choices": [
+      "5/8",
+      "3/4",
+      "5/6",
+      "7/8",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "The area is 12 and the semiperimeter 8, so r = 3/2 and R = abc/(4·area) = 150/48 = 25/8. Euler’s formula OI² = R(R − 2r) = (25/8)(1/8) gives OI = 5/8."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many ordered pairs (a, b) of positive integers have least common multiple equal to 360?",
+    "choices": [
+      "36",
+      "60",
+      "72",
+      "90",
+      "105"
+    ],
+    "answer": 4,
+    "explanation": "360 = 2³·3²·5. For a prime with exponent e, the two exponents are at most e and at least one equals e: 2e + 1 possibilities. So (7)(5)(3) = 105."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "The numbers 1, 2, …, 100 are written in a row. In each round, the numbers in the 1st, 3rd, 5th, … positions of the current row are erased. The rounds continue until a single number remains. Which number is it?",
+    "choices": [
+      "1",
+      "50",
+      "64",
+      "99",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "After the first round the even numbers remain, after the second the multiples of 4, then of 8, and so on. The last survivor is the largest power of 2 not exceeding 100, namely 64."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A cube with edge 1 is cut by the plane through its centre that is perpendicular to one of its space diagonals. What is the area of the cross-section?",
+    "choices": [
+      "√3/2",
+      "1",
+      "3√3/4",
+      "√2",
+      "3/2"
+    ],
+    "answer": 2,
+    "explanation": "The section is a regular hexagon through the midpoints of six edges of the cube; its side is half a face diagonal, √2/2. Its area is 6·(√3/4)·(1/2) = 3√3/4."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A fair coin is tossed 10 times. What is the probability that heads never appears on two consecutive tosses?",
+    "choices": [
+      "9/64",
+      "5/32",
+      "11/64",
+      "3/16",
+      "1/4"
+    ],
+    "answer": 0,
+    "explanation": "The number of such sequences of length n satisfies aₙ = aₙ₋₁ + aₙ₋₂ (the sequence ends in T, or in TH), with a₁ = 2, a₂ = 3; so a₁₀ = 144 and the probability is 144/1024 = 9/64."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the remainder when the polynomial x²⁰²⁶ is divided by x² − x + 1?",
+    "choices": [
+      "−x",
+      "x",
+      "1 − x",
+      "x − 1",
+      "−1"
+    ],
+    "answer": 0,
+    "explanation": "Since x³ + 1 = (x + 1)(x² − x + 1), we have x³ ≡ −1. Then x²⁰²⁶ = (x³)⁶⁷⁵·x ≡ (−1)⁶⁷⁵·x = −x."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "All interior angles of the hexagon ABCDEF are 120°. AB = 4, BC = 1, CD = 3 and DE = 2, as shown. What is the perimeter of the hexagon?",
+    "choices": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 4,
+    "explanation": "Extending AB, CD and EF gives an equilateral triangle whose side equals FA + AB + BC = BC + CD + DE = DE + EF + FA. So FA + 5 = 6 gives FA = 1, and 2 + EF + 1 = 6 gives EF = 3. Perimeter: 4 + 1 + 3 + 2 + 3 + 1 = 14.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 290\" width=\"320\" height=\"290\" font-family=\"sans-serif\"><polygon points=\"70,250 238,250 259,213.6 196,104.5 112,104.5 49,213.6\" fill=\"#0a1f44\" fill-opacity=\"0.08\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"57.8\" y=\"258.8\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"250.2\" y=\"258.8\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"273.6\" y=\"217\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"202.7\" y=\"91.1\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text><text x=\"105.3\" y=\"91.1\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">E</text><text x=\"34.4\" y=\"217\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">F</text><text x=\"154\" y=\"264\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text><text x=\"261.3\" y=\"237.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">1</text><text x=\"240.4\" y=\"153.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">3</text><text x=\"154\" y=\"90.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">2</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the smallest positive integer n such that 2ⁿ − 1 is divisible by 125?",
+    "choices": [
+      "20",
+      "25",
+      "50",
+      "100",
+      "124"
+    ],
+    "answer": 3,
+    "explanation": "The order of 2 modulo 125 divides φ(125) = 100. But 2²⁰ ≡ 76 and 2⁵⁰ ≡ −1 (mod 125), so it divides neither 20 nor 50, and must be 100."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Each vertex of a cube is painted black or white. Two paintings are considered the same if one can be turned into the other by rotating the cube. How many different paintings are there?",
+    "choices": [
+      "20",
+      "22",
+      "23",
+      "26",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "Burnside’s lemma over the 24 rotations: identity 2⁸ = 256; six quarter turns 2² each; three half turns about face axes 2⁴ each; eight turns about space diagonals 2⁴ each; six half turns about edge axes 2⁴ each. (256 + 24 + 48 + 128 + 96)/24 = 23."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Three circles with radii 1, 2 and 3 touch each other externally, as shown. What is the radius of the circle passing through the three points of contact?",
+    "choices": [
+      "1",
+      "√2",
+      "3/2",
+      "√3",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "The centres form a triangle with sides 3, 4, 5. The contact point on each side is at distance equal to a radius from both neighbouring centres, i.e. exactly where the incircle of this triangle touches the sides. So the required circle is the incircle, with radius (3 + 4 − 5)/2 = 1.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 295\" width=\"300\" height=\"295\" font-family=\"sans-serif\"><circle cx=\"110\" cy=\"225\" r=\"30\" fill=\"#0a1f44\" fill-opacity=\"0.08\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"225\" r=\"60\" fill=\"#0a1f44\" fill-opacity=\"0.08\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"105\" r=\"90\" fill=\"#0a1f44\" fill-opacity=\"0.08\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"225\" r=\"3\" fill=\"#888\"/><circle cx=\"200\" cy=\"225\" r=\"3\" fill=\"#888\"/><circle cx=\"110\" cy=\"105\" r=\"3\" fill=\"#888\"/><text x=\"110\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">1</text><text x=\"200\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">2</text><text x=\"110\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">3</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Real numbers x and y are picked independently and uniformly at random in the interval (0, 1). What is the probability that ⌊log₂ x⌋ = ⌊log₂ y⌋? (⌊z⌋ denotes the greatest integer not exceeding z.)",
+    "choices": [
+      "1/4",
+      "1/3",
+      "3/8",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 1,
+    "explanation": "⌊log₂ x⌋ = −k exactly when x lies in [2⁻ᵏ, 2⁻ᵏ⁺¹), an interval of length 2⁻ᵏ. The probability is 1/4 + 1/16 + 1/64 + … = 1/3."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the smallest prime factor of 2²⁰²⁶ + 3²⁰²⁶?",
+    "choices": [
+      "5",
+      "7",
+      "11",
+      "13",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "The number is odd and not a multiple of 3. Modulo 5, 7 and 11 it leaves remainders 3, 6 and 1. Modulo 13: 3³ ≡ 1 and 2¹² ≡ 1, so 3²⁰²⁶ ≡ 3 and 2²⁰²⁶ ≡ 2¹⁰ ≡ 10, and 10 + 3 = 13 ≡ 0."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "For how many positive integers n is n² + 2025 a perfect square?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 4,
+    "explanation": "m² − n² = (m − n)(m + n) = 2025 = 3⁴·5². Every divisor d < 45 with partner 2025/d gives a solution (both are odd): d = 1, 3, 5, 9, 15, 25, 27. So there are 7 values."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many five-digit numbers that use each of the digits 1, 2, 3, 4, 5 exactly once are divisible by 11?",
+    "choices": [
+      "0",
+      "4",
+      "8",
+      "12",
+      "24"
+    ],
+    "answer": 0,
+    "explanation": "Let S be the sum of the three digits in odd places; the other two digits add up to 15 − S. Divisibility by 11 needs 11 to divide S − (15 − S) = 2S − 15. But 6 ≤ S ≤ 12, so 2S − 15 is an odd number between −3 and 9, never a multiple of 11. So there are none."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many squares (in any position, including tilted ones) have all four vertices among the 25 points of the 5 × 5 grid shown?",
+    "choices": [
+      "30",
+      "40",
+      "50",
+      "55",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "Every such square sits in a k × k bounding square of the grid (k = 1, …, 4), and each bounding square contains exactly k inscribed squares (one upright, k − 1 tilted). There are (5 − k)² bounding squares, so the total is 1·16 + 2·9 + 3·4 + 4·1 = 50.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\"><circle cx=\"50\" cy=\"230\" r=\"4.5\" fill=\"#111\"/><circle cx=\"50\" cy=\"180\" r=\"4.5\" fill=\"#111\"/><circle cx=\"50\" cy=\"130\" r=\"4.5\" fill=\"#111\"/><circle cx=\"50\" cy=\"80\" r=\"4.5\" fill=\"#111\"/><circle cx=\"50\" cy=\"30\" r=\"4.5\" fill=\"#111\"/><circle cx=\"100\" cy=\"230\" r=\"4.5\" fill=\"#111\"/><circle cx=\"100\" cy=\"180\" r=\"4.5\" fill=\"#111\"/><circle cx=\"100\" cy=\"130\" r=\"4.5\" fill=\"#111\"/><circle cx=\"100\" cy=\"80\" r=\"4.5\" fill=\"#111\"/><circle cx=\"100\" cy=\"30\" r=\"4.5\" fill=\"#111\"/><circle cx=\"150\" cy=\"230\" r=\"4.5\" fill=\"#111\"/><circle cx=\"150\" cy=\"180\" r=\"4.5\" fill=\"#111\"/><circle cx=\"150\" cy=\"130\" r=\"4.5\" fill=\"#111\"/><circle cx=\"150\" cy=\"80\" r=\"4.5\" fill=\"#111\"/><circle cx=\"150\" cy=\"30\" r=\"4.5\" fill=\"#111\"/><circle cx=\"200\" cy=\"230\" r=\"4.5\" fill=\"#111\"/><circle cx=\"200\" cy=\"180\" r=\"4.5\" fill=\"#111\"/><circle cx=\"200\" cy=\"130\" r=\"4.5\" fill=\"#111\"/><circle cx=\"200\" cy=\"80\" r=\"4.5\" fill=\"#111\"/><circle cx=\"200\" cy=\"30\" r=\"4.5\" fill=\"#111\"/><circle cx=\"250\" cy=\"230\" r=\"4.5\" fill=\"#111\"/><circle cx=\"250\" cy=\"180\" r=\"4.5\" fill=\"#111\"/><circle cx=\"250\" cy=\"130\" r=\"4.5\" fill=\"#111\"/><circle cx=\"250\" cy=\"80\" r=\"4.5\" fill=\"#111\"/><circle cx=\"250\" cy=\"30\" r=\"4.5\" fill=\"#111\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "In triangle ABC, AB = AC and ∠BAC = 20°. Point D lies on side AC such that AD = BC. What is the size of angle ABD?",
+    "choices": [
+      "10°",
+      "15°",
+      "20°",
+      "25°",
+      "30°"
+    ],
+    "answer": 0,
+    "explanation": "Build the equilateral triangle BCE with E inside ABC. Then AE bisects angle A, so ∠BAE = 10° and ∠ABE = 80° − 60° = 20° = ∠BAD. Since AB = BA and BE = BC = AD, triangles ABE and BAD are congruent, so ∠ABD = ∠BAE = 10°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" width=\"340\" height=\"280\" font-family=\"sans-serif\"><polygon points=\"15,200 310.4,252.1 310.4,147.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"310.4\" y1=\"252.1\" x2=\"117.6\" y2=\"181.9\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"117.6\" cy=\"181.9\" r=\"3.5\" fill=\"#111\"/><path d=\"M 251.4 241.7 A 60 60 0 0 1 254.1 231.6\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"65\" y=\"201\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">20°</text><text x=\"11\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"324.4\" y=\"258.1\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"324.4\" y=\"141.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"115.6\" y=\"165.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "An analogue clock has hour, minute and second hands that move continuously. How many times during one full day, from 00:00:00 up to (but not including) 24:00:00, do all three hands point in exactly the same direction?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "11",
+      "22"
+    ],
+    "answer": 1,
+    "explanation": "The hour and minute hands coincide 22 times a day, at t = 720k/11 minutes (k = 0, …, 21). The second hand is where the minute hand is only if t and t/60 have the same fractional part, i.e. 59t/60 = 708k/11 is an integer, so 11 divides k. Only k = 0 and k = 11 work: 00:00:00 and 12:00:00."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Three different vertices of a regular 12-gon are chosen. How many of the triangles formed in this way are acute?",
+    "choices": [
+      "40",
+      "48",
+      "60",
+      "80",
+      "120"
+    ],
+    "answer": 0,
+    "explanation": "Of the C(12, 3) = 220 triangles, 6·10 = 60 contain a diameter and are right. Obtuse ones lie in an open semicircle: taking the first vertex clockwise, the other two are among the next 5, giving 12·C(5, 2) = 120. Acute: 220 − 60 − 120 = 40."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many real numbers x satisfy 2ˣ = x²?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "x = 2 and x = 4 are solutions; between them x² > 2ˣ and beyond 4 the exponential wins for good. For x < 0, x² decreases to 0 while 2ˣ increases, and they cross once (between −1 and 0). That makes 3."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many strings of seven binary digits (0s and 1s) contain no three equal digits in a row?",
+    "choices": [
+      "32",
+      "42",
+      "48",
+      "56",
+      "64"
+    ],
+    "answer": 1,
+    "explanation": "Such a string consists of alternating blocks of length 1 or 2. The block lengths form a sum of 1s and 2s equal to 7, which can be done in 21 ways (Fibonacci), and the first digit can be 0 or 1: 42."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A triangle has sides a, b, c with a ≤ 1 ≤ b ≤ 2 ≤ c ≤ 3. What is the largest possible area of the triangle?",
+    "choices": [
+      "1/2",
+      "√3/2",
+      "1",
+      "√2",
+      "3/2"
+    ],
+    "answer": 2,
+    "explanation": "The area is ½·a·b·sin C ≤ ½·1·2 = 1. Equality holds for a = 1, b = 2 with a right angle between them; then c = √5, which indeed lies between 2 and 3."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A sequence is defined by x₁ = 1 and xₙ₊₁ = xₙ + 1/xₙ. What is the integer part of x₂₀₂₆?",
+    "choices": [
+      "44",
+      "45",
+      "62",
+      "63",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "Squaring gives xₙ₊₁² = xₙ² + 2 + 1/xₙ², so x₂₀₂₆² = 1 + 2·2025 + (a sum of 2025 terms 1/xₙ²). Since xₙ² ≥ 2n − 1, that sum is at most 1 + 1/3 + 1/5 + … < 5. Hence 63² = 3969 < 4051 < x₂₀₂₆² < 4056 < 64², and the integer part is 63."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many ordered triples (a, b, c) of positive integers satisfy abc = 1000?",
+    "choices": [
+      "36",
+      "64",
+      "90",
+      "100",
+      "120"
+    ],
+    "answer": 3,
+    "explanation": "1000 = 2³·5³. The three factors 2 can be distributed among a, b, c in C(5, 2) = 10 ways, and likewise the three factors 5: 10·10 = 100."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "For how many integers n (positive, negative or zero) is n⁴ + 4 a prime number?",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "n⁴ + 4 = (n² + 2n + 2)(n² − 2n + 2), and both factors are greater than 1 unless n = ±1, when the value is 5, a prime. So n = 1 and n = −1: 2 integers."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A coin of radius 1 rolls without slipping around the outside of a fixed coin of radius 3 until it returns to its starting position. How many complete turns does the rolling coin make about its own centre?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "The centre of the rolling coin travels on a circle of radius 3 + 1 = 4, a distance of 8π. Rolling without slipping turns the coin by that distance divided by its radius, 8π, which is 4 full turns."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A three-digit number (from 100 to 999) is chosen at random. What is the probability that its digits are strictly increasing from left to right?",
+    "choices": [
+      "1/12",
+      "7/75",
+      "1/10",
+      "2/15",
+      "1/6"
+    ],
+    "answer": 1,
+    "explanation": "Increasing digits cannot include 0 (it would have to come first), so we choose any 3 of the digits 1–9 and write them in order: C(9, 3) = 84 numbers out of 900, i.e. 7/75."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Let a = √2, b = ∛3 and c = ⁵√5. Which of the following is true?",
+    "choices": [
+      "a < b < c",
+      "a < c < b",
+      "b < a < c",
+      "c < a < b",
+      "c < b < a"
+    ],
+    "answer": 3,
+    "explanation": "a⁶ = 8 < 9 = b⁶, so a < b; a¹⁰ = 32 > 25 = c¹⁰, so c < a. Hence c < a < b."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many points with both coordinates integers lie on the circle x² + y² = 2025?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "2025 = 45². Besides the 4 points (±45, 0), (0, ±45), the multiples of the 3-4-5 triangle give 27² + 36² = 45², i.e. the 8 points (±27, ±36), (±36, ±27). There are no others, so 12 points."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "In triangle ABC, BC = 6 and CA = 8, and the medians from A and from B are perpendicular to each other, as shown. How long is AB?",
+    "choices": [
+      "4",
+      "2√5",
+      "2√6",
+      "5",
+      "√30"
+    ],
+    "answer": 1,
+    "explanation": "Let G be the centroid, GA = 2x, GM = x on one median and GB = 2y, GN = y on the other. Right triangles give AB² = 4x² + 4y², (CA/2)² = 16 = 4x² + y² and (BC/2)² = 9 = x² + 4y². Adding: 5(x² + y²) = 25, so AB² = 20 and AB = 2√5.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"300\" height=\"290\" font-family=\"sans-serif\"><polygon points=\"263.3,108.5 242,250 50,250\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"263.3\" y1=\"108.5\" x2=\"146\" y2=\"250\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"242\" y1=\"250\" x2=\"156.7\" y2=\"179.2\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polyline points=\"191.5,195.1 199.2,201.5 192.8,209.2\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"146\" cy=\"250\" r=\"3.5\" fill=\"#111\"/><circle cx=\"156.7\" cy=\"179.2\" r=\"3.5\" fill=\"#111\"/><text x=\"273.5\" y=\"96.2\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"254.3\" y=\"260.2\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"34.9\" y=\"255.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A point P inside an equilateral triangle is at distances 3, 4 and 5 from the three vertices. What is the side length of the triangle?",
+    "choices": [
+      "6",
+      "√(25 + 12√3)",
+      "4√3",
+      "7",
+      "5√2"
+    ],
+    "answer": 1,
+    "explanation": "Rotate the triangle by 60° about one vertex so that one distance-segment lands next to another; this produces an equilateral triangle of side 3 and a 3-4-5 right triangle. Comparing areas leads to side² = 25 + 12√3, so the side is √(25 + 12√3)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "P is a point inside square ABCD with PA = 1, PB = 2 and PC = 3, as shown. What is the size of angle APB?",
+    "choices": [
+      "120°",
+      "135°",
+      "144°",
+      "150°",
+      "160°"
+    ],
+    "answer": 1,
+    "explanation": "Rotate triangle BPC by 90° about B so that C goes to A and P to P′. Then BP′ = 2 and ∠PBP′ = 90°, so PP′ = 2√2 and ∠BPP′ = 45°, while AP′ = PC = 3. Since 1² + (2√2)² = 3², ∠APP′ = 90°, hence ∠APB = 90° + 45° = 135°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 300\" width=\"320\" height=\"300\" font-family=\"sans-serif\"><polygon points=\"40,270 280,270 280,30 40,30\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"114\" y1=\"226.6\" x2=\"40\" y2=\"270\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"114\" y1=\"226.6\" x2=\"280\" y2=\"270\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"114\" y1=\"226.6\" x2=\"280\" y2=\"30\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"114\" cy=\"226.6\" r=\"3.5\" fill=\"#111\"/><path d=\"M 98.5 235.7 A 18 18 0 0 0 131.4 231.2\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"28.7\" y=\"281.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"291.3\" y=\"281.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"291.3\" y=\"18.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"28.7\" y=\"18.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text><text x=\"110\" y=\"210.6\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">P</text><text x=\"67\" y=\"242.3\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">1</text><text x=\"203\" y=\"238.3\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">2</text><text x=\"185\" y=\"130.3\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">3</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Let f(x) = x³ − 3x. How many different real numbers x satisfy f(f(x)) = 0?",
+    "choices": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "27"
+    ],
+    "answer": 3,
+    "explanation": "f(y) = 0 gives y = 0 or y = ±√3. The graph of f has a local maximum 2 at x = −1 and a local minimum −2 at x = 1, so each of the equations f(x) = 0, f(x) = √3 and f(x) = −√3 (values strictly between −2 and 2) has 3 solutions: 9 in all."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many non-congruent triangles have integer side lengths and perimeter 24?",
+    "choices": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "With a ≤ b ≤ c we need c < 12 and c ≥ 8. For c = 8, 9, 10, 11 the number of pairs a ≤ b ≤ c with a + b = 24 − c is 1, 2, 4, 5. Total 12."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Each cell of a 3 × 3 grid is filled with 0 or 1 so that every row and every column has an even sum. In how many ways can this be done?",
+    "choices": [
+      "16",
+      "24",
+      "32",
+      "64",
+      "512"
+    ],
+    "answer": 0,
+    "explanation": "Fill the top-left 2 × 2 block freely (2⁴ = 16 ways). The rest of the first two rows and columns is then forced, and the bottom-right cell is consistent with both its row and its column. So there are 16 ways."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the value of sin²1° + sin²2° + sin²3° + … + sin²89°?",
+    "choices": [
+      "44",
+      "89/2",
+      "45",
+      "91/2",
+      "89"
+    ],
+    "answer": 1,
+    "explanation": "Pair sin²k° with sin²(90 − k)° = cos²k°: each pair sums to 1. There are 44 pairs and the middle term sin²45° = 1/2, so the total is 44.5 = 89/2."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Here i² = −1. What is (1 + i)²⁰²⁶?",
+    "choices": [
+      "2¹⁰¹³",
+      "−2¹⁰¹³",
+      "−2¹⁰¹³i",
+      "2²⁰²⁶i",
+      "2¹⁰¹³i"
+    ],
+    "answer": 4,
+    "explanation": "(1 + i)² = 2i, so (1 + i)²⁰²⁶ = (2i)¹⁰¹³ = 2¹⁰¹³·i¹⁰¹³ = 2¹⁰¹³·i, because 1013 = 4·253 + 1."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the value of ⌊√1⌋ + ⌊√2⌋ + ⌊√3⌋ + … + ⌊√100⌋? (⌊z⌋ is the greatest integer not exceeding z.)",
+    "choices": [
+      "550",
+      "600",
+      "615",
+      "625",
+      "650"
+    ],
+    "answer": 3,
+    "explanation": "⌊√n⌋ = k for the 2k + 1 numbers k² ≤ n < (k + 1)², k = 1, …, 9, and ⌊√100⌋ = 10. The sum is Σ k(2k + 1) + 10 = 2·285 + 45 + 10 = 625."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "The equation x³ − 3x + 1 = 0 has three real roots r, s, t. What is r³ + s³ + t³?",
+    "choices": [
+      "−3",
+      "−1",
+      "0",
+      "3",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Each root satisfies r³ = 3r − 1, so r³ + s³ + t³ = 3(r + s + t) − 3. By Vieta r + s + t = 0, so the answer is −3."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the smallest value of √(x² + 1) + √((4 − x)² + 4) for real x?",
+    "choices": [
+      "√17",
+      "5",
+      "3 + √5",
+      "1 + 2√5",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "The expression is the distance from (x, 0) to (0, 1) plus the distance from (x, 0) to (4, 2). Reflect (4, 2) to (4, −2): the shortest path from (0, 1) to (4, −2) via the x-axis is a straight segment, of length √(16 + 9) = 5."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Three different vertices of a cube are chosen at random. What is the probability that they form an equilateral triangle?",
+    "choices": [
+      "1/56",
+      "1/28",
+      "1/14",
+      "1/8",
+      "1/7"
+    ],
+    "answer": 4,
+    "explanation": "All sides must be face diagonals. Such triangles are exactly the three neighbours of a vertex, one for each of the 8 vertices. So 8 of the C(8, 3) = 56 triples work: 1/7."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the sum of the reciprocals of all positive divisors of 360 (that is, 1/1 + 1/2 + 1/3 + … + 1/360, taken only over divisors of 360)?",
+    "choices": [
+      "13/4",
+      "7/2",
+      "15/4",
+      "4",
+      "9/2"
+    ],
+    "answer": 0,
+    "explanation": "As d runs over the divisors, so does 360/d; hence Σ 1/d = Σ d / 360 = σ(360)/360. With 360 = 2³·3²·5, σ = 15·13·6 = 1170, and 1170/360 = 13/4."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the largest possible number of months in one calendar year (leap year or not) whose 13th day falls on a Friday?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The 13ths of the twelve months fall on weekdays shifted by the month lengths. In a common year February, March and November always share the weekday of their 13th, so 3 is possible; checking all fourteen kinds of year (7 starting days, leap or not) shows that no weekday is ever hit 4 times. So the maximum is 3."
+  }
+]
