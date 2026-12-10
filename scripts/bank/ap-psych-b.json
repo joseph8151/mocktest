@@ -1,0 +1,1323 @@
+[
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which research design did Team 1 use?",
+  "choices": [
+   "Longitudinal",
+   "Cross-sequential",
+   "Cross-sectional",
+   "Case study"
+  ],
+  "answer": 2,
+  "explanation": "Team 1 compared different people of different ages at a single point in time, which defines a cross-sectional design. Following the same people over decades, as Team 2 did, is a longitudinal design.",
+  "passage": "Two research teams studied scores on a timed pattern-matching task (0–50 points; higher scores mean faster, more accurate performance).\nTeam 1 tested 300 adults once, in 2025: 100 adults aged 30, 100 aged 50, and 100 aged 70.\nTeam 2 tested one group of 100 adults three times: in 1985 (age 30), 2005 (age 50), and 2025 (age 70). All 100 completed every session.\n\nAge | Team 1 mean score | Team 2 mean score\n30 | 44 | 42\n50 | 36 | 41\n70 | 27 | 35"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "According to Team 2's data, by how many points did the mean score drop from age 30 to age 70?",
+  "choices": [
+   "7",
+   "8",
+   "15",
+   "17"
+  ],
+  "answer": 0,
+  "explanation": "Team 2 followed the same people, whose mean fell from 42 to 35, a drop of 7 points. The 17-point drop comes from Team 1's different-age groups, not from following the same people.",
+  "passage": "Two research teams studied scores on a timed pattern-matching task (0–50 points; higher scores mean faster, more accurate performance).\nTeam 1 tested 300 adults once, in 2025: 100 adults aged 30, 100 aged 50, and 100 aged 70.\nTeam 2 tested one group of 100 adults three times: in 1985 (age 30), 2005 (age 50), and 2025 (age 70). All 100 completed every session.\n\nAge | Team 1 mean score | Team 2 mean score\n30 | 44 | 42\n50 | 36 | 41\n70 | 27 | 35"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which problem could make Team 1's results show a larger age-related decline than Team 2's, and applies to Team 1's design but not to Team 2's?",
+  "choices": [
+   "Practice effects, because participants became familiar with the task after taking it several times",
+   "Attrition, because participants who were declining fastest were more likely to drop out of the study",
+   "Changes in the participants' own life circumstances across the decades between testing sessions",
+   "Cohort effects, because the 70-year-olds and the 30-year-olds grew up with different schooling and technology"
+  ],
+  "answer": 3,
+  "explanation": "Comparing different age groups at one time confounds age with generation, so cohort differences can exaggerate apparent decline. Practice effects, attrition and decades of life change are concerns for repeated testing of the same people, which only Team 2 did.",
+  "passage": "Two research teams studied scores on a timed pattern-matching task (0–50 points; higher scores mean faster, more accurate performance).\nTeam 1 tested 300 adults once, in 2025: 100 adults aged 30, 100 aged 50, and 100 aged 70.\nTeam 2 tested one group of 100 adults three times: in 1985 (age 30), 2005 (age 50), and 2025 (age 70). All 100 completed every session.\n\nAge | Team 1 mean score | Team 2 mean score\n30 | 44 | 42\n50 | 36 | 41\n70 | 27 | 35"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What is the dependent variable in this study?",
+  "choices": [
+   "Whether the infants saw a possible or an impossible event",
+   "The length of time infants looked at the stage",
+   "The number of toy mice placed behind the screen",
+   "The age of the infants who took part in the study"
+  ],
+  "answer": 1,
+  "explanation": "The dependent variable is the outcome that was measured, which here was looking time. The type of event shown was the variable the researchers manipulated.",
+  "passage": "Thirty-two 5-month-old infants each watched two puppet-stage events, presented in a random order. In both events, a hand placed one toy mouse on the stage, a screen rose to hide it, and the hand then placed a second toy mouse behind the screen. When the screen dropped, infants saw either two mice (possible event) or only one mouse (impossible event; the second mouse had been secretly removed). Researchers timed how long each infant looked at the stage after the screen dropped.\n\nEvent | Mean looking time (seconds)\nPossible (two mice shown) | 7.4\nImpossible (one mouse shown) | 12.9"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which conclusion is best supported by the results?",
+  "choices": [
+   "Infants lack object permanence until they can search for objects hidden behind a screen.",
+   "Infants appear to form expectations about small numbers of objects earlier than Piaget's stage theory predicted.",
+   "Infants pay attention mainly to events that match what they expect to see.",
+   "Infants at 5 months have entered Piaget's preoperational stage of cognitive development."
+  ],
+  "answer": 1,
+  "explanation": "Infants looked longer when the outcome violated simple addition, suggesting they expected two mice, an ability Piaget would not have credited to infants this young. Longer looking signals surprise at unexpected outcomes, not a preference for expected ones.",
+  "passage": "Thirty-two 5-month-old infants each watched two puppet-stage events, presented in a random order. In both events, a hand placed one toy mouse on the stage, a screen rose to hide it, and the hand then placed a second toy mouse behind the screen. When the screen dropped, infants saw either two mice (possible event) or only one mouse (impossible event; the second mouse had been secretly removed). Researchers timed how long each infant looked at the stage after the screen dropped.\n\nEvent | Mean looking time (seconds)\nPossible (two mice shown) | 7.4\nImpossible (one mouse shown) | 12.9"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A critic argues that infants may simply prefer to look at one object rather than two. Which additional procedure would best test this alternative explanation?",
+  "choices": [
+   "Repeat the study with 10-month-old infants and compare their looking times with those of the 5-month-olds.",
+   "Present the impossible event first to every infant instead of presenting the events in a random order.",
+   "Ask the infants' parents to report how often their children play with toy animals at home.",
+   "Show infants the final displays of one mouse and of two mice without the adding sequence, and compare looking times."
+  ],
+  "answer": 3,
+  "explanation": "If infants show no preference for one mouse over two when they have not seen the adding sequence, a simple preference cannot explain the longer looking at the impossible event. Testing older infants or fixing the order would not address the alternative explanation.",
+  "passage": "Thirty-two 5-month-old infants each watched two puppet-stage events, presented in a random order. In both events, a hand placed one toy mouse on the stage, a screen rose to hide it, and the hand then placed a second toy mouse behind the screen. When the screen dropped, infants saw either two mice (possible event) or only one mouse (impossible event; the second mouse had been secretly removed). Researchers timed how long each infant looked at the stage after the screen dropped.\n\nEvent | Mean looking time (seconds)\nPossible (two mice shown) | 7.4\nImpossible (one mouse shown) | 12.9"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A woman drinks heavily during the first months of pregnancy. Her child is later born with a small head, distinctive facial features, and learning difficulties. Alcohol in this case acted as a",
+  "choices": [
+   "teratogen",
+   "neurotransmitter",
+   "reflex",
+   "schema"
+  ],
+  "answer": 0,
+  "explanation": "A teratogen is an agent, such as alcohol, that crosses the placenta and harms prenatal development; these effects describe fetal alcohol spectrum disorder."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When a nurse strokes a newborn's cheek, the baby turns toward the touch and opens her mouth. This behavior is an example of",
+  "choices": [
+   "the grasping reflex",
+   "object permanence",
+   "the rooting reflex",
+   "imprinting"
+  ],
+  "answer": 2,
+  "explanation": "Turning toward a touch on the cheek and opening the mouth is the rooting reflex, an unlearned response that helps infants find a nipple to feed."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In some communities, parents give infants daily exercises to strengthen their legs, and these infants walk a few weeks earlier than average. Yet infants in all communities sit before they crawl and crawl before they walk. What does the universal order of these milestones best illustrate?",
+  "choices": [
+   "Motor skills are learned mainly through operant conditioning, so practice determines their sequence.",
+   "Motor development occurs in a series of critical periods, after which the skills cannot be acquired.",
+   "Biological maturation sets the sequence of motor development, while experience can modestly affect its timing.",
+   "Cultural expectations determine both the order and the timing of motor development."
+  ],
+  "answer": 2,
+  "explanation": "A fixed sequence across cultures points to genetically guided maturation; practice shifts timing slightly but does not change the order. Critical periods concern windows for learning, not the order of milestones."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A toddler who knows the word \"dog\" sees a cat for the first time and points at it, saying \"Doggie!\" In Piaget's terms, the toddler is",
+  "choices": [
+   "accommodating his schema to fit the cat",
+   "assimilating the cat into an existing schema",
+   "showing a lack of object permanence",
+   "demonstrating conservation"
+  ],
+  "answer": 1,
+  "explanation": "Assimilation means interpreting a new experience in terms of an existing schema; the child fits the cat into his schema for dog. Accommodation would require changing the schema."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "After a trip to the aquarium, a 5-year-old who believed whales were fish learns that whales breathe air and nurse their young, and she now sorts them with other mammals. In Piaget's terms, the child has",
+  "choices": [
+   "accommodated her schema",
+   "assimilated new information into her schema",
+   "developed object permanence",
+   "overcome egocentrism"
+  ],
+  "answer": 0,
+  "explanation": "Changing an existing schema to fit new information is accommodation. Assimilation would mean fitting the whale into her existing fish schema without changing it."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A 4-year-old watches his father pour juice from a short, wide glass into a tall, thin glass. The boy insists that there is now more juice. According to Piaget, the boy has not yet mastered",
+  "choices": [
+   "object permanence",
+   "abstract reasoning",
+   "stranger anxiety",
+   "conservation"
+  ],
+  "answer": 3,
+  "explanation": "Conservation is the understanding that quantity stays the same despite changes in shape; preoperational children are misled by the taller liquid level."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During a video call, 3-year-old Mila holds up a drawing so that it faces herself and asks her grandmother, \"Do you like my picture?\" Which concept best explains Mila's behavior?",
+  "choices": [
+   "Conservation",
+   "Egocentrism",
+   "Reversibility",
+   "Accommodation"
+  ],
+  "answer": 1,
+  "explanation": "Preoperational children often have difficulty taking another person's perspective; Mila assumes her grandmother sees what she sees. Conservation and reversibility concern reasoning about quantity and operations."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An 8-year-old easily explains that a ball of clay rolled into a long snake still has the same amount of clay, because \"you could roll it back.\" However, she struggles when asked, \"If people had wings, what problems might cities face?\" Her abilities are most consistent with Piaget's",
+  "choices": [
+   "preoperational stage",
+   "formal operational stage",
+   "sensorimotor stage",
+   "concrete operational stage"
+  ],
+  "answer": 3,
+  "explanation": "Understanding conservation and reversibility with concrete objects, while still struggling with hypothetical situations, marks the concrete operational stage. Hypothetical reasoning develops in the formal operational stage."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "To find out why some paper airplanes fly farther than others, 15-year-old Jonah changes only the wing size while keeping paper type and throwing force the same, then repeats the test for each of the other factors. Jonah's approach best illustrates",
+  "choices": [
+   "hypothetical-deductive reasoning typical of the formal operational stage",
+   "trial-and-error reasoning typical of the sensorimotor stage",
+   "conservation typical of the concrete operational stage",
+   "centration typical of the preoperational stage"
+  ],
+  "answer": 0,
+  "explanation": "Forming hypotheses and systematically testing one variable at a time while holding others constant is the hallmark of formal operational thought."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which research finding presents the greatest challenge to Piaget's original stage theory?",
+  "choices": [
+   "Children across many cultures progress through cognitive milestones in roughly the same order.",
+   "Most preschoolers fail conservation tasks that use liquids poured into differently shaped containers.",
+   "Children often show abilities, such as some understanding of others' perspectives, earlier than Piaget proposed when tasks are simplified.",
+   "Adolescents are better than young children at reasoning about abstract and hypothetical problems."
+  ],
+  "answer": 2,
+  "explanation": "Piaget proposed that abilities emerge in discrete stages at fairly set ages; evidence of earlier, more gradual development with simpler tasks challenges that view. The other findings are consistent with his theory."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A father helps his daughter learn to ride a bicycle by holding the seat at first, then just steadying her shoulder, and finally letting go as her balance improves. The father's gradually reduced support best illustrates",
+  "choices": [
+   "scaffolding",
+   "assimilation",
+   "imprinting",
+   "habituation"
+  ],
+  "answer": 0,
+  "explanation": "Scaffolding, from Vygotsky's sociocultural approach, is temporary support from a more skilled person that is withdrawn as the learner becomes more competent."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Teagan can solve two-digit subtraction problems on her own, cannot solve three-digit problems on her own, but can solve them when her tutor prompts her through each step. According to Vygotsky, three-digit subtraction lies within Teagan's",
+  "choices": [
+   "concrete operational stage",
+   "critical period",
+   "sensorimotor schema",
+   "zone of proximal development"
+  ],
+  "answer": 3,
+  "explanation": "The zone of proximal development is the range of tasks a learner cannot yet do alone but can do with guidance from someone more skilled."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "While building a block tower, a 4-year-old quietly says to herself, \"Big one on the bottom . . . now the little one.\" How would Vygotsky interpret this private speech, compared with Piaget?",
+  "choices": [
+   "Vygotsky would see it as a sign of egocentrism, whereas Piaget saw it as a tool that helps the child guide her thinking.",
+   "Vygotsky would see it as a tool that helps the child guide her own thinking, whereas Piaget saw it as a sign of egocentrism.",
+   "Both theorists would see it as evidence that the child has reached the formal operational stage.",
+   "Both theorists would see it as a behavior that should be discouraged because it slows learning."
+  ],
+  "answer": 1,
+  "explanation": "Vygotsky viewed private speech as language turned inward to regulate thinking and behavior; Piaget regarded such speech as egocentric. The two theorists did not agree on this point."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A researcher shows a child a crayon box and asks what is inside. The child says \"crayons,\" but the box actually holds birthday candles. The researcher then asks what the child's friend, who has not looked inside, will think is in the box. A child who answers \"candles\" most likely",
+  "choices": [
+   "has not yet developed object permanence",
+   "has mastered the principle of conservation",
+   "has not yet developed a theory of mind",
+   "has entered the formal operational stage"
+  ],
+  "answer": 2,
+  "explanation": "Recognizing that another person can hold a false belief different from one's own knowledge reflects theory of mind, which typically develops around ages 4–5."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a classic line of research, infant monkeys were raised with two artificial \"mothers\": one made of bare wire that held a bottle of milk and one covered in soft cloth that provided no food. The monkeys spent most of their time clinging to the cloth mother and ran to it when frightened. These results most directly challenged the view that",
+  "choices": [
+   "infants are born with an innate need for physical contact and comfort",
+   "early experiences have lasting effects on later social behavior",
+   "attachment is related to an infant's feeling of security in a new situation",
+   "infants become attached to caregivers mainly because caregivers provide nourishment"
+  ],
+  "answer": 3,
+  "explanation": "The monkeys preferred contact comfort over food, contradicting the idea that attachment is based mainly on being fed. The results support, rather than challenge, the importance of contact comfort."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a laboratory observation, 1-year-old Aiden plays with toys while his mother is in the room, becomes upset when she leaves, and is quickly comforted when she returns, then goes back to playing. Aiden's behavior is most consistent with",
+  "choices": [
+   "secure attachment",
+   "avoidant attachment",
+   "anxious (resistant) attachment",
+   "disorganized attachment"
+  ],
+  "answer": 0,
+  "explanation": "Exploring freely with the caregiver present, showing distress at separation, and being readily soothed at reunion are the defining signs of secure attachment."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During a strange situation procedure, 14-month-old Nora shows little distress when her father leaves the room and turns away from him, ignoring him, when he returns. Nora's behavior is most consistent with",
+  "choices": [
+   "secure attachment",
+   "anxious (resistant) attachment",
+   "avoidant attachment",
+   "stranger anxiety"
+  ],
+  "answer": 2,
+  "explanation": "Showing little reaction to separation and avoiding the caregiver at reunion characterizes avoidant attachment. A securely attached infant would seek contact at reunion."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a strange situation procedure, 1-year-old Leo clings to his mother and does not explore the toys. When she leaves, he cries intensely; when she returns, he reaches to be held but then angrily pushes her away and is hard to soothe. Leo's behavior is most consistent with",
+  "choices": [
+   "avoidant attachment",
+   "anxious (resistant) attachment",
+   "secure attachment",
+   "disorganized attachment"
+  ],
+  "answer": 1,
+  "explanation": "Clinginess, intense distress at separation, and a mix of seeking and resisting contact at reunion characterize anxious (resistant or ambivalent) attachment."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "During reunions in a strange situation procedure, an infant approaches her caregiver while looking away, then freezes in place with a dazed expression. Researchers have linked this pattern most strongly with",
+  "choices": [
+   "secure attachment, often associated with sensitive and responsive caregiving",
+   "avoidant attachment, often associated with an easy temperament",
+   "anxious attachment, often associated with an authoritative parenting style",
+   "disorganized attachment, often associated with frightening or abusive caregiving"
+  ],
+  "answer": 3,
+  "explanation": "Contradictory, confused behaviors such as freezing at reunion characterize disorganized attachment, which is most often linked to caregivers who are frightening or maltreating."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "From birth, baby Kofi has been fussy, has irregular sleeping and eating patterns, and reacts intensely to new foods and people. Researchers studying temperament would most likely describe Kofi as",
+  "choices": [
+   "a difficult baby",
+   "an easy baby",
+   "a slow-to-warm-up baby",
+   "an avoidantly attached baby"
+  ],
+  "answer": 0,
+  "explanation": "Temperament refers to inborn emotional reactivity; irregular routines, intense reactions, and fussiness describe a difficult temperament. Attachment style describes the infant–caregiver bond, not inborn reactivity."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Shortly after hatching, a group of goslings saw a researcher walking before they saw any adult goose. From then on, the goslings followed the researcher everywhere. This behavior is an example of",
+  "choices": [
+   "habituation",
+   "scaffolding",
+   "imprinting",
+   "shaping"
+  ],
+  "answer": 2,
+  "explanation": "Imprinting is a rapid form of attachment formed during a critical period shortly after birth or hatching; the goslings attached to the first moving object they saw."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Marisol's parents set clear rules and high expectations for her, explain the reasons behind their rules, and listen when she disagrees. Which parenting style do they show?",
+  "choices": [
+   "Authoritarian",
+   "Authoritative",
+   "Permissive",
+   "Neglectful"
+  ],
+  "answer": 1,
+  "explanation": "Authoritative parents combine high demands with warmth and open communication, including explaining rules. Authoritarian parents enforce rules without explanation."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "When 14-year-old Ben asks why he must be home by 8 p.m., his mother answers, \"Because I said so,\" and grounds him for questioning her. Research suggests that, compared with peers from other homes, children raised mainly with this parenting style are more likely to show",
+  "choices": [
+   "greater self-reliance and social competence",
+   "higher rates of secure attachment",
+   "lower social skills and self-esteem",
+   "more advanced moral reasoning"
+  ],
+  "answer": 2,
+  "explanation": "Strict rules enforced without explanation describe authoritarian parenting, which is associated on average with lower social skills and self-esteem. Greater competence is associated with authoritative parenting."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A survey of 2,000 families finds that children of authoritative parents tend to have higher social competence than children of other parents. Which conclusion is most justified?",
+  "choices": [
+   "Authoritative parenting causes children to become more socially competent.",
+   "Authoritative parenting and social competence are related, but children's own traits might influence how their parents behave.",
+   "Social competence is mostly inherited, so parenting style has no effect on it.",
+   "Because the sample was large, the survey shows a cause-and-effect relationship."
+  ],
+  "answer": 1,
+  "explanation": "A survey establishes a correlation, not causation; for example, easygoing, socially skilled children may elicit more reasoned parenting. A large sample makes a correlation more reliable but does not make it causal."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Sixteen-year-old Jada tries out different styles of clothing, joins and quits several clubs, and often asks herself what she really values. According to Erikson, Jada is working through the psychosocial stage of",
+  "choices": [
+   "intimacy versus isolation",
+   "industry versus inferiority",
+   "trust versus mistrust",
+   "identity versus role confusion"
+  ],
+  "answer": 3,
+  "explanation": "Erikson proposed that adolescents face the task of forming a stable identity by exploring roles and values."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "At 52, Daniela begins mentoring new teachers at her school and volunteers to coach a youth soccer team, saying she wants to \"give something back.\" Erikson would say Daniela is successfully resolving the stage of",
+  "choices": [
+   "generativity versus stagnation",
+   "integrity versus despair",
+   "intimacy versus isolation",
+   "industry versus inferiority"
+  ],
+  "answer": 0,
+  "explanation": "In middle adulthood, generativity involves contributing to the next generation through work, mentoring, or parenting; stagnation is a sense of having made no such contribution."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Eighty-year-old Harold reflects on his life and feels satisfied, saying, \"I made mistakes, but I'm proud of how I lived.\" Erikson would say Harold has achieved a sense of",
+  "choices": [
+   "generativity",
+   "intimacy",
+   "integrity",
+   "autonomy"
+  ],
+  "answer": 2,
+  "explanation": "Erikson's final stage, integrity versus despair, involves looking back on one's life with a sense of satisfaction and meaning."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Nine-year-old Caleb's classmates read faster than he does, and his teacher often criticizes his work. He has begun saying, \"I'm just bad at school.\" According to Erikson, Caleb is at risk of a negative outcome in the stage of",
+  "choices": [
+   "initiative versus guilt",
+   "identity versus role confusion",
+   "trust versus mistrust",
+   "industry versus inferiority"
+  ],
+  "answer": 3,
+  "explanation": "During the elementary school years, children develop either a sense of competence (industry) or a sense of inferiority from comparisons and feedback about their work."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Seventeen-year-old Ty texts while driving, insisting, \"Accidents happen to other people, not to me.\" Ty's reasoning best illustrates",
+  "choices": [
+   "the imaginary audience",
+   "the personal fable",
+   "the social clock",
+   "the zone of proximal development"
+  ],
+  "answer": 1,
+  "explanation": "The personal fable is an adolescent belief that one is unique and invulnerable. The imaginary audience is the belief that others are constantly watching and evaluating oneself."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Adolescents in a driving simulator take more risks when friends are watching than when they are alone, while adults take about the same risks in either case. Which explanation is most consistent with research on brain development?",
+  "choices": [
+   "Reward-sensitive limbic areas mature earlier than the prefrontal cortex, which continues developing into the twenties.",
+   "The prefrontal cortex matures earlier than limbic areas, making adolescents overly cautious when alone.",
+   "Myelination of the brain is complete by early adolescence, so differences reflect only social learning.",
+   "Adolescents have fewer neurons than adults, so they cannot process the risks of driving."
+  ],
+  "answer": 0,
+  "explanation": "The emotional, reward-related limbic system develops earlier than the prefrontal cortex, which handles judgment and impulse control; peers heighten the reward value of risk for adolescents. Myelination and frontal development continue into early adulthood."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Kenji, now 72, cannot solve new logic puzzles as quickly as he did at 30, but he scores higher than ever on tests of vocabulary and general knowledge. These changes best illustrate",
+  "choices": [
+   "a decline in crystallized intelligence and stability or growth in fluid intelligence",
+   "declines in both fluid and crystallized intelligence",
+   "a decline in fluid intelligence and stability or growth in crystallized intelligence",
+   "the onset of a neurocognitive disorder"
+  ],
+  "answer": 2,
+  "explanation": "Fluid intelligence, the ability to reason quickly with novel problems, tends to decline with age, whereas crystallized intelligence, accumulated knowledge, tends to hold steady or grow."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Five-year-old Hana refuses to play with a toy truck, saying, \"Trucks are for boys.\" She has organized her ideas about toys, clothing, and activities around being a girl. This best illustrates",
+  "choices": [
+   "the personal fable",
+   "gender schema theory",
+   "conservation",
+   "the zone of proximal development"
+  ],
+  "answer": 1,
+  "explanation": "Gender schema theory proposes that children form mental frameworks about what is appropriate for each gender and use them to guide their own behavior."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When asked whether it is wrong to take a cookie from the jar, 6-year-old Theo answers, \"Yes, because you'll get a time-out if Mom sees you.\" Theo's reasoning reflects which of Kohlberg's levels of moral development?",
+  "choices": [
+   "Preconventional",
+   "Conventional",
+   "Postconventional",
+   "Formal operational"
+  ],
+  "answer": 0,
+  "explanation": "Preconventional moral reasoning focuses on avoiding punishment or gaining rewards for oneself."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Asked why people should not run red lights at 3 a.m. on an empty street, a teenager says, \"It's the law, and if everyone ignored the laws that they didn't like, society would fall apart.\" Her reasoning best reflects Kohlberg's",
+  "choices": [
+   "preconventional level",
+   "postconventional level",
+   "concrete operational stage",
+   "conventional level"
+  ],
+  "answer": 3,
+  "explanation": "Conventional reasoning emphasizes obeying laws and social rules to maintain social order and gain approval. Postconventional reasoning would appeal to self-chosen ethical principles that can outweigh laws."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A journalist decides to publish a leaked document even though doing so breaks the law, explaining that the public's right to know about human rights abuses is more important than the law. This reasoning best reflects Kohlberg's",
+  "choices": [
+   "postconventional level",
+   "conventional level",
+   "preconventional level",
+   "sensorimotor stage"
+  ],
+  "answer": 0,
+  "explanation": "Postconventional reasoning appeals to universal ethical principles, such as human rights, that may justify breaking a law. Conventional reasoning would emphasize following the law."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A researcher finds that people from collectivist cultures rarely score at the highest levels of Kohlberg's scheme because they emphasize community harmony and family obligations in their answers. Which criticism of Kohlberg's theory does this finding best support?",
+  "choices": [
+   "Moral reasoning does not predict moral behavior in any situation.",
+   "People in collectivist cultures progress through the stages in a different order.",
+   "The theory's highest stages may reflect individualist values rather than universal moral maturity.",
+   "Moral reasoning is determined mainly by genetic factors rather than by experience."
+  ],
+  "answer": 2,
+  "explanation": "Critics argue that Kohlberg's postconventional level emphasizes individual rights, so reasoning based on community and relationships is scored as less advanced, suggesting cultural bias."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A researcher observes aggression on an elementary school playground by recording each push or hit from a bench at the edge of the yard. She notices that the children behave differently when they see her writing. Which change would best reduce this problem?",
+  "choices": [
+   "Telling the children exactly which behaviors she is recording",
+   "Recording behavior on only one day instead of several",
+   "Asking teachers to rate each child's aggression at the end of the year instead",
+   "Letting the children become used to her presence over several days before she begins recording"
+  ],
+  "answer": 3,
+  "explanation": "When people know they are being observed, their behavior can change; allowing them to habituate to the observer reduces this reactivity. Explaining what is being recorded would likely make the problem worse."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers measured shyness in 200 children at age 2 and again at age 12. Children who were extremely shy at age 2 were more likely than others to be shy at age 12, but many had become moderately outgoing. Which conclusion about the developmental issue of stability and change is best supported?",
+  "choices": [
+   "Temperament is fixed at birth and does not change across childhood.",
+   "Temperament shows some stability over time, but it can also change with development and experience.",
+   "Temperament at age 2 is unrelated to personality at age 12.",
+   "Changes in shyness were caused by the children's parenting styles."
+  ],
+  "answer": 1,
+  "explanation": "Extreme shyness at age 2 predicted later shyness, showing stability, yet many children changed, showing that development is not fixed. The study did not measure parenting, so it cannot identify a cause of the change."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "What was the mean number of times Eli left his seat per day during phase B1?",
+  "choices": [
+   "2.0",
+   "3.4",
+   "6.6",
+   "10.0"
+  ],
+  "answer": 1,
+  "explanation": "The B1 counts sum to 17 over 5 days, a mean of 3.4. The value 6.6 is the drop from the baseline mean of 10.0, not the B1 mean.",
+  "passage": "A school psychologist recorded how many times a second-grader, Eli, left his seat without permission during a daily 30-minute reading period. Each phase lasted 5 school days.\n\nPhase | Daily counts\nA1: Baseline (no program) | 9, 11, 10, 12, 8\nB1: Eli earns a token for every 10 minutes in his seat; tokens are traded for computer time | 6, 4, 3, 2, 2\nA2: Program removed | 7, 9, 10, 9, 10\nB2: Program reinstated | 3, 2, 2, 1, 2"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In this program, the tokens function as",
+  "choices": [
+   "conditioned (secondary) reinforcers",
+   "primary reinforcers",
+   "negative reinforcers",
+   "unconditioned stimuli"
+  ],
+  "answer": 0,
+  "explanation": "Tokens have no value on their own; they gain reinforcing power because they can be exchanged for computer time, which makes them conditioned reinforcers. Primary reinforcers, like food, satisfy biological needs.",
+  "passage": "A school psychologist recorded how many times a second-grader, Eli, left his seat without permission during a daily 30-minute reading period. Each phase lasted 5 school days.\n\nPhase | Daily counts\nA1: Baseline (no program) | 9, 11, 10, 12, 8\nB1: Eli earns a token for every 10 minutes in his seat; tokens are traded for computer time | 6, 4, 3, 2, 2\nA2: Program removed | 7, 9, 10, 9, 10\nB2: Program reinstated | 3, 2, 2, 1, 2"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Why does the return of frequent seat-leaving in phase A2 strengthen the conclusion that the token program caused the improvement?",
+  "choices": [
+   "It shows that the tokens became intrinsically motivating for Eli after the first phase ended.",
+   "It shows that Eli's improvement generalized from reading period to other parts of the school day.",
+   "It allows the results to be generalized to all second-graders who have trouble staying seated.",
+   "It shows the behavior changed each time the program was added or removed, making a coincidental cause such as maturation unlikely."
+  ],
+  "answer": 3,
+  "explanation": "In a reversal (ABAB) design, behavior that worsens when the intervention is withdrawn and improves when it returns points to the intervention as the cause. A single child's data cannot be generalized to all second-graders, and no other settings were measured.",
+  "passage": "A school psychologist recorded how many times a second-grader, Eli, left his seat without permission during a daily 30-minute reading period. Each phase lasted 5 school days.\n\nPhase | Daily counts\nA1: Baseline (no program) | 9, 11, 10, 12, 8\nB1: Eli earns a token for every 10 minutes in his seat; tokens are traded for computer time | 6, 4, 3, 2, 2\nA2: Program removed | 7, 9, 10, 9, 10\nB2: Program reinstated | 3, 2, 2, 1, 2"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What is the independent variable in this study?",
+  "choices": [
+   "The number of moves each child copied when alone",
+   "The number of stickers each child was offered",
+   "The consequence the adult model received in the video",
+   "The age of the children who watched the video"
+  ],
+  "answer": 2,
+  "explanation": "The researchers manipulated which consequence the model received, so that is the independent variable. The number of moves copied was measured, making it a dependent variable.",
+  "passage": "Ninety 8-year-olds were randomly assigned to watch one of three versions of a short video. In each, an adult opened a wooden puzzle box using an unusual sequence of five moves. At the end, the adult was praised and given a prize (Reward), scolded by another adult for \"doing it wrong\" (Scold), or simply walked away (No consequence). Each child was then left alone with the box, and researchers counted how many of the five moves the child copied. Afterward, every child was offered a sticker for each of the moves he or she could demonstrate.\n\nVideo condition | Mean moves copied when alone | Mean moves shown when offered stickers\nReward | 3.8 | 4.6\nNo consequence | 2.9 | 4.5\nScold | 1.2 | 4.4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Children in the Scold group copied the fewest moves when alone. Which concept best explains this result?",
+  "choices": [
+   "Negative reinforcement",
+   "Spontaneous recovery",
+   "Latent inhibition",
+   "Vicarious punishment"
+  ],
+  "answer": 3,
+  "explanation": "Seeing a model punished makes observers less likely to imitate the behavior, which is vicarious punishment. Negative reinforcement would strengthen, not weaken, a behavior.",
+  "passage": "Ninety 8-year-olds were randomly assigned to watch one of three versions of a short video. In each, an adult opened a wooden puzzle box using an unusual sequence of five moves. At the end, the adult was praised and given a prize (Reward), scolded by another adult for \"doing it wrong\" (Scold), or simply walked away (No consequence). Each child was then left alone with the box, and researchers counted how many of the five moves the child copied. Afterward, every child was offered a sticker for each of the moves he or she could demonstrate.\n\nVideo condition | Mean moves copied when alone | Mean moves shown when offered stickers\nReward | 3.8 | 4.6\nNo consequence | 2.9 | 4.5\nScold | 1.2 | 4.4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which conclusion is best supported by comparing the two columns of data?",
+  "choices": [
+   "Children in all three groups learned the moves, but the model's consequences mainly affected whether they performed them.",
+   "Children in the Reward group learned far more of the moves than children in the other two groups.",
+   "Offering stickers taught the children moves they had not learned from the video.",
+   "Watching the model be scolded prevented children from learning the moves."
+  ],
+  "answer": 0,
+  "explanation": "When given an incentive, all groups showed nearly all the moves, so all had learned them; consequences to the model affected performance more than learning. The stickers could not teach moves, since children were not shown the moves again.",
+  "passage": "Ninety 8-year-olds were randomly assigned to watch one of three versions of a short video. In each, an adult opened a wooden puzzle box using an unusual sequence of five moves. At the end, the adult was praised and given a prize (Reward), scolded by another adult for \"doing it wrong\" (Scold), or simply walked away (No consequence). Each child was then left alone with the box, and researchers counted how many of the five moves the child copied. Afterward, every child was offered a sticker for each of the moves he or she could demonstrate.\n\nVideo condition | Mean moves copied when alone | Mean moves shown when offered stickers\nReward | 3.8 | 4.6\nNo consequence | 2.9 | 4.5\nScold | 1.2 | 4.4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "For the rats in Group N, the saccharin flavor served as the",
+  "choices": [
+   "unconditioned stimulus",
+   "unconditioned response",
+   "conditioned stimulus",
+   "conditioned response"
+  ],
+  "answer": 2,
+  "explanation": "The flavor was originally neutral and came to trigger avoidance after being paired with nausea, which makes it a conditioned stimulus. The drug-induced nausea was the unconditioned stimulus.",
+  "passage": "Rats drank saccharin-flavored water while a clicking sound played. Immediately afterward, half the rats received an injection of a drug that made them nauseated about 30 minutes later (Group N), and the other half received a mild foot shock (Group S). Two days later, each rat was tested once with flavored water in silence and once with plain water accompanied by the clicking sound. Rats that receive no treatment typically drink about 14 mL in each test.\n\nGroup | Flavored water drunk (mL) | Plain water with clicks drunk (mL)\nN (nausea) | 3 | 14\nS (shock) | 13 | 4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which conclusion do the results best support?",
+  "choices": [
+   "Any stimulus can be associated equally well with any unconditioned stimulus.",
+   "Rats more readily associate tastes with illness and sounds with pain, reflecting biological preparedness.",
+   "Conditioning cannot occur when the unconditioned stimulus follows the neutral stimulus by many minutes.",
+   "Foot shock is a stronger unconditioned stimulus than nausea for most rats."
+  ],
+  "answer": 1,
+  "explanation": "Nauseated rats avoided the taste but not the sound, whereas shocked rats avoided the sound but not the taste, showing that some associations are learned more readily than others. Group N learned despite a 30-minute delay, contradicting the idea that long delays prevent conditioning.",
+  "passage": "Rats drank saccharin-flavored water while a clicking sound played. Immediately afterward, half the rats received an injection of a drug that made them nauseated about 30 minutes later (Group N), and the other half received a mild foot shock (Group S). Two days later, each rat was tested once with flavored water in silence and once with plain water accompanied by the clicking sound. Rats that receive no treatment typically drink about 14 mL in each test.\n\nGroup | Flavored water drunk (mL) | Plain water with clicks drunk (mL)\nN (nausea) | 3 | 14\nS (shock) | 13 | 4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which procedure was most likely used in Phase 2?",
+  "choices": [
+   "The air puff was presented repeatedly without the tone.",
+   "The air puff was presented before the tone instead of after it.",
+   "A second tone was paired with the original tone.",
+   "The tone was presented repeatedly without the air puff."
+  ],
+  "answer": 3,
+  "explanation": "Blinking to the tone declined steadily once the tone no longer predicted the air puff, which is extinction. Pairing a second tone with the first would be higher-order conditioning, which would not reduce responding to the original tone.",
+  "passage": "In an eyeblink conditioning study, a tone was played on every trial. The graph shows the percentage of trials on which participants blinked when the tone sounded, in blocks of 10 trials. In Phase 1, each tone was followed by a puff of air to the eye. A different procedure was used in Phase 2. After block 12, participants left for 24 hours, then returned for block 13, which used the Phase 2 procedure.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 290\" width=\"400\" height=\"290\" font-family=\"sans-serif\"><line x1=\"55\" y1=\"230\" x2=\"390\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"55\" y1=\"230\" x2=\"55\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"51\" y1=\"230.0\" x2=\"55\" y2=\"230.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"235.0\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"51\" y1=\"177.5\" x2=\"55\" y2=\"177.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"182.5\" font-size=\"13\" text-anchor=\"end\">25</text><line x1=\"51\" y1=\"125.0\" x2=\"55\" y2=\"125.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"130.0\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"51\" y1=\"72.5\" x2=\"55\" y2=\"72.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"77.5\" font-size=\"13\" text-anchor=\"end\">75</text><line x1=\"51\" y1=\"20.0\" x2=\"55\" y2=\"20.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"25.0\" font-size=\"13\" text-anchor=\"end\">100</text><text x=\"67.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1</text><text x=\"92.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">2</text><text x=\"118.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">3</text><text x=\"143.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">4</text><text x=\"169.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><text x=\"194.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">6</text><text x=\"220.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">7</text><text x=\"245.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">8</text><text x=\"271.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">9</text><text x=\"296.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><text x=\"322.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">11</text><text x=\"347.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">12</text><text x=\"383.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">13</text><line x1=\"207.2\" y1=\"20\" x2=\"207.2\" y2=\"230\" stroke=\"grey\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><line x1=\"365.2\" y1=\"20\" x2=\"365.2\" y2=\"230\" stroke=\"grey\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"130.8\" y=\"32\" font-size=\"13\" text-anchor=\"middle\">Phase 1</text><text x=\"283.8\" y=\"32\" font-size=\"13\" text-anchor=\"middle\">Phase 2</text><text x=\"385.0\" y=\"32\" font-size=\"13\" text-anchor=\"middle\">Rest</text><polyline points=\"67.0,209.0 92.5,156.5 118.0,108.2 143.5,74.6 169.0,57.8 194.5,51.5 220.0,83.0 245.5,129.2 271.0,167.0 296.5,192.2 322.0,204.8 347.5,209.0\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"67.0\" cy=\"209.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"92.5\" cy=\"156.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"118.0\" cy=\"108.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"143.5\" cy=\"74.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"169.0\" cy=\"57.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"194.5\" cy=\"51.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"220.0\" cy=\"83.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"245.5\" cy=\"129.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"271.0\" cy=\"167.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"296.5\" cy=\"192.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"322.0\" cy=\"204.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"347.5\" cy=\"209.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"383.0\" cy=\"135.5\" r=\"4.5\" fill=\"#b31942\"/><text x=\"222.5\" y=\"270\" font-size=\"13\" text-anchor=\"middle\">Block of 10 trials</text><text x=\"16\" y=\"125.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 125.0)\">% trials with eyeblink to tone</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What does the result for block 13 illustrate?",
+  "choices": [
+   "Stimulus generalization",
+   "Spontaneous recovery",
+   "Acquisition",
+   "Stimulus discrimination"
+  ],
+  "answer": 1,
+  "explanation": "After a rest period, an extinguished conditioned response reappeared in weakened form, rising from 10% to 45%; this is spontaneous recovery.",
+  "passage": "In an eyeblink conditioning study, a tone was played on every trial. The graph shows the percentage of trials on which participants blinked when the tone sounded, in blocks of 10 trials. In Phase 1, each tone was followed by a puff of air to the eye. A different procedure was used in Phase 2. After block 12, participants left for 24 hours, then returned for block 13, which used the Phase 2 procedure.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 290\" width=\"400\" height=\"290\" font-family=\"sans-serif\"><line x1=\"55\" y1=\"230\" x2=\"390\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"55\" y1=\"230\" x2=\"55\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"51\" y1=\"230.0\" x2=\"55\" y2=\"230.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"235.0\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"51\" y1=\"177.5\" x2=\"55\" y2=\"177.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"182.5\" font-size=\"13\" text-anchor=\"end\">25</text><line x1=\"51\" y1=\"125.0\" x2=\"55\" y2=\"125.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"130.0\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"51\" y1=\"72.5\" x2=\"55\" y2=\"72.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"77.5\" font-size=\"13\" text-anchor=\"end\">75</text><line x1=\"51\" y1=\"20.0\" x2=\"55\" y2=\"20.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"25.0\" font-size=\"13\" text-anchor=\"end\">100</text><text x=\"67.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1</text><text x=\"92.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">2</text><text x=\"118.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">3</text><text x=\"143.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">4</text><text x=\"169.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><text x=\"194.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">6</text><text x=\"220.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">7</text><text x=\"245.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">8</text><text x=\"271.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">9</text><text x=\"296.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><text x=\"322.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">11</text><text x=\"347.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">12</text><text x=\"383.0\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">13</text><line x1=\"207.2\" y1=\"20\" x2=\"207.2\" y2=\"230\" stroke=\"grey\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><line x1=\"365.2\" y1=\"20\" x2=\"365.2\" y2=\"230\" stroke=\"grey\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"130.8\" y=\"32\" font-size=\"13\" text-anchor=\"middle\">Phase 1</text><text x=\"283.8\" y=\"32\" font-size=\"13\" text-anchor=\"middle\">Phase 2</text><text x=\"385.0\" y=\"32\" font-size=\"13\" text-anchor=\"middle\">Rest</text><polyline points=\"67.0,209.0 92.5,156.5 118.0,108.2 143.5,74.6 169.0,57.8 194.5,51.5 220.0,83.0 245.5,129.2 271.0,167.0 296.5,192.2 322.0,204.8 347.5,209.0\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"67.0\" cy=\"209.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"92.5\" cy=\"156.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"118.0\" cy=\"108.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"143.5\" cy=\"74.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"169.0\" cy=\"57.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"194.5\" cy=\"51.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"220.0\" cy=\"83.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"245.5\" cy=\"129.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"271.0\" cy=\"167.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"296.5\" cy=\"192.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"322.0\" cy=\"204.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"347.5\" cy=\"209.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"383.0\" cy=\"135.5\" r=\"4.5\" fill=\"#b31942\"/><text x=\"222.5\" y=\"270\" font-size=\"13\" text-anchor=\"middle\">Block of 10 trials</text><text x=\"16\" y=\"125.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 125.0)\">% trials with eyeblink to tone</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The graph shows cumulative records for two pigeons pecking a key under different reinforcement schedules; a steeper line means a faster rate of pecking. Record A shows a pause after each reinforcer followed by gradually accelerating pecking. Record B shows a high, steady rate with no pauses. Which schedules most likely produced the two records?",
+  "choices": [
+   "A: fixed-ratio; B: fixed-interval",
+   "A: variable-ratio; B: fixed-interval",
+   "A: fixed-interval; B: variable-ratio",
+   "A: variable-interval; B: fixed-ratio"
+  ],
+  "answer": 2,
+  "explanation": "Fixed-interval schedules produce a scalloped pattern because responding speeds up as the time for the next reinforcer approaches; variable-ratio schedules produce high, steady responding because any response might be reinforced. Fixed schedules for record B would produce pauses after reinforcement.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" font-family=\"sans-serif\"><line x1=\"55\" y1=\"245\" x2=\"385\" y2=\"245\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"55\" y1=\"245\" x2=\"55\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"55.0\" y1=\"245\" x2=\"55.0\" y2=\"249\" stroke=\"black\" stroke-width=\"2\"/><text x=\"55.0\" y=\"264\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"118.0\" y1=\"245\" x2=\"118.0\" y2=\"249\" stroke=\"black\" stroke-width=\"2\"/><text x=\"118.0\" y=\"264\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"181.0\" y1=\"245\" x2=\"181.0\" y2=\"249\" stroke=\"black\" stroke-width=\"2\"/><text x=\"181.0\" y=\"264\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"244.0\" y1=\"245\" x2=\"244.0\" y2=\"249\" stroke=\"black\" stroke-width=\"2\"/><text x=\"244.0\" y=\"264\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"307.0\" y1=\"245\" x2=\"307.0\" y2=\"249\" stroke=\"black\" stroke-width=\"2\"/><text x=\"307.0\" y=\"264\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"370.0\" y1=\"245\" x2=\"370.0\" y2=\"249\" stroke=\"black\" stroke-width=\"2\"/><text x=\"370.0\" y=\"264\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"51\" y1=\"245.0\" x2=\"55\" y2=\"245.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"250.0\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"51\" y1=\"180.7\" x2=\"55\" y2=\"180.7\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"185.7\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"51\" y1=\"116.4\" x2=\"55\" y2=\"116.4\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"121.4\" font-size=\"13\" text-anchor=\"end\">200</text><line x1=\"51\" y1=\"52.1\" x2=\"55\" y2=\"52.1\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"57.1\" font-size=\"13\" text-anchor=\"end\">300</text><polyline points=\"55.0,245.0 56.6,245.0 58.1,245.0 59.7,245.0 61.3,245.0 62.9,244.9 64.5,244.9 66.0,244.8 67.6,244.7 69.2,244.6 70.8,244.5 72.3,244.3 73.9,244.1 75.5,243.9 77.0,243.6 78.6,243.3 80.2,242.9 81.8,242.5 83.3,242.1 84.9,241.6 86.5,241.0 88.1,240.3 89.7,239.7 91.2,238.9 92.8,238.1 94.4,237.2 96.0,236.2 97.5,235.1 99.1,234.0 100.7,232.8 102.2,231.4 103.8,230.0 105.4,228.5 107.0,227.0 108.5,225.3 110.1,223.5 111.7,221.6 113.3,219.6 114.8,217.4 116.4,215.2 118.0,212.9 118.0,212.9 119.6,212.9 121.2,212.9 122.7,212.8 124.3,212.8 125.9,212.8 127.4,212.7 129.0,212.7 130.6,212.6 132.2,212.5 133.8,212.4 135.3,212.2 136.9,212.0 138.5,211.8 140.1,211.5 141.6,211.2 143.2,210.8 144.8,210.4 146.3,209.9 147.9,209.4 149.5,208.8 151.1,208.2 152.7,207.5 154.2,206.7 155.8,205.9 157.4,205.0 158.9,204.0 160.5,203.0 162.1,201.8 163.7,200.6 165.2,199.3 166.8,197.9 168.4,196.4 170.0,194.8 171.6,193.1 173.1,191.3 174.7,189.4 176.3,187.4 177.9,185.3 179.4,183.1 181.0,180.7 181.0,180.7 182.6,180.7 184.2,180.7 185.7,180.7 187.3,180.7 188.9,180.7 190.4,180.6 192.0,180.5 193.6,180.5 195.2,180.3 196.8,180.2 198.3,180.0 199.9,179.8 201.5,179.6 203.1,179.3 204.6,179.0 206.2,178.7 207.8,178.2 209.4,177.8 210.9,177.3 212.5,176.7 214.1,176.1 215.7,175.4 217.2,174.6 218.8,173.8 220.4,172.9 222.0,171.9 223.5,170.8 225.1,169.7 226.7,168.5 228.2,167.2 229.8,165.8 231.4,164.3 233.0,162.7 234.6,161.0 236.1,159.2 237.7,157.3 239.3,155.3 240.9,153.2 242.4,150.9 244.0,148.6 244.0,148.6 245.6,148.6 247.2,148.6 248.7,148.6 250.3,148.5 251.9,148.5 253.4,148.5 255.0,148.4 256.6,148.3 258.2,148.2 259.8,148.1 261.3,147.9 262.9,147.7 264.5,147.5 266.1,147.2 267.6,146.9 269.2,146.5 270.8,146.1 272.4,145.6 273.9,145.1 275.5,144.6 277.1,143.9 278.6,143.2 280.2,142.5 281.8,141.6 283.4,140.7 284.9,139.7 286.5,138.7 288.1,137.5 289.7,136.3 291.2,135.0 292.8,133.6 294.4,132.1 296.0,130.5 297.6,128.8 299.1,127.0 300.7,125.1 302.3,123.1 303.9,121.0 305.4,118.8 307.0,116.4 307.0,116.4 308.6,116.4 310.1,116.4 311.7,116.4 313.3,116.4 314.9,116.4 316.5,116.3 318.0,116.3 319.6,116.2 321.2,116.1 322.8,115.9 324.3,115.8 325.9,115.6 327.5,115.3 329.0,115.1 330.6,114.7 332.2,114.4 333.8,114.0 335.4,113.5 336.9,113.0 338.5,112.4 340.1,111.8 341.6,111.1 343.2,110.3 344.8,109.5 346.4,108.6 347.9,107.6 349.5,106.5 351.1,105.4 352.7,104.2 354.2,102.9 355.8,101.5 357.4,100.0 359.0,98.4 360.6,96.7 362.1,94.9 363.7,93.0 365.3,91.0 366.9,88.9 368.4,86.6 370.0,84.3\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"55.0\" y1=\"245.0\" x2=\"370.0\" y2=\"32.9\" stroke=\"#b31942\" stroke-width=\"2.5\"/><line x1=\"118.0\" y1=\"212.9\" x2=\"125.0\" y2=\"219.9\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"181.0\" y1=\"180.7\" x2=\"188.0\" y2=\"187.7\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"244.0\" y1=\"148.6\" x2=\"251.0\" y2=\"155.6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"307.0\" y1=\"116.4\" x2=\"314.0\" y2=\"123.4\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"370.0\" y1=\"84.3\" x2=\"377.0\" y2=\"91.3\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"77.0\" y1=\"230.2\" x2=\"84.0\" y2=\"237.2\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"96.0\" y1=\"217.4\" x2=\"103.0\" y2=\"224.4\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"146.3\" y1=\"183.5\" x2=\"153.3\" y2=\"190.5\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"162.1\" y1=\"172.9\" x2=\"169.1\" y2=\"179.9\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"218.8\" y1=\"134.7\" x2=\"225.8\" y2=\"141.7\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"269.2\" y1=\"100.7\" x2=\"276.2\" y2=\"107.7\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"284.9\" y1=\"90.1\" x2=\"291.9\" y2=\"97.1\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"341.6\" y1=\"52.0\" x2=\"348.6\" y2=\"59.0\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"357.4\" y=\"78.3\" font-size=\"14\" font-weight=\"bold\" fill=\"#0a1f44\" text-anchor=\"middle\">A</text><text x=\"325.9\" y=\"36.9\" font-size=\"14\" font-weight=\"bold\" fill=\"#b31942\" text-anchor=\"middle\">B</text><text x=\"220.0\" y=\"283\" font-size=\"13\" text-anchor=\"middle\">Time (minutes)</text><text x=\"16\" y=\"132.5\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 132.5)\">Cumulative responses</text><text x=\"63\" y=\"34\" font-size=\"13\">Slash mark = reinforcer delivered</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Every time Dev's phone buzzes with a message from his demanding boss, he feels a jolt of anxiety. Now he feels anxious whenever any phone buzzes nearby, even when it is not his. In this example, the buzzing sound is the",
+  "choices": [
+   "conditioned stimulus",
+   "unconditioned stimulus",
+   "unconditioned response",
+   "conditioned response"
+  ],
+  "answer": 0,
+  "explanation": "The buzz was originally neutral but now triggers anxiety because it has been paired with the boss's demands, so it is a conditioned stimulus. Anxiety to the buzz is the conditioned response."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A cancer patient receives chemotherapy that makes her nauseated. After several sessions, she begins to feel nauseated as soon as she enters the clinic's waiting room. In this example, the nausea she feels in the waiting room is the",
+  "choices": [
+   "unconditioned response",
+   "conditioned response",
+   "conditioned stimulus",
+   "unconditioned stimulus"
+  ],
+  "answer": 1,
+  "explanation": "Nausea triggered by the waiting room, a formerly neutral stimulus, is a learned reaction and therefore the conditioned response. Nausea caused directly by the chemotherapy drug is the unconditioned response."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A child who was bitten by a German shepherd becomes afraid of all large dogs, including friendly golden retrievers. This illustrates",
+  "choices": [
+   "stimulus generalization",
+   "stimulus discrimination",
+   "extinction",
+   "spontaneous recovery"
+  ],
+  "answer": 0,
+  "explanation": "Responding to stimuli similar to the original conditioned stimulus is generalization. Discrimination would mean fearing only the German shepherd."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A dog that salivates to the sound of its owner opening a can of dog food learns, over time, not to salivate when the owner opens a can of soup, which is never followed by food. This best illustrates",
+  "choices": [
+   "stimulus generalization",
+   "higher-order conditioning",
+   "stimulus discrimination",
+   "extinction"
+  ],
+  "answer": 2,
+  "explanation": "Discrimination is learning to respond to the conditioned stimulus but not to similar stimuli that do not signal the unconditioned stimulus. Extinction would weaken salivation to the dog-food can itself."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A rat has learned to freeze when it hears a tone that was repeatedly paired with a shock. Researchers then repeatedly flash a light just before the tone, without ever presenting the shock. The rat begins to freeze when the light flashes. This is an example of",
+  "choices": [
+   "stimulus generalization",
+   "spontaneous recovery",
+   "negative reinforcement",
+   "higher-order conditioning"
+  ],
+  "answer": 3,
+  "explanation": "In higher-order (second-order) conditioning, a new neutral stimulus becomes a conditioned stimulus by being paired with an already established conditioned stimulus rather than with the unconditioned stimulus."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers want to condition a startle response to a light by pairing the light with a loud noise. Which arrangement is likely to produce the weakest conditioning?",
+  "choices": [
+   "The light comes on, and the noise begins half a second later while the light is still on.",
+   "The light comes on and goes off, and the noise begins one second later.",
+   "The light comes on, and the noise begins one second later while the light is still on.",
+   "The noise is presented, and the light comes on one second after the noise begins."
+  ],
+  "answer": 3,
+  "explanation": "Backward conditioning, in which the unconditioned stimulus comes before the neutral stimulus, generally produces little or no conditioning because the light does not predict the noise. In the other arrangements the light signals the noise."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In one group of rats, a tone is always followed by a shock. In a second group, shocks occur exactly as often after the tone, but they also occur just as often when no tone has played. Only the first group learns to fear the tone. This finding best supports the idea that classical conditioning depends on",
+  "choices": [
+   "the number of times the two stimuli are paired",
+   "how reliably the conditioned stimulus predicts the unconditioned stimulus",
+   "the intensity of the unconditioned stimulus",
+   "whether the response is voluntary or involuntary"
+  ],
+  "answer": 1,
+  "explanation": "Both groups received the same number of tone–shock pairings, but only for the first group did the tone predict the shock; this shows that conditioning involves learning predictive relationships, a cognitive element."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A trainer reinforces a raccoon with food for dropping coins into a box. After a few weeks, the raccoon begins rubbing the coins together and dipping them in and out of the box instead of dropping them, even though this delays its food. This behavior best illustrates",
+  "choices": [
+   "instinctive drift",
+   "shaping",
+   "the partial reinforcement effect",
+   "latent learning"
+  ],
+  "answer": 0,
+  "explanation": "Instinctive drift is the tendency of learned behavior to revert toward innate, species-typical behavior patterns, here the raccoon's food-washing movements, showing biological limits on conditioning."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In the 1920s, researchers conditioned a fear of white rats in an infant by pairing a rat with a sudden loud noise, and the fear generalized to other furry objects. Why would a research ethics board reject this procedure today?",
+  "choices": [
+   "It used a single participant instead of a large random sample.",
+   "It did not include a placebo group for comparison.",
+   "It deliberately exposed a participant who could not consent to lasting psychological harm.",
+   "It used classical conditioning rather than operant conditioning."
+  ],
+  "answer": 2,
+  "explanation": "Current ethical guidelines require protecting participants from harm, which this study violated by creating a lasting fear in an infant. A small sample limits generalizability but is not an ethical violation."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Each time 4-year-old Zoe puts her toys away, her father gives her a sticker, and she now puts her toys away more often. This is an example of",
+  "choices": [
+   "positive reinforcement",
+   "negative reinforcement",
+   "positive punishment",
+   "negative punishment"
+  ],
+  "answer": 0,
+  "explanation": "Adding something desirable (a sticker) after a behavior, which increases the behavior, is positive reinforcement."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A car's loud chime continues until the driver fastens her seat belt. Drivers of this car begin fastening their seat belts as soon as they get in. The chime system relies on",
+  "choices": [
+   "positive reinforcement",
+   "positive punishment",
+   "negative reinforcement",
+   "negative punishment"
+  ],
+  "answer": 2,
+  "explanation": "Fastening the seat belt removes an unpleasant stimulus (the chime), which strengthens the behavior; this is negative reinforcement. Punishment would decrease a behavior."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A teenager who arrives late to soccer practice has to run extra laps, and he starts arriving on time. Running laps for lateness is an example of",
+  "choices": [
+   "negative punishment",
+   "positive punishment",
+   "negative reinforcement",
+   "positive reinforcement"
+  ],
+  "answer": 1,
+  "explanation": "Adding an unpleasant consequence (extra laps) to reduce a behavior (lateness) is positive punishment."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "After 15-year-old Lucia misses her curfew, her parents take away her phone for the weekend, and she stops coming home late. This is an example of",
+  "choices": [
+   "positive punishment",
+   "negative reinforcement",
+   "extinction",
+   "negative punishment"
+  ],
+  "answer": 3,
+  "explanation": "Removing something desirable (the phone) to decrease a behavior is negative punishment. Negative reinforcement increases a behavior by removing something unpleasant."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Jamal has frequent tension headaches. Whenever he takes a certain pain reliever, his headache fades within minutes, and over the past year he has begun taking the medication at the first hint of discomfort. Which principle best explains the increase in his pill-taking?",
+  "choices": [
+   "Negative reinforcement, because the behavior removes an unpleasant state",
+   "Positive punishment, because the behavior is followed by an unpleasant state",
+   "Negative punishment, because the behavior removes a pleasant state",
+   "Positive reinforcement, because the pill itself has a pleasant taste"
+  ],
+  "answer": 0,
+  "explanation": "Taking the pill is strengthened because it removes pain, which defines negative reinforcement. A common error is to equate negative with punishment, but anything that increases a behavior is reinforcement."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "To teach a parrot to say \"hello,\" a trainer first reinforces any sound, then only sounds resembling \"h,\" then \"hel,\" and finally only the full word. This procedure is called",
+  "choices": [
+   "chaining",
+   "generalization",
+   "modeling",
+   "shaping"
+  ],
+  "answer": 3,
+  "explanation": "Shaping reinforces successive approximations of a desired behavior until the final behavior is produced."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A factory worker is paid $10 for every 25 shirts she sews. Which reinforcement schedule is she on?",
+  "choices": [
+   "Variable-ratio",
+   "Fixed-ratio",
+   "Fixed-interval",
+   "Variable-interval"
+  ],
+  "answer": 1,
+  "explanation": "Reinforcement after a set number of responses is a fixed-ratio schedule."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A mobile game awards a rare prize after an unpredictable number of plays; on average, one in every 40 plays wins. Players often play for hours without stopping. Which schedule is the game using?",
+  "choices": [
+   "Fixed-ratio",
+   "Variable-interval",
+   "Variable-ratio",
+   "Fixed-interval"
+  ],
+  "answer": 2,
+  "explanation": "Reinforcement after an unpredictable number of responses is a variable-ratio schedule, which produces high, steady responding that resists extinction."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A history teacher gives a quiz every Friday. Students study very little early in the week and study intensively on Thursday nights. This pattern of studying is typical of which reinforcement schedule?",
+  "choices": [
+   "Variable-interval",
+   "Fixed-ratio",
+   "Fixed-interval",
+   "Variable-ratio"
+  ],
+  "answer": 2,
+  "explanation": "When reinforcement becomes available after a predictable amount of time, responding increases as the time approaches and drops afterward, producing the scalloped pattern of a fixed-interval schedule."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Two groups of children learn to press a button for candy. Group 1 receives candy after every press; Group 2 receives candy after some presses, unpredictably. Then candy delivery stops for both groups. Which outcome is most likely?",
+  "choices": [
+   "Group 1 continues pressing longer than Group 2 before stopping.",
+   "Both groups stop pressing at the same time because neither receives candy.",
+   "Group 2 stops pressing immediately because it never learned the response.",
+   "Group 2 continues pressing longer than Group 1 before stopping."
+  ],
+  "answer": 3,
+  "explanation": "Behavior learned under partial (intermittent) reinforcement is more resistant to extinction than behavior learned under continuous reinforcement, because the absence of reinforcement is harder to detect."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A parent tells her son that he may play video games for an hour after he finishes his math homework. The son enjoys video games much more than math. This strategy uses",
+  "choices": [
+   "the Premack principle",
+   "the overjustification effect",
+   "negative reinforcement",
+   "instinctive drift"
+  ],
+  "answer": 0,
+  "explanation": "The Premack principle states that a more preferred activity can be used to reinforce a less preferred activity."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a study, dogs in one group could stop mild shocks by pressing a panel, while dogs in another group received identical shocks that they could not control. Later, all dogs were placed in a box where they could escape shocks by jumping a low barrier. The dogs that had received uncontrollable shocks rarely tried to escape. This result illustrates",
+  "choices": [
+   "negative reinforcement",
+   "learned helplessness",
+   "spontaneous recovery",
+   "instinctive drift"
+  ],
+  "answer": 1,
+  "explanation": "After experiencing aversive events they could not control, the dogs learned that their actions did not matter and stopped trying to escape, which is learned helplessness."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "For six months, Ana rides as a passenger with a coworker who takes a back-road route to work. When a highway closure forces Ana to drive herself, she takes the back roads without a wrong turn, although she was never rewarded for learning them. This illustrates",
+  "choices": [
+   "latent learning",
+   "shaping",
+   "insight learning",
+   "generalization"
+  ],
+  "answer": 0,
+  "explanation": "Latent learning is learning that occurs without obvious reinforcement and is not shown until there is an incentive to use it; Ana formed a cognitive map of the route."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A baseball player happened to wear the same unwashed socks during a five-game winning streak. Now he refuses to wash them before any game. His behavior is best explained by",
+  "choices": [
+   "the Premack principle",
+   "superstitious behavior produced by accidental reinforcement",
+   "negative punishment",
+   "vicarious reinforcement"
+  ],
+  "answer": 1,
+  "explanation": "When a reinforcer happens to follow a behavior by coincidence, the behavior can be strengthened even though it did not cause the reinforcer, producing superstitious behavior."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A father frequently spanks his 6-year-old for hitting her younger brother. The hitting stops when the father is home but continues when he is away, and the girl begins hitting classmates at school. Which conclusion is most consistent with research on punishment?",
+  "choices": [
+   "Physical punishment is effective because it permanently eliminates the punished behavior.",
+   "The girl's hitting at school is an example of negative reinforcement for her father's behavior.",
+   "Physical punishment can suppress behavior only when the punisher is present and can model aggression as a way to solve problems.",
+   "The punishment failed only because it was too mild to be effective."
+  ],
+  "answer": 2,
+  "explanation": "Research shows that punished behavior is often suppressed rather than forgotten, reappearing when the punisher is absent, and that physical punishment models aggression."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After watching a television show in which characters share snacks and help one another, preschoolers in a study were more likely to share toys with classmates. This result best illustrates",
+  "choices": [
+   "negative reinforcement",
+   "classical conditioning",
+   "instinctive drift",
+   "prosocial modeling"
+  ],
+  "answer": 3,
+  "explanation": "Observing others perform helpful, constructive behavior and then imitating it is prosocial modeling, a form of observational learning."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Nine-year-old Lila watches an Olympic gymnast's floor routine over and over, pays close attention, and can describe each move in detail. She is eager to perform it, but she cannot do the routine herself. According to Bandura, which requirement for observational learning is Lila missing?",
+  "choices": [
+   "Attention",
+   "Reproduction",
+   "Retention",
+   "Motivation"
+  ],
+  "answer": 1,
+  "explanation": "Bandura proposed that observational learning requires attention, retention, reproduction, and motivation. Lila attends, remembers, and wants to perform the routine, but lacks the physical ability to reproduce it."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When a family moves near a railway, the train whistles wake them every night. After a few weeks, they sleep through the whistles. This decrease in response to a repeated stimulus is called",
+  "choices": [
+   "extinction",
+   "negative punishment",
+   "habituation",
+   "generalization"
+  ],
+  "answer": 2,
+  "explanation": "Habituation is a decrease in responding to a stimulus after repeated exposure; no association between two stimuli is involved, so it is not extinction."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A study finds a correlation of +0.25 between the number of hours of violent video games adolescents play each week and the number of aggressive acts their teachers report. Which interpretation is most accurate?",
+  "choices": [
+   "There is a weak positive relationship; it does not show that the games cause aggression.",
+   "There is a strong positive relationship showing that the games cause aggression.",
+   "There is a weak negative relationship; more gaming is linked to less aggression.",
+   "25 percent of the adolescents became aggressive because of the games."
+  ],
+  "answer": 0,
+  "explanation": "A coefficient of +0.25 indicates a weak positive association, and correlational data cannot establish cause, since aggressive adolescents may choose violent games. The coefficient is not a percentage of people."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "To combine the results of 120 separate studies of media violence and aggressive behavior, a researcher statistically pools the size of each study's effect to estimate an overall effect. This procedure is called a",
+  "choices": [
+   "replication",
+   "longitudinal study",
+   "case study",
+   "meta-analysis"
+  ],
+  "answer": 3,
+  "explanation": "A meta-analysis statistically combines the results of many studies to estimate the overall size of an effect. A replication repeats a single study, often with new participants."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A researcher compares two ways of training dogs to come when called. She lets owners choose which method to use, and dogs trained with Method 1 learn faster. Which change would most improve her ability to conclude that Method 1 caused faster learning?",
+  "choices": [
+   "Increasing the number of training sessions for both methods",
+   "Asking owners to report how quickly their dogs learned",
+   "Testing only dogs of one breed in each training method",
+   "Randomly assigning the dogs to the two training methods"
+  ],
+  "answer": 3,
+  "explanation": "Random assignment spreads differences among owners and dogs evenly across groups, so a difference in learning can be attributed to the method. Using a different breed in each method would add a confound."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a study, children in one group are praised by an enthusiastic, experienced teacher for correct spelling, while children in another group receive no praise from a new, quieter teacher. The praised group improves more. What is the main problem with concluding that praise caused the improvement?",
+  "choices": [
+   "The study has no dependent variable.",
+   "The children were not given a placebo.",
+   "Praise is confounded with differences between the teachers.",
+   "Praise is a primary reinforcer."
+  ],
+  "answer": 2,
+  "explanation": "Because the groups differed in both praise and teacher, any difference could be due to the teacher rather than the praise; this is a confounding variable."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Six rats in a maze study needed the following numbers of trials to learn the maze without errors: 8, 12, 9, 15, 10, 12. What was the range?",
+  "choices": [
+   "7",
+   "10",
+   "11",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "The range is the highest value minus the lowest: 15 − 8 = 7. The value 12, the most frequent score, is the mode, and 11 is the mean."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A researcher finds that children who receive frequent rewards for reading tend to read more books. She concludes that rewards increase reading. A colleague points out that parents who give frequent rewards also tend to have more books at home. What is the colleague identifying?",
+  "choices": [
+   "A problem with inter-rater agreement",
+   "A possible confounding third variable",
+   "A problem caused by a placebo effect",
+   "A sampling error caused by random assignment"
+  ],
+  "answer": 1,
+  "explanation": "Availability of books at home could cause both frequent rewards and more reading, so it is a third variable that offers an alternative explanation for the correlation."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A psychologist trains a pigeon to peck a key by giving it a food pellet for each peck. Which term describes the food pellets?",
+  "choices": [
+   "Primary reinforcer",
+   "Conditioned reinforcer",
+   "Negative reinforcer",
+   "Neutral stimulus"
+  ],
+  "answer": 0,
+  "explanation": "Food is a primary reinforcer because it satisfies a biological need without any prior learning."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A toddler throws tantrums in the grocery store, and his mother has always given him candy to quiet him. When she stops giving candy, the tantrums at first become louder and longer before gradually decreasing. The temporary increase is best described as",
+  "choices": [
+   "spontaneous recovery",
+   "an extinction burst",
+   "stimulus generalization",
+   "positive punishment"
+  ],
+  "answer": 1,
+  "explanation": "When a reinforced behavior is no longer reinforced, it often increases briefly in frequency or intensity before declining, an extinction burst. Spontaneous recovery is the reappearance of the behavior after a pause following extinction."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which example best illustrates classical conditioning rather than operant conditioning?",
+  "choices": [
+   "A girl practices piano more after her parents praise her playing.",
+   "A worker arrives on time to avoid a supervisor's criticism.",
+   "A dog sits on command to receive a treat.",
+   "A man's mouth waters when he sees the logo of his favorite pizza restaurant."
+  ],
+  "answer": 3,
+  "explanation": "Classical conditioning involves an automatic response triggered by a stimulus that has been associated with another stimulus; salivating to a logo linked with pizza is such a response. The others involve behavior shaped by its consequences."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a study of a new reading program, students are randomly assigned to the program or to regular instruction. Students in the program score higher, but the researchers learn that the program students knew they were in a special study and were visited often by observers. Which alternative explanation should the researchers consider?",
+  "choices": [
+   "Students in the regular group had higher initial reading ability.",
+   "The random assignment created groups that differed in age.",
+   "Participants improved because of the extra attention of being studied rather than the program itself.",
+   "The program students were less motivated than the comparison group."
+  ],
+  "answer": 2,
+  "explanation": "Knowing one is being observed or receiving special attention can change behavior; to rule this out, the comparison group should receive similar attention."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a within-subjects study, every participant learns one word list using flashcards and a second list using a memory app. To keep the order of the two methods from affecting the results, half the participants use the app first and half use flashcards first. This procedure is called",
+  "choices": [
+   "random sampling",
+   "counterbalancing",
+   "double-blind control",
+   "operationalizing"
+  ],
+  "answer": 1,
+  "explanation": "Counterbalancing varies the order of conditions across participants so that practice or fatigue effects are spread evenly over both conditions."
+ }
+]

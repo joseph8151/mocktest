@@ -191,11 +191,11 @@
   "stem": "According to the quadratic regression model, at what time t does the ball reach the ground (h = 0)?",
   "choices": [
    "1.425",
-   "2.606",
    "2.850",
-   "2.956"
+   "2.956",
+   "4.306"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Solve −4.900t² + 13.963t + 1.539 = 0; the positive solution is t ≈ 2.956 s. Doubling the time of the vertex (2.850) would be correct only if the ball started at height 0, but it starts above the ground.",
   "passage": "A ball is thrown upward. Its height h, in meters, is measured at several times t, in seconds.\n\nt (s):  0     0.4   0.8   1.2   1.6   2.0\nh (m):  1.6   6.2   9.7   11.1  11.5  9.8\n\nA quadratic regression is used to model h as a function of t."
  },
@@ -206,7 +206,7 @@
   "stem": "Which of the following describes all values of x for which x³ − 3x + 1 > 0.5 ?",
   "choices": [
    "−1.810 < x < 0.168 or x > 1.642",
-   "x < -1.810 or 0.168 < x < 1.642",
+   "x < −1.810 or 0.168 < x < 1.642",
    "−1.810 < x < 1.642",
    "x > 1.642"
   ],
@@ -348,10 +348,10 @@
    "2.500",
    "3.000",
    "3.750",
-   "15.000"
+   "5.000"
   ],
   "answer": 2,
-  "explanation": "Graphing C for t ≥ 0 shows a maximum at t = 3, where C(3) = 90/24 = 3.75 mg/L. The value 3.000 is the time of the maximum, not the concentration."
+  "explanation": "Graphing C for t ≥ 0 shows a maximum at t = 3, where C(3) = 90/24 = 3.75 mg/L. The value 3.000 is the time of the maximum, not the concentration; 5.000 comes from dropping the 2t term in the denominator."
  },
  {
   "exam_type": "AP_PRECALC",
@@ -374,7 +374,7 @@
   "stem": "Which of the following is the solution set of (x + 3)/(x − 2) ≤ x ?",
   "choices": [
    "−0.791 ≤ x < 2 or x ≥ 3.791",
-   "x ≤ -0.791 or 2 < x ≤ 3.791",
+   "x ≤ −0.791 or 2 < x ≤ 3.791",
    "−0.791 ≤ x ≤ 3.791",
    "x ≥ 3.791"
   ],
@@ -429,8 +429,8 @@
   "difficulty": 3,
   "stem": "Which of the following describes all x for which x⁴ − 5x² + x + 2 < 0 ?",
   "choices": [
-   "−2.247 < x < -0.555 or 0.802 < x < 2.000",
-   "x < -2.247 or -0.555 < x < 0.802 or x > 2.000",
+   "−2.247 < x < −0.555 or 0.802 < x < 2.000",
+   "x < −2.247 or −0.555 < x < 0.802 or x > 2.000",
    "−2.247 < x < 2.000",
    "−0.555 < x < 0.802"
   ],
@@ -478,5 +478,470 @@
   ],
   "answer": 2,
   "explanation": "Graphing S for r > 0 shows a minimum at r ≈ 4.301 cm, where S ≈ 348.734 cm². The value 357.080 is the surface area for r = 5, which is near but not at the minimum."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The terms of a sequence are given by aₙ = 800(0.85)^(n − 1) for n ≥ 1. What is the least value of n for which aₙ < 100 ?",
+  "choices": [
+   "12",
+   "13",
+   "14",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "Solve 800(0.85)^(n − 1) < 100: (n − 1) > ln(0.125)/ln(0.85) ≈ 12.795, so n − 1 ≥ 13 and n = 14 (a₁₃ ≈ 114.0, a₁₄ ≈ 96.9). Answering 13 forgets that the exponent is n − 1, not n."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "A patient takes a 250-milligram dose of a medication. The amount in the body decreases by 18% each hour. To the nearest thousandth of a milligram, how much remains after 5.5 hours?",
+  "choices": [
+   "76.002",
+   "83.930",
+   "92.685",
+   "92.894"
+  ],
+  "answer": 1,
+  "explanation": "Losing 18% per hour leaves 82% each hour, so A(t) = 250(0.82)ᵗ and A(5.5) ≈ 83.930 mg. Using 250e^(−0.18t) treats 18% as a continuous rate, which is a different model."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The mass of a radioactive sample, in grams, is A(t) = 40e^(−0.0231t), where t is in years. What is the half-life of the sample, in years?",
+  "choices": [
+   "21.6",
+   "30.0",
+   "43.3",
+   "129.7"
+  ],
+  "answer": 1,
+  "explanation": "Solve e^(−0.0231t) = 1/2: t = ln 2/0.0231 ≈ 30.0 years. Solving 40e^(−0.0231t) = 20 incorrectly as e^(−0.0231t) = 20 confuses the amount remaining with the fraction remaining."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let f(x) = 3·2ˣ − 1. What is the value of f⁻¹(20) ?",
+  "choices": [
+   "2.663",
+   "2.737",
+   "2.807",
+   "4.392"
+  ],
+  "answer": 2,
+  "explanation": "f⁻¹(20) is the x with 3·2ˣ − 1 = 20, so 2ˣ = 7 and x = log₂ 7 ≈ 2.807. Forgetting to divide by 3 gives log₂ 21 ≈ 4.392."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The pH of a solution is pH = −log[H⁺], where [H⁺] is the hydrogen ion concentration. Solution A has pH 3.4 and solution B has pH 5.1. How many times greater is the hydrogen ion concentration of solution A than that of solution B?",
+  "choices": [
+   "1.500",
+   "1.700",
+   "5.474",
+   "50.119"
+  ],
+  "answer": 3,
+  "explanation": "[H⁺] = 10^(−pH), so the ratio is 10^(−3.4)/10^(−5.1) = 10^1.7 ≈ 50.119. Using e^1.7 ≈ 5.474 applies the wrong base; 1.7 is only the difference in pH."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "In an arithmetic sequence, a₄ = 17.5 and a₁₀ = 41.5. What is a₂₅ ?",
+  "choices": [
+   "97.5",
+   "101.5",
+   "103.8",
+   "105.5"
+  ],
+  "answer": 1,
+  "explanation": "The common difference is (41.5 − 17.5)/6 = 4, so a₂₅ = a₁₀ + 15(4) = 101.5. Scaling a₁₀ by 25/10 gives 103.75, which treats the sequence as proportional."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let f(x) = 2 ln(x − 1) + 3. What is f⁻¹(5.4) ?",
+  "choices": [
+   "3.320",
+   "4.320",
+   "5.963",
+   "12.023"
+  ],
+  "answer": 1,
+  "explanation": "Solve 2 ln(x − 1) + 3 = 5.4: ln(x − 1) = 1.2, so x = 1 + e^1.2 ≈ 4.320. The value 5.963 is f(5.4), not f⁻¹(5.4)."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the average rate of change of f(x) = 4(0.7)ˣ + 2 over the interval [1, 4] ?",
+  "choices": [
+   "−1.840",
+   "−0.613",
+   "−0.460",
+   "0.613"
+  ],
+  "answer": 1,
+  "explanation": "(f(4) − f(1))/(4 − 1) = (2.9604 − 4.8)/3 ≈ −0.613. The rate is negative because f is decreasing; forgetting to divide by 3 gives −1.840."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "In a geometric sequence, g₃ = 12 and g₆ = 40.5. What is g₁₀ ?",
+  "choices": [
+   "64.873",
+   "78.500",
+   "205.031",
+   "307.547"
+  ],
+  "answer": 2,
+  "explanation": "g₆/g₃ = r³ = 3.375, so r = 1.5 and g₁₀ = g₆·r⁴ = 40.5(1.5)⁴ ≈ 205.031. Treating the sequence as arithmetic (adding 9.5 each term) gives 78.500."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the solution of ln(2x + 1) = 3.2 ?",
+  "choices": [
+   "11.266",
+   "11.766",
+   "12.266",
+   "791.947"
+  ],
+  "answer": 1,
+  "explanation": "Exponentiate: 2x + 1 = e^3.2, so x = (e^3.2 − 1)/2 ≈ 11.766. Using 10^3.2 treats ln as a base-10 logarithm."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "According to the exponential regression model, how many milligrams of caffeine remain at t = 10 hours?",
+  "choices": [
+   "5.0",
+   "10.2",
+   "39.0",
+   "44.7"
+  ],
+  "answer": 3,
+  "explanation": "Exponential regression gives C ≈ 179.96(0.8700)ᵗ, so C(10) ≈ 44.7 mg. A linear regression predicts 5.0 mg, which ignores the constant-ratio pattern in the data.",
+  "passage": "The amount of caffeine C, in milligrams, in a person's bloodstream was measured every hour after drinking coffee.\n\nt (hours):  0      1      2      3      4      5     6\nC (mg):     180.0  156.6  136.2  118.5  103.1  89.7  78.1\n\nAn exponential regression of the form C = a·bᵗ is used to model the data."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "According to the exponential regression model, by what percent does the amount of caffeine decrease each hour?",
+  "choices": [
+   "13.0",
+   "13.9",
+   "17.0",
+   "87.0"
+  ],
+  "answer": 0,
+  "explanation": "The base is b ≈ 0.8700, so each hour about 87.0% remains and the amount decreases by about 13.0%. The value 13.9 is the continuous rate −ln b, and 17.0 is the average drop in milligrams, not a percent.",
+  "passage": "The amount of caffeine C, in milligrams, in a person's bloodstream was measured every hour after drinking coffee.\n\nt (hours):  0      1      2      3      4      5     6\nC (mg):     180.0  156.6  136.2  118.5  103.1  89.7  78.1\n\nAn exponential regression of the form C = a·bᵗ is used to model the data."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "According to the exponential regression model, after how many hours will the amount of caffeine first fall to 50 milligrams?",
+  "choices": [
+   "4.6",
+   "5.0",
+   "7.7",
+   "9.2"
+  ],
+  "answer": 3,
+  "explanation": "Solve 179.96(0.8700)ᵗ = 50 (or intersect the model with C = 50): t ≈ 9.2 hours. Assuming a constant drop of about 17 mg per hour gives 7.7 hours.",
+  "passage": "The amount of caffeine C, in milligrams, in a person's bloodstream was measured every hour after drinking coffee.\n\nt (hours):  0      1      2      3      4      5     6\nC (mg):     180.0  156.6  136.2  118.5  103.1  89.7  78.1\n\nAn exponential regression of the form C = a·bᵗ is used to model the data."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "An investment of $5000 earns 4.2% annual interest compounded monthly. To the nearest hundredth of a year, how long will it take for the investment to grow to $8000?",
+  "choices": [
+   "0.95",
+   "11.21",
+   "11.42",
+   "14.29"
+  ],
+  "answer": 1,
+  "explanation": "Solve 5000(1 + 0.042/12)^(12t) = 8000: t = ln 1.6/(12 ln 1.0035) ≈ 11.21 years. Compounding annually instead gives 11.42; simple interest gives 14.29."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the positive solution of 2ˣ = x + 3 ?",
+  "choices": [
+   "−2.863",
+   "1.585",
+   "2.445",
+   "3.000"
+  ],
+  "answer": 2,
+  "explanation": "Graph y = 2ˣ and y = x + 3; they intersect at x ≈ −2.863 and x ≈ 2.445. The positive solution is 2.445. Ignoring the x term (2ˣ = 3) gives log₂ 3 ≈ 1.585."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the solution of log₂ x + log₂(x − 3) = 3 ?",
+  "choices": [
+   "−1.702",
+   "4.702",
+   "5.500",
+   "8.000"
+  ],
+  "answer": 1,
+  "explanation": "Combine: log₂[x(x − 3)] = 3, so x² − 3x − 8 = 0 and x = (3 ± √41)/2. Only x ≈ 4.702 is in the domain (x > 3); x ≈ −1.702 is extraneous. Writing log₂ x + log₂(x − 3) as log₂(2x − 3) gives 5.5."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "For a data set, the points (x, ln y) lie close to the line ln y = 0.35x + 1.2. Based on this line, what is the predicted value of y when x = 4 ?",
+  "choices": [
+   "2.600",
+   "4.866",
+   "13.464",
+   "398.107"
+  ],
+  "answer": 2,
+  "explanation": "ln y = 0.35(4) + 1.2 = 2.6, so y = e^2.6 ≈ 13.464. The value 2.6 is ln y, not y; using 10^2.6 uses the wrong base for ln."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The temperature of a cooling liquid, in degrees Celsius, is T(t) = 22 + 68(0.94)ᵗ, where t is in minutes. At what time t does the temperature reach 40°C?",
+  "choices": [
+   "8.576",
+   "12.255",
+   "13.106",
+   "21.481"
+  ],
+  "answer": 3,
+  "explanation": "Solve 22 + 68(0.94)ᵗ = 40: (0.94)ᵗ = 18/68, so t = ln(18/68)/ln 0.94 ≈ 21.481 minutes. Forgetting to subtract 22 first gives 8.576."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "A population is modeled by P(t) = 1200(1.5)^(t/8), where t is in years. By what percent does the population increase each year?",
+  "choices": [
+   "5.07",
+   "5.20",
+   "6.25",
+   "50.00"
+  ],
+  "answer": 1,
+  "explanation": "P(t) = 1200(1.5^(1/8))ᵗ ≈ 1200(1.0520)ᵗ, so the population grows by about 5.20% per year. Dividing 50% by 8 gives 6.25%, which ignores compounding; 50% is the growth over 8 years."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = ln(x + 2) and g(x) = eˣ − 1. What is the solution of f(g(x)) = 1.5 ?",
+  "choices": [
+   "0.500",
+   "1.248",
+   "1.500",
+   "3.482"
+  ],
+  "answer": 1,
+  "explanation": "f(g(x)) = ln(eˣ − 1 + 2) = ln(eˣ + 1) = 1.5, so eˣ = e^1.5 − 1 and x = ln(e^1.5 − 1) ≈ 1.248. Composing in the other order, g(f(x)) = x + 1, gives 0.5."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the solution of 5ˣ = 2·3^(x + 1) ?",
+  "choices": [
+   "−9.827",
+   "1.113",
+   "1.357",
+   "3.508"
+  ],
+  "answer": 3,
+  "explanation": "Take ln of both sides: x ln 5 = ln 2 + (x + 1) ln 3, so x(ln 5 − ln 3) = ln 6 and x = ln 6/ln(5/3) ≈ 3.508. Dropping the + 1 in the exponent gives ln 2/ln(5/3) ≈ 1.357."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "A bacteria population grows exponentially. It is 1500 at t = 0 hours and 2100 at t = 6 hours. What is the doubling time of the population, in hours?",
+  "choices": [
+   "2.060",
+   "8.571",
+   "12.360",
+   "15.000"
+  ],
+  "answer": 2,
+  "explanation": "P(t) = 1500(1.4)^(t/6), so doubling requires (1.4)^(t/6) = 2 and t = 6 ln 2/ln 1.4 ≈ 12.360 hours. A linear model (100 per hour) would take 15 hours to add 1500."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the solution of log₃ x + log₉ x = 4 ?",
+  "choices": [
+   "4.327",
+   "9.000",
+   "18.721",
+   "81.000"
+  ],
+  "answer": 2,
+  "explanation": "log₉ x = (log₃ x)/2, so (3/2)log₃ x = 4, log₃ x = 8/3 and x = 3^(8/3) ≈ 18.721. Treating log₉ x as 2 log₃ x gives 3^(4/3) ≈ 4.327."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The value of item A is a(t) = 500(1.06)ᵗ dollars and the value of item B is b(t) = 800 + 40t dollars, where t is a whole number of years. In what year t is the value of item A first greater than the value of item B?",
+  "choices": [
+   "8",
+   "19",
+   "20",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "Comparing values year by year (or graphing), a(19) ≈ 1513 < b(19) = 1560 and a(20) ≈ 1604 > b(20) = 1600, so the first year is 20. Comparing only the initial growth amounts (30 vs. 40 per year) wrongly suggests A never catches up."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The number of registered users of an app t months after launch is modeled by U(t) = 850 ln(t + 3). After how many months does the number of users reach 3000?",
+  "choices": [
+   "3.529",
+   "31.104",
+   "32.294",
+   "34.104"
+  ],
+  "answer": 1,
+  "explanation": "Solve 850 ln(t + 3) = 3000: ln(t + 3) ≈ 3.529, so t = e^3.529 − 3 ≈ 31.104 months. Forgetting to subtract 3 gives 34.104; 3.529 is the value of ln(t + 3), not t."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Which of the following is the solution set of ln x > 0.3x − 1 ?",
+  "choices": [
+   "0.417 < x < 11.464",
+   "0 < x < 0.417 or x > 11.464",
+   "x > 0.417",
+   "1 < x < 11.464"
+  ],
+  "answer": 0,
+  "explanation": "Graph y = ln x and y = 0.3x − 1; they intersect at x ≈ 0.417 and x ≈ 11.464, and ln x is above the line between them. For large x the linear function eventually exceeds the logarithm."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "The table shows the height y, in centimeters, of a plant x weeks after planting.\n\nx (weeks):  1    2    4    6    9    12\ny (cm):     3.1  4.6  6.6  7.4  8.6  9.1\n\nUsing a logarithmic regression of the form y = a + b ln x, what height is predicted at x = 20 weeks?",
+  "choices": [
+   "6.259",
+   "10.451",
+   "14.017",
+   "52.516"
+  ],
+  "answer": 1,
+  "explanation": "Logarithmic regression gives y ≈ 3.040 + 2.474 ln x, so y(20) ≈ 10.451 cm. A linear regression predicts 14.017, which keeps growing at a constant rate even though the data level off."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "An exponential function y = a·bˣ passes through the points (2, 7.5) and (5, 20.1). What is the value of y when x = 8 ?",
+  "choices": [
+   "32.700",
+   "53.868",
+   "144.366",
+   "386.902"
+  ],
+  "answer": 1,
+  "explanation": "b³ = 20.1/7.5 = 2.68, so going 3 more units multiplies by 2.68 again: y(8) = 20.1(2.68) ≈ 53.868. Using 2.68 as the factor per unit (instead of per 3 units) gives 20.1(2.68)³ ≈ 386.917; a linear model gives 32.700."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Account A has 2000(1.05)ᵗ dollars and account B has 2600(1.035)ᵗ dollars after t years. After how many whole years will account A first have more money than account B?",
+  "choices": [
+   "18",
+   "19",
+   "20",
+   "67"
+  ],
+  "answer": 1,
+  "explanation": "Solve 2000(1.05)ᵗ = 2600(1.035)ᵗ: t = ln 1.3/ln(1.05/1.035) ≈ 18.2. The first whole year after that is 19. Comparing first-year interest (100 vs. 91) and closing a $600 gap at $9 per year gives about 67, which ignores compounding."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A semi-log plot of data shows that the points (x, log₁₀ y) lie on the line through (2, 1.3) and (8, 2.5). If the data are modeled by y = a·bˣ, what is the value of b ?",
+  "choices": [
+   "0.200",
+   "1.221",
+   "1.585",
+   "7.943"
+  ],
+  "answer": 2,
+  "explanation": "The line has slope (2.5 − 1.3)/6 = 0.2 and intercept 0.9, so log₁₀ y = 0.2x + 0.9 and y = 10^0.9·(10^0.2)ˣ. Thus b = 10^0.2 ≈ 1.585. The slope 0.2 is log₁₀ b, not b; e^0.2 uses the wrong base."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "What is the solution of 2e^(0.4x) = ln(x² + 1) + 3 ?",
+  "choices": [
+   "1.014",
+   "1.369",
+   "2.150",
+   "2.500"
+  ],
+  "answer": 2,
+  "explanation": "Graph y = 2e^(0.4x) and y = ln(x² + 1) + 3; they intersect once, at x ≈ 2.150. Using the base-10 log key instead of ln gives 1.369; ignoring the ln term (2e^(0.4x) = 3) gives 1.014."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A patient receives a 200-milligram dose of a drug every 6 hours, starting at t = 0. The body eliminates 15% of the drug present each hour. How many milligrams are in the body just before the third dose (t = 12)?",
+  "choices": [
+   "56.897",
+   "75.430",
+   "103.878",
+   "303.878"
+  ],
+  "answer": 2,
+  "explanation": "The first dose has decayed for 12 hours and the second for 6 hours: 200(0.85)¹² + 200(0.85)⁶ ≈ 103.878 mg. Counting only the most recent dose gives 75.430."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "The function P(t) = 200·2^((t − 3)/5) can be written in the form P(t) = a·bᵗ. What is the value of a ?",
+  "choices": [
+   "25.000",
+   "131.951",
+   "200.000",
+   "303.143"
+  ],
+  "answer": 1,
+  "explanation": "P(t) = 200·2^(−3/5)·(2^(1/5))ᵗ, so a = 200·2^(−0.6) ≈ 131.951 (which is P(0)). The value 200 is P(3), not the initial value."
  }
 ]
