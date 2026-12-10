@@ -1549,5 +1549,481 @@
   "answer": 0,
   "explanation": "f′ < 0 where the graph falls, on −1 < x < 1, and f″ < 0 where the graph is concave down, for x < 0. Both hold on −1 < x < 0; on 0 < x < 1 the graph is falling but concave up.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"58.8\" y1=\"230.0\" x2=\"58.8\" y2=\"22.0\"/><line x1=\"108.4\" y1=\"230.0\" x2=\"108.4\" y2=\"22.0\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"22.0\"/><line x1=\"207.6\" y1=\"230.0\" x2=\"207.6\" y2=\"22.0\"/><line x1=\"257.2\" y1=\"230.0\" x2=\"257.2\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"209.2\" x2=\"282.0\" y2=\"209.2\"/><line x1=\"34.0\" y1=\"167.6\" x2=\"282.0\" y2=\"167.6\"/><line x1=\"34.0\" y1=\"126.0\" x2=\"282.0\" y2=\"126.0\"/><line x1=\"34.0\" y1=\"84.4\" x2=\"282.0\" y2=\"84.4\"/><line x1=\"34.0\" y1=\"42.8\" x2=\"282.0\" y2=\"42.8\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"126.0\" x2=\"290.0\" y2=\"126.0\"/><polygon points=\"294.0,126.0 286.0,122.0 286.0,130.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"14.0\"/><polygon points=\"158.0,10.0 154.0,18.0 162.0,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"58.8\" y=\"142.0\" text-anchor=\"middle\">-2</text><text x=\"108.4\" y=\"142.0\" text-anchor=\"middle\">-1</text><text x=\"207.6\" y=\"142.0\" text-anchor=\"middle\">1</text><text x=\"257.2\" y=\"142.0\" text-anchor=\"middle\">2</text><text x=\"153.0\" y=\"214.2\" text-anchor=\"end\">-2</text><text x=\"153.0\" y=\"172.6\" text-anchor=\"end\">-1</text><text x=\"153.0\" y=\"89.4\" text-anchor=\"end\">1</text><text x=\"153.0\" y=\"47.8\" text-anchor=\"end\">2</text><text x=\"153.0\" y=\"142.0\" text-anchor=\"end\">O</text><text x=\"292.0\" y=\"118.0\" font-style=\"italic\">x</text><text x=\"166.0\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"46.4,222.5 47.5,216.9 48.6,211.4 49.7,206.0 50.9,200.8 52.0,195.8 53.1,190.8 54.2,186.0 55.3,181.3 56.4,176.8 57.6,172.4 58.7,168.1 59.8,163.9 60.9,159.9 62.0,156.0 63.1,152.2 64.3,148.5 65.4,144.9 66.5,141.5 67.6,138.2 68.7,135.0 69.8,131.9 71.0,128.9 72.1,126.1 73.2,123.3 74.3,120.7 75.4,118.1 76.5,115.7 77.6,113.3 78.8,111.1 79.9,109.0 81.0,107.0 82.1,105.0 83.2,103.2 84.3,101.5 85.5,99.8 86.6,98.3 87.7,96.8 88.8,95.4 89.9,94.1 91.0,92.9 92.2,91.8 93.3,90.8 94.4,89.8 95.5,89.0 96.6,88.2 97.7,87.5 98.9,86.9 100.0,86.3 101.1,85.8 102.2,85.4 103.3,85.1 104.4,84.8 105.5,84.6 106.7,84.5 107.8,84.4 108.9,84.4 110.0,84.5 111.1,84.6 112.2,84.8 113.4,85.0 114.5,85.3 115.6,85.6 116.7,86.1 117.8,86.5 118.9,87.0 120.1,87.6 121.2,88.2 122.3,88.8 123.4,89.5 124.5,90.3 125.6,91.1 126.8,91.9 127.9,92.8 129.0,93.7 130.1,94.6 131.2,95.6 132.3,96.6 133.4,97.6 134.6,98.7 135.7,99.8 136.8,100.9 137.9,102.1 139.0,103.3 140.1,104.5 141.3,105.7 142.4,107.0 143.5,108.3 144.6,109.6 145.7,110.9 146.8,112.2 148.0,113.5 149.1,114.9 150.2,116.3 151.3,117.6 152.4,119.0 153.5,120.4 154.7,121.8 155.8,123.2 156.9,124.6 158.0,126.0 159.1,127.4 160.2,128.8 161.3,130.2 162.5,131.6 163.6,133.0 164.7,134.4 165.8,135.7 166.9,137.1 168.0,138.5 169.2,139.8 170.3,141.1 171.4,142.4 172.5,143.7 173.6,145.0 174.7,146.3 175.9,147.5 177.0,148.7 178.1,149.9 179.2,151.1 180.3,152.2 181.4,153.3 182.6,154.4 183.7,155.4 184.8,156.4 185.9,157.4 187.0,158.3 188.1,159.2 189.2,160.1 190.4,160.9 191.5,161.7 192.6,162.5 193.7,163.2 194.8,163.8 195.9,164.4 197.1,165.0 198.2,165.5 199.3,165.9 200.4,166.4 201.5,166.7 202.6,167.0 203.8,167.2 204.9,167.4 206.0,167.5 207.1,167.6 208.2,167.6 209.3,167.5 210.5,167.4 211.6,167.2 212.7,166.9 213.8,166.6 214.9,166.2 216.0,165.7 217.1,165.1 218.3,164.5 219.4,163.8 220.5,163.0 221.6,162.2 222.7,161.2 223.8,160.2 225.0,159.1 226.1,157.9 227.2,156.6 228.3,155.2 229.4,153.7 230.5,152.2 231.7,150.5 232.8,148.8 233.9,147.0 235.0,145.0 236.1,143.0 237.2,140.9 238.4,138.7 239.5,136.3 240.6,133.9 241.7,131.3 242.8,128.7 243.9,125.9 245.0,123.1 246.2,120.1 247.3,117.0 248.4,113.8 249.5,110.5 250.6,107.1 251.7,103.5 252.9,99.8 254.0,96.0 255.1,92.1 256.2,88.1 257.3,83.9 258.4,79.6 259.6,75.2 260.7,70.7 261.8,66.0 262.9,61.2 264.0,56.2 265.1,51.2 266.3,46.0 267.4,40.6 268.5,35.1 269.6,29.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"108.4\" cy=\"84.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"207.6\" cy=\"167.6\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"43.9\" y=\"38.6\" text-anchor=\"start\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "Using a left Riemann sum with the four subintervals indicated by the table, what is the approximation of ∫₀¹⁰ R(t) dt?",
+  "choices": [
+   "22",
+   "46",
+   "51",
+   "56"
+  ],
+  "answer": 3,
+  "explanation": "Left sum = 4(2) + 7(3) + 6(4) + 3(1) = 8 + 21 + 24 + 3 = 56. The subintervals have unequal widths, so each left-endpoint value must be multiplied by its own width; using right endpoints gives 46.",
+  "passage": "Water flows into a tank at a rate of R(t) liters per minute, where R is a continuous function of time t in minutes. Selected values of R(t) are shown below.\nt (minutes):          0    2    5    9    10\nR(t) (liters/minute): 4    7    6    3    2"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Using a trapezoidal sum with the four subintervals indicated by the table, what is the approximation of ∫₀¹⁰ R(t) dt?",
+  "choices": [
+   "46",
+   "51",
+   "56",
+   "102"
+  ],
+  "answer": 1,
+  "explanation": "Trapezoidal sum = (4 + 7)/2·2 + (7 + 6)/2·3 + (6 + 3)/2·4 + (3 + 2)/2·1 = 11 + 19.5 + 18 + 2.5 = 51, the average of the left and right sums. Forgetting the factor 1/2 doubles the result to 102.",
+  "passage": "Water flows into a tank at a rate of R(t) liters per minute, where R is a continuous function of time t in minutes. Selected values of R(t) are shown below.\nt (minutes):          0    2    5    9    10\nR(t) (liters/minute): 4    7    6    3    2"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Which of the following is the best interpretation of ∫₀¹⁰ R(t) dt in the context of the problem?",
+  "choices": [
+   "The amount of water, in liters, in the tank at time t = 10 minutes",
+   "The average rate, in liters per minute, at which water flows into the tank during the first 10 minutes",
+   "The total amount of water, in liters, that flows into the tank during the first 10 minutes",
+   "The rate, in liters per minute per minute, at which the flow rate changes over the first 10 minutes"
+  ],
+  "answer": 2,
+  "explanation": "Integrating a rate (liters per minute) over a time interval (minutes) gives an accumulated amount in liters: the water that enters during 0 ≤ t ≤ 10. It is not the amount in the tank, since the initial amount is unknown, and it is not an average rate unless divided by 10.",
+  "passage": "Water flows into a tank at a rate of R(t) liters per minute, where R is a continuous function of time t in minutes. Selected values of R(t) are shown below.\nt (minutes):          0    2    5    9    10\nR(t) (liters/minute): 4    7    6    3    2"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "What is the midpoint Riemann sum approximation of ∫₀⁴ x² dx using two subintervals of equal length?",
+  "choices": [
+   "16",
+   "20",
+   "64/3",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "Each subinterval has width 2 with midpoints 1 and 3, so the sum is 2(1² + 3²) = 20. The exact value is 64/3, which the midpoint sum slightly underestimates because x² is concave up."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The function f is decreasing and concave up on the interval [a, b]. The integral ∫ₐᵇ f(x) dx is approximated using the same number of equal subintervals by each of the methods below. Which approximation is guaranteed to be an overestimate?",
+  "choices": [
+   "The trapezoidal sum",
+   "The right Riemann sum",
+   "The midpoint Riemann sum",
+   "The average of the right Riemann sum and the midpoint Riemann sum"
+  ],
+  "answer": 0,
+  "explanation": "For a concave-up function, each trapezoid's top segment lies above the curve, so the trapezoidal sum overestimates. Since f is decreasing, right endpoints give the smallest values (an underestimate), and for concave-up functions the midpoint sum underestimates."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Which of the following definite integrals is equal to lim n→∞ of Σ (k = 1 to n) (3/n)(1 + 3k/n)²?",
+  "choices": [
+   "∫₁⁴ x² dx",
+   "∫₀³ x² dx",
+   "∫₀¹ (1 + 3x)² dx",
+   "3∫₁⁴ x² dx"
+  ],
+  "answer": 0,
+  "explanation": "With Δx = 3/n and xₖ = 1 + 3k/n, the right endpoints run from just above 1 to 4, so the limit is ∫₁⁴ x² dx = 21. Reading the start of the interval as 0 instead of 1 gives ∫₀³ x² dx."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "What is the value of lim n→∞ of Σ (k = 1 to n) (π/(2n))·cos(πk/(2n))?",
+  "choices": [
+   "0",
+   "2/π",
+   "1",
+   "π/2"
+  ],
+  "answer": 2,
+  "explanation": "This is a right Riemann sum for ∫₀^(π/2) cos x dx with Δx = π/(2n) and xₖ = πk/(2n). The integral equals sin(π/2) − sin 0 = 1."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "What is the value of ∫₁⁴ (3√x − 2) dx?",
+  "choices": [
+   "7",
+   "8",
+   "12",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "An antiderivative is 2x^(3/2) − 2x, so the integral is (16 − 8) − (2 − 2) = 8. Forgetting to integrate the constant −2 over the interval gives 14."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "What is the value of ∫₀^(π/3) sin x dx?",
+  "choices": [
+   "-1/2",
+   "1 − √3/2",
+   "1/2",
+   "√3/2"
+  ],
+  "answer": 2,
+  "explanation": "An antiderivative of sin x is −cos x, so the integral is −cos(π/3) + cos 0 = −1/2 + 1 = 1/2. Using +cos x as the antiderivative gives −1/2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is the value of ∫₀¹ x(x² + 1)³ dx?",
+  "choices": [
+   "15/8",
+   "15/4",
+   "4",
+   "15/2"
+  ],
+  "answer": 0,
+  "explanation": "Let u = x² + 1, du = 2x dx; the limits become u = 1 to u = 2, and the integral is (1/2)∫₁² u³ du = (1/8)(16 − 1) = 15/8. Omitting the factor 1/2 gives 15/4."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Which of the following is ∫ 2x/(x² + 9) dx?",
+  "choices": [
+   "(1/3)arctan(x/3) + C",
+   "2ln(x² + 9) + C",
+   "x²·ln(x² + 9) + C",
+   "ln(x² + 9) + C"
+  ],
+  "answer": 3,
+  "explanation": "The numerator 2x is the derivative of the denominator, so with u = x² + 9 the integral is ∫ du/u = ln(x² + 9) + C. The arctangent form applies to 1/(x² + 9), without the factor 2x."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "Which of the following is ∫ 1/(x² + 4x + 5) dx?",
+  "choices": [
+   "ln(x² + 4x + 5) + C",
+   "(1/2)arctan((x + 2)/2) + C",
+   "−1/(x² + 4x + 5) + C",
+   "arctan(x + 2) + C"
+  ],
+  "answer": 3,
+  "explanation": "Complete the square: x² + 4x + 5 = (x + 2)² + 1, so the integral is arctan(x + 2) + C. The logarithm form would require the numerator to be the derivative 2x + 4."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "Which of the following is ∫ (x² + 1)/x dx, for x > 0?",
+  "choices": [
+   "(x³/3 + x)/(x²/2) + C",
+   "x²/2 − 1/x² + C",
+   "x²/2 + ln x + C",
+   "2x + ln x + C"
+  ],
+  "answer": 2,
+  "explanation": "Divide first: (x² + 1)/x = x + 1/x, whose antiderivative is x²/2 + ln x + C. Integrating the numerator and denominator separately is not a valid rule."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is the value of ∫₀^(ln 2) eˣ/(1 + eˣ) dx?",
+  "choices": [
+   "ln(3/2)",
+   "1/2",
+   "ln 2",
+   "ln 3"
+  ],
+  "answer": 0,
+  "explanation": "With u = 1 + eˣ, the integral is ∫₂³ du/u = ln 3 − ln 2 = ln(3/2). Forgetting to change the lower limit from x = 0 to u = 2 (or to subtract ln 2) gives ln 3."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "What is the value of ∫₀¹ x²/(x + 1) dx?",
+  "choices": [
+   "ln 2 − 1/2",
+   "1/2",
+   "ln 2",
+   "3/2 − ln 2"
+  ],
+  "answer": 0,
+  "explanation": "Long division gives x²/(x + 1) = x − 1 + 1/(x + 1), so the integral is [x²/2 − x + ln(x + 1)] from 0 to 1 = 1/2 − 1 + ln 2 = ln 2 − 1/2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "If F(x) = ∫₁^(x²) √(1 + t³) dt, which of the following is F′(x)?",
+  "choices": [
+   "√(1 + x⁶)",
+   "2x√(1 + x³)",
+   "√(1 + x⁶) − √2",
+   "2x√(1 + x⁶)"
+  ],
+  "answer": 3,
+  "explanation": "By the Fundamental Theorem of Calculus and the chain rule, F′(x) = √(1 + (x²)³)·2x = 2x√(1 + x⁶). Omitting the factor 2x, the derivative of the upper limit, is the most common error."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "For x > 0, let g(x) = ∫ₓ^(2x) (1/t) dt. Which of the following is g′(x)?",
+  "choices": [
+   "0",
+   "1/(2x)",
+   "1/x",
+   "3/x"
+  ],
+  "answer": 0,
+  "explanation": "By the Fundamental Theorem with both limits variable, g′(x) = (1/(2x))·2 − 1/x = 1/x − 1/x = 0. Indeed g(x) = ln(2x) − ln x = ln 2 is constant."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "If ∫₀⁵ f(x) dx = 8 and ∫₃⁵ f(x) dx = −2, what is the value of ∫₀³ (2f(x) + 1) dx?",
+  "choices": [
+   "15",
+   "20",
+   "23",
+   "26"
+  ],
+  "answer": 2,
+  "explanation": "∫₀³ f = ∫₀⁵ f − ∫₃⁵ f = 8 − (−2) = 10, so ∫₀³ (2f(x) + 1) dx = 2(10) + 3 = 23. Treating 8 + (−2) = 6 as ∫₀³ f gives 15, and dropping the integral of 1 gives 20."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "If ∫₁⁴ g(x) dx = 6, what is the value of ∫₄¹ 3g(x) dx?",
+  "choices": [
+   "-18",
+   "-6",
+   "2",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "Reversing the limits changes the sign, and the constant factor 3 can be pulled out: ∫₄¹ 3g(x) dx = −3∫₁⁴ g(x) dx = −18."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "Which of the following is ∫ (4x³ − 6/x²) dx?",
+  "choices": [
+   "x⁴ − 6/x + C",
+   "x⁴ + 6/x + C",
+   "x⁴ + 12/x³ + C",
+   "12x² + 12/x³ + C"
+  ],
+  "answer": 1,
+  "explanation": "Write −6/x² as −6x^(−2), whose antiderivative is −6x^(−1)/(−1) = 6/x. Together with x⁴ this gives x⁴ + 6/x + C; the expression 12x² + 12/x³ is the derivative, not an antiderivative."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "What is the value of g(4)?",
+  "choices": [
+   "-2",
+   "-1",
+   "0",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "g(4) = ∫₀⁴ f(t) dt: the triangle on [0, 2] contributes −2, and on [2, 4] the regions below and above the axis (each of area 1) cancel. So g(4) = −2.",
+  "passage": "The graph of the continuous function f on the closed interval [−4, 6] consists of a semicircle and three line segments, as shown. Let g(x) = ∫₀ˣ f(t) dt.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"50.5\" y1=\"170.0\" x2=\"50.5\" y2=\"22.0\"/><line x1=\"78.0\" y1=\"170.0\" x2=\"78.0\" y2=\"22.0\"/><line x1=\"105.5\" y1=\"170.0\" x2=\"105.5\" y2=\"22.0\"/><line x1=\"133.0\" y1=\"170.0\" x2=\"133.0\" y2=\"22.0\"/><line x1=\"160.5\" y1=\"170.0\" x2=\"160.5\" y2=\"22.0\"/><line x1=\"188.0\" y1=\"170.0\" x2=\"188.0\" y2=\"22.0\"/><line x1=\"215.5\" y1=\"170.0\" x2=\"215.5\" y2=\"22.0\"/><line x1=\"243.0\" y1=\"170.0\" x2=\"243.0\" y2=\"22.0\"/><line x1=\"270.5\" y1=\"170.0\" x2=\"270.5\" y2=\"22.0\"/><line x1=\"298.0\" y1=\"170.0\" x2=\"298.0\" y2=\"22.0\"/><line x1=\"325.5\" y1=\"170.0\" x2=\"325.5\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"153.6\" x2=\"342.0\" y2=\"153.6\"/><line x1=\"34.0\" y1=\"126.1\" x2=\"342.0\" y2=\"126.1\"/><line x1=\"34.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\"/><line x1=\"34.0\" y1=\"71.3\" x2=\"342.0\" y2=\"71.3\"/><line x1=\"34.0\" y1=\"43.9\" x2=\"342.0\" y2=\"43.9\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"98.7\" x2=\"350.0\" y2=\"98.7\"/><polygon points=\"354.0,98.7 346.0,94.7 346.0,102.7\" fill=\"#222\" stroke=\"none\"/><line x1=\"160.5\" y1=\"170.0\" x2=\"160.5\" y2=\"14.0\"/><polygon points=\"160.5,10.0 156.5,18.0 164.5,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"50.5\" y=\"114.7\" text-anchor=\"middle\">-4</text><text x=\"78.0\" y=\"114.7\" text-anchor=\"middle\">-3</text><text x=\"105.5\" y=\"114.7\" text-anchor=\"middle\">-2</text><text x=\"133.0\" y=\"114.7\" text-anchor=\"middle\">-1</text><text x=\"188.0\" y=\"114.7\" text-anchor=\"middle\">1</text><text x=\"215.5\" y=\"114.7\" text-anchor=\"middle\">2</text><text x=\"243.0\" y=\"114.7\" text-anchor=\"middle\">3</text><text x=\"270.5\" y=\"114.7\" text-anchor=\"middle\">4</text><text x=\"298.0\" y=\"114.7\" text-anchor=\"middle\">5</text><text x=\"325.5\" y=\"114.7\" text-anchor=\"middle\">6</text><text x=\"155.5\" y=\"158.6\" text-anchor=\"end\">-2</text><text x=\"155.5\" y=\"131.1\" text-anchor=\"end\">-1</text><text x=\"155.5\" y=\"76.3\" text-anchor=\"end\">1</text><text x=\"155.5\" y=\"48.9\" text-anchor=\"end\">2</text><text x=\"155.5\" y=\"114.7\" text-anchor=\"end\">O</text><text x=\"352.0\" y=\"90.7\" font-style=\"italic\">x</text><text x=\"168.5\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"50.5,98.7 51.0,91.7 51.4,88.8 51.9,86.6 52.3,84.7 52.8,83.1 53.2,81.6 53.7,80.3 54.2,79.1 54.6,77.9 55.1,76.8 55.5,75.8 56.0,74.8 56.5,73.9 56.9,73.0 57.4,72.2 57.8,71.4 58.3,70.6 58.7,69.9 59.2,69.1 59.7,68.4 60.1,67.8 60.6,67.1 61.0,66.5 61.5,65.9 62.0,65.3 62.4,64.7 62.9,64.1 63.3,63.5 63.8,63.0 64.2,62.5 64.7,62.0 65.2,61.5 65.6,61.0 66.1,60.5 66.5,60.0 67.0,59.6 67.5,59.2 67.9,58.7 68.4,58.3 68.8,57.9 69.3,57.5 69.8,57.1 70.2,56.7 70.7,56.3 71.1,56.0 71.6,55.6 72.0,55.2 72.5,54.9 73.0,54.5 73.4,54.2 73.9,53.9 74.3,53.6 74.8,53.3 75.2,53.0 75.7,52.7 76.2,52.4 76.6,52.1 77.1,51.8 77.5,51.5 78.0,51.3 78.5,51.0 78.9,50.8 79.4,50.5 79.8,50.3 80.3,50.0 80.8,49.8 81.2,49.6 81.7,49.3 82.1,49.1 82.6,48.9 83.0,48.7 83.5,48.5 84.0,48.3 84.4,48.1 84.9,47.9 85.3,47.7 85.8,47.6 86.2,47.4 86.7,47.2 87.2,47.1 87.6,46.9 88.1,46.7 88.5,46.6 89.0,46.5 89.5,46.3 89.9,46.2 90.4,46.0 90.8,45.9 91.3,45.8 91.8,45.7 92.2,45.6 92.7,45.4 93.1,45.3 93.6,45.2 94.0,45.1 94.5,45.0 95.0,44.9 95.4,44.9 95.9,44.8 96.3,44.7 96.8,44.6 97.2,44.5 97.7,44.5 98.2,44.4 98.6,44.4 99.1,44.3 99.5,44.2 100.0,44.2 100.5,44.2 100.9,44.1 101.4,44.1 101.8,44.0 102.3,44.0 102.8,44.0 103.2,44.0 103.7,44.0 104.1,43.9 104.6,43.9 105.0,43.9 105.5,43.9 106.0,43.9 106.4,43.9 106.9,43.9 107.3,44.0 107.8,44.0 108.2,44.0 108.7,44.0 109.2,44.0 109.6,44.1 110.1,44.1 110.5,44.2 111.0,44.2 111.5,44.2 111.9,44.3 112.4,44.4 112.8,44.4 113.3,44.5 113.7,44.5 114.2,44.6 114.7,44.7 115.1,44.8 115.6,44.9 116.0,44.9 116.5,45.0 117.0,45.1 117.4,45.2 117.9,45.3 118.3,45.4 118.8,45.6 119.2,45.7 119.7,45.8 120.2,45.9 120.6,46.0 121.1,46.2 121.5,46.3 122.0,46.5 122.5,46.6 122.9,46.7 123.4,46.9 123.8,47.1 124.3,47.2 124.8,47.4 125.2,47.6 125.7,47.7 126.1,47.9 126.6,48.1 127.0,48.3 127.5,48.5 128.0,48.7 128.4,48.9 128.9,49.1 129.3,49.3 129.8,49.6 130.2,49.8 130.7,50.0 131.2,50.3 131.6,50.5 132.1,50.8 132.5,51.0 133.0,51.3 133.5,51.5 133.9,51.8 134.4,52.1 134.8,52.4 135.3,52.7 135.8,53.0 136.2,53.3 136.7,53.6 137.1,53.9 137.6,54.2 138.0,54.5 138.5,54.9 139.0,55.2 139.4,55.6 139.9,56.0 140.3,56.3 140.8,56.7 141.2,57.1 141.7,57.5 142.2,57.9 142.6,58.3 143.1,58.7 143.5,59.2 144.0,59.6 144.5,60.0 144.9,60.5 145.4,61.0 145.8,61.5 146.3,62.0 146.8,62.5 147.2,63.0 147.7,63.5 148.1,64.1 148.6,64.7 149.0,65.3 149.5,65.9 150.0,66.5 150.4,67.1 150.9,67.8 151.3,68.4 151.8,69.1 152.2,69.9 152.7,70.6 153.2,71.4 153.6,72.2 154.1,73.0 154.5,73.9 155.0,74.8 155.5,75.8 155.9,76.8 156.4,77.9 156.8,79.1 157.3,80.3 157.8,81.6 158.2,83.1 158.7,84.7 159.1,86.6 159.6,88.8 160.0,91.7 160.5,98.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"160.5,98.7 215.5,153.6 270.5,43.9 325.5,43.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.5\" cy=\"98.7\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"325.5\" cy=\"43.9\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"281.5\" y=\"35.7\" text-anchor=\"end\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "At what value of x on the closed interval [−4, 6] does g attain its absolute minimum?",
+  "choices": [
+   "x = −4",
+   "x = 0",
+   "x = 2",
+   "x = 3"
+  ],
+  "answer": 0,
+  "explanation": "g′ = f, so candidates are x = −4, x = 3 (where f changes from negative to positive), and x = 6. g(−4) = −∫₋₄⁰ f = −2π ≈ −6.28, g(3) = −3, and g(6) = 2, so the minimum is at x = −4. The relative minimum at x = 3 is not the absolute minimum.",
+  "passage": "The graph of the continuous function f on the closed interval [−4, 6] consists of a semicircle and three line segments, as shown. Let g(x) = ∫₀ˣ f(t) dt.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"50.5\" y1=\"170.0\" x2=\"50.5\" y2=\"22.0\"/><line x1=\"78.0\" y1=\"170.0\" x2=\"78.0\" y2=\"22.0\"/><line x1=\"105.5\" y1=\"170.0\" x2=\"105.5\" y2=\"22.0\"/><line x1=\"133.0\" y1=\"170.0\" x2=\"133.0\" y2=\"22.0\"/><line x1=\"160.5\" y1=\"170.0\" x2=\"160.5\" y2=\"22.0\"/><line x1=\"188.0\" y1=\"170.0\" x2=\"188.0\" y2=\"22.0\"/><line x1=\"215.5\" y1=\"170.0\" x2=\"215.5\" y2=\"22.0\"/><line x1=\"243.0\" y1=\"170.0\" x2=\"243.0\" y2=\"22.0\"/><line x1=\"270.5\" y1=\"170.0\" x2=\"270.5\" y2=\"22.0\"/><line x1=\"298.0\" y1=\"170.0\" x2=\"298.0\" y2=\"22.0\"/><line x1=\"325.5\" y1=\"170.0\" x2=\"325.5\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"153.6\" x2=\"342.0\" y2=\"153.6\"/><line x1=\"34.0\" y1=\"126.1\" x2=\"342.0\" y2=\"126.1\"/><line x1=\"34.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\"/><line x1=\"34.0\" y1=\"71.3\" x2=\"342.0\" y2=\"71.3\"/><line x1=\"34.0\" y1=\"43.9\" x2=\"342.0\" y2=\"43.9\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"98.7\" x2=\"350.0\" y2=\"98.7\"/><polygon points=\"354.0,98.7 346.0,94.7 346.0,102.7\" fill=\"#222\" stroke=\"none\"/><line x1=\"160.5\" y1=\"170.0\" x2=\"160.5\" y2=\"14.0\"/><polygon points=\"160.5,10.0 156.5,18.0 164.5,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"50.5\" y=\"114.7\" text-anchor=\"middle\">-4</text><text x=\"78.0\" y=\"114.7\" text-anchor=\"middle\">-3</text><text x=\"105.5\" y=\"114.7\" text-anchor=\"middle\">-2</text><text x=\"133.0\" y=\"114.7\" text-anchor=\"middle\">-1</text><text x=\"188.0\" y=\"114.7\" text-anchor=\"middle\">1</text><text x=\"215.5\" y=\"114.7\" text-anchor=\"middle\">2</text><text x=\"243.0\" y=\"114.7\" text-anchor=\"middle\">3</text><text x=\"270.5\" y=\"114.7\" text-anchor=\"middle\">4</text><text x=\"298.0\" y=\"114.7\" text-anchor=\"middle\">5</text><text x=\"325.5\" y=\"114.7\" text-anchor=\"middle\">6</text><text x=\"155.5\" y=\"158.6\" text-anchor=\"end\">-2</text><text x=\"155.5\" y=\"131.1\" text-anchor=\"end\">-1</text><text x=\"155.5\" y=\"76.3\" text-anchor=\"end\">1</text><text x=\"155.5\" y=\"48.9\" text-anchor=\"end\">2</text><text x=\"155.5\" y=\"114.7\" text-anchor=\"end\">O</text><text x=\"352.0\" y=\"90.7\" font-style=\"italic\">x</text><text x=\"168.5\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"50.5,98.7 51.0,91.7 51.4,88.8 51.9,86.6 52.3,84.7 52.8,83.1 53.2,81.6 53.7,80.3 54.2,79.1 54.6,77.9 55.1,76.8 55.5,75.8 56.0,74.8 56.5,73.9 56.9,73.0 57.4,72.2 57.8,71.4 58.3,70.6 58.7,69.9 59.2,69.1 59.7,68.4 60.1,67.8 60.6,67.1 61.0,66.5 61.5,65.9 62.0,65.3 62.4,64.7 62.9,64.1 63.3,63.5 63.8,63.0 64.2,62.5 64.7,62.0 65.2,61.5 65.6,61.0 66.1,60.5 66.5,60.0 67.0,59.6 67.5,59.2 67.9,58.7 68.4,58.3 68.8,57.9 69.3,57.5 69.8,57.1 70.2,56.7 70.7,56.3 71.1,56.0 71.6,55.6 72.0,55.2 72.5,54.9 73.0,54.5 73.4,54.2 73.9,53.9 74.3,53.6 74.8,53.3 75.2,53.0 75.7,52.7 76.2,52.4 76.6,52.1 77.1,51.8 77.5,51.5 78.0,51.3 78.5,51.0 78.9,50.8 79.4,50.5 79.8,50.3 80.3,50.0 80.8,49.8 81.2,49.6 81.7,49.3 82.1,49.1 82.6,48.9 83.0,48.7 83.5,48.5 84.0,48.3 84.4,48.1 84.9,47.9 85.3,47.7 85.8,47.6 86.2,47.4 86.7,47.2 87.2,47.1 87.6,46.9 88.1,46.7 88.5,46.6 89.0,46.5 89.5,46.3 89.9,46.2 90.4,46.0 90.8,45.9 91.3,45.8 91.8,45.7 92.2,45.6 92.7,45.4 93.1,45.3 93.6,45.2 94.0,45.1 94.5,45.0 95.0,44.9 95.4,44.9 95.9,44.8 96.3,44.7 96.8,44.6 97.2,44.5 97.7,44.5 98.2,44.4 98.6,44.4 99.1,44.3 99.5,44.2 100.0,44.2 100.5,44.2 100.9,44.1 101.4,44.1 101.8,44.0 102.3,44.0 102.8,44.0 103.2,44.0 103.7,44.0 104.1,43.9 104.6,43.9 105.0,43.9 105.5,43.9 106.0,43.9 106.4,43.9 106.9,43.9 107.3,44.0 107.8,44.0 108.2,44.0 108.7,44.0 109.2,44.0 109.6,44.1 110.1,44.1 110.5,44.2 111.0,44.2 111.5,44.2 111.9,44.3 112.4,44.4 112.8,44.4 113.3,44.5 113.7,44.5 114.2,44.6 114.7,44.7 115.1,44.8 115.6,44.9 116.0,44.9 116.5,45.0 117.0,45.1 117.4,45.2 117.9,45.3 118.3,45.4 118.8,45.6 119.2,45.7 119.7,45.8 120.2,45.9 120.6,46.0 121.1,46.2 121.5,46.3 122.0,46.5 122.5,46.6 122.9,46.7 123.4,46.9 123.8,47.1 124.3,47.2 124.8,47.4 125.2,47.6 125.7,47.7 126.1,47.9 126.6,48.1 127.0,48.3 127.5,48.5 128.0,48.7 128.4,48.9 128.9,49.1 129.3,49.3 129.8,49.6 130.2,49.8 130.7,50.0 131.2,50.3 131.6,50.5 132.1,50.8 132.5,51.0 133.0,51.3 133.5,51.5 133.9,51.8 134.4,52.1 134.8,52.4 135.3,52.7 135.8,53.0 136.2,53.3 136.7,53.6 137.1,53.9 137.6,54.2 138.0,54.5 138.5,54.9 139.0,55.2 139.4,55.6 139.9,56.0 140.3,56.3 140.8,56.7 141.2,57.1 141.7,57.5 142.2,57.9 142.6,58.3 143.1,58.7 143.5,59.2 144.0,59.6 144.5,60.0 144.9,60.5 145.4,61.0 145.8,61.5 146.3,62.0 146.8,62.5 147.2,63.0 147.7,63.5 148.1,64.1 148.6,64.7 149.0,65.3 149.5,65.9 150.0,66.5 150.4,67.1 150.9,67.8 151.3,68.4 151.8,69.1 152.2,69.9 152.7,70.6 153.2,71.4 153.6,72.2 154.1,73.0 154.5,73.9 155.0,74.8 155.5,75.8 155.9,76.8 156.4,77.9 156.8,79.1 157.3,80.3 157.8,81.6 158.2,83.1 158.7,84.7 159.1,86.6 159.6,88.8 160.0,91.7 160.5,98.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"160.5,98.7 215.5,153.6 270.5,43.9 325.5,43.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.5\" cy=\"98.7\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"325.5\" cy=\"43.9\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"281.5\" y=\"35.7\" text-anchor=\"end\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "On which interval is g both increasing and concave down?",
+  "choices": [
+   "−4 < x < −2",
+   "0 < x < 2",
+   "3 < x < 4",
+   "−2 < x < 0"
+  ],
+  "answer": 3,
+  "explanation": "g increases where g′ = f > 0, on (−4, 0) and (3, 6), and g is concave down where f is decreasing, on (−2, 2). Both hold on −2 < x < 0; on (0, 2) g is concave down but decreasing.",
+  "passage": "The graph of the continuous function f on the closed interval [−4, 6] consists of a semicircle and three line segments, as shown. Let g(x) = ∫₀ˣ f(t) dt.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"50.5\" y1=\"170.0\" x2=\"50.5\" y2=\"22.0\"/><line x1=\"78.0\" y1=\"170.0\" x2=\"78.0\" y2=\"22.0\"/><line x1=\"105.5\" y1=\"170.0\" x2=\"105.5\" y2=\"22.0\"/><line x1=\"133.0\" y1=\"170.0\" x2=\"133.0\" y2=\"22.0\"/><line x1=\"160.5\" y1=\"170.0\" x2=\"160.5\" y2=\"22.0\"/><line x1=\"188.0\" y1=\"170.0\" x2=\"188.0\" y2=\"22.0\"/><line x1=\"215.5\" y1=\"170.0\" x2=\"215.5\" y2=\"22.0\"/><line x1=\"243.0\" y1=\"170.0\" x2=\"243.0\" y2=\"22.0\"/><line x1=\"270.5\" y1=\"170.0\" x2=\"270.5\" y2=\"22.0\"/><line x1=\"298.0\" y1=\"170.0\" x2=\"298.0\" y2=\"22.0\"/><line x1=\"325.5\" y1=\"170.0\" x2=\"325.5\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"153.6\" x2=\"342.0\" y2=\"153.6\"/><line x1=\"34.0\" y1=\"126.1\" x2=\"342.0\" y2=\"126.1\"/><line x1=\"34.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\"/><line x1=\"34.0\" y1=\"71.3\" x2=\"342.0\" y2=\"71.3\"/><line x1=\"34.0\" y1=\"43.9\" x2=\"342.0\" y2=\"43.9\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"98.7\" x2=\"350.0\" y2=\"98.7\"/><polygon points=\"354.0,98.7 346.0,94.7 346.0,102.7\" fill=\"#222\" stroke=\"none\"/><line x1=\"160.5\" y1=\"170.0\" x2=\"160.5\" y2=\"14.0\"/><polygon points=\"160.5,10.0 156.5,18.0 164.5,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"50.5\" y=\"114.7\" text-anchor=\"middle\">-4</text><text x=\"78.0\" y=\"114.7\" text-anchor=\"middle\">-3</text><text x=\"105.5\" y=\"114.7\" text-anchor=\"middle\">-2</text><text x=\"133.0\" y=\"114.7\" text-anchor=\"middle\">-1</text><text x=\"188.0\" y=\"114.7\" text-anchor=\"middle\">1</text><text x=\"215.5\" y=\"114.7\" text-anchor=\"middle\">2</text><text x=\"243.0\" y=\"114.7\" text-anchor=\"middle\">3</text><text x=\"270.5\" y=\"114.7\" text-anchor=\"middle\">4</text><text x=\"298.0\" y=\"114.7\" text-anchor=\"middle\">5</text><text x=\"325.5\" y=\"114.7\" text-anchor=\"middle\">6</text><text x=\"155.5\" y=\"158.6\" text-anchor=\"end\">-2</text><text x=\"155.5\" y=\"131.1\" text-anchor=\"end\">-1</text><text x=\"155.5\" y=\"76.3\" text-anchor=\"end\">1</text><text x=\"155.5\" y=\"48.9\" text-anchor=\"end\">2</text><text x=\"155.5\" y=\"114.7\" text-anchor=\"end\">O</text><text x=\"352.0\" y=\"90.7\" font-style=\"italic\">x</text><text x=\"168.5\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"50.5,98.7 51.0,91.7 51.4,88.8 51.9,86.6 52.3,84.7 52.8,83.1 53.2,81.6 53.7,80.3 54.2,79.1 54.6,77.9 55.1,76.8 55.5,75.8 56.0,74.8 56.5,73.9 56.9,73.0 57.4,72.2 57.8,71.4 58.3,70.6 58.7,69.9 59.2,69.1 59.7,68.4 60.1,67.8 60.6,67.1 61.0,66.5 61.5,65.9 62.0,65.3 62.4,64.7 62.9,64.1 63.3,63.5 63.8,63.0 64.2,62.5 64.7,62.0 65.2,61.5 65.6,61.0 66.1,60.5 66.5,60.0 67.0,59.6 67.5,59.2 67.9,58.7 68.4,58.3 68.8,57.9 69.3,57.5 69.8,57.1 70.2,56.7 70.7,56.3 71.1,56.0 71.6,55.6 72.0,55.2 72.5,54.9 73.0,54.5 73.4,54.2 73.9,53.9 74.3,53.6 74.8,53.3 75.2,53.0 75.7,52.7 76.2,52.4 76.6,52.1 77.1,51.8 77.5,51.5 78.0,51.3 78.5,51.0 78.9,50.8 79.4,50.5 79.8,50.3 80.3,50.0 80.8,49.8 81.2,49.6 81.7,49.3 82.1,49.1 82.6,48.9 83.0,48.7 83.5,48.5 84.0,48.3 84.4,48.1 84.9,47.9 85.3,47.7 85.8,47.6 86.2,47.4 86.7,47.2 87.2,47.1 87.6,46.9 88.1,46.7 88.5,46.6 89.0,46.5 89.5,46.3 89.9,46.2 90.4,46.0 90.8,45.9 91.3,45.8 91.8,45.7 92.2,45.6 92.7,45.4 93.1,45.3 93.6,45.2 94.0,45.1 94.5,45.0 95.0,44.9 95.4,44.9 95.9,44.8 96.3,44.7 96.8,44.6 97.2,44.5 97.7,44.5 98.2,44.4 98.6,44.4 99.1,44.3 99.5,44.2 100.0,44.2 100.5,44.2 100.9,44.1 101.4,44.1 101.8,44.0 102.3,44.0 102.8,44.0 103.2,44.0 103.7,44.0 104.1,43.9 104.6,43.9 105.0,43.9 105.5,43.9 106.0,43.9 106.4,43.9 106.9,43.9 107.3,44.0 107.8,44.0 108.2,44.0 108.7,44.0 109.2,44.0 109.6,44.1 110.1,44.1 110.5,44.2 111.0,44.2 111.5,44.2 111.9,44.3 112.4,44.4 112.8,44.4 113.3,44.5 113.7,44.5 114.2,44.6 114.7,44.7 115.1,44.8 115.6,44.9 116.0,44.9 116.5,45.0 117.0,45.1 117.4,45.2 117.9,45.3 118.3,45.4 118.8,45.6 119.2,45.7 119.7,45.8 120.2,45.9 120.6,46.0 121.1,46.2 121.5,46.3 122.0,46.5 122.5,46.6 122.9,46.7 123.4,46.9 123.8,47.1 124.3,47.2 124.8,47.4 125.2,47.6 125.7,47.7 126.1,47.9 126.6,48.1 127.0,48.3 127.5,48.5 128.0,48.7 128.4,48.9 128.9,49.1 129.3,49.3 129.8,49.6 130.2,49.8 130.7,50.0 131.2,50.3 131.6,50.5 132.1,50.8 132.5,51.0 133.0,51.3 133.5,51.5 133.9,51.8 134.4,52.1 134.8,52.4 135.3,52.7 135.8,53.0 136.2,53.3 136.7,53.6 137.1,53.9 137.6,54.2 138.0,54.5 138.5,54.9 139.0,55.2 139.4,55.6 139.9,56.0 140.3,56.3 140.8,56.7 141.2,57.1 141.7,57.5 142.2,57.9 142.6,58.3 143.1,58.7 143.5,59.2 144.0,59.6 144.5,60.0 144.9,60.5 145.4,61.0 145.8,61.5 146.3,62.0 146.8,62.5 147.2,63.0 147.7,63.5 148.1,64.1 148.6,64.7 149.0,65.3 149.5,65.9 150.0,66.5 150.4,67.1 150.9,67.8 151.3,68.4 151.8,69.1 152.2,69.9 152.7,70.6 153.2,71.4 153.6,72.2 154.1,73.0 154.5,73.9 155.0,74.8 155.5,75.8 155.9,76.8 156.4,77.9 156.8,79.1 157.3,80.3 157.8,81.6 158.2,83.1 158.7,84.7 159.1,86.6 159.6,88.8 160.0,91.7 160.5,98.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"160.5,98.7 215.5,153.6 270.5,43.9 325.5,43.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.5\" cy=\"98.7\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"325.5\" cy=\"43.9\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"281.5\" y=\"35.7\" text-anchor=\"end\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The graph of the continuous function f on the closed interval [−4, 6] consists of a semicircle and three line segments, as shown. What is the value of ∫₋₄⁶ f(x) dx?",
+  "choices": [
+   "2π − 2",
+   "2π",
+   "2π + 2",
+   "2π + 4"
+  ],
+  "answer": 2,
+  "explanation": "The semicircle of radius 2 has area 2π above the axis. On [0, 2] the triangle has area 2 below the axis, on [2, 4] the pieces cancel, and on [4, 6] the rectangle has area 4. Total: 2π − 2 + 0 + 4 = 2π + 2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"50.5\" y1=\"170.0\" x2=\"50.5\" y2=\"22.0\"/><line x1=\"78.0\" y1=\"170.0\" x2=\"78.0\" y2=\"22.0\"/><line x1=\"105.5\" y1=\"170.0\" x2=\"105.5\" y2=\"22.0\"/><line x1=\"133.0\" y1=\"170.0\" x2=\"133.0\" y2=\"22.0\"/><line x1=\"160.5\" y1=\"170.0\" x2=\"160.5\" y2=\"22.0\"/><line x1=\"188.0\" y1=\"170.0\" x2=\"188.0\" y2=\"22.0\"/><line x1=\"215.5\" y1=\"170.0\" x2=\"215.5\" y2=\"22.0\"/><line x1=\"243.0\" y1=\"170.0\" x2=\"243.0\" y2=\"22.0\"/><line x1=\"270.5\" y1=\"170.0\" x2=\"270.5\" y2=\"22.0\"/><line x1=\"298.0\" y1=\"170.0\" x2=\"298.0\" y2=\"22.0\"/><line x1=\"325.5\" y1=\"170.0\" x2=\"325.5\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"153.6\" x2=\"342.0\" y2=\"153.6\"/><line x1=\"34.0\" y1=\"126.1\" x2=\"342.0\" y2=\"126.1\"/><line x1=\"34.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\"/><line x1=\"34.0\" y1=\"71.3\" x2=\"342.0\" y2=\"71.3\"/><line x1=\"34.0\" y1=\"43.9\" x2=\"342.0\" y2=\"43.9\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"98.7\" x2=\"350.0\" y2=\"98.7\"/><polygon points=\"354.0,98.7 346.0,94.7 346.0,102.7\" fill=\"#222\" stroke=\"none\"/><line x1=\"160.5\" y1=\"170.0\" x2=\"160.5\" y2=\"14.0\"/><polygon points=\"160.5,10.0 156.5,18.0 164.5,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"50.5\" y=\"114.7\" text-anchor=\"middle\">-4</text><text x=\"78.0\" y=\"114.7\" text-anchor=\"middle\">-3</text><text x=\"105.5\" y=\"114.7\" text-anchor=\"middle\">-2</text><text x=\"133.0\" y=\"114.7\" text-anchor=\"middle\">-1</text><text x=\"188.0\" y=\"114.7\" text-anchor=\"middle\">1</text><text x=\"215.5\" y=\"114.7\" text-anchor=\"middle\">2</text><text x=\"243.0\" y=\"114.7\" text-anchor=\"middle\">3</text><text x=\"270.5\" y=\"114.7\" text-anchor=\"middle\">4</text><text x=\"298.0\" y=\"114.7\" text-anchor=\"middle\">5</text><text x=\"325.5\" y=\"114.7\" text-anchor=\"middle\">6</text><text x=\"155.5\" y=\"158.6\" text-anchor=\"end\">-2</text><text x=\"155.5\" y=\"131.1\" text-anchor=\"end\">-1</text><text x=\"155.5\" y=\"76.3\" text-anchor=\"end\">1</text><text x=\"155.5\" y=\"48.9\" text-anchor=\"end\">2</text><text x=\"155.5\" y=\"114.7\" text-anchor=\"end\">O</text><text x=\"352.0\" y=\"90.7\" font-style=\"italic\">x</text><text x=\"168.5\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"50.5,98.7 51.0,91.7 51.4,88.8 51.9,86.6 52.3,84.7 52.8,83.1 53.2,81.6 53.7,80.3 54.2,79.1 54.6,77.9 55.1,76.8 55.5,75.8 56.0,74.8 56.5,73.9 56.9,73.0 57.4,72.2 57.8,71.4 58.3,70.6 58.7,69.9 59.2,69.1 59.7,68.4 60.1,67.8 60.6,67.1 61.0,66.5 61.5,65.9 62.0,65.3 62.4,64.7 62.9,64.1 63.3,63.5 63.8,63.0 64.2,62.5 64.7,62.0 65.2,61.5 65.6,61.0 66.1,60.5 66.5,60.0 67.0,59.6 67.5,59.2 67.9,58.7 68.4,58.3 68.8,57.9 69.3,57.5 69.8,57.1 70.2,56.7 70.7,56.3 71.1,56.0 71.6,55.6 72.0,55.2 72.5,54.9 73.0,54.5 73.4,54.2 73.9,53.9 74.3,53.6 74.8,53.3 75.2,53.0 75.7,52.7 76.2,52.4 76.6,52.1 77.1,51.8 77.5,51.5 78.0,51.3 78.5,51.0 78.9,50.8 79.4,50.5 79.8,50.3 80.3,50.0 80.8,49.8 81.2,49.6 81.7,49.3 82.1,49.1 82.6,48.9 83.0,48.7 83.5,48.5 84.0,48.3 84.4,48.1 84.9,47.9 85.3,47.7 85.8,47.6 86.2,47.4 86.7,47.2 87.2,47.1 87.6,46.9 88.1,46.7 88.5,46.6 89.0,46.5 89.5,46.3 89.9,46.2 90.4,46.0 90.8,45.9 91.3,45.8 91.8,45.7 92.2,45.6 92.7,45.4 93.1,45.3 93.6,45.2 94.0,45.1 94.5,45.0 95.0,44.9 95.4,44.9 95.9,44.8 96.3,44.7 96.8,44.6 97.2,44.5 97.7,44.5 98.2,44.4 98.6,44.4 99.1,44.3 99.5,44.2 100.0,44.2 100.5,44.2 100.9,44.1 101.4,44.1 101.8,44.0 102.3,44.0 102.8,44.0 103.2,44.0 103.7,44.0 104.1,43.9 104.6,43.9 105.0,43.9 105.5,43.9 106.0,43.9 106.4,43.9 106.9,43.9 107.3,44.0 107.8,44.0 108.2,44.0 108.7,44.0 109.2,44.0 109.6,44.1 110.1,44.1 110.5,44.2 111.0,44.2 111.5,44.2 111.9,44.3 112.4,44.4 112.8,44.4 113.3,44.5 113.7,44.5 114.2,44.6 114.7,44.7 115.1,44.8 115.6,44.9 116.0,44.9 116.5,45.0 117.0,45.1 117.4,45.2 117.9,45.3 118.3,45.4 118.8,45.6 119.2,45.7 119.7,45.8 120.2,45.9 120.6,46.0 121.1,46.2 121.5,46.3 122.0,46.5 122.5,46.6 122.9,46.7 123.4,46.9 123.8,47.1 124.3,47.2 124.8,47.4 125.2,47.6 125.7,47.7 126.1,47.9 126.6,48.1 127.0,48.3 127.5,48.5 128.0,48.7 128.4,48.9 128.9,49.1 129.3,49.3 129.8,49.6 130.2,49.8 130.7,50.0 131.2,50.3 131.6,50.5 132.1,50.8 132.5,51.0 133.0,51.3 133.5,51.5 133.9,51.8 134.4,52.1 134.8,52.4 135.3,52.7 135.8,53.0 136.2,53.3 136.7,53.6 137.1,53.9 137.6,54.2 138.0,54.5 138.5,54.9 139.0,55.2 139.4,55.6 139.9,56.0 140.3,56.3 140.8,56.7 141.2,57.1 141.7,57.5 142.2,57.9 142.6,58.3 143.1,58.7 143.5,59.2 144.0,59.6 144.5,60.0 144.9,60.5 145.4,61.0 145.8,61.5 146.3,62.0 146.8,62.5 147.2,63.0 147.7,63.5 148.1,64.1 148.6,64.7 149.0,65.3 149.5,65.9 150.0,66.5 150.4,67.1 150.9,67.8 151.3,68.4 151.8,69.1 152.2,69.9 152.7,70.6 153.2,71.4 153.6,72.2 154.1,73.0 154.5,73.9 155.0,74.8 155.5,75.8 155.9,76.8 156.4,77.9 156.8,79.1 157.3,80.3 157.8,81.6 158.2,83.1 158.7,84.7 159.1,86.6 159.6,88.8 160.0,91.7 160.5,98.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"160.5,98.7 215.5,153.6 270.5,43.9 325.5,43.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.5\" cy=\"98.7\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"325.5\" cy=\"43.9\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"281.5\" y=\"35.7\" text-anchor=\"end\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is the value of f(6)?",
+  "choices": [
+   "5",
+   "7",
+   "9",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "f(6) = f(2) + ∫₂⁶ f′(x) dx. The rectangle on [2, 4] contributes 4, and on [4, 6] the triangles above and below the axis cancel, so f(6) = 5 + 4 = 9.",
+  "passage": "The function f is differentiable on [0, 6], and f(2) = 5. The graph of f′, the derivative of f, consists of three line segments, as shown.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"320\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"52.9\" y1=\"180.0\" x2=\"52.9\" y2=\"22.0\"/><line x1=\"90.6\" y1=\"180.0\" x2=\"90.6\" y2=\"22.0\"/><line x1=\"128.4\" y1=\"180.0\" x2=\"128.4\" y2=\"22.0\"/><line x1=\"166.1\" y1=\"180.0\" x2=\"166.1\" y2=\"22.0\"/><line x1=\"203.9\" y1=\"180.0\" x2=\"203.9\" y2=\"22.0\"/><line x1=\"241.6\" y1=\"180.0\" x2=\"241.6\" y2=\"22.0\"/><line x1=\"279.4\" y1=\"180.0\" x2=\"279.4\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"162.4\" x2=\"302.0\" y2=\"162.4\"/><line x1=\"34.0\" y1=\"133.2\" x2=\"302.0\" y2=\"133.2\"/><line x1=\"34.0\" y1=\"103.9\" x2=\"302.0\" y2=\"103.9\"/><line x1=\"34.0\" y1=\"74.7\" x2=\"302.0\" y2=\"74.7\"/><line x1=\"34.0\" y1=\"45.4\" x2=\"302.0\" y2=\"45.4\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"103.9\" x2=\"310.0\" y2=\"103.9\"/><polygon points=\"314.0,103.9 306.0,99.9 306.0,107.9\" fill=\"#222\" stroke=\"none\"/><line x1=\"52.9\" y1=\"180.0\" x2=\"52.9\" y2=\"14.0\"/><polygon points=\"52.9,10.0 48.9,18.0 56.9,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"90.6\" y=\"119.9\" text-anchor=\"middle\">1</text><text x=\"128.4\" y=\"119.9\" text-anchor=\"middle\">2</text><text x=\"166.1\" y=\"119.9\" text-anchor=\"middle\">3</text><text x=\"203.9\" y=\"119.9\" text-anchor=\"middle\">4</text><text x=\"241.6\" y=\"119.9\" text-anchor=\"middle\">5</text><text x=\"279.4\" y=\"119.9\" text-anchor=\"middle\">6</text><text x=\"47.9\" y=\"167.4\" text-anchor=\"end\">-2</text><text x=\"47.9\" y=\"138.2\" text-anchor=\"end\">-1</text><text x=\"47.9\" y=\"79.7\" text-anchor=\"end\">1</text><text x=\"47.9\" y=\"50.4\" text-anchor=\"end\">2</text><text x=\"47.9\" y=\"119.9\" text-anchor=\"end\">O</text><text x=\"312.0\" y=\"95.9\" font-style=\"italic\">x</text><text x=\"60.9\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"52.9,162.4 128.4,45.4 203.9,45.4 279.4,162.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"52.9\" cy=\"162.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"279.4\" cy=\"162.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"166.1\" y=\"35.2\" text-anchor=\"middle\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f′(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "What is the absolute maximum value of f on the closed interval [0, 6]?",
+  "choices": [
+   "5",
+   "9",
+   "10",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "f′ changes from positive to negative only at x = 5, so the candidates are x = 0, 5, 6. f(0) = 5 − ∫₀² f′ = 5 − 0 = 5, f(5) = 5 + 4 + 1 = 10, and f(6) = 9, so the maximum is 10.",
+  "passage": "The function f is differentiable on [0, 6], and f(2) = 5. The graph of f′, the derivative of f, consists of three line segments, as shown.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"320\" height=\"210\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"52.9\" y1=\"180.0\" x2=\"52.9\" y2=\"22.0\"/><line x1=\"90.6\" y1=\"180.0\" x2=\"90.6\" y2=\"22.0\"/><line x1=\"128.4\" y1=\"180.0\" x2=\"128.4\" y2=\"22.0\"/><line x1=\"166.1\" y1=\"180.0\" x2=\"166.1\" y2=\"22.0\"/><line x1=\"203.9\" y1=\"180.0\" x2=\"203.9\" y2=\"22.0\"/><line x1=\"241.6\" y1=\"180.0\" x2=\"241.6\" y2=\"22.0\"/><line x1=\"279.4\" y1=\"180.0\" x2=\"279.4\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"162.4\" x2=\"302.0\" y2=\"162.4\"/><line x1=\"34.0\" y1=\"133.2\" x2=\"302.0\" y2=\"133.2\"/><line x1=\"34.0\" y1=\"103.9\" x2=\"302.0\" y2=\"103.9\"/><line x1=\"34.0\" y1=\"74.7\" x2=\"302.0\" y2=\"74.7\"/><line x1=\"34.0\" y1=\"45.4\" x2=\"302.0\" y2=\"45.4\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"103.9\" x2=\"310.0\" y2=\"103.9\"/><polygon points=\"314.0,103.9 306.0,99.9 306.0,107.9\" fill=\"#222\" stroke=\"none\"/><line x1=\"52.9\" y1=\"180.0\" x2=\"52.9\" y2=\"14.0\"/><polygon points=\"52.9,10.0 48.9,18.0 56.9,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"90.6\" y=\"119.9\" text-anchor=\"middle\">1</text><text x=\"128.4\" y=\"119.9\" text-anchor=\"middle\">2</text><text x=\"166.1\" y=\"119.9\" text-anchor=\"middle\">3</text><text x=\"203.9\" y=\"119.9\" text-anchor=\"middle\">4</text><text x=\"241.6\" y=\"119.9\" text-anchor=\"middle\">5</text><text x=\"279.4\" y=\"119.9\" text-anchor=\"middle\">6</text><text x=\"47.9\" y=\"167.4\" text-anchor=\"end\">-2</text><text x=\"47.9\" y=\"138.2\" text-anchor=\"end\">-1</text><text x=\"47.9\" y=\"79.7\" text-anchor=\"end\">1</text><text x=\"47.9\" y=\"50.4\" text-anchor=\"end\">2</text><text x=\"47.9\" y=\"119.9\" text-anchor=\"end\">O</text><text x=\"312.0\" y=\"95.9\" font-style=\"italic\">x</text><text x=\"60.9\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"52.9,162.4 128.4,45.4 203.9,45.4 279.4,162.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"52.9\" cy=\"162.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"279.4\" cy=\"162.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"166.1\" y=\"35.2\" text-anchor=\"middle\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f′(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is the value of ∫₋₃³ (x⁵ − 4x³ + 2) dx?",
+  "choices": [
+   "0",
+   "6",
+   "12",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "x⁵ and −4x³ are odd functions, so their integrals over [−3, 3] are 0; the remaining term gives ∫₋₃³ 2 dx = 12. Concluding that the whole integral is 0 overlooks the even constant term."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "What is the value of ∫₀³ |x² − 1| dx?",
+  "choices": [
+   "6",
+   "20/3",
+   "22/3",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "x² − 1 is negative on [0, 1] and positive on [1, 3]. So the integral is ∫₀¹ (1 − x²) dx + ∫₁³ (x² − 1) dx = 2/3 + 20/3 = 22/3. Ignoring the absolute value gives 6."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is the value of ∫₁ᵉ (ln x)²/x dx?",
+  "choices": [
+   "1/3",
+   "1/2",
+   "e/3",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Let u = ln x, du = dx/x; the limits become 0 to 1, so the integral is ∫₀¹ u² du = 1/3."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "Which of the following is ∫ sin(3x) dx?",
+  "choices": [
+   "(1/3)cos(3x) + C",
+   "−(1/3)cos(3x) + C",
+   "−3cos(3x) + C",
+   "−cos(3x) + C"
+  ],
+  "answer": 1,
+  "explanation": "With u = 3x, du = 3 dx, so ∫ sin(3x) dx = (1/3)∫ sin u du = −(1/3)cos(3x) + C. Multiplying by 3 instead of dividing gives −3cos(3x)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "What is the value of ∫₁² x√(x − 1) dx?",
+  "choices": [
+   "2/5",
+   "2/3",
+   "16/15",
+   "4/3"
+  ],
+  "answer": 2,
+  "explanation": "Let u = x − 1, so x = u + 1 and the limits become 0 and 1: ∫₀¹ (u + 1)√u du = ∫₀¹ (u^(3/2) + u^(1/2)) du = 2/5 + 2/3 = 16/15. Forgetting to rewrite x in terms of u leaves only one of these terms."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "Which of the following is a right Riemann sum approximation of ∫₂⁶ ln x dx using four subintervals of equal length?",
+  "choices": [
+   "ln 2 + ln 3 + ln 4 + ln 5",
+   "2(ln 3 + ln 4 + ln 5 + ln 6)",
+   "(1/4)(ln 3 + ln 4 + ln 5 + ln 6)",
+   "ln 3 + ln 4 + ln 5 + ln 6"
+  ],
+  "answer": 3,
+  "explanation": "Each subinterval has width (6 − 2)/4 = 1, and right endpoints are 3, 4, 5, 6, so the sum is 1·(ln 3 + ln 4 + ln 5 + ln 6). Using 2, 3, 4, 5 gives the left Riemann sum."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Let F(x) = ∫₀ˣ (t² − 4t + 3) dt. At what value of x does F have a relative maximum?",
+  "choices": [
+   "x = 0",
+   "x = 1",
+   "x = 2",
+   "x = 3"
+  ],
+  "answer": 1,
+  "explanation": "By the Fundamental Theorem, F′(x) = x² − 4x + 3 = (x − 1)(x − 3), which changes from positive to negative at x = 1. At x = 3, F′ changes from negative to positive, giving a relative minimum."
  }
 ]

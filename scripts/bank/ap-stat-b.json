@@ -1,0 +1,1998 @@
+[
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which pair of hypotheses did the newspaper test?",
+  "choices": [
+   "H₀: p̂ = 0.60 versus Hₐ: p̂ > 0.60, where p̂ is the proportion of sampled residents who support the expansion",
+   "H₀: p = 0.655 versus Hₐ: p > 0.655, where p is the proportion of all city residents who support the expansion",
+   "H₀: p > 0.60 versus Hₐ: p = 0.60, where p is the proportion of all city residents who support the expansion",
+   "H₀: p = 0.60 versus Hₐ: p > 0.60, where p is the proportion of all city residents who support the expansion"
+  ],
+  "answer": 3,
+  "explanation": "Hypotheses are statements about the population parameter, with the claimed value 0.60 in the null hypothesis and the council member's claim of 'more than 60%' as the alternative. The sample proportion 0.655 is a statistic, not a hypothesized value.",
+  "passage": "A city council member claims that more than 60% of the city's residents support expanding the downtown bike lanes. A local newspaper selected a random sample of 400 residents, and 262 of them said they support the expansion. The newspaper tested the council member's claim; the calculator output is shown below.\n\n1-PropZTest\nprop > 0.6\nz = 2.2454\np = 0.0124\np̂ = 0.6550\nn = 400"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which is a correct interpretation of the p-value of 0.0124?",
+  "choices": [
+   "Assuming 60% of all city residents support the expansion, there is a 0.0124 probability of getting a sample proportion of 0.655 or greater in a random sample of 400 residents.",
+   "There is a 0.0124 probability that 60% of all city residents support the expansion.",
+   "There is a 0.0124 probability that the council member's claim is wrong.",
+   "Assuming more than 60% of all city residents support the expansion, there is a 0.0124 probability of getting a sample proportion of 0.655 or greater."
+  ],
+  "answer": 0,
+  "explanation": "A p-value is computed assuming the null hypothesis (p = 0.60) is true and gives the probability of a result at least as extreme as the one observed, in the direction of the alternative. It is not the probability that either hypothesis is true.",
+  "passage": "A city council member claims that more than 60% of the city's residents support expanding the downtown bike lanes. A local newspaper selected a random sample of 400 residents, and 262 of them said they support the expansion. The newspaper tested the council member's claim; the calculator output is shown below.\n\n1-PropZTest\nprop > 0.6\nz = 2.2454\np = 0.0124\np̂ = 0.6550\nn = 400"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Suppose the newspaper had decided in advance to use a significance level of α = 0.01. Which statement is correct?",
+  "choices": [
+   "The newspaper would reject H₀, so it could have made a Type I error.",
+   "The newspaper would fail to reject H₀, so it could have made a Type I error.",
+   "The newspaper would reject H₀, so it could have made a Type II error.",
+   "The newspaper would fail to reject H₀, so it could have made a Type II error."
+  ],
+  "answer": 3,
+  "explanation": "Because the p-value 0.0124 is greater than 0.01, the newspaper would fail to reject H₀. The only error possible after failing to reject a null hypothesis is a Type II error: failing to detect that more than 60% support the expansion when that is actually true.",
+  "passage": "A city council member claims that more than 60% of the city's residents support expanding the downtown bike lanes. A local newspaper selected a random sample of 400 residents, and 262 of them said they support the expansion. The newspaper tested the council member's claim; the calculator output is shown below.\n\n1-PropZTest\nprop > 0.6\nz = 2.2454\np = 0.0124\np̂ = 0.6550\nn = 400"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "If there were no association between type of trip and main activity in the population of visitors, what is the expected count of day-trip visitors whose main activity is hiking?",
+  "choices": [
+   "40",
+   "48",
+   "52",
+   "56"
+  ],
+  "answer": 3,
+  "explanation": "The expected count is (row total)(column total)/(table total) = (140)(100)/250 = 56. The observed count, 48, is smaller than the count expected under no association.",
+  "passage": "A park service selected a random sample of 250 visitors to a national park. Each visitor was classified by type of trip and by the main activity he or she did in the park. The results are shown in the table.\n\n                Hiking   Scenic drive   Water activities   Total\nDay trip           48         62               30            140\nOvernight          52         28               30            110\nTotal             100         90               60            250\n\nA chi-square test gave χ² = 9.54 and p-value = 0.0085."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement correctly identifies the test and its degrees of freedom?",
+  "choices": [
+   "A chi-square test for independence with 2 degrees of freedom",
+   "A chi-square test for homogeneity with 2 degrees of freedom",
+   "A chi-square test for independence with 5 degrees of freedom",
+   "A chi-square test for homogeneity with 6 degrees of freedom"
+  ],
+  "answer": 0,
+  "explanation": "One random sample was classified on two categorical variables, so this is a test for independence (a test for homogeneity uses separate samples or treatment groups). The degrees of freedom are (2 − 1)(3 − 1) = 2.",
+  "passage": "A park service selected a random sample of 250 visitors to a national park. Each visitor was classified by type of trip and by the main activity he or she did in the park. The results are shown in the table.\n\n                Hiking   Scenic drive   Water activities   Total\nDay trip           48         62               30            140\nOvernight          52         28               30            110\nTotal             100         90               60            250\n\nA chi-square test gave χ² = 9.54 and p-value = 0.0085."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which statement best describes the result of the test and the largest source of the association?",
+  "choices": [
+   "At α = 0.05 there is convincing evidence of an association; the largest contribution to χ² comes from day-trip visitors whose main activity was hiking, who were fewer than expected.",
+   "At α = 0.05 there is convincing evidence of an association; the largest contribution to χ² comes from overnight visitors whose main activity was hiking, who were more than expected.",
+   "At α = 0.05 there is not convincing evidence of an association, because no single cell's contribution to χ² exceeds 3.84.",
+   "At α = 0.05 there is convincing evidence of an association; the largest contribution to χ² comes from overnight visitors whose main activity was a scenic drive, who were fewer than expected."
+  ],
+  "answer": 3,
+  "explanation": "The p-value 0.0085 is below 0.05. Overnight/scenic drive has observed 28 versus expected (110)(90)/250 = 39.6, a contribution of (28 − 39.6)²/39.6 ≈ 3.40, the largest of the six cells.",
+  "passage": "A park service selected a random sample of 250 visitors to a national park. Each visitor was classified by type of trip and by the main activity he or she did in the park. The results are shown in the table.\n\n                Hiking   Scenic drive   Water activities   Total\nDay trip           48         62               30            140\nOvernight          52         28               30            110\nTotal             100         90               60            250\n\nA chi-square test gave χ² = 9.54 and p-value = 0.0085."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which is a correct interpretation of the interval?",
+  "choices": [
+   "We are 95% confident that the interval from 0.014 to 0.301 captures the difference (tutoring minus online) in the true pass rates for students like these.",
+   "There is a 95% probability that the pass rate for the tutoring program is between 0.014 and 0.301.",
+   "About 95% of tutoring students passed the retest at a rate 0.014 to 0.301 higher than online students.",
+   "We are 95% confident that the difference in the sample pass rates is between 0.014 and 0.301."
+  ],
+  "answer": 0,
+  "explanation": "A confidence interval estimates a parameter, here p_T − p_O. The difference in sample proportions (0.158) is known exactly and is the center of the interval, not something to estimate.",
+  "passage": "To compare two support programs, a school district recruited 180 volunteer ninth-graders who had failed a mathematics placement test. The students were randomly assigned to an after-school tutoring program (96 students) or a self-paced online program (84 students). At the end of the semester, 62 of the tutoring students and 41 of the online students passed a retest. Let p_T and p_O be the true pass rates for the tutoring and online programs.\n\n2-PropZInt (95%)\n(0.0143, 0.3012)\np̂₁ = 0.6458   n₁ = 96\np̂₂ = 0.4881   n₂ = 84"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Based on the interval, which conclusion is best supported?",
+  "choices": [
+   "There is not convincing evidence of a difference, because the interval is wider than 0.20.",
+   "There is convincing evidence that the online program produces a higher pass rate, because the lower endpoint is close to 0.",
+   "No conclusion can be drawn, because the two groups have different sizes.",
+   "There is convincing evidence that the tutoring program produces a higher pass rate, because every value in the interval is positive."
+  ],
+  "answer": 3,
+  "explanation": "All plausible values of p_T − p_O are positive, so 0 (no difference) is not plausible. Unequal group sizes do not prevent a valid two-sample comparison.",
+  "passage": "To compare two support programs, a school district recruited 180 volunteer ninth-graders who had failed a mathematics placement test. The students were randomly assigned to an after-school tutoring program (96 students) or a self-paced online program (84 students). At the end of the semester, 62 of the tutoring students and 41 of the online students passed a retest. Let p_T and p_O be the true pass rates for the tutoring and online programs.\n\n2-PropZInt (95%)\n(0.0143, 0.3012)\np̂₁ = 0.6458   n₁ = 96\np̂₂ = 0.4881   n₂ = 84"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "To which group of students can the district's conclusion about the programs be generalized, and what kind of conclusion is justified?",
+  "choices": [
+   "To students like those in the study; a cause-and-effect conclusion is justified because the students were randomly assigned to programs.",
+   "To all ninth-graders who failed the placement test; a cause-and-effect conclusion is justified because the students were randomly assigned to programs.",
+   "To students like those in the study; only an association can be concluded because the students were volunteers.",
+   "To all ninth-graders in the district; a cause-and-effect conclusion is justified because the sample size is large."
+  ],
+  "answer": 0,
+  "explanation": "Random assignment allows a cause-and-effect conclusion, but because the students were volunteers rather than a random sample, results apply only to students similar to those in the study. Volunteering limits generalization, not the causal conclusion.",
+  "passage": "To compare two support programs, a school district recruited 180 volunteer ninth-graders who had failed a mathematics placement test. The students were randomly assigned to an after-school tutoring program (96 students) or a self-paced online program (84 students). At the end of the semester, 62 of the tutoring students and 41 of the online students passed a retest. Let p_T and p_O be the true pass rates for the tutoring and online programs.\n\n2-PropZInt (95%)\n(0.0143, 0.3012)\np̂₁ = 0.6458   n₁ = 96\np̂₂ = 0.4881   n₂ = 84"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A random sample of 1,250 adult residents of a state was used to construct a 95% confidence interval of (0.412, 0.466) for the proportion of the state's adults who hold a valid passport. Which is the correct interpretation of the interval?",
+  "choices": [
+   "About 95% of the adults in the state hold a valid passport at a rate between 0.412 and 0.466.",
+   "There is a 95% chance that the proportion of the 1,250 sampled adults with a passport is between 0.412 and 0.466.",
+   "95% of all random samples of 1,250 adults would have a sample proportion between 0.412 and 0.466.",
+   "We are 95% confident that the interval from 0.412 to 0.466 captures the proportion of all adults in the state who hold a valid passport."
+  ],
+  "answer": 3,
+  "explanation": "The interval estimates the population proportion of all adults in the state. The sample proportion is known exactly (it is the midpoint, 0.439), and other samples' proportions would vary around the true value, not necessarily within this interval."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A researcher reports a 90% confidence interval for the proportion of a county's households that compost food scraps. What does the phrase \"90% confident\" mean?",
+  "choices": [
+   "If many random samples of the same size were taken and an interval were constructed from each in the same way, about 90% of the intervals would capture the true proportion.",
+   "There is a 90% probability that the true proportion lies inside this particular interval.",
+   "About 90% of the county's households have a composting rate inside the interval.",
+   "If the study were repeated many times, about 90% of the sample proportions would fall inside this interval."
+  ],
+  "answer": 0,
+  "explanation": "The confidence level describes the long-run capture rate of the method. Once an interval is computed, it either captures the fixed parameter or it does not."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a random sample of 520 teenagers in a large city, 182 said they have a part-time job. Which of the following is a 95% confidence interval for the proportion of all teenagers in the city who have a part-time job?",
+  "choices": [
+   "(0.296, 0.404)",
+   "(0.309, 0.391)",
+   "(0.316, 0.384)",
+   "(0.348, 0.352)"
+  ],
+  "answer": 1,
+  "explanation": "p̂ = 182/520 = 0.35 and SE = √(0.35·0.65/520) ≈ 0.0209, so the interval is 0.35 ± 1.96(0.0209). The narrower and wider intervals use the 90% and 99% critical values."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A news article reports that a 95% confidence interval for the proportion of a state's voters who favor a new transit tax is (0.538, 0.602). What are the sample proportion and the margin of error?",
+  "choices": [
+   "p̂ = 0.570 and margin of error = 0.064",
+   "p̂ = 0.538 and margin of error = 0.064",
+   "p̂ = 0.570 and margin of error = 0.032",
+   "p̂ = 0.602 and margin of error = 0.032"
+  ],
+  "answer": 2,
+  "explanation": "The interval is p̂ ± ME, so p̂ is the midpoint (0.538 + 0.602)/2 = 0.570 and ME is half the width, (0.602 − 0.538)/2 = 0.032."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school board wants to estimate the proportion of parents in its district who favor a later school start time. It wants a 95% confidence interval with a margin of error of at most 0.03 and has no preliminary estimate of the proportion. What is the smallest sample size that will guarantee this?",
+  "choices": [
+   "752",
+   "1067",
+   "1068",
+   "1844"
+  ],
+  "answer": 2,
+  "explanation": "Using p̂ = 0.5 (the most conservative guess), n ≥ (1.96/0.03)²(0.5)(0.5) ≈ 1067.1. Sample sizes are always rounded up, so n = 1068; rounding down to 1067 would give a margin of error slightly above 0.03."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A pilot study suggested that about 12% of a city's restaurants would fail a surprise food-safety inspection. The health department wants a 99% confidence interval for the true proportion with a margin of error no greater than 0.02. Using the pilot estimate, what is the minimum sample size?",
+  "choices": [
+   "264",
+   "1015",
+   "1752",
+   "4147"
+  ],
+  "answer": 2,
+  "explanation": "n ≥ (2.576/0.02)²(0.12)(0.88) ≈ 1751.6, which rounds up to 1752. Using 0.5 instead of the pilot estimate gives a much larger sample than necessary, and 1.96 is the critical value for 95%, not 99%."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A pollster computes a 95% confidence interval for the proportion of a city's residents who use public transit at least once a week. If she uses the same sample data to compute a 99% confidence interval instead, how will the new interval compare with the original?",
+  "choices": [
+   "It will be narrower, because a higher confidence level means a more precise estimate.",
+   "It will be the same width but centered at a different value.",
+   "It will be wider, because the sample proportion will be larger.",
+   "It will be wider, because a larger critical value is needed."
+  ],
+  "answer": 3,
+  "explanation": "Higher confidence requires a larger critical value (2.576 instead of 1.96), so the margin of error grows; the sample proportion and center of the interval do not change."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A survey of 600 randomly selected customers produced a 95% confidence interval for a proportion with a margin of error of about 0.04. Assuming the sample proportion stays about the same, approximately how many customers would be needed to produce a 95% interval with a margin of error of about 0.02?",
+  "choices": [
+   "849",
+   "1200",
+   "2400",
+   "4800"
+  ],
+  "answer": 2,
+  "explanation": "The margin of error is proportional to 1/√n, so halving it requires multiplying n by 4: 4(600) = 2,400. Doubling n only reduces the margin of error by a factor of √2."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A student selects a random sample of 40 of the 1,200 students at her school and finds that 6 of them commute by bicycle. She wants to use these data to construct a one-sample z interval for the proportion of all students at the school who commute by bicycle. Which condition for this procedure is NOT met?",
+  "choices": [
+   "The numbers of successes and failures in the sample are both at least 10.",
+   "The sample is a random sample from the population of interest.",
+   "The sample size is no more than 10% of the population size.",
+   "The population distribution of commute types is approximately normal."
+  ],
+  "answer": 0,
+  "explanation": "There are only 6 successes, fewer than 10, so the sampling distribution of p̂ may not be approximately normal. The sample was random and 40 ≤ 0.10(1,200); a normal population is not a condition for proportions."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A manufacturer of light-emitting diodes (LEDs) states that no more than 3% of its LEDs are defective. A quality inspector suspects that the defect rate is higher and will test the claim using a random sample of LEDs. Which pair of hypotheses should the inspector use, where p is the proportion of all the manufacturer's LEDs that are defective?",
+  "choices": [
+   "H₀: p = 0.03 versus Hₐ: p < 0.03",
+   "H₀: p = 0.03 versus Hₐ: p ≠ 0.03",
+   "H₀: p = 0.03 versus Hₐ: p > 0.03",
+   "H₀: p > 0.03 versus Hₐ: p = 0.03"
+  ],
+  "answer": 2,
+  "explanation": "The null hypothesis states the claimed value, and the alternative reflects the inspector's suspicion that the defect rate is higher than 3%. The equality always belongs in H₀."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Historically, 25% of a museum's visitors have bought something in the gift shop. After the shop was redesigned, a random sample of 480 visitors included 138 who made a purchase. What is the value of the test statistic for testing H₀: p = 0.25 versus Hₐ: p > 0.25?",
+  "choices": [
+   "0.09",
+   "1.82",
+   "1.90",
+   "4.38"
+  ],
+  "answer": 2,
+  "explanation": "p̂ = 138/480 = 0.2875. In a significance test, the standard deviation of p̂ uses the null value: z = (0.2875 − 0.25)/√(0.25·0.75/480) ≈ 1.90. Using p̂ in the standard error gives 1.82, which is the formula for an interval, not a test."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A biologist tests H₀: p = 0.40 versus Hₐ: p ≠ 0.40, where p is the proportion of frogs in a wetland that carry a certain fungus. Using a random sample, the test statistic is z = −2.14. What is the p-value?",
+  "choices": [
+   "0.0162",
+   "0.0324",
+   "0.9676",
+   "0.9838"
+  ],
+  "answer": 1,
+  "explanation": "For a two-sided test, the p-value is 2P(Z ≤ −2.14) = 2(0.0162) ≈ 0.0324. The one-tail area, 0.0162, would be the p-value only for a one-sided alternative."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A test of H₀: p = 0.70 versus Hₐ: p < 0.70, where p is the proportion of a hospital's patients who rate their care as excellent, produced a p-value of 0.031. Which statement is a correct interpretation of this p-value?",
+  "choices": [
+   "The probability that 70% of the hospital's patients rate their care as excellent is 0.031.",
+   "The probability that the sample result occurred by chance alone is 0.031.",
+   "Assuming fewer than 70% of the hospital's patients rate their care as excellent, the probability of obtaining the observed sample proportion is 0.031.",
+   "Assuming 70% of all the hospital's patients rate their care as excellent, the probability of obtaining a sample proportion as small as or smaller than the one observed is 0.031."
+  ],
+  "answer": 3,
+  "explanation": "A p-value is a conditional probability computed assuming H₀ is true, and it describes results at least as extreme as the observed one in the direction of Hₐ. It is not the probability that H₀ is true."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A researcher tests whether more than half of a region's farms use drip irrigation, using α = 0.05. The p-value is 0.21. Which conclusion is appropriate?",
+  "choices": [
+   "Fail to reject H₀; there is not convincing evidence that more than half of the region's farms use drip irrigation.",
+   "Reject H₀; there is convincing evidence that more than half of the region's farms use drip irrigation.",
+   "Fail to reject H₀; the data prove that exactly half of the region's farms use drip irrigation.",
+   "Accept Hₐ; 21% of the region's farms use drip irrigation."
+  ],
+  "answer": 0,
+  "explanation": "Because 0.21 > 0.05, the result is not statistically significant, so we fail to reject H₀. Failing to reject does not prove the null value is true."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A state agency tests H₀: p = 0.08 versus Hₐ: p > 0.08, where p is the proportion of the state's bridges that need major repairs. In the context of this study, which describes a Type I error?",
+  "choices": [
+   "Concluding that 8% of the state's bridges need major repairs when in fact more than 8% do.",
+   "Failing to conclude that more than 8% of the state's bridges need major repairs when in fact more than 8% do.",
+   "Concluding that more than 8% of the state's bridges need major repairs when in fact 8% do.",
+   "Concluding that more than 8% of the sampled bridges need major repairs when in fact 8% of them do."
+  ],
+  "answer": 2,
+  "explanation": "A Type I error is rejecting a true null hypothesis: finding convincing evidence for Hₐ when H₀ (p = 0.08) is actually true. Errors concern the population parameter, not the sample."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An airline tests whether its new boarding process reduces the proportion of flights that depart late from the current 22%. It tests H₀: p = 0.22 versus Hₐ: p < 0.22. Which describes a Type II error and its consequence?",
+  "choices": [
+   "The airline concludes the new process reduces late departures when it does not, and it adopts a process that does not help.",
+   "The airline fails to find convincing evidence that the new process reduces late departures when it does not, and it keeps the current process.",
+   "The airline concludes the new process reduces late departures when it does, and it adopts the new process.",
+   "The airline fails to find convincing evidence that the new process reduces late departures when it actually does, and it passes up an improvement."
+  ],
+  "answer": 3,
+  "explanation": "A Type II error is failing to reject a false null hypothesis. Here that means the new process really lowers the late-departure rate, but the test does not detect it, so a beneficial change is not adopted."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school will replace its cafeteria supplier only if a test provides convincing evidence that fewer than 30% of students are dissatisfied with the new supplier's meals during a trial. Switching suppliers is very expensive and difficult to reverse. Which significance level is most appropriate, and why?",
+  "choices": [
+   "α = 0.01, because it reduces the probability of switching when the new supplier is not actually better.",
+   "α = 0.10, because it reduces the probability of switching when the new supplier is not actually better.",
+   "α = 0.10, because it reduces the probability of a Type I error.",
+   "α = 0.01, because it increases the power of the test."
+  ],
+  "answer": 0,
+  "explanation": "Switching when the new supplier is not better is a Type I error, which is costly here, so a small α is appropriate. Lowering α decreases (not increases) power."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A researcher plans a test of H₀: p = 0.50 versus Hₐ: p > 0.50 using α = 0.05. Which change would increase the power of the test, assuming all else stays the same?",
+  "choices": [
+   "Using α = 0.01 instead of α = 0.05",
+   "Testing against a true proportion of 0.52 instead of 0.58",
+   "Taking a sample of 300 instead of a sample of 150",
+   "Switching to a two-sided alternative hypothesis"
+  ],
+  "answer": 2,
+  "explanation": "A larger sample reduces the standard deviation of p̂, making it easier to detect a true difference. A smaller α, a true value closer to 0.50, and a two-sided alternative all decrease power."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A conservation group will test H₀: p = 0.40 versus Hₐ: p > 0.40, where p is the proportion of a lake's fish that are a native species. A statistician reports that the power of the test against the alternative p = 0.48 is 0.82. Which is the best interpretation of this value?",
+  "choices": [
+   "If 40% of the lake's fish are native, there is a 0.82 probability that the test will correctly fail to reject H₀.",
+   "There is a 0.82 probability that 48% of the lake's fish are native.",
+   "If 48% of the lake's fish are native, there is a 0.18 probability that the test will reject H₀.",
+   "If 48% of the lake's fish are native, there is a 0.82 probability that the test will reject H₀ and conclude that more than 40% are native."
+  ],
+  "answer": 3,
+  "explanation": "Power is the probability of rejecting H₀ when a particular alternative value is true. The complement, 0.18, is the probability of a Type II error at p = 0.48."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A test of H₀: p = 0.50 versus Hₐ: p > 0.50 uses a random sample of 200 and α = 0.05, so H₀ is rejected when p̂ ≥ 0.5582. If the true proportion is 0.60, what is the power of the test?",
+  "choices": [
+   "0.050",
+   "0.114",
+   "0.886",
+   "0.950"
+  ],
+  "answer": 2,
+  "explanation": "Power = P(p̂ ≥ 0.5582 when p = 0.60). With σ = √(0.6·0.4/200) ≈ 0.0346, z = (0.5582 − 0.60)/0.0346 ≈ −1.21, so power ≈ 0.886. The value 0.114 is the probability of a Type II error."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "From a random sample, a 95% confidence interval for the proportion of a university's students who live off campus is (0.47, 0.55). Consider two-sided tests at α = 0.05 of H₀: p = 0.45 and of H₀: p = 0.50, using the same data. Which statement is correct?",
+  "choices": [
+   "H₀: p = 0.45 would be rejected, but H₀: p = 0.50 would not be rejected.",
+   "H₀: p = 0.50 would be rejected, but H₀: p = 0.45 would not be rejected.",
+   "Both null hypotheses would be rejected, because neither interval endpoint equals the null value.",
+   "Neither null hypothesis would be rejected, because both values are within 0.05 of the interval."
+  ],
+  "answer": 0,
+  "explanation": "A two-sided test at α = 0.05 rejects null values outside the 95% interval (approximately, for proportions). 0.45 lies outside (0.47, 0.55), so it is rejected; 0.50 is a plausible value inside the interval."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An online retailer randomly selected 250,000 of its transactions and found that 50.3% were made on mobile devices. A test of H₀: p = 0.50 versus Hₐ: p > 0.50 gave z = 3.00 and a p-value of 0.0013. Which statement is the most appropriate conclusion?",
+  "choices": [
+   "Because the p-value is so small, the proportion of mobile transactions must be far greater than 50%.",
+   "The result is not trustworthy because the sample is too large for a z test.",
+   "There is convincing evidence that slightly more than half of transactions are made on mobile devices, though the difference from 50% may be too small to matter in practice.",
+   "There is not convincing evidence of a difference, because 50.3% is very close to 50%."
+  ],
+  "answer": 2,
+  "explanation": "With a huge sample, even a tiny difference from the null value is statistically significant. Statistical significance means the difference is unlikely to be due to chance, not that it is large or important."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A nutrition researcher tests 40 different snack ingredients, each for an association with a certain allergic reaction, using a separate significance test at α = 0.05 for each. Suppose that, in reality, none of the ingredients is associated with the reaction. About how many of the tests would be expected to give a statistically significant result?",
+  "choices": [
+   "0",
+   "2",
+   "5",
+   "38"
+  ],
+  "answer": 1,
+  "explanation": "When H₀ is true, each test has a 0.05 probability of a Type I error, so about 40(0.05) = 2 of the tests are expected to be significant purely by chance."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A website posted a poll asking visitors whether they support a ban on gas-powered leaf blowers. Of the 5,812 visitors who chose to respond, 71% supported the ban. A 95% confidence interval computed from these data is (0.698, 0.722). Which statement is most accurate?",
+  "choices": [
+   "The interval is trustworthy because the sample is very large, which eliminates bias.",
+   "The interval is too narrow; a 99% interval should be used to account for the nonrandom sample.",
+   "The interval shows that between 69.8% and 72.2% of all adults support the ban, because the large-counts condition is met.",
+   "The interval is not a trustworthy estimate of the proportion of all adults who support the ban, because the responses are a voluntary response sample."
+  ],
+  "answer": 3,
+  "explanation": "Inference methods assume random sampling; a voluntary response sample is likely biased, and neither a large sample nor a higher confidence level corrects bias. The margin of error accounts only for sampling variability."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Independent random samples were taken of households in a state's urban and rural areas. Of 400 urban households, 150 had a home solar battery; of 320 rural households, 96 did. Which is a 95% confidence interval for p_urban − p_rural?",
+  "choices": [
+   "(−0.023, 0.173)",
+   "(−0.016, 0.166)",
+   "(0.006, 0.144)",
+   "(0.017, 0.133)"
+  ],
+  "answer": 2,
+  "explanation": "The difference is 0.375 − 0.300 = 0.075 and SE = √(0.375·0.625/400 + 0.30·0.70/320) ≈ 0.0352, so the interval is 0.075 ± 1.96(0.0352). Adding the two standard errors instead of the variances overstates the SE."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Independent random samples of adults in two counties were used to construct a 95% confidence interval for p₁ − p₂, the difference in the proportions of adults who have received a flu vaccine this season. The interval is (−0.031, 0.087). Which conclusion is appropriate?",
+  "choices": [
+   "There is not convincing evidence of a difference in vaccination rates, because 0 is a plausible value for p₁ − p₂.",
+   "There is convincing evidence that the vaccination rate is higher in county 1, because most of the interval is positive.",
+   "There is convincing evidence that the vaccination rates are equal, because 0 is in the interval.",
+   "There is convincing evidence that the vaccination rate is higher in county 2, because the interval includes negative values."
+  ],
+  "answer": 0,
+  "explanation": "Because 0 lies in the interval, 'no difference' is plausible, so the data do not provide convincing evidence of a difference. That is not the same as showing the rates are equal."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In an experiment on reminder messages, 54 of 120 patients who received a text reminder and 38 of 130 patients who received a postcard reminder scheduled a follow-up visit. In a two-sample z test of H₀: p_text = p_card, what is the pooled (combined) sample proportion?",
+  "choices": [
+   "0.158",
+   "0.368",
+   "0.371",
+   "0.450"
+  ],
+  "answer": 1,
+  "explanation": "The pooled proportion combines all successes over all trials: (54 + 38)/(120 + 130) = 92/250 = 0.368. Simply averaging the two sample proportions (0.371) ignores the different group sizes."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A website randomly assigned 1,200 visitors to see one of two sign-up pages: 78 of 600 visitors who saw page A signed up, and 105 of 600 visitors who saw page B signed up. The designers test H₀: p_B = p_A versus Hₐ: p_B > p_A. What is the p-value of the appropriate test?",
+  "choices": [
+   "0.0151",
+   "0.0302",
+   "0.0450",
+   "0.9849"
+  ],
+  "answer": 0,
+  "explanation": "The pooled proportion is 183/1200 = 0.1525, so z = (0.175 − 0.130)/√(0.1525·0.8475·(1/600 + 1/600)) ≈ 2.17. The one-sided p-value is P(Z ≥ 2.17) ≈ 0.0151; doubling it would be appropriate only for a two-sided alternative."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A plant scientist randomly assigned 80 seedlings to be grown under red light and 80 to be grown under blue light, then recorded whether each seedling flowered within 30 days. She plans a two-sample z test for a difference in proportions. Which statement about the conditions is correct?",
+  "choices": [
+   "The test cannot be done, because the seedlings were not a random sample from all seedlings of this type.",
+   "The 10% condition must be checked by verifying that 160 is less than 10% of all seedlings in the greenhouse.",
+   "The 10% condition does not apply, because the seedlings were randomly assigned to treatments rather than randomly sampled from a population.",
+   "The large-counts condition requires that each group contain at least 30 seedlings."
+  ],
+  "answer": 2,
+  "explanation": "The 10% condition justifies independence when sampling without replacement; with random assignment, independence comes from the randomization itself. The large-counts condition concerns numbers of successes and failures (at least 10 each), not a group size of 30."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A survey firm classified a random sample of adults by region (4 categories) and by preferred type of vacation (3 categories). It will perform a chi-square test for independence. How many degrees of freedom does the test have?",
+  "choices": [
+   "6",
+   "7",
+   "11",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "For a two-way table, df = (rows − 1)(columns − 1) = (4 − 1)(3 − 1) = 6."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Researchers selected separate random samples of 150 students from each of three high schools and asked each student which of four lunch options he or she prefers. They want to determine whether the distribution of lunch preferences differs among the three schools. Which procedure is most appropriate?",
+  "choices": [
+   "A chi-square test for independence",
+   "A two-sample z test for a difference in proportions",
+   "A one-sample z test for a proportion",
+   "A chi-square test for homogeneity"
+  ],
+  "answer": 3,
+  "explanation": "Independent samples from several populations compared on the distribution of one categorical variable call for a test for homogeneity. A test for independence uses a single sample classified on two variables."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A random sample of 500 adults was classified by whether they own a pet and by their self-reported stress level (low, moderate, high). A chi-square test for independence gave a p-value of 0.003. Which conclusion is appropriate?",
+  "choices": [
+   "There is convincing evidence of an association between pet ownership and stress level among adults in the population.",
+   "There is convincing evidence that owning a pet reduces stress for adults in the population.",
+   "There is convincing evidence that pet ownership and stress level are independent in the population.",
+   "There is a 0.3% probability that pet ownership and stress level are independent."
+  ],
+  "answer": 0,
+  "explanation": "A small p-value gives convincing evidence of an association, but because this is an observational study, it does not show that pet ownership causes a change in stress."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a chi-square test for a two-way table, one cell has an observed count of 18 and an expected count of 12.5. What is this cell's contribution to the chi-square statistic?",
+  "choices": [
+   "1.68",
+   "2.42",
+   "5.50",
+   "30.25"
+  ],
+  "answer": 1,
+  "explanation": "Each cell contributes (observed − expected)²/expected = (18 − 12.5)²/12.5 = 30.25/12.5 = 2.42. Dividing by the observed count instead gives 1.68."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A random sample of 120 employees of a company was classified by department (5 departments) and by preferred work arrangement (in office, hybrid, remote). The smallest expected count in the 5 × 3 table is 3.2. What is the main concern with performing a chi-square test for independence on these data?",
+  "choices": [
+   "The sample is too large compared with the company's workforce.",
+   "The observed counts are not all at least 10, so the test cannot use a normal approximation.",
+   "Not all expected counts are at least 5, so the chi-square distribution may not be a good model for the test statistic.",
+   "There are too many degrees of freedom for a chi-square test."
+  ],
+  "answer": 2,
+  "explanation": "The large-counts condition for chi-square tests requires every expected count to be at least 5; an expected count of 3.2 violates it, so the p-value from the chi-square distribution may be inaccurate."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A researcher plans a chi-square test for independence using a random sample of a town's residents classified by age group and by preferred source of local news. Which is the correct null hypothesis?",
+  "choices": [
+   "There is an association between age group and preferred news source among the town's residents.",
+   "The proportions of residents in each age group are equal.",
+   "Every news source is preferred by the same number of residents.",
+   "There is no association between age group and preferred news source among the town's residents."
+  ],
+  "answer": 3,
+  "explanation": "The null hypothesis of a test for independence states that the two categorical variables are not associated (are independent) in the population."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A chi-square test for independence on a 3 × 4 table of observed counts gives a test statistic of χ² = 9.1 with p-value 0.168. If every observed count in the table were doubled, how would the test statistic and p-value change?",
+  "choices": [
+   "χ² would double to 18.2, and the p-value would decrease.",
+   "χ² would stay the same, because the proportions in the table do not change.",
+   "χ² would double to 18.2, and the p-value would stay the same.",
+   "χ² would quadruple to 36.4, and the p-value would decrease."
+  ],
+  "answer": 0,
+  "explanation": "Doubling all counts doubles every expected count and every (O − E), so each (O − E)²/E doubles. With the same df = 6, a larger χ² gives a smaller p-value; the same proportions give stronger evidence with more data."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A student claims she can tell whether a cup of tea had milk added before or after the tea. In 40 trials with randomly prepared cups, she was correct 26 times (proportion 0.65). To test whether she does better than guessing, a classmate simulated 100 sets of 40 guesses, each with a 0.5 chance of being correct. The dotplot shows the simulated proportions; dots at 0.65 or above are shaded. Based on the simulation, what is the approximate p-value?",
+  "choices": [
+   "0.03",
+   "0.05",
+   "0.50",
+   "0.65"
+  ],
+  "answer": 1,
+  "explanation": "The p-value is the proportion of simulated results at least as extreme as the observed 0.65 when she is only guessing: 5 of 100 dots, or about 0.05.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 174\" width=\"380\" height=\"174\" font-family=\"sans-serif\"><line x1=\"20.0\" y1=\"128.0\" x2=\"360.0\" y2=\"128.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"20.0\" y1=\"128.0\" x2=\"20.0\" y2=\"133.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"20.0\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"76.7\" y1=\"128.0\" x2=\"76.7\" y2=\"133.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"76.7\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">0.3</text><line x1=\"133.3\" y1=\"128.0\" x2=\"133.3\" y2=\"133.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"133.3\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"190.0\" y1=\"128.0\" x2=\"190.0\" y2=\"133.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"190.0\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">0.5</text><line x1=\"246.7\" y1=\"128.0\" x2=\"246.7\" y2=\"133.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"246.7\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"303.3\" y1=\"128.0\" x2=\"303.3\" y2=\"133.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"303.3\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">0.7</text><line x1=\"360.0\" y1=\"128.0\" x2=\"360.0\" y2=\"133.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"360.0\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">0.8</text><text x=\"190.0\" y=\"166.0\" font-size=\"13\" text-anchor=\"middle\">Simulated proportion of correct guesses</text><circle cx=\"119.2\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"119.2\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"119.2\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"119.2\" cy=\"99.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"119.2\" cy=\"91.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"119.2\" cy=\"83.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"232.5\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"232.5\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"232.5\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"232.5\" cy=\"99.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"232.5\" cy=\"91.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"232.5\" cy=\"83.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"232.5\" cy=\"75.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"232.5\" cy=\"67.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"99.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"91.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"83.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"75.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"67.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"59.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"51.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"99.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"91.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"83.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"75.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"67.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"59.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"204.2\" cy=\"51.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"99.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"91.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"83.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"75.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"67.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"59.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"51.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"43.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"35.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"27.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"147.5\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"147.5\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"147.5\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"147.5\" cy=\"99.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"147.5\" cy=\"91.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"147.5\" cy=\"83.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"147.5\" cy=\"75.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"147.5\" cy=\"67.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"147.5\" cy=\"59.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"260.8\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"260.8\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"99.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"91.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"83.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"75.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"67.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"59.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"51.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"43.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"35.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"161.7\" cy=\"27.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"246.7\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"246.7\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"246.7\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"246.7\" cy=\"99.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"246.7\" cy=\"91.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"246.7\" cy=\"83.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"246.7\" cy=\"75.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"105.0\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"105.0\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"105.0\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"289.2\" cy=\"123.1\" r=\"3.4\" fill=\"#b31942\"/><circle cx=\"76.7\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"76.7\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"115.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"107.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"99.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"91.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"83.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"75.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"67.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"59.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"51.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"218.3\" cy=\"43.1\" r=\"3.4\" fill=\"#0a1f44\"/><circle cx=\"275.0\" cy=\"123.1\" r=\"3.4\" fill=\"#b31942\"/><circle cx=\"275.0\" cy=\"115.1\" r=\"3.4\" fill=\"#b31942\"/><circle cx=\"275.0\" cy=\"107.1\" r=\"3.4\" fill=\"#b31942\"/><circle cx=\"303.3\" cy=\"123.1\" r=\"3.4\" fill=\"#b31942\"/><circle cx=\"133.3\" cy=\"123.1\" r=\"3.4\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In an experiment, 50 volunteers with mild insomnia were randomly assigned to a new relaxation routine or a standard routine (25 each). Sleep improved for 15 of 25 in the new group and 7 of 25 in the standard group, a difference of 0.60 − 0.28 = 0.32. To test whether the new routine is more effective, researchers re-randomized the 22 improved and 28 not-improved outcomes into two groups of 25 a total of 100 times, assuming the routine makes no difference. The dotplot shows the simulated differences in proportions. Which conclusion is best supported?",
+  "choices": [
+   "Because the simulated differences are centered at 0, there is convincing evidence that the routines are equally effective.",
+   "Because many simulated differences are larger than 0, the observed difference could easily occur by chance, so there is not convincing evidence that the new routine is more effective.",
+   "Because only 1 of the 100 simulated differences is 0.32 or greater, a difference this large is unlikely to occur by chance alone, so there is convincing evidence that the new routine is more effective.",
+   "Because the volunteers were not randomly selected, the simulation cannot be used to evaluate the routines."
+  ],
+  "answer": 2,
+  "explanation": "Under the assumption of no difference, only 1 of 100 random re-assignments produced a difference of at least 0.32, an estimated p-value near 0.01. Random assignment allows a causal comparison for these volunteers even without random selection.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"380\" height=\"220\" font-family=\"sans-serif\"><line x1=\"20.0\" y1=\"174.0\" x2=\"360.0\" y2=\"174.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"54.0\" y1=\"174.0\" x2=\"54.0\" y2=\"179.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"54.0\" y=\"193.0\" font-size=\"13\" text-anchor=\"middle\">−0.4</text><line x1=\"122.0\" y1=\"174.0\" x2=\"122.0\" y2=\"179.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"122.0\" y=\"193.0\" font-size=\"13\" text-anchor=\"middle\">−0.2</text><line x1=\"190.0\" y1=\"174.0\" x2=\"190.0\" y2=\"179.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"190.0\" y=\"193.0\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"258.0\" y1=\"174.0\" x2=\"258.0\" y2=\"179.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"258.0\" y=\"193.0\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"326.0\" y1=\"174.0\" x2=\"326.0\" y2=\"179.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"326.0\" y=\"193.0\" font-size=\"13\" text-anchor=\"middle\">0.4</text><text x=\"190.0\" y=\"212.0\" font-size=\"13\" text-anchor=\"middle\">Simulated difference (new − standard)</text><circle cx=\"135.6\" cy=\"170.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"164.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"158.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"152.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"146.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"140.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"134.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"128.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"122.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"116.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"110.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"104.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"98.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"92.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"135.6\" cy=\"86.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"108.4\" cy=\"170.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"108.4\" cy=\"164.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"108.4\" cy=\"158.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"108.4\" cy=\"152.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"108.4\" cy=\"146.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"108.4\" cy=\"140.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"170.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"164.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"158.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"152.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"146.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"140.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"134.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"128.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"122.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"116.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"110.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"104.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"98.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"92.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"86.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"80.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"74.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"68.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"62.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"56.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"50.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"44.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"38.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"32.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"162.8\" cy=\"26.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"271.6\" cy=\"170.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"271.6\" cy=\"164.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"271.6\" cy=\"158.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"271.6\" cy=\"152.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"271.6\" cy=\"146.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"170.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"164.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"158.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"152.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"146.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"140.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"134.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"128.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"122.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"116.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"110.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"104.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"98.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"92.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"244.4\" cy=\"86.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"81.2\" cy=\"170.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"81.2\" cy=\"164.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"81.2\" cy=\"158.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"81.2\" cy=\"152.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"81.2\" cy=\"146.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"170.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"164.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"158.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"152.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"146.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"140.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"134.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"128.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"122.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"116.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"110.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"104.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"98.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"92.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"86.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"80.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"190.0\" cy=\"74.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"170.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"164.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"158.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"152.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"146.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"140.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"134.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"128.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"122.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"116.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"217.2\" cy=\"110.1\" r=\"2.4\" fill=\"#0a1f44\"/><circle cx=\"298.8\" cy=\"170.1\" r=\"2.4\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "When computing a confidence interval for a population proportion, the standard error uses the sample proportion p̂. When computing the test statistic for H₀: p = p₀, the standard deviation of p̂ uses p₀. Why is p₀ used in the test?",
+  "choices": [
+   "Using p₀ always produces a larger standard deviation, which makes the test more conservative.",
+   "The sample proportion p̂ is not known until after the test is performed.",
+   "Using p₀ guarantees that the sampling distribution of p̂ is approximately normal.",
+   "A significance test is carried out assuming H₀ is true, and if p = p₀ then the standard deviation of p̂ is √(p₀(1 − p₀)/n)."
+  ],
+  "answer": 3,
+  "explanation": "The p-value is computed from the sampling distribution of p̂ when H₀ is true, and that distribution has standard deviation √(p₀(1 − p₀)/n). Using p₀ does not always give a larger value."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An ecologist captures a random sample of 300 monarch butterflies at a migration site and finds that 21 are infected with a certain parasite. She computes a 95% confidence interval. What is the parameter she is estimating?",
+  "choices": [
+   "The proportion of all monarch butterflies at the migration site that are infected with the parasite",
+   "The proportion of the 300 captured butterflies that are infected with the parasite",
+   "The number of infected butterflies among the 300 captured",
+   "The proportion of all infected butterflies that are monarchs"
+  ],
+  "answer": 0,
+  "explanation": "A parameter describes the population; the sample proportion 21/300 = 0.07 is the statistic used to estimate it."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A researcher wants to estimate how much the proportion of left-handed people differs between professional tennis players and the general adult population. She takes independent random samples from each group. Which procedure is most appropriate?",
+  "choices": [
+   "A one-sample z interval for a proportion",
+   "A chi-square test for homogeneity",
+   "A two-sample z interval for a difference in proportions",
+   "A two-sample t interval for a difference in means"
+  ],
+  "answer": 2,
+  "explanation": "She wants to estimate (not test) the difference between two population proportions from two independent samples, which calls for a two-sample z interval for p₁ − p₂."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Two researchers test H₀: p = 0.30 versus Hₐ: p > 0.30. Each obtains a sample proportion of p̂ = 0.34, but Researcher 1 used a random sample of 200 and Researcher 2 used a random sample of 800. How will the p-values compare?",
+  "choices": [
+   "The p-values will be equal, because the sample proportions are equal.",
+   "Researcher 1's p-value will be smaller, because smaller samples are more variable.",
+   "Researcher 2's p-value will be four times as large, because the sample is four times as large.",
+   "Researcher 2's p-value will be smaller, because the standard deviation of p̂ is smaller for the larger sample."
+  ],
+  "answer": 3,
+  "explanation": "With n = 800, the standard deviation of p̂ is half as large, so the same 0.04 difference corresponds to a z statistic twice as large and a smaller p-value."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A significance test is performed at α = 0.05. Which statement describes what α = 0.05 means?",
+  "choices": [
+   "If H₀ is true, there is a 0.05 probability that the test will reject H₀.",
+   "There is a 0.05 probability that H₀ is true.",
+   "If H₀ is false, there is a 0.05 probability that the test will fail to reject H₀.",
+   "There is a 0.05 probability that the sample was not random."
+  ],
+  "answer": 0,
+  "explanation": "The significance level is the probability of a Type I error: the probability of rejecting H₀ when H₀ is actually true."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A transit agency claims that 30% of a city's commuters use public transit. From a random sample of commuters, a 95% confidence interval for the proportion who use public transit is (0.318, 0.372). Is the agency's claim plausible?",
+  "choices": [
+   "Yes; 0.30 is close to the lower endpoint, so it is plausible.",
+   "No; the interval shows the proportion is exactly 0.345.",
+   "No; 0.30 is not in the interval, so the data suggest the proportion is greater than 30%.",
+   "Yes; any value between 0 and 0.372 is plausible."
+  ],
+  "answer": 2,
+  "explanation": "Plausible values for the parameter are those inside the interval. Because 0.30 lies below the entire interval, the claim is not plausible; the data indicate a higher proportion."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A poll of a random sample of 1,000 registered voters reported that 52% favor a ballot measure, with a margin of error of 3.1 percentage points at 95% confidence. Only 38% of the voters who were contacted agreed to participate. Which statement about the margin of error is correct?",
+  "choices": [
+   "It accounts for both sampling variability and nonresponse bias.",
+   "It accounts for nonresponse, because the sample proportion was computed only from those who responded.",
+   "It shows that the true proportion is between 48.9% and 55.1%.",
+   "It accounts only for sampling variability, not for possible bias due to the many contacted voters who did not respond."
+  ],
+  "answer": 3,
+  "explanation": "The margin of error measures only the chance variation from random sampling. Bias from nonresponse is not reflected in it, so the true error could be larger."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A one-sample z test for a proportion produced a test statistic of z = 1.8. Which statement is true?",
+  "choices": [
+   "The p-value is about 0.036 for Hₐ: p > p₀ and about 0.072 for Hₐ: p ≠ p₀, so the result is significant at α = 0.05 only for the one-sided alternative.",
+   "The p-value is about 0.072 for Hₐ: p > p₀ and about 0.036 for Hₐ: p ≠ p₀, so the result is significant at α = 0.05 only for the two-sided alternative.",
+   "The p-value is about 0.036 for either alternative, so the result is significant at α = 0.05.",
+   "The p-value is about 0.964 for Hₐ: p > p₀, so the result is not significant at α = 0.05."
+  ],
+  "answer": 0,
+  "explanation": "For a one-sided (greater-than) alternative, the p-value is P(Z ≥ 1.80) ≈ 0.036; for a two-sided alternative it doubles to about 0.072, which exceeds 0.05."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A report states that the standard error of a sample proportion is 0.018. Which is the best interpretation of this value?",
+  "choices": [
+   "The sample proportion differs from the true population proportion by exactly 0.018.",
+   "About 1.8% of the individuals in the sample gave incorrect responses.",
+   "Sample proportions from random samples of this size typically differ from the true population proportion by about 0.018.",
+   "There is a 0.018 probability that the sample proportion is wrong."
+  ],
+  "answer": 2,
+  "explanation": "The standard error estimates the standard deviation of the sampling distribution of p̂, the typical distance between p̂ and p across repeated random samples."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "From independent random samples, a 95% confidence interval for p₁ − p₂ is (0.02, 0.10). Using the same data, which is the 99% confidence interval for p₁ − p₂?",
+  "choices": [
+   "(−0.020, 0.140)",
+   "(0.007, 0.113)",
+   "(0.018, 0.102)",
+   "(0.026, 0.094)"
+  ],
+  "answer": 1,
+  "explanation": "The center is 0.06 and the 95% margin of error is 0.04, so SE = 0.04/1.96 ≈ 0.0204. The 99% margin of error is 2.576(0.0204) ≈ 0.053, giving an interval that still lies entirely above 0."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a random sample of 125 trees in a city park, 47 showed signs of a leaf disease. What is the margin of error for a 90% confidence interval for the proportion of all trees in the park with signs of the disease?",
+  "choices": [
+   "0.043",
+   "0.071",
+   "0.085",
+   "0.112"
+  ],
+  "answer": 1,
+  "explanation": "p̂ = 47/125 = 0.376, SE = √(0.376·0.624/125) ≈ 0.0433, and the 90% margin of error is 1.645(0.0433) ≈ 0.071."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A researcher fails to reject the null hypothesis in a test of H₀: p = 0.15 versus Hₐ: p ≠ 0.15. Which type of error could the researcher have made?",
+  "choices": [
+   "A Type I error, because H₀ might be true even though it was not rejected",
+   "A Type I error, because the sample size might be too small",
+   "No error, because failing to reject H₀ means H₀ is true",
+   "A Type II error, because H₀ might be false even though it was not rejected"
+  ],
+  "answer": 3,
+  "explanation": "When H₀ is not rejected, the only possible mistake is failing to reject a false null hypothesis, which is a Type II error."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A city planner wants to know whether the proportion of residents who support a new park differs between the north and south sides of the city. She surveys a random sample of 200 residents from the north side and a random sample of 200 from the south side and records support (yes/no). Which pair of procedures would both be valid ways to analyze these data, assuming conditions are met?",
+  "choices": [
+   "A two-sample z test for p_north − p_south, or a chi-square test for homogeneity on the 2 × 2 table",
+   "A two-sample z test for p_north − p_south, or a chi-square test for independence on the 2 × 2 table",
+   "A one-sample z test for a proportion, or a two-sample t test for a difference in means",
+   "A chi-square test for homogeneity, or a paired t test for the mean difference"
+  ],
+  "answer": 0,
+  "explanation": "With two independent random samples and a yes/no response, a two-sided two-proportion z test and a chi-square test for homogeneity on the 2 × 2 table are equivalent (χ² = z²). Independence is the wrong framing because the sides were sampled separately."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Why is a paired t procedure, rather than a two-sample t procedure, appropriate for these data?",
+  "choices": [
+   "The two samples have the same size, so they must be paired.",
+   "Each runner ran in both shoes, so the two times for a runner are dependent and should be analyzed as one difference per runner.",
+   "The shoe order was randomized, which requires a paired analysis.",
+   "The finishing times are measured in minutes, a quantitative variable."
+  ],
+  "answer": 1,
+  "explanation": "Both measurements come from the same runner, so the data are naturally paired. Equal sample sizes or a quantitative response do not by themselves make data paired.",
+  "passage": "A running club wants to know whether a new racing shoe (B) lets runners finish a 5-kilometer course faster than their current shoe (A). A random sample of 10 club members each ran the course once in each type of shoe, on two different days, with the order of the shoes determined by a coin flip. Finishing times, in minutes, are shown.\n\nRunner       1     2     3     4     5     6     7     8     9    10  \nShoe A      24.8  27.3  22.1  30.5  26.0  28.4  23.7  25.9  29.1  21.6\nShoe B      24.1  27.0  21.5  30.6  25.2  27.5  23.4  25.1  28.3  21.4\n\nFor the differences (A − B): mean = 0.53, standard deviation = 0.333."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "What is the value of the test statistic for a paired t test of H₀: μ_diff = 0 versus Hₐ: μ_diff > 0, where μ_diff is the true mean of (A − B) for club members?",
+  "choices": [
+   "0.40",
+   "1.59",
+   "5.03",
+   "15.89"
+  ],
+  "answer": 2,
+  "explanation": "t = x̄_diff/(s_diff/√n) = 0.53/(0.333/√10) ≈ 5.03. Treating the shoes as independent samples gives only t ≈ 0.40, because runner-to-runner variation would swamp the small within-runner differences.",
+  "passage": "A running club wants to know whether a new racing shoe (B) lets runners finish a 5-kilometer course faster than their current shoe (A). A random sample of 10 club members each ran the course once in each type of shoe, on two different days, with the order of the shoes determined by a coin flip. Finishing times, in minutes, are shown.\n\nRunner       1     2     3     4     5     6     7     8     9    10  \nShoe A      24.8  27.3  22.1  30.5  26.0  28.4  23.7  25.9  29.1  21.6\nShoe B      24.1  27.0  21.5  30.6  25.2  27.5  23.4  25.1  28.3  21.4\n\nFor the differences (A − B): mean = 0.53, standard deviation = 0.333."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The p-value for the paired t test is less than 0.001. Which conclusion is appropriate?",
+  "choices": [
+   "There is convincing evidence that the new shoe produces faster 5-kilometer times on average for all runners.",
+   "There is convincing evidence that every member of the club runs faster in the new shoe.",
+   "There is convincing evidence that, for members of this club, the new shoe produces faster 5-kilometer times on average.",
+   "There is not convincing evidence of a difference, because the mean difference of about half a minute is small compared with the variation in finishing times among runners."
+  ],
+  "answer": 2,
+  "explanation": "The small p-value supports a difference in mean time; the runners were a random sample of club members, so the conclusion extends to the club, not to all runners. Runner 4 was slower in the new shoe, so it is not true for every member.",
+  "passage": "A running club wants to know whether a new racing shoe (B) lets runners finish a 5-kilometer course faster than their current shoe (A). A random sample of 10 club members each ran the course once in each type of shoe, on two different days, with the order of the shoes determined by a coin flip. Finishing times, in minutes, are shown.\n\nRunner       1     2     3     4     5     6     7     8     9    10  \nShoe A      24.8  27.3  22.1  30.5  26.0  28.4  23.7  25.9  29.1  21.6\nShoe B      24.1  27.0  21.5  30.6  25.2  27.5  23.4  25.1  28.3  21.4\n\nFor the differences (A − B): mean = 0.53, standard deviation = 0.333."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What does the value 1.41 in the SE Mean column for the compost group estimate?",
+  "choices": [
+   "How far the height of an individual compost-watered plant typically varies from the mean height",
+   "How far the difference in sample mean heights typically varies from the true difference",
+   "The margin of error for a 95% confidence interval for the mean height of compost-watered plants",
+   "How far the sample mean height of 24 compost-watered plants typically varies from the true mean height for such plants"
+  ],
+  "answer": 3,
+  "explanation": "The standard error of the mean, s/√n = 6.9/√24 ≈ 1.41, estimates the standard deviation of the sampling distribution of x̄. The standard deviation 6.9 describes variation among individual plants.",
+  "passage": "A horticulture student randomly assigned 50 tomato seedlings to be watered with a compost solution (24 plants) or with plain water (26 plants). After six weeks she measured each plant's height, in centimeters. Computer output from her analysis is shown.\n\nSample     N    Mean   StDev   SE Mean\nCompost   24   38.6    6.9     1.41\nWater     26   34.2    7.4     1.45\n\nDifference = μ(Compost) − μ(Water)\nEstimate for difference: 4.40\n95% CI for difference: (0.33, 8.47)\nT-Test of difference = 0 (vs ≠): T-Value = 2.18  P-Value = 0.035  DF = 48.0"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Using α = 0.05, which conclusion is supported by the output?",
+  "choices": [
+   "There is convincing evidence that watering with the compost solution causes a difference in mean height for plants like these.",
+   "There is convincing evidence of a difference in mean height, but no cause-and-effect conclusion is possible because the sample sizes differ.",
+   "There is not convincing evidence of a difference in mean height, because the confidence interval is wide.",
+   "There is convincing evidence that every compost-watered plant grows taller than every water-only plant."
+  ],
+  "answer": 0,
+  "explanation": "The p-value 0.035 is below 0.05 and the 95% interval lies entirely above 0. Because the seedlings were randomly assigned to treatments, the difference can be attributed to the compost solution.",
+  "passage": "A horticulture student randomly assigned 50 tomato seedlings to be watered with a compost solution (24 plants) or with plain water (26 plants). After six weeks she measured each plant's height, in centimeters. Computer output from her analysis is shown.\n\nSample     N    Mean   StDev   SE Mean\nCompost   24   38.6    6.9     1.41\nWater     26   34.2    7.4     1.45\n\nDifference = μ(Compost) − μ(Water)\nEstimate for difference: 4.40\n95% CI for difference: (0.33, 8.47)\nT-Test of difference = 0 (vs ≠): T-Value = 2.18  P-Value = 0.035  DF = 48.0"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Before collecting data, suppose the student had chosen the alternative hypothesis Hₐ: μ(Compost) > μ(Water). With the same data, what would the p-value be?",
+  "choices": [
+   "0.0173",
+   "0.0345",
+   "0.0691",
+   "0.9827"
+  ],
+  "answer": 0,
+  "explanation": "The observed difference is in the direction of the one-sided alternative, so the p-value is half the two-sided value: 0.035/2 ≈ 0.0173.",
+  "passage": "A horticulture student randomly assigned 50 tomato seedlings to be watered with a compost solution (24 plants) or with plain water (26 plants). After six weeks she measured each plant's height, in centimeters. Computer output from her analysis is shown.\n\nSample     N    Mean   StDev   SE Mean\nCompost   24   38.6    6.9     1.41\nWater     26   34.2    7.4     1.45\n\nDifference = μ(Compost) − μ(Water)\nEstimate for difference: 4.40\n95% CI for difference: (0.33, 8.47)\nT-Test of difference = 0 (vs ≠): T-Value = 2.18  P-Value = 0.035  DF = 48.0"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which critical value should be used to construct a 95% confidence interval for the mean caffeine content of all the chain's large iced coffees?",
+  "choices": [
+   "t* = 1.761 with 14 degrees of freedom",
+   "z* = 1.960",
+   "t* = 2.131 with 15 degrees of freedom",
+   "t* = 2.145 with 14 degrees of freedom"
+  ],
+  "answer": 3,
+  "explanation": "The population standard deviation is unknown, so a t critical value is used with df = n − 1 = 14; for 95% confidence, t* ≈ 2.145.",
+  "passage": "A coffee chain states that its large iced coffee contains 300 milligrams (mg) of caffeine on average. A consumer lab bought a random sample of 15 large iced coffees from the chain's stores and measured their caffeine content. The sample mean was 288.4 mg and the sample standard deviation was 17.9 mg. A dotplot of the data was roughly symmetric with no outliers."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which is a 95% confidence interval for the mean caffeine content of all the chain's large iced coffees?",
+  "choices": [
+   "(250.0, 326.8)",
+   "(278.5, 298.3)",
+   "(279.3, 297.5)",
+   "(280.3, 296.5)"
+  ],
+  "answer": 1,
+  "explanation": "x̄ ± t*·s/√n = 288.4 ± 2.145(17.9/√15) = 288.4 ± 9.9. Omitting the √n gives an interval for individual drinks, not for the mean.",
+  "passage": "A coffee chain states that its large iced coffee contains 300 milligrams (mg) of caffeine on average. A consumer lab bought a random sample of 15 large iced coffees from the chain's stores and measured their caffeine content. The sample mean was 288.4 mg and the sample standard deviation was 17.9 mg. A dotplot of the data was roughly symmetric with no outliers."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Based on the 95% confidence interval, which conclusion about the chain's statement is best supported?",
+  "choices": [
+   "The statement is plausible, because 300 mg is within two standard deviations of the sample mean.",
+   "The statement is not plausible; a two-sided test of H₀: μ = 300 at α = 0.05 would reject H₀, giving convincing evidence that the mean is less than 300 mg.",
+   "The statement is plausible, because the interval is based on only 15 drinks.",
+   "The statement is not plausible, because about 95% of the chain's iced coffees contain less than 300 mg of caffeine."
+  ],
+  "answer": 1,
+  "explanation": "The entire interval lies below 300, so 300 is not a plausible value for the mean, which matches rejecting H₀ in a two-sided test at α = 0.05. The interval describes the mean, not 95% of individual drinks.",
+  "passage": "A coffee chain states that its large iced coffee contains 300 milligrams (mg) of caffeine on average. A consumer lab bought a random sample of 15 large iced coffees from the chain's stores and measured their caffeine content. The sample mean was 288.4 mg and the sample standard deviation was 17.9 mg. A dotplot of the data was roughly symmetric with no outliers."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A researcher will construct a 95% confidence interval for a population mean using a random sample of 12 observations. What is the appropriate critical value?",
+  "choices": [
+   "1.960",
+   "2.179",
+   "2.201",
+   "2.228"
+  ],
+  "answer": 2,
+  "explanation": "With σ unknown, use t with df = 12 − 1 = 11; the 95% critical value is t* ≈ 2.201."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A random sample of 16 bags of trail mix has a mean weight of 251.3 grams and a standard deviation of 12.4 grams. What is the standard error of the sample mean?",
+  "choices": [
+   "0.78",
+   "3.10",
+   "3.20",
+   "9.61"
+  ],
+  "answer": 1,
+  "explanation": "The standard error of the mean is s/√n = 12.4/√16 = 12.4/4 = 3.10 grams."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "From a random sample of 40 apartments listed for rent in a city, a 95% confidence interval for the mean monthly rent of all listed apartments is ($1,412, $1,588). Which is the correct interpretation?",
+  "choices": [
+   "About 95% of the apartments listed for rent in the city have monthly rents between $1,412 and $1,588.",
+   "We are 95% confident that the mean monthly rent of the 40 sampled apartments is between $1,412 and $1,588.",
+   "We are 95% confident that the interval from $1,412 to $1,588 captures the mean monthly rent of all apartments listed for rent in the city.",
+   "There is a 95% probability that a randomly selected listed apartment has a rent between $1,412 and $1,588."
+  ],
+  "answer": 2,
+  "explanation": "The interval estimates the population mean rent, not the rents of individual apartments. The sample mean is known exactly ($1,500)."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A random sample of 20 commuters on a city bus route had a mean one-way travel time of 31.4 minutes with a standard deviation of 4.6 minutes. Assuming conditions are met, which is a 90% confidence interval for the mean travel time of all commuters on this route?",
+  "choices": [
+   "(29.25, 33.55)",
+   "(29.62, 33.18)",
+   "(29.71, 33.09)",
+   "(31.00, 31.80)"
+  ],
+  "answer": 1,
+  "explanation": "With df = 19, t* ≈ 1.729, so the interval is 31.4 ± 1.729(4.6/√20) = 31.4 ± 1.78. Using z* = 1.645 ignores the extra uncertainty from estimating σ with s."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A student asked a random sample of 12 classmates how many hours they spent playing video games last week. The dotplot shows the responses. She wants to use a one-sample t interval to estimate the mean number of hours for all students in her class. Which statement about the conditions is correct?",
+  "choices": [
+   "The t interval is appropriate, because the sample was randomly selected.",
+   "The t interval is appropriate, because the sample size is at least 10.",
+   "The t interval is not appropriate, because the sample standard deviation is larger than the sample mean.",
+   "The t interval is not appropriate, because the sample is small and contains an extreme outlier, which suggests the population is not approximately normal."
+  ],
+  "answer": 3,
+  "explanation": "With n < 30, the t procedure relies on an approximately normal population; the value 27 is far from the rest of the data, so the normal/large sample condition is not met.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 106\" width=\"380\" height=\"106\" font-family=\"sans-serif\"><line x1=\"20.0\" y1=\"60.0\" x2=\"360.0\" y2=\"60.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"20.0\" y2=\"65.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"20.0\" y=\"79.0\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"76.7\" y1=\"60.0\" x2=\"76.7\" y2=\"65.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"76.7\" y=\"79.0\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"133.3\" y1=\"60.0\" x2=\"133.3\" y2=\"65.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"133.3\" y=\"79.0\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"190.0\" y1=\"60.0\" x2=\"190.0\" y2=\"65.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"190.0\" y=\"79.0\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"246.7\" y1=\"60.0\" x2=\"246.7\" y2=\"65.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"246.7\" y=\"79.0\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"303.3\" y1=\"60.0\" x2=\"303.3\" y2=\"65.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"303.3\" y=\"79.0\" font-size=\"13\" text-anchor=\"middle\">25</text><line x1=\"360.0\" y1=\"60.0\" x2=\"360.0\" y2=\"65.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"360.0\" y=\"79.0\" font-size=\"13\" text-anchor=\"middle\">30</text><text x=\"190.0\" y=\"98.0\" font-size=\"13\" text-anchor=\"middle\">Number of hours</text><circle cx=\"54.0\" cy=\"53.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"65.3\" cy=\"53.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"65.3\" cy=\"41.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"76.7\" cy=\"53.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"76.7\" cy=\"41.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"76.7\" cy=\"29.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"88.0\" cy=\"53.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"88.0\" cy=\"41.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"99.3\" cy=\"53.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"110.7\" cy=\"53.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"122.0\" cy=\"53.1\" r=\"5.4\" fill=\"#0a1f44\"/><circle cx=\"326.0\" cy=\"53.1\" r=\"5.4\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A random sample of 60 customers at a home-improvement store recorded the amount spent; a histogram of the 60 amounts is strongly skewed to the right with no extreme outliers. A manager wants a 95% t interval for the mean amount spent by all customers. Which statement is correct?",
+  "choices": [
+   "The t interval is reasonable, because with n = 60 the sampling distribution of x̄ is approximately normal even though the amounts are skewed.",
+   "The t interval is not reasonable, because the sample data are not approximately normal.",
+   "The t interval is reasonable only if the amounts are first converted to z-scores.",
+   "The t interval is not reasonable, because the median, not the mean, must be estimated for skewed data."
+  ],
+  "answer": 0,
+  "explanation": "The central limit theorem implies that for a sample this large, x̄ is approximately normally distributed even when the population is skewed, so t procedures are reasonable. The data themselves do not need to look normal."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A juice company states that its bottles contain 16 fluid ounces on average. A consumer group suspects that the bottles contain less than that, on average. Which hypotheses should the group test, where μ is the mean contents of all the company's bottles?",
+  "choices": [
+   "H₀: μ < 16 versus Hₐ: μ = 16",
+   "H₀: μ = 16 versus Hₐ: μ < 16",
+   "H₀: μ = 16 versus Hₐ: μ ≠ 16",
+   "H₀: x̄ = 16 versus Hₐ: x̄ < 16"
+  ],
+  "answer": 1,
+  "explanation": "The null hypothesis is the company's claim (μ = 16), and the alternative reflects the group's suspicion of less. Hypotheses concern the population mean μ, not the sample mean x̄."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "For the juice bottles, a random sample of 30 bottles had a mean of 15.82 fluid ounces with a standard deviation of 0.42 ounce. What is the test statistic for H₀: μ = 16 versus Hₐ: μ < 16?",
+  "choices": [
+   "−12.86",
+   "−2.35",
+   "−0.43",
+   "2.35"
+  ],
+  "answer": 1,
+  "explanation": "t = (x̄ − μ₀)/(s/√n) = (15.82 − 16)/(0.42/√30) ≈ −2.35. The statistic is negative because the sample mean is below 16."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A one-sample t test of H₀: μ = 50 versus Hₐ: μ > 50 based on a random sample of 15 observations gives t = 2.31. What is the p-value?",
+  "choices": [
+   "0.0104",
+   "0.0183",
+   "0.0366",
+   "0.9817"
+  ],
+  "answer": 1,
+  "explanation": "With df = 14, the p-value is P(t ≥ 2.31) ≈ 0.0183. Using the standard normal distribution instead gives 0.0104, which understates the tail area for a small sample."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Why are t procedures, rather than z procedures, used to construct a confidence interval for a population mean in most practical situations?",
+  "choices": [
+   "The sample mean is not an unbiased estimator of the population mean.",
+   "The t distribution is narrower than the standard normal distribution, giving more precise intervals.",
+   "The population standard deviation is unknown and is estimated by the sample standard deviation, which adds variability.",
+   "The population is always skewed when its standard deviation is unknown."
+  ],
+  "answer": 2,
+  "explanation": "Replacing σ with s introduces extra variability, so the standardized statistic follows a t distribution, which has heavier tails than the standard normal distribution."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In which study would a paired t procedure be most appropriate?",
+  "choices": [
+   "Comparing the resting heart rates of a random sample of 25 swimmers and a separate random sample of 25 cyclists",
+   "Randomly assigning 50 volunteers to one of two breathing programs and comparing their mean resting heart rates",
+   "Estimating the mean resting heart rate of all members of a fitness club from a random sample of 25 members",
+   "Measuring the resting heart rates of 25 athletes before and after a six-week breathing-training program"
+  ],
+  "answer": 3,
+  "explanation": "Pairing occurs when two measurements are made on the same (or matched) units, as in before-and-after measurements on each athlete. The other designs involve independent groups or a single sample."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Each of 18 volunteers tasted two brands of yogurt in random order and rated each on a 1-to-100 scale. An analyst mistakenly used a two-sample t test instead of a paired t test. Volunteers differ greatly in how generously they rate foods in general. What is the most likely effect of this mistake?",
+  "choices": [
+   "The two-sample test is likely to have a larger standard error and a larger p-value, making a real difference between brands harder to detect.",
+   "The two-sample test is likely to have a smaller standard error and a smaller p-value, overstating the evidence for a difference.",
+   "The two tests always give identical p-values when the sample sizes are equal.",
+   "The two-sample test will be biased toward the brand tasted first."
+  ],
+  "answer": 0,
+  "explanation": "Because each volunteer's two ratings are positively related, the paired analysis removes person-to-person variation. Ignoring the pairing leaves that variation in the standard error, so the test loses power."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Independent random samples of service calls at two repair centers had the following waiting times, in minutes. Center 1: n = 35, s = 8.2. Center 2: n = 40, s = 6.5. What is the standard error of the difference in sample means, x̄₁ − x̄₂?",
+  "choices": [
+   "1.208",
+   "1.726",
+   "2.414",
+   "2.977"
+  ],
+  "answer": 1,
+  "explanation": "SE = √(s₁²/n₁ + s₂²/n₂) = √(8.2²/35 + 6.5²/40) ≈ 1.726. Variances add, not standard errors, so summing the two standard errors overstates the SE."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A study compared random samples of trips on two delivery routes. A 95% confidence interval for μ_route1 − μ_route2, the difference in mean delivery times, is (−3.2, −0.8) minutes. Which conclusion is supported?",
+  "choices": [
+   "There is convincing evidence that the mean delivery time is longer on route 1.",
+   "There is convincing evidence that the mean delivery time is longer on route 2.",
+   "There is not convincing evidence of a difference, because the interval contains negative values.",
+   "About 95% of route 2 deliveries take between 0.8 and 3.2 minutes longer than route 1 deliveries."
+  ],
+  "answer": 1,
+  "explanation": "All plausible values of μ₁ − μ₂ are negative, so μ₂ is plausibly larger than μ₁ by 0.8 to 3.2 minutes. The interval is about means, not individual deliveries."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which statement correctly compares a t distribution with 5 degrees of freedom with the standard normal distribution?",
+  "choices": [
+   "The t distribution is skewed to the right, while the standard normal distribution is symmetric.",
+   "The t distribution has less area in its tails and a taller peak.",
+   "The t distribution is also symmetric about 0 but has more area in its tails.",
+   "The two distributions are identical for any number of degrees of freedom."
+  ],
+  "answer": 2,
+  "explanation": "t distributions are symmetric and centered at 0 with heavier tails than the standard normal; as the degrees of freedom increase, they approach the standard normal distribution."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A biologist computed a 95% t interval for the mean wingspan of a moth species using a random sample of 10 moths. She then collected a random sample of 40 moths, and the sample standard deviation turned out to be the same. How does the width of the new 95% t interval compare with the original?",
+  "choices": [
+   "It is exactly half as wide, because √40 is twice √10.",
+   "It is one-fourth as wide, because the sample is four times as large.",
+   "It is the same width, because the standard deviation did not change.",
+   "It is less than half as wide, because both the √n factor and the t* critical value decrease."
+  ],
+  "answer": 3,
+  "explanation": "The margin of error is t*·s/√n. Quadrupling n halves s/√n, and t* also drops from 2.262 (df = 9) to 2.023 (df = 39), so the new width is about 0.45 times the original."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Each of 20 cyclists rode a stationary bike for 10 minutes once after drinking a sports drink and once after drinking water, in random order, and their power outputs were recorded. Let μ_diff be the true mean of (sports drink − water) power output for cyclists like these. Which hypotheses test whether the sports drink increases mean power output?",
+  "choices": [
+   "H₀: μ_diff = 0 versus Hₐ: μ_diff > 0",
+   "H₀: μ_diff = 0 versus Hₐ: μ_diff < 0",
+   "H₀: μ_diff > 0 versus Hₐ: μ_diff = 0",
+   "H₀: x̄_diff = 0 versus Hₐ: x̄_diff > 0"
+  ],
+  "answer": 0,
+  "explanation": "With differences defined as sports drink minus water, an increase corresponds to a positive mean difference. Hypotheses are about the parameter μ_diff, not the sample mean difference."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A school tests H₀: μ = 7 versus Hₐ: μ < 7, where μ is the mean number of hours of sleep per night for all of its students. In context, which describes a Type I error?",
+  "choices": [
+   "Concluding that students average 7 hours of sleep per night when in fact they average less",
+   "Concluding that students average less than 7 hours of sleep per night when in fact they average 7 hours",
+   "Failing to conclude that students average less than 7 hours of sleep when in fact they do",
+   "Concluding that the sampled students average less than 7 hours when in fact they average 7 hours"
+  ],
+  "answer": 1,
+  "explanation": "A Type I error is rejecting H₀ when it is true: finding convincing evidence that the mean is below 7 hours when the true mean is 7 hours."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An engineer will test whether a new alloy increases the mean breaking strength of a cable compared with the standard value. Which change to the study would increase the power of the test, with all else unchanged?",
+  "choices": [
+   "Using a significance level of 0.01 instead of 0.05",
+   "Testing fewer cable samples to reduce cost",
+   "Using cable samples produced under more tightly controlled conditions, so breaking strengths are less variable",
+   "Using a two-sided alternative instead of a one-sided alternative"
+  ],
+  "answer": 2,
+  "explanation": "Reducing variability lowers the standard error, making a real increase easier to detect. A smaller α, a smaller sample, and a two-sided alternative all reduce power."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Based on a random sample of 50 newborns at a hospital, a 95% confidence interval for the mean birth weight is (3.21, 3.47) kilograms. Which statement is correct?",
+  "choices": [
+   "About 95% of the newborns at the hospital weighed between 3.21 and 3.47 kilograms.",
+   "About 95% of the 50 sampled newborns weighed between 3.21 and 3.47 kilograms.",
+   "If another sample of 50 newborns were selected, there is a 95% probability its sample mean would be between 3.21 and 3.47 kilograms.",
+   "The interval gives plausible values for the mean birth weight of all newborns at the hospital; it does not describe the spread of individual birth weights."
+  ],
+  "answer": 3,
+  "explanation": "A confidence interval estimates a parameter (the population mean). Individual birth weights vary far more than 3.21 to 3.47 kg, and other samples' means vary around μ, not around this interval."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A dietitian wants to estimate the mean daily sugar intake, in grams, of adults in a region to within 2 grams with 95% confidence. A previous study suggests the standard deviation is about 15 grams. What is the minimum sample size needed?",
+  "choices": [
+   "153",
+   "216",
+   "217",
+   "374"
+  ],
+  "answer": 2,
+  "explanation": "n ≥ (z*σ/ME)² = (1.96·15/2)² ≈ 216.09, which must be rounded up to 217 to keep the margin of error at most 2 grams."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A one-sample t interval is said to be robust. Which statement best describes what this means and its main limitation?",
+  "choices": [
+   "The interval's confidence level is approximately correct even if the population is not exactly normal, but the procedure can be strongly affected by outliers and strong skewness in small samples.",
+   "The interval is correct regardless of how the data were collected, as long as the sample is large.",
+   "The interval is unaffected by outliers because it uses the t distribution.",
+   "The interval will capture the population mean in 100% of samples when the population is normal."
+  ],
+  "answer": 0,
+  "explanation": "t procedures tolerate moderate departures from normality, but because x̄ and s are not resistant, outliers and strong skewness in small samples can make them unreliable. Robustness never fixes poor data collection."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A manufacturer claims that its printer cartridges print an average of 500 pages. From a random sample of cartridges, a 95% confidence interval for the mean number of pages is (488, 497). Which statement is supported?",
+  "choices": [
+   "The claim is plausible, because 500 is within 3 pages of the upper endpoint.",
+   "The claim is not plausible, because 500 is not in the interval; the data suggest the mean is less than 500 pages.",
+   "The claim is supported, because most cartridges print between 488 and 497 pages.",
+   "No conclusion is possible without knowing the sample size."
+  ],
+  "answer": 1,
+  "explanation": "Every value in the interval is below 500, so 500 is not a plausible value for the population mean, and the data suggest fewer pages on average."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "From a random sample, a 99% confidence interval for a population mean μ is (12.1, 15.3). Which statement must be true about a two-sided t test of H₀: μ = 12 using the same data?",
+  "choices": [
+   "The p-value is between 0.01 and 0.05.",
+   "The p-value is greater than 0.05.",
+   "The p-value is less than 0.01.",
+   "The p-value cannot be determined to be less than or greater than 0.01 from the interval."
+  ],
+  "answer": 2,
+  "explanation": "For means, a two-sided test at α rejects exactly those null values outside the (1 − α) t interval. Because 12 lies outside the 99% interval, H₀ is rejected at α = 0.01, so the p-value is less than 0.01."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A researcher randomly assigned 60 volunteers to sleep in a room at 17°C or at 23°C (30 per group) and measured minutes of deep sleep. A two-sample t test gave a p-value of 0.004, with more deep sleep at 17°C. Which conclusion is justified?",
+  "choices": [
+   "The cooler room temperature causes more deep sleep for all adults.",
+   "There is an association between room temperature and deep sleep, but causation cannot be concluded.",
+   "There is a 0.4% probability that room temperature has no effect on deep sleep.",
+   "The cooler room temperature caused an increase in mean deep sleep for volunteers like these."
+  ],
+  "answer": 3,
+  "explanation": "Random assignment allows a cause-and-effect conclusion, but because the participants were volunteers, it applies to people like those in the study rather than to all adults."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A random sample of 16 employees completed a typing test before and after an ergonomics training session. The mean of the (after − before) differences in words per minute was 3.4 with a standard deviation of 5.1. Assuming conditions are met, which is a 95% confidence interval for the true mean improvement?",
+  "choices": [
+   "(−7.47, 14.27)",
+   "(0.68, 6.12)",
+   "(0.80, 6.00)",
+   "(0.90, 5.90)"
+  ],
+  "answer": 1,
+  "explanation": "Treat the differences as one sample: x̄_diff ± t*·s_diff/√n with df = 15, so 3.4 ± 2.131(5.1/√16) = 3.4 ± 2.72. Using df = 30 incorrectly treats the data as two independent samples."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A nutritionist recorded the sodium content of the same 25 frozen dinners as measured by two different laboratories. She wants to estimate how much the laboratories' measurements differ on average. What is the parameter of interest?",
+  "choices": [
+   "The mean of the differences in sodium content (lab 1 − lab 2) for all such frozen dinners",
+   "The difference between the mean sodium content of the 25 dinners measured by each lab",
+   "The proportion of dinners for which lab 1 gives the higher reading",
+   "The difference between the standard deviations of the two labs' measurements"
+  ],
+  "answer": 0,
+  "explanation": "Each dinner is measured by both labs, so the data are paired and the parameter is the population mean difference μ_diff. A sample statistic computed from the 25 dinners is not a parameter."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The scatterplot shows the scores of 12 students on a reading assessment before and after a month of tutoring. The line shown is y = x. Which statement about the differences (after − before) is correct?",
+  "choices": [
+   "3 of the 12 differences are positive, and the mean difference is negative.",
+   "9 of the 12 differences are positive, and the mean difference is positive.",
+   "The differences cannot be determined, because the points do not lie close to a single line.",
+   "9 of the 12 differences are positive, but the mean difference must be zero because the points are scattered on both sides of the line."
+  ],
+  "answer": 1,
+  "explanation": "Points above the line y = x are students whose after score exceeds their before score; 9 points lie above the line. The differences average 4.8 points, so the mean difference is positive.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" width=\"360\" height=\"330\" font-family=\"sans-serif\"><line x1=\"58.0\" y1=\"278.0\" x2=\"346.0\" y2=\"278.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"278.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"278.0\" x2=\"58.0\" y2=\"283.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"58.0\" y=\"297.0\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"106.0\" y1=\"278.0\" x2=\"106.0\" y2=\"283.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"106.0\" y=\"297.0\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"154.0\" y1=\"278.0\" x2=\"154.0\" y2=\"283.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"154.0\" y=\"297.0\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"202.0\" y1=\"278.0\" x2=\"202.0\" y2=\"283.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"202.0\" y=\"297.0\" font-size=\"13\" text-anchor=\"middle\">70</text><line x1=\"250.0\" y1=\"278.0\" x2=\"250.0\" y2=\"283.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"250.0\" y=\"297.0\" font-size=\"13\" text-anchor=\"middle\">80</text><line x1=\"298.0\" y1=\"278.0\" x2=\"298.0\" y2=\"283.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"298.0\" y=\"297.0\" font-size=\"13\" text-anchor=\"middle\">90</text><line x1=\"346.0\" y1=\"278.0\" x2=\"346.0\" y2=\"283.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"346.0\" y=\"297.0\" font-size=\"13\" text-anchor=\"middle\">100</text><line x1=\"53.0\" y1=\"278.0\" x2=\"58.0\" y2=\"278.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"282.5\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"53.0\" y1=\"234.0\" x2=\"58.0\" y2=\"234.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"238.5\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"53.0\" y1=\"190.0\" x2=\"58.0\" y2=\"190.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"194.5\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"53.0\" y1=\"146.0\" x2=\"58.0\" y2=\"146.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"150.5\" font-size=\"13\" text-anchor=\"end\">70</text><line x1=\"53.0\" y1=\"102.0\" x2=\"58.0\" y2=\"102.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"106.5\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"53.0\" y1=\"58.0\" x2=\"58.0\" y2=\"58.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"62.5\" font-size=\"13\" text-anchor=\"end\">90</text><line x1=\"53.0\" y1=\"14.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">100</text><text x=\"202.0\" y=\"320.0\" font-size=\"13\" text-anchor=\"middle\">Score before tutoring</text><text x=\"14\" y=\"146.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 146.0)\">Score after tutoring</text><line x1=\"58.0\" y1=\"278.0\" x2=\"346.0\" y2=\"14.0\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"163.6\" cy=\"146.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"185.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"202.0\" cy=\"154.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"96.4\" cy=\"203.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"254.8\" cy=\"84.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"182.8\" cy=\"124.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"221.2\" cy=\"137.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"149.2\" cy=\"163.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"274.0\" cy=\"53.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"115.6\" cy=\"234.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"235.6\" cy=\"75.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"192.4\" cy=\"128.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A random sample of 18 students who used a flashcard app had a mean vocabulary quiz score of 72.5 (s = 9.8); an independent random sample of 22 students who did not had a mean of 66.1 (s = 11.6). What is the two-sample t statistic for testing whether the population means differ?",
+  "choices": [
+   "1.34",
+   "1.89",
+   "2.67",
+   "2.77"
+  ],
+  "answer": 1,
+  "explanation": "SE = √(9.8²/18 + 11.6²/22) ≈ 3.384, so t = (72.5 − 66.1)/3.384 ≈ 1.89. Adding the two standard errors instead of the variances inflates the SE and gives too small a t."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A 95% confidence interval for μ_A − μ_B, the difference in mean battery life (in hours) between two laptop models, is (−1.4, 6.2), computed from independent random samples. Which statement is supported?",
+  "choices": [
+   "Model A has a longer mean battery life, because more of the interval is above 0 than below 0.",
+   "A two-sided test of H₀: μ_A − μ_B = 0 at α = 0.05 would reject H₀, because 6.2 is far from 0.",
+   "A two-sided test of H₀: μ_A − μ_B = 0 at α = 0.05 would not reject H₀, even though the sample mean for model A was higher.",
+   "The two models have the same mean battery life, because the interval contains 0."
+  ],
+  "answer": 2,
+  "explanation": "The interval is centered at x̄_A − x̄_B = 2.4 > 0, but 0 is plausible, so the evidence is not convincing at α = 0.05. Failing to reject does not show the means are equal."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A student collected independent random samples of 8 commute times from each of two towns. Dotplots show that the town 1 times are roughly symmetric, while the town 2 times include one value far above the others. A student plans a two-sample t interval for the difference in mean commute times. Which is the most appropriate statement?",
+  "choices": [
+   "The t interval is appropriate, because the two samples are the same size.",
+   "The t interval is appropriate, because only one of the two samples needs to look approximately normal.",
+   "The t interval is unreliable only if both samples contain outliers.",
+   "The t interval may be unreliable, because with small samples the outlier in town 2 suggests that population may not be approximately normal, and x̄ and s are sensitive to outliers."
+  ],
+  "answer": 3,
+  "explanation": "For small samples, each sample must give no strong evidence of non-normality; an outlier in either sample can distort x̄, s, and the interval. Equal sample sizes do not help with this condition."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which is the correct interpretation of the slope of the least-squares regression line?",
+  "choices": [
+   "For each additional year of age, the predicted listed price decreases by about 2,038 dollars.",
+   "For each additional year of age, the listed price of every car decreases by exactly 2,038 dollars.",
+   "For each decrease of 2,038 dollars in listed price, the predicted age increases by 1 year.",
+   "A new car (age 0) is predicted to have a listed price of 27,729 dollars."
+  ],
+  "answer": 0,
+  "explanation": "The slope, −2.038 thousand dollars per year, describes the change in predicted price for each 1-year increase in age. It is a prediction, not an exact change for every car, and the intercept is a different quantity.",
+  "passage": "A car-pricing website collected data on 25 used cars of the same make and model listed for sale in a region. The cars ranged from 1 to 10 years old. The website fit a least-squares regression line to predict listed price, in thousands of dollars, from age, in years. Computer output is shown.\n\nPredictor    Coef\nConstant    27.729\nAge         −2.038\n\nS = 1.8365    R-Sq = 90.8%"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "What is the correlation between age and listed price for these 25 cars?",
+  "choices": [
+   "−0.953",
+   "−0.908",
+   "0.908",
+   "0.953"
+  ],
+  "answer": 0,
+  "explanation": "|r| = √R² = √0.908 ≈ 0.953, and r is negative because the slope is negative. Reporting R² itself confuses the coefficient of determination with the correlation.",
+  "passage": "A car-pricing website collected data on 25 used cars of the same make and model listed for sale in a region. The cars ranged from 1 to 10 years old. The website fit a least-squares regression line to predict listed price, in thousands of dollars, from age, in years. Computer output is shown.\n\nPredictor    Coef\nConstant    27.729\nAge         −2.038\n\nS = 1.8365    R-Sq = 90.8%"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Using the regression line to predict the listed price of a 15-year-old car of this model gives about −2.8 thousand dollars. Which statement best explains this result?",
+  "choices": [
+   "The prediction is reliable, because R-Sq is high, so 15-year-old cars of this model are worth nothing.",
+   "Age 15 is well outside the 1-to-10-year range of the data, so the linear pattern may not continue and the prediction is an unreliable extrapolation.",
+   "The negative prediction shows that the residuals were calculated incorrectly.",
+   "The prediction is too low by about S = 1.84 thousand dollars, so the actual price would be about −1.0 thousand dollars."
+  ],
+  "answer": 1,
+  "explanation": "Predictions for x-values far outside the observed range are extrapolations; a strong linear fit within 1 to 10 years says nothing about whether the line holds at 15 years, where a negative price is impossible.",
+  "passage": "A car-pricing website collected data on 25 used cars of the same make and model listed for sale in a region. The cars ranged from 1 to 10 years old. The website fit a least-squares regression line to predict listed price, in thousands of dollars, from age, in years. Computer output is shown.\n\nPredictor    Coef\nConstant    27.729\nAge         −2.038\n\nS = 1.8365    R-Sq = 90.8%"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What is the residual for the day with a high temperature of 10°C?",
+  "choices": [
+   "−51.4",
+   "−44.7",
+   "−8.6",
+   "8.6"
+  ],
+  "answer": 2,
+  "explanation": "The predicted number of cups is 104.7 − 3.61(10) ≈ 68.6, so the residual is actual − predicted = 60 − 68.6 ≈ −8.6 cups; the line overestimated sales that day.",
+  "passage": "A student who runs a hot-chocolate stand recorded the daily high temperature, in degrees Celsius, and the number of cups sold on 8 days.\n\nTemperature (°C)   2    4    5    7    8   10   12   14\nCups sold         92   85   80   74  120   60   55   48\n\nThe least-squares regression line is: predicted cups = 104.7 − 3.61(temperature), with r = −0.64.\nOn the 8°C day, a holiday parade passed the stand."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "What does r² ≈ 0.41 tell the student?",
+  "choices": [
+   "About 41% of the predictions from the line will be exactly correct.",
+   "For each 1°C increase in temperature, cups sold decrease by about 41%.",
+   "About 41% of the variation in the number of cups sold is accounted for by the linear relationship with temperature.",
+   "About 41% of the days had sales below the regression line."
+  ],
+  "answer": 2,
+  "explanation": "The coefficient of determination r² is the fraction of the variability in the response explained by the least-squares line using the explanatory variable.",
+  "passage": "A student who runs a hot-chocolate stand recorded the daily high temperature, in degrees Celsius, and the number of cups sold on 8 days.\n\nTemperature (°C)   2    4    5    7    8   10   12   14\nCups sold         92   85   80   74  120   60   55   48\n\nThe least-squares regression line is: predicted cups = 104.7 − 3.61(temperature), with r = −0.64.\nOn the 8°C day, a holiday parade passed the stand."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "If the parade day (8°C, 120 cups) is removed and the least-squares line is recalculated, how will the slope and the correlation change?",
+  "choices": [
+   "The slope will become much steeper, and the correlation will become closer to 0.",
+   "The slope will change sign, and the correlation will become positive.",
+   "Neither the slope nor the correlation will change, because the point is in the middle of the temperature range.",
+   "The slope will change only slightly, and the correlation will become much closer to −1."
+  ],
+  "answer": 3,
+  "explanation": "The parade day is an outlier in the y-direction near the middle of the x-values, so it has little leverage: the slope goes from −3.61 to −3.72. Removing it eliminates a large residual, so r changes from −0.64 to −0.998.",
+  "passage": "A student who runs a hot-chocolate stand recorded the daily high temperature, in degrees Celsius, and the number of cups sold on 8 days.\n\nTemperature (°C)   2    4    5    7    8   10   12   14\nCups sold         92   85   80   74  120   60   55   48\n\nThe least-squares regression line is: predicted cups = 104.7 − 3.61(temperature), with r = −0.64.\nOn the 8°C day, a holiday parade passed the stand."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The scatterplot shows weekly hours of screen time and a sleep quality score (higher is better) for 30 teenagers. Which best describes the relationship?",
+  "choices": [
+   "A moderately strong, negative, linear relationship",
+   "A weak, positive, nonlinear relationship",
+   "A strong, positive, linear relationship",
+   "No relationship, because the points do not lie on a line"
+  ],
+  "answer": 0,
+  "explanation": "The points trend downward from left to right in a roughly straight-line pattern with moderate scatter (r ≈ −0.82), so the relationship is negative, linear, and moderately strong.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" font-family=\"sans-serif\"><line x1=\"58.0\" y1=\"238.0\" x2=\"366.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"58.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"135.0\" y1=\"238.0\" x2=\"135.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"135.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"212.0\" y1=\"238.0\" x2=\"212.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"212.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"289.0\" y1=\"238.0\" x2=\"289.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"289.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">70</text><line x1=\"366.0\" y1=\"238.0\" x2=\"366.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"366.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">90</text><line x1=\"53.0\" y1=\"238.0\" x2=\"58.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"242.5\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"53.0\" y1=\"182.0\" x2=\"58.0\" y2=\"182.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"186.5\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"53.0\" y1=\"126.0\" x2=\"58.0\" y2=\"126.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"130.5\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"53.0\" y1=\"70.0\" x2=\"58.0\" y2=\"70.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"74.5\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"53.0\" y1=\"14.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">100</text><text x=\"212.0\" y=\"280.0\" font-size=\"13\" text-anchor=\"middle\">Weekly hours of screen time</text><text x=\"14\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 126.0)\">Sleep quality score</text><circle cx=\"127.3\" cy=\"47.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"212.0\" cy=\"120.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"235.1\" cy=\"145.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"104.2\" cy=\"53.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"131.1\" cy=\"56.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"312.1\" cy=\"165.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"111.9\" cy=\"50.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"127.3\" cy=\"42.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"315.9\" cy=\"162.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"148.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"181.2\" cy=\"86.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"215.8\" cy=\"106.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"250.5\" cy=\"95.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"161.9\" cy=\"128.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"127.3\" cy=\"95.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"277.5\" cy=\"165.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"250.5\" cy=\"182.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"215.8\" cy=\"109.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"285.1\" cy=\"128.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"223.5\" cy=\"140.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"323.7\" cy=\"117.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"142.7\" cy=\"56.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"223.5\" cy=\"98.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"208.2\" cy=\"98.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"177.4\" cy=\"67.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"231.2\" cy=\"162.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"150.4\" cy=\"67.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"281.3\" cy=\"123.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"296.7\" cy=\"204.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"127.3\" cy=\"64.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The scatterplot shows height and arm span for 25 adults. Which value is closest to the correlation between height and arm span?",
+  "choices": [
+   "−0.9",
+   "0.1",
+   "0.5",
+   "0.9"
+  ],
+  "answer": 3,
+  "explanation": "The points follow a tight, upward, straight-line pattern, indicating a strong positive correlation (the actual value is about 0.97).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" font-family=\"sans-serif\"><line x1=\"58.0\" y1=\"238.0\" x2=\"366.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"86.0\" y1=\"238.0\" x2=\"86.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"86.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">150</text><line x1=\"142.0\" y1=\"238.0\" x2=\"142.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"142.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">160</text><line x1=\"198.0\" y1=\"238.0\" x2=\"198.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"198.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">170</text><line x1=\"254.0\" y1=\"238.0\" x2=\"254.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"254.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">180</text><line x1=\"310.0\" y1=\"238.0\" x2=\"310.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"310.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">190</text><line x1=\"366.0\" y1=\"238.0\" x2=\"366.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"366.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">200</text><line x1=\"53.0\" y1=\"238.0\" x2=\"58.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"242.5\" font-size=\"13\" text-anchor=\"end\">140</text><line x1=\"53.0\" y1=\"197.3\" x2=\"58.0\" y2=\"197.3\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"201.8\" font-size=\"13\" text-anchor=\"end\">150</text><line x1=\"53.0\" y1=\"156.5\" x2=\"58.0\" y2=\"156.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"161.0\" font-size=\"13\" text-anchor=\"end\">160</text><line x1=\"53.0\" y1=\"115.8\" x2=\"58.0\" y2=\"115.8\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"120.3\" font-size=\"13\" text-anchor=\"end\">170</text><line x1=\"53.0\" y1=\"75.1\" x2=\"58.0\" y2=\"75.1\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"79.6\" font-size=\"13\" text-anchor=\"end\">180</text><line x1=\"53.0\" y1=\"34.4\" x2=\"58.0\" y2=\"34.4\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"38.9\" font-size=\"13\" text-anchor=\"end\">190</text><text x=\"212.0\" y=\"280.0\" font-size=\"13\" text-anchor=\"middle\">Height (cm)</text><text x=\"14\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 126.0)\">Arm span (cm)</text><circle cx=\"287.6\" cy=\"75.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"287.6\" cy=\"103.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"214.8\" cy=\"128.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"158.8\" cy=\"168.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"97.2\" cy=\"193.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"181.2\" cy=\"160.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"186.8\" cy=\"140.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"97.2\" cy=\"189.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"97.2\" cy=\"193.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"338.0\" cy=\"71.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"248.4\" cy=\"111.7\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"147.6\" cy=\"176.9\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"198.0\" cy=\"152.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"332.4\" cy=\"58.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"310.0\" cy=\"87.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"298.8\" cy=\"62.9\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"186.8\" cy=\"132.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"209.2\" cy=\"152.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"254.0\" cy=\"99.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"102.8\" cy=\"201.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"226.0\" cy=\"119.9\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"153.2\" cy=\"156.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"310.0\" cy=\"95.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"102.8\" cy=\"189.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"259.6\" cy=\"103.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A researcher computed the correlation between the lengths, in inches, and the weights, in pounds, of 40 newborn seals. She then converted the lengths to centimeters and the weights to kilograms. How does the correlation computed from the converted measurements compare with the original correlation?",
+  "choices": [
+   "It is larger, because centimeters are smaller units than inches.",
+   "It is the same, because correlation does not depend on the units of measurement.",
+   "It is smaller, because kilograms are larger units than pounds.",
+   "It changes by a factor of 2.54 divided by 2.2."
+  ],
+  "answer": 1,
+  "explanation": "Changing units is a linear transformation with positive multipliers; correlation is computed from standardized values, so it is unchanged."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "For a set of fish, the least-squares line for predicting weight from length has slope 0.42 and the correlation is 0.88. If instead length is predicted from weight, which statement is true?",
+  "choices": [
+   "The correlation is still 0.88, and the slope of the new line is exactly 1/0.42.",
+   "The correlation becomes 1/0.88, and the slope becomes 1/0.42.",
+   "The correlation is still 0.88, but the slope of the new least-squares line is generally not 1/0.42.",
+   "The correlation becomes −0.88, because the variables are reversed."
+  ],
+  "answer": 2,
+  "explanation": "Correlation is symmetric in x and y. The slope b = r·s_y/s_x changes when the roles of the variables switch, to r·s_x/s_y, which equals 1/0.42 only if r = ±1."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A study of apartments in a city found the least-squares line: predicted monthly heating cost (dollars) = 18.5 + 0.064(floor area in square feet). Which is the correct interpretation of the slope?",
+  "choices": [
+   "For each additional dollar of monthly heating cost, the floor area increases by 0.064 square foot.",
+   "An apartment with no floor area is predicted to have a monthly heating cost of $0.064.",
+   "Each additional square foot of floor area causes the monthly heating cost to increase by exactly $0.064.",
+   "For each additional square foot of floor area, the predicted monthly heating cost increases by about $0.064."
+  ],
+  "answer": 3,
+  "explanation": "The slope is the change in the predicted response for each one-unit increase in the explanatory variable. It describes predicted values, not exact or causal changes."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "For a sample of adult women aged 30 to 70, the least-squares line for predicting systolic blood pressure (mmHg) from age (years) is: predicted pressure = 98.6 + 0.58(age). Which statement about the y-intercept is most appropriate?",
+  "choices": [
+   "It is the predicted blood pressure for a woman aged 0, which is not meaningful because age 0 is far outside the range of the data.",
+   "It is the average blood pressure of the women in the sample.",
+   "It shows that blood pressure increases by 98.6 mmHg over a lifetime.",
+   "It is the predicted blood pressure for a woman aged 30, the youngest age in the data."
+  ],
+  "answer": 0,
+  "explanation": "The intercept is the predicted response when x = 0. Because the data cover only ages 30 to 70, interpreting a prediction at age 0 would be extrapolation."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "For a group of hikers, the least-squares line predicting the time to complete a trail (minutes) from pack weight (kilograms) is: predicted time = 25 + 1.8(pack weight). One hiker carried a 20-kilogram pack and finished in 58 minutes. What is the residual for this hiker?",
+  "choices": [
+   "−3",
+   "3",
+   "58",
+   "61"
+  ],
+  "answer": 0,
+  "explanation": "The predicted time is 25 + 1.8(20) = 61 minutes, so the residual is actual − predicted = 58 − 61 = −3 minutes; the line overpredicted this hiker's time."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "For a group of students, scores on a quiz (x) had mean 12 and standard deviation 3, scores on a unit test (y) had mean 80 and standard deviation 10, and the correlation was 0.6. Which is the equation of the least-squares regression line for predicting test score from quiz score?",
+  "choices": [
+   "predicted y = 72.8 + 0.6x",
+   "predicted y = 56 + 2x",
+   "predicted y = 77.6 + 0.2x",
+   "predicted y = 40 + 3.33x"
+  ],
+  "answer": 1,
+  "explanation": "The slope is b = r·s_y/s_x = 0.6(10/3) = 2, and the line passes through (x̄, ȳ), so a = 80 − 2(12) = 56. Using s_x/s_y gives the wrong slope 0.18 ≈ 0.2."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The correlation between students' heights and their fathers' heights in a large school is 0.45. Max's father is 2 standard deviations taller than the mean height of the fathers. According to the least-squares regression line for predicting student height from father's height, how many standard deviations above the mean student height is Max's predicted height?",
+  "choices": [
+   "0.45",
+   "0.90",
+   "2.00",
+   "4.44"
+  ],
+  "answer": 1,
+  "explanation": "In standardized units the least-squares line is ẑ_y = r·z_x = 0.45(2) = 0.9. Predictions are pulled toward the mean (regression to the mean), so the prediction is not 2 standard deviations above."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a study of 50 lakes, the coefficient of determination for the least-squares line relating water clarity to algae concentration was r² = 0.64. Which is the correct interpretation?",
+  "choices": [
+   "The correlation between water clarity and algae concentration is 0.64.",
+   "About 64% of the lakes have water clarity that is predicted correctly by the line.",
+   "About 64% of the variation in water clarity is accounted for by the linear relationship with algae concentration.",
+   "Algae concentration causes 64% of the changes in water clarity."
+  ],
+  "answer": 2,
+  "explanation": "r² is the proportion of the variation in the response explained by the linear model. The correlation is ±√0.64 = ±0.8, not 0.64."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A least-squares line predicts the selling price of houses in a neighborhood from square footage. The standard deviation of the residuals is s = $18,400. Which is the best interpretation?",
+  "choices": [
+   "The predicted selling price increases by about $18,400 for each additional square foot.",
+   "About 18,400 of the houses have prices that fall exactly on the line.",
+   "The selling prices of the houses have a standard deviation of $18,400.",
+   "When the line is used to predict selling price from square footage, the actual prices typically differ from the predicted prices by about $18,400."
+  ],
+  "answer": 3,
+  "explanation": "s measures the typical size of a residual, the typical prediction error when using the line. The standard deviation of the prices themselves is a different, usually larger, quantity."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A student fit a least-squares line to predict the height of bean sprouts from the number of hours since planting. The residual plot is shown. What does the plot indicate?",
+  "choices": [
+   "A linear model is not appropriate, because the residuals show a curved pattern.",
+   "A linear model is appropriate, because the residuals are scattered both above and below 0.",
+   "A linear model is appropriate, because there are no outliers.",
+   "A linear model is not appropriate, because some residuals are negative."
+  ],
+  "answer": 0,
+  "explanation": "A U-shaped pattern in the residuals means the line systematically overpredicts in the middle and underpredicts at the ends, so the relationship is curved. Residuals are always both positive and negative for a least-squares line.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" font-family=\"sans-serif\"><line x1=\"58.0\" y1=\"238.0\" x2=\"366.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"58.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"135.0\" y1=\"238.0\" x2=\"135.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"135.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"212.0\" y1=\"238.0\" x2=\"212.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"212.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"289.0\" y1=\"238.0\" x2=\"289.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"289.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"366.0\" y1=\"238.0\" x2=\"366.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"366.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">16</text><line x1=\"53.0\" y1=\"238.0\" x2=\"58.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"242.5\" font-size=\"13\" text-anchor=\"end\">−6</text><line x1=\"53.0\" y1=\"196.0\" x2=\"58.0\" y2=\"196.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"200.5\" font-size=\"13\" text-anchor=\"end\">−3</text><line x1=\"53.0\" y1=\"154.0\" x2=\"58.0\" y2=\"154.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"158.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"53.0\" y1=\"112.0\" x2=\"58.0\" y2=\"112.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"116.5\" font-size=\"13\" text-anchor=\"end\">3</text><line x1=\"53.0\" y1=\"70.0\" x2=\"58.0\" y2=\"70.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"74.5\" font-size=\"13\" text-anchor=\"end\">6</text><line x1=\"53.0\" y1=\"28.0\" x2=\"58.0\" y2=\"28.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"32.5\" font-size=\"13\" text-anchor=\"end\">9</text><text x=\"212.0\" y=\"280.0\" font-size=\"13\" text-anchor=\"middle\">Hours since planting</text><text x=\"14\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 126.0)\">Residual</text><line x1=\"58.0\" y1=\"154.0\" x2=\"366.0\" y2=\"154.0\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"77.2\" cy=\"39.9\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"96.5\" cy=\"99.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"115.8\" cy=\"125.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"135.0\" cy=\"163.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"154.2\" cy=\"178.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"173.5\" cy=\"208.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"192.8\" cy=\"210.7\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"212.0\" cy=\"224.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"231.2\" cy=\"205.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"250.5\" cy=\"207.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"269.8\" cy=\"184.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"289.0\" cy=\"155.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"308.2\" cy=\"136.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"327.5\" cy=\"86.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"346.8\" cy=\"48.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An analyst used a least-squares line to predict monthly payroll from the number of employees for 28 small businesses. The residual plot is shown. Which conclusion is best supported?",
+  "choices": [
+   "The relationship is curved, so a straight line systematically overpredicts payroll for medium-sized businesses.",
+   "The line's predictions are likely to be less precise for businesses with many employees than for businesses with few employees.",
+   "The line's predictions are equally precise for all business sizes, because the residuals are centered at 0.",
+   "The correlation between number of employees and payroll must be close to 0."
+  ],
+  "answer": 1,
+  "explanation": "The residuals fan out as the number of employees increases, so the size of typical prediction errors grows with x. The points show no curved pattern, and the residual plot does not reveal the correlation.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" font-family=\"sans-serif\"><line x1=\"58.0\" y1=\"238.0\" x2=\"366.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"58.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"114.0\" y1=\"238.0\" x2=\"114.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"114.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"170.0\" y1=\"238.0\" x2=\"170.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"170.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"226.0\" y1=\"238.0\" x2=\"226.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"226.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"282.0\" y1=\"238.0\" x2=\"282.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"282.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"338.0\" y1=\"238.0\" x2=\"338.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"338.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"53.0\" y1=\"238.0\" x2=\"58.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"242.5\" font-size=\"13\" text-anchor=\"end\">−30</text><line x1=\"53.0\" y1=\"200.7\" x2=\"58.0\" y2=\"200.7\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"205.2\" font-size=\"13\" text-anchor=\"end\">−20</text><line x1=\"53.0\" y1=\"163.3\" x2=\"58.0\" y2=\"163.3\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"167.8\" font-size=\"13\" text-anchor=\"end\">−10</text><line x1=\"53.0\" y1=\"126.0\" x2=\"58.0\" y2=\"126.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"130.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"53.0\" y1=\"88.7\" x2=\"58.0\" y2=\"88.7\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"93.2\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"53.0\" y1=\"51.3\" x2=\"58.0\" y2=\"51.3\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"55.8\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"53.0\" y1=\"14.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><text x=\"212.0\" y=\"280.0\" font-size=\"13\" text-anchor=\"middle\">Number of employees</text><text x=\"14\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 126.0)\">Residual ($ thousands)</text><line x1=\"58.0\" y1=\"126.0\" x2=\"366.0\" y2=\"126.0\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"108.4\" cy=\"127.9\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"147.6\" cy=\"111.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"287.6\" cy=\"160.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"231.6\" cy=\"134.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"108.4\" cy=\"118.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"192.4\" cy=\"112.9\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"209.2\" cy=\"123.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"125.2\" cy=\"118.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"270.8\" cy=\"226.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"114.0\" cy=\"116.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"186.8\" cy=\"146.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"214.8\" cy=\"169.7\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"192.4\" cy=\"119.7\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"231.6\" cy=\"105.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"270.8\" cy=\"141.7\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"326.8\" cy=\"174.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"158.8\" cy=\"125.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"248.4\" cy=\"127.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"259.6\" cy=\"78.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"158.8\" cy=\"113.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"86.0\" cy=\"125.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"332.4\" cy=\"75.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"158.8\" cy=\"129.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"164.4\" cy=\"142.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"310.0\" cy=\"101.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"231.6\" cy=\"109.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"203.6\" cy=\"131.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"282.0\" cy=\"155.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The scatterplot shows 11 points, including point P. If point P is removed from the data set, how will the slope of the least-squares regression line and the correlation change?",
+  "choices": [
+   "The slope will decrease, and the correlation will increase.",
+   "The slope will increase, and the correlation will decrease.",
+   "The slope will increase, and the correlation will increase.",
+   "Neither will change much, because P is only one of 11 points."
+  ],
+  "answer": 2,
+  "explanation": "P has an x-value far from the others and falls well below their pattern, so it pulls the line down on the right: the slope goes from about −0.27 with P to 1.52 without it. Removing P also leaves a tight linear pattern, so r rises from about −0.31 to 0.94.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" font-family=\"sans-serif\"><line x1=\"58.0\" y1=\"238.0\" x2=\"366.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"58.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"109.3\" y1=\"238.0\" x2=\"109.3\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"109.3\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">3</text><line x1=\"160.7\" y1=\"238.0\" x2=\"160.7\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"160.7\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"212.0\" y1=\"238.0\" x2=\"212.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"212.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">9</text><line x1=\"263.3\" y1=\"238.0\" x2=\"263.3\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"263.3\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"314.7\" y1=\"238.0\" x2=\"314.7\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"314.7\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"366.0\" y1=\"238.0\" x2=\"366.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"366.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">18</text><line x1=\"53.0\" y1=\"238.0\" x2=\"58.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"242.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"53.0\" y1=\"182.0\" x2=\"58.0\" y2=\"182.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"186.5\" font-size=\"13\" text-anchor=\"end\">5</text><line x1=\"53.0\" y1=\"126.0\" x2=\"58.0\" y2=\"126.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"130.5\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"53.0\" y1=\"70.0\" x2=\"58.0\" y2=\"70.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"74.5\" font-size=\"13\" text-anchor=\"end\">15</text><line x1=\"53.0\" y1=\"14.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">20</text><text x=\"212.0\" y=\"280.0\" font-size=\"13\" text-anchor=\"middle\">x</text><text x=\"14\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 126.0)\">y</text><circle cx=\"92.2\" cy=\"137.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"109.3\" cy=\"114.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"117.9\" cy=\"126.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"126.4\" cy=\"92.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"135.0\" cy=\"103.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"143.6\" cy=\"81.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"152.1\" cy=\"92.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"160.7\" cy=\"58.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"169.2\" cy=\"70.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"177.8\" cy=\"47.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"331.8\" cy=\"170.8\" r=\"5\" fill=\"white\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"340.8\" y=\"163.8\" font-size=\"13\" text-anchor=\"start\" fill=\"#b31942\" font-weight=\"bold\">P</text></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A least-squares line was fit to data on the ages (from 2 to 12 years) and heights of children in a pediatric study. A parent uses the line to predict the height of a 30-year-old adult. What is the main problem with this prediction?",
+  "choices": [
+   "The residual for a 30-year-old would be zero.",
+   "The correlation between age and height is not exactly 1.",
+   "The prediction would be too low, because the slope is positive.",
+   "It is an extrapolation: age 30 is far outside the range of ages used to fit the line."
+  ],
+  "answer": 3,
+  "explanation": "Children grow at a roughly steady rate in this age range, but growth stops in adulthood, so applying the line well outside the data's x-range is unreliable."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Data from 80 cities show a strong positive correlation between the number of public libraries and the number of restaurants. Which is the most likely explanation?",
+  "choices": [
+   "A lurking variable, such as city population, is associated with both the number of libraries and the number of restaurants.",
+   "Building more libraries causes more restaurants to open.",
+   "Opening more restaurants causes more libraries to be built.",
+   "The correlation must be due to an error in the data, because libraries and restaurants are unrelated."
+  ],
+  "answer": 0,
+  "explanation": "Larger cities tend to have more of both, so population is a lurking variable. An association in observational data does not show that one variable causes the other."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The least-squares line for predicting a car's stopping distance (meters) from its speed (meters per second) is: predicted distance = −8.2 + 2.6(speed). The mean speed of the cars in the data set is 14 meters per second. What is the mean stopping distance of the cars?",
+  "choices": [
+   "14.0",
+   "28.2",
+   "36.4",
+   "44.6"
+  ],
+  "answer": 1,
+  "explanation": "The least-squares line always passes through (x̄, ȳ), so ȳ = −8.2 + 2.6(14) = 28.2 meters."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A teacher computed the least-squares line for predicting final exam score from the number of homework assignments completed and then found the residual for each of her 28 students. What must be true about the residuals?",
+  "choices": [
+   "They are all between −1 and 1.",
+   "Their sum is 0.",
+   "Their sum equals the slope of the line.",
+   "Exactly half of them are positive."
+  ],
+  "answer": 1,
+  "explanation": "For a least-squares line, the positive and negative residuals balance exactly, so they sum (and average) to 0. They need not be split evenly in number."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Because the relationship between time and bacteria count in a culture was curved, a biologist fit a least-squares line to the logarithm (base 10) of the count: predicted log(count) = 0.8 + 0.12(hours). What is the predicted bacteria count after 10 hours?",
+  "choices": [
+   "2.0",
+   "7.39",
+   "20",
+   "100"
+  ],
+  "answer": 3,
+  "explanation": "Substituting gives predicted log(count) = 0.8 + 0.12(10) = 2.0, so the predicted count is 10^2.0 = 100. The value 2.0 is the predicted logarithm, not the count."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "To model the relationship between a tree's diameter and its age, an ecologist fit two models: a least-squares line for age versus diameter (r² = 0.91) and a least-squares line for age versus the square root of diameter (r² = 0.89). The residual plot for the first model shows a clear curved pattern; the residual plot for the second shows random scatter. Which model is more appropriate, and why?",
+  "choices": [
+   "The first model, because it has the larger r².",
+   "The first model, because a curved residual pattern indicates a strong relationship.",
+   "The square-root model, because its residuals show no pattern, which indicates the form of the relationship has been captured.",
+   "Neither model, because r² is less than 0.95 for both."
+  ],
+  "answer": 2,
+  "explanation": "A high r² does not guarantee that a linear form is appropriate. A random residual plot indicates a model with the right form; a curved residual pattern means systematic prediction errors."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A scatterplot of 30 points shows a moderately strong positive linear relationship. One point has an x-value near x̄ but a y-value far above the rest of the data. Compared with the results without this point, what is the most likely effect of including it?",
+  "choices": [
+   "The slope increases greatly, but the correlation is unchanged.",
+   "Both the slope and the correlation increase.",
+   "The correlation becomes negative.",
+   "The correlation decreases noticeably, but the slope changes very little."
+  ],
+  "answer": 3,
+  "explanation": "A point near x̄ has little leverage, so it barely tilts the line, though it raises the intercept slightly. Its large residual adds unexplained scatter, which weakens r."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The scatterplot shows fertilizer amount and crop yield for 13 test plots. The correlation is r = −0.00. Which statement is correct?",
+  "choices": [
+   "There is a strong relationship between fertilizer amount and yield, but it is curved, so the correlation does not describe it.",
+   "There is no relationship between fertilizer amount and yield, because r is close to 0.",
+   "There is a weak positive linear relationship, because r is slightly greater than 0.",
+   "A least-squares line would make accurate predictions, because the points are close together."
+  ],
+  "answer": 0,
+  "explanation": "Correlation measures only the strength of a linear relationship. Yield rises and then falls as fertilizer increases, a strong nonlinear pattern that r near 0 completely misses.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" font-family=\"sans-serif\"><line x1=\"58.0\" y1=\"238.0\" x2=\"366.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"58.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"124.0\" y1=\"238.0\" x2=\"124.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"124.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"190.0\" y1=\"238.0\" x2=\"190.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"190.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">18</text><line x1=\"256.0\" y1=\"238.0\" x2=\"256.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"256.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">24</text><line x1=\"322.0\" y1=\"238.0\" x2=\"322.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"322.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"53.0\" y1=\"238.0\" x2=\"58.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"242.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"53.0\" y1=\"188.2\" x2=\"58.0\" y2=\"188.2\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"192.7\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"53.0\" y1=\"138.4\" x2=\"58.0\" y2=\"138.4\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"142.9\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"53.0\" y1=\"88.7\" x2=\"58.0\" y2=\"88.7\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"93.2\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"53.0\" y1=\"38.9\" x2=\"58.0\" y2=\"38.9\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"43.4\" font-size=\"13\" text-anchor=\"end\">40</text><text x=\"212.0\" y=\"280.0\" font-size=\"13\" text-anchor=\"middle\">Fertilizer amount (g)</text><text x=\"14\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 126.0)\">Yield (kg)</text><circle cx=\"80.0\" cy=\"197.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"102.0\" cy=\"153.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"109.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"146.0\" cy=\"81.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"168.0\" cy=\"54.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"190.0\" cy=\"43.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"212.0\" cy=\"40.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"234.0\" cy=\"41.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"256.0\" cy=\"59.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"278.0\" cy=\"78.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"300.0\" cy=\"109.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"322.0\" cy=\"152.9\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"344.0\" cy=\"197.7\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "For a sample of rental bikes, the correlation between age of the bike (years) and number of rentals last month is −0.45. The standard deviation of ages is 2.5 years, and the standard deviation of rental counts is 8.2 rentals. What is the slope of the least-squares line for predicting rentals from age?",
+  "choices": [
+   "−3.28",
+   "−1.48",
+   "−0.45",
+   "−0.14"
+  ],
+  "answer": 1,
+  "explanation": "b = r·s_y/s_x = −0.45(8.2/2.5) ≈ −1.48 rentals per year. Using s_x/s_y inverts the ratio."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The correlation between a city's elevation and its average January temperature, for a sample of cities, is r = −0.8. What percent of the variation in average January temperature is NOT explained by the least-squares line using elevation?",
+  "choices": [
+   "20%",
+   "36%",
+   "64%",
+   "80%"
+  ],
+  "answer": 1,
+  "explanation": "r² = (−0.8)² = 0.64, so 64% of the variation is explained by the linear model and 100% − 64% = 36% is not."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A data set relates the amount of water used (x) to tomato yield (y). Every yield value is increased by 5 kilograms because of a recording error. Compared with the original least-squares line, what happens to the new line and the correlation?",
+  "choices": [
+   "The slope increases by 5, and the correlation stays the same.",
+   "The slope and correlation stay the same, and the y-intercept increases by 5.",
+   "The slope, intercept, and correlation all stay the same.",
+   "The y-intercept increases by 5, and the correlation increases."
+  ],
+  "answer": 1,
+  "explanation": "Adding a constant to every y-value shifts all points up by 5 without changing their pattern, so the slope and r are unchanged while the whole line, including its intercept, moves up 5 units."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A least-squares line predicts the number of visitors to a park from the daily high temperature. On one day, the residual was +240 visitors. What does this mean?",
+  "choices": [
+   "The line predicted 240 more visitors than actually came that day.",
+   "The number of visitors increased by 240 from the previous day.",
+   "The actual number of visitors that day was 240 more than the line predicted.",
+   "The temperature that day was 240 degrees above the predicted value."
+  ],
+  "answer": 2,
+  "explanation": "A residual is actual − predicted, so a positive residual means the line underpredicted: 240 more visitors came than predicted."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A least-squares line was fit to predict reaction time (ms) from hours of sleep, using data for adults who slept between 4 and 9 hours. Which prediction is likely to be most reliable?",
+  "choices": [
+   "A prediction for an adult who slept 12 hours, made with a line that has r = 0.95",
+   "A prediction for an adult who slept 6.5 hours, made with a line whose residual plot shows a curved pattern",
+   "A prediction for an adult who slept 2 hours, made with a line that has a small value of s",
+   "A prediction for an adult who slept 6.5 hours, made with a line that has a small value of s and no pattern in the residual plot"
+  ],
+  "answer": 3,
+  "explanation": "Reliable predictions come from interpolation (x within the data range) with a model of appropriate form (no residual pattern) and small typical errors. Predictions for 12 or 2 hours are extrapolations."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A store's least-squares line for predicting weekly units sold from advertising spending (in hundreds of dollars) is: predicted units = 12.0 + 0.8(spending). The residual plot is shown. What was the actual number of units sold in the week with $2,500 of advertising spending?",
+  "choices": [
+   "28",
+   "29",
+   "32",
+   "35"
+  ],
+  "answer": 3,
+  "explanation": "For spending = 25 (hundreds), predicted units = 12.0 + 0.8(25) = 32. The residual plot shows a residual of +3 at x = 25, so actual = predicted + residual = 35.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" font-family=\"sans-serif\"><line x1=\"58.0\" y1=\"238.0\" x2=\"366.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"86.0\" y1=\"238.0\" x2=\"86.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"86.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"142.0\" y1=\"238.0\" x2=\"142.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"142.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"198.0\" y1=\"238.0\" x2=\"198.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"198.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"254.0\" y1=\"238.0\" x2=\"254.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"254.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"310.0\" y1=\"238.0\" x2=\"310.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"310.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"366.0\" y1=\"238.0\" x2=\"366.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"366.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"53.0\" y1=\"238.0\" x2=\"58.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"242.5\" font-size=\"13\" text-anchor=\"end\">−4</text><line x1=\"53.0\" y1=\"182.0\" x2=\"58.0\" y2=\"182.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"186.5\" font-size=\"13\" text-anchor=\"end\">−2</text><line x1=\"53.0\" y1=\"126.0\" x2=\"58.0\" y2=\"126.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"130.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"53.0\" y1=\"70.0\" x2=\"58.0\" y2=\"70.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"74.5\" font-size=\"13\" text-anchor=\"end\">2</text><line x1=\"53.0\" y1=\"14.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">4</text><text x=\"212.0\" y=\"280.0\" font-size=\"13\" text-anchor=\"middle\">Advertising spending ($ hundreds)</text><text x=\"14\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 126.0)\">Residual (units sold)</text><line x1=\"58.0\" y1=\"126.0\" x2=\"366.0\" y2=\"126.0\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"86.0\" cy=\"84.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"114.0\" cy=\"182.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"142.0\" cy=\"112.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"170.0\" cy=\"42.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"198.0\" cy=\"154.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"226.0\" cy=\"196.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"254.0\" cy=\"98.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"282.0\" cy=\"140.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"310.0\" cy=\"70.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"338.0\" cy=\"182.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which statement about a point with high leverage in a scatterplot is correct?",
+  "choices": [
+   "A high-leverage point that lies close to the line formed by the other points can make the correlation stronger while having little effect on the slope.",
+   "A high-leverage point always decreases the correlation.",
+   "A high-leverage point always has a large residual.",
+   "A high-leverage point has a y-value far from ȳ but an x-value close to x̄."
+  ],
+  "answer": 0,
+  "explanation": "Leverage comes from an extreme x-value. If such a point follows the pattern of the rest, it extends the linear trend, strengthening r without changing the slope much; points with high leverage often have small residuals because they pull the line toward themselves."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A researcher used data on 60 adults to fit the least-squares line: predicted weekly exercise hours = 1.2 + 0.08(resting-heart-rate reduction). A colleague wants to predict resting-heart-rate reduction for an adult who exercises 5 hours per week. What should the colleague do?",
+  "choices": [
+   "Solve 5 = 1.2 + 0.08x for x, because the same line works in both directions.",
+   "Fit a separate least-squares line with exercise hours as the explanatory variable, because the given line minimizes errors in predicting exercise hours, not heart-rate reduction.",
+   "Use the reciprocal of the slope, 1/0.08 = 12.5, as the slope of the new line.",
+   "Use the given line with x = 5, because x and y can be interchanged in regression."
+  ],
+  "answer": 1,
+  "explanation": "The least-squares line for y on x minimizes vertical squared deviations; predicting x from y requires a different line. Inverting the equation gives the right answer only when r = ±1."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Why is the least-squares regression line called \"least squares\"?",
+  "choices": [
+   "It minimizes the sum of the squared x-values.",
+   "It makes the squared correlation as small as possible.",
+   "Among all possible lines, it gives the smallest possible sum of the squared residuals.",
+   "It passes through the smallest number of data points."
+  ],
+  "answer": 2,
+  "explanation": "The least-squares line chooses the slope and intercept that minimize Σ(y − ŷ)², the sum of squared vertical distances from the points to the line."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A least-squares line predicts the weight of a package (kilograms) from its length measured in inches, with slope 0.254. If length is instead measured in centimeters (1 inch = 2.54 centimeters) and the line is refit, what is the new slope?",
+  "choices": [
+   "0.1",
+   "0.254",
+   "0.645",
+   "2.54"
+  ],
+  "answer": 0,
+  "explanation": "Each inch is 2.54 centimeters, so a 1-centimeter increase is 1/2.54 of an inch, and the predicted weight changes by 0.254/2.54 = 0.1 kilogram per centimeter. The correlation is unchanged, but the slope depends on units."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "For a set of bivariate data, the least-squares line has slope 0.5, the correlation is r = 0.8, and the standard deviation of the x-values is 4. What is the standard deviation of the y-values?",
+  "choices": [
+   "1.6",
+   "2.5",
+   "4.0",
+   "6.4"
+  ],
+  "answer": 1,
+  "explanation": "Because b = r·s_y/s_x, s_y = b·s_x/r = 0.5(4)/0.8 = 2.5. Multiplying instead of dividing by r gives 1.6."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The scatterplot shows weekly practice hours and test scores for 24 music students from two different programs. The correlation for all 24 students is r = 0.96. Which statement is best supported?",
+  "choices": [
+   "Within each cluster, the scores increase strongly and linearly with practice hours.",
+   "The correlation would be about the same if it were computed separately for each cluster.",
+   "Because r is close to 1, each additional hour of practice causes a higher score.",
+   "The high correlation is produced mainly by the separation between two clusters; within each cluster there is little linear association."
+  ],
+  "answer": 3,
+  "explanation": "Within the two clusters the points show only a weak linear trend (r ≈ −0.06 and 0.36), but the clusters sit at opposite corners, so the overall r is high. Observational data also cannot establish causation.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" font-family=\"sans-serif\"><line x1=\"58.0\" y1=\"238.0\" x2=\"366.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"238.0\" x2=\"58.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"58.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"109.3\" y1=\"238.0\" x2=\"109.3\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"109.3\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"160.7\" y1=\"238.0\" x2=\"160.7\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"160.7\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"212.0\" y1=\"238.0\" x2=\"212.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"212.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"263.3\" y1=\"238.0\" x2=\"263.3\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"263.3\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"314.7\" y1=\"238.0\" x2=\"314.7\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"314.7\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"366.0\" y1=\"238.0\" x2=\"366.0\" y2=\"243.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"366.0\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"53.0\" y1=\"238.0\" x2=\"58.0\" y2=\"238.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"242.5\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"53.0\" y1=\"200.7\" x2=\"58.0\" y2=\"200.7\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"205.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"53.0\" y1=\"163.3\" x2=\"58.0\" y2=\"163.3\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"167.8\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"53.0\" y1=\"126.0\" x2=\"58.0\" y2=\"126.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"130.5\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"53.0\" y1=\"88.7\" x2=\"58.0\" y2=\"88.7\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"93.2\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"53.0\" y1=\"51.3\" x2=\"58.0\" y2=\"51.3\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"55.8\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"53.0\" y1=\"14.0\" x2=\"58.0\" y2=\"14.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"50.0\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">70</text><text x=\"212.0\" y=\"280.0\" font-size=\"13\" text-anchor=\"middle\">Hours of practice per week</text><text x=\"14\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 126.0)\">Test score</text><circle cx=\"142.7\" cy=\"189.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"129.9\" cy=\"182.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"137.6\" cy=\"170.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"91.4\" cy=\"178.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"132.4\" cy=\"185.7\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"158.1\" cy=\"193.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"117.0\" cy=\"170.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"91.4\" cy=\"193.2\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"158.1\" cy=\"174.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"135.0\" cy=\"182.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"99.1\" cy=\"178.3\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"135.0\" cy=\"185.7\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"340.3\" cy=\"62.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"278.7\" cy=\"62.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"330.1\" cy=\"47.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"317.2\" cy=\"58.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"281.3\" cy=\"70.0\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"278.7\" cy=\"62.5\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"337.8\" cy=\"36.4\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"289.0\" cy=\"43.9\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"296.7\" cy=\"47.6\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"314.7\" cy=\"55.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"296.7\" cy=\"40.1\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"263.3\" cy=\"58.8\" r=\"4\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ }
+]

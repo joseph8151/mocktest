@@ -5,12 +5,12 @@
     "difficulty": 1,
     "stem": "In a single year, 16-year-old Mateo moves to a new city, starts at a new school, and welcomes a baby sister into the family. Health psychologists would classify this cluster of events as which type of stressor?",
     "choices": [
-      "Significant life changes",
       "Catastrophes",
+      "Approach-approach conflicts",
       "Daily hassles",
-      "Approach-approach conflicts"
+      "Significant life changes"
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "Major transitions such as moving, changing schools, and family additions are significant life changes; even welcome changes demand adjustment. Catastrophes are large-scale, unpredictable events such as natural disasters that affect many people at once."
   },
   {
@@ -19,12 +19,12 @@
     "difficulty": 1,
     "stem": "On a typical school day, Hana misses the bus, can't find her phone charger, and waits in a long lunch line. Research suggests that the buildup of such minor irritations can affect well-being. These events are best described as",
     "choices": [
+      "traumatic stressors",
       "catastrophes",
-      "daily hassles",
       "significant life changes",
-      "traumatic stressors"
+      "daily hassles"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Daily hassles are small, everyday annoyances whose accumulated effect can raise stress and affect health. None of these events is a major life transition or a large-scale disaster."
   },
   {
@@ -34,11 +34,11 @@
     "stem": "Before the final round of a debate tournament, Priya notices her heart racing. She tells a teammate, \"I've prepared for this—I can't wait to get up there,\" and she performs at her best. Priya's experience best illustrates",
     "choices": [
       "distress, because her physiological arousal increased",
+      "an avoidance-avoidance conflict",
       "the exhaustion stage of the general adaptation syndrome",
-      "eustress, because she perceived the stressor as a motivating challenge",
-      "an avoidance-avoidance conflict"
+      "eustress, because she perceived the stressor as a motivating challenge"
     ],
-    "answer": 2,
+    "answer": 3,
     "explanation": "Eustress is positive stress that is appraised as a challenge and can enhance performance. Increased arousal alone does not make stress harmful; Priya's appraisal and her strong performance mark it as eustress."
   },
   {
@@ -47,12 +47,12 @@
     "difficulty": 2,
     "stem": "For several months, Devin has been helping care for a parent recovering from surgery while keeping up with school. At first he felt shaken and overwhelmed; then for many weeks he managed his responsibilities while feeling constantly tense. Lately he feels drained and has caught three colds in a row. According to Hans Selye's general adaptation syndrome, Devin is most likely in which stage?",
     "choices": [
-      "Exhaustion",
-      "Resistance",
       "Alarm reaction",
-      "Recovery"
+      "Resistance",
+      "Recovery",
+      "Exhaustion"
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "Prolonged stress depletes the body's resources, leaving a person drained and more vulnerable to illness, which marks the exhaustion stage. The weeks of tense but effective coping represented the resistance stage."
   },
   {
@@ -62,25 +62,25 @@
     "stem": "A company announces a reorganization that will last at least a year. Six weeks in, researchers find that employees have elevated levels of stress hormones but are performing their jobs normally. If the stressor continues without relief, what does Selye's general adaptation syndrome predict?",
     "choices": [
       "Hormone levels will return to baseline because the body has fully adapted to the stressor",
+      "Parasympathetic activity will rise and remain permanently above normal levels",
       "The employees will cycle back to the alarm reaction, which will strengthen their immune response",
-      "The employees' resistance to illness will decline as the body's resources are depleted",
-      "Parasympathetic activity will rise and remain permanently above normal levels"
+      "The employees' resistance to illness will decline as the body's resources are depleted"
     ],
-    "answer": 2,
+    "answer": 3,
     "explanation": "The employees are in the resistance stage, coping at a physiological cost; continued stress leads to exhaustion and greater vulnerability to disease. Coping during resistance does not mean arousal has returned to baseline."
   },
   {
     "exam_type": "AP_PSYCH",
     "section": "mcq",
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "Leila has been invited to join the varsity robotics team, which excites her, but joining means giving up most weekends with her friends. Leila is experiencing which type of conflict?",
     "choices": [
       "Approach-approach",
+      "Approach-avoidance",
       "Avoidance-avoidance",
-      "Multiple approach-avoidance",
-      "Approach-avoidance"
+      "Multiple approach-avoidance"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "A single goal that has both attractive and unattractive features creates an approach-avoidance conflict. A multiple approach-avoidance conflict would require choosing among two or more options that each have pros and cons."
   },
   {
@@ -91,10 +91,10 @@
     "choices": [
       "Approach-approach",
       "Approach-avoidance",
-      "Multiple approach-avoidance",
-      "Avoidance-avoidance"
+      "Avoidance-avoidance",
+      "Multiple approach-avoidance"
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "Sam must choose between two undesirable options, which defines an avoidance-avoidance conflict."
   },
   {
@@ -131,12 +131,12 @@
     "difficulty": 1,
     "stem": "When a severe storm knocks out power in her neighborhood, Grace gathers her younger siblings, comforts them, and calls neighbors to check in and share supplies. Grace's response best illustrates",
     "choices": [
-      "the fight-or-flight response",
       "the tend-and-befriend response",
+      "the fight-or-flight response",
       "the exhaustion stage of the general adaptation syndrome",
       "learned helplessness"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "The tend-and-befriend response is a stress reaction of protecting and caring for others and seeking social connection. Grace neither confronts nor flees the threat, so fight-or-flight does not fit."
   },
   {
@@ -146,11 +146,11 @@
     "stem": "Researchers created a tiny, medically supervised skin wound on the arms of university student volunteers twice: once during summer break and once during the week before final exams. The same wounds took noticeably longer to heal during exam week. Which is the most important limitation in concluding that psychological stress caused the slower healing?",
     "choices": [
       "Because each student was tested twice, individual differences in healing ability were not controlled",
-      "Exam week may have differed from summer break in other ways, such as sleep and diet, that also affect healing",
+      "Healing time is a subjective measure that cannot be operationally defined",
       "Because the sample included only volunteers, the healing measure has low reliability",
-      "Healing time is a subjective measure that cannot be operationally defined"
+      "Exam week may have differed from summer break in other ways, such as sleep and diet, that also affect healing"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Testing the same students in both periods actually controls individual differences, but the periods were not randomly assigned, so changes in sleep, diet, or exercise that accompany exam week are confounding variables."
   },
   {
@@ -159,12 +159,12 @@
     "difficulty": 2,
     "stem": "In a large survey, adults who reported more adverse childhood experiences (ACEs), such as household instability or neglect, had higher rates of heart disease and depression, and the risk rose with each additional ACE reported. Which interpretation is best supported?",
     "choices": [
-      "Every person who experiences several ACEs will develop heart disease or depression",
       "ACEs are associated with greater health risk, although this survey alone cannot establish that ACEs caused the outcomes",
+      "Every person who experiences several ACEs will develop heart disease or depression",
       "Because the risk rose with each ACE, the survey proves that ACEs cause depression",
       "Protective factors such as supportive relationships cannot reduce the effects of ACEs"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Survey data show an association and a dose-response pattern but cannot establish causation, and higher risk does not mean every exposed person will be affected. Even a dose-response correlation could reflect other variables linked to ACEs."
   },
   {
@@ -173,12 +173,12 @@
     "difficulty": 1,
     "stem": "Two call-center employees handle the same number of difficult calls each day. Rosa can choose when to take breaks and how to order her tasks; Jamal's schedule is set entirely by his supervisor. Jamal reports more stress symptoms. Which factor best explains the difference?",
     "choices": [
-      "Their stage in the general adaptation syndrome",
       "The number of daily hassles each faces",
       "Perceived control over the stressor",
+      "Their stage in the general adaptation syndrome",
       "An approach-approach conflict"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Their workloads are identical, but Rosa has more control over how she handles it; a sense of control reduces the impact of a stressor."
   },
   {
@@ -188,11 +188,11 @@
     "stem": "Kai and Jonah run in the same championship race. Kai thinks, \"I've trained hard—this is my chance to see what I can do.\" Jonah thinks, \"If I don't win, everyone will see I'm a failure.\" Which prediction is most consistent with research on the cognitive appraisal of stress?",
     "choices": [
       "Both will experience the same stress response, because the stressor is identical",
-      "Jonah is likely to experience more distress, because he appraises the race as a threat rather than a challenge",
       "Kai is likely to experience more distress, because positive expectations raise physiological arousal",
+      "Jonah is likely to experience more distress, because he appraises the race as a threat rather than a challenge",
       "Neither will experience stress, because sports are a source of eustress for all athletes"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "How a person appraises a stressor shapes the stress response: viewing an event as a threat produces more distress than viewing the same event as a challenge."
   },
   {
@@ -216,11 +216,11 @@
     "stem": "A researcher asks participants how satisfied they are with their lives overall, how often they feel positive emotions, and how often they feel negative emotions. Together, these measures assess",
     "choices": [
       "self-efficacy",
-      "posttraumatic growth",
+      "subjective well-being",
       "resilience",
-      "subjective well-being"
+      "posttraumatic growth"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Subjective well-being is a person's self-perceived happiness or life satisfaction, typically measured by life satisfaction plus frequent positive and infrequent negative emotions."
   },
   {
@@ -229,12 +229,12 @@
     "difficulty": 2,
     "stem": "A year after a serious car accident and a long rehabilitation, Rafael says that he now appreciates his relationships more, has discovered strengths he did not know he had, and has changed his life priorities. This pattern best illustrates",
     "choices": [
-      "resilience",
       "posttraumatic growth",
+      "resilience",
       "posttraumatic stress disorder",
       "eustress"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Posttraumatic growth is positive psychological change beyond one's previous level of functioning after struggling with very difficult circumstances. Resilience refers to adapting well and returning to prior functioning, not changing for the better."
   },
   {
@@ -258,11 +258,11 @@
     "stem": "Positive psychologists group character strengths under six broad virtues. Ana is known for her curiosity, love of learning, and ability to consider problems from many perspectives. These strengths belong to which virtue?",
     "choices": [
       "Courage",
+      "Justice",
       "Temperance",
-      "Wisdom and knowledge",
-      "Justice"
+      "Wisdom and knowledge"
     ],
-    "answer": 2,
+    "answer": 3,
     "explanation": "Curiosity, love of learning, and open-minded perspective are cognitive strengths classified under wisdom and knowledge."
   },
   {
@@ -271,12 +271,12 @@
     "difficulty": 3,
     "stem": "Jordan often feels awe when looking at the night sky, regularly expresses thanks to others, stays hopeful about the future, and has a playful sense of humor. In the framework of character strengths and virtues, these strengths fall under which virtue?",
     "choices": [
+      "Humanity",
       "Transcendence",
       "Temperance",
-      "Humanity",
       "Justice"
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "Appreciation of beauty, gratitude, hope, humor, and spirituality are grouped under transcendence, strengths that connect people to something larger and provide meaning. Humanity covers interpersonal strengths such as love and kindness."
   },
   {
@@ -299,12 +299,12 @@
     "difficulty": 2,
     "stem": "A survey of 400 adults finds a correlation of −0.38 between the number of hours they volunteer each month and their scores on a measure of depressive symptoms. Which is a plausible explanation for this correlation other than volunteering reducing depressive symptoms?",
     "choices": [
-      "A correlation of −0.38 is too weak to reflect any real relationship",
       "The negative sign shows that volunteering increases depressive symptoms",
       "People with more depressive symptoms may have less energy and motivation to volunteer",
+      "A correlation of −0.38 is too weak to reflect any real relationship",
       "Because the sample is large, the correlation must reflect a causal effect"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Correlation cannot establish direction: depressive symptoms such as low energy could reduce volunteering (reverse causation). A negative correlation means higher volunteering goes with lower symptom scores, not higher."
   },
   {
@@ -313,18 +313,18 @@
     "difficulty": 2,
     "stem": "Elena, a concert violinist, practices about eight hours a day, follows an unusual bedtime ritual, and is intensely focused on music. She enjoys her life, maintains close relationships, and performs well professionally. Why would a clinician be unlikely to diagnose a psychological disorder?",
     "choices": [
+      "Her behaviors do not cause her significant distress or impair her daily functioning",
       "Her behaviors are statistically uncommon",
       "Psychological disorders cannot be diagnosed in people who are highly successful",
-      "Her behaviors do not cause her significant distress or impair her daily functioning",
       "Her behaviors began in adulthood rather than in childhood"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Psychological disorders involve dysfunctional or maladaptive patterns that cause significant distress or interfere with daily life. Being unusual is not enough for a diagnosis."
   },
   {
     "exam_type": "AP_PSYCH",
     "section": "mcq",
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "A student claims, \"Once a clinician looks up a disorder in the DSM-5-TR, the manual tells them exactly which treatment to use.\" Which correction is most accurate?",
     "choices": [
       "The DSM-5-TR lists the single most effective medication for each disorder",
@@ -341,12 +341,12 @@
     "difficulty": 1,
     "stem": "In evaluating a client with persistent anxiety, a psychologist considers the client's family history of anxiety, the client's habit of expecting the worst, and recent conflict in the client's household. The psychologist is using which approach?",
     "choices": [
-      "The medical model alone",
-      "The psychodynamic approach",
       "The biopsychosocial approach",
+      "The psychodynamic approach",
+      "The medical model alone",
       "The behavioral approach"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Considering biological (family history), psychological (thinking habits), and social (household conflict) influences together is the biopsychosocial approach."
   },
   {
@@ -355,12 +355,12 @@
     "difficulty": 1,
     "stem": "Two sisters share a family history of depression. One develops a major depressive episode after losing her job and going through a divorce in the same year; the other, who has faced no such events, does not. Which model best explains this difference?",
     "choices": [
-      "The medical model",
       "The psychodynamic model",
+      "The diathesis-stress model",
       "The humanistic model",
-      "The diathesis-stress model"
+      "The medical model"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "The diathesis-stress model proposes that a predisposition (diathesis) leads to a disorder when combined with environmental stress, which fits the sister who faced major stressors."
   },
   {
@@ -369,12 +369,12 @@
     "difficulty": 2,
     "stem": "Shortly after her grandmother's death, a teenager tells a counselor that she briefly heard her grandmother's voice comforting her. In her family's culture, such experiences during grief are common and considered meaningful, and she is otherwise functioning well. How would a clinician following the DSM-5-TR most likely interpret this?",
     "choices": [
-      "As an experience to be understood within its cultural context that is not, by itself, evidence of a disorder",
       "As a hallucination that meets the criteria for schizophrenia",
+      "As an experience to be understood within its cultural context that is not, by itself, evidence of a disorder",
       "As a symptom of dissociative identity disorder",
       "As a delusion that requires immediate antipsychotic medication"
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "The DSM-5-TR directs clinicians to consider cultural context; culturally accepted experiences, especially during grief and without impairment, are not by themselves signs of a disorder."
   },
   {
@@ -383,12 +383,12 @@
     "difficulty": 3,
     "stem": "Two clinicians use the same structured interview to independently diagnose 50 clients, and they assign the same diagnosis in 46 cases. Which conclusion is best supported?",
     "choices": [
-      "The procedure shows high inter-rater reliability, but these data alone do not show that the diagnoses are valid",
       "The diagnoses are valid, because the clinicians reached the same conclusions",
+      "The procedure shows high inter-rater reliability, but these data alone do not show that the diagnoses are valid",
       "The procedure has low reliability, because the clinicians disagreed in 4 cases",
       "The procedure has high test-retest reliability, because each client was assessed twice"
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "Agreement in 46 of 50 cases (92%) shows strong inter-rater reliability, but consistent diagnoses could still be consistently wrong; reliability does not establish validity. Two raters judging at once is not test-retest reliability."
   },
   {
@@ -397,12 +397,12 @@
     "difficulty": 2,
     "stem": "Which model of psychological disorders do these results most directly support?",
     "choices": [
+      "A purely environmental model, because high stress affected both vulnerability groups equally",
       "A purely biological model, because vulnerability alone accounted for most cases",
       "The diathesis-stress model, because depression was most common when vulnerability and high stress occurred together",
-      "A purely environmental model, because high stress affected both vulnerability groups equally",
       "A psychodynamic model, because the group differences reflect unconscious conflicts"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "The rate jumped to 31% only when high vulnerability and high stress combined, as the diathesis-stress model predicts. Vulnerability alone (7%) and stress alone (9%) produced only small increases over 4%.",
     "passage": "Researchers followed 400 young adults (100 per group) for five years. At the start, each participant was classified as having high or low vulnerability to depression based on family history. During the study, participants were also classified as experiencing high or low levels of stressful life events. The table shows the percentage of each group who developed a major depressive episode.\n\nGroup | Percentage who developed a major depressive episode\nLow vulnerability, low stress | 4%\nLow vulnerability, high stress | 9%\nHigh vulnerability, low stress | 7%\nHigh vulnerability, high stress | 31%"
   },
@@ -412,12 +412,12 @@
     "difficulty": 3,
     "stem": "Which statement about the results is accurate?",
     "choices": [
+      "High stress increased the rate of depression by 24 percentage points in the high-vulnerability group but by only 5 percentage points in the low-vulnerability group",
       "The effect of high stress was about the same in the low- and high-vulnerability groups",
       "Because the study was correlational, it shows that high vulnerability prevents depression under low stress",
-      "High stress increased the rate of depression by 24 percentage points in the high-vulnerability group but by only 5 percentage points in the low-vulnerability group",
       "High vulnerability increased the rate of depression more under low stress than under high stress"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "High stress raised the rate from 7% to 31% (24 points) with high vulnerability but only from 4% to 9% (5 points) with low vulnerability, an interaction. Vulnerability added 3 points under low stress but 22 points under high stress.",
     "passage": "Researchers followed 400 young adults (100 per group) for five years. At the start, each participant was classified as having high or low vulnerability to depression based on family history. During the study, participants were also classified as experiencing high or low levels of stressful life events. The table shows the percentage of each group who developed a major depressive episode.\n\nGroup | Percentage who developed a major depressive episode\nLow vulnerability, low stress | 4%\nLow vulnerability, high stress | 9%\nHigh vulnerability, low stress | 7%\nHigh vulnerability, high stress | 31%"
   },
@@ -427,12 +427,12 @@
     "difficulty": 1,
     "stem": "For the past three years, 9-year-old Eli has had difficulty sustaining attention on tasks, frequently loses school materials, fidgets constantly, and interrupts others, both at home and at school. These patterns interfere with his learning and friendships. Which diagnosis is most consistent with these symptoms?",
     "choices": [
+      "Bipolar I disorder",
       "Autism spectrum disorder",
       "Attention-deficit/hyperactivity disorder",
-      "Bipolar I disorder",
       "Generalized anxiety disorder"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "A persistent pattern of inattention and hyperactivity-impulsivity, beginning in childhood, present in more than one setting, and interfering with functioning fits ADHD, a neurodevelopmental disorder."
   },
   {
@@ -455,12 +455,12 @@
     "difficulty": 3,
     "stem": "A teacher refers 8-year-old Sofia for an ADHD evaluation because she is restless and inattentive during math class. Her parents, coaches, and other teachers report that she is focused and calm in every other setting. Why would a clinician be cautious about diagnosing ADHD?",
     "choices": [
-      "ADHD symptoms must be present in two or more settings, and Sofia's appear in only one",
       "ADHD cannot be diagnosed until adolescence",
+      "ADHD symptoms must be present in two or more settings, and Sofia's appear in only one",
       "ADHD is diagnosed only when hyperactivity occurs without inattention",
       "ADHD requires that symptoms first appear after age 12"
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "DSM-5-TR criteria require ADHD symptoms to appear in two or more settings (such as home and school); behavior limited to one class suggests a situational cause. Symptoms must begin before age 12, not after."
   },
   {
@@ -484,11 +484,11 @@
     "stem": "Despite clear evidence to the contrary, Wen firmly believes that his coworkers have hidden cameras in his apartment to monitor him. This belief is best described as",
     "choices": [
       "a hallucination, which is a positive symptom of schizophrenia",
-      "a delusion, which is a positive symptom of schizophrenia",
       "a delusion, which is a negative symptom of schizophrenia",
+      "a delusion, which is a positive symptom of schizophrenia",
       "catatonia, which is a negative symptom of schizophrenia"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "A firmly held false belief is a delusion (here, persecutory), and delusions are positive symptoms because they add experiences not present in typical functioning."
   },
   {
@@ -497,12 +497,12 @@
     "difficulty": 2,
     "stem": "A person with schizophrenia shows little facial expression, speaks very little, and has stopped starting activities such as cooking or seeing friends. These features are best classified as",
     "choices": [
-      "negative symptoms, because they reflect a reduction or absence of typical functioning",
       "positive symptoms, because they are added to typical behavior",
+      "negative symptoms, because they reflect a reduction or absence of typical functioning",
       "dissociative symptoms, because they involve a disruption of identity",
       "manic symptoms, because they involve changes in activity level"
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "Reduced emotional expression, reduced speech, and lack of motivation are negative symptoms, which involve the loss of typical functions rather than the addition of unusual experiences."
   },
   {
@@ -512,11 +512,11 @@
     "stem": "Which finding provides the strongest support for the dopamine hypothesis of schizophrenia?",
     "choices": [
       "Some people with schizophrenia have enlarged fluid-filled ventricles in the brain",
-      "Schizophrenia occurs at broadly similar rates in many cultures around the world",
       "Medications that block dopamine receptors reduce hallucinations, and drugs that increase dopamine activity can produce psychosis-like symptoms",
+      "Schizophrenia occurs at broadly similar rates in many cultures around the world",
       "People born in late winter and early spring are slightly more likely to develop schizophrenia"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Evidence that decreasing dopamine activity reduces positive symptoms while increasing it can produce them directly links dopamine to schizophrenia. Ventricle size and birth season point to brain-structure and prenatal explanations, not to dopamine specifically."
   },
   {
@@ -525,12 +525,12 @@
     "difficulty": 1,
     "stem": "Asked about his weekend, a man with schizophrenia says, \"The weekend floated purple, and clocks taste the window because seventeen.\" This is an example of",
     "choices": [
+      "flat affect",
       "a delusion of grandeur",
-      "disorganized speech",
       "catatonia",
-      "flat affect"
+      "disorganized speech"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Speech with jumbled, illogical word combinations (sometimes called word salad) reflects disorganized thinking. It expresses no particular false belief, so it is not a delusion."
   },
   {
@@ -539,12 +539,12 @@
     "difficulty": 1,
     "stem": "For the past three weeks, Aaliyah has felt sad most of the day, has lost interest in activities she used to enjoy, has been sleeping much more than usual, and has had trouble concentrating at school. Which diagnosis is most consistent with these symptoms?",
     "choices": [
+      "Bipolar I disorder",
       "Persistent depressive disorder",
       "Major depressive disorder",
-      "Bipolar I disorder",
       "Generalized anxiety disorder"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "At least two weeks of depressed mood or loss of interest plus changes in sleep and concentration fits a major depressive episode. Persistent depressive disorder requires a much longer duration."
   },
   {
@@ -554,11 +554,11 @@
     "stem": "For more than three years, Victor, an adult, has felt down on most days, with low energy and low self-esteem, although he keeps working and his symptoms rarely become severe enough to stop his daily routine. Which diagnosis best fits this pattern?",
     "choices": [
       "Major depressive disorder, single episode",
-      "Persistent depressive disorder",
       "Bipolar II disorder",
+      "Persistent depressive disorder",
       "Generalized anxiety disorder"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Persistent depressive disorder involves depressed mood on most days for at least two years in adults, often milder but longer-lasting than a major depressive episode."
   },
   {
@@ -595,12 +595,12 @@
     "difficulty": 3,
     "stem": "Over several years, Lena has had multiple episodes of major depression lasting several weeks. She has also had periods of about four days in which she felt unusually upbeat and energetic, needed little sleep, and was very productive; friends noticed the change, but these periods did not impair her work or relationships or require hospitalization. Which diagnosis is most consistent with this history?",
     "choices": [
-      "Bipolar I disorder",
       "Bipolar II disorder",
+      "Bipolar I disorder",
       "Major depressive disorder",
       "Persistent depressive disorder"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Major depressive episodes plus hypomanic episodes (noticeable but not severely impairing elevated mood lasting at least four days) define bipolar II. Bipolar I requires at least one full manic episode, and major depressive disorder excludes any history of hypomania."
   },
   {
@@ -624,11 +624,11 @@
     "stem": "Several times over the past few months, Keisha has suddenly experienced a pounding heart, chest pain, shortness of breath, and a fear that she was dying, with no obvious trigger. She now worries constantly about when the next episode will happen. Which diagnosis is most consistent?",
     "choices": [
       "Generalized anxiety disorder",
-      "Specific phobia",
       "Panic disorder",
+      "Specific phobia",
       "Social anxiety disorder"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Recurrent, unexpected panic attacks followed by persistent worry about future attacks define panic disorder. Generalized anxiety disorder involves ongoing worry about many topics rather than sudden attacks."
   },
   {
@@ -638,11 +638,11 @@
     "stem": "For more than a year, Martin has worried excessively and almost constantly about his grades, his family's finances, his health, and world events. He has trouble controlling the worry and often feels restless, tense, and tired. Which diagnosis is most consistent?",
     "choices": [
       "Panic disorder",
+      "Specific phobia",
       "Obsessive-compulsive disorder",
-      "Generalized anxiety disorder",
-      "Specific phobia"
+      "Generalized anxiety disorder"
     ],
-    "answer": 2,
+    "answer": 3,
     "explanation": "Excessive, hard-to-control worry about many different areas of life for at least six months, with restlessness, tension, and fatigue, characterizes generalized anxiety disorder."
   },
   {
@@ -651,12 +651,12 @@
     "difficulty": 2,
     "stem": "Renata avoids riding buses, shopping in crowded stores, and waiting in long lines because she fears she would be unable to escape or get help if she began to feel faint or panicky. She is not especially concerned about how others judge her. Which diagnosis is most consistent?",
     "choices": [
+      "Agoraphobia",
       "Social anxiety disorder",
-      "Generalized anxiety disorder",
       "Specific phobia",
-      "Agoraphobia"
+      "Generalized anxiety disorder"
     ],
-    "answer": 3,
+    "answer": 0,
     "explanation": "Agoraphobia is fear and avoidance of situations in which escape or help might be difficult if panic-like symptoms occur. Social anxiety disorder centers on fear of being judged or embarrassed, which Renata does not report."
   },
   {
@@ -666,11 +666,11 @@
     "stem": "After getting stuck in an elevator for an hour, Hiro began to feel intense anxiety near elevators, and he now always takes the stairs. Each time he chooses the stairs, his anxiety quickly decreases. According to the learning perspective, what best explains why his avoidance persists?",
     "choices": [
       "Positive reinforcement, because taking the stairs adds a pleasant reward",
-      "Negative reinforcement, because avoiding elevators removes an unpleasant feeling of anxiety",
       "Extinction, because the elevator is no longer paired with being trapped",
+      "Negative reinforcement, because avoiding elevators removes an unpleasant feeling of anxiety",
       "Spontaneous recovery, because the fear returns after a rest period"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Avoidance is strengthened because it removes an aversive state (anxiety), which is negative reinforcement. Avoiding elevators also prevents the extinction that repeated safe exposure would produce."
   },
   {
@@ -693,12 +693,12 @@
     "difficulty": 2,
     "stem": "Walter has persistent difficulty throwing away possessions, including old newspapers and broken appliances, because he feels a strong need to save them and becomes very distressed at the thought of discarding them. His rooms are so cluttered that he can no longer use his kitchen. In the DSM-5-TR, this pattern is most consistent with",
     "choices": [
-      "agoraphobia, an anxiety disorder",
-      "generalized anxiety disorder, an anxiety disorder",
       "persistent depressive disorder, a depressive disorder",
-      "hoarding disorder, an obsessive-compulsive and related disorder"
+      "generalized anxiety disorder, an anxiety disorder",
+      "hoarding disorder, an obsessive-compulsive and related disorder",
+      "agoraphobia, an anxiety disorder"
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "Persistent difficulty discarding possessions, distress at discarding them, and clutter that prevents normal use of living space define hoarding disorder, which the DSM-5-TR groups with obsessive-compulsive and related disorders."
   },
   {
@@ -721,12 +721,12 @@
     "difficulty": 2,
     "stem": "After a frightening robbery, a woman cannot recall important information about her own life from the weeks surrounding the event. Medical tests show no brain injury, her memory for other periods is intact, and she has no nightmares, flashbacks, or other trauma symptoms. Which diagnosis is most consistent?",
     "choices": [
+      "Dissociative amnesia",
       "Dissociative identity disorder",
-      "Major depressive disorder",
       "Posttraumatic stress disorder",
-      "Dissociative amnesia"
+      "Major depressive disorder"
     ],
-    "answer": 3,
+    "answer": 0,
     "explanation": "An inability to recall important personal information, usually related to stress or trauma and not explained by a medical cause, is dissociative amnesia. She shows no distinct identity states, so dissociative identity disorder does not fit."
   },
   {
@@ -774,15 +774,15 @@
   {
     "exam_type": "AP_PSYCH",
     "section": "mcq",
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "Researchers find that the rate of disordered eating among adolescents in a region rose significantly in the decade after television and social media featuring very thin body ideals became widely available. Which perspective on psychological disorders do these findings most directly support?",
     "choices": [
+      "The sociocultural perspective",
       "The biological perspective",
-      "The humanistic perspective",
       "The psychodynamic perspective",
-      "The sociocultural perspective"
+      "The humanistic perspective"
     ],
-    "answer": 3,
+    "answer": 0,
     "explanation": "A change in disorder rates following a change in cultural messages points to the influence of social and cultural factors on disordered eating."
   },
   {
@@ -791,18 +791,18 @@
     "difficulty": 2,
     "stem": "Since adolescence, Rick, now 30, has repeatedly lied to and manipulated others for personal gain, broken laws without concern for the consequences, and shown little remorse for hurting people. Which diagnosis is most consistent with this long-standing pattern?",
     "choices": [
-      "Antisocial personality disorder",
       "Borderline personality disorder",
+      "Avoidant personality disorder",
       "Paranoid personality disorder",
-      "Avoidant personality disorder"
+      "Antisocial personality disorder"
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "A pervasive pattern of disregard for and violation of others' rights, deceitfulness, and lack of remorse, present since adolescence in an adult, characterizes antisocial personality disorder."
   },
   {
     "exam_type": "AP_PSYCH",
     "section": "mcq",
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "For many years, Kara has had intense and unstable relationships, alternating between idealizing and devaluing friends. She experiences rapid shifts in mood that are triggered by interpersonal events, has an unstable sense of who she is, and goes to great lengths to avoid feeling abandoned. Which diagnosis is most consistent with this enduring pattern?",
     "choices": [
       "Borderline personality disorder",
@@ -826,5 +826,516 @@
     ],
     "answer": 0,
     "explanation": "Avoidant personality disorder involves social inhibition driven by fear of criticism and feelings of inadequacy and belongs to the anxious/fearful cluster. People with schizoid personality disorder, by contrast, show little desire for close relationships."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "During psychodynamic therapy, Lucia begins reacting to her therapist with the same resentment and need for approval she has long felt toward her strict father. The therapist helps her explore these feelings. Lucia's reaction illustrates",
+    "choices": [
+      "resistance",
+      "transference",
+      "free association",
+      "unconditional positive regard"
+    ],
+    "answer": 1,
+    "explanation": "Transference occurs when a client redirects feelings from an important earlier relationship onto the therapist, which psychodynamic therapists use to explore unresolved conflicts."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "Whenever his therapist asks about his relationship with his older brother, Nate changes the subject, makes jokes, or \"forgets\" his next appointment. A psychodynamic therapist would interpret this behavior as",
+    "choices": [
+      "transference",
+      "catharsis",
+      "resistance",
+      "active listening"
+    ],
+    "answer": 2,
+    "explanation": "Resistance is the blocking of anxiety-provoking material from awareness, such as avoiding a topic or missing sessions, which psychodynamic therapists see as a sign of something important."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A therapist avoids giving advice or interpretations. Instead, she listens closely, restates the client's feelings, and conveys acceptance so the client can find his own solutions. This therapist is using which approach?",
+    "choices": [
+      "Psychodynamic therapy",
+      "Person-centered (humanistic) therapy",
+      "Behavior therapy",
+      "Rational emotive behavior therapy"
+    ],
+    "answer": 1,
+    "explanation": "Carl Rogers's person-centered therapy is nondirective and relies on active listening, empathy, and acceptance to support the client's own growth."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A client admits to his therapist that he lied to his best friend and feels ashamed. The therapist conveys that she still accepts and values him as a person, even though she does not endorse the lie. This illustrates which element of person-centered therapy?",
+    "choices": [
+      "Interpretation",
+      "Genuineness",
+      "Empathy",
+      "Unconditional positive regard"
+    ],
+    "answer": 3,
+    "explanation": "Unconditional positive regard is an attitude of total acceptance of the client as a person regardless of his actions. Empathy would involve conveying an understanding of his feelings, and genuineness the therapist's openness about her own reactions."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "To treat Mei's intense fear of flying, a therapist first teaches her deep muscle relaxation. Then, while relaxed, Mei imagines a series of increasingly anxiety-provoking scenes, from booking a ticket to sitting on a plane during takeoff. This technique is",
+    "choices": [
+      "flooding",
+      "a token economy",
+      "aversive conditioning",
+      "systematic desensitization"
+    ],
+    "answer": 3,
+    "explanation": "Systematic desensitization pairs relaxation with a gradual hierarchy of feared situations so that calm replaces anxiety (counterconditioning). Flooding would begin with the most feared situation."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A client with a fear of crowds agrees to spend two continuous hours in a packed stadium with her therapist, without leaving, until her anxiety subsides. This approach is best described as",
+    "choices": [
+      "systematic desensitization",
+      "free association",
+      "aversive conditioning",
+      "flooding"
+    ],
+    "answer": 3,
+    "explanation": "Flooding exposes a person to the most feared situation intensely and for a prolonged period, without a gradual hierarchy or escape, so anxiety can extinguish."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A person who wants to stop drinking alcohol takes a medication that causes nausea whenever alcohol is consumed. Over time, the smell and taste of alcohol become associated with feeling sick. This treatment relies on",
+    "choices": [
+      "a token economy",
+      "systematic desensitization",
+      "aversive conditioning",
+      "exposure and response prevention"
+    ],
+    "answer": 2,
+    "explanation": "Aversive conditioning pairs an unwanted behavior or stimulus with an unpleasant state, so the stimulus comes to trigger aversion instead of attraction."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "On a hospital unit, patients earn points for making their beds, attending group sessions, and taking part in activities. The points can later be exchanged for privileges such as extra phone time. This program is an example of",
+    "choices": [
+      "a token economy",
+      "systematic desensitization",
+      "aversive conditioning",
+      "flooding"
+    ],
+    "answer": 0,
+    "explanation": "A token economy is an operant conditioning technique in which desired behaviors earn tokens that can be exchanged for rewards."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "In exposure and response prevention therapy for obsessive-compulsive disorder, a client touches a doorknob and then refrains from washing her hands. What is the main reason this technique is effective?",
+    "choices": [
+      "It positively reinforces the handwashing compulsion so that it becomes voluntary",
+      "It lets the client learn that anxiety declines on its own without the compulsion, weakening the negative reinforcement that maintains it",
+      "It pairs the doorknob with an unpleasant stimulus so the client will avoid touching it in the future",
+      "It helps the client gain insight into the unconscious childhood conflicts that produced the obsession"
+    ],
+    "answer": 1,
+    "explanation": "Compulsions are maintained because they relieve anxiety (negative reinforcement). Preventing the response during exposure lets anxiety subside naturally, so the obsession loses its power and the compulsion is no longer reinforced."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A therapist tells a client, \"Where is the evidence that you absolutely must get into your top-choice college? It would be disappointing, not a catastrophe!\" The therapist's direct, forceful challenging of the client's irrational beliefs is most characteristic of",
+    "choices": [
+      "Beck's cognitive therapy",
+      "person-centered therapy",
+      "rational emotive behavior therapy",
+      "psychodynamic therapy"
+    ],
+    "answer": 2,
+    "explanation": "Albert Ellis's rational emotive behavior therapy vigorously disputes irrational \"must\" beliefs and catastrophizing. Beck's cognitive therapy also targets distorted thinking but uses a gentler, collaborative questioning style."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A therapist asks a client with depression to record negative thoughts that pop up during the day, such as \"My friends find me boring,\" and then works with her to test them by gathering evidence, such as noting how often friends invite her out. This collaborative approach to identifying and testing automatic thoughts is most characteristic of",
+    "choices": [
+      "Beck's cognitive therapy",
+      "rational emotive behavior therapy",
+      "systematic desensitization",
+      "psychodynamic therapy"
+    ],
+    "answer": 0,
+    "explanation": "Aaron Beck's cognitive therapy helps clients identify automatic negative thoughts and test them against evidence, often in a collaborative, question-based style. REBT instead directly confronts and argues against irrational beliefs."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A therapist helps a teen with depression replace thoughts like \"Nothing will ever get better\" with more balanced ones and also assigns her homework to schedule one enjoyable activity each day. Combining these strategies is characteristic of",
+    "choices": [
+      "person-centered therapy",
+      "psychodynamic therapy",
+      "cognitive-behavioral therapy",
+      "biomedical therapy"
+    ],
+    "answer": 2,
+    "explanation": "Cognitive-behavioral therapy combines changing maladaptive thoughts with changing behaviors, often through homework assignments."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "In a therapy group, teens who experience very intense, rapidly shifting emotions practice mindfulness, learn skills for tolerating distress, and work on communicating their needs effectively. Their therapist validates their feelings while also pushing for changes in behavior. This treatment is",
+    "choices": [
+      "rational emotive behavior therapy",
+      "dialectical behavior therapy",
+      "psychoanalysis",
+      "systematic desensitization"
+    ],
+    "answer": 1,
+    "explanation": "Dialectical behavior therapy balances acceptance and change and teaches mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness skills."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "Instead of treating 14-year-old Gabe alone for his angry outbursts, a therapist meets with Gabe, his parents, and his sister together, examining how the family's communication patterns may be maintaining the conflict. This approach is",
+    "choices": [
+      "psychoanalysis",
+      "group therapy",
+      "person-centered therapy",
+      "family therapy"
+    ],
+    "answer": 3,
+    "explanation": "Family therapy treats the family as a system and looks at how members' interactions contribute to one person's difficulties. Group therapy usually brings together unrelated people with similar concerns."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Large reviews comparing many forms of psychotherapy, such as cognitive-behavioral, psychodynamic, and humanistic therapies, often find that clients improve by similar amounts for many problems. Which factor do researchers most often propose as a common contributor to improvement across these approaches?",
+    "choices": [
+      "The specific techniques unique to each approach",
+      "A strong therapeutic alliance between client and therapist",
+      "The use of medication alongside therapy",
+      "The number of years the therapist has studied psychoanalysis"
+    ],
+    "answer": 1,
+    "explanation": "If different approaches work about equally well, factors they share, especially a trusting, collaborative therapeutic alliance, likely contribute to success. Techniques unique to each approach could not explain similar results across approaches."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A therapist working with a client from a cultural background different from her own asks the client how his family and community view mental health, avoids assuming that her own values apply, and continually reflects on her own biases. The therapist is demonstrating",
+    "choices": [
+      "cultural humility",
+      "transference",
+      "resistance",
+      "the fundamental attribution error"
+    ],
+    "answer": 0,
+    "explanation": "Cultural humility involves ongoing self-reflection, openness to the client's cultural perspective, and avoiding assumptions based on the therapist's own background."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A physician prescribes a selective serotonin reuptake inhibitor (SSRI) for a patient with major depressive disorder. How does this type of medication work?",
+    "choices": [
+      "It blocks dopamine receptors, decreasing dopamine activity",
+      "It increases the activity of GABA, producing rapid calming",
+      "It blocks the reuptake of serotonin, leaving more serotonin available in the synapse",
+      "It replaces serotonin with lithium to stabilize mood"
+    ],
+    "answer": 2,
+    "explanation": "SSRIs slow the reabsorption of serotonin by the sending neuron, so more serotonin remains in the synapse. Blocking dopamine receptors describes antipsychotic medications."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A patient experiences episodes of mania alternating with episodes of depression. Which medication has long been used as a mood stabilizer for this condition?",
+    "choices": [
+      "A stimulant such as methylphenidate",
+      "A benzodiazepine",
+      "Lithium",
+      "An SSRI used on its own"
+    ],
+    "answer": 2,
+    "explanation": "Lithium is a long-established mood stabilizer for bipolar disorders. An antidepressant used alone can risk triggering mania in some people with bipolar disorder."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "After many years of taking a first-generation (typical) antipsychotic medication, a patient develops involuntary, repetitive movements of the face and tongue. This side effect is known as",
+    "choices": [
+      "catatonia",
+      "tardive dyskinesia",
+      "flat affect",
+      "withdrawal syndrome"
+    ],
+    "answer": 1,
+    "explanation": "Tardive dyskinesia is a movement disorder that can result from long-term use of dopamine-blocking antipsychotics, especially older (typical) ones."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A person with intense anxiety is prescribed a benzodiazepine, which enhances the effect of the inhibitory neurotransmitter GABA. Compared with SSRIs, what is a major concern with long-term use of this medication?",
+    "choices": [
+      "It takes several months before any effects are felt",
+      "It frequently causes tardive dyskinesia",
+      "It carries a risk of tolerance and dependence",
+      "It triggers manic episodes in most users"
+    ],
+    "answer": 2,
+    "explanation": "Benzodiazepines act quickly, but long-term use can lead to tolerance, dependence, and withdrawal symptoms. Tardive dyskinesia is associated with antipsychotics, not anti-anxiety drugs."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Which statement correctly distinguishes transcranial magnetic stimulation (TMS) from electroconvulsive therapy (ECT) as treatments for severe depression?",
+    "choices": [
+      "TMS is given under general anesthesia and deliberately triggers a brief seizure, whereas ECT does not",
+      "TMS permanently removes small areas of brain tissue, whereas ECT's effects are temporary",
+      "TMS uses magnetic pulses to stimulate targeted brain areas without inducing a seizure, whereas ECT uses electric current to induce a brief, controlled seizure under anesthesia",
+      "TMS is used mainly for schizophrenia, whereas ECT is used only for phobias"
+    ],
+    "answer": 2,
+    "explanation": "TMS applies repeated magnetic pulses through the scalp to areas such as the prefrontal cortex while the patient is awake; ECT deliberately induces a brief seizure under anesthesia and is reserved mainly for severe, treatment-resistant depression."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "SSRIs begin blocking serotonin reuptake within hours of the first dose, yet patients typically do not notice their mood improving for several weeks. What does this pattern suggest?",
+    "choices": [
+      "SSRIs work only after the body converts them into dopamine",
+      "The improvement must be entirely a placebo effect, since serotonin levels change immediately",
+      "Depression is caused by too much serotonin, which takes weeks to decrease",
+      "The medication's benefits likely involve slower brain changes, such as receptor adjustments or neural growth, rather than serotonin levels alone"
+    ],
+    "answer": 3,
+    "explanation": "Because the chemical change is immediate but the benefit is delayed, the therapeutic effect likely depends on slower adaptations in the brain. A delay alone does not show that the benefit is entirely due to placebo."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A psychologist chooses a treatment for a client by considering the results of well-designed research studies, her own clinical expertise, and the client's preferences, culture, and circumstances. This approach is called",
+    "choices": [
+      "the medical model",
+      "the eclectic approach",
+      "evidence-based practice",
+      "psychoanalysis"
+    ],
+    "answer": 2,
+    "explanation": "Evidence-based practice integrates the best available research with clinical expertise and client characteristics. An eclectic approach mixes techniques from different therapies but does not by definition require research evidence."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "Which is the most likely explanation for the improvement in the wait-list group?",
+    "choices": [
+      "The antidepressant's effects spreading to untreated participants",
+      "The placebo effect produced by taking an inactive pill",
+      "Natural improvement over time, including symptoms easing from the high point at which people enrolled",
+      "Bias from clinicians knowing which pill each participant took"
+    ],
+    "answer": 2,
+    "explanation": "The wait-list group took no pill, so its decrease reflects change over time without treatment, such as spontaneous improvement and regression from unusually severe symptoms at enrollment. The placebo effect would require receiving an inactive treatment.",
+    "passage": "Researchers randomly assigned 180 adults diagnosed with major depressive disorder to one of three groups of 60: a new antidepressant, an identical-looking placebo pill, or a wait-list group that received no pill during the study. Neither participants nor the clinicians rating symptoms knew who received the antidepressant or the placebo. After 8 weeks, symptoms were measured on a 0–52 depression scale (higher = more severe). Results for participants who completed the study:\n\nGroup | Participants who completed | Mean decrease in depression score\nAntidepressant | 45 | 12.4\nPlacebo pill | 55 | 8.6\nWait-list | 56 | 3.1"
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "Based on the means, what is the best estimate of the decrease in depression scores attributable to the antidepressant's active ingredient, beyond the effects of expectations and the passage of time?",
+    "choices": [
+      "3.8 points",
+      "5.5 points",
+      "9.3 points",
+      "12.4 points"
+    ],
+    "answer": 0,
+    "explanation": "The placebo group experienced expectation effects and time effects without the active drug, so the drug's specific effect is 12.4 − 8.6 = 3.8 points. Subtracting the wait-list mean (9.3) still includes the placebo effect.",
+    "passage": "Researchers randomly assigned 180 adults diagnosed with major depressive disorder to one of three groups of 60: a new antidepressant, an identical-looking placebo pill, or a wait-list group that received no pill during the study. Neither participants nor the clinicians rating symptoms knew who received the antidepressant or the placebo. After 8 weeks, symptoms were measured on a 0–52 depression scale (higher = more severe). Results for participants who completed the study:\n\nGroup | Participants who completed | Mean decrease in depression score\nAntidepressant | 45 | 12.4\nPlacebo pill | 55 | 8.6\nWait-list | 56 | 3.1"
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Fifteen participants left the antidepressant group early, many reporting side effects, compared with five in the placebo group. Why does this pattern weaken confidence in the comparison between these two groups?",
+    "choices": [
+      "The groups were no longer the same size, so their means cannot be compared",
+      "The dropouts show that participants were not randomly assigned at the start",
+      "Those who stayed in the antidepressant group may differ systematically from those who left, so the completers' mean may not represent everyone assigned to that group",
+      "The side effects prove that the antidepressant is less effective than the placebo"
+    ],
+    "answer": 2,
+    "explanation": "Unequal dropout (differential attrition) can undo the equivalence created by random assignment: if those who left differed, for example by improving less, the completers' mean is biased. Means can still be compared across groups of different sizes.",
+    "passage": "Researchers randomly assigned 180 adults diagnosed with major depressive disorder to one of three groups of 60: a new antidepressant, an identical-looking placebo pill, or a wait-list group that received no pill during the study. Neither participants nor the clinicians rating symptoms knew who received the antidepressant or the placebo. After 8 weeks, symptoms were measured on a 0–52 depression scale (higher = more severe). Results for participants who completed the study:\n\nGroup | Participants who completed | Mean decrease in depression score\nAntidepressant | 45 | 12.4\nPlacebo pill | 55 | 8.6\nWait-list | 56 | 3.1"
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "Which group showed the largest decrease in mean perceived stress?",
+    "choices": [
+      "Guided relaxation",
+      "Aerobic exercise",
+      "Wait-list",
+      "All three groups decreased by the same amount"
+    ],
+    "answer": 1,
+    "explanation": "The exercise group fell from 26 to 17 (9 points), compared with 7 points for relaxation (25 to 18) and 2 points for the wait-list (26 to 24).",
+    "passage": "Researchers randomly assigned 90 college students who reported high stress to one of three 6-week conditions: aerobic exercise (3 sessions per week), guided relaxation (3 sessions per week), or a wait-list control. Perceived stress was measured on a 0–40 scale (higher = more stress) before and after the 6 weeks. The graph shows each group's mean scores. Statistical tests showed that each program group decreased significantly more than the wait-list group (p < .01), but the difference between the exercise and relaxation groups was not statistically significant (p = .21).",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 290\" width=\"400\" height=\"290\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"290\" fill=\"white\"/><line x1=\"62\" y1=\"230.0\" x2=\"390\" y2=\"230.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"235.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">0</text><line x1=\"62\" y1=\"185.0\" x2=\"390\" y2=\"185.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"190.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">10</text><line x1=\"62\" y1=\"140.0\" x2=\"390\" y2=\"140.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"145.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">20</text><line x1=\"62\" y1=\"95.0\" x2=\"390\" y2=\"95.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"100.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">30</text><line x1=\"62\" y1=\"50.0\" x2=\"390\" y2=\"50.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"55.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">40</text><line x1=\"62\" y1=\"50\" x2=\"62\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"62\" y1=\"230\" x2=\"390\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><text x=\"16\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 140.0)\" fill=\"black\">Mean perceived stress (0–40)</text><rect x=\"78.7\" y=\"113.0\" width=\"36\" height=\"117.0\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"96.7\" y=\"107.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">26</text><rect x=\"118.7\" y=\"153.5\" width=\"36\" height=\"76.5\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"136.7\" y=\"147.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">17</text><text x=\"116.7\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">Exercise</text><rect x=\"188.0\" y=\"117.5\" width=\"36\" height=\"112.5\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"206.0\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">25</text><rect x=\"228.0\" y=\"149.0\" width=\"36\" height=\"81.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"246.0\" y=\"143.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">18</text><text x=\"226.0\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">Relaxation</text><rect x=\"297.3\" y=\"113.0\" width=\"36\" height=\"117.0\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"315.3\" y=\"107.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">26</text><rect x=\"337.3\" y=\"122.0\" width=\"36\" height=\"108.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"355.3\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">24</text><text x=\"335.3\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">Wait-list</text><rect x=\"110\" y=\"12\" width=\"16\" height=\"16\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"132\" y=\"25\" font-size=\"13\" fill=\"black\">Before program</text><rect x=\"250\" y=\"12\" width=\"16\" height=\"16\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"272\" y=\"25\" font-size=\"13\" fill=\"black\">After 6 weeks</text><text x=\"226.0\" y=\"278\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">Group</text></svg>"
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Which conclusion is best supported by the results?",
+    "choices": [
+      "Aerobic exercise is more effective than guided relaxation for reducing stress in college students",
+      "Guided relaxation reduced stress, but aerobic exercise did not",
+      "Neither program was effective, because the wait-list group's stress also decreased",
+      "Both programs reduced stress more than no program, but the study does not show that one program is better than the other"
+    ],
+    "answer": 3,
+    "explanation": "Each program differed significantly from the wait-list, but the 2-point difference between exercise and relaxation was not statistically significant (p = .21), so it could be due to chance.",
+    "passage": "Researchers randomly assigned 90 college students who reported high stress to one of three 6-week conditions: aerobic exercise (3 sessions per week), guided relaxation (3 sessions per week), or a wait-list control. Perceived stress was measured on a 0–40 scale (higher = more stress) before and after the 6 weeks. The graph shows each group's mean scores. Statistical tests showed that each program group decreased significantly more than the wait-list group (p < .01), but the difference between the exercise and relaxation groups was not statistically significant (p = .21).",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 290\" width=\"400\" height=\"290\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"290\" fill=\"white\"/><line x1=\"62\" y1=\"230.0\" x2=\"390\" y2=\"230.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"235.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">0</text><line x1=\"62\" y1=\"185.0\" x2=\"390\" y2=\"185.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"190.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">10</text><line x1=\"62\" y1=\"140.0\" x2=\"390\" y2=\"140.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"145.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">20</text><line x1=\"62\" y1=\"95.0\" x2=\"390\" y2=\"95.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"100.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">30</text><line x1=\"62\" y1=\"50.0\" x2=\"390\" y2=\"50.0\" stroke=\"#ddd\" stroke-width=\"2\"/><text x=\"54\" y=\"55.0\" font-size=\"13\" text-anchor=\"end\" fill=\"black\">40</text><line x1=\"62\" y1=\"50\" x2=\"62\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"62\" y1=\"230\" x2=\"390\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><text x=\"16\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 140.0)\" fill=\"black\">Mean perceived stress (0–40)</text><rect x=\"78.7\" y=\"113.0\" width=\"36\" height=\"117.0\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"96.7\" y=\"107.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">26</text><rect x=\"118.7\" y=\"153.5\" width=\"36\" height=\"76.5\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"136.7\" y=\"147.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">17</text><text x=\"116.7\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">Exercise</text><rect x=\"188.0\" y=\"117.5\" width=\"36\" height=\"112.5\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"206.0\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">25</text><rect x=\"228.0\" y=\"149.0\" width=\"36\" height=\"81.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"246.0\" y=\"143.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">18</text><text x=\"226.0\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">Relaxation</text><rect x=\"297.3\" y=\"113.0\" width=\"36\" height=\"117.0\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"315.3\" y=\"107.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">26</text><rect x=\"337.3\" y=\"122.0\" width=\"36\" height=\"108.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"355.3\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">24</text><text x=\"335.3\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">Wait-list</text><rect x=\"110\" y=\"12\" width=\"16\" height=\"16\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"132\" y=\"25\" font-size=\"13\" fill=\"black\">Before program</text><rect x=\"250\" y=\"12\" width=\"16\" height=\"16\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"272\" y=\"25\" font-size=\"13\" fill=\"black\">After 6 weeks</text><text x=\"226.0\" y=\"278\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">Group</text></svg>"
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "In a study on coping, adult participants are asked to write for 20 minutes about a stressful event from their own lives. Partway through, one participant becomes upset and says she would like to stop. According to ethical guidelines, what should the researcher do?",
+    "choices": [
+      "Encourage her to finish, because incomplete data would weaken the study",
+      "Allow her to stop but withhold the promised compensation, because she did not finish",
+      "Let her stop only if she agrees to return another day to complete the session",
+      "Allow her to stop immediately without penalty and offer support or resources as needed"
+    ],
+    "answer": 3,
+    "explanation": "Participants have the right to withdraw at any time without penalty, and researchers must protect them from harm, which includes offering support to someone who becomes distressed. Withholding compensation or pressuring her to continue would be a penalty for withdrawing."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Researchers want to test a new 10-week therapy for social anxiety disorder, but they are concerned that leaving a control group untreated is unfair to participants. Which design best addresses this ethical concern while still allowing a controlled comparison?",
+    "choices": [
+      "Give all participants the new therapy and compare their scores before and after treatment",
+      "Use a wait-list control group that receives the therapy after the 10-week study period ends",
+      "Let participants choose whether to join the therapy group or the control group",
+      "Tell control participants they are receiving therapy when they are not"
+    ],
+    "answer": 1,
+    "explanation": "A wait-list control keeps random assignment and a comparison group during the study while ensuring every participant eventually receives treatment. A one-group before-after design has no control for change over time, and self-selection destroys random assignment."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A psychologist publishes a detailed, years-long description of one client with dissociative identity disorder, including interviews, records, and test results. What is the main limitation of this research method?",
+    "choices": [
+      "Its findings may not generalize to other people with the disorder",
+      "It cannot provide detailed information about the client",
+      "It requires random assignment, which is unethical for this disorder",
+      "It can measure only correlations between two variables"
+    ],
+    "answer": 0,
+    "explanation": "A case study offers rich detail about one individual, but that person may be unusual, so the findings may not apply to others with the same disorder."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "In a study of 4,000 adults, those who used a stress-management app reported stress scores that were, on average, 0.5 points lower on a 40-point scale than those of adults who did not use it; the difference was statistically significant (p = .002). Which conclusion is most appropriate?",
+    "choices": [
+      "The app produces a large, meaningful reduction in stress for most users",
+      "The difference is unlikely to be due to chance alone, but it is very small and may have little practical importance",
+      "Because p is less than .05, there is a 99.8% chance that the app causes reduced stress",
+      "The result is not statistically significant, because the difference is less than 1 point"
+    ],
+    "answer": 1,
+    "explanation": "With a very large sample, even a tiny difference can be statistically significant; significance indicates the result is unlikely to be due to chance, not that the effect is large. A p-value is not the probability that a causal hypothesis is true, and app users were not randomly assigned."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A researcher statistically combines the results of 120 separate studies of cognitive-behavioral therapy for anxiety to estimate the overall size of its effect. This procedure is called",
+    "choices": [
+      "a meta-analysis",
+      "a case study",
+      "a longitudinal study",
+      "a naturalistic observation"
+    ],
+    "answer": 0,
+    "explanation": "A meta-analysis statistically combines the results of many studies to estimate an overall effect, giving a more reliable picture than any single study."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A school counselor asks students to write their names on a survey about how often they skip classes or vape to cope with stress. The counselor worries the results will underestimate these behaviors. Which problem is the counselor most concerned about?",
+    "choices": [
+      "Experimenter bias in a double-blind design",
+      "Social desirability bias",
+      "Sampling error from too large a sample",
+      "Regression toward the mean"
+    ],
+    "answer": 1,
+    "explanation": "When answers are not anonymous, respondents tend to give answers that make them look good, underreporting disapproved behaviors; this is social desirability bias."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "Researchers assess the same 1,200 children for ADHD symptoms at age 7 and again at ages 12, 18, and 25 to see whether childhood symptoms predict adult employment and relationships. What is a key advantage of this design over a cross-sectional design?",
+    "choices": [
+      "It tracks changes within the same individuals over time",
+      "It eliminates the need for informed consent",
+      "It allows researchers to randomly assign children to have ADHD symptoms",
+      "It produces results more quickly and at lower cost"
+    ],
+    "answer": 0,
+    "explanation": "A longitudinal study follows the same people over time, so it can show how individuals' early characteristics relate to later outcomes; a cross-sectional study compares different people of different ages at one time."
+  },
+  {
+    "exam_type": "AP_PSYCH",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "Six participants completed a depression questionnaire before and after an eight-week mindfulness program. Their scores decreased by 6, 2, 9, 0, 4, and 3 points. What was the mean decrease?",
+    "choices": [
+      "3.5 points",
+      "4.0 points",
+      "4.8 points",
+      "9.0 points"
+    ],
+    "answer": 1,
+    "explanation": "The mean is (6 + 2 + 9 + 0 + 4 + 3) ÷ 6 = 24 ÷ 6 = 4.0 points. The value 3.5 is the median, and 4.8 results from leaving out the participant whose score did not change."
   }
 ]
