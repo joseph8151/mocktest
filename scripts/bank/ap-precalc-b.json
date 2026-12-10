@@ -449,7 +449,7 @@
    "11.111"
   ],
   "answer": 0,
-  "explanation": "A cubic regression on the four points fits them exactly: p(x) ≈ 0.3333x³ + 0.6667x² + −4.0000x + 2.0000. Its local minimum is at x ≈ 1.442, with value ≈ −1.382. The data value −1 at x = 1 is not the lowest point of the curve."
+  "explanation": "A cubic regression on the four points fits them exactly: p(x) = (1/3)x³ + (2/3)x² − 4x + 2. Its local minimum is at x ≈ 1.442, with value ≈ −1.382. The data value −1 at x = 1 is not the lowest point of the curve."
  },
  {
   "exam_type": "AP_PRECALC",
@@ -519,7 +519,7 @@
    "129.7"
   ],
   "answer": 1,
-  "explanation": "Solve e^(−0.0231t) = 1/2: t = ln 2/0.0231 ≈ 30.0 years. Solving 40e^(−0.0231t) = 20 incorrectly as e^(−0.0231t) = 20 confuses the amount remaining with the fraction remaining."
+  "explanation": "Solve e^(−0.0231t) = 1/2: t = ln 2/0.0231 ≈ 30.0 years. Solving e^(0.0231t) = 20 (about 129.7) confuses the amount remaining, 20 grams, with the fraction remaining, 1/2."
  },
  {
   "exam_type": "AP_PRECALC",
@@ -1320,7 +1320,7 @@
    "8.34"
   ],
   "answer": 3,
-  "explanation": "Sinusoidal regression gives y ≈ 3.20 sin(0.90x + (−1.10)) + 5.40, so y(9.5) ≈ 8.34. The value 5.40 is only the midline; polynomial regressions do not repeat and give very different predictions outside the data."
+  "explanation": "Sinusoidal regression gives y ≈ 3.20 sin(0.90x − 1.10) + 5.40, so y(9.5) ≈ 8.34. The value 5.40 is only the midline; polynomial regressions do not repeat and give very different predictions outside the data."
  },
  {
   "exam_type": "AP_PRECALC",
