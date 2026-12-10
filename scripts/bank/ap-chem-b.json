@@ -2356,5 +2356,521 @@
   ],
   "answer": 3,
   "explanation": "At pH 5.0, two units below the pKa, [HIn]/[In⁻] = 10² = 100, so the yellow acid form dominates. A green (mixed) color appears only near pH 7.0."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "For which process is the entropy change of the system, ΔS, clearly positive?",
+  "choices": [
+   "2H₂O₂(l) → 2H₂O(l) + O₂(g)",
+   "N₂(g) + 3H₂(g) → 2NH₃(g)",
+   "H₂O(g) → H₂O(l)",
+   "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)"
+  ],
+  "answer": 0,
+  "explanation": "Producing a gas from liquids greatly increases the number of possible arrangements of the particles, so ΔS > 0. The other processes reduce the moles of gas, condense a gas, or form an ordered solid from dissolved ions."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which sample has the greatest standard molar entropy, S°, at 298 K?",
+  "choices": [
+   "CH₄(g)",
+   "H₂O(l)",
+   "C(s, diamond)",
+   "C₃H₈(g)"
+  ],
+  "answer": 3,
+  "explanation": "Gases have much higher molar entropies than liquids or solids, and among gases a larger, more complex molecule has more ways to distribute its energy (more atoms, more vibrations and rotations), so propane exceeds methane."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Use the standard molar entropies to calculate ΔS° for 2CO(g) + O₂(g) → 2CO₂(g).\n\nSubstance | S° (J/(mol·K))\nCO(g) | 198\nO₂(g) | 205\nCO₂(g) | 214",
+  "choices": [
+   "−189 J/K",
+   "−173 J/K",
+   "+173 J/K",
+   "+189 J/K"
+  ],
+  "answer": 1,
+  "explanation": "ΔS° = 2(214) − [2(198) + 205] = 428 − 601 = −173 J/K, negative because 3 mol of gas becomes 2 mol. Ignoring the coefficients gives 214 − (198 + 205) = −189 J/K."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which reaction has the most negative value of ΔS°?",
+  "choices": [
+   "2H₂(g) + O₂(g) → 2H₂O(l)",
+   "2NO₂(g) → N₂O₄(g)",
+   "4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)",
+   "CaCO₃(s) → CaO(s) + CO₂(g)"
+  ],
+  "answer": 0,
+  "explanation": "Three moles of gas are converted into a liquid, the largest loss of gas-phase particles among the choices. Dimerizing NO₂ loses only one mole of gas, the ammonia oxidation gains a mole of gas, and the CaCO₃ decomposition produces a gas."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "For a reaction, ΔH° = −100. kJ/mol and ΔS° = −200. J/(mol·K). Assuming these values do not change with temperature, what is ΔG° at 400. K?",
+  "choices": [
+   "−180 kJ/mol",
+   "−20 kJ/mol",
+   "+20 kJ/mol",
+   "+7.99 × 10⁴ kJ/mol"
+  ],
+  "answer": 1,
+  "explanation": "ΔG° = ΔH° − TΔS° = −100. kJ − (400. K)(−0.200 kJ/K) = −100. + 80. = −20 kJ/mol. Forgetting to convert ΔS° from J to kJ gives 7.99 × 10⁴, and subtracting 80 instead of adding gives −180."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "For a decomposition reaction, ΔH° = +180 kJ/mol and ΔS° = +200 J/(mol·K). Assuming these values are independent of temperature, under what conditions is the reaction thermodynamically favorable?",
+  "choices": [
+   "Only at temperatures below 900 K",
+   "Only at temperatures above 0.90 K",
+   "At all temperatures, because ΔS° is positive",
+   "Only at temperatures above 900 K"
+  ],
+  "answer": 3,
+  "explanation": "ΔG° = ΔH° − TΔS° becomes negative when T > ΔH°/ΔS° = 180 000 J ÷ 200 J/K = 900 K. Above this temperature the favorable entropy term outweighs the unfavorable enthalpy term. Dividing kJ by J/K without converting gives 0.90 K."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A reaction has ΔH < 0 and ΔS > 0. Under what conditions is it thermodynamically favorable?",
+  "choices": [
+   "At all temperatures",
+   "Only at high temperatures",
+   "Only at low temperatures",
+   "At no temperature"
+  ],
+  "answer": 0,
+  "explanation": "With ΔH negative and −TΔS negative, ΔG = ΔH − TΔS is negative at every temperature."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Liquid water freezes spontaneously at −10 °C but not at +10 °C (at 1 atm). Which statement correctly explains this in terms of the freezing process?",
+  "choices": [
+   "ΔH and ΔS are both positive; at low temperature TΔS exceeds ΔH, so ΔG < 0.",
+   "ΔH is negative and ΔS is positive, so freezing is favored at all temperatures below 100 °C.",
+   "ΔH is positive and ΔS is negative, but at low temperature the surroundings supply the needed energy.",
+   "ΔH and ΔS are both negative; at low temperature |ΔH| exceeds |TΔS|, so ΔG < 0."
+  ],
+  "answer": 3,
+  "explanation": "Freezing releases energy (ΔH < 0) and makes the particles more ordered (ΔS < 0). The unfavorable −TΔS term is smaller at low temperature, so below 0 °C the enthalpy term wins and ΔG < 0; above 0 °C the entropy term wins."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A reaction is thermodynamically favorable at 25 °C but not at 500 °C. Assuming ΔH° and ΔS° do not change with temperature, what are their signs?",
+  "choices": [
+   "ΔH° < 0 and ΔS° < 0",
+   "ΔH° > 0 and ΔS° > 0",
+   "ΔH° < 0 and ΔS° > 0",
+   "ΔH° > 0 and ΔS° < 0"
+  ],
+  "answer": 0,
+  "explanation": "Losing favorability as temperature rises means the −TΔS° term is positive (ΔS° < 0) and grows with T, while a negative ΔH° makes ΔG° negative at low temperature. ΔH° > 0 with ΔS° > 0 would show the opposite behavior."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "For the conversion C(s, diamond) → C(s, graphite), ΔG° = −2.9 kJ/mol at 25 °C, yet diamonds show no detectable change over centuries. Which is the best explanation?",
+  "choices": [
+   "The conversion is thermodynamically unfavorable at 25 °C.",
+   "The conversion has a very large activation energy, so its rate at 25 °C is extremely slow.",
+   "The equilibrium constant for the conversion is less than 1.",
+   "The conversion reaches equilibrium almost immediately, so no change is seen."
+  ],
+  "answer": 1,
+  "explanation": "A negative ΔG° means the process is thermodynamically favorable (K > 1), but thermodynamics says nothing about rate. Rearranging the covalent network requires breaking many strong bonds, so the reaction is under kinetic control."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A mixture of H₂(g) and O₂(g) can be kept at room temperature for years without reacting, although 2H₂(g) + O₂(g) → 2H₂O(l) has ΔG° = −474 kJ. When a small spark is applied, the mixture explodes. Which statement is correct?",
+  "choices": [
+   "The spark changes ΔG° from positive to negative.",
+   "The spark acts as a catalyst by lowering the activation energy of the reaction.",
+   "The spark provides energy for some molecules to overcome the activation energy, and the energy released keeps the reaction going.",
+   "The spark increases the value of K, so the products become favored."
+  ],
+  "answer": 2,
+  "explanation": "Before the spark, the reaction is favorable but too slow to observe. The spark only gets the reaction started; the exothermic reaction then supplies its own activation energy. ΔG° and K depend on temperature, not on the spark."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A reaction has ΔG° = −25 kJ/mol at 298 K. Which statement about its equilibrium constant, K, at 298 K is correct?",
+  "choices": [
+   "K < 1, so reactants are favored at equilibrium.",
+   "K = 1, so neither reactants nor products are favored.",
+   "K < 0, because ΔG° is negative.",
+   "K > 1, so products are favored at equilibrium."
+  ],
+  "answer": 3,
+  "explanation": "From ΔG° = −RT ln K, a negative ΔG° means ln K > 0 and K > 1. K can never be negative."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A reaction has ΔG° = −17.1 kJ/mol at 298 K. Using ΔG° = −2.303RT log K and the value 2.303RT = 5.7 kJ/mol at 298 K, what is K?",
+  "choices": [
+   "1.0 × 10⁻³",
+   "3.0",
+   "1.0 × 10³",
+   "2.0 × 10⁴"
+  ],
+  "answer": 2,
+  "explanation": "log K = −ΔG°/(2.303RT) = 17.1/5.7 = 3.0, so K = 10³ = 1.0 × 10³. Stopping at log K gives 3.0, and dropping the negative sign gives 1.0 × 10⁻³."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "For a certain reaction, ΔG° = +10 kJ/mol at 298 K. A mixture is prepared that contains a large amount of reactants and a very small amount of products, so that Q is much smaller than K. Which statement is correct?",
+  "choices": [
+   "ΔG for the mixture is negative, so the reaction proceeds in the forward direction until Q = K.",
+   "ΔG for the mixture is positive, so no forward reaction can occur.",
+   "ΔG for the mixture equals ΔG°, so the reaction proceeds in reverse.",
+   "ΔG for the mixture is zero, so the mixture is at equilibrium."
+  ],
+  "answer": 0,
+  "explanation": "ΔG° describes standard conditions (Q = 1); the actual ΔG = ΔG° + RT ln Q. When Q < K, ΔG < 0 and net forward reaction occurs, even though ΔG° > 0 means K < 1 so relatively little product forms at equilibrium."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a cell, the reaction glucose + phosphate → glucose-6-phosphate + H₂O has ΔG° = +14 kJ/mol. It is coupled to the hydrolysis of ATP, ATP + H₂O → ADP + phosphate, which has ΔG° = −30 kJ/mol. What is ΔG° for the coupled reaction glucose + ATP → glucose-6-phosphate + ADP?",
+  "choices": [
+   "−44 kJ/mol",
+   "−16 kJ/mol",
+   "+16 kJ/mol",
+   "+44 kJ/mol"
+  ],
+  "answer": 1,
+  "explanation": "Adding the two reactions cancels the water and phosphate and gives the coupled reaction, so ΔG° = +14 + (−30) = −16 kJ/mol, which makes the overall process favorable. Subtracting instead gives +44 kJ/mol."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "At 298 K, the decomposition Fe₂O₃(s) → 2Fe(s) + 3/2 O₂(g) has ΔG° = +742 kJ, and the oxidation 3CO(g) + 3/2 O₂(g) → 3CO₂(g) has ΔG° = −771 kJ. What is ΔG° for the coupled reaction Fe₂O₃(s) + 3CO(g) → 2Fe(s) + 3CO₂(g), and is it thermodynamically favorable at 298 K?",
+  "choices": [
+   "+29 kJ; not favorable",
+   "−1513 kJ; favorable",
+   "+1513 kJ; not favorable",
+   "−29 kJ; favorable"
+  ],
+  "answer": 3,
+  "explanation": "Adding the two equations cancels the O₂, giving the coupled reaction with ΔG° = +742 + (−771) = −29 kJ, so the unfavorable reduction of iron oxide is driven by the favorable oxidation of CO. Subtracting the values gives a magnitude of 1513 kJ."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In which direction do electrons flow through the external wire as the cell operates?",
+  "choices": [
+   "From the Ni electrode to the Ag electrode",
+   "From the Ag electrode to the Ni electrode",
+   "Through the salt bridge from the Ni half-cell to the Ag half-cell",
+   "Electrons do not flow, because the cell is at standard conditions"
+  ],
+  "answer": 0,
+  "explanation": "Ag⁺ has the more positive reduction potential, so it is reduced at the Ag cathode while Ni is oxidized at the anode; electrons travel through the wire from the anode (Ni) to the cathode (Ag). Ions, not electrons, move through the salt bridge.",
+  "passage": "A galvanic cell is constructed at 25 °C as shown, with a nickel electrode in 1.0 M Ni(NO₃)₂ and a silver electrode in 1.0 M AgNO₃, connected by a KNO₃ salt bridge.\n\nHalf-reaction | E° (V)\nAg⁺(aq) + e⁻ → Ag(s) | +0.80\nNi²⁺(aq) + 2e⁻ → Ni(s) | −0.25",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M20,110 L20,240 L170,240 L170,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"22.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><path d=\"M230,110 L230,240 L380,240 L380,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"232.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><rect x=\"70.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"308.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"64.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">Ni</text><text x=\"336.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Ag</text><path d=\"M81,70 L81,30 L178,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M222,30 L319,30 L319,70\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"200.0\" cy=\"30.0\" r=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"35.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">V</text><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#777\" stroke-width=\"14\"/><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><text x=\"200.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">salt bridge (KNO₃)</text><text x=\"95.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M Ni(NO₃)₂</text><text x=\"305.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M AgNO₃</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "What is the standard cell potential, E°cell?",
+  "choices": [
+   "0.55 V",
+   "1.05 V",
+   "1.35 V",
+   "1.85 V"
+  ],
+  "answer": 1,
+  "explanation": "E°cell = E°(cathode) − E°(anode) = 0.80 − (−0.25) = 1.05 V. Reduction potentials are not multiplied by the coefficients used to balance electrons; doing so gives 1.85 V.",
+  "passage": "A galvanic cell is constructed at 25 °C as shown, with a nickel electrode in 1.0 M Ni(NO₃)₂ and a silver electrode in 1.0 M AgNO₃, connected by a KNO₃ salt bridge.\n\nHalf-reaction | E° (V)\nAg⁺(aq) + e⁻ → Ag(s) | +0.80\nNi²⁺(aq) + 2e⁻ → Ni(s) | −0.25",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M20,110 L20,240 L170,240 L170,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"22.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><path d=\"M230,110 L230,240 L380,240 L380,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"232.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><rect x=\"70.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"308.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"64.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">Ni</text><text x=\"336.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Ag</text><path d=\"M81,70 L81,30 L178,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M222,30 L319,30 L319,70\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"200.0\" cy=\"30.0\" r=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"35.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">V</text><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#777\" stroke-width=\"14\"/><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><text x=\"200.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">salt bridge (KNO₃)</text><text x=\"95.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M Ni(NO₃)₂</text><text x=\"305.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M AgNO₃</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "How do the masses of the two electrodes change as the cell operates?",
+  "choices": [
+   "The Ni electrode gains mass, and the Ag electrode loses mass.",
+   "Both electrodes lose mass.",
+   "The Ni electrode loses mass, and the Ag electrode gains mass.",
+   "Neither electrode changes mass; only the solutions change."
+  ],
+  "answer": 2,
+  "explanation": "At the anode Ni(s) → Ni²⁺(aq) + 2e⁻, so nickel dissolves; at the cathode Ag⁺(aq) + e⁻ → Ag(s), so silver plates out on the electrode.",
+  "passage": "A galvanic cell is constructed at 25 °C as shown, with a nickel electrode in 1.0 M Ni(NO₃)₂ and a silver electrode in 1.0 M AgNO₃, connected by a KNO₃ salt bridge.\n\nHalf-reaction | E° (V)\nAg⁺(aq) + e⁻ → Ag(s) | +0.80\nNi²⁺(aq) + 2e⁻ → Ni(s) | −0.25",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M20,110 L20,240 L170,240 L170,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"22.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><path d=\"M230,110 L230,240 L380,240 L380,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"232.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><rect x=\"70.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"308.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"64.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">Ni</text><text x=\"336.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Ag</text><path d=\"M81,70 L81,30 L178,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M222,30 L319,30 L319,70\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"200.0\" cy=\"30.0\" r=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"35.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">V</text><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#777\" stroke-width=\"14\"/><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><text x=\"200.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">salt bridge (KNO₃)</text><text x=\"95.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M Ni(NO₃)₂</text><text x=\"305.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M AgNO₃</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "As the cell operates, how do ions in the salt bridge move?",
+  "choices": [
+   "NO₃⁻ ions move toward the Ag half-cell, and K⁺ ions move toward the Ni half-cell.",
+   "Both K⁺ and NO₃⁻ move toward the Ag half-cell, where electrons are consumed.",
+   "Ni²⁺ ions move through the salt bridge to the Ag half-cell to replace the Ag⁺ that is reduced.",
+   "NO₃⁻ ions move toward the Ni half-cell, and K⁺ ions move toward the Ag half-cell."
+  ],
+  "answer": 3,
+  "explanation": "The Ni half-cell gains positive Ni²⁺ ions, so anions (NO₃⁻) migrate there to keep it neutral; the Ag half-cell loses Ag⁺, so cations (K⁺) migrate there. The salt bridge supplies its own ions; Ni²⁺ does not cross it.",
+  "passage": "A galvanic cell is constructed at 25 °C as shown, with a nickel electrode in 1.0 M Ni(NO₃)₂ and a silver electrode in 1.0 M AgNO₃, connected by a KNO₃ salt bridge.\n\nHalf-reaction | E° (V)\nAg⁺(aq) + e⁻ → Ag(s) | +0.80\nNi²⁺(aq) + 2e⁻ → Ni(s) | −0.25",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M20,110 L20,240 L170,240 L170,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"22.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><path d=\"M230,110 L230,240 L380,240 L380,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"232.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><rect x=\"70.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"308.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"64.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">Ni</text><text x=\"336.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Ag</text><path d=\"M81,70 L81,30 L178,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M222,30 L319,30 L319,70\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"200.0\" cy=\"30.0\" r=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"35.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">V</text><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#777\" stroke-width=\"14\"/><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><text x=\"200.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">salt bridge (KNO₃)</text><text x=\"95.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M Ni(NO₃)₂</text><text x=\"305.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M AgNO₃</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Using the standard reduction potentials Al³⁺(aq) + 3e⁻ → Al(s), E° = −1.66 V, and Sn²⁺(aq) + 2e⁻ → Sn(s), E° = −0.14 V, what is E° for the cell reaction 2Al(s) + 3Sn²⁺(aq) → 2Al³⁺(aq) + 3Sn(s)?",
+  "choices": [
+   "−1.52 V",
+   "+1.52 V",
+   "+1.80 V",
+   "+3.04 V"
+  ],
+  "answer": 1,
+  "explanation": "Sn²⁺ is reduced (cathode) and Al is oxidized (anode): E° = −0.14 − (−1.66) = +1.52 V. Potentials are intensive, so they are not multiplied by the coefficients; adding the two values gives 1.80 V."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A galvanic cell has E° = +0.50 V, and its balanced reaction transfers 2 mol of electrons. What is ΔG° for the reaction? (F = 96 500 C/mol e⁻)",
+  "choices": [
+   "−193 kJ",
+   "−96.5 kJ",
+   "−48.3 kJ",
+   "+96.5 kJ"
+  ],
+  "answer": 1,
+  "explanation": "ΔG° = −nFE° = −(2)(96 500 C/mol)(0.50 V) = −96 500 J ≈ −96.5 kJ. A positive E° always corresponds to a negative ΔG°; omitting n gives −48.3 kJ."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "For the reaction 2Al(s) + 3Cu²⁺(aq) → 2Al³⁺(aq) + 3Cu(s), E° = +2.00 V. What is ΔG° for the reaction as written? (F = 96 500 C/mol e⁻)",
+  "choices": [
+   "−1158 kJ",
+   "−579 kJ",
+   "−386 kJ",
+   "−193 kJ"
+  ],
+  "answer": 0,
+  "explanation": "Two Al atoms each lose 3 electrons (and three Cu²⁺ each gain 2), so n = 6 mol e⁻: ΔG° = −(6)(96 500)(2.00) J = −1 158 000 J ≈ −1158 kJ. Using n = 2 or n = 3, the charges of the individual ions, gives −386 kJ or −579 kJ."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A cell based on Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) has E° = +1.10 V. The cell is built with [Zn²⁺] = 0.10 M and [Cu²⁺] = 1.0 M at 25 °C. How does the cell potential compare with E°?",
+  "choices": [
+   "It is slightly less than 1.10 V, because Q < 1.",
+   "It is exactly 1.10 V, because E° does not depend on concentration.",
+   "It is slightly greater than 1.10 V, because Q < 1.",
+   "It is much less than 1.10 V, because [Zn²⁺] is not 1.0 M."
+  ],
+  "answer": 2,
+  "explanation": "Q = [Zn²⁺]/[Cu²⁺] = 0.10 is less than 1, so the reaction is farther from equilibrium than under standard conditions and the driving force (and Ecell) is slightly greater than E°. A 10-fold change in Q shifts E by only about 0.03 V for a 2-electron reaction."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A cell is made from two copper electrodes: one in 0.010 M Cu²⁺(aq) and the other in 1.0 M Cu²⁺(aq), connected by a salt bridge. Which statement about this cell is correct?",
+  "choices": [
+   "Ecell is zero, because both half-cells contain the same metal and ion.",
+   "Ecell is positive; Cu dissolves from the electrode in the 1.0 M solution, and Cu deposits on the electrode in the 0.010 M solution.",
+   "Ecell is negative, because the two solutions have different concentrations.",
+   "Ecell is positive; Cu dissolves from the electrode in the 0.010 M solution, and Cu deposits on the electrode in the 1.0 M solution."
+  ],
+  "answer": 3,
+  "explanation": "E° is zero, but Q = [Cu²⁺]dilute/[Cu²⁺]concentrated = 0.010 is less than 1, so Ecell > 0. The reaction proceeds to equalize the concentrations: Cu²⁺ is reduced in the concentrated solution and Cu is oxidized in the dilute one."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A galvanic cell is allowed to discharge until its voltage reaches zero. Which statement describes the cell reaction at that point?",
+  "choices": [
+   "Q = K and ΔG = 0, so there is no net driving force.",
+   "All of the reactants have been converted to products, so K = 0.",
+   "ΔG° = 0, because E°cell has decreased to zero.",
+   "Q = 1 and ΔG = ΔG°, so the cell has returned to standard conditions."
+  ],
+  "answer": 0,
+  "explanation": "As a cell discharges, Q rises toward K and Ecell falls; when Q = K the reaction is at equilibrium, ΔG = −nFE = 0. E° and ΔG° are constants for the reaction and do not change as the cell runs down."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Based on the standard reduction potentials shown, which species is the strongest oxidizing agent?\n\nHalf-reaction | E° (V)\nAg⁺ + e⁻ → Ag | +0.80\nCu²⁺ + 2e⁻ → Cu | +0.34\nFe²⁺ + 2e⁻ → Fe | −0.44\nZn²⁺ + 2e⁻ → Zn | −0.76",
+  "choices": [
+   "Cu²⁺",
+   "Zn²⁺",
+   "Ag⁺",
+   "Zn"
+  ],
+  "answer": 2,
+  "explanation": "The species with the most positive reduction potential has the greatest tendency to be reduced, which makes it the strongest oxidizing agent: Ag⁺. Zn, at the other end of the table, is the strongest reducing agent."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Standard reduction potentials: Au³⁺/Au +1.50 V; Ag⁺/Ag +0.80 V; Cu²⁺/Cu +0.34 V; 2H⁺/H₂ 0.00 V; Ni²⁺/Ni −0.25 V. Which metal is expected to dissolve in 1 M HCl, producing H₂ gas, under standard conditions?",
+  "choices": [
+   "Cu",
+   "Ag",
+   "Au",
+   "Ni"
+  ],
+  "answer": 3,
+  "explanation": "Ni(s) + 2H⁺ → Ni²⁺ + H₂ has E° = 0.00 − (−0.25) = +0.25 V, so it is favorable. For Cu, Ag and Au the corresponding E° values are negative, so H⁺ cannot oxidize them."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A current of 2.00 A is passed through a solution of CuSO₄ for 965 s, depositing copper metal at the cathode. What mass of copper is deposited? (Molar mass of Cu = 63.5 g/mol; F = 96 500 C/mol e⁻)",
+  "choices": [
+   "0.318 g",
+   "0.635 g",
+   "1.27 g",
+   "2.54 g"
+  ],
+  "answer": 1,
+  "explanation": "Charge = (2.00 A)(965 s) = 1930 C = 0.0200 mol e⁻; Cu²⁺ + 2e⁻ → Cu gives 0.0100 mol Cu, or 0.635 g. Using one electron per Cu atom gives 1.27 g."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "How long must a current of 0.500 A flow to plate 1.08 g of silver from a solution of Ag⁺? (Molar mass of Ag = 108 g/mol; F = 96 500 C/mol e⁻)",
+  "choices": [
+   "193 s",
+   "965 s",
+   "1930 s",
+   "3860 s"
+  ],
+  "answer": 2,
+  "explanation": "1.08 g Ag is 0.0100 mol, which needs 0.0100 mol e⁻ = 965 C; t = 965 C ÷ 0.500 A = 1930 s. Stopping at 965 (the charge in coulombs) gives the wrong time."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Aluminum is produced by electrolysis: Al³⁺ + 3e⁻ → Al. How long would it take a current of 10.0 A to produce 9.0 g of aluminum? (Molar mass of Al = 27 g/mol; F = 96 500 C/mol e⁻)",
+  "choices": [
+   "9.65 × 10² s",
+   "3.2 × 10³ s",
+   "9.65 × 10³ s",
+   "2.9 × 10⁴ s"
+  ],
+  "answer": 2,
+  "explanation": "9.0 g Al is 1/3 mol, requiring 3 × (1/3) = 1.0 mol e⁻ = 96 500 C; t = 96 500 C ÷ 10.0 A = 9.65 × 10³ s. Ignoring the 3 electrons per Al³⁺ gives 3.2 × 10³ s."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which statement correctly describes an electrolytic cell?",
+  "choices": [
+   "An external source of electrical energy drives a thermodynamically unfavorable reaction, with oxidation at the anode.",
+   "A thermodynamically favorable reaction produces electrical energy, with oxidation at the cathode.",
+   "An external source of electrical energy drives a reaction, with reduction at the anode.",
+   "A thermodynamically favorable reaction produces electrical energy, with reduction at the anode."
+  ],
+  "answer": 0,
+  "explanation": "Electrolytic cells use an external power supply to force a reaction with ΔG > 0. In every electrochemical cell, oxidation occurs at the anode and reduction at the cathode."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which product forms at electrode X, and what type of half-reaction occurs there?",
+  "choices": [
+   "Cl₂(g), by oxidation",
+   "Mg(l), by oxidation",
+   "Cl₂(g), by reduction",
+   "Mg(l), by reduction"
+  ],
+  "answer": 3,
+  "explanation": "Electrons are pushed onto electrode X from the negative terminal, so X is the cathode, where Mg²⁺ + 2e⁻ → Mg. Chloride ions are oxidized to Cl₂ at electrode Y, the anode.",
+  "passage": "Molten magnesium chloride is electrolyzed using two inert electrodes, X and Y, connected to a direct-current power source as shown. Electrode X is connected to the negative terminal.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M40,110 L40,235 L340,235 L340,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"42.0\" y=\"140.0\" width=\"296.0\" height=\"93.0\" fill=\"#f3e6e9\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><text x=\"190.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">molten MgCl₂</text><rect x=\"95.0\" y=\"80.0\" width=\"22.0\" height=\"130.0\" fill=\"#555\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"263.0\" y=\"80.0\" width=\"22.0\" height=\"130.0\" fill=\"#555\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"88.0\" y=\"124.0\" font-size=\"16\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">X</text><text x=\"292.0\" y=\"124.0\" font-size=\"16\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Y</text><path d=\"M106,80 L106,40 L172,40\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M208,40 L274,40 L274,80\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"182.0\" y1=\"24.0\" x2=\"182.0\" y2=\"56.0\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"198.0\" y1=\"14.0\" x2=\"198.0\" y2=\"66.0\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"172.0\" y1=\"40.0\" x2=\"182.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"198.0\" y1=\"40.0\" x2=\"208.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"176.0\" y=\"18.0\" font-size=\"16\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">−</text><text x=\"206.0\" y=\"12.0\" font-size=\"16\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">+</text><text x=\"190.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">power source</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A current of 5.00 A is passed through the cell for 3860 s. What mass of magnesium is produced? (Molar mass of Mg = 24.3 g/mol; F = 96 500 C/mol e⁻)",
+  "choices": [
+   "0.608 g",
+   "1.22 g",
+   "2.43 g",
+   "4.86 g"
+  ],
+  "answer": 2,
+  "explanation": "Charge = (5.00 A)(3860 s) = 19 300 C = 0.200 mol e⁻; each Mg²⁺ needs 2 e⁻, so 0.100 mol Mg = 2.43 g forms. Using one electron per Mg gives 4.86 g.",
+  "passage": "Molten magnesium chloride is electrolyzed using two inert electrodes, X and Y, connected to a direct-current power source as shown. Electrode X is connected to the negative terminal.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M40,110 L40,235 L340,235 L340,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"42.0\" y=\"140.0\" width=\"296.0\" height=\"93.0\" fill=\"#f3e6e9\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><text x=\"190.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">molten MgCl₂</text><rect x=\"95.0\" y=\"80.0\" width=\"22.0\" height=\"130.0\" fill=\"#555\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"263.0\" y=\"80.0\" width=\"22.0\" height=\"130.0\" fill=\"#555\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"88.0\" y=\"124.0\" font-size=\"16\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">X</text><text x=\"292.0\" y=\"124.0\" font-size=\"16\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Y</text><path d=\"M106,80 L106,40 L172,40\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M208,40 L274,40 L274,80\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"182.0\" y1=\"24.0\" x2=\"182.0\" y2=\"56.0\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"198.0\" y1=\"14.0\" x2=\"198.0\" y2=\"66.0\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"172.0\" y1=\"40.0\" x2=\"182.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"198.0\" y1=\"40.0\" x2=\"208.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"176.0\" y=\"18.0\" font-size=\"16\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">−</text><text x=\"206.0\" y=\"12.0\" font-size=\"16\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">+</text><text x=\"190.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">power source</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The standard reduction potentials are Na⁺ + e⁻ → Na, E° = −2.71 V, and Cl₂ + 2e⁻ → 2Cl⁻, E° = +1.36 V. What is the minimum voltage that must be applied, under standard conditions, to electrolyze molten NaCl into Na and Cl₂?",
+  "choices": [
+   "1.35 V",
+   "2.71 V",
+   "4.07 V",
+   "5.42 V"
+  ],
+  "answer": 2,
+  "explanation": "The reverse reaction, 2Na + Cl₂ → 2NaCl, would have E° = 1.36 − (−2.71) = +4.07 V, so electrolysis requires an applied voltage of at least 4.07 V (in practice more). Subtracting the magnitudes gives 1.35 V."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Two electrolytic cells are connected in series, so the same current passes through both. One cell contains AgNO₃(aq) and the other CuSO₄(aq). When 2.16 g of silver has been deposited in the first cell, what mass of copper has been deposited in the second? (Molar masses: Ag 108 g/mol, Cu 63.5 g/mol)",
+  "choices": [
+   "0.318 g",
+   "0.635 g",
+   "1.27 g",
+   "2.16 g"
+  ],
+  "answer": 1,
+  "explanation": "2.16 g Ag = 0.0200 mol Ag = 0.0200 mol e⁻; the same charge reduces 0.0200/2 = 0.0100 mol Cu²⁺, which is 0.635 g. Assuming equal moles of metal gives 1.27 g, and equal masses gives 2.16 g."
  }
 ]
