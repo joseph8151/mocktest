@@ -1044,7 +1044,7 @@
    "|x|",
    "x",
    "√(x² − 1) + 1",
-   "x² − 1 + 1"
+   "x²"
   ],
   "answer": 0,
   "explanation": "f(g(x)) = √((x² + 1) − 1) = √(x²) = |x|. Writing x is incorrect for negative x; for example, at x = −3 the composition gives 3."
