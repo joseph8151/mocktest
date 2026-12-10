@@ -1,0 +1,240 @@
+[
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "After a head injury, tissue samples from near the damaged area show that one type of cell has multiplied and is engulfing dead neurons and debris. These cells do not generate action potentials. Which conclusion about these cells is most accurate?",
+  "choices": [
+   "They are interneurons, which relay messages between sensory and motor neurons.",
+   "They are motor neurons, which carry commands from the central nervous system to muscles.",
+   "They are sensory neurons, which carry signals from receptors toward the central nervous system.",
+   "They are glial cells, which support, protect, and clean up after neurons."
+  ],
+  "answer": 3,
+  "explanation": "Glial cells do not fire action potentials; some types remove debris and dead neurons after injury. Interneurons, motor neurons, and sensory neurons are all neurons that transmit signals by firing."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A medication used to treat memory problems in Alzheimer's disease blocks the enzyme that normally breaks down acetylcholine in the synapse. Which effect on neural communication is most likely?",
+  "choices": [
+   "Presynaptic neurons release less acetylcholine because their vesicles are blocked.",
+   "Acetylcholine remains in the synapse longer, increasing its stimulation of postsynaptic receptors.",
+   "Acetylcholine is reabsorbed more quickly into the presynaptic neuron.",
+   "Postsynaptic acetylcholine receptors are blocked, so acetylcholine cannot bind to them."
+  ],
+  "answer": 1,
+  "explanation": "If the enzyme cannot break acetylcholine down, the neurotransmitter lingers in the synapse and keeps acting on receptors, so the drug works like an agonist. It does not block receptors, which would make it an antagonist."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Two toxins act at the junction between motor neurons and skeletal muscles, where acetylcholine (ACh) triggers muscle contraction. Toxin X prevents ACh from being released by the motor neuron. Toxin Y causes the motor neuron to release a flood of ACh. Which pair of effects is most likely?",
+  "choices": [
+   "Toxin X causes muscle spasms and cramping; toxin Y causes muscle weakness or paralysis.",
+   "Both toxins cause muscle paralysis, because each changes the normal amount of ACh in the synapse.",
+   "Toxin X causes muscle weakness or paralysis; toxin Y causes muscle spasms and cramping.",
+   "Both toxins cause muscle spasms, because each changes the normal amount of ACh in the synapse."
+  ],
+  "answer": 2,
+  "explanation": "With no ACh released, muscles receive no signal to contract, producing weakness or paralysis; excess ACh overstimulates the muscle, producing spasms. The reversed pairing ignores that ACh is the excitatory signal for contraction."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Brain scans show that professional violinists have a larger area of right-hemisphere somatosensory cortex devoted to the fingers of the left hand than nonmusicians do, and the difference is largest for violinists who began playing before age 10. Which conclusion is best supported?",
+  "choices": [
+   "The pattern is consistent with practice reshaping the cortex, but because the study is correlational, preexisting brain differences could also have influenced who began and continued playing.",
+   "Practicing the violin causes the finger area of the cortex to enlarge, as shown by the larger difference among early starters.",
+   "In musicians, the left hemisphere rather than the right processes touch from the left hand.",
+   "Because the brain stops changing in childhood, the difference must have been present at birth."
+  ],
+  "answer": 0,
+  "explanation": "The findings fit neuroplasticity, but the musicians were not randomly assigned to practice, so the study cannot rule out that people with different brains chose or persisted with the violin. The age pattern strengthens the plasticity interpretation without proving causation."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Months after losing his left arm in an accident, a man reports that when his left cheek is stroked, he feels a touch on his missing left hand. Brain imaging shows that the cortical area that once received input from his hand now responds to touch on his face. This finding best illustrates",
+  "choices": [
+   "sensory adaptation, as receptors in the face stop responding to constant stimulation",
+   "damage to the motor cortex, which normally controls movement of the hand",
+   "the gate-control theory, as the spinal cord blocks pain signals from the missing limb",
+   "neuroplasticity, as a neighboring region of the somatosensory cortex takes over the unused area"
+  ],
+  "answer": 3,
+  "explanation": "In the somatosensory cortex the face and hand areas lie next to each other, and after the hand's input is lost, face input can spread into the unused territory, an example of the brain's plasticity. The other choices do not explain why face touch is felt in the missing hand."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A researcher wants to identify which brain areas become more active while volunteers decide whether to trust a stranger in an economic game. She needs to locate the active regions precisely, and she does not want to inject any radioactive substance. Which technique is the best choice?",
+  "choices": [
+   "Positron emission tomography (PET)",
+   "Computed tomography (CT)",
+   "Functional magnetic resonance imaging (fMRI)",
+   "Electroencephalography (EEG)"
+  ],
+  "answer": 2,
+  "explanation": "fMRI tracks changes in blood oxygen that accompany neural activity and locates them precisely without a radioactive tracer. PET requires a radioactive tracer, CT shows only structure, and EEG records activity at the scalp with poor spatial precision."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "After a stroke damages her right parietal lobe, a woman eats food from only the right side of her plate and combs only the right side of her hair. She seems unaware of the left side of space, even though her eyes and visual cortex are undamaged. Which explanation is best supported?",
+  "choices": [
+   "The stroke damaged the optic nerve of her left eye, leaving her unable to see objects on the left.",
+   "The stroke disrupted the parietal lobe's role in attending to and integrating spatial information from the opposite side.",
+   "The stroke damaged the motor cortex, leaving her unable to move her left arm toward objects on the left.",
+   "The stroke damaged her brain's language centers, leaving her unable to name objects on the left."
+  ],
+  "answer": 1,
+  "explanation": "The parietal lobe integrates spatial and somatosensory information, and right parietal damage often leaves people ignoring the left side of space even though their vision works. Her eyes are undamaged, and the problem is with attention to space, not with movement or naming."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "With her eyes closed, a dancer can tell exactly how her arms and legs are positioned and whether her knees are bent. Which sense provides this information?",
+  "choices": [
+   "Kinesthesis",
+   "Vestibular sense",
+   "Olfaction",
+   "Sensory adaptation"
+  ],
+  "answer": 0,
+  "explanation": "Kinesthesis uses receptors in muscles, tendons, and joints to signal the position and movement of body parts. The vestibular sense signals head position and balance rather than the positions of the limbs."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A tumor on a pea-sized gland at the base of the brain causes a child to grow unusually tall and also disrupts the hormone output of her thyroid and adrenal glands. Which gland is most likely affected?",
+  "choices": [
+   "Pineal gland",
+   "Adrenal gland",
+   "Thyroid gland",
+   "Pituitary gland"
+  ],
+  "answer": 3,
+  "explanation": "The pituitary gland releases growth hormone and hormones that regulate other glands, such as the thyroid and adrenal glands, so a tumor there can affect growth and several other glands at once. The pineal gland mainly releases melatonin."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Researchers damage a small cluster of neurons that receives input directly from the retina in a group of hamsters. Afterward, the hamsters sleep the same total amount each day, but their sleep occurs in short bouts scattered randomly across the 24 hours. The damaged area most likely normally",
+  "choices": [
+   "synchronizes the daily sleep–wake cycle with light–dark cues",
+   "determines the total amount of sleep the body needs each day",
+   "produces the muscle paralysis that accompanies REM sleep",
+   "generates the slow delta waves of deep N3 sleep"
+  ],
+  "answer": 0,
+  "explanation": "The suprachiasmatic nucleus receives light information from the retina and keeps the sleep–wake cycle on a 24-hour schedule; without it, sleep is no longer organized in time. Total sleep was unchanged, so the area does not set the amount of sleep needed."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A 65-year-old man punches and kicks in his sleep, and when awakened he reports dreaming that he was fighting off an intruder. Sleep recordings show that the episodes occur during periods with rapid eye movements and fast, irregular brain waves. Which explanation is most likely?",
+  "choices": [
+   "He is sleepwalking, which typically occurs during REM sleep when dreams are most vivid.",
+   "He has narcolepsy, which causes him to fall directly into deep N3 sleep.",
+   "The muscle paralysis that normally accompanies REM sleep is not occurring, so he acts out his dreams.",
+   "He has sleep apnea, which causes him to wake each time his breathing stops."
+  ],
+  "answer": 2,
+  "explanation": "During REM sleep the brain normally blocks signals to the major muscles; when this paralysis fails, people physically act out their dreams, a pattern called REM sleep behavior disorder. Sleepwalking typically occurs during deep N3 sleep, not REM."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Jasmine dreams that she is flying over her school while her math teacher sings opera. Her friend explains that during REM sleep the brainstem sends out random bursts of neural activity, and the cortex tries to weave these signals into a story. The friend's explanation reflects which theory of dreaming?",
+  "choices": [
+   "Consolidation theory",
+   "Activation-synthesis theory",
+   "Freud's wish-fulfillment theory",
+   "Restoration theory"
+  ],
+  "answer": 1,
+  "explanation": "Activation-synthesis theory proposes that dreams are the cortex's attempt to make sense of random brainstem activity during REM sleep. Freud's theory instead treats dreams as disguised expressions of hidden wishes."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A boy has trouble telling red apples from green leaves. Testing shows that one of the three types of cones in his retinas does not function. Which theory of color vision most directly explains why a missing cone type changes his color perception?",
+  "choices": [
+   "Opponent-process theory",
+   "Place theory",
+   "Frequency theory",
+   "Trichromatic theory"
+  ],
+  "answer": 3,
+  "explanation": "Trichromatic theory holds that color vision depends on three types of cones, each most sensitive to a different range of wavelengths, so losing one type reduces the colors a person can tell apart. Place and frequency theories explain pitch perception, not color."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After years of working near loud machinery without ear protection, a man has difficulty hearing high-pitched sounds. Testing shows that many of the hair cells in his cochlea are damaged. He most likely has",
+  "choices": [
+   "conduction hearing loss",
+   "sensorineural hearing loss",
+   "sensory adaptation to loud sounds",
+   "damage to his vestibular sense"
+  ],
+  "answer": 1,
+  "explanation": "Damage to the hair cells of the cochlea or to the auditory nerve causes sensorineural hearing loss. Conduction hearing loss involves the eardrum or middle-ear bones that carry vibrations to the cochlea."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a video, a speaker's lips form the syllable \"ga\" while the soundtrack plays the syllable \"ba.\" Most viewers report hearing \"da,\" but when they close their eyes, they hear \"ba.\" Which conclusion is best supported?",
+  "choices": [
+   "Vision completely overrides hearing, so viewers perceive the syllable the lips are forming.",
+   "Hearing is processed before vision, so the sound determines what viewers perceive.",
+   "Information from vision and hearing interacts, so what people see can change what they hear.",
+   "Viewers' auditory receptors adapt to the repeated sound, so its perceived identity changes."
+  ],
+  "answer": 2,
+  "explanation": "Viewers hear a blend of the two inputs only while watching, which shows sensory interaction between vision and hearing. They hear \"da\" rather than \"ga,\" so vision does not simply override sound."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers classified 800 young adults by whether they carry a particular gene variant and by how many highly stressful life events they had experienced. The table shows the percentage in each group who developed a depressive episode.\n\nGene variant | 0 stressful events | 3 or more stressful events\nAbsent | 10% | 15%\nPresent | 11% | 33%\n\nWhich conclusion is best supported by the data?",
+  "choices": [
+   "The gene variant is associated with much higher risk mainly among people who experienced many stressful events, suggesting a gene–environment interaction.",
+   "The gene variant raises the risk of depression by about the same amount regardless of stressful events.",
+   "Stressful events are associated with higher risk only among people who carry the gene variant.",
+   "The gene variant causes depression, because carriers had higher rates in both stress groups."
+  ],
+  "answer": 0,
+  "explanation": "Carriers and noncarriers differ by only 1 point with no stressful events but by 18 points with many, so the variant's effect depends on the environment. Stress is linked to higher rates even without the variant (10% to 15%), and correlational data cannot show that the variant causes depression."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A sleep researcher records the average nightly sleep of 40 hospital employees: 20 work night shifts and 20 work day shifts. The night-shift workers' averages cluster around 5 hours and the day-shift workers' averages cluster around 8 hours, with almost no one averaging between 6 and 7 hours. Which statement about the combined distribution of all 40 employees is most accurate?",
+  "choices": [
+   "It is positively skewed, so the median is greater than the mean.",
+   "It is normal, so about 68% of employees sleep within one standard deviation of 6.5 hours.",
+   "It has a small standard deviation, because the two groups' sleep times balance each other.",
+   "It is bimodal, so the overall mean of about 6.5 hours describes very few of the employees."
+  ],
+  "answer": 3,
+  "explanation": "Two separate clusters produce a distribution with two peaks, and the mean of about 6.5 hours falls in the gap where almost no one is. The data are spread far from the mean, so the standard deviation is large, not small."
+ }
+]

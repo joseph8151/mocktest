@@ -2573,12 +2573,12 @@
   "difficulty": 3,
   "stem": "At 298 K, the decomposition Fe₂O₃(s) → 2Fe(s) + 3/2 O₂(g) has ΔG° = +742 kJ, and the oxidation 3CO(g) + 3/2 O₂(g) → 3CO₂(g) has ΔG° = −771 kJ. What is ΔG° for the coupled reaction Fe₂O₃(s) + 3CO(g) → 2Fe(s) + 3CO₂(g), and is it thermodynamically favorable at 298 K?",
   "choices": [
-   "+29 kJ; not favorable",
    "−1513 kJ; favorable",
-   "+1513 kJ; not favorable",
-   "−29 kJ; favorable"
+   "−29 kJ; favorable",
+   "+29 kJ; not favorable",
+   "+1513 kJ; not favorable"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Adding the two equations cancels the O₂, giving the coupled reaction with ΔG° = +742 + (−771) = −29 kJ, so the unfavorable reduction of iron oxide is driven by the favorable oxidation of CO. Subtracting the values gives a magnitude of 1513 kJ."
  },
  {
@@ -2587,12 +2587,12 @@
   "difficulty": 1,
   "stem": "In which direction do electrons flow through the external wire as the cell operates?",
   "choices": [
-   "From the Ni electrode to the Ag electrode",
    "From the Ag electrode to the Ni electrode",
    "Through the salt bridge from the Ni half-cell to the Ag half-cell",
-   "Electrons do not flow, because the cell is at standard conditions"
+   "Electrons do not flow, because the cell is at standard conditions",
+   "From the Ni electrode to the Ag electrode"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Ag⁺ has the more positive reduction potential, so it is reduced at the Ag cathode while Ni is oxidized at the anode; electrons travel through the wire from the anode (Ni) to the cathode (Ag). Ions, not electrons, move through the salt bridge.",
   "passage": "A galvanic cell is constructed at 25 °C as shown, with a nickel electrode in 1.0 M Ni(NO₃)₂ and a silver electrode in 1.0 M AgNO₃, connected by a KNO₃ salt bridge.\n\nHalf-reaction | E° (V)\nAg⁺(aq) + e⁻ → Ag(s) | +0.80\nNi²⁺(aq) + 2e⁻ → Ni(s) | −0.25",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M20,110 L20,240 L170,240 L170,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"22.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><path d=\"M230,110 L230,240 L380,240 L380,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"232.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><rect x=\"70.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"308.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"64.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">Ni</text><text x=\"336.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Ag</text><path d=\"M81,70 L81,30 L178,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M222,30 L319,30 L319,70\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"200.0\" cy=\"30.0\" r=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"35.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">V</text><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#777\" stroke-width=\"14\"/><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><text x=\"200.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">salt bridge (KNO₃)</text><text x=\"95.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M Ni(NO₃)₂</text><text x=\"305.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M AgNO₃</text></svg>"
@@ -2619,12 +2619,12 @@
   "difficulty": 2,
   "stem": "How do the masses of the two electrodes change as the cell operates?",
   "choices": [
+   "The Ni electrode loses mass, and the Ag electrode gains mass.",
    "The Ni electrode gains mass, and the Ag electrode loses mass.",
    "Both electrodes lose mass.",
-   "The Ni electrode loses mass, and the Ag electrode gains mass.",
    "Neither electrode changes mass; only the solutions change."
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "At the anode Ni(s) → Ni²⁺(aq) + 2e⁻, so nickel dissolves; at the cathode Ag⁺(aq) + e⁻ → Ag(s), so silver plates out on the electrode.",
   "passage": "A galvanic cell is constructed at 25 °C as shown, with a nickel electrode in 1.0 M Ni(NO₃)₂ and a silver electrode in 1.0 M AgNO₃, connected by a KNO₃ salt bridge.\n\nHalf-reaction | E° (V)\nAg⁺(aq) + e⁻ → Ag(s) | +0.80\nNi²⁺(aq) + 2e⁻ → Ni(s) | −0.25",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M20,110 L20,240 L170,240 L170,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"22.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><path d=\"M230,110 L230,240 L380,240 L380,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"232.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><rect x=\"70.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"308.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"64.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">Ni</text><text x=\"336.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Ag</text><path d=\"M81,70 L81,30 L178,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M222,30 L319,30 L319,70\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"200.0\" cy=\"30.0\" r=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"35.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">V</text><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#777\" stroke-width=\"14\"/><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><text x=\"200.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">salt bridge (KNO₃)</text><text x=\"95.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M Ni(NO₃)₂</text><text x=\"305.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M AgNO₃</text></svg>"
@@ -2637,10 +2637,10 @@
   "choices": [
    "NO₃⁻ ions move toward the Ag half-cell, and K⁺ ions move toward the Ni half-cell.",
    "Both K⁺ and NO₃⁻ move toward the Ag half-cell, where electrons are consumed.",
-   "Ni²⁺ ions move through the salt bridge to the Ag half-cell to replace the Ag⁺ that is reduced.",
-   "NO₃⁻ ions move toward the Ni half-cell, and K⁺ ions move toward the Ag half-cell."
+   "NO₃⁻ ions move toward the Ni half-cell, and K⁺ ions move toward the Ag half-cell.",
+   "Ni²⁺ ions move through the salt bridge to the Ag half-cell to replace the Ag⁺ that is reduced."
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "The Ni half-cell gains positive Ni²⁺ ions, so anions (NO₃⁻) migrate there to keep it neutral; the Ag half-cell loses Ag⁺, so cations (K⁺) migrate there. The salt bridge supplies its own ions; Ni²⁺ does not cross it.",
   "passage": "A galvanic cell is constructed at 25 °C as shown, with a nickel electrode in 1.0 M Ni(NO₃)₂ and a silver electrode in 1.0 M AgNO₃, connected by a KNO₃ salt bridge.\n\nHalf-reaction | E° (V)\nAg⁺(aq) + e⁻ → Ag(s) | +0.80\nNi²⁺(aq) + 2e⁻ → Ni(s) | −0.25",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M20,110 L20,240 L170,240 L170,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"22.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><path d=\"M230,110 L230,240 L380,240 L380,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"232.0\" y=\"140.0\" width=\"146.0\" height=\"98.0\" fill=\"#e8eef7\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><rect x=\"70.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"308.0\" y=\"70.0\" width=\"22.0\" height=\"140.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"64.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">Ni</text><text x=\"336.0\" y=\"104.0\" font-size=\"15\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Ag</text><path d=\"M81,70 L81,30 L178,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M222,30 L319,30 L319,70\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"200.0\" cy=\"30.0\" r=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"35.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">V</text><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#777\" stroke-width=\"14\"/><path d=\"M125,215 L125,95 L275,95 L275,215\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><text x=\"200.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">salt bridge (KNO₃)</text><text x=\"95.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M Ni(NO₃)₂</text><text x=\"305.0\" y=\"255.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1.0 M AgNO₃</text></svg>"
@@ -2695,10 +2695,10 @@
   "choices": [
    "It is slightly less than 1.10 V, because Q < 1.",
    "It is exactly 1.10 V, because E° does not depend on concentration.",
-   "It is slightly greater than 1.10 V, because Q < 1.",
-   "It is much less than 1.10 V, because [Zn²⁺] is not 1.0 M."
+   "It is much less than 1.10 V, because [Zn²⁺] is not 1.0 M.",
+   "It is slightly greater than 1.10 V, because Q < 1."
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Q = [Zn²⁺]/[Cu²⁺] = 0.10 is less than 1, so the reaction is farther from equilibrium than under standard conditions and the driving force (and Ecell) is slightly greater than E°. A 10-fold change in Q shifts E by only about 0.03 V for a 2-electron reaction."
  },
  {
@@ -2709,10 +2709,10 @@
   "choices": [
    "Ecell is zero, because both half-cells contain the same metal and ion.",
    "Ecell is positive; Cu dissolves from the electrode in the 1.0 M solution, and Cu deposits on the electrode in the 0.010 M solution.",
-   "Ecell is negative, because the two solutions have different concentrations.",
-   "Ecell is positive; Cu dissolves from the electrode in the 0.010 M solution, and Cu deposits on the electrode in the 1.0 M solution."
+   "Ecell is positive; Cu dissolves from the electrode in the 0.010 M solution, and Cu deposits on the electrode in the 1.0 M solution.",
+   "Ecell is negative, because the two solutions have different concentrations."
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "E° is zero, but Q = [Cu²⁺]dilute/[Cu²⁺]concentrated = 0.010 is less than 1, so Ecell > 0. The reaction proceeds to equalize the concentrations: Cu²⁺ is reduced in the concentrated solution and Cu is oxidized in the dilute one."
  },
  {
@@ -2721,12 +2721,12 @@
   "difficulty": 3,
   "stem": "A galvanic cell is allowed to discharge until its voltage reaches zero. Which statement describes the cell reaction at that point?",
   "choices": [
-   "Q = K and ΔG = 0, so there is no net driving force.",
    "All of the reactants have been converted to products, so K = 0.",
    "ΔG° = 0, because E°cell has decreased to zero.",
-   "Q = 1 and ΔG = ΔG°, so the cell has returned to standard conditions."
+   "Q = 1 and ΔG = ΔG°, so the cell has returned to standard conditions.",
+   "Q = K and ΔG = 0, so there is no net driving force."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "As a cell discharges, Q rises toward K and Ecell falls; when Q = K the reaction is at equilibrium, ΔG = −nFE = 0. E° and ΔG° are constants for the reaction and do not change as the cell runs down."
  },
  {
@@ -2735,12 +2735,12 @@
   "difficulty": 1,
   "stem": "Based on the standard reduction potentials shown, which species is the strongest oxidizing agent?\n\nHalf-reaction | E° (V)\nAg⁺ + e⁻ → Ag | +0.80\nCu²⁺ + 2e⁻ → Cu | +0.34\nFe²⁺ + 2e⁻ → Fe | −0.44\nZn²⁺ + 2e⁻ → Zn | −0.76",
   "choices": [
+   "Ag⁺",
    "Cu²⁺",
    "Zn²⁺",
-   "Ag⁺",
    "Zn"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "The species with the most positive reduction potential has the greatest tendency to be reduced, which makes it the strongest oxidizing agent: Ag⁺. Zn, at the other end of the table, is the strongest reducing agent."
  },
  {
@@ -2751,10 +2751,10 @@
   "choices": [
    "Cu",
    "Ag",
-   "Au",
-   "Ni"
+   "Ni",
+   "Au"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Ni(s) + 2H⁺ → Ni²⁺ + H₂ has E° = 0.00 − (−0.25) = +0.25 V, so it is favorable. For Cu, Ag and Au the corresponding E° values are negative, so H⁺ cannot oxidize them."
  },
  {
@@ -2805,12 +2805,12 @@
   "difficulty": 1,
   "stem": "Which statement correctly describes an electrolytic cell?",
   "choices": [
-   "An external source of electrical energy drives a thermodynamically unfavorable reaction, with oxidation at the anode.",
    "A thermodynamically favorable reaction produces electrical energy, with oxidation at the cathode.",
    "An external source of electrical energy drives a reaction, with reduction at the anode.",
-   "A thermodynamically favorable reaction produces electrical energy, with reduction at the anode."
+   "A thermodynamically favorable reaction produces electrical energy, with reduction at the anode.",
+   "An external source of electrical energy drives a thermodynamically unfavorable reaction, with oxidation at the anode."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Electrolytic cells use an external power supply to force a reaction with ΔG > 0. In every electrochemical cell, oxidation occurs at the anode and reduction at the cathode."
  },
  {
@@ -2819,12 +2819,12 @@
   "difficulty": 2,
   "stem": "Which product forms at electrode X, and what type of half-reaction occurs there?",
   "choices": [
+   "Mg(l), by reduction",
    "Cl₂(g), by oxidation",
    "Mg(l), by oxidation",
-   "Cl₂(g), by reduction",
-   "Mg(l), by reduction"
+   "Cl₂(g), by reduction"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Electrons are pushed onto electrode X from the negative terminal, so X is the cathode, where Mg²⁺ + 2e⁻ → Mg. Chloride ions are oxidized to Cl₂ at electrode Y, the anode.",
   "passage": "Molten magnesium chloride is electrolyzed using two inert electrodes, X and Y, connected to a direct-current power source as shown. Electrode X is connected to the negative terminal.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><path d=\"M40,110 L40,235 L340,235 L340,110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"42.0\" y=\"140.0\" width=\"296.0\" height=\"93.0\" fill=\"#f3e6e9\" stroke=\"none\" stroke-width=\"2\" rx=\"0\"/><text x=\"190.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">molten MgCl₂</text><rect x=\"95.0\" y=\"80.0\" width=\"22.0\" height=\"130.0\" fill=\"#555\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><rect x=\"263.0\" y=\"80.0\" width=\"22.0\" height=\"130.0\" fill=\"#555\" stroke=\"#000\" stroke-width=\"2\" rx=\"0\"/><text x=\"88.0\" y=\"124.0\" font-size=\"16\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">X</text><text x=\"292.0\" y=\"124.0\" font-size=\"16\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Y</text><path d=\"M106,80 L106,40 L172,40\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M208,40 L274,40 L274,80\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"182.0\" y1=\"24.0\" x2=\"182.0\" y2=\"56.0\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"198.0\" y1=\"14.0\" x2=\"198.0\" y2=\"66.0\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"172.0\" y1=\"40.0\" x2=\"182.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"198.0\" y1=\"40.0\" x2=\"208.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"176.0\" y=\"18.0\" font-size=\"16\" text-anchor=\"end\" fill=\"#000\" font-weight=\"bold\">−</text><text x=\"206.0\" y=\"12.0\" font-size=\"16\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">+</text><text x=\"190.0\" y=\"88.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">power source</text></svg>"
@@ -2849,7 +2849,7 @@
   "exam_type": "AP_CHEM",
   "section": "mcq",
   "difficulty": 2,
-  "stem": "The standard reduction potentials are Na⁺ + e⁻ → Na, E° = −2.71 V, and Cl₂ + 2e⁻ → 2Cl⁻, E° = +1.36 V. What is the minimum voltage that must be applied, under standard conditions, to electrolyze molten NaCl into Na and Cl₂?",
+  "stem": "The standard reduction potentials are Na⁺ + e⁻ → Na, E° = −2.71 V, and Cl₂ + 2e⁻ → 2Cl⁻, E° = +1.36 V. Based only on these values, what is the minimum voltage that must be applied to electrolyze NaCl into Na and Cl₂?",
   "choices": [
    "1.35 V",
    "2.71 V",
