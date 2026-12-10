@@ -1,0 +1,1267 @@
+[
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A water strider is an insect that stands on the surface of a pond without breaking through. A student adds a few drops of liquid detergent, which disrupts hydrogen bonding among water molecules at the surface, to a tank holding several water striders. The insects soon sink into the water. Which property of water most directly allowed the insects to stand on the untreated surface?",
+  "choices": [
+   "Adhesion of water molecules to the insects' legs, which pulls the legs upward",
+   "The high specific heat of water, which keeps the surface layer stiff and cold",
+   "The lower density of liquid water at the surface, which makes it buoyant like ice",
+   "Cohesion among water molecules, which produces surface tension that resists being broken"
+  ],
+  "answer": 3,
+  "explanation": "Hydrogen bonds among surface water molecules (cohesion) create surface tension strong enough to support a light insect; detergent weakens those bonds, so the surface gives way. Adhesion would make the legs wet and pull them into the water, not hold them up."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Table sugar (sucrose) dissolves easily in water, but hexane, a liquid made only of carbon and hydrogen atoms, forms a separate layer when mixed with water. Sucrose has many hydroxyl (–OH) groups. Which statement best explains why sucrose dissolves in water?",
+  "choices": [
+   "Sucrose forms covalent bonds with water molecules, which become part of each sucrose molecule.",
+   "Sucrose is nonpolar like water, and nonpolar substances dissolve in one another.",
+   "Sucrose breaks apart into positive and negative ions that are attracted to the charged ends of water molecules.",
+   "The polar hydroxyl groups of sucrose form hydrogen bonds with water molecules, so water molecules surround each sucrose molecule."
+  ],
+  "answer": 3,
+  "explanation": "Sucrose is a polar molecule that does not ionize; its –OH groups hydrogen-bond with water, so water molecules can surround and separate individual sucrose molecules. Hexane has only nonpolar C–H bonds and cannot hydrogen-bond, so it stays separate."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A biochemist purifies an unknown compound from plant tissue. It dissolves readily in water, contains only carbon, hydrogen and oxygen in a ratio of about 1 : 2 : 1, and is broken down into identical smaller molecules when treated with acid and heat. Which type of macromolecule is the compound most likely to be?",
+  "choices": [
+   "A polysaccharide",
+   "A triglyceride",
+   "A polypeptide",
+   "A nucleic acid"
+  ],
+  "answer": 0,
+  "explanation": "Carbohydrates have the general formula (CH₂O)ₙ and polysaccharides are hydrolyzed to identical sugar monomers. Proteins and nucleic acids contain nitrogen, and triglycerides do not dissolve in water and have far less oxygen relative to carbon and hydrogen."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Leaf temperatures of two groups of the same plant species were measured at midday on a hot, sunny day (air temperature 38 °C). One group was well watered; the other was drought-stressed and had closed its stomata, so almost no water evaporated from its leaves.\n\nGroup | Leaf temperature (°C)\nWell watered | 34\nDrought-stressed | 43\n\nWhich property of water best explains the difference between the groups?",
+  "choices": [
+   "Water has a high specific heat, so the water stored in the drought-stressed leaves absorbed more heat.",
+   "Water is a good solvent, so dissolved salts in the well-watered leaves lowered their freezing point.",
+   "Water is cohesive, so water columns in the xylem of the drought-stressed plants reflected more sunlight.",
+   "Water has a high heat of vaporization, so evaporation of water from open stomata removes a large amount of heat from the leaf."
+  ],
+  "answer": 3,
+  "explanation": "Breaking the hydrogen bonds needed for water to evaporate absorbs a great deal of energy, so transpiration cools a leaf below air temperature; with stomata closed, that cooling is lost and the leaf heats above air temperature. Specific heat affects how fast stored water warms, but it cannot explain cooling below the air temperature."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Proteins are built from 20 kinds of amino acids, whereas DNA is built from 4 kinds of nucleotides. A biochemist wants to estimate how much sequence variety each type of polymer can have. How many different tripeptides (chains of exactly three amino acids, read from the amino end to the carboxyl end) are possible?",
+  "choices": [
+   "60",
+   "400",
+   "8,000",
+   "3,486,784,401"
+  ],
+  "answer": 2,
+  "explanation": "Each of the three positions can hold any of 20 amino acids, so there are 20 × 20 × 20 = 20³ = 8,000 sequences; the same reasoning gives only 4³ = 64 DNA trinucleotides. Multiplying 20 by 3 gives 60, and 3²⁰ reverses base and exponent."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Prion diseases are caused by a normal brain protein, PrP, adopting an abnormal shape. Researchers determine the amino acid sequences of PrP isolated from healthy brain tissue and of the abnormal PrP from diseased tissue of the same animal and find that the sequences are identical. The abnormal form is rich in β-pleated sheets, whereas the normal form is mostly α-helical. At which level(s) of protein structure do the two forms differ?",
+  "choices": [
+   "Quaternary structure only, because the two forms contain different numbers of polypeptides",
+   "Secondary and tertiary structure only",
+   "Primary structure only",
+   "Primary and secondary structure only"
+  ],
+  "answer": 1,
+  "explanation": "Identical amino acid sequences mean the primary structure is the same; the shift from α-helices to β-sheets is a change in secondary structure, which changes the overall three-dimensional (tertiary) fold. Nothing in the data indicates a change in the number of polypeptide chains."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Collagen consists of three polypeptide chains wound tightly around one another in a triple helix. In each chain, every third amino acid is glycine, whose R group is a single hydrogen atom, and these glycines face the crowded center of the helix. In one form of brittle bone disease, a mutation replaces one of these glycines with alanine, whose R group is –CH₃. Which explanation best accounts for the disease?",
+  "choices": [
+   "The larger alanine R group does not fit in the center of the triple helix, so the chains cannot pack together properly and the collagen fibers are weakened.",
+   "Alanine is charged, so it repels the other two chains and prevents them from forming peptide bonds with one another.",
+   "Alanine cannot form peptide bonds, so each chain is cut short at the position of the mutation.",
+   "Alanine is more polar than glycine, so the triple helix dissolves in the water surrounding bone cells."
+  ],
+  "answer": 0,
+  "explanation": "The center of the triple helix has room only for the smallest R group; even a methyl group causes steric clashes that distort the helix and weaken the fibers, showing how R-group size affects higher-order structure. Alanine is nonpolar and uncharged and forms normal peptide bonds."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "RNA and DNA differ in their sugars: ribose has a hydroxyl (–OH) group on its 2′ carbon, whereas deoxyribose has only a hydrogen atom there. In mildly basic solution, the 2′-OH of ribose can attack the neighboring phosphodiester bond, breaking the backbone. When equal amounts of RNA and DNA are kept in the same mildly basic solution for 24 hours, most of the RNA is broken into short pieces, but the DNA remains intact. Which hypothesis about early life is most directly supported by these observations?",
+  "choices": [
+   "RNA was favored over DNA for storing genetic information because its backbone breaks easily, which speeds up evolution.",
+   "DNA and RNA cannot both store information, because only molecules with deoxyribose can form base pairs.",
+   "DNA arose before RNA, because a molecule that lacks a 2′-OH group is simpler to synthesize.",
+   "Once DNA arose, it was favored over RNA for long-term storage of genetic information because its backbone is chemically more stable."
+  ],
+  "answer": 3,
+  "explanation": "A backbone that resists breakage preserves the sequence of a long genome, which would favor DNA as the storage molecule once it appeared. The data say nothing about which molecule arose first, and RNA also forms complementary base pairs."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Fungal cell walls contain chitin, a polymer of a nitrogen-containing derivative of glucose. A new antifungal drug blocks the enzyme that synthesizes chitin. In clinical trials, the drug kills fungi that infect human skin but causes very few side effects in the patients. Which statement best explains the low level of side effects?",
+  "choices": [
+   "Human cells do not make chitin, so the drug's target enzyme is not needed by human cells.",
+   "Human cells break down chitin into glucose, which replaces the chitin the drug removes.",
+   "Human cells make chitin by a different enzyme, which the drug activates rather than blocks.",
+   "Chitin in human cells is protected by the plasma membrane, which the drug cannot cross."
+  ],
+  "answer": 0,
+  "explanation": "Chitin is found in fungal cell walls and arthropod exoskeletons but not in human cells, so an inhibitor of chitin synthesis has no essential human target. Selective toxicity depends on the target being absent or different in the host."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A student fills a bag of dialysis tubing with a solution of starch and glucose and places it in a beaker of water containing iodine solution, which turns blue-black in the presence of starch. Dialysis tubing has pores that let small molecules pass but not large ones. After 30 minutes, the solution inside the bag is blue-black, the water in the beaker is still amber (the color of iodine), and a test strip shows glucose in the beaker water. Which conclusion is best supported?",
+  "choices": [
+   "Starch and glucose passed through the tubing, but iodine did not.",
+   "Glucose and iodine passed through the tubing, but starch did not.",
+   "Starch passed through the tubing, but iodine and glucose did not.",
+   "Only water passed through the tubing; no solutes crossed it."
+  ],
+  "answer": 1,
+  "explanation": "The blue-black color inside shows iodine entered the bag and met starch, and glucose in the beaker shows glucose left the bag; the beaker water stayed amber, so starch, a large polymer, did not leave. The tubing models a selectively permeable membrane."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A gardener applies a large amount of concentrated fertilizer salts to the soil around tomato plants that had been growing well. Within a day, the plants wilt even though the soil is moist. Which explanation best accounts for the wilting?",
+  "choices": [
+   "The salts entered the leaves and raised their water potential, causing water to move from the leaves to the roots.",
+   "The salts blocked the stomata, so the leaves could not lose water and the cells lost turgor.",
+   "The salts lowered the water potential of the soil water below that of the root cells, so water stopped entering and began leaving the roots.",
+   "The salts raised the water potential of the soil water, so water rushed into the roots and burst the root cells."
+  ],
+  "answer": 2,
+  "explanation": "Adding solute makes the soil solution's solute potential more negative, lowering its water potential; water moves from higher to lower water potential, so it leaves the roots, turgor drops and the plant wilts."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The cells lining the human small intestine absorb nutrients from digested food. The membrane facing the intestinal space is folded into thousands of tiny projections called microvilli. In a disease that destroys the microvilli but leaves the cells alive, patients absorb nutrients poorly. Which statement best explains why loss of the microvilli reduces absorption?",
+  "choices": [
+   "Microvilli are the only places where the plasma membrane is selectively permeable.",
+   "Losing the microvilli increases the surface area of the cells, which dilutes their transport proteins.",
+   "Microvilli contain the cells' mitochondria, so without them the cells cannot produce ATP.",
+   "Losing the microvilli reduces the surface area of membrane available for transport, while the volume of each cell stays about the same."
+  ],
+  "answer": 3,
+  "explanation": "Microvilli greatly increase the surface area-to-volume ratio of the absorbing membrane, providing more room for transport proteins; without them, far less membrane faces the food. Microvilli are membrane extensions supported by actin filaments, not sites of mitochondria."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Green fluorescent protein (GFP) is normally found throughout the cytosol and nucleus of the cells that make it. Researchers attach to GFP a short sequence of amino acids, sequence N, taken from a protein that functions in the nucleus. Cells making GFP–N show fluorescence only in the nucleus. Cells making GFP–N in which two lysines of sequence N are replaced with alanine show fluorescence only in the cytosol. Which conclusion is best supported?",
+  "choices": [
+   "Sequence N acts as a signal that directs proteins into the nucleus, and its lysines are required for this function.",
+   "Sequence N directs proteins out of the nucleus, and the lysines block this export.",
+   "Sequence N causes GFP to be made on ribosomes of the rough endoplasmic reticulum.",
+   "The lysine-to-alanine change prevents GFP from folding, so it can no longer fluoresce in the nucleus."
+  ],
+  "answer": 0,
+  "explanation": "Adding N sends GFP into the nucleus, and changing two lysines abolishes this, so N is a nuclear localization signal that depends on those residues. The mutant still fluoresces (in the cytosol), so GFP folding is not the problem."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Cubes of red beet root were rinsed and placed in water at different temperatures for 10 minutes. The red pigment of beet cells is stored in the central vacuole. The amount of pigment that leaked into the water was then measured as light absorbance; the graph shows the results. Which conclusion is best supported by the data?",
+  "choices": [
+   "Between 20 °C and 40 °C, the membranes are completely impermeable to water.",
+   "Above about 50 °C, the membranes surrounding the vacuole and the cell become much more permeable to the pigment.",
+   "The pigment leaks out mainly because the cell wall breaks down at temperatures below 40 °C.",
+   "Above about 50 °C, the beet cells actively pump more pigment out of the vacuole."
+  ],
+  "answer": 1,
+  "explanation": "Leakage stays low up to about 40–50 °C and then rises steeply, showing that high temperature disrupts the membranes (the tonoplast and plasma membrane) so that the large pigment molecules escape. Dead, heat-damaged cells do not actively pump, and the data say nothing about water permeability.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 270\" width=\"400\" height=\"270\" font-family=\"sans-serif\"><text x=\"62.0\" y=\"219.0\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"70.0\" y1=\"176.0\" x2=\"380.0\" y2=\"176.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"62.0\" y=\"180.0\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"70.0\" y1=\"137.0\" x2=\"380.0\" y2=\"137.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"62.0\" y=\"141.0\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"70.0\" y1=\"98.0\" x2=\"380.0\" y2=\"98.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"62.0\" y=\"102.0\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"70.0\" y1=\"59.0\" x2=\"380.0\" y2=\"59.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"62.0\" y=\"63.0\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"70.0\" y1=\"20.0\" x2=\"380.0\" y2=\"20.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"62.0\" y=\"24.0\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"70.0\" y1=\"215.0\" x2=\"70.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"70.0\" y=\"235.0\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"114.3\" y1=\"215.0\" x2=\"114.3\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"114.3\" y=\"235.0\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"158.6\" y1=\"215.0\" x2=\"158.6\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"158.6\" y=\"235.0\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"202.9\" y1=\"215.0\" x2=\"202.9\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"202.9\" y=\"235.0\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"247.1\" y1=\"215.0\" x2=\"247.1\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"247.1\" y=\"235.0\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"291.4\" y1=\"215.0\" x2=\"291.4\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"291.4\" y=\"235.0\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"335.7\" y1=\"215.0\" x2=\"335.7\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"335.7\" y=\"235.0\" font-size=\"13\" text-anchor=\"middle\">70</text><line x1=\"380.0\" y1=\"215.0\" x2=\"380.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"380.0\" y=\"235.0\" font-size=\"13\" text-anchor=\"middle\">80</text><line x1=\"70.0\" y1=\"215.0\" x2=\"380.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"20.0\" x2=\"70.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"114.3,205.2 158.6,203.3 202.9,197.4 247.1,166.2 291.4,78.5 335.7,29.8\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><circle cx=\"114.3\" cy=\"205.2\" r=\"4\" fill=\"#b31942\"/><circle cx=\"158.6\" cy=\"203.3\" r=\"4\" fill=\"#b31942\"/><circle cx=\"202.9\" cy=\"197.4\" r=\"4\" fill=\"#b31942\"/><circle cx=\"247.1\" cy=\"166.2\" r=\"4\" fill=\"#b31942\"/><circle cx=\"291.4\" cy=\"78.5\" r=\"4\" fill=\"#b31942\"/><circle cx=\"335.7\" cy=\"29.8\" r=\"4\" fill=\"#b31942\"/><text x=\"225.0\" y=\"258.0\" font-size=\"13\" text-anchor=\"middle\">Temperature (°C)</text><text x=\"18.0\" y=\"117.5\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 18 117.5)\">Pigment leaked (absorbance)</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Cholesterol travels in the blood inside particles called LDL. Normally, LDL binds to receptor proteins on the surface of liver cells, and the receptor-bound LDL is taken into the cells in vesicles that pinch off from the plasma membrane. People with one inherited condition have extremely high levels of LDL in the blood. Their liver cells take up other materials by endocytosis normally. Which defect best explains the condition?",
+  "choices": [
+   "The liver cells lack lysosomes, so LDL builds up inside the cells instead of in the blood.",
+   "The liver cells cannot carry out exocytosis, so they cannot release cholesterol into the blood.",
+   "The LDL receptor is missing or cannot bind LDL, so LDL is not taken into the liver cells by receptor-mediated endocytosis.",
+   "The LDL particles diffuse across the plasma membrane too quickly, so they are lost from the cells."
+  ],
+  "answer": 2,
+  "explanation": "Because general endocytosis works, the specific defect must be in the receptor that captures LDL; without receptor binding, LDL stays in the blood. A failure of exocytosis or lysosomal breakdown would not raise blood LDL."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Two drugs were tested on cultured cells. Cytochalasin D prevents actin filaments from forming; nocodazole prevents microtubules from forming.\n\nTreatment | Movement of chromosomes in mitosis | Crawling of cells across the dish | Pinching of the cell in two after mitosis\nNo drug | Normal | Normal | Normal\nCytochalasin D | Normal | Stopped | Stopped\nNocodazole | Stopped | Normal | Not observed (cells did not complete mitosis)\n\nWhich conclusion is best supported by the data?",
+  "choices": [
+   "Chromosome movement requires actin filaments, whereas cell crawling requires microtubules.",
+   "All three processes require both actin filaments and microtubules.",
+   "Microtubules are required for the cell to pinch in two, but actin filaments are not.",
+   "Cell crawling and division of the cytoplasm require actin filaments, whereas chromosome movement requires microtubules."
+  ],
+  "answer": 3,
+  "explanation": "Blocking actin stops crawling and cytokinesis but leaves chromosome movement normal, while blocking microtubules stops chromosome movement but not crawling. Cytokinesis was never reached with nocodazole, so the data do not show that microtubules drive the pinching itself."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Newly made lysosomal enzymes are tagged in the Golgi complex with a sugar phosphate (mannose-6-phosphate). Receptors in the Golgi bind this tag and package the enzymes into vesicles bound for lysosomes; proteins without the tag are carried by default to the plasma membrane and secreted. In a rare disease, cells lack the enzyme that adds the tag. Which result is expected?",
+  "choices": [
+   "Lysosomal enzymes are released outside the cells, and lysosomes fill with undigested material.",
+   "Lysosomal enzymes accumulate in the cytosol and digest the cell from within.",
+   "Lysosomal enzymes are delivered to lysosomes normally, but they are inactive because the tag is needed for catalysis.",
+   "Lysosomal enzymes stay in the endoplasmic reticulum, so no proteins reach the Golgi complex."
+  ],
+  "answer": 0,
+  "explanation": "Without the tag, the Golgi cannot recognize the enzymes as lysosomal, so they follow the default secretory path out of the cell; lysosomes then lack enzymes and undigested material builds up. The enzymes are still made in the ER and pass through the Golgi, never entering the cytosol."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Glycoproteins of the plasma membrane receive their carbohydrate chains while they are inside the endoplasmic reticulum (ER) and the Golgi complex, and they reach the plasma membrane in vesicles that fuse with it. In the ER, the carbohydrate chains are always attached on the side of the protein facing the inside (lumen) of the ER. Which prediction about these proteins in the plasma membrane is best supported?",
+  "choices": [
+   "Their carbohydrate chains are found equally on both sides, because membrane proteins flip freely between the two layers of the bilayer.",
+   "Their carbohydrate chains face the outside of the cell, because the inside of a vesicle becomes the outside of the cell when the vesicle fuses with the plasma membrane.",
+   "Their carbohydrate chains face the cytosol, because the lumen of the ER is continuous with the cytosol.",
+   "Their carbohydrate chains face the cytosol, because vesicles turn inside out as they fuse with the plasma membrane."
+  ],
+  "answer": 1,
+  "explanation": "The lumen of the ER, Golgi and transport vesicles is topologically equivalent to the cell exterior: when a vesicle fuses with the plasma membrane, its inner face becomes the outer face of the cell. Membrane proteins drift sideways in the bilayer but almost never flip across it."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Cilia lining the human airways beat to sweep mucus out of the lungs, and the tail (flagellum) of a sperm cell beats to propel the cell. Both structures are built around the same arrangement of microtubules, and their bending is powered by the motor protein dynein, which uses ATP to slide neighboring microtubules past one another. A man is found to have both frequent lung infections and sperm cells that cannot swim. Which single defect best explains both symptoms?",
+  "choices": [
+   "A lack of actin filaments in the cells of the airway and in sperm cells",
+   "A defective sodium–potassium pump in the plasma membranes of airway cells",
+   "A nonfunctional form of dynein in the microtubule structures of cilia and flagella",
+   "A lack of mitochondria in the sperm cells only"
+  ],
+  "answer": 2,
+  "explanation": "Cilia and flagella share the same dynein-driven microtubule machinery, so one defect in dynein disables both mucus clearance and sperm swimming. A sperm-only mitochondrial problem would not explain the lung infections."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The oxidation of sucrose to CO₂ and H₂O releases a large amount of free energy (ΔG is strongly negative). Yet sucrose can sit in a sugar bowl exposed to air for years without noticeably reacting with O₂. In cells, the same overall oxidation happens within minutes. Which statement best explains the difference?",
+  "choices": [
+   "Enzymes in cells make the ΔG of the reaction more negative, which supplies the energy needed to start it.",
+   "Sucrose in the sugar bowl lacks the chemical energy that sucrose in cells contains.",
+   "The reaction is endergonic in the sugar bowl but exergonic inside cells.",
+   "The reaction has a high activation energy, which enzymes in cells lower so that the reaction proceeds quickly."
+  ],
+  "answer": 3,
+  "explanation": "A spontaneous (exergonic) reaction can still be extremely slow if its activation energy is high; enzymes lower the activation energy without changing ΔG. The ΔG of the reaction is the same in the bowl and in the cell."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Lactase is an enzyme in the small intestine that hydrolyzes the disaccharide lactose (glucose linked to galactose). In a laboratory test, lactase was mixed separately with lactose, sucrose (glucose linked to fructose) and maltose (glucose linked to glucose) under identical conditions. Only lactose was hydrolyzed. Which statement best explains this result?",
+  "choices": [
+   "Only lactose has a shape and chemical properties complementary to the active site of lactase.",
+   "Lactase is used up when it hydrolyzes lactose, so none remains to act on the other sugars.",
+   "Lactose is the only disaccharide held together by a covalent bond.",
+   "Sucrose and maltose are too small to collide with the enzyme."
+  ],
+  "answer": 0,
+  "explanation": "Enzyme specificity comes from the fit between the active site and a particular substrate. All three disaccharides contain covalent glycosidic bonds, and enzymes are not consumed by the reactions they catalyze."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A plant with variegated leaves (green areas with chlorophyll and white areas without) was kept in the dark for two days and then placed in bright light for six hours. Part of one green area was covered on both sides with aluminum foil. The leaf was then boiled to remove pigments and stained with iodine, which turns blue-black where starch is present. Which regions of the leaf will most likely stain blue-black?",
+  "choices": [
+   "Only the white areas",
+   "Only the uncovered green areas",
+   "All green areas, including the area covered with foil",
+   "The entire leaf, because starch is stored in every cell"
+  ],
+  "answer": 1,
+  "explanation": "Starch is made from photosynthetic products, which require both chlorophyll and light; the dark period removed starch already stored. White areas lack chlorophyll and the foil-covered area lacked light, so neither made starch."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Glycolysis occurs in the cytosol of nearly every living cell, from bacteria and archaea to plants and animals. It uses the same sequence of reactions in these organisms, does not require O₂, and does not require any membrane-bound organelle. Which hypothesis is best supported by these observations?",
+  "choices": [
+   "Glycolysis evolved only after the atmosphere became rich in O₂, because it produces ATP.",
+   "Glycolysis was transferred to bacteria from eukaryotic cells by endosymbiosis.",
+   "Glycolysis evolved early in the history of life, before O₂ was abundant and before eukaryotic organelles arose, and was inherited from a common ancestor.",
+   "Glycolysis evolved separately in each group of organisms after mitochondria appeared."
+  ],
+  "answer": 2,
+  "explanation": "A pathway shared by all domains, independent of O₂ and of organelles, is best explained as an ancient trait of a common ancestor that lived when the early atmosphere had little O₂. Independent evolution in each group would not be expected to produce the same reaction sequence."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Methanol is not very toxic itself, but in the liver the enzyme alcohol dehydrogenase converts it to formaldehyde, which causes blindness and death. Ethanol is converted by the same enzyme to a much less harmful product, and it binds the same active site as methanol does. Doctors treat methanol poisoning by giving the patient ethanol. Which statement best explains why this treatment works?",
+  "choices": [
+   "Ethanol raises the activation energy of every enzyme in the liver, slowing metabolism in general.",
+   "Ethanol binds an allosteric site and permanently changes the shape of alcohol dehydrogenase so that it cannot bind any substrate.",
+   "Ethanol reacts directly with formaldehyde and converts it back into methanol.",
+   "Ethanol acts as a competitive inhibitor of methanol oxidation, occupying the active site so that methanol is converted to formaldehyde more slowly and can be excreted."
+  ],
+  "answer": 3,
+  "explanation": "Because ethanol and methanol compete for the same active site, a high ethanol concentration reduces how often methanol is bound, slowing formaldehyde production while the kidneys remove methanol. Ethanol is itself a substrate of the enzyme and does not act allosterically or permanently."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Phosphofructokinase (PFK) catalyzes an early, committed step of glycolysis. PFK has allosteric sites at which ATP acts as an inhibitor and AMP (formed when cells use ATP rapidly) acts as an activator. A muscle at rest has a high ATP level; during intense contraction, the ATP level falls and the AMP level rises. Which prediction is best supported?",
+  "choices": [
+   "The rate of glycolysis increases during contraction, because less ATP inhibits PFK and more AMP activates it.",
+   "The rate of glycolysis decreases during contraction, because AMP competes with fructose 6-phosphate for the active site.",
+   "The rate of glycolysis is the same at rest and during contraction, because allosteric regulation does not affect the active site.",
+   "The rate of glycolysis is highest at rest, because ATP is a substrate of PFK and is most abundant then."
+  ],
+  "answer": 0,
+  "explanation": "This feedback links glycolysis to energy demand: when ATP is consumed, inhibition is relieved and AMP activates PFK, so glucose is broken down faster. Although ATP is a substrate, at high levels it binds the allosteric site and inhibits the enzyme."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A drug blocks the transport protein that carries pyruvate from the cytosol into the mitochondrial matrix. Cultured muscle cells are given glucose and plenty of O₂, and then the drug is added. Which pair of changes is most likely?",
+  "choices": [
+   "The rate of O₂ consumption is unchanged, and the cells stop carrying out glycolysis.",
+   "The rate of O₂ consumption decreases, and the cells release more lactate.",
+   "The rate of O₂ consumption decreases, and the cells stop carrying out glycolysis.",
+   "The rate of O₂ consumption increases, and the cells release less lactate."
+  ],
+  "answer": 1,
+  "explanation": "Without pyruvate entering the matrix, pyruvate oxidation and the Krebs cycle supply less NADH to the electron transport chain, so O₂ use falls; pyruvate accumulating in the cytosol is reduced to lactate, which regenerates NAD⁺ so glycolysis can continue."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Isolated mitochondria were given one of two fuels. Malate is oxidized in the matrix to produce NADH; succinate is oxidized by an enzyme in the inner membrane that passes its electrons (via FADH₂) directly to a carrier past the first protein complex of the electron transport chain. Some samples also received the drug rotenone.\n\nFuel | Rotenone | O₂ consumption (nmol/min)\nMalate | No | 120\nMalate | Yes | 6\nSuccinate | No | 110\nSuccinate | Yes | 108\n\nWhich conclusion is best supported?",
+  "choices": [
+   "Rotenone makes the inner mitochondrial membrane permeable to H⁺, so electron transport speeds up.",
+   "Rotenone blocks the final transfer of electrons to O₂.",
+   "Rotenone blocks the transfer of electrons from NADH into the electron transport chain but does not block the chain beyond the point where electrons from succinate enter.",
+   "Rotenone blocks the Krebs cycle enzyme that produces succinate."
+  ],
+  "answer": 2,
+  "explanation": "Rotenone stops O₂ use only when electrons come from NADH; electrons from succinate, which enter downstream, still reach O₂ normally, so the block must be at the first complex. A block at O₂ would stop both, and an uncoupler would raise O₂ use."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The initial rate of an enzyme-catalyzed reaction was measured at several substrate concentrations, using the same amount of enzyme in each trial.\n\nSubstrate (mM) | 1 | 2 | 8 | 32 | 64\nInitial rate (µmol/min) | 17 | 25 | 40 | 47 | 48\n\nThe experiment is repeated at 64 mM substrate with twice as much enzyme, all other conditions unchanged. Which initial rate, in µmol/min, is closest to the expected value?",
+  "choices": [
+   "48",
+   "50",
+   "64",
+   "96"
+  ],
+  "answer": 3,
+  "explanation": "At 64 mM the enzyme is nearly saturated, so the rate is limited by the number of enzyme molecules; doubling the enzyme roughly doubles the rate to about 96 µmol/min. Adding more substrate, not more enzyme, is what would leave the rate near 48."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Algae were exposed in the light to radioactive ¹⁴CO₂ for different lengths of time and then killed instantly in boiling alcohol. The percentage of the incorporated ¹⁴C found in different compounds was measured.\n\nExposure | 3-PGA | Sugar phosphates (G3P and others) | RuBP\n2 seconds | 85% | 10% | 0%\n10 seconds | 45% | 40% | 5%\n60 seconds | 20% | 55% | 15%\n\nWhich conclusion is best supported by the data?",
+  "choices": [
+   "CO₂ is first incorporated into 3-PGA, which is converted to sugar phosphates, some of which are used to regenerate RuBP.",
+   "CO₂ is incorporated into sugar phosphates and 3-PGA at the same time by separate enzymes.",
+   "RuBP is the final product of the Calvin cycle, because it is the last compound to become labeled.",
+   "CO₂ is first incorporated into RuBP, which is then split to form 3-PGA and sugar phosphates."
+  ],
+  "answer": 0,
+  "explanation": "At the shortest exposure almost all label is in 3-PGA, so it is the first stable product of fixation; label then moves into sugar phosphates and only later into RuBP, showing that RuBP is regenerated from sugar phosphates. RuBP is the CO₂ acceptor, but it becomes labeled only after the label has cycled around."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Isolated thylakoids were illuminated with far-red light (above 700 nm), which excites photosystem I but not photosystem II. The suspension contained ADP, inorganic phosphate and NADP⁺. ATP was produced, but no O₂ was released and no NADPH was formed. Which explanation best accounts for these results?",
+  "choices": [
+   "NADPH was formed but was immediately oxidized to make ATP, so none could be detected.",
+   "Electrons excited in photosystem I cycled back through the cytochrome complex, pumping H⁺ into the thylakoid space, which drove ATP synthase without splitting water or reducing NADP⁺.",
+   "Photosystem I split water to release electrons, but the O₂ produced was immediately used by the thylakoids.",
+   "ATP was produced by substrate-level phosphorylation in the Calvin cycle, which does not require light."
+  ],
+  "answer": 1,
+  "explanation": "With only photosystem I active, electrons can follow a cyclic path back to the cytochrome complex, building an H⁺ gradient for chemiosmotic ATP synthesis; no electrons come from water (so no O₂) and none leave to NADP⁺. Isolated thylakoids lack the stroma's Calvin cycle enzymes, and water splitting is a function of photosystem II."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The respiratory quotient (RQ) is the ratio of CO₂ released to O₂ consumed. Complete oxidation of glucose (C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O) gives an RQ of 1.0. Complete oxidation of palmitic acid, a fatty acid, follows the equation C₁₆H₃₂O₂ + 23 O₂ → 16 CO₂ + 16 H₂O. A ground squirrel in hibernation, which has not eaten for weeks, has a measured RQ of 0.71. Which statement is best supported?",
+  "choices": [
+   "Palmitic acid oxidation has an RQ of about 0.70, so the hibernating squirrel is obtaining its energy mainly by oxidizing stored fat.",
+   "Palmitic acid oxidation has an RQ of about 0.70, so the hibernating squirrel is obtaining its energy mainly by fermentation.",
+   "Palmitic acid oxidation has an RQ of about 1.4, so the hibernating squirrel is obtaining its energy mainly from glucose.",
+   "Palmitic acid oxidation has an RQ of about 1.4, so the hibernating squirrel is obtaining its energy mainly by oxidizing stored fat."
+  ],
+  "answer": 0,
+  "explanation": "For palmitic acid, RQ = 16 CO₂ / 23 O₂ ≈ 0.70, which matches the squirrel's value, so it is burning fat; fat molecules are poor in oxygen and need relatively more O₂ per CO₂ released. Fermentation would release CO₂ (or none) without consuming O₂, and inverting the ratio gives the tempting 1.4."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Cortisol is a steroid hormone made from cholesterol. When radioactively labeled cortisol is given to target cells, the label soon appears inside the nucleus, bound to a receptor protein that also binds specific DNA sequences. Cells that lack this receptor protein do not respond to cortisol. Which statement best describes how cortisol acts on its target cells?",
+  "choices": [
+   "Cortisol enters the cell through an ion channel and changes the membrane potential.",
+   "Cortisol is broken down in the cytosol to release energy that activates genes.",
+   "Cortisol binds a receptor in the plasma membrane and activates a G protein that produces cAMP.",
+   "Cortisol diffuses through the plasma membrane, binds an intracellular receptor, and the hormone–receptor complex regulates transcription of specific genes."
+  ],
+  "answer": 3,
+  "explanation": "Steroids are nonpolar and cross the lipid bilayer; their receptors are inside the cell, and the bound receptor acts as a transcription factor. Membrane receptors and second messengers are used by polar signals that cannot cross the membrane."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When the body loses water, cells in the hypothalamus cause the posterior pituitary gland, located in the head, to release antidiuretic hormone (ADH) into the bloodstream. ADH travels to the kidneys, where it causes cells to reabsorb more water. Which type of cell signaling does this describe?",
+  "choices": [
+   "Endocrine signaling, because the hormone travels through the circulatory system to distant target cells",
+   "Signaling by direct contact, because the hormone passes through junctions between adjacent cells",
+   "Paracrine signaling, because the hormone acts on neighboring cells in the pituitary",
+   "Autocrine signaling, because the hormone acts on the same cells that release it"
+  ],
+  "answer": 0,
+  "explanation": "ADH is carried in the blood from the head to the kidneys, which is long-distance (endocrine) signaling. Paracrine and contact-dependent signals act only over short distances."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Paclitaxel is a cancer drug that binds to microtubules and prevents them from disassembling, so the mitotic spindle cannot function normally. Patients receiving paclitaxel often lose their hair and develop sores in the lining of the digestive tract. Which statement best explains these side effects?",
+  "choices": [
+   "Hair follicle and digestive cells lack microtubules, so the drug kills them directly.",
+   "Cells of hair follicles and the digestive lining divide frequently, so they are strongly affected by a drug that disrupts mitosis.",
+   "The drug causes these cells to replicate their DNA twice in each cell cycle.",
+   "The drug blocks DNA replication only in cells that do not divide."
+  ],
+  "answer": 1,
+  "explanation": "Drugs that interfere with the spindle harm any rapidly dividing cells, not just cancer cells; hair follicles and the gut lining are among the most actively dividing tissues. Paclitaxel acts on microtubules, not on DNA replication."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In smooth muscle cells, a hormone binds a membrane receptor that activates an enzyme in the plasma membrane. The enzyme produces inositol trisphosphate (IP₃), which diffuses to the endoplasmic reticulum (ER) and opens channels that release Ca²⁺ from the ER into the cytosol. The rise in cytosolic Ca²⁺ triggers contraction. Researchers treat the cells with a drug that blocks the IP₃-gated channels in the ER membrane and then add the hormone. Which result is most likely?",
+  "choices": [
+   "The hormone cannot bind its receptor, so neither IP₃ nor Ca²⁺ changes.",
+   "Cytosolic Ca²⁺ rises above normal because Ca²⁺ cannot return to the ER.",
+   "IP₃ is produced, but cytosolic Ca²⁺ does not rise and the cells do not contract.",
+   "IP₃ is not produced, but Ca²⁺ is still released from the ER and the cells contract."
+  ],
+  "answer": 2,
+  "explanation": "The drug acts downstream of IP₃ production: the receptor and enzyme still work, but IP₃ cannot open the ER channels, so the Ca²⁺ signal and contraction are lost. Blocking a later step does not affect earlier steps of the pathway."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "At the junction between a nerve and a muscle, the nerve releases acetylcholine, which binds receptors on the muscle cell and causes contraction. The enzyme acetylcholinesterase, located in the space between the cells, rapidly breaks down acetylcholine. Certain insecticides inhibit acetylcholinesterase. Which effect on insect muscles is expected?",
+  "choices": [
+   "The receptors on the muscle are broken down, so muscles respond more weakly to acetylcholine.",
+   "Acetylcholine can no longer bind its receptors, so muscles cannot contract.",
+   "The nerve stops releasing acetylcholine, so muscles relax permanently.",
+   "Acetylcholine remains in the junction and keeps stimulating the receptors, so muscles contract continuously and cannot relax."
+  ],
+  "answer": 3,
+  "explanation": "Removing the signal is part of signal transduction; when acetylcholine is not broken down, it continues to activate receptors, causing sustained contraction (spasms and paralysis). Blocking the receptor, by contrast, would prevent contraction."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Researchers film a cultured hamster cell (2n = 22) as it divides. In anaphase, the two sister chromatids of one chromosome remain attached to each other and are pulled together toward the same pole, while all other chromatids separate normally; cytokinesis then proceeds normally. How many chromosomes does each of the two daughter cells receive?",
+  "choices": [
+   "11 and 11",
+   "21 and 21",
+   "22 and 22",
+   "23 and 21"
+  ],
+  "answer": 3,
+  "explanation": "Normally each daughter gets one copy of every chromosome (22). When both chromatids of one chromosome go to the same pole, that daughter has 23 chromosomes and the other has 21, a mitotic nondisjunction. Halving to 11 would happen only in meiosis I."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A culture of human cells contained 2.5 × 10⁵ cells. After 72 hours of growth, during which every cell continued to divide and no cells died, the culture contained 2.0 × 10⁶ cells. What is the length of the cell cycle for these cells?",
+  "choices": [
+   "8 hours",
+   "12 hours",
+   "24 hours",
+   "36 hours"
+  ],
+  "answer": 2,
+  "explanation": "The population increased 8-fold, which is 2³, so there were 3 rounds of division in 72 hours, or 24 hours per cycle. Dividing 72 hours by the 8-fold increase (about 9 hours) wrongly treats the increase as the number of divisions."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Blood calcium is regulated by two hormones. When blood Ca²⁺ falls, the parathyroid glands release parathyroid hormone (PTH), which causes Ca²⁺ to be released from bone. When blood Ca²⁺ rises, the thyroid gland releases calcitonin, which causes Ca²⁺ to be deposited in bone. A patient's parathyroid glands are accidentally damaged during surgery. Which outcome is most likely?",
+  "choices": [
+   "Blood Ca²⁺ rises above normal, because bones release Ca²⁺ whenever PTH is absent.",
+   "Blood Ca²⁺ rises above normal, because calcitonin can no longer be released.",
+   "Blood Ca²⁺ falls below normal, because the response that raises blood Ca²⁺ when it is low has been lost.",
+   "Blood Ca²⁺ stays normal, because calcitonin increases to compensate for the loss of PTH."
+  ],
+  "answer": 2,
+  "explanation": "The two hormones act in opposite directions in a negative feedback system; without PTH, the body cannot respond to low Ca²⁺, so the level drifts down. Calcitonin only lowers blood Ca²⁺, so it cannot compensate."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In normal cells, anaphase does not begin until every chromosome's kinetochores are attached to spindle microtubules from opposite poles; a single unattached kinetochore sends a signal that delays anaphase. Researchers study a cell line with a mutation that disables this signal. The cells divide at a normal rate under normal conditions. When treated with a low dose of a drug that slows spindle assembly, normal cells pause in metaphase for several hours, but the mutant cells enter anaphase on schedule. Which prediction about the mutant cells after drug treatment is best supported?",
+  "choices": [
+   "The daughter cells will have normal chromosome numbers, because the drug ensures proper attachment of every chromosome.",
+   "The cells will remain permanently arrested in metaphase, because the checkpoint is overactive.",
+   "The cells will skip S phase, because the checkpoint also controls DNA replication.",
+   "Many daughter cells will have too many or too few chromosomes, because anaphase begins before all chromosomes are attached to the spindle."
+  ],
+  "answer": 3,
+  "explanation": "The checkpoint prevents chromosome separation until all kinetochores are attached; without it, cells with incomplete spindles separate chromosomes anyway, so whole chromosomes are lost or gained (aneuploidy). The mutants enter anaphase on schedule, so they are not arrested."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Cultured cells were exposed to a dose of radiation that breaks DNA, and the percentage of cells in each stage was measured before and 8 hours after exposure.\n\nTime | G₁ | S | G₂ | M\nBefore | 50% | 30% | 15% | 5%\n8 h after | 48% | 14% | 37% | <1%\n\nWhich interpretation is best supported by the data?",
+  "choices": [
+   "Damaged cells are held at a checkpoint at the end of G₂, preventing them from entering mitosis until the damage is repaired.",
+   "Radiation blocks cells at the end of G₁, so no cells can enter S phase.",
+   "Radiation causes cells to skip G₂ and enter mitosis immediately after S phase.",
+   "Radiation speeds up DNA replication, so cells leave S phase faster and enter mitosis sooner."
+  ],
+  "answer": 0,
+  "explanation": "Cells pile up in G₂ while almost none are in mitosis, so the cell cycle is halted at the G₂/M checkpoint. G₁ hardly changes, so there is no evidence of a strong G₁ arrest, and the near absence of mitotic cells rules out faster entry into mitosis."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A liver cell in G₁ contains one nucleus with 2 units of DNA. The cell replicates its DNA and completes mitosis but does not undergo cytokinesis. It then repeats the same process once more, again without cytokinesis. Assume the nuclei never fuse and every nucleus passes through each round. In the following G₁ phase, which description of the cell is correct?",
+  "choices": [
+   "It has 4 nuclei, each with 1 unit of DNA.",
+   "It has 4 nuclei, each with 2 units of DNA.",
+   "It has 1 nucleus with 8 units of DNA.",
+   "It has 2 nuclei, each with 4 units of DNA."
+  ],
+  "answer": 1,
+  "explanation": "Each round of replication plus mitosis turns every nucleus into two nuclei that each have the original 2 units; without cytokinesis they stay in one cell, giving 1 → 2 → 4 nuclei of 2 units each (8 units total). Mitosis does not halve the DNA of a nucleus below its G₁ amount."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The human ABO blood group is controlled by one gene with three alleles: Iᴬ and Iᴮ are codominant, and both are dominant to i. A woman with type A blood and a man with type B blood have a first child with type O blood. What is the probability that their second child will have type AB blood?",
+  "choices": [
+   "0",
+   "1/4",
+   "1/2",
+   "3/4"
+  ],
+  "answer": 1,
+  "explanation": "A type O child (ii) shows that each parent carries i, so the cross is Iᴬi × Iᴮi; the chance of receiving Iᴬ from the mother and Iᴮ from the father is 1/2 × 1/2 = 1/4. Each child is an independent event, so the first child's type does not change this probability."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Marfan syndrome is caused by a dominant allele of a single gene that encodes fibrillin, a protein found in the connective tissue of many organs. People with Marfan syndrome may have unusually long arms and fingers, a displaced lens of the eye and a weakened aorta. Which concept do these observations best illustrate?",
+  "choices": [
+   "Epistasis, in which one gene masks the expression of another gene",
+   "Incomplete dominance, in which heterozygotes have an intermediate phenotype",
+   "Polygenic inheritance, in which several genes affect a single character",
+   "Pleiotropy, in which one gene affects several different phenotypic characters"
+  ],
+  "answer": 3,
+  "explanation": "A single gene whose protein is used in many tissues influences several traits at once, which is pleiotropy. Polygenic inheritance is the reverse: many genes contributing to one trait."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Huntington's disease is caused by a dominant allele (H) of an autosomal gene; symptoms usually first appear between ages 30 and 50. A man who is heterozygous (Hh) and has just developed symptoms has children with a woman who is homozygous for the normal allele (hh). What is the probability that any one of their children inherited the disease allele?",
+  "choices": [
+   "0",
+   "1/4",
+   "1/2",
+   "3/4"
+  ],
+  "answer": 2,
+  "explanation": "The cross Hh × hh gives Hh and hh offspring in equal proportions, so each child has a 1/2 chance of inheriting H. Late onset affects when symptoms appear, not the probability of inheritance."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In cats, an X-linked gene has two alleles: Xᴼ produces orange fur and Xᴮ produces black fur. In each cell of a female, one X chromosome is randomly inactivated early in development, so a heterozygous female (XᴼXᴮ) has patches of orange and black fur. Male cats are usually all orange or all black. A veterinarian examines a rare male cat with patches of orange and black fur. Which chromosome makeup most likely explains this cat's fur?",
+  "choices": [
+   "XᴼY",
+   "XᴼXᴮY",
+   "XᴮY",
+   "XᴼXᴼY"
+  ],
+  "answer": 1,
+  "explanation": "Patches require both alleles, each on a different X chromosome with random inactivation, so a male showing them must have two X chromosomes carrying different alleles, as in XXY. A male with one X, or two X's carrying the same allele, would be a single color."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a flowering plant, a cross between two purple-flowered plants produced 170 purple-flowered and 150 white-flowered offspring. A student hypothesizes that flower color is controlled by two genes and that the expected ratio is 9 purple : 7 white. The critical chi-square value for 1 degree of freedom at p = 0.05 is 3.84. Which statement correctly reports the chi-square value and its interpretation?",
+  "choices": [
+   "χ² ≈ 0.56; the deviation from a 9 : 7 ratio is not statistically significant, so the hypothesis is not rejected.",
+   "χ² ≈ 1.27; the deviation from a 9 : 7 ratio is not statistically significant, so the hypothesis is not rejected.",
+   "χ² ≈ 1.27; the deviation from a 9 : 7 ratio is statistically significant, so the hypothesis is rejected.",
+   "χ² ≈ 81.7; the deviation from a 9 : 7 ratio is statistically significant, so the hypothesis is rejected."
+  ],
+  "answer": 1,
+  "explanation": "Expected counts are 9/16 × 320 = 180 purple and 7/16 × 320 = 140 white; χ² = (170 − 180)²/180 + (150 − 140)²/140 ≈ 0.56 + 0.71 = 1.27, which is less than 3.84. A value of about 81.7 comes from wrongly testing a 3 : 1 ratio, and 0.56 includes only the purple class."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In one family, a hypothetical trait (a thick fringe of hair on the outer ear) has been traced through four generations. Every son of each affected man is affected (12 sons in all); no daughter of an affected man is affected (9 daughters in all); and no son of an unaffected man is affected. Which mode of inheritance is most consistent with these observations?",
+  "choices": [
+   "Y-linked inheritance",
+   "Autosomal dominant inheritance",
+   "X-linked recessive inheritance",
+   "X-linked dominant inheritance"
+  ],
+  "answer": 0,
+  "explanation": "A Y-linked allele passes from father to every son and never to daughters, exactly matching the pattern. X-linked traits are not passed from father to son, and an autosomal dominant allele from a heterozygous father would reach only about half of his sons and also some daughters."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a breed of dog, gene B controls pigment color: B (black) is dominant to b (brown). A second, unlinked gene E controls whether pigment is deposited in the fur: dogs with at least one E allele show black or brown fur, but ee dogs are yellow regardless of their B genotype. A dog with genotype BbEe is mated with a dog with genotype bbEe. Which phenotypic ratio is expected among the offspring?",
+  "choices": [
+   "9 black : 3 brown : 4 yellow",
+   "1 black : 1 brown : 2 yellow",
+   "3 black : 3 brown : 2 yellow",
+   "1 black : 1 brown : 1 yellow"
+  ],
+  "answer": 2,
+  "explanation": "Bb × bb gives 1/2 B_ and 1/2 bb, and Ee × Ee gives 3/4 E_ and 1/4 ee; black = 1/2 × 3/4 = 3/8, brown = 1/2 × 3/4 = 3/8 and yellow = 1/4 = 2/8, a 3 : 3 : 2 ratio. The 9 : 3 : 4 ratio applies only to a cross between two double heterozygotes."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In pea plants, the allele for tall stems (T) is completely dominant to the allele for short stems (t). A plant with genotype Tt is self-fertilized, and four of its seeds are planted at random. What is the probability that exactly two of the four resulting plants will be short?",
+  "choices": [
+   "0.035",
+   "0.21",
+   "0.25",
+   "0.50"
+  ],
+  "answer": 1,
+  "explanation": "Each offspring has a 1/4 chance of being tt (short); there are 6 different ways to choose which two of the four plants are short, so P = 6 × (1/4)² × (3/4)² = 54/256 ≈ 0.21. Leaving out the 6 arrangements gives 0.035, and 0.50 comes from simply assuming half the plants will be short."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In the fungus Sordaria, the eight spores formed by meiosis followed by one mitosis line up in a narrow sac (ascus) in the order in which they were produced. When a strain with black spores is crossed with a strain with tan spores, asci with a 4 black : 4 tan arrangement show no crossing over between the spore-color gene and the centromere, while asci with 2 : 2 : 2 : 2 or 2 : 4 : 2 arrangements show crossing over. A student counted 600 asci: 420 had the 4 : 4 arrangement and 180 had a crossover arrangement. Because only half of the spores in a crossover ascus are recombinant, the map distance equals half the percentage of crossover asci. What is the map distance between the gene and the centromere, in map units?",
+  "choices": [
+   "7.5",
+   "15",
+   "30",
+   "70"
+  ],
+  "answer": 1,
+  "explanation": "Crossover asci are 180/600 = 30% of the total; half of the spores in each such ascus are recombinant, so the distance is 30% ÷ 2 = 15 map units. Forgetting to halve gives 30, and 70 is the percentage of asci without crossing over."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A single gene in rats is transcribed in both thyroid cells and nerve cells. Its pre-mRNA contains six exons. In thyroid cells, the mature mRNA contains exons 1, 2, 3 and 4, and the cells make a hormone. In nerve cells, the mature mRNA contains exons 1, 2, 3, 5 and 6, and the cells make a different signaling protein. Which process best explains how one gene produces these two proteins?",
+  "choices": [
+   "Mutation of the gene in nerve cells but not in thyroid cells",
+   "Translation of the same mRNA in two different reading frames",
+   "Addition of a poly-A tail in thyroid cells but not in nerve cells",
+   "Alternative splicing of the same pre-mRNA in the two cell types"
+  ],
+  "answer": 3,
+  "explanation": "Different combinations of exons are joined in the two cell types, which is alternative splicing; it lets one gene encode several related proteins. The gene's DNA is the same in both cells, so mutation is not involved."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The gene that encodes luciferase, the light-producing enzyme of fireflies, was inserted into the DNA of tobacco plants, together with a promoter that plant cells recognize. The transgenic tobacco plants produced active firefly luciferase and glowed when watered with luciferase's substrate. Which feature of living organisms is most directly demonstrated by this result?",
+  "choices": [
+   "The genetic code is shared by fireflies and plants, so plant cells translate the firefly gene's codons into the same amino acid sequence.",
+   "Plant cells can make any protein without a gene that encodes it.",
+   "Insect genes are expressed only after they are converted into plant introns.",
+   "Plants and fireflies make the same proteins, so the tobacco plants already contained a luciferase gene."
+  ],
+  "answer": 0,
+  "explanation": "The plant's transcription and translation machinery produced a functional firefly protein, which works only because codons specify the same amino acids in both organisms. The glow appeared only after the gene was added, so tobacco did not already make the enzyme."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "To insert a human gene into a bacterial plasmid, a researcher cuts the plasmid with the restriction enzyme EcoRI, which cuts the sequence 5′-GAATTC-3′ between G and A on both strands and leaves short single-stranded ends. Which procedure for preparing the human DNA fragment will most likely allow it to be joined into the plasmid by DNA ligase?",
+  "choices": [
+   "Treating the human DNA with RNA polymerase, so that the gene is copied into a form that can enter the plasmid",
+   "Cutting the human DNA on both sides of the gene with EcoRI, so the fragment has single-stranded ends complementary to those of the cut plasmid",
+   "Cutting the human DNA with a different restriction enzyme, so that the fragment's ends cannot pair with each other",
+   "Heating the human DNA until its strands separate, so that single strands can attach to the plasmid"
+  ],
+  "answer": 1,
+  "explanation": "Fragments cut with the same enzyme have matching single-stranded (sticky) ends that base-pair with each other, after which ligase seals the sugar–phosphate backbones. Ends made by an unrelated enzyme generally are not complementary, and RNA copies cannot be ligated into a DNA plasmid."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Tetracycline is an antibiotic that binds to the small subunit of bacterial ribosomes and blocks tRNA from entering the ribosome. It is used to treat bacterial infections in humans with relatively few side effects. Which feature of human cells best explains why tetracycline harms bacteria much more than human cells?",
+  "choices": [
+   "Human cells do not use tRNA to translate mRNA.",
+   "Human cells make proteins in the nucleus, where the drug cannot enter.",
+   "The ribosomes in the cytosol of human cells differ in structure from bacterial ribosomes, so the drug binds them poorly.",
+   "Human cells do not have ribosomes in the cytosol."
+  ],
+  "answer": 2,
+  "explanation": "Eukaryotic cytosolic ribosomes are larger and differ in their RNA and proteins, so a drug that fits the bacterial small subunit binds them weakly. Human cells do translate mRNA with tRNA on cytosolic ribosomes, outside the nucleus."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Bacteria were grown for many generations in a medium containing only heavy nitrogen (¹⁵N), so all of their DNA was heavy. The cells were then moved to a medium containing only normal nitrogen (¹⁴N) and allowed to divide twice. DNA was extracted and separated by density. Assuming DNA replication is semiconservative, which result is expected after the second division?",
+  "choices": [
+   "One-quarter of the DNA molecules are heavy and three-quarters are light.",
+   "All of the DNA molecules are of a single density between intermediate and light.",
+   "All of the DNA molecules are of intermediate density.",
+   "Half of the DNA molecules are of intermediate density and half are light."
+  ],
+  "answer": 3,
+  "explanation": "After one division each molecule has one heavy and one light strand (intermediate); in the second division each of these yields one intermediate and one fully light molecule, giving a 1 : 1 mixture. Heavy molecules would remain only if replication were conservative, and a single blended density would require dispersive replication."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Four mutations are found near the beginning of the coding region of the same gene, which encodes a 400-amino-acid enzyme. Which mutation is most likely to leave the enzyme with the most activity?",
+  "choices": [
+   "Deletion of three adjacent nucleotides within codon 12",
+   "Insertion of two nucleotides in codon 12",
+   "Insertion of one nucleotide in codon 12",
+   "Deletion of one nucleotide in codon 12"
+  ],
+  "answer": 0,
+  "explanation": "Removing three nucleotides deletes a single amino acid (or changes two into one) but keeps the reading frame, so the rest of the protein is normal. Inserting or deleting one or two nucleotides shifts the reading frame, altering every codon downstream and usually producing an early stop codon."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Each time a normal human cell divides, the ends of its chromosomes (telomeres) get shorter, because DNA polymerase cannot completely copy the end of the lagging strand. Normal fibroblasts in culture stop dividing after about 50 divisions, when their telomeres become very short. Cells from many tumors maintain the length of their telomeres and divide indefinitely. Which prediction is best supported if a drug that inhibits telomerase, the enzyme that adds repeats to chromosome ends, is given to tumor cells in culture?",
+  "choices": [
+   "The tumor cells' telomeres will become longer, and the cells will divide faster.",
+   "The tumor cells' telomeres will shorten with each division, and the cells will eventually stop dividing.",
+   "The tumor cells will immediately stop replicating their DNA.",
+   "The tumor cells will be unaffected, because telomere length depends only on DNA polymerase."
+  ],
+  "answer": 1,
+  "explanation": "Tumor cells avoid the normal division limit by using telomerase to rebuild chromosome ends; inhibiting it should restore gradual shortening and eventually halt division. Replication of the rest of the chromosome continues, so DNA synthesis does not stop immediately."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Bacteriophages are viruses made of a protein coat surrounding DNA. In one experiment, phages were grown with radioactive phosphorus (³²P), which labels DNA but not protein; in another, phages were grown with radioactive sulfur (³⁵S), which labels protein but not DNA. Each batch was allowed to infect bacteria for a few minutes, then the mixtures were shaken in a blender to remove phage particles from the bacterial surface and centrifuged so that the bacteria formed a pellet.\n\nLabel | Radioactivity in bacterial pellet | Radioactivity in liquid\n³²P | 85% | 15%\n³⁵S | 20% | 80%\n\nWhich conclusion is best supported?",
+  "choices": [
+   "Both DNA and protein enter the bacteria equally, so either could be the genetic material.",
+   "Neither DNA nor protein enters the bacteria; the phage acts only on the outer surface of the cells.",
+   "The phage DNA, but not most of the phage protein, enters the bacteria, consistent with DNA being the genetic material that directs new phage production.",
+   "The phage protein enters the bacteria, consistent with protein being the genetic material."
+  ],
+  "answer": 2,
+  "explanation": "Most ³²P (DNA) stayed with the bacteria, while most ³⁵S (protein) was removed with the empty coats, so the component injected into cells is DNA. The small amount of ³⁵S in the pellet reflects coats still stuck to cells, not equal entry."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Ultraviolet light can join two adjacent thymine bases on the same DNA strand, distorting the double helix. In normal skin cells, enzymes cut out the damaged section and DNA polymerase fills in the gap using the undamaged strand as a template. People with xeroderma pigmentosum have a defect in one of these repair enzymes. Which observation is most likely in these people?",
+  "choices": [
+   "Their skin cells are more resistant to sunlight, because thymine dimers protect DNA from further damage.",
+   "They develop cancers only in internal organs that receive no sunlight.",
+   "Their skin cells cannot replicate DNA at all, so their skin stops growing.",
+   "They develop many skin cancers on areas of skin exposed to sunlight, because unrepaired damage leads to mutations when DNA is replicated."
+  ],
+  "answer": 3,
+  "explanation": "If UV damage is not removed, replication across it introduces errors, so mutations accumulate in sun-exposed cells and can disrupt genes that control cell division. Normal replication still occurs; only repair is impaired."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A 600-base-pair region of the β-globin gene is copied by PCR and then cut with a restriction enzyme. The normal allele (A) contains one site for the enzyme in this region, producing fragments of 400 and 200 bp. The sickle-cell allele (S) has a single base change that destroys the site, so the 600-bp product remains uncut. The gel shows results for four people (lanes 1–4). Which lane is from a heterozygous carrier (AS), and what would the lanes of a carrier's children with another carrier show?",
+  "choices": [
+   "Lane 3; their children could show the pattern of lane 1, lane 2 or lane 3",
+   "Lane 3; their children could show only the pattern of lane 3",
+   "Lane 4; their children could show the pattern of lane 1 or lane 2 only",
+   "Lane 1; their children could show the pattern of lane 1, lane 2 or lane 3"
+  ],
+  "answer": 0,
+  "explanation": "A carrier has both an uncut 600-bp product (S) and the 400- and 200-bp fragments (A), as in lane 3; two carriers can have AA (lane 1), SS (lane 2) or AS (lane 3) children. Lane 4 lacks the 400-bp fragment, so it cannot be explained by these two alleles.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"340\" height=\"250\" font-family=\"sans-serif\"><rect x=\"80\" y=\"30\" width=\"240\" height=\"195\" fill=\"#f2f2f2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"70.0\" y=\"83.4\" font-size=\"13\" text-anchor=\"end\">600 bp</text><line x1=\"74.0\" y1=\"78.4\" x2=\"80.0\" y2=\"78.4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"70.0\" y=\"123.3\" font-size=\"13\" text-anchor=\"end\">400 bp</text><line x1=\"74.0\" y1=\"118.3\" x2=\"80.0\" y2=\"118.3\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"70.0\" y=\"191.6\" font-size=\"13\" text-anchor=\"end\">200 bp</text><line x1=\"74.0\" y1=\"186.6\" x2=\"80.0\" y2=\"186.6\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"92\" y=\"34\" width=\"36\" height=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"110.0\" y=\"24.0\" font-size=\"13\" text-anchor=\"middle\">Lane 1</text><rect x=\"90\" y=\"114.3\" width=\"40\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"90\" y=\"182.6\" width=\"40\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"152\" y=\"34\" width=\"36\" height=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"170.0\" y=\"24.0\" font-size=\"13\" text-anchor=\"middle\">Lane 2</text><rect x=\"150\" y=\"74.4\" width=\"40\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"212\" y=\"34\" width=\"36\" height=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"230.0\" y=\"24.0\" font-size=\"13\" text-anchor=\"middle\">Lane 3</text><rect x=\"210\" y=\"74.4\" width=\"40\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"210\" y=\"114.3\" width=\"40\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"210\" y=\"182.6\" width=\"40\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"272\" y=\"34\" width=\"36\" height=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"290.0\" y=\"24.0\" font-size=\"13\" text-anchor=\"middle\">Lane 4</text><rect x=\"270\" y=\"74.4\" width=\"40\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"270\" y=\"182.6\" width=\"40\" height=\"8\" fill=\"#0a1f44\"/><text x=\"200.0\" y=\"238.0\" font-size=\"13\" text-anchor=\"middle\">Direction of DNA movement ↓</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In quantitative PCR (qPCR), the amount of a DNA product roughly doubles each cycle, and the cycle threshold (Ct) is the cycle at which product first reaches a set detection level. Researchers measured cDNA made from the mRNA of gene X in drug-treated and untreated cells. Equal amounts of total RNA were used, and a reference gene gave the same Ct in both samples.\n\nSample | Ct for gene X\nUntreated | 24\nDrug-treated | 21\n\nHow many times as much gene X mRNA was present in the drug-treated cells as in the untreated cells?",
+  "choices": [
+   "0.125",
+   "3",
+   "8",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "The treated sample reached the threshold 3 cycles earlier, so it started with 2³ = 8 times as much template. A lower Ct means more starting template, so 0.125 reverses the relationship, and 3 ignores the doubling each cycle."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers studied expression of gene P in four cell types that differ in which of three transcription factors (A, B and C) they contain.\n\nCell type | Factor A | Factor B | Factor C | Gene P expressed?\n1 | Present | Present | Present | Yes\n2 | Present | Absent | Present | Yes\n3 | Present | Present | Absent | No\n4 | Absent | Present | Present | No\n\nWhich prediction is best supported for a fifth cell type that contains factors A and C but not factor B?",
+  "choices": [
+   "Gene P will be expressed only if factor B is added, because factor B activates factor A.",
+   "Gene P will not be expressed, because all three factors are required.",
+   "Gene P will be expressed, because factors A and C are both present and factor B is not required.",
+   "Gene P will not be expressed, because factor B is required and factor C is not."
+  ],
+  "answer": 2,
+  "explanation": "Expression occurs whenever both A and C are present (types 1 and 2) and fails when either is missing (types 3 and 4), while the presence of B makes no difference; a cell with A and C should therefore express gene P. This illustrates combinatorial control by transcription factors."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A chain of young volcanic islands lies 150 km off the coast of continent X. The islands' lizard species are most similar in body form and DNA sequence to lizard species on continent X, even though the climate and vegetation of the islands closely resemble those of a distant continent, Y. Which explanation is best supported by these observations?",
+  "choices": [
+   "The island lizards descended from ancestors on continent Y, because similar environments produce identical species.",
+   "The island lizards descended from ancestors that colonized the islands from continent X and then diverged.",
+   "Each island species arose independently from nonliving matter on the islands.",
+   "The island lizards were created by the islands' climate, which changed continent-Y species into continent-X species."
+  ],
+  "answer": 1,
+  "explanation": "Biogeography shows that island species usually resemble those of the nearest source of colonists rather than those of distant places with similar environments, which is evidence of descent with modification from colonizing ancestors."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Two species of orchid grow in the same meadow and are visited by the same species of bee. When pollen from one species is placed on the flowers of the other in a greenhouse, healthy, fertile hybrid seeds form. In the meadow, however, one species flowers only in April and the other only in June, and hybrids are never found. Which type of reproductive barrier keeps the two species separate in the meadow?",
+  "choices": [
+   "Temporal isolation",
+   "Hybrid sterility",
+   "Gametic isolation",
+   "Mechanical isolation"
+  ],
+  "answer": 0,
+  "explanation": "The species breed at different times of year, so pollen of one is never available when the other flowers; this is temporal isolation, a prezygotic barrier. Greenhouse crosses show the gametes are compatible and the hybrids are fertile, ruling out gametic isolation and hybrid sterility."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Early embryos of a fish, a chicken and a human all have a series of pouches and arches in the throat region. In the fish, these develop into gills and gill supports; in the chicken and the human, they develop into parts of the jaw, the middle ear and glands of the throat. Which conclusion do these observations best support?",
+  "choices": [
+   "The structures are vestigial in fish, because fish use them only as embryos.",
+   "The structures are homologous, inherited from a common ancestor and modified for different functions in different lineages.",
+   "The structures are analogous, because they serve different functions in adult fish and adult humans.",
+   "Chicken and human embryos pass through a stage in which they are adult fish."
+  ],
+  "answer": 1,
+  "explanation": "Shared embryonic structures that develop into different adult parts indicate common ancestry (homology) with later modification. Embryos of land vertebrates have structures resembling those of fish embryos, not of adult fish, and the structures are fully functional as gills in fish."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In elephant seals, adult males can weigh three to four times as much as adult females. During the breeding season, males fight one another for control of beaches where females gather, and a few large, dominant males father most of the pups born each year. Which explanation best accounts for the large size of males?",
+  "choices": [
+   "Males grow larger during their lifetimes by fighting, and this acquired size is passed on to their sons.",
+   "Females are smaller because they spend more time in the water, which has prevented them from evolving.",
+   "Larger males win more fights and father more offspring, so alleles that contribute to large male size have increased in frequency.",
+   "Large size in males evolved because it helps the species as a whole survive cold water."
+  ],
+  "answer": 2,
+  "explanation": "Competition among males for mates (intrasexual selection) gives larger males greater reproductive success, so heritable variation for large size is favored in males. Size gained through fighting is not inherited, and selection acts on individuals' reproductive success, not on the good of the species."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A gene in a large, randomly mating population has three alleles: A₁ with a frequency of 0.5, A₂ with a frequency of 0.3 and A₃ with a frequency of 0.2. Assuming the population is in Hardy–Weinberg equilibrium, what proportion of individuals is expected to have the genotype A₁A₂?",
+  "choices": [
+   "0.09",
+   "0.15",
+   "0.30",
+   "0.62"
+  ],
+  "answer": 2,
+  "explanation": "With random union of gametes, a heterozygote can form in two ways (A₁ from the egg and A₂ from the sperm, or the reverse), so its frequency is 2 × 0.5 × 0.3 = 0.30. Omitting the factor of 2 gives 0.15, and 0.62 is the total frequency of all heterozygotes."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a species of land snail, a single gene determines whether the shell coils to the right or to the left. Because the reproductive openings are positioned differently in the two forms, a right-coiling snail and a left-coiling snail cannot align their bodies to mate, although snails of the same coiling direction mate easily. Which type of reproductive barrier does this represent?",
+  "choices": [
+   "Reduced hybrid viability",
+   "Behavioral isolation",
+   "Habitat isolation",
+   "Mechanical isolation"
+  ],
+  "answer": 3,
+  "explanation": "The barrier comes from incompatible body structures that physically prevent mating, which is mechanical isolation. Nothing suggests that the snails fail to recognize each other, live in different places or produce weak hybrids."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The oldest known fossils of fish with fleshy, lobed fins are found in rocks about 385 million years old, and the oldest known fossils of four-limbed vertebrates (tetrapods) with digits are found in rocks about 365 million years old. A team searching for a fossil with features intermediate between lobe-finned fish and tetrapods must decide where to dig. Which rock layers would be the best choice?",
+  "choices": [
+   "Sedimentary rocks about 300 million years old that formed in dry deserts",
+   "Sedimentary rocks about 375 million years old that formed in shallow streams or coastal waters",
+   "Volcanic rocks about 375 million years old that formed from cooled lava",
+   "Sedimentary rocks about 420 million years old that formed in the deep ocean"
+  ],
+  "answer": 1,
+  "explanation": "An intermediate form is predicted to have lived between 385 and 365 million years ago in an aquatic environment at the water's edge, and fossils are preserved in sedimentary rock, not in rock formed from lava. Rocks that are too young or too old would postdate or predate the transition."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Plants of one species growing on a high, cold mountain are short, while plants of the same species growing near sea level are tall. To find out why, researchers collected seeds from both locations and raised the plants side by side in a single garden at sea level, under identical conditions. The plants from mountain seeds grew much shorter than the plants from sea-level seeds. Which conclusion is best supported?",
+  "choices": [
+   "The mountain plants were short because the garden at sea level was too warm for them to grow.",
+   "The plants from the two locations belong to different species, because they did not respond the same way.",
+   "The two populations differ genetically in traits that affect height, consistent with adaptation to different environments.",
+   "The difference in height is caused entirely by the environment in which each plant grows."
+  ],
+  "answer": 2,
+  "explanation": "Raising both populations in the same environment removes environmental causes of difference, so the persisting height difference must be largely inherited. The sea-level plants grew tall in the same garden, so the garden itself did not prevent growth."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "When certain fatty acids are mixed with water in the laboratory, they spontaneously form small hollow vesicles bounded by a membrane. In experiments, these vesicles grew by taking up more fatty acids from the surroundings, divided when gently agitated, and retained RNA molecules that were trapped inside them. Which hypothesis about the origin of life do these results most directly support?",
+  "choices": [
+   "Life must have arrived on Earth from space, because vesicles cannot form under natural conditions.",
+   "The first cells must have had protein-based membranes, because fatty acids cannot form vesicles without enzymes.",
+   "RNA could not have been the first genetic material, because RNA cannot be enclosed by a membrane.",
+   "Membrane-bound compartments could have formed without enzymes on early Earth, keeping genetic molecules and their products together."
+  ],
+  "answer": 3,
+  "explanation": "Vesicles that self-assemble, grow, divide and hold RNA show that simple compartments (protocells) can arise from abiotic chemistry, which would let replicating molecules and their products stay together and be selected as units."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a mountain region, a species of hummingbird is the only pollinator of a species of trumpet-shaped flower, and the flower is the bird's main nectar source. Across 12 valleys, the average length of the birds' bills closely matches the average length of the flowers' tubes; valleys with longer flower tubes have birds with longer bills. Which explanation best accounts for this pattern?",
+  "choices": [
+   "The bird and flower populations have exerted reciprocal selection on each other, so that bill length and tube length evolved together in each valley.",
+   "Each bird's bill grows longer during its life when it feeds on long flowers, and this change is inherited.",
+   "The flowers changed their tube lengths to help the birds, and the birds changed their bills to help the flowers.",
+   "Bill length and tube length are controlled by the same gene, which both species share."
+  ],
+  "answer": 0,
+  "explanation": "Flowers whose tubes match local bills are pollinated more effectively, and birds whose bills reach the nectar feed more efficiently, so each species is a selective agent for the other (coevolution). Evolution does not occur for the benefit of another species, and acquired changes are not inherited."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "On an island, the frequency of allele a is 0.2. Each generation, 10% of the breeding individuals on the island are migrants from a large mainland population in which the frequency of a is 0.6; the other 90% were born on the island. Assuming no selection, mutation or drift, what is the expected frequency of allele a on the island in the next generation?",
+  "choices": [
+   "0.24",
+   "0.26",
+   "0.40",
+   "0.56"
+  ],
+  "answer": 0,
+  "explanation": "The new frequency is a weighted average: 0.9 × 0.2 + 0.1 × 0.6 = 0.18 + 0.06 = 0.24. Adding the migrants' contribution without reducing the residents' share gives 0.26, and reversing the weights gives 0.56."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The figure shows a species tree for four bacterial species (left), based on many genes, and a tree for a single gene that gives resistance to an antibiotic (right), based on that gene's sequences in the same four species. Which explanation best accounts for the difference between the two trees?",
+  "choices": [
+   "The species tree is incorrect, because a tree based on one gene is always more accurate than a tree based on many genes.",
+   "Species A and species D share a more recent common ancestor than species A and species B do.",
+   "The resistance gene was recently transferred from a bacterium in the lineage of species D to species A by horizontal gene transfer.",
+   "The resistance gene evolved independently in species A and species D by convergent evolution of identical sequences."
+  ],
+  "answer": 2,
+  "explanation": "Many genes place A with B, but A's resistance gene is nearly identical to D's, which is expected if the gene was recently passed between lineages (for example on a plasmid), as happens often in bacteria. Independent evolution would not produce nearly identical sequences, and a single gene can have a history different from that of the species.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" width=\"400\" height=\"230\" font-family=\"sans-serif\"><text x=\"85.0\" y=\"22.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Species tree</text><text x=\"160.0\" y=\"55.0\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">A</text><text x=\"160.0\" y=\"100.0\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">B</text><text x=\"160.0\" y=\"145.0\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">C</text><text x=\"160.0\" y=\"190.0\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">D</text><line x1=\"80.0\" y1=\"50.0\" x2=\"150.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80.0\" y1=\"95.0\" x2=\"150.0\" y2=\"95.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80.0\" y1=\"50.0\" x2=\"80.0\" y2=\"95.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80.0\" y1=\"140.0\" x2=\"150.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80.0\" y1=\"185.0\" x2=\"150.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"80.0\" y1=\"140.0\" x2=\"80.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"72.5\" x2=\"80.0\" y2=\"72.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"162.5\" x2=\"80.0\" y2=\"162.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"72.5\" x2=\"30.0\" y2=\"162.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"10.0\" y1=\"117.5\" x2=\"30.0\" y2=\"117.5\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"285.0\" y=\"22.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Resistance-gene tree</text><text x=\"360.0\" y=\"55.0\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">B</text><text x=\"360.0\" y=\"100.0\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">C</text><text x=\"360.0\" y=\"145.0\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">D</text><text x=\"360.0\" y=\"190.0\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">A</text><line x1=\"335.0\" y1=\"140.0\" x2=\"350.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"335.0\" y1=\"185.0\" x2=\"350.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"335.0\" y1=\"140.0\" x2=\"335.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"280.0\" y1=\"95.0\" x2=\"350.0\" y2=\"95.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"280.0\" y1=\"162.5\" x2=\"335.0\" y2=\"162.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"280.0\" y1=\"95.0\" x2=\"280.0\" y2=\"162.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"50.0\" x2=\"350.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"128.8\" x2=\"280.0\" y2=\"128.8\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"50.0\" x2=\"230.0\" y2=\"128.8\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"210.0\" y1=\"89.4\" x2=\"230.0\" y2=\"89.4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"35.0\" x2=\"200.0\" y2=\"215.0\" stroke=\"#999\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a lake, a fish species feeds by tearing scales from the sides of other fish. Because of an inherited trait, some individuals have mouths that open to the left and attack prey from the right side; others have mouths that open to the right and attack from the left side. Prey fish become wary of the side from which they are attacked most often. Over 11 years, the proportion of left-mouthed individuals fluctuated between 0.4 and 0.6, and in each year the less common form had higher feeding success. Which statement best explains why both forms persist?",
+  "choices": [
+   "Selection always favors the left-mouthed form, but genetic drift prevents it from becoming fixed.",
+   "Both forms have identical fitness at all frequencies, so their proportions change only by chance.",
+   "Prey fish evolve a new defense each year, which eliminates whichever form is more common.",
+   "The rarer form has a fitness advantage because prey guard less against it, so selection favors whichever form is less common, maintaining both."
+  ],
+  "answer": 3,
+  "explanation": "This is negative frequency-dependent selection: the fitness of each form depends on its frequency, and the rare form gains an advantage, pushing the proportions back toward balance. The data show consistent differences in success linked to rarity, not chance or a constant advantage to one form."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Myxoma virus was released in Australia to control wild European rabbits, killing more than 99% of infected rabbits at first. Researchers later ran two tests in the laboratory.\n\nTest | Year 1 | Year 10\nMortality of laboratory rabbits (never exposed to the virus) infected with virus collected from the wild | 99% | 70%\nMortality of wild rabbits (collected that year) infected with the original virus strain | 99% | 40%\n\nWhich conclusion is best supported by the data?",
+  "choices": [
+   "The virus evolved lower virulence and the wild rabbits evolved greater resistance, both of which contributed to the decline in mortality.",
+   "Only the rabbits evolved; the virus remained the same throughout the 10 years.",
+   "Neither species evolved; the laboratory rabbits became less susceptible because they were exposed to the virus during the tests.",
+   "Only the virus evolved; the wild rabbit population did not change genetically."
+  ],
+  "answer": 0,
+  "explanation": "The first test holds the host constant (unexposed lab rabbits) and shows that wild virus became less deadly; the second holds the virus constant (original strain) and shows that wild rabbits became more resistant. Each comparison isolates evolutionary change in one species, so both evolved."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Four derived characters (1 = present, 0 = absent) were scored in three species, P, Q and R, and in an outgroup, O, which is assumed to have the ancestral state (0) for every character.\n\nSpecies | Char. 1 | Char. 2 | Char. 3 | Char. 4\nO | 0 | 0 | 0 | 0\nP | 1 | 1 | 1 | 1\nQ | 1 | 1 | 0 | 1\nR | 0 | 0 | 1 | 1\n\nTree I groups P with Q, with R branching off earlier; tree II groups P with R, with Q branching off earlier. Assuming each change of a character state counts as one evolutionary change, which tree is better supported by the principle of maximum parsimony?",
+  "choices": [
+   "Neither tree, because both require 6 changes",
+   "Tree I, because it requires 5 changes and tree II requires 6",
+   "Tree II, because it requires 5 changes and tree I requires 6",
+   "Tree II, because P and R share character 3, which Q lacks"
+  ],
+  "answer": 1,
+  "explanation": "On tree I, characters 1 and 2 each arise once in the P–Q ancestor, character 4 once in the common ancestor of P, Q and R, and character 3 twice (in P and R): 5 changes. On tree II, characters 1 and 2 each need two changes, giving 6, so tree I is more parsimonious. Character 3 alone favors tree II, but it is outweighed by characters 1 and 2."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Female moths of one species release tiny amounts of a volatile chemical at night. Male moths of the same species fly upwind toward the source from more than a kilometer away, while males of other moth species do not respond. Traps baited with a synthetic version of the chemical catch large numbers of males of that species. Which statement best describes this behavior?",
+  "choices": [
+   "It is a learned response that each male acquires by observing other males.",
+   "It is a form of camouflage that hides females from predators.",
+   "It is chemical communication that helps males locate mates of their own species, increasing reproductive success.",
+   "It is a competitive interaction in which females drive males away from food."
+  ],
+  "answer": 2,
+  "explanation": "A species-specific chemical signal (a pheromone) that draws males to females is communication that improves the chance of mating with the right species. Nothing in the observations suggests learning, and the signal attracts rather than repels."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Goslings that hatch in an incubator follow the first large moving object they see during roughly the first two days after hatching, whether it is their mother, a person or a moving box, and they continue to follow it as they grow. Goslings first exposed to a moving object after this period do not form such an attachment. Which statement best describes this behavior?",
+  "choices": [
+   "It is a kinesis, a random change in movement speed in response to a stimulus.",
+   "It is a response to a chemical signal released by the mother goose.",
+   "It is a fixed action pattern that requires no experience at all.",
+   "It is imprinting, a type of learning that can occur only during a limited critical period."
+  ],
+  "answer": 3,
+  "explanation": "The goslings learn what to follow from experience, but only during a short critical period, which defines imprinting. Because the object followed depends on what the gosling sees, the behavior is not entirely innate, and a box releases no chemical signal."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Cattle egrets are birds that walk beside grazing cattle and catch insects disturbed by the cattle's movement. Researchers compared egrets feeding with and without cattle and cattle grazing with and without egrets.\n\nMeasurement | With partner | Without partner\nInsects caught per egret per minute | 2.4 | 0.9\nWeight gain per cow per day (kg) | 0.81 | 0.80\n\nWhich type of interaction is best supported by these data?",
+  "choices": [
+   "Commensalism, because the egrets benefit while the cattle are neither helped nor harmed",
+   "Competition, because both species eat the same insects",
+   "Mutualism, because both the egrets and the cattle benefit",
+   "Parasitism, because the egrets benefit at the expense of the cattle"
+  ],
+  "answer": 0,
+  "explanation": "Egret feeding success more than doubles with cattle, while cattle weight gain is essentially unchanged, a +/0 relationship. Egrets do not feed on the cattle, and cattle do not eat insects, so neither parasitism nor competition fits."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Reef-building corals contain photosynthetic algae that live inside their cells. The algae supply the coral with sugars, and the coral supplies the algae with shelter and nutrients. During an unusually warm summer, corals on a reef expelled their algae, turned white, and many died within months even though the water still contained plenty of plankton. Which explanation best accounts for the deaths?",
+  "choices": [
+   "The algae were parasites, and the corals died because they had been weakened by the algae for years.",
+   "The high temperature disrupted a mutualism, so the corals lost the sugars the algae had provided.",
+   "The corals died because the algae began to compete with them for plankton.",
+   "The corals died because the white color reflected sunlight, which corals need for their own photosynthesis."
+  ],
+  "answer": 1,
+  "explanation": "Coral and algae benefit each other, and corals rely heavily on sugars from the algae; losing the algae breaks this mutualism and starves the coral. Corals themselves do not photosynthesize, and the algae are partners rather than parasites or competitors."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "To estimate the number of salamanders in a pond, ecologists captured 80 salamanders, marked each with a harmless tag and released them. Two weeks later they captured 60 salamanders, of which 15 were tagged. Assume that tags were not lost, that marked and unmarked animals were equally likely to be caught, and that no salamanders entered or left the population. What is the best estimate of the population size?",
+  "choices": [
+   "20",
+   "140",
+   "320",
+   "1,200"
+  ],
+  "answer": 2,
+  "explanation": "The fraction marked in the second sample (15/60 = 1/4) estimates the fraction marked in the whole population, so N ≈ 80 ÷ (1/4) = 80 × 60 / 15 = 320. Adding the two samples (140) ignores the recaptures."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Crows on a beach feed on large snails by carrying each snail up into the air and dropping it onto rocks until the shell breaks. Researchers dropped snails from different heights and recorded the average number of drops needed to break a shell.\n\nDrop height (m) | 2 | 3 | 5 | 7 | 10 | 15\nAverage drops to break | 50 | 20 | 6 | 5 | 4 | 4\n\nObserved crows almost always dropped snails from about 5 m. Which hypothesis is best supported by the data?",
+  "choices": [
+   "Crows choose a drop height at random, and 5 m is simply the most common height in the population.",
+   "Crows drop snails from the height that requires the fewest drops per snail, regardless of energy cost.",
+   "Crows drop snails from the lowest height at which any shell can break.",
+   "Crows drop snails from the height that minimizes the total height they must fly upward per snail eaten, reducing energy cost."
+  ],
+  "answer": 3,
+  "explanation": "Total climbing per snail (height × drops) is 100, 60, 30, 35, 40 and 60 m, which is smallest at 5 m, the height crows use, consistent with optimal foraging. Fewer drops occur at 10–15 m, but those heights require more total flight."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a large tropical forest, much of the rain that falls is absorbed by tree roots and returned to the air by transpiration, and this water vapor later falls again as rain farther inland. Large areas near the coast are cleared and converted to grazing land. Which change is most likely to follow?",
+  "choices": [
+   "Rainfall decreases in inland areas downwind, and more of the rain that falls on the cleared land runs off into rivers.",
+   "Rainfall increases in inland areas, because more water evaporates from bare soil than is transpired by trees.",
+   "Rainfall is unchanged inland, because water evaporates only from oceans.",
+   "Runoff on the cleared land decreases, because grasses absorb more water than trees."
+  ],
+  "answer": 0,
+  "explanation": "Forests return large amounts of water to the atmosphere through transpiration; removing them reduces the water vapor that recycles as inland rain, while less interception and root uptake increase runoff. Oceans are not the only source of atmospheric water."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The figure shows the age structure of two human populations, X and Y, as the percentage of the population in each age group (males and females combined). Assume that birth and death rates at each age stay at their current values and that there is no migration. Which prediction is best supported?",
+  "choices": [
+   "Both populations will grow at the same rate, because each has people in every age group.",
+   "Population X will grow faster than population Y over the next 30 years, because a larger share of its population is about to reach reproductive age.",
+   "Population X will decline, because so many of its members are young children.",
+   "Population Y will grow faster than population X, because it has more people over age 60."
+  ],
+  "answer": 1,
+  "explanation": "Population X has a broad base of young people who will soon enter their reproductive years, building momentum for growth, whereas Y has a narrow base and many older individuals, so it will grow slowly or decline. Having people in every age group says nothing about rates.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"400\" height=\"250\" font-family=\"sans-serif\"><text x=\"135.0\" y=\"22.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Population X</text><rect x=\"75\" y=\"178\" width=\"88.0\" height=\"24\" fill=\"#b31942\"/><text x=\"168.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\">40%</text><rect x=\"75\" y=\"144\" width=\"59.4\" height=\"24\" fill=\"#b31942\"/><text x=\"139.4\" y=\"161.0\" font-size=\"13\" text-anchor=\"start\">27%</text><rect x=\"75\" y=\"110\" width=\"37.4\" height=\"24\" fill=\"#b31942\"/><text x=\"117.4\" y=\"127.0\" font-size=\"13\" text-anchor=\"start\">17%</text><rect x=\"75\" y=\"76\" width=\"22.0\" height=\"24\" fill=\"#b31942\"/><text x=\"102.0\" y=\"93.0\" font-size=\"13\" text-anchor=\"start\">10%</text><rect x=\"75\" y=\"42\" width=\"13.2\" height=\"24\" fill=\"#b31942\"/><text x=\"93.2\" y=\"59.0\" font-size=\"13\" text-anchor=\"start\">6%</text><line x1=\"75.0\" y1=\"30.0\" x2=\"75.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"350.0\" y=\"22.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Population Y</text><rect x=\"290\" y=\"178\" width=\"33.0\" height=\"24\" fill=\"#0a1f44\"/><text x=\"328.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\">15%</text><rect x=\"290\" y=\"144\" width=\"39.6\" height=\"24\" fill=\"#0a1f44\"/><text x=\"334.6\" y=\"161.0\" font-size=\"13\" text-anchor=\"start\">18%</text><rect x=\"290\" y=\"110\" width=\"46.2\" height=\"24\" fill=\"#0a1f44\"/><text x=\"341.2\" y=\"127.0\" font-size=\"13\" text-anchor=\"start\">21%</text><rect x=\"290\" y=\"76\" width=\"48.4\" height=\"24\" fill=\"#0a1f44\"/><text x=\"343.4\" y=\"93.0\" font-size=\"13\" text-anchor=\"start\">22%</text><rect x=\"290\" y=\"42\" width=\"52.8\" height=\"24\" fill=\"#0a1f44\"/><text x=\"347.8\" y=\"59.0\" font-size=\"13\" text-anchor=\"start\">24%</text><line x1=\"290.0\" y1=\"30.0\" x2=\"290.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"end\">0–14</text><text x=\"281.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"end\">0–14</text><text x=\"66.0\" y=\"161.0\" font-size=\"13\" text-anchor=\"end\">15–29</text><text x=\"281.0\" y=\"161.0\" font-size=\"13\" text-anchor=\"end\">15–29</text><text x=\"66.0\" y=\"127.0\" font-size=\"13\" text-anchor=\"end\">30–44</text><text x=\"281.0\" y=\"127.0\" font-size=\"13\" text-anchor=\"end\">30–44</text><text x=\"66.0\" y=\"93.0\" font-size=\"13\" text-anchor=\"end\">45–59</text><text x=\"281.0\" y=\"93.0\" font-size=\"13\" text-anchor=\"end\">45–59</text><text x=\"66.0\" y=\"59.0\" font-size=\"13\" text-anchor=\"end\">60+</text><text x=\"281.0\" y=\"59.0\" font-size=\"13\" text-anchor=\"end\">60+</text><text x=\"200.0\" y=\"238.0\" font-size=\"13\" text-anchor=\"middle\">Percentage of population in each age group (years)</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The graph shows the number of bird species on oceanic islands at different distances from the nearest mainland, for small islands (about 10 km²) and large islands (about 1,000 km²). A newly studied island has an area of about 1,000 km² and lies 800 km from the mainland. Which prediction and explanation are best supported?",
+  "choices": [
+   "About 40 species, because a large island can support more species no matter how few colonists arrive",
+   "About 10 species, because distance from the mainland, not area, determines the number of species",
+   "About 25 species, because colonists reach distant islands less often, while a large area lowers the extinction rate",
+   "About 60 species, because large islands have the same number of species regardless of distance"
+  ],
+  "answer": 2,
+  "explanation": "Reading the large-island line at 800 km gives about 25 species: richness falls with distance because immigration declines, but large islands hold more species than small ones at any distance because extinction rates are lower. About 10 is the small-island value, and about 60 is the large-island value near the mainland.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><text x=\"52.0\" y=\"224.0\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"60.0\" y1=\"191.4\" x2=\"385.0\" y2=\"191.4\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"52.0\" y=\"195.4\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"60.0\" y1=\"162.9\" x2=\"385.0\" y2=\"162.9\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"52.0\" y=\"166.9\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"60.0\" y1=\"134.3\" x2=\"385.0\" y2=\"134.3\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"52.0\" y=\"138.3\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"60.0\" y1=\"105.7\" x2=\"385.0\" y2=\"105.7\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"52.0\" y=\"109.7\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"60.0\" y1=\"77.1\" x2=\"385.0\" y2=\"77.1\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"52.0\" y=\"81.1\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"60.0\" y1=\"48.6\" x2=\"385.0\" y2=\"48.6\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"52.0\" y=\"52.6\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"60.0\" y1=\"20.0\" x2=\"385.0\" y2=\"20.0\" stroke=\"#ddd\" stroke-width=\"1\"/><text x=\"52.0\" y=\"24.0\" font-size=\"13\" text-anchor=\"end\">70</text><line x1=\"60.0\" y1=\"220.0\" x2=\"60.0\" y2=\"225.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"125.0\" y1=\"220.0\" x2=\"125.0\" y2=\"225.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"125.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\">200</text><line x1=\"190.0\" y1=\"220.0\" x2=\"190.0\" y2=\"225.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\">400</text><line x1=\"255.0\" y1=\"220.0\" x2=\"255.0\" y2=\"225.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\">600</text><line x1=\"320.0\" y1=\"220.0\" x2=\"320.0\" y2=\"225.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"320.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\">800</text><line x1=\"385.0\" y1=\"220.0\" x2=\"385.0\" y2=\"225.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"385.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\">1000</text><line x1=\"60.0\" y1=\"220.0\" x2=\"385.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"60.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"92.5,54.9 125.0,73.2 157.5,89.5 190.0,104.0 222.5,116.9 255.0,128.3 287.5,138.5 320.0,147.5 352.5,155.6 385.0,162.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"92.5\" cy=\"54.9\" r=\"4\" fill=\"#b31942\"/><circle cx=\"125.0\" cy=\"73.2\" r=\"4\" fill=\"#b31942\"/><circle cx=\"157.5\" cy=\"89.5\" r=\"4\" fill=\"#b31942\"/><circle cx=\"190.0\" cy=\"104.0\" r=\"4\" fill=\"#b31942\"/><circle cx=\"222.5\" cy=\"116.9\" r=\"4\" fill=\"#b31942\"/><circle cx=\"255.0\" cy=\"128.3\" r=\"4\" fill=\"#b31942\"/><circle cx=\"287.5\" cy=\"138.5\" r=\"4\" fill=\"#b31942\"/><circle cx=\"320.0\" cy=\"147.5\" r=\"4\" fill=\"#b31942\"/><circle cx=\"352.5\" cy=\"155.6\" r=\"4\" fill=\"#b31942\"/><circle cx=\"385.0\" cy=\"162.7\" r=\"4\" fill=\"#b31942\"/><polyline points=\"92.5,159.0 125.0,165.8 157.5,171.8 190.0,177.2 222.5,181.9 255.0,186.1 287.5,189.9 320.0,193.2 352.5,196.2 385.0,198.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"88.5\" y=\"155.0\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"121.0\" y=\"161.8\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"153.5\" y=\"167.8\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"186.0\" y=\"173.2\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"218.5\" y=\"177.9\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"251.0\" y=\"182.1\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"283.5\" y=\"185.9\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"316.0\" y=\"189.2\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"348.5\" y=\"192.2\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><rect x=\"381.0\" y=\"194.9\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><circle cx=\"204\" cy=\"30\" r=\"4\" fill=\"#b31942\"/><text x=\"214.0\" y=\"35.0\" font-size=\"13\" text-anchor=\"start\">Large islands (1,000 km²)</text><rect x=\"200\" y=\"46\" width=\"8\" height=\"8\" fill=\"#0a1f44\"/><text x=\"214.0\" y=\"55.0\" font-size=\"13\" text-anchor=\"start\">Small islands (10 km²)</text><text x=\"222.5\" y=\"268.0\" font-size=\"13\" text-anchor=\"middle\">Distance from mainland (km)</text><text x=\"16.0\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 120.0)\">Number of bird species</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In waterlogged soils, O₂ is scarce. Certain soil bacteria then use nitrate (NO₃⁻) in place of O₂ for respiration, converting it to nitrogen gas (N₂), which escapes to the atmosphere. A field is flooded for several weeks after a fertilizer containing nitrate has been applied. Which outcome is most likely?",
+  "choices": [
+   "The nitrate is converted to ammonium that is stored permanently in the soil, so crops grow better than usual.",
+   "The nitrate is converted to phosphate, increasing the phosphorus available to plants.",
+   "The nitrate is fixed into organic molecules by the bacteria and then released as O₂.",
+   "Much of the nitrate is lost from the soil as N₂, so crops planted after the flood show signs of nitrogen deficiency."
+  ],
+  "answer": 3,
+  "explanation": "Denitrification removes fixed nitrogen from the soil by turning nitrate into N₂ gas, which plants cannot use, so the fertilizer's nitrogen is lost. Nitrogen cannot be converted into phosphorus, and denitrification does not release O₂."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A caterpillar eats leaves containing 250 J of chemical energy. It egests 125 J in its feces and uses 85 J in cellular respiration; the rest is stored as new biomass. What percentage of the energy in the leaves it ate becomes caterpillar biomass, and is therefore potentially available to a bird that eats the caterpillar?",
+  "choices": [
+   "16%",
+   "32%",
+   "34%",
+   "50%"
+  ],
+  "answer": 0,
+  "explanation": "Biomass = 250 − 125 − 85 = 40 J, and 40/250 = 16%. Dividing by the energy absorbed (125 J) instead of the energy eaten gives 32%, and 34% is the fraction used in respiration."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "On a rocky shore, barnacle species U lives only on the upper rocks, which are exposed to air for long periods, and barnacle species L lives only on the lower rocks. Researchers did two experiments.\n• When all L were removed from patches of lower rock, U larvae settled there and the adults survived and grew well.\n• When all U were removed from patches of upper rock, L larvae settled there, but the young barnacles soon dried out and died.\n\nWhich conclusion is best supported?",
+  "choices": [
+   "Both species are limited only by physical conditions, so their realized niches equal their fundamental niches.",
+   "Competition with L restricts U to a realized niche smaller than its fundamental niche, while L is limited mainly by drying on the upper rocks.",
+   "Competition with U restricts L to the lower rocks, while U is limited mainly by drying on the lower rocks.",
+   "The two species do not interact; each lives only where its larvae happen to settle."
+  ],
+  "answer": 1,
+  "explanation": "U can survive on lower rocks when L is absent, so L excludes it there, making U's realized niche narrower than its fundamental niche; L fails on upper rocks even without U, so physical stress, not competition, sets its upper limit."
+ }
+]
