@@ -524,13 +524,13 @@
   "difficulty": 2,
   "stem": "A culture of human cells contained 2.5 × 10⁵ cells. After 72 hours of growth, during which every cell continued to divide and no cells died, the culture contained 2.0 × 10⁶ cells. What is the length of the cell cycle for these cells?",
   "choices": [
-   "8 hours",
+   "9 hours",
    "12 hours",
    "24 hours",
    "36 hours"
   ],
   "answer": 2,
-  "explanation": "The population increased 8-fold, which is 2³, so there were 3 rounds of division in 72 hours, or 24 hours per cycle. Dividing 72 hours by the 8-fold increase (about 9 hours) wrongly treats the increase as the number of divisions."
+  "explanation": "The population increased 8-fold, which is 2³, so there were 3 rounds of division in 72 hours, or 24 hours per cycle. Dividing 72 hours by the 8-fold increase (9 hours) wrongly treats the increase as the number of divisions."
  },
  {
   "exam_type": "AP_BIO",
