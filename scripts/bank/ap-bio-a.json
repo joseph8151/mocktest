@@ -797,7 +797,7 @@
   "answer": 1,
   "explanation": "The line crosses 0% change between 0.2 M (+6%) and 0.4 M (−6%), at about 0.3 M; at this concentration there is no net movement of water, so the solution and the tissue have equal water potentials.",
   "passage": "Cylinders of potato tissue were weighed and placed in sucrose solutions of different concentrations in open beakers at 22 °C. After 24 hours, the cylinders were reweighed, and the percent change in mass was calculated. The results are shown in the graph.\n\nThe solute potential of a solution is Ψs = −iCRT, where i is the ionization constant (1 for sucrose), C is the molar concentration, R = 0.0831 L·bar/(mol·K) and T is the temperature in kelvins (°C + 273). Assume that the pressure potential of the solutions in the open beakers is 0 and that, at the sucrose concentration where the mass does not change, the water potential of the potato cells equals that of the solution.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">-30</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">-20</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">-10</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.8</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1.0</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Sucrose concentration (M)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Change in mass (%)</text><path d=\"M62,46.1 L126.4,99.6 L190.8,142.4 L255.2,170.9 L319.6,192.3 L384,203\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"170.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"203\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">−30</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">−20</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">−10</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.8</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1.0</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Sucrose concentration (M)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Change in mass (%)</text><path d=\"M62,46.1 L126.4,99.6 L190.8,142.4 L255.2,170.9 L319.6,192.3 L384,203\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"170.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"203\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
  },
  {
   "exam_type": "AP_BIO",
@@ -813,7 +813,7 @@
   "answer": 1,
   "explanation": "At about 0.3 M sucrose there is no net water movement, so Ψcells = Ψs = −(1)(0.3)(0.0831)(295) ≈ −7.4 bars. Using i = 2 (for an ionizing solute) gives −14.7 bars, and using 22 instead of 295 K gives −0.55 bars.",
   "passage": "Cylinders of potato tissue were weighed and placed in sucrose solutions of different concentrations in open beakers at 22 °C. After 24 hours, the cylinders were reweighed, and the percent change in mass was calculated. The results are shown in the graph.\n\nThe solute potential of a solution is Ψs = −iCRT, where i is the ionization constant (1 for sucrose), C is the molar concentration, R = 0.0831 L·bar/(mol·K) and T is the temperature in kelvins (°C + 273). Assume that the pressure potential of the solutions in the open beakers is 0 and that, at the sucrose concentration where the mass does not change, the water potential of the potato cells equals that of the solution.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">-30</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">-20</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">-10</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.8</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1.0</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Sucrose concentration (M)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Change in mass (%)</text><path d=\"M62,46.1 L126.4,99.6 L190.8,142.4 L255.2,170.9 L319.6,192.3 L384,203\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"170.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"203\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">−30</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">−20</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">−10</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.8</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1.0</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Sucrose concentration (M)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Change in mass (%)</text><path d=\"M62,46.1 L126.4,99.6 L190.8,142.4 L255.2,170.9 L319.6,192.3 L384,203\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"170.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"203\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
  },
  {
   "exam_type": "AP_BIO",
@@ -829,7 +829,7 @@
   "answer": 2,
   "explanation": "The cylinder lost about 14% of its mass in 0.6 M sucrose. Water moves from higher to lower water potential, and the more concentrated sucrose solution had the lower water potential, so water left the cells.",
   "passage": "Cylinders of potato tissue were weighed and placed in sucrose solutions of different concentrations in open beakers at 22 °C. After 24 hours, the cylinders were reweighed, and the percent change in mass was calculated. The results are shown in the graph.\n\nThe solute potential of a solution is Ψs = −iCRT, where i is the ionization constant (1 for sucrose), C is the molar concentration, R = 0.0831 L·bar/(mol·K) and T is the temperature in kelvins (°C + 273). Assume that the pressure potential of the solutions in the open beakers is 0 and that, at the sucrose concentration where the mass does not change, the water potential of the potato cells equals that of the solution.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">-30</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">-20</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">-10</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.8</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1.0</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Sucrose concentration (M)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Change in mass (%)</text><path d=\"M62,46.1 L126.4,99.6 L190.8,142.4 L255.2,170.9 L319.6,192.3 L384,203\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"170.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"203\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">−30</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">−20</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">−10</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.8</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1.0</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Sucrose concentration (M)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Change in mass (%)</text><path d=\"M62,46.1 L126.4,99.6 L190.8,142.4 L255.2,170.9 L319.6,192.3 L384,203\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"170.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"203\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
  },
  {
   "exam_type": "AP_BIO",
@@ -1074,5 +1074,735 @@
   ],
   "answer": 1,
   "explanation": "Large molecules like proteins cannot cross the bilayer; they are secreted when vesicle membranes fuse with the plasma membrane (exocytosis). Endocytosis moves materials into the cell."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The diagram shows the free energy of the reactants and products of a reaction carried out with and without an enzyme. Which labeled arrow represents the activation energy of the reaction when the enzyme is present?",
+  "choices": [
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "answer": 1,
+  "explanation": "Activation energy is the energy difference between the reactants and the highest point (transition state) of the reaction path; with the enzyme, that peak is lower, so the arrow from the reactant level to the lower peak represents it. The arrow from reactants to products is the change in free energy (ΔG), which the enzyme does not alter.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"40\" y1=\"14\" x2=\"40\" y2=\"248\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"248\" x2=\"384\" y2=\"248\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"212\" y=\"291\" font-size=\"13\" text-anchor=\"middle\">Progress of reaction</text><text x=\"16\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 131)\">Free energy</text><path d=\"M40,135.7 C41.4,135.7 45.7,135.7 48.6,135.7 C51.5,135.7 54.3,135.7 57.2,135.7 C60.1,135.7 62.9,135.7 65.8,135.7 C68.7,135.7 71.5,135.8 74.4,135.8 C77.3,135.8 80.1,135.8 83,135.8 C85.9,135.8 88.7,135.8 91.6,135.9 C94.5,135.9 97.3,135.9 100.2,135.9 C103.1,136 105.9,136 108.8,136 C111.7,136 114.5,136 117.4,136 C120.3,136 123.1,135.9 126,135.7 C128.9,135.5 131.7,135.3 134.6,134.8 C137.5,134.2 140.3,133.6 143.2,132.4 C146.1,131.2 148.9,129.7 151.8,127.5 C154.7,125.2 157.5,122.5 160.4,118.9 C163.3,115.2 166.1,110.8 169,105.7 C171.9,100.6 174.7,94.4 177.6,88.2 C180.5,82.1 183.3,75 186.2,68.8 C189.1,62.7 191.9,56.2 194.8,51.6 C197.7,47 200.5,43 203.4,41.4 C206.3,39.8 209.1,39.8 212,42.1 C214.9,44.3 217.7,48.9 220.6,54.8 C223.5,60.7 226.3,69 229.2,77.4 C232.1,85.8 234.9,95.9 237.8,105.2 C240.7,114.4 243.5,124.4 246.4,132.9 C249.3,141.5 252.1,149.7 255,156.7 C257.9,163.6 260.7,169.5 263.6,174.4 C266.5,179.4 269.3,183.1 272.2,186.3 C275.1,189.4 277.9,191.6 280.8,193.4 C283.7,195.2 286.5,196.3 289.4,197.3 C292.3,198.2 295.1,198.8 298,199.2 C300.9,199.7 303.7,200 306.6,200.2 C309.5,200.4 312.3,200.5 315.2,200.6 C318.1,200.8 320.9,200.8 323.8,200.9 C326.7,200.9 329.5,201 332.4,201 C335.3,201 338.1,201.1 341,201.1 C343.9,201.1 346.7,201.1 349.6,201.1 C352.5,201.1 355.3,201.1 358.2,201.1 C361.1,201.2 363.9,201.2 366.8,201.2 C369.7,201.2 372.5,201.2 375.4,201.2 C378.3,201.2 382.6,201.2 384,201.2\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"46.9\" y=\"36.5\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Without enzyme</text><path d=\"M40,135.7 C41.4,135.7 45.7,135.7 48.6,135.7 C51.5,135.7 54.3,135.7 57.2,135.7 C60.1,135.7 62.9,135.7 65.8,135.7 C68.7,135.7 71.5,135.8 74.4,135.8 C77.3,135.8 80.1,135.8 83,135.8 C85.9,135.8 88.7,135.8 91.6,135.9 C94.5,135.9 97.3,135.9 100.2,136 C103.1,136 105.9,136 108.8,136.1 C111.7,136.1 114.5,136.1 117.4,136.2 C120.3,136.2 123.1,136.2 126,136.1 C128.9,136.1 131.7,136.1 134.6,135.8 C137.5,135.6 140.3,135.4 143.2,134.9 C146.1,134.3 148.9,133.7 151.8,132.6 C154.7,131.6 157.5,130.3 160.4,128.5 C163.3,126.8 166.1,124.7 169,122.2 C171.9,119.8 174.7,116.8 177.6,113.9 C180.5,111.1 183.3,107.7 186.2,105 C189.1,102.3 191.9,99.5 194.8,97.8 C197.7,96.1 200.5,94.8 203.4,94.9 C206.3,94.9 209.1,96 212,98.2 C214.9,100.5 217.7,104.1 220.6,108.3 C223.5,112.5 226.3,118.1 229.2,123.6 C232.1,129.1 234.9,135.5 237.8,141.4 C240.7,147.2 243.5,153.3 246.4,158.7 C249.3,164 252.1,169 255,173.2 C257.9,177.5 260.7,181.1 263.6,184.1 C266.5,187.2 269.3,189.5 272.2,191.4 C275.1,193.4 277.9,194.7 280.8,195.9 C283.7,197 286.5,197.7 289.4,198.3 C292.3,199 295.1,199.3 298,199.7 C300.9,200 303.7,200.2 306.6,200.3 C309.5,200.5 312.3,200.6 315.2,200.7 C318.1,200.8 320.9,200.8 323.8,200.9 C326.7,200.9 329.5,201 332.4,201 C335.3,201 338.1,201.1 341,201.1 C343.9,201.1 346.7,201.1 349.6,201.1 C352.5,201.1 355.3,201.1 358.2,201.1 C361.1,201.2 363.9,201.2 366.8,201.2 C369.7,201.2 372.5,201.2 375.4,201.2 C378.3,201.2 382.6,201.2 384,201.2\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><text x=\"46.9\" y=\"66.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">With enzyme</text><line x1=\"143.2\" y1=\"135.7\" x2=\"380.6\" y2=\"135.7\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><line x1=\"212\" y1=\"42.1\" x2=\"380.6\" y2=\"42.1\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><line x1=\"212\" y1=\"98.2\" x2=\"380.6\" y2=\"98.2\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><line x1=\"253.3\" y1=\"201.2\" x2=\"380.6\" y2=\"201.2\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><line x1=\"280.8\" y1=\"201.2\" x2=\"280.8\" y2=\"98.2\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"284.8\" y=\"154.7\" font-size=\"13\" font-weight=\"bold\">Z</text><line x1=\"308.3\" y1=\"135.7\" x2=\"308.3\" y2=\"201.2\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"312.3\" y=\"173.4\" font-size=\"13\" font-weight=\"bold\">Y</text><line x1=\"335.8\" y1=\"135.7\" x2=\"335.8\" y2=\"98.2\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"339.8\" y=\"122\" font-size=\"13\" font-weight=\"bold\">X</text><line x1=\"363.4\" y1=\"135.7\" x2=\"363.4\" y2=\"42.1\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"367.4\" y=\"93.9\" font-size=\"13\" font-weight=\"bold\">W</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The graph shows the activity of the same type of enzyme isolated from a human and from a bacterium that lives in hot springs (a thermophile). Which statement best explains why the activity of the human enzyme drops sharply above about 40 °C?",
+  "choices": [
+   "High temperature slows the movement of substrate molecules, so they collide with the human enzyme less often.",
+   "High temperature breaks the peptide bonds of the human enzyme, separating it into individual amino acids.",
+   "High temperature changes the substrate into a different molecule that only the thermophile enzyme can bind.",
+   "High temperature disrupts the hydrogen bonds and other weak interactions that maintain the human enzyme's shape, altering its active site."
+  ],
+  "answer": 3,
+  "explanation": "Above its optimum, the human enzyme denatures: weak interactions holding its tertiary structure break, so the active site loses its shape. The thermophile enzyme has a structure stabilized by more interactions and stays folded at higher temperatures. Heat speeds, not slows, molecular motion.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"189.1\" x2=\"384\" y2=\"189.1\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"193.6\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"150.2\" x2=\"384\" y2=\"150.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"154.7\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"111.3\" x2=\"384\" y2=\"111.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"115.8\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"72.4\" x2=\"384\" y2=\"72.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"76.9\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"62\" y1=\"33.5\" x2=\"384\" y2=\"33.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"38\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">80</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">100</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Temperature (°C)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Activity (% of maximum)</text><path d=\"M62,220.2 L94.2,204.7 L126.4,169.6 L158.6,103.5 L181.1,33.5 L197.2,60.7 L213.3,146.3 L229.4,208.5 L245.5,226.1 L271.3,228 L319.6,228 L367.9,228\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"220.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"94.2\" cy=\"204.7\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"169.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"158.6\" cy=\"103.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.1\" cy=\"33.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"197.2\" cy=\"60.7\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"213.3\" cy=\"146.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"229.4\" cy=\"208.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"245.5\" cy=\"226.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"271.3\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"367.9\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"100.6\" y=\"91.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Human</text><path d=\"M126.4,222.2 L158.6,210.5 L190.8,189.1 L223,154.1 L255.2,103.5 L287.4,49 L303.5,33.5 L319.6,64.6 L335.7,142.4 L351.8,208.5 L367.9,226.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><rect x=\"121.9\" y=\"217.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"154.1\" y=\"206\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"186.3\" y=\"184.6\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"218.5\" y=\"149.6\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"250.7\" y=\"99\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"282.9\" y=\"44.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"299\" y=\"29\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"315.1\" y=\"60.1\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"331.2\" y=\"137.9\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"347.3\" y=\"204\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"363.4\" y=\"221.6\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"229.4\" y=\"25.7\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Thermophile</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Pepsin is a protein-digesting enzyme that is most active at about pH 2, the pH of the stomach. Trypsin is a protein-digesting enzyme that is most active at about pH 8, the pH of the small intestine. When the stomach contents enter the small intestine and are neutralized to about pH 8, what is the most likely effect on pepsin?",
+  "choices": [
+   "Its activity increases, because pepsin and trypsin work best together at the same pH.",
+   "Its activity is unchanged, because an enzyme's activity does not depend on pH once it has been made.",
+   "It is converted into trypsin, because the two enzymes have the same substrate.",
+   "Its activity decreases sharply, because the change in pH alters the charges of R groups and the shape of its active site."
+  ],
+  "answer": 3,
+  "explanation": "pH changes the ionization of R groups, disrupting the interactions that maintain an enzyme's shape. Pepsin, adapted to pH 2, is largely inactive at pH 8, where trypsin takes over protein digestion."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The graph shows the initial rate of an enzyme-catalyzed reaction at different substrate concentrations, with and without a fixed concentration of an inhibitor. Which conclusion about the inhibitor is best supported by the data?",
+  "choices": [
+   "It competes with the substrate for the active site, because its effect becomes smaller as the substrate concentration increases.",
+   "It binds to a site other than the active site and lowers the maximum rate, because the rate with inhibitor is lower at every substrate concentration.",
+   "It denatures the enzyme, because the rate with inhibitor is close to zero at low substrate concentrations.",
+   "It binds permanently to the active site, because increasing the substrate concentration does not change its effect."
+  ],
+  "answer": 0,
+  "explanation": "At 10 mM substrate the inhibitor cuts the rate from about 8.3 to 5.0 µmol/min, but at 100 mM the two curves nearly meet near the same maximum; abundant substrate outcompetes the inhibitor for the active site. A noncompetitive inhibitor would lower the maximum rate even at high substrate.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">2</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">6</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">80</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">100</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Substrate concentration (mM)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Reaction rate (µmol/min)</text><path d=\"M62,228 L78.1,100.6 L94.2,79.4 L126.4,65.9 L190.8,58.2 L255.2,55.4 L319.6,54 L384,53.2\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"78.1\" cy=\"100.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"94.2\" cy=\"79.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"65.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"58.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"55.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"54\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"53.2\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"158.6\" y=\"35.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">No inhibitor</text><path d=\"M62,228 L78.1,168.6 L94.2,138.8 L126.4,109.1 L190.8,85.3 L255.2,75.1 L319.6,69.5 L384,65.9\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><rect x=\"57.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"73.6\" y=\"164.1\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"89.7\" y=\"134.3\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"121.9\" y=\"104.6\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"186.3\" y=\"80.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"250.7\" y=\"70.6\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"315.1\" y=\"65\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"61.4\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"168.3\" y=\"113.9\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">With inhibitor</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A drug lowers the maximum rate of an enzyme-catalyzed reaction by 50%. Even at very high substrate concentrations, the rate never rises above this lower maximum. The drug binds reversibly to a site on the enzyme far from the active site. Which explanation best accounts for these results?",
+  "choices": [
+   "The drug binds to the active site and blocks the substrate, so increasing the substrate concentration cannot overcome its effect.",
+   "The drug breaks the peptide bonds of half of the enzyme molecules, so only half remain intact.",
+   "Binding of the drug changes the shape of the enzyme so that the active site works less effectively, and adding substrate cannot displace the drug from its separate site.",
+   "The drug reacts with the substrate and converts it into a product that the enzyme cannot use."
+  ],
+  "answer": 2,
+  "explanation": "An inhibitor that binds outside the active site (allosteric or noncompetitive inhibition) alters enzyme shape, reducing activity; because it does not compete with substrate for the same site, extra substrate cannot restore the maximum rate."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a bacterium, the amino acid isoleucine is made from threonine in a five-step pathway, each step catalyzed by a different enzyme (threonine → A → B → C → D → isoleucine). Isoleucine binds to an allosteric site on the first enzyme of the pathway and inhibits it. If these bacteria are moved to a medium that contains abundant isoleucine, which outcome is most likely?",
+  "choices": [
+   "Production of intermediates A through D decreases, so the cell stops using threonine and energy to make isoleucine it does not need.",
+   "Intermediates A through D accumulate, because isoleucine blocks the last enzyme of the pathway.",
+   "The rate of the pathway increases, because the product activates the first enzyme by binding at its allosteric site.",
+   "Threonine is used up more quickly, because isoleucine competes with threonine for the active site of the last enzyme."
+  ],
+  "answer": 0,
+  "explanation": "This is feedback inhibition: the end product inhibits the first committed step, shutting down the whole pathway when the product is plentiful. Because the first enzyme is blocked, no intermediates are made, rather than accumulating."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What was the average rate of O₂ production during the first 2 minutes?",
+  "choices": [
+   "2.3 mL/min",
+   "2.8 mL/min",
+   "4.0 mL/min",
+   "8.0 mL/min"
+  ],
+  "answer": 2,
+  "explanation": "Rate = change in volume ÷ change in time = (8.0 − 0) mL ÷ 2 min = 4.0 mL/min. Dividing the final 14.0 mL by 5 or 6 minutes averages over the period when the reaction was slowing and stopping.",
+  "passage": "Catalase is an enzyme that speeds up the breakdown of hydrogen peroxide (2 H₂O₂ → 2 H₂O + O₂). Students mixed 10 mL of 3% H₂O₂ with 1.0 mL of catalase extract at 25 °C and measured the total volume of O₂ gas collected.\n\nTime (min) | 0 | 1 | 2 | 3 | 4 | 5 | 6\nTotal O₂ collected (mL) | 0 | 4.2 | 8.0 | 11.1 | 13.2 | 14.0 | 14.0"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement best explains why no additional O₂ was collected after 5 minutes?",
+  "choices": [
+   "All of the catalase had been used up, because each enzyme molecule can catalyze only one reaction.",
+   "All of the hydrogen peroxide had been broken down, so no substrate remained for the enzyme.",
+   "The O₂ produced had denatured the catalase, so the enzyme could no longer function.",
+   "The temperature of the mixture dropped below the minimum at which catalase can function."
+  ],
+  "answer": 1,
+  "explanation": "The reaction slowed as the substrate concentration fell and stopped when the H₂O₂ was gone; enzymes are not consumed by the reactions they catalyze. The 14.0 mL plateau reflects the fixed amount of substrate.",
+  "passage": "Catalase is an enzyme that speeds up the breakdown of hydrogen peroxide (2 H₂O₂ → 2 H₂O + O₂). Students mixed 10 mL of 3% H₂O₂ with 1.0 mL of catalase extract at 25 °C and measured the total volume of O₂ gas collected.\n\nTime (min) | 0 | 1 | 2 | 3 | 4 | 5 | 6\nTotal O₂ collected (mL) | 0 | 4.2 | 8.0 | 11.1 | 13.2 | 14.0 | 14.0"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The students repeat the experiment using 0.5 mL of catalase extract plus 0.5 mL of water, with everything else unchanged. Which prediction is best supported?",
+  "choices": [
+   "O₂ will be produced at the same initial rate, but the total volume collected will be only about 7 mL.",
+   "O₂ will be produced more slowly at first, and the total volume collected will be only about 7 mL.",
+   "O₂ will be produced more quickly at first, because the added water is a reactant in the reaction.",
+   "O₂ will be produced more slowly at first, but the total volume collected will eventually reach about 14 mL."
+  ],
+  "answer": 3,
+  "explanation": "Halving the enzyme concentration reduces the rate, but the amount of product depends on the amount of substrate, which is unchanged; given enough time the same 14 mL of O₂ forms. Water is a product of this reaction, not a reactant.",
+  "passage": "Catalase is an enzyme that speeds up the breakdown of hydrogen peroxide (2 H₂O₂ → 2 H₂O + O₂). Students mixed 10 mL of 3% H₂O₂ with 1.0 mL of catalase extract at 25 °C and measured the total volume of O₂ gas collected.\n\nTime (min) | 0 | 1 | 2 | 3 | 4 | 5 | 6\nTotal O₂ collected (mL) | 0 | 4.2 | 8.0 | 11.1 | 13.2 | 14.0 | 14.0"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The activity of a purified enzyme is measured under four conditions. EDTA is a compound that binds tightly to ions with a 2+ charge, such as Mg²⁺, removing them from solution.\n\nCondition | Activity (% of control)\nComplete reaction mixture (control) | 100\n+ EDTA | 4\n+ EDTA, then excess Mg²⁺ | 96\n+ EDTA, then excess Na⁺ | 5\n\nWhich conclusion is best supported?",
+  "choices": [
+   "The enzyme requires Mg²⁺ as a cofactor for its activity.",
+   "EDTA permanently denatures the enzyme by breaking its peptide bonds.",
+   "Any positively charged ion can restore the activity of the enzyme.",
+   "Mg²⁺ is a competitive inhibitor that binds to the active site of the enzyme."
+  ],
+  "answer": 0,
+  "explanation": "Removing 2+ ions abolished activity, adding back Mg²⁺ restored it, and Na⁺ did not, so the enzyme specifically needs Mg²⁺ as a cofactor. The recovery also shows that EDTA did not permanently damage the enzyme."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The synthesis of the amino acid glutamine from glutamate and ammonia is endergonic. Cells nonetheless make glutamine continuously. Which statement best describes how cells drive this reaction?",
+  "choices": [
+   "They use an enzyme that changes the reaction's ΔG from positive to negative.",
+   "They raise the activation energy of the reaction so that the products are more stable than the reactants.",
+   "They couple it to the exergonic hydrolysis of ATP, often by transferring a phosphate group to a reactant, so the overall process releases free energy.",
+   "They heat the reaction mixture until the reactants have enough energy to form products spontaneously."
+  ],
+  "answer": 2,
+  "explanation": "Energy coupling links an endergonic reaction to ATP hydrolysis (typically via a phosphorylated intermediate) so that the combined ΔG is negative. Enzymes lower activation energy but do not change ΔG."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The phosphorylation of glucose (glucose + Pᵢ → glucose 6-phosphate + H₂O) has a ΔG of +13.8 kJ/mol. The hydrolysis of ATP (ATP + H₂O → ADP + Pᵢ) has a ΔG of −30.5 kJ/mol. What is the ΔG of the coupled reaction, glucose + ATP → glucose 6-phosphate + ADP?",
+  "choices": [
+   "−44.3 kJ/mol",
+   "−16.7 kJ/mol",
+   "+16.7 kJ/mol",
+   "+44.3 kJ/mol"
+  ],
+  "answer": 1,
+  "explanation": "Free energy changes of coupled reactions add: +13.8 + (−30.5) = −16.7 kJ/mol, so the coupled reaction is exergonic and proceeds spontaneously. Subtracting instead of adding gives −44.3 kJ/mol."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Algae are given water containing the heavy oxygen isotope ¹⁸O (H₂¹⁸O) and ordinary carbon dioxide, and are then placed in the light. In which product of photosynthesis will ¹⁸O first appear?",
+  "choices": [
+   "The glucose made in the Calvin cycle",
+   "The CO₂ taken in by the algae",
+   "The RuBP regenerated in the Calvin cycle",
+   "The O₂ gas released by the algae"
+  ],
+  "answer": 3,
+  "explanation": "In the light reactions, photosystem II splits water to replace electrons, releasing its oxygen atoms as O₂. The oxygen in sugars comes from CO₂ fixed in the Calvin cycle."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Algae are given carbon dioxide labeled with the heavy oxygen isotope ¹⁸O (C¹⁸O₂) and ordinary water, and are then placed in the light. The overall equation for photosynthesis can be written 6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 O₂ + 6 H₂O. Which products would contain ¹⁸O?",
+  "choices": [
+   "The sugars and the water produced, but not the O₂ released",
+   "The O₂ released, but not the sugars or the water produced",
+   "The O₂ released and the sugars, but not the water produced",
+   "None of the products, because the oxygen in CO₂ is released unchanged as CO₂"
+  ],
+  "answer": 0,
+  "explanation": "All O₂ released comes from splitting water in the light reactions, so the label from CO₂ cannot appear in O₂. Oxygen atoms from CO₂ end up in the sugar and in the water molecules formed in the Calvin cycle."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The graph shows the absorption spectra of three pigments found in the chloroplasts of a plant. Light of which wavelength would be least effective at driving photosynthesis in this plant?",
+  "choices": [
+   "430 nm",
+   "470 nm",
+   "550 nm",
+   "660 nm"
+  ],
+  "answer": 2,
+  "explanation": "Light drives photosynthesis only when it is absorbed. At 550 nm (green) none of the pigments absorbs much, so that light is mostly reflected or transmitted—why leaves look green. Carotenoids absorb well near 470 nm.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"62\" y1=\"189.1\" x2=\"384\" y2=\"189.1\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"193.6\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"62\" y1=\"150.2\" x2=\"384\" y2=\"150.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"154.7\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"62\" y1=\"111.3\" x2=\"384\" y2=\"111.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"115.8\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"62\" y1=\"72.4\" x2=\"384\" y2=\"72.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"76.9\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"62\" y1=\"33.5\" x2=\"384\" y2=\"33.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"38\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">400</text><line x1=\"115.7\" y1=\"228\" x2=\"115.7\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"115.7\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">450</text><line x1=\"169.3\" y1=\"228\" x2=\"169.3\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"169.3\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">500</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">550</text><line x1=\"276.7\" y1=\"228\" x2=\"276.7\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"276.7\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">600</text><line x1=\"330.3\" y1=\"228\" x2=\"330.3\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"330.3\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">650</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">700</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Wavelength (nm)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Relative absorbance</text><path d=\"M62,194.5 C63.8,185.2 69.2,160 72.7,138.9 C76.3,117.8 79.9,85.6 83.5,68 C87,50.4 90.6,33.5 94.2,33.5 C97.8,33.5 101.4,50.4 104.9,68 C108.5,85.6 112.1,117.8 115.7,138.9 C119.2,160 122.8,181 126.4,194.5 C130,207.9 133.6,214.1 137.1,219.5 C140.7,224.8 144.3,225.1 147.9,226.5 C151.4,227.9 155,227.6 158.6,227.8 C162.2,228.1 165.8,228 169.3,228 C172.9,228 176.5,228 180.1,228 C183.6,228 187.2,228 190.8,228 C194.4,228 198,228 201.5,228 C205.1,228 208.7,228 212.3,228 C215.8,228 219.4,228 223,228 C226.6,228 230.2,228 233.7,228 C237.3,228 240.9,228 244.5,228 C248,227.9 251.6,228.1 255.2,227.7 C258.8,227.2 262.4,227.1 265.9,225.3 C269.5,223.6 273.1,220.4 276.7,217.3 C280.2,214.2 283.8,208.4 287.4,206.6 C291,204.8 294.6,205.1 298.1,206.5 C301.7,207.9 305.3,215.5 308.9,215 C312.4,214.5 316,216.3 319.6,203.7 C323.2,191.2 326.8,161.8 330.3,139.7 C333.9,117.6 337.5,76.8 341.1,71.1 C344.6,65.4 348.2,86.4 351.8,105.5 C355.4,124.7 359,166.8 362.5,186.2 C366.1,205.5 369.7,214.8 373.3,221.8 C376.8,228.7 382.2,226.6 384,227.6\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"233.7\" y=\"43.2\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Chlorophyll a</text><path d=\"M62,227.9 C63.8,227.7 69.2,228.3 72.7,226.9 C76.3,225.5 79.9,225.9 83.5,219.5 C87,213.1 90.6,205.3 94.2,188.5 C97.8,171.7 101.4,142.3 104.9,118.4 C108.5,94.6 112.1,57.6 115.7,45.5 C119.2,33.3 122.8,33.3 126.4,45.5 C130,57.6 133.6,94.6 137.1,118.4 C140.7,142.3 144.3,171.7 147.9,188.5 C151.4,205.3 155,213.1 158.6,219.5 C162.2,225.9 165.8,225.5 169.3,226.9 C172.9,228.3 176.5,227.7 180.1,227.9 C183.6,228.1 187.2,228 190.8,228 C194.4,228 198,228 201.5,228 C205.1,228 208.7,228 212.3,228 C215.8,228 219.4,228 223,228 C226.6,228 230.2,228 233.7,228 C237.3,228 240.9,228 244.5,228 C248,228 251.6,228 255.2,228 C258.8,228 262.4,228 265.9,228 C269.5,228 273.1,228.2 276.7,227.9 C280.2,227.7 283.8,228.8 287.4,226.4 C291,224 294.6,223.1 298.1,213.5 C301.7,203.9 305.3,184.1 308.9,169 C312.4,153.9 316,126.6 319.6,122.8 C323.2,118.9 326.8,133 330.3,145.9 C333.9,158.7 337.5,187 341.1,200 C344.6,212.9 348.2,219.2 351.8,223.8 C355.4,228.4 359,227 362.5,227.7 C366.1,228.4 369.7,227.9 373.3,228 C376.8,228 382.2,228 384,228\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><text x=\"233.7\" y=\"68.5\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Chlorophyll b</text><path d=\"M62,222.6 C63.8,218.4 69.2,208.6 72.7,197.5 C76.3,186.3 79.9,167.6 83.5,155.9 C87,144.2 90.6,138.4 94.2,127.3 C97.8,116.1 101.4,99.6 104.9,88.9 C108.5,78.2 112.1,65.4 115.7,63.1 C119.2,60.8 122.8,73 126.4,75.1 C130,77.3 133.6,74.7 137.1,75.8 C140.7,77 144.3,72.3 147.9,82.2 C151.4,92.2 155,117 158.6,135.7 C162.2,154.4 165.8,180.2 169.3,194.5 C172.9,208.7 176.5,215.8 180.1,221.2 C183.6,226.7 187.2,226.1 190.8,227.2 C194.4,228.4 198,227.8 201.5,228 C205.1,228.1 208.7,228 212.3,228 C215.8,228 219.4,228 223,228 C226.6,228 230.2,228 233.7,228 C237.3,228 240.9,228 244.5,228 C248,228 251.6,228 255.2,228 C258.8,228 262.4,228 265.9,228 C269.5,228 273.1,228 276.7,228 C280.2,228 283.8,228 287.4,228 C291,228 294.6,228 298.1,228 C301.7,228 305.3,228 308.9,228 C312.4,228 316,228 319.6,228 C323.2,228 326.8,228 330.3,228 C333.9,228 337.5,228 341.1,228 C344.6,228 348.2,228 351.8,228 C355.4,228 359,228 362.5,228 C366.1,228 369.7,228 373.3,228 C376.8,228 382.2,228 384,228\" fill=\"none\" stroke=\"#666666\" stroke-width=\"3\" stroke-dasharray=\"2 4\"/><text x=\"169.3\" y=\"107.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Carotenoids</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A filament of green alga was illuminated with light that had passed through a prism, so that different parts of the filament received different wavelengths. Aerobic bacteria, which move toward high O₂ concentrations, were added. The bacteria clustered mainly along parts of the filament lit by violet-blue light and by red light. When the experiment was repeated without the alga, the bacteria were spread evenly. Which conclusion is best supported?",
+  "choices": [
+   "The bacteria are attracted to violet-blue and red light, regardless of whether O₂ is being produced.",
+   "Photosynthesis, indicated by O₂ release, occurs fastest at the wavelengths that chlorophyll absorbs most strongly.",
+   "Green light is absorbed most strongly by the alga and therefore produces the most O₂.",
+   "The alga releases O₂ only at wavelengths that the bacteria themselves can absorb."
+  ],
+  "answer": 1,
+  "explanation": "The bacteria marked where O₂ was being released; the control without the alga rules out attraction to the light itself. Their distribution matches chlorophyll's absorption peaks in the blue and red, linking absorbed wavelengths to photosynthetic rate (an action spectrum)."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What is the Rf value of the pigment in band 3?",
+  "choices": [
+   "0.33",
+   "0.45",
+   "0.62",
+   "2.2"
+  ],
+  "answer": 1,
+  "explanation": "Rf = 4.4 cm ÷ 9.8 cm ≈ 0.45. Inverting the ratio gives 2.2, which is impossible because a pigment cannot move farther than the solvent.",
+  "passage": "A student ground spinach leaves and placed a spot of the pigment extract on chromatography paper 1.5 cm above the bottom edge (the origin). The paper was placed in a nonpolar solvent, which moved up the polar paper. The distances of the solvent front and of four pigment bands from the origin were then measured.\n\nBand | Color | Distance from origin (cm)\n1 | Yellow-orange | 9.2\n2 | Yellow | 6.1\n3 | Blue-green | 4.4\n4 | Yellow-green | 3.2\nSolvent front | — | 9.8\n\nThe Rf value of a pigment is the distance it moved divided by the distance the solvent moved."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement best explains why the pigment in band 1 traveled the farthest?",
+  "choices": [
+   "It is the most attracted to the polar paper and the least soluble in the nonpolar solvent.",
+   "It is the most polar of the pigments, so it dissolves best in the solvent.",
+   "It absorbs the most light energy, which moves it faster through the paper.",
+   "It is the most soluble in the nonpolar solvent and the least attracted to the polar paper."
+  ],
+  "answer": 3,
+  "explanation": "Separation reflects a balance between solubility in the moving solvent and attraction to the stationary paper. A nonpolar pigment (such as β-carotene) dissolves readily in the nonpolar solvent and binds weakly to polar cellulose, so it is carried farthest.",
+  "passage": "A student ground spinach leaves and placed a spot of the pigment extract on chromatography paper 1.5 cm above the bottom edge (the origin). The paper was placed in a nonpolar solvent, which moved up the polar paper. The distances of the solvent front and of four pigment bands from the origin were then measured.\n\nBand | Color | Distance from origin (cm)\n1 | Yellow-orange | 9.2\n2 | Yellow | 6.1\n3 | Blue-green | 4.4\n4 | Yellow-green | 3.2\nSolvent front | — | 9.8\n\nThe Rf value of a pigment is the distance it moved divided by the distance the solvent moved."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A mutant spinach plant has pale yellow-green leaves. Chromatography of its leaf extract under the same conditions shows bands 1, 2 and 4 but no band 3. In white light, the mutant's rate of O₂ production is less than 10% of that of normal plants. Which claim is best supported?",
+  "choices": [
+   "The band 3 pigment is required for normal rates of photosynthesis, and the pigments in the other bands cannot make up for its absence.",
+   "The pigments in bands 1, 2 and 4 are the main photosynthetic pigments, and band 3 contains a pigment that is not involved in photosynthesis.",
+   "The band 3 pigment is needed to synthesize the pigments in bands 1, 2 and 4.",
+   "The mutant cannot carry out the Calvin cycle, because the Calvin cycle uses the band 3 pigment as a substrate."
+  ],
+  "answer": 0,
+  "explanation": "Losing only the blue-green band (chlorophyll a, the main reaction-center pigment) reduced O₂ production by over 90% even though the other pigments were present, so they cannot substitute for it. The mutant still made the other pigments, and pigments act in the light reactions, not as Calvin cycle substrates.",
+  "passage": "A student ground spinach leaves and placed a spot of the pigment extract on chromatography paper 1.5 cm above the bottom edge (the origin). The paper was placed in a nonpolar solvent, which moved up the polar paper. The distances of the solvent front and of four pigment bands from the origin were then measured.\n\nBand | Color | Distance from origin (cm)\n1 | Yellow-orange | 9.2\n2 | Yellow | 6.1\n3 | Blue-green | 4.4\n4 | Yellow-green | 3.2\nSolvent front | — | 9.8\n\nThe Rf value of a pigment is the distance it moved divided by the distance the solvent moved."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which comparison provides evidence that light is required for the color change of DCPIP?",
+  "choices": [
+   "Tube 1 with tube 3",
+   "Tube 2 with tube 3",
+   "Tube 1 with tube 2",
+   "Tube 3 alone"
+  ],
+  "answer": 2,
+  "explanation": "Tubes 1 and 2 differ only in light: transmittance rose to 76% in light but stayed near 30% in the dark. Tubes 1 and 3 differ in whether the chloroplasts were boiled, not in light.",
+  "passage": "DCPIP is a blue dye that becomes colorless when it accepts electrons. Chloroplasts isolated from spinach were added to buffer containing DCPIP, and the percent transmittance of light through each tube was measured with a spectrophotometer; transmittance rises as the dye loses its blue color.\n\nTube 1: unboiled chloroplasts, in light\nTube 2: unboiled chloroplasts, kept in the dark\nTube 3: boiled chloroplasts, in light\n\nThe results are shown in the graph.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">70</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Transmittance (%)</text><path d=\"M62,192.3 L142.5,128.1 L223,78.2 L303.5,46.1 L384,28.3\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"128.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"78.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"28.3\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"263.3\" y=\"42.5\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Tube 1</text><path d=\"M62,195.9 L142.5,192.3 L223,192.3 L303.5,188.8 L384,188.8\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"57.5\" y=\"191.4\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"138\" y=\"187.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"218.5\" y=\"187.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"299\" y=\"184.3\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"184.3\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"287.4\" y=\"210.2\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Tube 2</text><path d=\"M62,188.8 L142.5,185.2 L223,181.6 L303.5,181.6 L384,178.1\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M62,183.3 L67,192.8 L57,192.8 z\" fill=\"#666666\"/><path d=\"M142.5,179.7 L147.5,189.2 L137.5,189.2 z\" fill=\"#666666\"/><path d=\"M223,176.1 L228,185.6 L218,185.6 z\" fill=\"#666666\"/><path d=\"M303.5,176.1 L308.5,185.6 L298.5,185.6 z\" fill=\"#666666\"/><path d=\"M384,172.6 L389,182.1 L379,182.1 z\" fill=\"#666666\"/><text x=\"287.4\" y=\"162\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Tube 3</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement best explains the increase in transmittance in tube 1?",
+  "choices": [
+   "Light energy directly broke down the DCPIP molecules, regardless of the chloroplasts.",
+   "The chloroplasts absorbed the blue DCPIP molecules and stored them inside the thylakoids.",
+   "O₂ produced by the Calvin cycle reacted with DCPIP and bleached its blue color.",
+   "Light energy absorbed by the chloroplasts drove electrons from water through the electron transport chain to DCPIP, making the dye colorless."
+  ],
+  "answer": 3,
+  "explanation": "In the light reactions, excited electrons flow from water through the thylakoid electron transport chain; DCPIP intercepts them and is reduced to its colorless form. Boiled chloroplasts in light (tube 3) showed little change, ruling out a direct effect of light on the dye.",
+  "passage": "DCPIP is a blue dye that becomes colorless when it accepts electrons. Chloroplasts isolated from spinach were added to buffer containing DCPIP, and the percent transmittance of light through each tube was measured with a spectrophotometer; transmittance rises as the dye loses its blue color.\n\nTube 1: unboiled chloroplasts, in light\nTube 2: unboiled chloroplasts, kept in the dark\nTube 3: boiled chloroplasts, in light\n\nThe results are shown in the graph.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">70</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Transmittance (%)</text><path d=\"M62,192.3 L142.5,128.1 L223,78.2 L303.5,46.1 L384,28.3\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"128.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"78.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"28.3\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"263.3\" y=\"42.5\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Tube 1</text><path d=\"M62,195.9 L142.5,192.3 L223,192.3 L303.5,188.8 L384,188.8\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"57.5\" y=\"191.4\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"138\" y=\"187.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"218.5\" y=\"187.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"299\" y=\"184.3\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"184.3\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"287.4\" y=\"210.2\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Tube 2</text><path d=\"M62,188.8 L142.5,185.2 L223,181.6 L303.5,181.6 L384,178.1\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M62,183.3 L67,192.8 L57,192.8 z\" fill=\"#666666\"/><path d=\"M142.5,179.7 L147.5,189.2 L137.5,189.2 z\" fill=\"#666666\"/><path d=\"M223,176.1 L228,185.6 L218,185.6 z\" fill=\"#666666\"/><path d=\"M303.5,176.1 L308.5,185.6 L298.5,185.6 z\" fill=\"#666666\"/><path d=\"M384,172.6 L389,182.1 L379,182.1 z\" fill=\"#666666\"/><text x=\"287.4\" y=\"162\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Tube 3</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Suppose a compound that specifically inhibits rubisco, the enzyme that fixes CO₂ in the Calvin cycle, were added to a fourth tube that was otherwise identical to tube 1. Which result would be expected?",
+  "choices": [
+   "Transmittance would increase much as in tube 1, because reduction of DCPIP depends on the light reactions, not on the Calvin cycle.",
+   "Transmittance would stay near 30%, as in tube 2, because the light reactions cannot occur without the Calvin cycle.",
+   "Transmittance would increase faster than in tube 1, because electrons would be diverted from DCPIP to the Calvin cycle.",
+   "Transmittance would decrease below 30%, because the inhibitor would turn DCPIP a darker blue."
+  ],
+  "answer": 0,
+  "explanation": "DCPIP accepts electrons from the thylakoid electron transport chain in place of NADP⁺, so its reduction continues even when the Calvin cycle is blocked. Over the short experiment, the light reactions do not depend on rubisco.",
+  "passage": "DCPIP is a blue dye that becomes colorless when it accepts electrons. Chloroplasts isolated from spinach were added to buffer containing DCPIP, and the percent transmittance of light through each tube was measured with a spectrophotometer; transmittance rises as the dye loses its blue color.\n\nTube 1: unboiled chloroplasts, in light\nTube 2: unboiled chloroplasts, kept in the dark\nTube 3: boiled chloroplasts, in light\n\nThe results are shown in the graph.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">70</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Transmittance (%)</text><path d=\"M62,192.3 L142.5,128.1 L223,78.2 L303.5,46.1 L384,28.3\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"128.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"78.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"28.3\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"263.3\" y=\"42.5\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Tube 1</text><path d=\"M62,195.9 L142.5,192.3 L223,192.3 L303.5,188.8 L384,188.8\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"57.5\" y=\"191.4\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"138\" y=\"187.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"218.5\" y=\"187.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"299\" y=\"184.3\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"184.3\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"287.4\" y=\"210.2\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Tube 2</text><path d=\"M62,188.8 L142.5,185.2 L223,181.6 L303.5,181.6 L384,178.1\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M62,183.3 L67,192.8 L57,192.8 z\" fill=\"#666666\"/><path d=\"M142.5,179.7 L147.5,189.2 L137.5,189.2 z\" fill=\"#666666\"/><path d=\"M223,176.1 L228,185.6 L218,185.6 z\" fill=\"#666666\"/><path d=\"M303.5,176.1 L308.5,185.6 L298.5,185.6 z\" fill=\"#666666\"/><path d=\"M384,172.6 L389,182.1 L379,182.1 z\" fill=\"#666666\"/><text x=\"287.4\" y=\"162\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Tube 3</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement best explains why the disks rose to the surface in the bicarbonate solutions?",
+  "choices": [
+   "CO₂ released by cellular respiration accumulated in the leaf tissue faster than O₂ was used.",
+   "The leaf cells took up bicarbonate, which is less dense than the cytoplasm it replaced.",
+   "O₂ produced by photosynthesis accumulated in the air spaces of the leaf tissue, making the disks buoyant.",
+   "Light heated the disks, causing water in the leaf spaces to evaporate and form bubbles."
+  ],
+  "answer": 2,
+  "explanation": "As the light reactions split water, O₂ is released into the leaf spaces; when enough gas collects, the disks float. A shorter ET50 therefore indicates a faster rate of net photosynthesis.",
+  "passage": "Disks punched from spinach leaves were placed under vacuum in a solution so that the air in the leaf spaces was replaced with liquid and the disks sank. Groups of 10 disks were then placed in solutions with different concentrations of sodium bicarbonate (NaHCO₃), a source of dissolved CO₂, under the same bright light at 25 °C. The time until half of the disks floated (ET50) was recorded.\n\nNaHCO₃ (%) | 0 | 0.1 | 0.2 | 0.4 | 0.8\nET50 (min) | no disks floated in 60 min | 22 | 15 | 11 | 10"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which conclusion about the effect of increasing the NaHCO₃ concentration from 0.4% to 0.8% is best supported?",
+  "choices": [
+   "Above about 0.4% NaHCO₃, the extra CO₂ inhibits the Calvin cycle, so the rate of photosynthesis decreases.",
+   "Above about 0.4% NaHCO₃, CO₂ is no longer the main factor limiting the rate of photosynthesis, so another factor, such as light intensity, limits it.",
+   "Doubling the NaHCO₃ concentration doubles the rate of photosynthesis, because CO₂ is always the limiting factor.",
+   "Above about 0.4% NaHCO₃, the disks stop carrying out photosynthesis and float only because of cellular respiration."
+  ],
+  "answer": 1,
+  "explanation": "ET50 fell steeply from 0.1% to 0.4% but barely changed (11 to 10 min) when the concentration doubled again, so the rate approaches a plateau where adding CO₂ no longer helps and some other factor limits. The rate did not decrease, since ET50 did not increase.",
+  "passage": "Disks punched from spinach leaves were placed under vacuum in a solution so that the air in the leaf spaces was replaced with liquid and the disks sank. Groups of 10 disks were then placed in solutions with different concentrations of sodium bicarbonate (NaHCO₃), a source of dissolved CO₂, under the same bright light at 25 °C. The time until half of the disks floated (ET50) was recorded.\n\nNaHCO₃ (%) | 0 | 0.1 | 0.2 | 0.4 | 0.8\nET50 (min) | no disks floated in 60 min | 22 | 15 | 11 | 10"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A culture of algae is photosynthesizing in bright light with plenty of CO₂. The CO₂ supply is then suddenly removed while the light remains on. In the Calvin cycle, CO₂ combines with RuBP to form 3-PGA, and ATP and NADPH from the light reactions are used to convert 3-PGA into sugar and to regenerate RuBP. Which change is expected in the first minute after CO₂ is removed?",
+  "choices": [
+   "RuBP decreases and 3-PGA increases.",
+   "Both RuBP and 3-PGA increase.",
+   "Both RuBP and 3-PGA decrease.",
+   "RuBP increases and 3-PGA decreases."
+  ],
+  "answer": 3,
+  "explanation": "Without CO₂, RuBP is no longer consumed by carbon fixation, but it is still regenerated from existing intermediates using ATP and NADPH, so it accumulates; meanwhile, 3-PGA is still converted onward but no new 3-PGA is made, so it falls."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "For each molecule of CO₂ fixed, the Calvin cycle uses 3 ATP and 2 NADPH. How many ATP and NADPH molecules are needed to produce one molecule of glucose (C₆H₁₂O₆)?",
+  "choices": [
+   "3 ATP and 2 NADPH",
+   "9 ATP and 6 NADPH",
+   "18 ATP and 12 NADPH",
+   "36 ATP and 24 NADPH"
+  ],
+  "answer": 2,
+  "explanation": "Glucose has six carbons, so six CO₂ must be fixed: 6 × 3 = 18 ATP and 6 × 2 = 12 NADPH. Nine ATP and six NADPH make one three-carbon sugar (G3P), half of a glucose."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The herbicide DCMU blocks the flow of electrons out of photosystem II. Leaves treated with DCMU are kept in bright light with plenty of CO₂. Which prediction is best supported?",
+  "choices": [
+   "O₂ production stops, but the Calvin cycle continues at its normal rate because it does not use products of the light reactions.",
+   "O₂ production continues, because water is split before electrons reach the point where DCMU acts, but the Calvin cycle stops.",
+   "O₂ production and the Calvin cycle both speed up, because electrons accumulate in photosystem II.",
+   "O₂ production stops, and the Calvin cycle slows because the light reactions no longer supply ATP and NADPH."
+  ],
+  "answer": 3,
+  "explanation": "If electrons cannot leave photosystem II, its reaction center cannot accept new electrons from water, so water splitting and O₂ release stop; noncyclic electron flow also stops producing NADPH and most ATP, and the Calvin cycle soon slows for lack of them."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Isolated thylakoids were soaked in the dark in a buffer at pH 4 until the space inside the thylakoids was also at pH 4. They were then quickly transferred, still in the dark, to a buffer at pH 8 containing ADP and inorganic phosphate (Pᵢ). A burst of ATP synthesis occurred. Which conclusion is best supported?",
+  "choices": [
+   "A difference in H⁺ concentration across the thylakoid membrane can power ATP synthesis, even without light.",
+   "Light is required for ATP synthase to function, so the ATP must have been made by another enzyme.",
+   "The ATP was made by the Calvin cycle, which runs in the dark using ADP and Pᵢ.",
+   "The pH 8 buffer donated electrons to the electron transport chain, which made ATP directly."
+  ],
+  "answer": 0,
+  "explanation": "The transfer created an H⁺ gradient (high inside, low outside); H⁺ flowing out through ATP synthase drove ATP formation. This supports chemiosmosis: in normal conditions light-driven electron transport builds the gradient, but the gradient itself powers ATP synthesis."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A mutant strain of yeast lacks functional mitochondria but can still grow slowly on glucose in the absence of O₂. Which process provides ATP for this strain?",
+  "choices": [
+   "The Krebs cycle, carried out in the cytosol instead of the mitochondria",
+   "Glycolysis in the cytosol, with fermentation regenerating NAD⁺",
+   "Oxidative phosphorylation, carried out by the plasma membrane",
+   "The Calvin cycle, using CO₂ from the surroundings"
+  ],
+  "answer": 1,
+  "explanation": "Glycolysis takes place in the cytosol, requires no O₂ and makes a net 2 ATP per glucose; fermentation recycles NADH to NAD⁺ so glycolysis can continue. The Krebs cycle and oxidative phosphorylation require mitochondria."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During intense exercise, muscle cells may not receive enough O₂ for aerobic respiration, and they convert pyruvate to lactate. What is the main benefit of this conversion to the cells?",
+  "choices": [
+   "It regenerates NAD⁺ from NADH, allowing glycolysis to continue producing ATP.",
+   "It produces additional ATP from pyruvate by substrate-level phosphorylation.",
+   "It provides lactate as the final electron acceptor of the electron transport chain.",
+   "It removes CO₂ from the cells, preventing the cytoplasm from becoming acidic."
+  ],
+  "answer": 0,
+  "explanation": "Glycolysis needs NAD⁺ to accept electrons; without O₂, NADH cannot unload at the electron transport chain, so reducing pyruvate to lactate recycles NAD⁺. Lactate fermentation itself produces no extra ATP and releases no CO₂."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What was the purpose of the KOH in each respirometer?",
+  "choices": [
+   "To provide the O₂ that the peas use during cellular respiration",
+   "To remove the CO₂ produced by respiration, so that the change in gas volume reflects only O₂ consumption",
+   "To keep the temperature of each respirometer constant during the experiment",
+   "To break the dormancy of the dry peas so that they begin to respire"
+  ],
+  "answer": 1,
+  "explanation": "Respiration consumes O₂ and releases CO₂ in roughly equal volumes; absorbing the CO₂ with KOH means the gas volume decreases only as O₂ is used.",
+  "passage": "Respirometers were set up at 25 °C and 10 °C, containing either 25 germinating peas or 25 dry (dormant) peas plus glass beads to make the volumes equal. A respirometer with glass beads only was used to correct for changes in temperature and air pressure. Each vial contained potassium hydroxide (KOH), which absorbs CO₂. The corrected volume of O₂ consumed is shown in the graph.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"60\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"60\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"60\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"60\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"60\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"141\" y1=\"228\" x2=\"141\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"222\" y1=\"228\" x2=\"222\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303\" y1=\"228\" x2=\"303\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">O₂ consumed (mL)</text><path d=\"M60,228 L141,185.2 L222,140.3 L303,99.6 L384,54.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"141\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"140.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"54.7\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"76.2\" y=\"86.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Germinating, 25 °C</text><path d=\"M60,228 L141,208.7 L222,189.5 L303,170.2 L384,151\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"55.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"136.5\" y=\"204.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"217.5\" y=\"185\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"298.5\" y=\"165.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"146.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"205.8\" y=\"157.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Germinating, 10 °C</text><path d=\"M60,228 L141,225.9 L222,225.9 L303,223.7 L384,223.7\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M60,222.5 L65,232 L55,232 z\" fill=\"#666666\"/><path d=\"M141,220.4 L146,229.9 L136,229.9 z\" fill=\"#666666\"/><path d=\"M222,220.4 L227,229.9 L217,229.9 z\" fill=\"#666666\"/><path d=\"M303,218.2 L308,227.7 L298,227.7 z\" fill=\"#666666\"/><path d=\"M384,218.2 L389,227.7 L379,227.7 z\" fill=\"#666666\"/><text x=\"254.4\" y=\"210.9\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Dry, 25 °C</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What was the average rate of O₂ consumption by germinating peas at 25 °C over the 20-minute period?",
+  "choices": [
+   "0.018 mL/min",
+   "0.041 mL/min",
+   "0.081 mL/min",
+   "0.81 mL/min"
+  ],
+  "answer": 1,
+  "explanation": "Rate = 0.81 mL ÷ 20 min ≈ 0.041 mL/min. The value 0.018 mL/min is the rate at 10 °C, and 0.81 is the total volume, not a rate.",
+  "passage": "Respirometers were set up at 25 °C and 10 °C, containing either 25 germinating peas or 25 dry (dormant) peas plus glass beads to make the volumes equal. A respirometer with glass beads only was used to correct for changes in temperature and air pressure. Each vial contained potassium hydroxide (KOH), which absorbs CO₂. The corrected volume of O₂ consumed is shown in the graph.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"60\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"60\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"60\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"60\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"60\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"141\" y1=\"228\" x2=\"141\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"222\" y1=\"228\" x2=\"222\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303\" y1=\"228\" x2=\"303\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">O₂ consumed (mL)</text><path d=\"M60,228 L141,185.2 L222,140.3 L303,99.6 L384,54.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"141\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"140.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"54.7\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"76.2\" y=\"86.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Germinating, 25 °C</text><path d=\"M60,228 L141,208.7 L222,189.5 L303,170.2 L384,151\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"55.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"136.5\" y=\"204.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"217.5\" y=\"185\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"298.5\" y=\"165.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"146.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"205.8\" y=\"157.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Germinating, 10 °C</text><path d=\"M60,228 L141,225.9 L222,225.9 L303,223.7 L384,223.7\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M60,222.5 L65,232 L55,232 z\" fill=\"#666666\"/><path d=\"M141,220.4 L146,229.9 L136,229.9 z\" fill=\"#666666\"/><path d=\"M222,220.4 L227,229.9 L217,229.9 z\" fill=\"#666666\"/><path d=\"M303,218.2 L308,227.7 L298,227.7 z\" fill=\"#666666\"/><path d=\"M384,218.2 L389,227.7 L379,227.7 z\" fill=\"#666666\"/><text x=\"254.4\" y=\"210.9\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Dry, 25 °C</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement about germinating peas is best supported by the data?",
+  "choices": [
+   "They consumed O₂ about 2.3 times as fast at 25 °C as at 10 °C, because more O₂ dissolves in water at the higher temperature.",
+   "They consumed O₂ about 0.44 times as fast at 25 °C as at 10 °C, because their enzymes begin to denature at 25 °C.",
+   "They consumed O₂ at about the same rate as dry peas at 25 °C, because dormant seeds also carry out aerobic respiration.",
+   "They consumed O₂ about 2.3 times as fast at 25 °C as at 10 °C, consistent with faster enzyme-catalyzed reactions at the higher temperature."
+  ],
+  "answer": 3,
+  "explanation": "After 20 minutes, 0.81 mL versus 0.36 mL were consumed, a ratio of about 2.3; the enzymes of respiration work faster at 25 °C than at 10 °C. Less, not more, O₂ dissolves in warmer water, and dry peas consumed almost no O₂.",
+  "passage": "Respirometers were set up at 25 °C and 10 °C, containing either 25 germinating peas or 25 dry (dormant) peas plus glass beads to make the volumes equal. A respirometer with glass beads only was used to correct for changes in temperature and air pressure. Each vial contained potassium hydroxide (KOH), which absorbs CO₂. The corrected volume of O₂ consumed is shown in the graph.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"60\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"60\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"60\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"60\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"60\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"141\" y1=\"228\" x2=\"141\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"222\" y1=\"228\" x2=\"222\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303\" y1=\"228\" x2=\"303\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">O₂ consumed (mL)</text><path d=\"M60,228 L141,185.2 L222,140.3 L303,99.6 L384,54.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"141\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"140.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"54.7\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"76.2\" y=\"86.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Germinating, 25 °C</text><path d=\"M60,228 L141,208.7 L222,189.5 L303,170.2 L384,151\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"55.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"136.5\" y=\"204.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"217.5\" y=\"185\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"298.5\" y=\"165.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"146.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"205.8\" y=\"157.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Germinating, 10 °C</text><path d=\"M60,228 L141,225.9 L222,225.9 L303,223.7 L384,223.7\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M60,222.5 L65,232 L55,232 z\" fill=\"#666666\"/><path d=\"M141,220.4 L146,229.9 L136,229.9 z\" fill=\"#666666\"/><path d=\"M222,220.4 L227,229.9 L217,229.9 z\" fill=\"#666666\"/><path d=\"M303,218.2 L308,227.7 L298,227.7 z\" fill=\"#666666\"/><path d=\"M384,218.2 L389,227.7 L379,227.7 z\" fill=\"#666666\"/><text x=\"254.4\" y=\"210.9\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Dry, 25 °C</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The compound 2,4-dinitrophenol (DNP) carries H⁺ across the inner mitochondrial membrane, allowing H⁺ to bypass ATP synthase. Cells are treated with a low dose of DNP that does not block the electron transport chain. Which set of changes is expected?",
+  "choices": [
+   "O₂ consumption decreases, ATP production by ATP synthase increases, and less energy is released as heat.",
+   "O₂ consumption and ATP production by ATP synthase both decrease, because electron transport stops.",
+   "O₂ consumption increases, ATP production by ATP synthase decreases, and more energy is released as heat.",
+   "O₂ consumption stays the same, and ATP production by ATP synthase increases because more H⁺ enters the matrix."
+  ],
+  "answer": 2,
+  "explanation": "DNP dissipates the H⁺ gradient, so little H⁺ flows through ATP synthase and ATP output falls. With the gradient no longer opposing H⁺ pumping, electron transport and O₂ use speed up, and the energy is lost as heat (an uncoupler)."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Cyanide binds to the last protein complex of the mitochondrial electron transport chain and prevents it from transferring electrons to O₂. Which effect of cyanide poisoning on a cell is expected?",
+  "choices": [
+   "Glycolysis stops immediately, because each step of glycolysis requires O₂.",
+   "Electron transport continues, but water is produced instead of O₂ being used.",
+   "Electron transport stops, the H⁺ gradient across the inner membrane dissipates, and ATP synthase stops making ATP.",
+   "ATP synthesis by ATP synthase increases, because H⁺ accumulates in the matrix."
+  ],
+  "answer": 2,
+  "explanation": "With no final acceptor, electrons back up along the chain, H⁺ pumping stops, the gradient runs down, and oxidative phosphorylation ceases. Glycolysis does not use O₂ and can continue briefly, but it supplies too little ATP for most cells."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The graph shows the rate of O₂ consumption by cultured cells. At the dashed lines, the researchers added oligomycin (which blocks the H⁺ channel of ATP synthase), then an uncoupler (which lets H⁺ leak across the inner mitochondrial membrane), and finally drugs that block the electron transport chain. Which statement best explains the drop in O₂ consumption after oligomycin was added?",
+  "choices": [
+   "H⁺ could no longer flow back through ATP synthase, so the H⁺ gradient grew until it opposed further pumping, slowing electron transport and O₂ use.",
+   "Oligomycin bound to O₂ directly, preventing it from accepting electrons at the end of the electron transport chain.",
+   "Without ATP, the electron transport chain had no energy source, because each protein complex hydrolyzes ATP to pump H⁺.",
+   "Oligomycin made the inner membrane permeable to H⁺, so the H⁺ gradient collapsed and electron transport stopped."
+  ],
+  "answer": 0,
+  "explanation": "Electron transport and ATP synthesis are coupled through the H⁺ gradient: when ATP synthase is blocked, the gradient builds up and slows H⁺ pumping and electron flow. The uncoupler then dissipated the gradient, letting O₂ consumption rise above its starting rate. The chain is powered by electrons from NADH and FADH₂, not ATP.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"183.9\" x2=\"384\" y2=\"183.9\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"188.4\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"62\" y1=\"139.8\" x2=\"384\" y2=\"139.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"144.3\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"95.7\" x2=\"384\" y2=\"95.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"100.2\" font-size=\"13\" text-anchor=\"end\">150</text><line x1=\"62\" y1=\"51.6\" x2=\"384\" y2=\"51.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"56.1\" font-size=\"13\" text-anchor=\"end\">200</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">80</text><line x1=\"62\" y1=\"34\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 131)\">O₂ consumption (% of start)</text><line x1=\"134.5\" y1=\"34\" x2=\"134.5\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"138.5\" y=\"30\" font-size=\"13\" text-anchor=\"middle\">Oligo-</text><line x1=\"215\" y1=\"34\" x2=\"215\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"219\" y=\"30\" font-size=\"13\" text-anchor=\"middle\">Uncoupler</text><line x1=\"295.5\" y1=\"34\" x2=\"295.5\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"299.5\" y=\"30\" font-size=\"13\" text-anchor=\"middle\">ETC</text><path d=\"M62,139.8 L82.1,139.8 L102.3,139.8 L122.4,139.8 L142.5,197.1 L162.6,197.1 L182.8,197.1 L202.9,197.1 L223,69.3 L243.1,69.3 L263.3,69.3 L283.4,69.3 L303.5,219.2 L323.6,219.2 L343.8,219.2 L363.9,219.2 L384,219.2\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"82.1\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"102.3\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"122.4\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"162.6\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"182.8\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"202.9\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"243.1\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"263.3\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"283.4\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"323.6\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"343.8\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"363.9\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"134.5\" y=\"39.3\" font-size=\"13\" text-anchor=\"middle\">mycin</text><text x=\"295.5\" y=\"39.3\" font-size=\"13\" text-anchor=\"middle\">blockers</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a respiring mitochondrion, the pH of the intermembrane space is 7.0 and the pH of the matrix is 7.8. Through ATP synthase, H⁺ flows",
+  "choices": [
+   "from the matrix into the intermembrane space, down its concentration gradient",
+   "from the intermembrane space into the matrix, against its concentration gradient",
+   "from the matrix into the intermembrane space, against its concentration gradient",
+   "from the intermembrane space into the matrix, down its concentration gradient"
+  ],
+  "answer": 3,
+  "explanation": "A lower pH means a higher H⁺ concentration, so H⁺ is more concentrated in the intermembrane space (pumped there by the electron transport chain) and flows down its gradient through ATP synthase into the matrix, driving ATP synthesis."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Yeast cells growing aerobically are given glucose in which every carbon atom is the radioactive isotope ¹⁴C. Radioactive CO₂ is soon released by the cells. During which stages of cellular respiration is this ¹⁴CO₂ produced?",
+  "choices": [
+   "Pyruvate oxidation and the Krebs cycle",
+   "Glycolysis and pyruvate oxidation",
+   "Glycolysis and the electron transport chain",
+   "The Krebs cycle and the electron transport chain"
+  ],
+  "answer": 0,
+  "explanation": "Glycolysis splits glucose into two pyruvate without releasing CO₂. One carbon per pyruvate is released as CO₂ during pyruvate oxidation, and the remaining two carbons (as acetyl groups) are released in the Krebs cycle. The electron transport chain releases no CO₂."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Liver cells are gently broken open, and the cytosol is separated from intact mitochondria. Each fraction is given glucose, ADP, inorganic phosphate (Pᵢ), NAD⁺ and O₂. Which result is expected?",
+  "choices": [
+   "The mitochondrial fraction produces large amounts of ATP from glucose, while the cytosol fraction produces none.",
+   "Both fractions produce large amounts of ATP from glucose, because both contain enzymes of glycolysis.",
+   "Neither fraction produces ATP, because glucose must be broken down by both fractions together before any ATP forms.",
+   "The cytosol fraction produces pyruvate and a small amount of ATP, while the mitochondrial fraction produces little ATP from glucose."
+  ],
+  "answer": 3,
+  "explanation": "Glycolysis, which breaks glucose into pyruvate with a small net ATP yield, occurs in the cytosol. Mitochondria oxidize pyruvate, not glucose, so the mitochondrial fraction alone cannot use glucose; it would make much ATP if given pyruvate."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "During the complete aerobic oxidation of one glucose molecule, glycolysis, pyruvate oxidation and the Krebs cycle together produce 10 NADH, 2 FADH₂ and a net of 4 ATP by substrate-level phosphorylation. Assume oxidative phosphorylation yields 2.5 ATP per NADH and 1.5 ATP per FADH₂. What is the maximum number of ATP produced per glucose?",
+  "choices": [
+   "28",
+   "30",
+   "32",
+   "38"
+  ],
+  "answer": 2,
+  "explanation": "Oxidative phosphorylation yields 10 × 2.5 + 2 × 1.5 = 28 ATP; adding the 4 ATP from substrate-level phosphorylation gives 32. Stopping at 28 omits the substrate-level ATP, and 38 uses older estimates of 3 and 2 ATP per carrier."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Yeast was suspended in four solutions, and each flask was sealed with a deflated balloon. After 60 minutes at 30 °C, the circumference of each balloon was measured.\n\nSolution | Balloon circumference (cm)\n5% glucose | 24\n5% sucrose | 22\n5% starch | 13\nWater only | 12\n\nWhich statement best explains the result for starch?",
+  "choices": [
+   "The yeast fermented starch into ethanol without producing any CO₂.",
+   "The yeast hydrolyzed little of the starch into sugars it could ferment, so little CO₂ was produced.",
+   "The starch did not dissolve, so it killed the yeast cells by blocking their membranes.",
+   "Starch is a competitive inhibitor of glycolysis, so it stopped the yeast from using any sugar."
+  ],
+  "answer": 1,
+  "explanation": "The balloon in starch inflated barely more than the water control, so little CO₂ was produced by fermentation. Yeast readily ferments glucose and (after hydrolysis) sucrose, but this yeast broke down little of the starch polymer into fermentable sugars during the hour."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A yeast cell can obtain up to about 32 ATP per glucose when it respires aerobically but only 2 ATP per glucose when it ferments. If a yeast culture is switched from aerobic to anaerobic conditions and continues to produce ATP at the same rate, by what factor must its rate of glucose consumption increase?",
+  "choices": [
+   "2",
+   "8",
+   "16",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "Producing the same ATP with one-sixteenth the yield per glucose requires 32 ÷ 2 = 16 times as much glucose. Subtracting the yields (32 − 2 = 30) confuses a difference with a ratio."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The graph shows the rate of photosynthesis of a plant at different light intensities, measured at two CO₂ concentrations with temperature held constant. Which statement is best supported by the data?",
+  "choices": [
+   "Below about 100 µmol photons m⁻² s⁻¹, light limits the rate at both CO₂ concentrations; at high light intensities, CO₂ concentration limits the rate.",
+   "CO₂ concentration limits the rate at all light intensities, because the two curves are separated at every point.",
+   "At high light intensities in 0.04% CO₂, light is the factor limiting the rate, because the curve has leveled off.",
+   "Raising the CO₂ concentration increases the rate the most at the lowest light intensities."
+  ],
+  "answer": 0,
+  "explanation": "At low light, the curves coincide and rise with light, so extra CO₂ does not help and light limits. At high light, each curve levels off, and the plateau is higher with more CO₂, so CO₂ (not light) limits the rate there.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"54\" y1=\"174.5\" x2=\"384\" y2=\"174.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"179\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"54\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"54\" y1=\"67.5\" x2=\"384\" y2=\"67.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"72\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"54\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">16</text><line x1=\"54\" y1=\"228\" x2=\"54\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"54\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"120\" y1=\"228\" x2=\"120\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"120\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">200</text><line x1=\"186\" y1=\"228\" x2=\"186\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"186\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">400</text><line x1=\"252\" y1=\"228\" x2=\"252\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"252\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">600</text><line x1=\"318\" y1=\"228\" x2=\"318\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"318\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">800</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1000</text><line x1=\"54\" y1=\"14\" x2=\"54\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Light intensity (µmol photons m⁻² s⁻¹)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Photosynthesis rate</text><path d=\"M54,228 L87,188.5 L120,152.3 L153,121.9 L186,97.9 L252,67.3 L318,52.5 L384,45.8\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"87\" cy=\"188.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"120\" cy=\"152.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"153\" cy=\"121.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"186\" cy=\"97.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"252\" cy=\"67.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"318\" cy=\"52.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"45.8\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"252\" y=\"27.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">0.10% CO₂</text><path d=\"M54,228 L87,189.7 L120,160 L153,141.4 L186,131.1 L252,123.4 L318,121.5 L384,121.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><rect x=\"49.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"82.5\" y=\"185.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"115.5\" y=\"155.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"148.5\" y=\"136.9\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"181.5\" y=\"126.6\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"247.5\" y=\"118.9\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"313.5\" y=\"117\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"116.6\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"252\" y=\"141.1\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">0.04% CO₂</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "At a light intensity of about 70 µmol photons m⁻² s⁻¹, the net O₂ exchange is zero. Which statement is true of the leaf at this light intensity?",
+  "choices": [
+   "The leaf carries out neither photosynthesis nor cellular respiration.",
+   "The rate of O₂ production by photosynthesis equals the rate of O₂ consumption by cellular respiration.",
+   "The leaf carries out photosynthesis but has stopped cellular respiration.",
+   "The rate of cellular respiration is greater than the rate of photosynthesis."
+  ],
+  "answer": 1,
+  "explanation": "Leaf cells respire continuously, in light and dark. Net exchange of zero (the light compensation point) means O₂ released by photosynthesis exactly balances O₂ used by respiration.",
+  "passage": "The net rate of O₂ exchange by a leaf was measured at different light intensities, with temperature held constant. Positive values indicate net O₂ release; negative values indicate net O₂ uptake. The results are shown in the graph.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"54\" y1=\"206.6\" x2=\"384\" y2=\"206.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"211.1\" font-size=\"13\" text-anchor=\"end\">−4</text><line x1=\"54\" y1=\"163.8\" x2=\"384\" y2=\"163.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"168.3\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"54\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">2</text><line x1=\"54\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"54\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">6</text><line x1=\"54\" y1=\"78.2\" x2=\"384\" y2=\"78.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"82.7\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"54\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"54\" y1=\"35.4\" x2=\"384\" y2=\"35.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"39.9\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"54\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">14</text><line x1=\"54\" y1=\"228\" x2=\"54\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"54\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"136.5\" y1=\"228\" x2=\"136.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">200</text><line x1=\"219\" y1=\"228\" x2=\"219\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">400</text><line x1=\"301.5\" y1=\"228\" x2=\"301.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"301.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">600</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">800</text><line x1=\"54\" y1=\"163.8\" x2=\"384\" y2=\"163.8\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"54\" y1=\"14\" x2=\"54\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Light intensity (µmol photons m⁻² s⁻¹)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Net O₂ exchange (µmol m⁻² s⁻¹)</text><path d=\"M54,206.6 L95.3,142.4 L136.5,99.6 L219,56.8 L301.5,35.4 L384,30\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"206.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"95.3\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.5\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"219\" cy=\"56.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"301.5\" cy=\"35.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"30\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Assume the rate of cellular respiration is the same at all light intensities. What is the gross rate of photosynthesis (total O₂ produced) at a light intensity of 400 µmol photons m⁻² s⁻¹?",
+  "choices": [
+   "4 µmol m⁻² s⁻¹",
+   "6 µmol m⁻² s⁻¹",
+   "10 µmol m⁻² s⁻¹",
+   "14 µmol m⁻² s⁻¹"
+  ],
+  "answer": 3,
+  "explanation": "In darkness the leaf takes up 4 µmol m⁻² s⁻¹ of O₂, which is its respiration rate. At 400 the net release is 10, so gross photosynthesis = net + respiration = 10 + 4 = 14 µmol m⁻² s⁻¹. Reading the net value (10) ignores O₂ used by respiration.",
+  "passage": "The net rate of O₂ exchange by a leaf was measured at different light intensities, with temperature held constant. Positive values indicate net O₂ release; negative values indicate net O₂ uptake. The results are shown in the graph.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"54\" y1=\"206.6\" x2=\"384\" y2=\"206.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"211.1\" font-size=\"13\" text-anchor=\"end\">−4</text><line x1=\"54\" y1=\"163.8\" x2=\"384\" y2=\"163.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"168.3\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"54\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">2</text><line x1=\"54\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"54\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">6</text><line x1=\"54\" y1=\"78.2\" x2=\"384\" y2=\"78.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"82.7\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"54\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"54\" y1=\"35.4\" x2=\"384\" y2=\"35.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"39.9\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"54\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">14</text><line x1=\"54\" y1=\"228\" x2=\"54\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"54\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"136.5\" y1=\"228\" x2=\"136.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">200</text><line x1=\"219\" y1=\"228\" x2=\"219\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">400</text><line x1=\"301.5\" y1=\"228\" x2=\"301.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"301.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">600</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">800</text><line x1=\"54\" y1=\"163.8\" x2=\"384\" y2=\"163.8\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"54\" y1=\"14\" x2=\"54\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Light intensity (µmol photons m⁻² s⁻¹)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Net O₂ exchange (µmol m⁻² s⁻¹)</text><path d=\"M54,206.6 L95.3,142.4 L136.5,99.6 L219,56.8 L301.5,35.4 L384,30\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"206.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"95.3\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.5\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"219\" cy=\"56.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"301.5\" cy=\"35.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"30\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Two desert plants, P and Q, were studied over 24 hours.\n\nMeasurement | Plant P | Plant Q\nStomata open | 8 p.m. to 6 a.m. | 7 a.m. to 11 a.m.\nAcidity of leaf cells (from stored malic acid) | Highest at dawn, lowest at dusk | Low throughout the day\n\nWhich statement best describes plant P?",
+  "choices": [
+   "It is a CAM plant; it takes in CO₂ at night and stores it as an organic acid, which supplies CO₂ to the Calvin cycle during the day while stomata are closed to conserve water.",
+   "It is a CAM plant; it carries out the Calvin cycle at night, when light is not needed, and the light reactions during the day.",
+   "It is a C₃ plant; it opens its stomata at night because the Calvin cycle requires darkness.",
+   "It is a C₃ plant; malic acid accumulates at night because cellular respiration stops in the dark."
+  ],
+  "answer": 0,
+  "explanation": "Opening stomata only at night, when it is cooler and less water evaporates, and building up malic acid overnight are signs of CAM. During the day the acid releases CO₂ internally, and the Calvin cycle runs using ATP and NADPH from the light reactions."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Net photosynthesis rates of a C₃ plant and a C₄ plant were measured at two temperatures in normal air.\n\nPlant | At 25 °C | At 40 °C\nC₃ | 22 | 9\nC₄ | 20 | 24\n(Net photosynthesis in µmol CO₂ m⁻² s⁻¹)\n\nAt higher temperatures, rubisco binds O₂ instead of CO₂ more often, a wasteful process called photorespiration. Which explanation best accounts for the data at 40 °C?",
+  "choices": [
+   "The C₄ plant lacks rubisco, so it cannot carry out photorespiration at any temperature.",
+   "The C₃ plant opens its stomata wider at 40 °C, which increases the CO₂ available to rubisco.",
+   "The C₄ plant first fixes CO₂ with a different enzyme and concentrates it around rubisco in bundle-sheath cells, reducing photorespiration.",
+   "The C₄ plant carries out the light reactions at night, which prevents heat damage to its thylakoids."
+  ],
+  "answer": 2,
+  "explanation": "C₄ plants fix CO₂ into four-carbon acids in mesophyll cells and release it at high concentration near rubisco in bundle-sheath cells, so rubisco binds O₂ less often; their net rate stays high at 40 °C while the C₃ plant's falls by more than half. C₄ plants still use rubisco in the Calvin cycle."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Bromothymol blue (BTB) is blue in neutral solution and turns yellow when CO₂ dissolves in it, forming carbonic acid. Two tubes contain yellow BTB solution and a sprig of the aquatic plant Elodea. One tube is placed in bright light and the other in darkness. After two hours, the solution in the lighted tube is blue, and the solution in the dark tube is still yellow. Which statement best explains the color change in the lighted tube?",
+  "choices": [
+   "In the light, the plant stopped cellular respiration and released O₂ that turned the solution blue.",
+   "In the light, the plant removed CO₂ by photosynthesis faster than it released CO₂ by cellular respiration.",
+   "In the light, the BTB was broken down by light energy and lost its yellow color.",
+   "In the light, the plant released CO₂ by photosynthesis, which neutralized the carbonic acid."
+  ],
+  "answer": 1,
+  "explanation": "Photosynthesis uses CO₂; in bright light it outpaces respiration, so dissolved CO₂ and carbonic acid decrease and BTB returns to blue. In the dark only respiration occurs, so CO₂ is not removed."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In the mitochondrial electron transport chain, electrons from NADH pass through a series of carriers, each with a greater attraction for electrons than the one before, and finally to O₂. Which statement best describes how this arrangement allows ATP to be produced?",
+  "choices": [
+   "Electrons gain free energy as they move to carriers with greater attraction for electrons, and this energy is used to attach phosphate to ADP at each carrier.",
+   "Each carrier hydrolyzes ATP to pass electrons to the next carrier, so the chain uses less ATP than it produces.",
+   "O₂ donates electrons to the first carrier, and the electrons then travel back to NADH, pumping H⁺ into the matrix.",
+   "Electrons release free energy in small steps as they move to carriers with greater attraction for electrons, and some complexes use this energy to pump H⁺ into the intermembrane space."
+  ],
+  "answer": 3,
+  "explanation": "Electrons fall stepwise to lower energy as they move toward the most electronegative acceptor, O₂. The energy released is used to pump H⁺ out of the matrix, and the resulting gradient powers ATP synthase (chemiosmosis)."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Some soil bacteria can use nitrate (NO₃⁻) instead of O₂ as the final electron acceptor of their electron transport chain when O₂ is absent. Nitrate has a weaker attraction for electrons than O₂ does. Compared with the same bacteria respiring aerobically, how would ATP production per glucose be expected to change when they use nitrate?",
+  "choices": [
+   "It would decrease, because less free energy is released as electrons pass to nitrate, so fewer H⁺ are pumped across the membrane.",
+   "It would increase, because nitrate accepts more electrons per molecule than O₂, so more H⁺ are pumped across the membrane.",
+   "It would fall to zero, because only O₂ can accept electrons from an electron transport chain.",
+   "It would not change, because all ATP made from glucose is produced by substrate-level phosphorylation in glycolysis."
+  ],
+  "answer": 0,
+  "explanation": "The energy available from electron transport depends on the difference in electron attraction between the donor (NADH) and the final acceptor. A weaker acceptor than O₂ releases less energy, supporting a smaller H⁺ gradient and less ATP; anaerobic respiration does still make ATP by chemiosmosis."
  }
 ]

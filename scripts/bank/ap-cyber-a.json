@@ -36,7 +36,7 @@
   "passage": "A small credit union keeps the risk register below. Likelihood (L) and impact (I) are each rated from 1 (lowest) to 5 (highest). Risk score = L × I. Scores of 15 or more are rated High, 8–14 Medium, and 7 or less Low.\n\nID | Risk | L | I\nR1 | Ransomware encrypts the shared file server | 4 | 5\nR2 | Unencrypted laptop with member records is lost | 3 | 4\nR3 | Public website is defaced | 3 | 2\nR4 | Insider deletes payroll records | 2 | 5\nR5 | Power outage takes the server room offline | 2 | 3\nR6 | Phishing email steals staff credentials | 5 | 3",
   "stem": "A manager proposes funding controls only for risks rated High and ignoring all others. Which concern about this plan is best supported by the register?",
   "choices": [
-   "R6 is rated High only because phishing is so common, so its score overstates how much it actually matters.",
+   "R6 is rated High only because phishing is very common, which means its score overstates how much it actually matters.",
    "R1 and R2 involve different assets, so their scores cannot be compared on the same scale.",
    "R4 could cause maximum damage even though its score is only Medium, so ranking by score alone may underweight it.",
    "R3 and R5 have equal scores, so the register cannot rank them and both must be treated as High."
@@ -449,7 +449,7 @@
   "stem": "Network monitoring shows that 40 unrelated home computers on an internet provider's network contact the same unusual domain every few minutes. Later, all 40 send floods of traffic to a single gaming website at the same moment. What best explains this pattern?",
   "choices": [
    "A worm is scanning the provider's network for open ports",
-   "The gaming website pushed a large update to its players",
+   "The gaming website pushed a large game update to all of its registered players",
    "The computers share a misconfigured home router model",
    "The computers are infected bots controlled as part of a botnet"
   ],
@@ -477,7 +477,7 @@
   "stem": "A school keeps three copies of its data, on two kinds of storage, with one copy offline and disconnected from the network. Why is the offline copy especially important against ransomware?",
   "choices": [
    "Ransomware can encrypt any backups it can reach over the network, but not a copy that is disconnected",
-   "An offline copy prevents ransomware from infecting the school's computers in the first place",
+   "An offline copy prevents ransomware from ever infecting the school's computers and servers in the first place",
    "An offline copy allows the school to pay a smaller ransom",
    "Offline storage compresses files so that they cannot be read by malware"
   ],
@@ -506,7 +506,7 @@
   "choices": [
    "V2, because it is exposed to the internet and is being actively exploited",
    "V1, because test servers are often forgotten and left unmonitored",
-   "V3, because printers are rarely patched and are easy targets",
+   "V3, because printers are rarely patched and are often the easiest targets on an office network",
    "V1, because it has the highest severity score"
   ],
   "answer": 0,
@@ -829,7 +829,7 @@
   "passage": "An employee at Northfield School District forwards this message to the help desk. The help desk views its full headers.\n\nFrom: \"Northfield Payroll\" <payroll@northfie1d-hr.com>\nReply-To: payroll.update@freemail-box.net\nTo: j.rivera@northfield.edu\nSubject: ACTION REQUIRED: Confirm direct deposit by 5 PM today\nAuthentication-Results: spf=pass (sender IP 203.0.113.77 is permitted by northfie1d-hr.com); dkim=pass (d=northfie1d-hr.com); dmarc=pass\n\nBody: \"Your next paycheck will be held unless you confirm your bank details today. Click here: https://payroll.northfield.edu/confirm\"\nWhen the employee hovers over the link, the status bar shows: http://northfield.edu.account-verify.co/confirm",
   "stem": "A staff member argues that the message must be safe because SPF, DKIM, and DMARC all passed. Which response is most accurate?",
   "choices": [
-   "The checks would have failed if the message were phishing, so the staff member is correct that it is safe.",
+   "The checks would all have failed if the message were phishing, so the staff member is correct that the message is safe to act on.",
    "The checks show the message was encrypted in transit, so only the intended recipient could have read or changed its contents.",
    "The checks only show that the mail came from servers authorized by northfie1d-hr.com; they say nothing about whether that domain is trustworthy.",
    "The checks show the mail came from the district's own mail servers, so the only danger is the link inside the message body."
@@ -841,7 +841,7 @@
   "exam_type": "AP_CYBER",
   "section": "mcq",
   "difficulty": 2,
-  "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it opens.\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
+  "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it is opened from the outside (people leave through separate exit doors).\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
   "stem": "Which entries most strongly suggest that a badge has been cloned or is being shared?",
   "choices": [
    "Badge 2217 at A-Main at 08:02 and at B-Main at 08:05",
@@ -856,7 +856,7 @@
   "exam_type": "AP_CYBER",
   "section": "mcq",
   "difficulty": 3,
-  "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it opens.\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
+  "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it is opened from the outside (people leave through separate exit doors).\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
   "stem": "What most likely happened at the server-room door between 12:30 and 12:40?",
   "choices": [
    "L. Chen swiped three times because the door lock jammed, setting off the held-open alarm",
@@ -871,7 +871,7 @@
   "exam_type": "AP_CYBER",
   "section": "mcq",
   "difficulty": 2,
-  "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it opens.\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
+  "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it is opened from the outside (people leave through separate exit doors).\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
   "stem": "The 19:47 entry reveals a weakness in which process, and which fix addresses it best?",
   "choices": [
    "Offboarding; have HR terminations automatically disable the person's badge and accounts the same day",
@@ -1117,7 +1117,7 @@
   "difficulty": 1,
   "stem": "An investigator finds printed customer lists and old employee schedules in a clinic's outdoor recycling bin. Which control best addresses this risk?",
   "choices": [
-   "A requirement that staff use stronger passwords on their workstations",
+   "A requirement that all clinic staff use longer and stronger passwords on their workstations",
    "Locked shred bins and cross-cut shredding of paper that contains sensitive information",
    "Security cameras pointed at the clinic's front entrance",
    "A firewall rule blocking access to the clinic's customer database from outside"
@@ -1202,7 +1202,7 @@
   "stem": "Which password policy best reflects current guidance for user passwords?",
   "choices": [
    "Require at least 15 characters, allow passphrases, and block passwords found in breach lists; require a change only when compromise is suspected",
-   "Require exactly 8 characters with one uppercase letter, one number, and one symbol, and force a change every 30 days",
+   "Require exactly 8 characters with at least one uppercase letter, one number, and one symbol, and force every user to change it every 30 days",
    "Require at least 6 characters, and let users store passwords in a shared spreadsheet so that they are not forgotten",
    "Require at least 8 characters with mixed character types and force a change every week, so that stolen passwords expire quickly"
   ],
@@ -1288,7 +1288,7 @@
    "Employees who are well rested are less likely to make mistakes or click on phishing emails",
    "Fraud that needs one person's constant attention is likely to surface while a coworker does the job",
    "It reduces the number of active user accounts that auditors must review each quarter",
-   "It prevents any single employee from approving a wire transfer without a second signature"
+   "It prevents any single employee from approving a wire transfer without a second signature from a manager"
   ],
   "answer": 1,
   "explanation": "Mandatory vacation is a detective control: a fraud scheme that needs constant concealment tends to be noticed by the substitute. It does not split approval authority, which is what separation of duties does."
@@ -1440,7 +1440,7 @@
   "stem": "An employee receives an email from a coworker's real company account: \"Here's the updated budget—please review by noon.\" The link opens a page with the company logo asking for her email password. The coworker is on vacation. Which clue most strongly indicates a phishing attempt?",
   "choices": [
    "The page shows the company logo, which only the IT department is allowed to publish",
-   "The email was sent from inside the company rather than from an outside domain",
+   "The email was sent from inside the company rather than from an outside domain that could be spoofed",
    "The message mentions a budget deadline, which is a common topic in workplace email",
    "Opening a shared file should not require typing her password into an unfamiliar sign-in page"
   ],
@@ -1643,7 +1643,7 @@
    "Disable direct SSH logins for the root account only",
    "Move the SSH service from port 22 to port 2222",
    "Disable password logins for SSH and require key-based authentication",
-   "Keep the authentication logs for one year instead of 90 days"
+   "Keep the authentication logs for one year instead of 90 days so that attacks can be studied"
   ],
   "answer": 2,
   "explanation": "With password authentication disabled, no amount of guessing can succeed, while administrators like mchen keep using keys. Blocking root alone would not have helped because the attacker got in as deploy, and changing the port only reduces noise from scanners."
@@ -1717,7 +1717,7 @@
   "choices": [
    "It uses port 873, which is not able to carry sensitive files or documents",
    "It happened on a weekend night, when attackers are generally less active",
-   "Its bytes received are almost equal to the 14.2 GB flow's bytes received",
+   "Its bytes received are almost exactly equal to the 14.2 GB flow's bytes received, so the two cancel out",
    "It goes to the internal backup server at the scheduled time and is a normal size"
   ],
   "answer": 3,
@@ -1761,7 +1761,7 @@
   "stem": "To cut analyst workload, the district raises the IDS sensitivity threshold. Over the next week, total alerts fall to 100, and 30 of them match real attack events. Assume 50 real attack events occur again. Which statement correctly describes the trade-off?",
   "choices": [
    "30% of alerts are now real, but the number of attacks missed doubles from 10 to 20",
-   "8% of alerts are still real, but the number of attacks missed falls to 0",
+   "8% of alerts are still real, but because the threshold changed, the number of attacks missed falls to 0",
    "70% of alerts are now real, and the number of attacks missed falls to 5",
    "30% of alerts are now real, and the number of attacks missed stays at 10"
   ],
@@ -1775,8 +1775,8 @@
   "passage": "A consultant performs a wireless survey of a high school and reports these networks.\n\nSSID         | Security         | How users authenticate                  | Notes\nNHS-Staff    | WPA2-Enterprise  | 802.1X with each user's own account     | School-owned access points\nNHS-Guest    | Open             | Web page asking users to accept terms   | On the same network segment as staff printers and the attendance server\nNHS-Labs     | WEP              | One shared key                          | Used by older science-lab sensors\nNHS-Staff    | Open             | None                                    | Seen only in the cafeteria; hardware address not in the school's access-point inventory",
   "stem": "Which finding most likely indicates an evil-twin (rogue) access point?",
   "choices": [
-   "The \"NHS-Labs\" network that uses WEP",
-   "The \"NHS-Guest\" network with a terms-of-use page",
+   "The \"NHS-Labs\" network that uses WEP with one shared key",
+   "The open \"NHS-Guest\" network with a terms-of-use page",
    "The open \"NHS-Staff\" network seen only in the cafeteria",
    "The \"NHS-Staff\" network that uses WPA2-Enterprise"
   ],
@@ -1866,7 +1866,7 @@
   "choices": [
    "Telnet cannot be used to manage most routers manufactured after 2010",
    "Telnet sends credentials and commands in plaintext that anyone capturing traffic can read",
-   "SSH allows many more administrators to be logged in to a router at the same time",
+   "SSH allows many more administrators to be logged in to a single router at the same time without conflicts",
    "SSH sends data faster because it does not need to authenticate each user session"
   ],
   "answer": 1,
@@ -1879,7 +1879,7 @@
   "stem": "A packet capture taken on a school network shows the following exchange to a server on TCP port 21:\n\nUSER webadmin\n331 Password required\nPASS Summer2026!\n230 Login successful\n\nWhat does this capture reveal?",
   "choices": [
    "A file-transfer service is sending credentials unencrypted, exposing the password",
-   "The administrator account has been locked out after too many attempts",
+   "The administrator account has been locked out by the server after too many failed attempts",
    "An attacker is guessing passwords against the web server",
    "The server is using encryption correctly, since the password was accepted"
   ],
@@ -1908,7 +1908,7 @@
   "choices": [
    "Turn off all switch monitoring so that SNMP is no longer needed on the network",
    "Upgrade to SNMPv3 with authentication and encryption, limited to the monitoring server",
-   "Move SNMP to a different port number while leaving the rest unchanged",
+   "Move SNMP to a different, nonstandard port number while leaving the rest of the setup unchanged",
    "Keep SNMPv1 but change the community string from \"public\" to \"private\""
   ],
   "answer": 1,
@@ -2149,7 +2149,7 @@
    "Move the smart devices to a separate VLAN that cannot reach employee systems",
    "Give each smart device a stronger Wi-Fi password than the laptops use",
    "Turn off the smart devices every night",
-   "Install antivirus software on the finance server only"
+   "Install antivirus software on the finance server only, since it holds the most sensitive data"
   ],
   "answer": 0,
   "explanation": "IoT devices are often hard to patch; segmenting them limits what an attacker who compromises one can reach. Turning them off at night still leaves them on the shared network during the day."
@@ -2314,7 +2314,7 @@
   "difficulty": 2,
   "stem": "A coffee shop owner says her Wi-Fi is secure because she hid the network name (SSID) and allowed only approved device MAC addresses. Why is this reasoning flawed?",
   "choices": [
-   "Hiding the SSID makes the network broadcast its password to nearby devices",
+   "Hiding the SSID makes the router broadcast the network password to all nearby devices that search for it",
    "Hidden names leak in device traffic, and allowed MAC addresses can be observed and copied",
    "Hidden networks automatically turn off encryption so that devices can find them",
    "MAC filtering works only on wired devices, so wireless devices are never checked"
@@ -2329,7 +2329,7 @@
   "stem": "A company of 200 employees protects its Wi-Fi with WPA2-Personal and one shared passphrase. When employees leave, IT must change the passphrase on every device. Which change solves this problem best?",
   "choices": [
    "Switch to an open network with a captive portal that asks for each user's name",
-   "Write the passphrase on a sign in the break room so that it is easy to update",
+   "Write the passphrase on a sign in the break room so that it is easy to update whenever someone leaves",
    "Keep WPA2-Personal but change the shared passphrase every week",
    "Use WPA2/WPA3-Enterprise (802.1X) so each employee signs in with an individual account"
   ],
@@ -2428,7 +2428,7 @@
   "choices": [
    "Encryption hid the session contents, so the IDS's content signatures had nothing to match",
    "HTTPS traffic travels on a port that network IDS sensors are unable to monitor",
-   "The malware ran only during business hours, when IDS sensors are paused",
+   "The malware ran only during business hours, when the IDS sensors are paused to reduce load on the network",
    "The IDS was overwhelmed by false positives and automatically deleted older alerts"
   ],
   "answer": 0,
@@ -2611,7 +2611,7 @@
   "choices": [
    "Move rule 3 above rule 1",
    "Delete rule 3 so that the default deny no longer applies",
-   "Change rule 1 to allow any source on TCP 22",
+   "Change rule 1 to allow any source on TCP 22, then keep rule 2 as a backup",
    "Swap rules 1 and 2 so that the IT allow rule is checked first"
   ],
   "answer": 3,
@@ -2624,7 +2624,7 @@
   "stem": "A web-proxy log for workstation WS-31 shows the following for three days in a row (staff at this firm use only web browsers):\n\n02:00:04  POST  https://paste-share.example/upload   user-agent: curl/8.4   18 KB\n02:00:05  POST  https://paste-share.example/upload   user-agent: curl/8.4   20 KB\n02:00:05  POST  https://paste-share.example/upload   user-agent: curl/8.4   19 KB\n\nWhat is the most likely interpretation?",
   "choices": [
    "A script is automatically uploading data to a paste site each night, suggesting exfiltration",
-   "The proxy is mislabeling ordinary web page downloads as uploads",
+   "The proxy is mislabeling ordinary web page downloads as uploads because of a logging bug in its software",
    "The web browser is automatically uploading its crash reports to the browser vendor",
    "An employee is posting code snippets to a sharing site while working late each night"
   ],

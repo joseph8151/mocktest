@@ -1990,11 +1990,11 @@
   "stem": "What are all solutions of 2cos²x − cos x − 1 = 0 on the interval [0, 2π)?",
   "choices": [
    "x = π, π/3, and 5π/3",
-   "x = 0, 2π/3, and 4π/3",
    "x = 2π/3 and 4π/3 only",
-   "x = 0 and π only"
+   "x = 0 and π only",
+   "x = 0, 2π/3, and 4π/3"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Factoring gives (2cos x + 1)(cos x − 1) = 0, so cos x = −1/2 or cos x = 1. Then x = 2π/3, 4π/3, or 0. Sign errors in the factoring lead to cos x = 1/2 or −1."
  },
  {
@@ -2101,12 +2101,12 @@
   "difficulty": 1,
   "stem": "A point has polar coordinates (r, θ) = (4, 5π/6). What are its rectangular coordinates?",
   "choices": [
-   "(2, −2√3)",
    "(−2√3, 2)",
+   "(2, −2√3)",
    "(−2, 2√3)",
    "(2√3, −2)"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "x = r cos θ = 4(−√3/2) = −2√3 and y = r sin θ = 4(1/2) = 2. The point is in Quadrant II."
  },
  {
@@ -2203,10 +2203,10 @@
   "choices": [
    "3π/2 < x < 2π",
    "π/2 < x < π",
-   "0 < x < π/2",
-   "π < x < 3π/2"
+   "π < x < 3π/2",
+   "0 < x < π/2"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "cos x increases from its minimum at x = π to its maximum at x = 2π. The graph is concave up where it lies below the midline (cos x < 0), which on (π, 2π) is π < x < 3π/2. On (3π/2, 2π) it is increasing but concave down."
  },
  {
@@ -2229,12 +2229,12 @@
   "difficulty": 2,
   "stem": "The terminal ray of an angle of −13π/6 radians in standard position intersects the unit circle at point P. What are the coordinates of P?",
   "choices": [
-   "(√3/2, −1/2)",
    "(√3/2, 1/2)",
+   "(√3/2, −1/2)",
    "(1/2, −√3/2)",
    "(−√3/2, −1/2)"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "−13π/6 = −2π − π/6, which is coterminal with −π/6. So P = (cos(−π/6), sin(−π/6)) = (√3/2, −1/2)."
  },
  {
@@ -2286,11 +2286,11 @@
   "stem": "What is the range of y = 2sec x + 1?",
   "choices": [
    "−1 ≤ y ≤ 3",
-   "y ≤ −1 or y ≥ 3",
    "y ≤ −2 or y ≥ 2",
-   "y ≤ 1 or y ≥ 3"
+   "y ≤ 1 or y ≥ 3",
+   "y ≤ −1 or y ≥ 3"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "sec x takes values ≤ −1 or ≥ 1. Multiplying by 2 gives values ≤ −2 or ≥ 2, and adding 1 gives y ≤ −1 or y ≥ 3. The interval −1 ≤ y ≤ 3 is the range of 2cos x + 1, not 2sec x + 1."
  },
  {
@@ -2328,11 +2328,11 @@
   "stem": "Which of the following is the complex number −2 + 2i written in polar form?",
   "choices": [
    "2√2(cos(π/4) + i sin(π/4))",
+   "2√2(cos(3π/4) + i sin(3π/4))",
    "2(cos(3π/4) + i sin(3π/4))",
-   "2√2(cos(5π/4) + i sin(5π/4))",
-   "2√2(cos(3π/4) + i sin(3π/4))"
+   "2√2(cos(5π/4) + i sin(5π/4))"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "The modulus is √((−2)² + 2²) = 2√2. The point (−2, 2) is in Quadrant II with reference angle π/4, so the argument is 3π/4."
  },
  {
@@ -2371,10 +2371,10 @@
   "choices": [
    "5, at θ = π/2",
    "3, at θ = 0",
-   "5, at θ = 3π/2",
-   "1, at θ = π/2"
+   "1, at θ = π/2",
+   "5, at θ = 3π/2"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Since −1 ≤ sin θ ≤ 1, r ranges from 1 to 5 and is never negative, so the distance |r| is greatest, 5, when sin θ = −1, at θ = 3π/2. At θ = π/2 the distance is smallest, 1."
  },
  {
@@ -2383,12 +2383,12 @@
   "difficulty": 3,
   "stem": "Which of the following describes the graph of the polar equation r = 2sec θ?",
   "choices": [
-   "The horizontal line y = 2",
    "The vertical line x = 2",
+   "The horizontal line y = 2",
    "A circle with center (1, 0) and radius 1",
    "A circle with center (0, 0) and radius 2"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "r = 2/cos θ means r cos θ = 2, and r cos θ = x. So the graph is the vertical line x = 2. The equation r = 2cos θ, not r = 2sec θ, gives the circle centered at (1, 0)."
  },
  {
@@ -2454,12 +2454,12 @@
   "difficulty": 1,
   "stem": "Which of the following points is a maximum point of the graph of y = 2cos(x − π/3)?",
   "choices": [
-   "(π/3, 2)",
    "(−π/3, 2)",
+   "(π/3, 2)",
    "(0, 2)",
    "(π/3, 1)"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "cos u has a maximum of 1 when u = 0, so the maximum of 2cos(x − π/3) is 2, at x − π/3 = 0, or x = π/3. The minus sign shifts the cosine graph right."
  },
  {
@@ -2483,11 +2483,11 @@
   "stem": "Point A is on the unit circle at angle θ in standard position. Point B is on the unit circle at angle θ + π/2. Which of the following gives the coordinates of B in terms of θ?",
   "choices": [
    "(sin θ, −cos θ)",
-   "(−sin θ, cos θ)",
    "(cos θ, −sin θ)",
+   "(−sin θ, cos θ)",
    "(−cos θ, sin θ)"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "B = (cos(θ + π/2), sin(θ + π/2)). By the sum identities, cos(θ + π/2) = −sin θ and sin(θ + π/2) = cos θ, so B = (−sin θ, cos θ). This is a counterclockwise quarter-turn of A."
  },
  {
@@ -2517,5 +2517,47 @@
   ],
   "answer": 0,
   "explanation": "The midline is (15 + 9)/2 = 12 and the amplitude is 3. With period 365, b = 2π/365. A cosine shifted right 172 days has its maximum at d = 172. The sine version would be at the midline, not the maximum, on day 172."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "What is the exact value of tan(arcsin(−2/3))?",
+  "choices": [
+   "−√5/2",
+   "−2√5/5",
+   "−2/3",
+   "2√5/5"
+  ],
+  "answer": 1,
+  "explanation": "Let θ = arcsin(−2/3), so θ is in [−π/2, 0) with sin θ = −2/3 and cos θ = √(1 − 4/9) = √5/3 (positive). Then tan θ = (−2/3)/(√5/3) = −2/√5 = −2√5/5. Inverting the ratio gives −√5/2."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "What are all solutions of sin(2x) = sin x on the interval [0, 2π)?",
+  "choices": [
+   "x = π/3 and 5π/3 only",
+   "x = 0, π/3, π, and 5π/3",
+   "x = 0 and π only",
+   "x = 0, π/6, π, and 5π/6"
+  ],
+  "answer": 1,
+  "explanation": "sin(2x) = 2sin x cos x, so 2sin x cos x − sin x = sin x(2cos x − 1) = 0. Then sin x = 0 (x = 0, π) or cos x = 1/2 (x = π/3, 5π/3). Dividing both sides by sin x loses the solutions 0 and π."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "If sec θ = −3 and π < θ < 3π/2, what is the value of csc θ?",
+  "choices": [
+   "−3/2",
+   "−3√2/4",
+   "−2√2/3",
+   "3√2/4"
+  ],
+  "answer": 1,
+  "explanation": "cos θ = −1/3, so sin θ = −√(1 − 1/9) = −2√2/3 in Quadrant III. Then csc θ = −3/(2√2) = −3√2/4. Reporting sin θ instead of its reciprocal gives −2√2/3."
  }
 ]
