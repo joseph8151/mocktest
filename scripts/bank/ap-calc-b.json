@@ -537,12 +537,12 @@
   "difficulty": 2,
   "stem": "Air is pumped into a spherical balloon so that its volume increases at a constant rate of 20 cubic centimeters per second. How fast, in centimeters per second, is the radius increasing at the instant the volume is 500 cubic centimeters? (The volume of a sphere is V = (4/3)πr³.)",
   "choices": [
-   "0.040",
    "0.066",
    "0.197",
+   "0.263",
    "0.323"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "At V = 500, r = (375/π)^(1/3) ≈ 4.924 cm. Since dV/dt = 4πr²·dr/dt, dr/dt = 20/(4πr²) ≈ 0.066 cm/s. Differentiating (4/3)πr³ as (4/3)πr² (losing the factor 3) gives 0.197."
  },
  {
@@ -579,12 +579,12 @@
   "difficulty": 2,
   "stem": "Let g(x) = ln(1 + 3x). The line tangent to the graph of g at x = 1 is used to approximate g(1.2). Which of the following gives the approximation and correctly describes it?",
   "choices": [
+   "1.536, an overestimate",
    "1.536, an underestimate",
    "1.526, an overestimate",
-   "1.526, an underestimate",
-   "1.536, an overestimate"
+   "1.526, an underestimate"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "L(x) = ln 4 + (3/4)(x − 1), so L(1.2) ≈ 1.536. Because g″(x) = −9/(1 + 3x)² < 0, the graph is concave down and lies below its tangent line, so the approximation is an overestimate (the actual value is 1.526)."
  },
  {
@@ -775,12 +775,12 @@
   "difficulty": 2,
   "stem": "The derivative of a function f is f′(x) = cos x + 0.3x. On which of the following intervals within (0, 6) is the graph of f concave down?",
   "choices": [
+   "(0.305, 2.837)",
    "(2.837, 6)",
    "(1.266, 5.017)",
-   "(0, 0.305)",
-   "(0.305, 2.837)"
+   "(0, 0.305)"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "f is concave down where f″(x) = −sin x + 0.3 < 0, that is, where sin x > 0.3: 0.305 < x < 2.837. Solving cos x = 0.3 instead mixes up f′ and f″."
  },
  {
@@ -889,12 +889,12 @@
   "difficulty": 3,
   "stem": "Suppose that r″(t) < 0 for 0 < t < 12. Let T be the trapezoidal-sum approximation of ∫₀¹² r(t) dt using the subintervals in the table. Which of the following is true?",
   "choices": [
+   "T is less than ∫₀¹² r(t) dt, because the graph of r is concave down.",
    "T is greater than ∫₀¹² r(t) dt, because the graph of r is concave down.",
    "T is less than ∫₀¹² r(t) dt, because r is decreasing on part of the interval.",
-   "T equals ∫₀¹² r(t) dt, because trapezoids are exact for differentiable functions.",
-   "T is less than ∫₀¹² r(t) dt, because the graph of r is concave down."
+   "T equals ∫₀¹² r(t) dt, because trapezoids are exact for differentiable functions."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "When a graph is concave down, each chord lies below the curve, so each trapezoid misses some area and T underestimates the integral. Whether r increases or decreases does not decide the direction of the error for trapezoids.",
   "passage": "Water flows into a tank at a rate of r(t) liters per minute, where r is a differentiable function of time t in minutes. Selected values of r(t) are shown.\n\nt (minutes):        0     2     5     9     12\nr(t) (liters/min):  4.2   5.0   6.1   5.5   3.8"
  },
