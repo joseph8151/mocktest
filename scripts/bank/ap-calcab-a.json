@@ -820,5 +820,734 @@
   ],
   "answer": 3,
   "explanation": "Derivatives of cos x repeat every 4 steps: −sin x, −cos x, sin x, cos x. Since 23 = 4·5 + 3, the 23rd derivative equals the 3rd, which is sin x."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "The temperature of a cup of coffee, in degrees Celsius, is modeled by a differentiable function T of time t, in minutes, after the coffee is poured. Which of the following is the best interpretation of the statement T′(10) = −1.8?",
+  "choices": [
+   "During the first 10 minutes, the temperature of the coffee decreases by 1.8 degrees Celsius.",
+   "At t = 10 minutes, the temperature of the coffee is −1.8 degrees Celsius.",
+   "At t = 10 minutes, the temperature of the coffee is decreasing at a rate of 1.8 degrees Celsius per minute.",
+   "For every minute after t = 10, the temperature of the coffee drops by exactly 1.8 degrees Celsius."
+  ],
+  "answer": 2,
+  "explanation": "A derivative value is an instantaneous rate of change at one moment, with units of output per input (degrees per minute); the negative sign means decreasing. It is not a total change over an interval, not the temperature itself, and does not describe the rate at other times."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "At what times t is the particle at rest?",
+  "choices": [
+   "t = 2 only",
+   "t = 0 and t = 3",
+   "t = 0, t = 1, and t = 3",
+   "t = 1 and t = 3"
+  ],
+  "answer": 3,
+  "explanation": "The particle is at rest when v(t) = x′(t) = 3t² − 12t + 9 = 3(t − 1)(t − 3) = 0, so at t = 1 and t = 3. The times t = 0 and t = 3 are where the position is 0, not the velocity.",
+  "passage": "A particle moves along the x-axis so that its position at time t ≥ 0 is given by x(t) = t³ − 6t² + 9t."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "For which values of t is the speed of the particle increasing?",
+  "choices": [
+   "t > 2 only",
+   "1 < t < 3 only",
+   "1 < t < 2 and t > 3",
+   "0 < t < 1 and 2 < t < 3"
+  ],
+  "answer": 2,
+  "explanation": "Speed increases when velocity v(t) = 3(t − 1)(t − 3) and acceleration a(t) = 6(t − 2) have the same sign: both negative on 1 < t < 2 and both positive for t > 3. Acceleration alone being positive (t > 2) is not enough.",
+  "passage": "A particle moves along the x-axis so that its position at time t ≥ 0 is given by x(t) = t³ − 6t² + 9t."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is the total distance traveled by the particle over the time interval 0 ≤ t ≤ 4?",
+  "choices": [
+   "4",
+   "8",
+   "12",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "The particle changes direction at t = 1 and t = 3, with x(0) = 0, x(1) = 4, x(3) = 0, x(4) = 4. Total distance = 4 + 4 + 4 = 12, whereas x(4) − x(0) = 4 is only the displacement.",
+  "passage": "A particle moves along the x-axis so that its position at time t ≥ 0 is given by x(t) = t³ − 6t² + 9t."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The radius of a spherical balloon is increasing at a constant rate of 2 centimeters per second. At the instant when the radius is 3 centimeters, at what rate is the volume of the balloon increasing, in cubic centimeters per second?",
+  "choices": [
+   "36π",
+   "48π",
+   "72π",
+   "144π"
+  ],
+  "answer": 2,
+  "explanation": "V = (4/3)πr³ gives dV/dt = 4πr²·dr/dt = 4π(9)(2) = 72π. Forgetting to multiply by dr/dt gives 36π."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "A 13-foot ladder leans against a vertical wall. The bottom of the ladder is pulled away from the wall along level ground at 2 feet per second. How fast is the top of the ladder sliding down the wall when the bottom of the ladder is 5 feet from the wall?",
+  "choices": [
+   "5/12 feet per second",
+   "5/6 feet per second",
+   "24/5 feet per second",
+   "2 feet per second"
+  ],
+  "answer": 1,
+  "explanation": "With x² + y² = 169, 2x·dx/dt + 2y·dy/dt = 0. When x = 5, y = 12, so 5(2) + 12·dy/dt = 0 and dy/dt = −5/6; the top slides down at 5/6 ft/s. Inverting the ratio of the legs gives 24/5."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "Water is poured into a conical tank, vertex down, at a rate of 8π cubic feet per minute. The tank has height 10 feet and top radius 5 feet. How fast is the water level rising when the water is 4 feet deep? (The volume of a cone is V = (1/3)πr²h.)",
+  "choices": [
+   "1/2 foot per minute",
+   "2/3 foot per minute",
+   "2 feet per minute",
+   "6 feet per minute"
+  ],
+  "answer": 2,
+  "explanation": "By similar triangles r = h/2, so V = πh³/12 and dV/dt = (πh²/4)·dh/dt. At h = 4: 8π = 4π·dh/dt, so dh/dt = 2 ft/min. Treating r as a constant instead of a function of h gives a wrong value such as 6."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "A person 6 feet tall walks directly away from a 15-foot-tall streetlight at 3 feet per second. At what rate is the tip of the person's shadow moving away from the base of the streetlight?",
+  "choices": [
+   "15/2 feet per second",
+   "5 feet per second",
+   "2 feet per second",
+   "3 feet per second"
+  ],
+  "answer": 1,
+  "explanation": "If x is the person's distance from the light and s the shadow length, similar triangles give s/6 = (x + s)/15, so s = 2x/3. The tip is at x + s = 5x/3, which changes at (5/3)(3) = 5 ft/s; 2 ft/s is the rate the shadow lengthens."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "Using the line tangent to the graph of f(x) = √x at x = 16, what is the approximation of √16.4?",
+  "choices": [
+   "4.025",
+   "4.05",
+   "4.1",
+   "4.2"
+  ],
+  "answer": 1,
+  "explanation": "f′(x) = 1/(2√x), so f′(16) = 1/8 and √16.4 ≈ 4 + (1/8)(0.4) = 4.05. Using 1/16 as the slope gives 4.025."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "The function f is twice differentiable with f(2) = 5, f′(2) = −3, and f″(x) > 0 for all x. The line tangent to the graph of f at x = 2 is used to approximate f(1.9). Which of the following is true?",
+  "choices": [
+   "The approximation is 5.3, and it is an overestimate.",
+   "The approximation is 4.7, and it is an underestimate.",
+   "The approximation is 4.7, and it is an overestimate.",
+   "The approximation is 5.3, and it is an underestimate."
+  ],
+  "answer": 3,
+  "explanation": "L(1.9) = 5 + (−3)(1.9 − 2) = 5.3. Because f″ > 0, the graph is concave up and lies above its tangent lines, so the tangent-line value underestimates f(1.9)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "What is lim x→0 of (e^(3x) − 1)/sin x?",
+  "choices": [
+   "0",
+   "1",
+   "3",
+   "e³"
+  ],
+  "answer": 2,
+  "explanation": "Both numerator and denominator approach 0, so by L'Hospital's Rule the limit equals lim 3e^(3x)/cos x = 3/1 = 3."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is lim x→0 of (1 − cos(2x))/x²?",
+  "choices": [
+   "0",
+   "1/2",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "The form is 0/0. L'Hospital's Rule gives lim 2sin(2x)/(2x), still 0/0; applying it again gives lim 4cos(2x)/2 = 2. Stopping after one application and miscounting the chain-rule factors leads to 4 or 1/2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "The functions f and g are differentiable, with f(2) = 0, g(2) = 0, f′(2) = 6, and g′(2) = 4. What is lim x→2 of f(x)/(g(x) + x² − 4)?",
+  "choices": [
+   "0",
+   "3/4",
+   "1",
+   "3/2"
+  ],
+  "answer": 1,
+  "explanation": "Numerator and denominator both approach 0, so by L'Hospital's Rule the limit is f′(2)/(g′(2) + 2·2) = 6/8 = 3/4. Ignoring the derivative of x² − 4 gives 6/4 = 3/2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "A point moves along the curve y = x² so that its x-coordinate increases at a constant rate of 3 units per second. How fast is the y-coordinate changing when x = 2?",
+  "choices": [
+   "12 units per second",
+   "3 units per second",
+   "4 units per second",
+   "6 units per second"
+  ],
+  "answer": 0,
+  "explanation": "dy/dt = 2x·dx/dt = 2(2)(3) = 12 units per second. The value 4 is dy/dx at x = 2, which still must be multiplied by dx/dt."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "On which of the following intervals is the speed of the particle increasing?",
+  "choices": [
+   "1 < t < 2 and 5 < t < 6",
+   "0 < t < 2 only",
+   "4 < t < 6 only",
+   "1 < t < 4 and 5 < t < 6"
+  ],
+  "answer": 0,
+  "explanation": "Speed |v(t)| increases where velocity and acceleration (the slope of the graph) have the same sign: on 1 < t < 2 (both negative) and 5 < t < 6 (both positive). On 2 < t < 4 the acceleration is 0, so the speed is constant, and on 4 < t < 5 the velocity is negative but increasing, so the particle slows down.",
+  "passage": "A particle moves along a straight line. The graph of its velocity v(t), for 0 ≤ t ≤ 6, consists of three line segments, as shown.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"54.3\" y1=\"190.0\" x2=\"54.3\" y2=\"22.0\"/><line x1=\"94.8\" y1=\"190.0\" x2=\"94.8\" y2=\"22.0\"/><line x1=\"135.4\" y1=\"190.0\" x2=\"135.4\" y2=\"22.0\"/><line x1=\"176.0\" y1=\"190.0\" x2=\"176.0\" y2=\"22.0\"/><line x1=\"216.5\" y1=\"190.0\" x2=\"216.5\" y2=\"22.0\"/><line x1=\"257.1\" y1=\"190.0\" x2=\"257.1\" y2=\"22.0\"/><line x1=\"297.7\" y1=\"190.0\" x2=\"297.7\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"190.0\" x2=\"322.0\" y2=\"190.0\"/><line x1=\"34.0\" y1=\"162.0\" x2=\"322.0\" y2=\"162.0\"/><line x1=\"34.0\" y1=\"134.0\" x2=\"322.0\" y2=\"134.0\"/><line x1=\"34.0\" y1=\"106.0\" x2=\"322.0\" y2=\"106.0\"/><line x1=\"34.0\" y1=\"78.0\" x2=\"322.0\" y2=\"78.0\"/><line x1=\"34.0\" y1=\"50.0\" x2=\"322.0\" y2=\"50.0\"/><line x1=\"34.0\" y1=\"22.0\" x2=\"322.0\" y2=\"22.0\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"106.0\" x2=\"330.0\" y2=\"106.0\"/><polygon points=\"334.0,106.0 326.0,102.0 326.0,110.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"54.3\" y1=\"190.0\" x2=\"54.3\" y2=\"14.0\"/><polygon points=\"54.3,10.0 50.3,18.0 58.3,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"94.8\" y=\"122.0\" text-anchor=\"middle\">1</text><text x=\"135.4\" y=\"122.0\" text-anchor=\"middle\">2</text><text x=\"176.0\" y=\"122.0\" text-anchor=\"middle\">3</text><text x=\"216.5\" y=\"122.0\" text-anchor=\"middle\">4</text><text x=\"257.1\" y=\"122.0\" text-anchor=\"middle\">5</text><text x=\"297.7\" y=\"122.0\" text-anchor=\"middle\">6</text><text x=\"49.3\" y=\"195.0\" text-anchor=\"end\">-3</text><text x=\"49.3\" y=\"167.0\" text-anchor=\"end\">-2</text><text x=\"49.3\" y=\"139.0\" text-anchor=\"end\">-1</text><text x=\"49.3\" y=\"83.0\" text-anchor=\"end\">1</text><text x=\"49.3\" y=\"55.0\" text-anchor=\"end\">2</text><text x=\"49.3\" y=\"27.0\" text-anchor=\"end\">3</text><text x=\"49.3\" y=\"122.0\" text-anchor=\"end\">O</text><text x=\"332.0\" y=\"98.0\" font-style=\"italic\">t</text><text x=\"62.3\" y=\"20.0\" font-style=\"italic\">v</text></g><polyline points=\"54.3,50.0 135.4,162.0 216.5,162.0 297.7,50.0\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"54.3\" cy=\"50.0\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"297.7\" cy=\"50.0\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"269.3\" y=\"38.8\" text-anchor=\"end\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">v(t)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "At which times does the particle change direction?",
+  "choices": [
+   "t = 2 and t = 4",
+   "t = 1 only",
+   "t = 3 only",
+   "t = 1 and t = 5"
+  ],
+  "answer": 3,
+  "explanation": "The particle changes direction where v(t) changes sign: from positive to negative at t = 1 and from negative to positive at t = 5. At t = 2 and t = 4 the velocity graph has corners, which change the acceleration, not the direction.",
+  "passage": "A particle moves along a straight line. The graph of its velocity v(t), for 0 ≤ t ≤ 6, consists of three line segments, as shown.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"54.3\" y1=\"190.0\" x2=\"54.3\" y2=\"22.0\"/><line x1=\"94.8\" y1=\"190.0\" x2=\"94.8\" y2=\"22.0\"/><line x1=\"135.4\" y1=\"190.0\" x2=\"135.4\" y2=\"22.0\"/><line x1=\"176.0\" y1=\"190.0\" x2=\"176.0\" y2=\"22.0\"/><line x1=\"216.5\" y1=\"190.0\" x2=\"216.5\" y2=\"22.0\"/><line x1=\"257.1\" y1=\"190.0\" x2=\"257.1\" y2=\"22.0\"/><line x1=\"297.7\" y1=\"190.0\" x2=\"297.7\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"190.0\" x2=\"322.0\" y2=\"190.0\"/><line x1=\"34.0\" y1=\"162.0\" x2=\"322.0\" y2=\"162.0\"/><line x1=\"34.0\" y1=\"134.0\" x2=\"322.0\" y2=\"134.0\"/><line x1=\"34.0\" y1=\"106.0\" x2=\"322.0\" y2=\"106.0\"/><line x1=\"34.0\" y1=\"78.0\" x2=\"322.0\" y2=\"78.0\"/><line x1=\"34.0\" y1=\"50.0\" x2=\"322.0\" y2=\"50.0\"/><line x1=\"34.0\" y1=\"22.0\" x2=\"322.0\" y2=\"22.0\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"106.0\" x2=\"330.0\" y2=\"106.0\"/><polygon points=\"334.0,106.0 326.0,102.0 326.0,110.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"54.3\" y1=\"190.0\" x2=\"54.3\" y2=\"14.0\"/><polygon points=\"54.3,10.0 50.3,18.0 58.3,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"94.8\" y=\"122.0\" text-anchor=\"middle\">1</text><text x=\"135.4\" y=\"122.0\" text-anchor=\"middle\">2</text><text x=\"176.0\" y=\"122.0\" text-anchor=\"middle\">3</text><text x=\"216.5\" y=\"122.0\" text-anchor=\"middle\">4</text><text x=\"257.1\" y=\"122.0\" text-anchor=\"middle\">5</text><text x=\"297.7\" y=\"122.0\" text-anchor=\"middle\">6</text><text x=\"49.3\" y=\"195.0\" text-anchor=\"end\">-3</text><text x=\"49.3\" y=\"167.0\" text-anchor=\"end\">-2</text><text x=\"49.3\" y=\"139.0\" text-anchor=\"end\">-1</text><text x=\"49.3\" y=\"83.0\" text-anchor=\"end\">1</text><text x=\"49.3\" y=\"55.0\" text-anchor=\"end\">2</text><text x=\"49.3\" y=\"27.0\" text-anchor=\"end\">3</text><text x=\"49.3\" y=\"122.0\" text-anchor=\"end\">O</text><text x=\"332.0\" y=\"98.0\" font-style=\"italic\">t</text><text x=\"62.3\" y=\"20.0\" font-style=\"italic\">v</text></g><polyline points=\"54.3,50.0 135.4,162.0 216.5,162.0 297.7,50.0\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"54.3\" cy=\"50.0\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"297.7\" cy=\"50.0\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"269.3\" y=\"38.8\" text-anchor=\"end\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">v(t)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Water flows into a reservoir at a rate R(t), in liters per hour, where t is measured in hours. Which of the following is the best interpretation of R′(3) = −4?",
+  "choices": [
+   "At time t = 3 hours, the rate at which water flows into the reservoir is decreasing at 4 liters per hour per hour.",
+   "At time t = 3 hours, the amount of water in the reservoir is decreasing at 4 liters per hour.",
+   "During the first 3 hours, the rate of flow decreases by 4 liters per hour.",
+   "At time t = 3 hours, water is flowing out of the reservoir at 4 liters per hour."
+  ],
+  "answer": 0,
+  "explanation": "R is itself a rate, so R′ measures how fast that rate changes, in liters per hour per hour. A negative R′(3) says the inflow rate is decreasing at t = 3; it says nothing about the amount of water decreasing, since R(3) may still be positive."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "A particle moves along the x-axis with position x(t) = 2sin(πt) for t ≥ 0. Which of the following describes the motion of the particle at t = 1/3?",
+  "choices": [
+   "It is moving to the right and speeding up.",
+   "It is moving to the left and slowing down.",
+   "It is moving to the left and speeding up.",
+   "It is moving to the right and slowing down."
+  ],
+  "answer": 3,
+  "explanation": "v(t) = 2πcos(πt), so v(1/3) = π > 0 (moving right), and a(t) = −2π²sin(πt), so a(1/3) = −π²√3 < 0. Velocity and acceleration have opposite signs, so the particle is slowing down."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "An airplane flies horizontally at a constant altitude of 3 miles and a speed of 400 miles per hour, passing directly over a radar station. At the moment when the straight-line distance from the station to the plane is 5 miles, how fast is that distance increasing?",
+  "choices": [
+   "320 miles per hour",
+   "240 miles per hour",
+   "400 miles per hour",
+   "500 miles per hour"
+  ],
+  "answer": 0,
+  "explanation": "With horizontal distance x and D² = x² + 9, D·dD/dt = x·dx/dt. When D = 5, x = 4, so dD/dt = (4/5)(400) = 320 mph. Using the ratio 3/5 gives 240."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "A 10-meter ladder leans against a vertical wall. Let θ be the angle between the ladder and the level ground. The bottom of the ladder slides away from the wall at 1 meter per second. At what rate is θ changing when the bottom of the ladder is 6 meters from the wall?",
+  "choices": [
+   "-4/5 radian per second",
+   "-1/6 radian per second",
+   "-1/8 radian per second",
+   "-1/10 radian per second"
+  ],
+  "answer": 2,
+  "explanation": "The bottom's distance is x = 10cos θ, so dx/dt = −10 sin θ·dθ/dt. When x = 6, the height is 8 and sin θ = 4/5, giving 1 = −8·dθ/dt, so dθ/dt = −1/8 rad/s. Using cos θ = 3/5 in place of sin θ gives −1/6."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is lim x→∞ of (5x + ln x)/(2x − ln x)?",
+  "choices": [
+   "0",
+   "1",
+   "5/2",
+   "∞"
+  ],
+  "answer": 2,
+  "explanation": "The form is ∞/∞; L'Hospital's Rule gives lim (5 + 1/x)/(2 − 1/x) = 5/2. The ln x terms grow much more slowly than the linear terms, so they do not affect the limit."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "The side length of a square is increased from 10 centimeters to 10.1 centimeters. Using the derivative of A(s) = s² at s = 10 (local linear approximation), what is the estimated change in the area of the square, in square centimeters?",
+  "choices": [
+   "0.2",
+   "1",
+   "2",
+   "2.01"
+  ],
+  "answer": 2,
+  "explanation": "ΔA ≈ A′(10)·Δs = 2(10)(0.1) = 2. The exact change is 10.1² − 100 = 2.01; the linear approximation gives 2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "At which value(s) of x in the open interval (−3, 5) does f have a relative maximum?",
+  "choices": [
+   "x = −1 only",
+   "x = −2 and x = 3",
+   "x = 1 and x = 4",
+   "x = 1 only"
+  ],
+  "answer": 3,
+  "explanation": "f has a relative maximum where f′ changes from positive to negative, which happens only at x = 1. At x = −1 the graph of f′ has its highest point, which marks an inflection point of f, not a maximum of f.",
+  "passage": "The function f is differentiable on the closed interval [−3, 5]. The graph of f′, the derivative of f, consists of four line segments, as shown.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"51.1\" y1=\"190.0\" x2=\"51.1\" y2=\"22.0\"/><line x1=\"85.3\" y1=\"190.0\" x2=\"85.3\" y2=\"22.0\"/><line x1=\"119.6\" y1=\"190.0\" x2=\"119.6\" y2=\"22.0\"/><line x1=\"153.8\" y1=\"190.0\" x2=\"153.8\" y2=\"22.0\"/><line x1=\"188.0\" y1=\"190.0\" x2=\"188.0\" y2=\"22.0\"/><line x1=\"222.2\" y1=\"190.0\" x2=\"222.2\" y2=\"22.0\"/><line x1=\"256.4\" y1=\"190.0\" x2=\"256.4\" y2=\"22.0\"/><line x1=\"290.7\" y1=\"190.0\" x2=\"290.7\" y2=\"22.0\"/><line x1=\"324.9\" y1=\"190.0\" x2=\"324.9\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"173.2\" x2=\"342.0\" y2=\"173.2\"/><line x1=\"34.0\" y1=\"139.6\" x2=\"342.0\" y2=\"139.6\"/><line x1=\"34.0\" y1=\"106.0\" x2=\"342.0\" y2=\"106.0\"/><line x1=\"34.0\" y1=\"72.4\" x2=\"342.0\" y2=\"72.4\"/><line x1=\"34.0\" y1=\"38.8\" x2=\"342.0\" y2=\"38.8\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"106.0\" x2=\"350.0\" y2=\"106.0\"/><polygon points=\"354.0,106.0 346.0,102.0 346.0,110.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"153.8\" y1=\"190.0\" x2=\"153.8\" y2=\"14.0\"/><polygon points=\"153.8,10.0 149.8,18.0 157.8,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"51.1\" y=\"122.0\" text-anchor=\"middle\">-3</text><text x=\"85.3\" y=\"122.0\" text-anchor=\"middle\">-2</text><text x=\"119.6\" y=\"122.0\" text-anchor=\"middle\">-1</text><text x=\"188.0\" y=\"122.0\" text-anchor=\"middle\">1</text><text x=\"222.2\" y=\"122.0\" text-anchor=\"middle\">2</text><text x=\"256.4\" y=\"122.0\" text-anchor=\"middle\">3</text><text x=\"290.7\" y=\"122.0\" text-anchor=\"middle\">4</text><text x=\"324.9\" y=\"122.0\" text-anchor=\"middle\">5</text><text x=\"148.8\" y=\"178.2\" text-anchor=\"end\">-2</text><text x=\"148.8\" y=\"144.6\" text-anchor=\"end\">-1</text><text x=\"148.8\" y=\"77.4\" text-anchor=\"end\">1</text><text x=\"148.8\" y=\"43.8\" text-anchor=\"end\">2</text><text x=\"148.8\" y=\"122.0\" text-anchor=\"end\">O</text><text x=\"352.0\" y=\"98.0\" font-style=\"italic\">x</text><text x=\"161.8\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"51.1,173.2 119.6,38.8 222.2,139.6 290.7,72.4 324.9,72.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"51.1\" cy=\"173.2\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"324.9\" cy=\"72.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"235.9\" y=\"43.8\" text-anchor=\"start\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f′(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "On which interval(s) is the graph of f concave down?",
+  "choices": [
+   "1 < x < 3",
+   "−2 < x < 1",
+   "−3 < x < −1 and 2 < x < 4",
+   "−1 < x < 2"
+  ],
+  "answer": 3,
+  "explanation": "f is concave down where f′ is decreasing, which is on −1 < x < 2. The interval 1 < x < 3 is where f′ is negative, which means f is decreasing, not concave down.",
+  "passage": "The function f is differentiable on the closed interval [−3, 5]. The graph of f′, the derivative of f, consists of four line segments, as shown.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"51.1\" y1=\"190.0\" x2=\"51.1\" y2=\"22.0\"/><line x1=\"85.3\" y1=\"190.0\" x2=\"85.3\" y2=\"22.0\"/><line x1=\"119.6\" y1=\"190.0\" x2=\"119.6\" y2=\"22.0\"/><line x1=\"153.8\" y1=\"190.0\" x2=\"153.8\" y2=\"22.0\"/><line x1=\"188.0\" y1=\"190.0\" x2=\"188.0\" y2=\"22.0\"/><line x1=\"222.2\" y1=\"190.0\" x2=\"222.2\" y2=\"22.0\"/><line x1=\"256.4\" y1=\"190.0\" x2=\"256.4\" y2=\"22.0\"/><line x1=\"290.7\" y1=\"190.0\" x2=\"290.7\" y2=\"22.0\"/><line x1=\"324.9\" y1=\"190.0\" x2=\"324.9\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"173.2\" x2=\"342.0\" y2=\"173.2\"/><line x1=\"34.0\" y1=\"139.6\" x2=\"342.0\" y2=\"139.6\"/><line x1=\"34.0\" y1=\"106.0\" x2=\"342.0\" y2=\"106.0\"/><line x1=\"34.0\" y1=\"72.4\" x2=\"342.0\" y2=\"72.4\"/><line x1=\"34.0\" y1=\"38.8\" x2=\"342.0\" y2=\"38.8\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"106.0\" x2=\"350.0\" y2=\"106.0\"/><polygon points=\"354.0,106.0 346.0,102.0 346.0,110.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"153.8\" y1=\"190.0\" x2=\"153.8\" y2=\"14.0\"/><polygon points=\"153.8,10.0 149.8,18.0 157.8,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"51.1\" y=\"122.0\" text-anchor=\"middle\">-3</text><text x=\"85.3\" y=\"122.0\" text-anchor=\"middle\">-2</text><text x=\"119.6\" y=\"122.0\" text-anchor=\"middle\">-1</text><text x=\"188.0\" y=\"122.0\" text-anchor=\"middle\">1</text><text x=\"222.2\" y=\"122.0\" text-anchor=\"middle\">2</text><text x=\"256.4\" y=\"122.0\" text-anchor=\"middle\">3</text><text x=\"290.7\" y=\"122.0\" text-anchor=\"middle\">4</text><text x=\"324.9\" y=\"122.0\" text-anchor=\"middle\">5</text><text x=\"148.8\" y=\"178.2\" text-anchor=\"end\">-2</text><text x=\"148.8\" y=\"144.6\" text-anchor=\"end\">-1</text><text x=\"148.8\" y=\"77.4\" text-anchor=\"end\">1</text><text x=\"148.8\" y=\"43.8\" text-anchor=\"end\">2</text><text x=\"148.8\" y=\"122.0\" text-anchor=\"end\">O</text><text x=\"352.0\" y=\"98.0\" font-style=\"italic\">x</text><text x=\"161.8\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"51.1,173.2 119.6,38.8 222.2,139.6 290.7,72.4 324.9,72.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"51.1\" cy=\"173.2\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"324.9\" cy=\"72.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"235.9\" y=\"43.8\" text-anchor=\"start\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f′(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "How many points of inflection does the graph of f have on the open interval (−3, 5)?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Inflection points occur where f′ changes from increasing to decreasing or vice versa: at x = −1 and x = 2. At x = 4, f′ stops increasing and becomes constant, so f changes from concave up to linear, not to concave down; that is not an inflection point.",
+  "passage": "The function f is differentiable on the closed interval [−3, 5]. The graph of f′, the derivative of f, consists of four line segments, as shown.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"51.1\" y1=\"190.0\" x2=\"51.1\" y2=\"22.0\"/><line x1=\"85.3\" y1=\"190.0\" x2=\"85.3\" y2=\"22.0\"/><line x1=\"119.6\" y1=\"190.0\" x2=\"119.6\" y2=\"22.0\"/><line x1=\"153.8\" y1=\"190.0\" x2=\"153.8\" y2=\"22.0\"/><line x1=\"188.0\" y1=\"190.0\" x2=\"188.0\" y2=\"22.0\"/><line x1=\"222.2\" y1=\"190.0\" x2=\"222.2\" y2=\"22.0\"/><line x1=\"256.4\" y1=\"190.0\" x2=\"256.4\" y2=\"22.0\"/><line x1=\"290.7\" y1=\"190.0\" x2=\"290.7\" y2=\"22.0\"/><line x1=\"324.9\" y1=\"190.0\" x2=\"324.9\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"173.2\" x2=\"342.0\" y2=\"173.2\"/><line x1=\"34.0\" y1=\"139.6\" x2=\"342.0\" y2=\"139.6\"/><line x1=\"34.0\" y1=\"106.0\" x2=\"342.0\" y2=\"106.0\"/><line x1=\"34.0\" y1=\"72.4\" x2=\"342.0\" y2=\"72.4\"/><line x1=\"34.0\" y1=\"38.8\" x2=\"342.0\" y2=\"38.8\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"106.0\" x2=\"350.0\" y2=\"106.0\"/><polygon points=\"354.0,106.0 346.0,102.0 346.0,110.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"153.8\" y1=\"190.0\" x2=\"153.8\" y2=\"14.0\"/><polygon points=\"153.8,10.0 149.8,18.0 157.8,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"51.1\" y=\"122.0\" text-anchor=\"middle\">-3</text><text x=\"85.3\" y=\"122.0\" text-anchor=\"middle\">-2</text><text x=\"119.6\" y=\"122.0\" text-anchor=\"middle\">-1</text><text x=\"188.0\" y=\"122.0\" text-anchor=\"middle\">1</text><text x=\"222.2\" y=\"122.0\" text-anchor=\"middle\">2</text><text x=\"256.4\" y=\"122.0\" text-anchor=\"middle\">3</text><text x=\"290.7\" y=\"122.0\" text-anchor=\"middle\">4</text><text x=\"324.9\" y=\"122.0\" text-anchor=\"middle\">5</text><text x=\"148.8\" y=\"178.2\" text-anchor=\"end\">-2</text><text x=\"148.8\" y=\"144.6\" text-anchor=\"end\">-1</text><text x=\"148.8\" y=\"77.4\" text-anchor=\"end\">1</text><text x=\"148.8\" y=\"43.8\" text-anchor=\"end\">2</text><text x=\"148.8\" y=\"122.0\" text-anchor=\"end\">O</text><text x=\"352.0\" y=\"98.0\" font-style=\"italic\">x</text><text x=\"161.8\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"51.1,173.2 119.6,38.8 222.2,139.6 290.7,72.4 324.9,72.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"51.1\" cy=\"173.2\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"324.9\" cy=\"72.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"235.9\" y=\"43.8\" text-anchor=\"start\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f′(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "Let f(x) = x² − 4x + 3. What value of c in the open interval (1, 4) satisfies the conclusion of the Mean Value Theorem for f on [1, 4]?",
+  "choices": [
+   "2",
+   "5/2",
+   "3",
+   "7/2"
+  ],
+  "answer": 1,
+  "explanation": "The average rate of change is [f(4) − f(1)]/3 = (3 − 0)/3 = 1. Setting f′(c) = 2c − 4 = 1 gives c = 5/2. The value 2 is where f′(c) = 0, which would be Rolle's Theorem, not this situation."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Which of the following functions satisfies the hypotheses of the Mean Value Theorem on the closed interval [−1, 1]?",
+  "choices": [
+   "f(x) = x³ − 2x",
+   "f(x) = |x|",
+   "f(x) = x^(2/3)",
+   "f(x) = 1/x"
+  ],
+  "answer": 0,
+  "explanation": "The Mean Value Theorem requires continuity on [−1, 1] and differentiability on (−1, 1); the polynomial x³ − 2x satisfies both. |x| and x^(2/3) are continuous but not differentiable at x = 0, and 1/x is not even defined at 0."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "The function f is differentiable for all real numbers, and f(0) = 4, f(2) = 10, f(5) = 1, and f(7) = 8. Which of the following must be true?",
+  "choices": [
+   "f′(c) = 0 for some c with 0 < c < 2",
+   "f(c) = 0 for some c with 2 < c < 5",
+   "f′(c) = 7/2 for some c with 0 < c < 2",
+   "f′(c) = −3 for some c with 2 < c < 5"
+  ],
+  "answer": 3,
+  "explanation": "On [2, 5] the average rate of change is (1 − 10)/(5 − 2) = −3, so the Mean Value Theorem guarantees f′(c) = −3 for some c in (2, 5). A horizontal tangent is guaranteed somewhere in (0, 5), but not necessarily in (0, 2), and f(2) and f(5) are both positive, so no zero is guaranteed."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "At what value of x does f(x) = x³ − 12x + 1 have a relative minimum?",
+  "choices": [
+   "-2",
+   "0",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "f′(x) = 3x² − 12 = 0 at x = ±2, and f″(x) = 6x is positive at x = 2, so f has a relative minimum there. At x = −2, f″ < 0, giving a relative maximum."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is the absolute minimum value of f(x) = x³ − 3x² on the closed interval [−1, 4]?",
+  "choices": [
+   "-4",
+   "-2",
+   "0",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "Check the critical points x = 0 and x = 2 and the endpoints: f(−1) = −4, f(0) = 0, f(2) = −4, f(4) = 16. The least value is −4 (attained twice); 16 is the absolute maximum."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "On which intervals is f(x) = x²eˣ increasing?",
+  "choices": [
+   "x < −2 and x > 0",
+   "−2 < x < 0",
+   "x > 0 only",
+   "x > −2 only"
+  ],
+  "answer": 0,
+  "explanation": "f′(x) = 2xeˣ + x²eˣ = xeˣ(x + 2). Since eˣ > 0, f′ > 0 when x(x + 2) > 0, that is, for x < −2 or x > 0."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "What is the absolute maximum value of f(x) = x − 2sin x on the closed interval [0, 2π]?",
+  "choices": [
+   "π/3 − √3",
+   "5π/3 − √3",
+   "2π",
+   "5π/3 + √3"
+  ],
+  "answer": 3,
+  "explanation": "f′(x) = 1 − 2cos x = 0 at x = π/3 and 5π/3. Comparing f(0) = 0, f(π/3) = π/3 − √3, f(5π/3) = 5π/3 + √3 ≈ 6.97, and f(2π) = 2π ≈ 6.28, the maximum is 5π/3 + √3. Assuming the right endpoint wins gives 2π."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The derivative of a function f is given by f′(x) = (x − 3)²(x + 1). At which value(s) of x does f have a relative minimum?",
+  "choices": [
+   "x = −1 only",
+   "x = 3 only",
+   "x = −1 and x = 3",
+   "f has no relative minimum."
+  ],
+  "answer": 0,
+  "explanation": "f′ changes from negative to positive at x = −1, so f has a relative minimum there. At x = 3 the factor (x − 3)² does not change sign, so f′ is positive on both sides and there is no extremum."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "At which values of x does the graph of f(x) = x⁴ − 6x² have a point of inflection?",
+  "choices": [
+   "x = 0 only",
+   "x = −√3, x = 0, and x = √3",
+   "x = −√3 and x = √3",
+   "x = −1 and x = 1"
+  ],
+  "answer": 3,
+  "explanation": "f″(x) = 12x² − 12 = 12(x − 1)(x + 1), which changes sign at x = ±1. The values 0 and ±√3 are where f′ or f equals 0, not where concavity changes."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The second derivative of a function f is given by f″(x) = x²(x − 2). At which value(s) of x does the graph of f have a point of inflection?",
+  "choices": [
+   "x = 2 only",
+   "x = 0 only",
+   "x = 0 and x = 2",
+   "The graph of f has no point of inflection."
+  ],
+  "answer": 0,
+  "explanation": "f″ changes sign only at x = 2 (negative before, positive after). At x = 0, f″ = 0, but x² ≥ 0 keeps f″ negative on both sides, so concavity does not change there."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "A rectangle has its base on the x-axis and its two upper vertices on the parabola y = 12 − x². What is the greatest possible area of such a rectangle?",
+  "choices": [
+   "16",
+   "24",
+   "32",
+   "48"
+  ],
+  "answer": 2,
+  "explanation": "With upper vertices at (±x, 12 − x²), A(x) = 2x(12 − x²) = 24x − 2x³. A′(x) = 24 − 6x² = 0 gives x = 2, and A(2) = 4·8 = 32. The value 16 uses a width of x instead of 2x."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "A farmer has 600 meters of fencing to enclose a rectangular field and to divide it into two equal parts with an additional fence parallel to one pair of sides. What is the largest total area, in square meters, that can be enclosed?",
+  "choices": [
+   "12000",
+   "15000",
+   "18000",
+   "22500"
+  ],
+  "answer": 1,
+  "explanation": "If x is the length of each of the three parallel fences and y the length of the other two sides, 3x + 2y = 600 and A = x(600 − 3x)/2. A′(x) = 300 − 3x = 0 gives x = 100, y = 150, A = 15000. The value 22500 ignores the dividing fence."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "What is the shortest distance from the point (4, 0) to a point on the curve y = √x?",
+  "choices": [
+   "√3",
+   "√(7/2)",
+   "√15/2",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Minimize the squared distance D² = (x − 4)² + (√x)² = (x − 4)² + x. Its derivative 2(x − 4) + 1 = 0 gives x = 7/2, so D² = 1/4 + 7/2 = 15/4 and D = √15/2. The value √(7/2) is the y-coordinate of the closest point."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "The derivative of a function g is g′(x) = (x² − 9)/(x² + 1). On which interval is g decreasing?",
+  "choices": [
+   "x < −3 and x > 3",
+   "−1 < x < 1",
+   "x > 3 only",
+   "−3 < x < 3"
+  ],
+  "answer": 3,
+  "explanation": "Since x² + 1 > 0, g′ has the sign of x² − 9, which is negative for −3 < x < 3. That is where g decreases."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The graph of a twice-differentiable function f is shown; the graph passes through the point (2, 0). Which of the following is true?",
+  "choices": [
+   "f(2) < f′(2) < f″(2)",
+   "f″(2) < f(2) < f′(2)",
+   "f′(2) < f″(2) < f(2)",
+   "f′(2) < f(2) < f″(2)"
+  ],
+  "answer": 3,
+  "explanation": "At x = 2 the graph crosses the x-axis, so f(2) = 0; it is falling, so f′(2) < 0; and it is concave up, so f″(2) > 0. Hence f′(2) < f(2) < f″(2).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"52.0\" y1=\"190.0\" x2=\"52.0\" y2=\"22.0\"/><line x1=\"88.0\" y1=\"190.0\" x2=\"88.0\" y2=\"22.0\"/><line x1=\"124.0\" y1=\"190.0\" x2=\"124.0\" y2=\"22.0\"/><line x1=\"160.0\" y1=\"190.0\" x2=\"160.0\" y2=\"22.0\"/><line x1=\"196.0\" y1=\"190.0\" x2=\"196.0\" y2=\"22.0\"/><line x1=\"232.0\" y1=\"190.0\" x2=\"232.0\" y2=\"22.0\"/><line x1=\"268.0\" y1=\"190.0\" x2=\"268.0\" y2=\"22.0\"/><line x1=\"304.0\" y1=\"190.0\" x2=\"304.0\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"173.2\" x2=\"322.0\" y2=\"173.2\"/><line x1=\"34.0\" y1=\"139.6\" x2=\"322.0\" y2=\"139.6\"/><line x1=\"34.0\" y1=\"106.0\" x2=\"322.0\" y2=\"106.0\"/><line x1=\"34.0\" y1=\"72.4\" x2=\"322.0\" y2=\"72.4\"/><line x1=\"34.0\" y1=\"38.8\" x2=\"322.0\" y2=\"38.8\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"139.6\" x2=\"330.0\" y2=\"139.6\"/><polygon points=\"334.0,139.6 326.0,135.6 326.0,143.6\" fill=\"#222\" stroke=\"none\"/><line x1=\"52.0\" y1=\"190.0\" x2=\"52.0\" y2=\"14.0\"/><polygon points=\"52.0,10.0 48.0,18.0 56.0,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"88.0\" y=\"155.6\" text-anchor=\"middle\">1</text><text x=\"124.0\" y=\"155.6\" text-anchor=\"middle\">2</text><text x=\"160.0\" y=\"155.6\" text-anchor=\"middle\">3</text><text x=\"196.0\" y=\"155.6\" text-anchor=\"middle\">4</text><text x=\"232.0\" y=\"155.6\" text-anchor=\"middle\">5</text><text x=\"268.0\" y=\"155.6\" text-anchor=\"middle\">6</text><text x=\"304.0\" y=\"155.6\" text-anchor=\"middle\">7</text><text x=\"47.0\" y=\"178.2\" text-anchor=\"end\">-1</text><text x=\"47.0\" y=\"111.0\" text-anchor=\"end\">1</text><text x=\"47.0\" y=\"77.4\" text-anchor=\"end\">2</text><text x=\"47.0\" y=\"43.8\" text-anchor=\"end\">3</text><text x=\"47.0\" y=\"155.6\" text-anchor=\"end\">O</text><text x=\"332.0\" y=\"131.6\" font-style=\"italic\">x</text><text x=\"60.0\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"52.0,38.8 53.3,41.3 54.7,43.7 56.0,46.2 57.3,48.6 58.7,50.9 60.0,53.3 61.3,55.6 62.7,58.0 64.0,60.2 65.3,62.5 66.7,64.8 68.0,67.0 69.3,69.2 70.6,71.4 72.0,73.5 73.3,75.6 74.6,77.7 76.0,79.8 77.3,81.9 78.6,83.9 80.0,85.9 81.3,87.9 82.6,89.9 84.0,91.8 85.3,93.8 86.6,95.7 88.0,97.5 89.3,99.4 90.6,101.2 92.0,103.0 93.3,104.8 94.6,106.6 96.0,108.3 97.3,110.0 98.6,111.7 100.0,113.4 101.3,115.1 102.6,116.7 103.9,118.3 105.3,119.9 106.6,121.4 107.9,122.9 109.3,124.5 110.6,125.9 111.9,127.4 113.3,128.8 114.6,130.3 115.9,131.7 117.3,133.0 118.6,134.4 119.9,135.7 121.3,137.0 122.6,138.3 123.9,139.5 125.3,140.8 126.6,142.0 127.9,143.2 129.3,144.3 130.6,145.5 131.9,146.6 133.3,147.7 134.6,148.8 135.9,149.8 137.2,150.8 138.6,151.8 139.9,152.8 141.2,153.8 142.6,154.7 143.9,155.6 145.2,156.5 146.6,157.4 147.9,158.2 149.2,159.0 150.6,159.8 151.9,160.6 153.2,161.3 154.6,162.1 155.9,162.8 157.2,163.5 158.6,164.1 159.9,164.7 161.2,165.4 162.6,166.0 163.9,166.5 165.2,167.1 166.6,167.6 167.9,168.1 169.2,168.6 170.5,169.0 171.9,169.4 173.2,169.8 174.5,170.2 175.9,170.6 177.2,170.9 178.5,171.2 179.9,171.5 181.2,171.8 182.5,172.0 183.9,172.2 185.2,172.4 186.5,172.6 187.9,172.8 189.2,172.9 190.5,173.0 191.9,173.1 193.2,173.1 194.5,173.2 195.9,173.2 197.2,173.2 198.5,173.2 199.9,173.1 201.2,173.0 202.5,172.9 203.8,172.8 205.2,172.7 206.5,172.5 207.8,172.3 209.2,172.1 210.5,171.8 211.8,171.6 213.2,171.3 214.5,171.0 215.8,170.6 217.2,170.3 218.5,169.9 219.8,169.5 221.2,169.1 222.5,168.6 223.8,168.2 225.2,167.7 226.5,167.2 227.8,166.6 229.2,166.1 230.5,165.5 231.8,164.9 233.2,164.3 234.5,163.6 235.8,162.9 237.1,162.2 238.5,161.5 239.8,160.8 241.1,160.0 242.5,159.2 243.8,158.4 245.1,157.5 246.5,156.7 247.8,155.8 249.1,154.9 250.5,154.0 251.8,153.0 253.1,152.0 254.5,151.0 255.8,150.0 257.1,149.0 258.5,147.9 259.8,146.8 261.1,145.7 262.5,144.6 263.8,143.4 265.1,142.2 266.5,141.0 267.8,139.8 269.1,138.6 270.4,137.3 271.8,136.0 273.1,134.7 274.4,133.3 275.8,132.0 277.1,130.6 278.4,129.1 279.8,127.7 281.1,126.3 282.4,124.8 283.8,123.3 285.1,121.7 286.4,120.2 287.8,118.6 289.1,117.0 290.4,115.4 291.8,113.8 293.1,112.1 294.4,110.4 295.8,108.7 297.1,107.0 298.4,105.2 299.8,103.4 301.1,101.6 302.4,99.8 303.7,98.0 305.1,96.1 306.4,94.2 307.7,92.3 309.1,90.3 310.4,88.4 311.7,86.4 313.1,84.4 314.4,82.3 315.7,80.3 317.1,78.2 318.4,76.1\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"124.0\" cy=\"139.6\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"311.2\" y=\"52.2\" text-anchor=\"end\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "A twice-differentiable function f satisfies f′(2) = 0 and f″(2) = −3. Which of the following is true?",
+  "choices": [
+   "f has a relative maximum at x = 2.",
+   "f has a relative minimum at x = 2.",
+   "f has a point of inflection at x = 2.",
+   "f is decreasing at x = 2."
+  ],
+  "answer": 0,
+  "explanation": "By the Second Derivative Test, a critical point where the graph is concave down (f″ < 0) is a relative maximum. A negative second derivative describes concavity, not decreasing behavior."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "The function f(x) = x³ + ax² + bx has a critical point at x = 1 and a point of inflection at x = −1. What is the value of b?",
+  "choices": [
+   "-9",
+   "-3",
+   "3",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "f″(x) = 6x + 2a = 0 at x = −1 gives a = 3. Then f′(1) = 3 + 2a + b = 0 gives b = −9. A sign slip in solving for a (a = −3) leads to b = 3."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The function f is continuous on [0, 4] and differentiable on (0, 4), with f(0) = 2 and f(4) = 2. Which of the following must be true?",
+  "choices": [
+   "f(c) = 0 for some c in (0, 4).",
+   "f′(c) = 2 for some c in (0, 4).",
+   "f″(c) = 0 for some c in (0, 4).",
+   "f′(c) = 0 for some c in (0, 4)."
+  ],
+  "answer": 3,
+  "explanation": "Because f(0) = f(4), the average rate of change on [0, 4] is 0, so by the Mean Value Theorem (Rolle's Theorem) f′(c) = 0 somewhere in (0, 4). The function 2 + sin(πx/2), for example, never equals 0 and has |f′| ≤ π/2 < 2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "The derivative of f is f′(x) = x² − 4x + k, where k is a constant. For which values of k is f increasing on the entire real line?",
+  "choices": [
+   "k ≥ 2",
+   "k > 0",
+   "k ≤ 4",
+   "k ≥ 4"
+  ],
+  "answer": 3,
+  "explanation": "f′(x) = (x − 2)² + (k − 4), whose minimum value is k − 4. If k ≥ 4, then f′ ≥ 0 with equality at most at the single point x = 2, so f is increasing everywhere; if k < 4, f′ is negative near x = 2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "On which interval is the graph of f(x) = x³ − 6x² + 5 concave up?",
+  "choices": [
+   "x > 2",
+   "x < 2",
+   "x > 4",
+   "0 < x < 4"
+  ],
+  "answer": 0,
+  "explanation": "f″(x) = 6x − 12 > 0 when x > 2. The interval 0 < x < 4 is where f′ = 3x(x − 4) is negative, which describes decreasing behavior."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "The function f is twice differentiable for all x. Selected values of f′ and f″ are given below.\nx:       1     3     5\nf′(x):   0    −2     0\nf″(x):  −4     0     3\nWhich of the following statements must be true?",
+  "choices": [
+   "The graph of f has a point of inflection at x = 3.",
+   "f has a relative minimum at x = 1 and a relative maximum at x = 5.",
+   "f has a relative maximum at x = 1 and a relative minimum at x = 5.",
+   "f is increasing at x = 3."
+  ],
+  "answer": 2,
+  "explanation": "By the Second Derivative Test, f′(1) = 0 with f″(1) < 0 gives a relative maximum, and f′(5) = 0 with f″(5) > 0 gives a relative minimum. f″(3) = 0 alone does not guarantee a change in concavity, and f′(3) < 0 means f is decreasing at x = 3."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "What is the minimum value of f(x) = x ln x for x > 0?",
+  "choices": [
+   "-1",
+   "-1/e",
+   "0",
+   "1/e"
+  ],
+  "answer": 1,
+  "explanation": "f′(x) = ln x + 1 = 0 at x = 1/e, where f′ changes from negative to positive, so the minimum is f(1/e) = (1/e)(−1) = −1/e. The value 1/e is the location of the minimum, with the wrong sign."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "A closed cylindrical can is to hold 16π cubic inches. What is the least possible total surface area of the can, in square inches? (For a cylinder, V = πr²h and the surface area is 2πr² + 2πrh.)",
+  "choices": [
+   "16π",
+   "24π",
+   "32π",
+   "40π"
+  ],
+  "answer": 1,
+  "explanation": "From πr²h = 16π, h = 16/r², so S(r) = 2πr² + 32π/r. S′(r) = 4πr − 32π/r² = 0 gives r = 2 and h = 4, so S = 8π + 16π = 24π."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "For which of the following functions is f′(x) > 0 and f″(x) < 0 for all x > 0?",
+  "choices": [
+   "f(x) = eˣ",
+   "f(x) = x²",
+   "f(x) = ln x",
+   "f(x) = 1/x"
+  ],
+  "answer": 2,
+  "explanation": "ln x has f′(x) = 1/x > 0 and f″(x) = −1/x² < 0, so it increases at a decreasing rate. eˣ and x² increase but are concave up, and 1/x is decreasing."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "Let f(x) = x^(2/3)(x − 5). At which value(s) of x does f have a relative maximum?",
+  "choices": [
+   "x = 2 only",
+   "x = 0 and x = 2",
+   "f has no relative maximum.",
+   "x = 0 only"
+  ],
+  "answer": 3,
+  "explanation": "f′(x) = (5/3)x^(2/3) − (10/3)x^(−1/3) = 5(x − 2)/(3x^(1/3)), so the critical points are x = 2 (f′ = 0) and x = 0 (f′ undefined). f′ changes from positive to negative at x = 0, giving a relative maximum; it changes from negative to positive at x = 2, a relative minimum."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The graph of the function f is shown. It has a horizontal tangent at the points (−1, 1) and (1, −1) and a point of inflection at the origin. On which interval are f′(x) and f″(x) both negative?",
+  "choices": [
+   "−1 < x < 0",
+   "0 < x < 1",
+   "x < −1",
+   "x > 1"
+  ],
+  "answer": 0,
+  "explanation": "f′ < 0 where the graph falls, on −1 < x < 1, and f″ < 0 where the graph is concave down, for x < 0. Both hold on −1 < x < 0; on 0 < x < 1 the graph is falling but concave up.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"58.8\" y1=\"230.0\" x2=\"58.8\" y2=\"22.0\"/><line x1=\"108.4\" y1=\"230.0\" x2=\"108.4\" y2=\"22.0\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"22.0\"/><line x1=\"207.6\" y1=\"230.0\" x2=\"207.6\" y2=\"22.0\"/><line x1=\"257.2\" y1=\"230.0\" x2=\"257.2\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"209.2\" x2=\"282.0\" y2=\"209.2\"/><line x1=\"34.0\" y1=\"167.6\" x2=\"282.0\" y2=\"167.6\"/><line x1=\"34.0\" y1=\"126.0\" x2=\"282.0\" y2=\"126.0\"/><line x1=\"34.0\" y1=\"84.4\" x2=\"282.0\" y2=\"84.4\"/><line x1=\"34.0\" y1=\"42.8\" x2=\"282.0\" y2=\"42.8\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"126.0\" x2=\"290.0\" y2=\"126.0\"/><polygon points=\"294.0,126.0 286.0,122.0 286.0,130.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"14.0\"/><polygon points=\"158.0,10.0 154.0,18.0 162.0,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"58.8\" y=\"142.0\" text-anchor=\"middle\">-2</text><text x=\"108.4\" y=\"142.0\" text-anchor=\"middle\">-1</text><text x=\"207.6\" y=\"142.0\" text-anchor=\"middle\">1</text><text x=\"257.2\" y=\"142.0\" text-anchor=\"middle\">2</text><text x=\"153.0\" y=\"214.2\" text-anchor=\"end\">-2</text><text x=\"153.0\" y=\"172.6\" text-anchor=\"end\">-1</text><text x=\"153.0\" y=\"89.4\" text-anchor=\"end\">1</text><text x=\"153.0\" y=\"47.8\" text-anchor=\"end\">2</text><text x=\"153.0\" y=\"142.0\" text-anchor=\"end\">O</text><text x=\"292.0\" y=\"118.0\" font-style=\"italic\">x</text><text x=\"166.0\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"46.4,222.5 47.5,216.9 48.6,211.4 49.7,206.0 50.9,200.8 52.0,195.8 53.1,190.8 54.2,186.0 55.3,181.3 56.4,176.8 57.6,172.4 58.7,168.1 59.8,163.9 60.9,159.9 62.0,156.0 63.1,152.2 64.3,148.5 65.4,144.9 66.5,141.5 67.6,138.2 68.7,135.0 69.8,131.9 71.0,128.9 72.1,126.1 73.2,123.3 74.3,120.7 75.4,118.1 76.5,115.7 77.6,113.3 78.8,111.1 79.9,109.0 81.0,107.0 82.1,105.0 83.2,103.2 84.3,101.5 85.5,99.8 86.6,98.3 87.7,96.8 88.8,95.4 89.9,94.1 91.0,92.9 92.2,91.8 93.3,90.8 94.4,89.8 95.5,89.0 96.6,88.2 97.7,87.5 98.9,86.9 100.0,86.3 101.1,85.8 102.2,85.4 103.3,85.1 104.4,84.8 105.5,84.6 106.7,84.5 107.8,84.4 108.9,84.4 110.0,84.5 111.1,84.6 112.2,84.8 113.4,85.0 114.5,85.3 115.6,85.6 116.7,86.1 117.8,86.5 118.9,87.0 120.1,87.6 121.2,88.2 122.3,88.8 123.4,89.5 124.5,90.3 125.6,91.1 126.8,91.9 127.9,92.8 129.0,93.7 130.1,94.6 131.2,95.6 132.3,96.6 133.4,97.6 134.6,98.7 135.7,99.8 136.8,100.9 137.9,102.1 139.0,103.3 140.1,104.5 141.3,105.7 142.4,107.0 143.5,108.3 144.6,109.6 145.7,110.9 146.8,112.2 148.0,113.5 149.1,114.9 150.2,116.3 151.3,117.6 152.4,119.0 153.5,120.4 154.7,121.8 155.8,123.2 156.9,124.6 158.0,126.0 159.1,127.4 160.2,128.8 161.3,130.2 162.5,131.6 163.6,133.0 164.7,134.4 165.8,135.7 166.9,137.1 168.0,138.5 169.2,139.8 170.3,141.1 171.4,142.4 172.5,143.7 173.6,145.0 174.7,146.3 175.9,147.5 177.0,148.7 178.1,149.9 179.2,151.1 180.3,152.2 181.4,153.3 182.6,154.4 183.7,155.4 184.8,156.4 185.9,157.4 187.0,158.3 188.1,159.2 189.2,160.1 190.4,160.9 191.5,161.7 192.6,162.5 193.7,163.2 194.8,163.8 195.9,164.4 197.1,165.0 198.2,165.5 199.3,165.9 200.4,166.4 201.5,166.7 202.6,167.0 203.8,167.2 204.9,167.4 206.0,167.5 207.1,167.6 208.2,167.6 209.3,167.5 210.5,167.4 211.6,167.2 212.7,166.9 213.8,166.6 214.9,166.2 216.0,165.7 217.1,165.1 218.3,164.5 219.4,163.8 220.5,163.0 221.6,162.2 222.7,161.2 223.8,160.2 225.0,159.1 226.1,157.9 227.2,156.6 228.3,155.2 229.4,153.7 230.5,152.2 231.7,150.5 232.8,148.8 233.9,147.0 235.0,145.0 236.1,143.0 237.2,140.9 238.4,138.7 239.5,136.3 240.6,133.9 241.7,131.3 242.8,128.7 243.9,125.9 245.0,123.1 246.2,120.1 247.3,117.0 248.4,113.8 249.5,110.5 250.6,107.1 251.7,103.5 252.9,99.8 254.0,96.0 255.1,92.1 256.2,88.1 257.3,83.9 258.4,79.6 259.6,75.2 260.7,70.7 261.8,66.0 262.9,61.2 264.0,56.2 265.1,51.2 266.3,46.0 267.4,40.6 268.5,35.1 269.6,29.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"108.4\" cy=\"84.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"207.6\" cy=\"167.6\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"43.9\" y=\"38.6\" text-anchor=\"start\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f(x)</text></svg>"
  }
 ]

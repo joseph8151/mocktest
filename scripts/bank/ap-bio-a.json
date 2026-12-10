@@ -480,5 +480,599 @@
   ],
   "answer": 1,
   "explanation": "In the peptide bond, the carbonyl carbon comes from alanine and the nitrogen from glycine. Hydrolysis adds –OH from water to that carbonyl carbon (re-forming alanine's carboxyl group) and H to glycine's nitrogen, so only alanine's carboxyl group gains ¹⁸O. Glycine's carboxyl group was never part of the bond."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Acinar cells of the pancreas secrete large amounts of digestive enzymes, which are proteins, into ducts leading to the small intestine. Compared with a cell that secretes very little protein, an acinar cell would be expected to contain an especially large amount of which structure?",
+  "choices": [
+   "Smooth endoplasmic reticulum",
+   "Lysosomes",
+   "Rough endoplasmic reticulum",
+   "Peroxisomes"
+  ],
+  "answer": 2,
+  "explanation": "Proteins destined for secretion are synthesized by ribosomes bound to the rough ER and enter the ER lumen for folding and transport. Smooth ER lacks ribosomes and functions mainly in lipid synthesis and detoxification."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which sequence of locations for the newly made proteins is best supported by the data?",
+  "choices": [
+   "Golgi complex → rough ER → secretory vesicles",
+   "Secretory vesicles → Golgi complex → rough ER",
+   "Rough ER → secretory vesicles → Golgi complex",
+   "Rough ER → Golgi complex → secretory vesicles"
+  ],
+  "answer": 3,
+  "explanation": "The label peaks first in the rough ER (3 min), then in the Golgi complex (20–40 min), and finally in secretory vesicles (120 min), tracing the path of secreted proteins through the endomembrane system.",
+  "passage": "Pancreatic cells were incubated for 3 minutes with the radioactive amino acid ³H-leucine (the \"pulse\") and then transferred to a medium containing a large excess of nonradioactive leucine (the \"chase\"). At several times after the pulse, cells were fixed and the percentage of the cell's radioactive protein located in each structure was measured. (Radioactivity not shown was in other locations.)\n\nTime after pulse | Rough ER | Golgi complex | Secretory vesicles near the plasma membrane\n3 min | 86% | 4% | 2%\n20 min | 43% | 43% | 3%\n40 min | 20% | 38% | 34%\n120 min | 5% | 10% | 75%"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "What was the main purpose of transferring the cells to a medium with a large excess of nonradioactive leucine after the pulse?",
+  "choices": [
+   "To ensure that only proteins made during the 3-minute pulse were radioactive, so that this group of proteins could be followed over time",
+   "To provide the leucine that the Golgi complex needs to add to proteins before they are secreted",
+   "To remove the radioactive leucine already incorporated into proteins in the rough ER",
+   "To increase the rate of protein synthesis so that more radioactive protein would be produced during the chase"
+  ],
+  "answer": 0,
+  "explanation": "Excess unlabeled leucine dilutes any remaining ³H-leucine, so proteins made after the pulse are essentially unlabeled; the radioactive signal then marks a single cohort of proteins as it moves through the cell.",
+  "passage": "Pancreatic cells were incubated for 3 minutes with the radioactive amino acid ³H-leucine (the \"pulse\") and then transferred to a medium containing a large excess of nonradioactive leucine (the \"chase\"). At several times after the pulse, cells were fixed and the percentage of the cell's radioactive protein located in each structure was measured. (Radioactivity not shown was in other locations.)\n\nTime after pulse | Rough ER | Golgi complex | Secretory vesicles near the plasma membrane\n3 min | 86% | 4% | 2%\n20 min | 43% | 43% | 3%\n40 min | 20% | 38% | 34%\n120 min | 5% | 10% | 75%"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Suppose a drug that blocks the movement of transport vesicles from the rough ER to the Golgi complex had been added at the start of the chase. Which result would be expected at 120 minutes?",
+  "choices": [
+   "Most of the radioactive protein would accumulate in the Golgi complex, with little in the secretory vesicles.",
+   "The distribution would be the same as in the table, because the drug acts only after proteins reach the Golgi complex.",
+   "Most of the radioactive protein would remain in the rough ER, with little in the Golgi complex or secretory vesicles.",
+   "Most of the radioactive protein would be released into the cytosol, because it could not enter the rough ER."
+  ],
+  "answer": 2,
+  "explanation": "Proteins are already in the rough ER at the end of the pulse; if they cannot be carried to the Golgi complex, they stay in the ER instead of moving on. They would not reach the Golgi complex or vesicles.",
+  "passage": "Pancreatic cells were incubated for 3 minutes with the radioactive amino acid ³H-leucine (the \"pulse\") and then transferred to a medium containing a large excess of nonradioactive leucine (the \"chase\"). At several times after the pulse, cells were fixed and the percentage of the cell's radioactive protein located in each structure was measured. (Radioactivity not shown was in other locations.)\n\nTime after pulse | Rough ER | Golgi complex | Secretory vesicles near the plasma membrane\n3 min | 86% | 4% | 2%\n20 min | 43% | 43% | 3%\n40 min | 20% | 38% | 34%\n120 min | 5% | 10% | 75%"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a rare inherited disorder, cells lack a functional hydrolytic enzyme that normally breaks down certain membrane lipids inside an acidic, membrane-bound compartment. As a result, undigested lipids build up inside vesicles in the cells. In which organelle is this enzyme normally active?",
+  "choices": [
+   "Smooth endoplasmic reticulum",
+   "Lysosome",
+   "Golgi complex",
+   "Mitochondrion"
+  ],
+  "answer": 1,
+  "explanation": "Lysosomes are acidic compartments containing hydrolytic enzymes that digest macromolecules, including lipids from worn-out membranes. When one enzyme is missing, its substrate accumulates (a lysosomal storage disease)."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The table shows the percentage of cell volume occupied by mitochondria and the rate of oxygen consumption for four mammalian tissues at rest.\n\nTissue | Mitochondria (% of cell volume) | O₂ consumption (µmol per g per min)\nHeart muscle | 35 | 1.20\nLiver | 20 | 0.70\nSkeletal muscle | 6 | 0.20\nAdipose (fat) | 2 | 0.06\n\nWhich conclusion is best supported by the data?",
+  "choices": [
+   "Tissues in which mitochondria occupy more of the cell volume consume O₂ more slowly, because mitochondria release O₂ into the cell.",
+   "Adipose tissue requires more ATP than heart muscle, because it stores more energy in the form of fat.",
+   "O₂ consumption is unrelated to the amount of mitochondria, because all four tissues contain mitochondria.",
+   "Tissues in which mitochondria occupy more of the cell volume consume O₂ faster, consistent with mitochondria carrying out aerobic respiration."
+  ],
+  "answer": 3,
+  "explanation": "Both columns decrease together from heart to adipose tissue. Mitochondria use O₂ as the final electron acceptor in aerobic respiration, so tissues with more mitochondria (and higher ATP demand) consume more O₂."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "When rats are given a barbiturate drug every day for a week, the amount of smooth endoplasmic reticulum in their liver cells increases severalfold, and the drug's effects wear off faster with each dose. Which explanation is best supported?",
+  "choices": [
+   "The smooth ER contains enzymes that chemically modify and inactivate drugs, so more smooth ER increases the rate at which the drug is removed.",
+   "The smooth ER contains ribosomes that synthesize antibodies against the drug, which neutralize it more quickly with each dose.",
+   "The smooth ER stores the drug inside its lumen, which prevents the drug from reaching its target.",
+   "The smooth ER breaks down the drug with acidic hydrolytic enzymes delivered from lysosomes."
+  ],
+  "answer": 0,
+  "explanation": "Liver smooth ER contains detoxification enzymes that make drugs more water-soluble so they can be excreted; repeated exposure expands this membrane system, producing drug tolerance. Smooth ER lacks ribosomes."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which observation provides the strongest evidence for the hypothesis that mitochondria are descended from free-living prokaryotes that were engulfed by an ancestral cell?",
+  "choices": [
+   "Mitochondria are present in nearly all eukaryotic cells, including those of plants, animals and fungi.",
+   "Mitochondria produce ATP, which is the main energy-carrying molecule of all living cells.",
+   "Mitochondria are surrounded by membranes made of phospholipids, as are all other organelles of the endomembrane system.",
+   "Mitochondria contain their own circular DNA and ribosomes similar to prokaryotic ribosomes, and they divide by a process resembling binary fission."
+  ],
+  "answer": 3,
+  "explanation": "Features shared specifically with bacteria—circular genomes, prokaryote-like ribosomes and fission-like division—point to a bacterial ancestor. Being widespread, making ATP or having phospholipid membranes does not distinguish a bacterial origin."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A single-celled organism isolated from a hot spring has a plasma membrane, a cell wall, ribosomes and DNA that is not enclosed by a membrane. Which other feature would this cell most likely have?",
+  "choices": [
+   "A Golgi complex that modifies and packages proteins for secretion",
+   "DNA located in a nucleoid region of the cytoplasm, with no membrane-bound organelles such as mitochondria",
+   "Ribosomes attached to a rough endoplasmic reticulum",
+   "Chloroplasts that carry out photosynthesis using energy from light"
+  ],
+  "answer": 1,
+  "explanation": "DNA not enclosed by a membrane identifies a prokaryote; prokaryotes keep their DNA in a nucleoid and lack membrane-bound organelles, including the ER, Golgi complex, mitochondria and chloroplasts."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A cell shaped like a rectangular box measures 2 µm × 2 µm × 16 µm. A cube-shaped cell with the same volume has sides of 4 µm. What is the surface area-to-volume ratio of the box-shaped cell?",
+  "choices": [
+   "0.47 µm⁻¹",
+   "1.5 µm⁻¹",
+   "2.1 µm⁻¹",
+   "8.5 µm⁻¹"
+  ],
+  "answer": 2,
+  "explanation": "Surface area = 2(2·2 + 2·16 + 2·16) = 136 µm² and volume = 64 µm³, so SA:V = 136/64 ≈ 2.1 µm⁻¹. This is higher than the cube's 96/64 = 1.5 µm⁻¹, showing that an elongated shape increases relative surface area."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What is the surface area-to-volume ratio of the 3-cm cube?",
+  "choices": [
+   "0.5 cm⁻¹",
+   "2.0 cm⁻¹",
+   "3.0 cm⁻¹",
+   "6.0 cm⁻¹"
+  ],
+  "answer": 1,
+  "explanation": "Surface area = 6 × 3² = 54 cm² and volume = 3³ = 27 cm³, so SA:V = 54/27 = 2.0 cm⁻¹. A ratio of 3.0 cm⁻¹ belongs to the 2-cm cube and 6.0 cm⁻¹ to the 1-cm cube.",
+  "passage": "Students made agar cubes containing phenolphthalein, an indicator that is colorless in neutral conditions but turns pink in basic conditions. Cubes with sides of 1 cm, 2 cm and 3 cm were soaked in a basic sodium hydroxide (NaOH) solution for 10 minutes and then cut open. In every cube, the NaOH had diffused 0.3 cm inward from each surface, turning that outer region pink; the colorless center of each cube was itself a cube."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Approximately what percentage of the volume of the 2-cm cube turned pink?",
+  "choices": [
+   "34%",
+   "49%",
+   "66%",
+   "94%"
+  ],
+  "answer": 2,
+  "explanation": "The colorless center has sides of 2 − 2(0.3) = 1.4 cm, so its volume is 1.4³ ≈ 2.74 cm³, or about 34% of the 8 cm³ cube; the pink region is the remaining 66%. The 3-cm cube is only about 49% pink, and the 1-cm cube about 94%.",
+  "passage": "Students made agar cubes containing phenolphthalein, an indicator that is colorless in neutral conditions but turns pink in basic conditions. Cubes with sides of 1 cm, 2 cm and 3 cm were soaked in a basic sodium hydroxide (NaOH) solution for 10 minutes and then cut open. In every cube, the NaOH had diffused 0.3 cm inward from each surface, turning that outer region pink; the colorless center of each cube was itself a cube."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which conclusion about cells is best supported by this model?",
+  "choices": [
+   "As a cell becomes larger, its volume increases faster than its surface area, so a smaller fraction of its interior can be reached by diffusion from the surface in a given time.",
+   "As a cell becomes larger, its surface area increases faster than its volume, so substances diffuse more quickly into larger cells.",
+   "Diffusion is faster in larger cells, because the NaOH moved farther into the 3-cm cube than into the 1-cm cube.",
+   "Cell size has no effect on exchange with the environment, because the NaOH diffused the same distance into every cube."
+  ],
+  "answer": 0,
+  "explanation": "The diffusion distance was the same (0.3 cm), but the fraction of the cube reached dropped as size increased because SA:V fell (6, 3 and 2 cm⁻¹). Large cells therefore have trouble exchanging materials fast enough to supply their volume.",
+  "passage": "Students made agar cubes containing phenolphthalein, an indicator that is colorless in neutral conditions but turns pink in basic conditions. Cubes with sides of 1 cm, 2 cm and 3 cm were soaked in a basic sodium hydroxide (NaOH) solution for 10 minutes and then cut open. In every cube, the NaOH had diffused 0.3 cm inward from each surface, turning that outer region pink; the colorless center of each cube was itself a cube."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A spherical cell has a radius of 6 µm. The surface area of a sphere is 4πr², and its volume is (4/3)πr³. What is the surface area-to-volume ratio of the cell?",
+  "choices": [
+   "0.17 µm⁻¹",
+   "0.50 µm⁻¹",
+   "2.0 µm⁻¹",
+   "6.0 µm⁻¹"
+  ],
+  "answer": 1,
+  "explanation": "SA:V = 4πr² ÷ (4/3)πr³ = 3/r = 3/6 = 0.50 µm⁻¹. The value 2.0 µm⁻¹ is the inverted ratio, r/3."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A spherical cell grows from a radius of 5 µm to a radius of 10 µm. Assume that the cell's rate of nutrient uptake is proportional to its surface area and that its nutrient requirement is proportional to its volume. After growth, the rate of nutrient uptake per unit of cell volume is what fraction of its value before growth?",
+  "choices": [
+   "1/8",
+   "1/4",
+   "1/2",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Doubling the radius multiplies surface area by 2² = 4 and volume by 2³ = 8, so uptake per unit volume (SA:V) becomes 4/8 = 1/2 of its original value. The fraction 1/8 reflects the volume change alone."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Researchers make artificial vesicles whose membranes contain only phospholipids—no proteins. Equal concentrations of four substances are placed inside separate vesicles. Which substance would cross the vesicle membrane most rapidly?",
+  "choices": [
+   "Glucose",
+   "Sodium ions (Na⁺)",
+   "Insulin, a small protein",
+   "Oxygen (O₂)"
+  ],
+  "answer": 3,
+  "explanation": "Small nonpolar molecules such as O₂ dissolve in the hydrophobic interior of the bilayer and diffuse across directly. Ions, polar sugars and proteins require transport proteins or bulk transport."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The graph shows the rate at which two molecules, X and Y, enter cells across the plasma membrane at different external concentrations. Neither process requires ATP. Which statement best explains the shape of the curve for molecule Y?",
+  "choices": [
+   "Y moves through a limited number of carrier proteins, which become saturated at high external concentrations.",
+   "Y diffuses directly through the phospholipid bilayer, which becomes saturated with Y at high concentrations.",
+   "Y is moved by active transport, which stops increasing when the cell runs out of ATP.",
+   "The concentration gradient of Y reverses at high external concentrations, slowing its entry."
+  ],
+  "answer": 0,
+  "explanation": "Uptake of Y levels off because every transport protein is occupied at high concentrations (facilitated diffusion), while X increases steadily with concentration, as expected for simple diffusion through the bilayer. The problem states that neither process uses ATP.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">2</text><line x1=\"62\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"62\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">6</text><line x1=\"62\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">16</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">External concentration (mM)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Uptake rate (relative units)</text><path d=\"M62,228 L94.2,121 L126.4,85.3 L158.6,67.5 L190.8,56.8 L223,49.7 L255.2,44.6 L319.6,37.8 L384,33.5\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"57.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"89.7\" y=\"116.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"121.9\" y=\"80.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"154.1\" y=\"63\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"186.3\" y=\"52.3\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"218.5\" y=\"45.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"250.7\" y=\"40.1\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"315.1\" y=\"33.3\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"29\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"263.3\" y=\"26.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Molecule Y</text><path d=\"M62,228 L94.2,210.9 L126.4,193.8 L158.6,176.6 L190.8,159.5 L223,142.4 L255.2,125.3 L319.6,91 L384,56.8\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"94.2\" cy=\"210.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"193.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"158.6\" cy=\"176.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"159.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"125.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"91\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"56.8\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"303.5\" y=\"129.6\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Molecule X</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Cells with an internal concentration of 1 mM of amino acid A were placed in solutions containing amino acid A. Some cells were first treated with cyanide, which stops ATP production. The internal concentration of amino acid A was measured after 30 minutes.\n\nTreatment | External concentration | Internal concentration after 30 min\nNo cyanide | 1 mM | 9 mM\nCyanide | 1 mM | 1 mM\nNo cyanide | 10 mM | 25 mM\nCyanide | 10 mM | 10 mM\n\nWhich conclusion is best supported?",
+  "choices": [
+   "Amino acid A enters only by simple diffusion through the bilayer, because with cyanide the internal concentration matched the external concentration.",
+   "Cyanide makes the membrane impermeable to amino acid A, so the amino acid cannot enter treated cells.",
+   "Amino acid A is moved only by passive transport, because its internal concentration increased in both trials without cyanide.",
+   "Amino acid A is moved into the cells against its concentration gradient by a process that requires ATP; without ATP, it can move in only until internal and external concentrations are equal."
+  ],
+  "answer": 3,
+  "explanation": "Without cyanide, cells accumulate A to concentrations well above the outside, which requires energy; with cyanide, A still enters when the outside is higher (1 → 10 mM) but stops at equilibrium. Thus the membrane remains permeable, and accumulation depends on ATP."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Ouabain is a drug that specifically inhibits the Na⁺/K⁺ pump, which uses ATP to move 3 Na⁺ out of a cell and 2 K⁺ into the cell. The plasma membrane has channels that allow small, continuous leaks of Na⁺ and K⁺. Which change is predicted over time in cells treated with ouabain?",
+  "choices": [
+   "The intracellular Na⁺ concentration rises and the intracellular K⁺ concentration falls, as the ions leak down their gradients without being pumped back.",
+   "The intracellular Na⁺ concentration falls and the intracellular K⁺ concentration rises, as the ions leak down their gradients without being pumped back.",
+   "Neither concentration changes, because Na⁺ and K⁺ cannot cross the membrane unless the pump is active.",
+   "Both concentrations rise, because the cell uses its unspent ATP to move both ions inward."
+  ],
+  "answer": 0,
+  "explanation": "The pump normally keeps Na⁺ low and K⁺ high inside the cell. Without it, Na⁺ leaks in and K⁺ leaks out until the gradients run down."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The model shows two transport proteins in the plasma membrane of an intestinal cell, with typical concentrations on each side. Protein 1 hydrolyzes ATP; protein 2 does not. When protein 1 is inhibited, the uptake of glucose against its concentration gradient by protein 2 soon stops. Which statement best explains this observation?",
+  "choices": [
+   "Protein 2 hydrolyzes the ATP produced by protein 1, so it stops when protein 1 stops making ATP.",
+   "Glucose normally enters the cell through protein 1, so inhibiting protein 1 blocks glucose uptake directly.",
+   "Inhibiting protein 1 reverses the glucose gradient, so glucose diffuses out of the cell through protein 2.",
+   "Protein 2 is powered by Na⁺ moving down its concentration gradient into the cell, and protein 1 uses ATP to maintain that gradient."
+  ],
+  "answer": 3,
+  "explanation": "Protein 2 is a cotransporter (secondary active transport): Na⁺ flowing into the cell down its steep gradient drives glucose in against its gradient. The Na⁺ gradient is maintained by the ATP-driven Na⁺/K⁺ pump (protein 1); when the pump stops, the gradient dissipates and cotransport stops.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 290\" width=\"400\" height=\"290\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><rect x=\"178\" y=\"10\" width=\"44\" height=\"270\" fill=\"#eeeeee\" stroke=\"none\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"222\" y1=\"10\" x2=\"222\" y2=\"280\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"84\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Outside cell</text><text x=\"318\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Cytoplasm</text><text x=\"84\" y=\"46\" font-size=\"13\" text-anchor=\"middle\">Na⁺: 145 mM</text><text x=\"84\" y=\"64\" font-size=\"13\" text-anchor=\"middle\">glucose: 0.5 mM</text><text x=\"318\" y=\"46\" font-size=\"13\" text-anchor=\"middle\">Na⁺: 12 mM</text><text x=\"318\" y=\"64\" font-size=\"13\" text-anchor=\"middle\">glucose: 5 mM</text><rect x=\"166\" y=\"86\" width=\"68\" height=\"70\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"12\"/><text x=\"200\" y=\"126\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#0a1f44\">1</text><line x1=\"240\" y1=\"100\" x2=\"140\" y2=\"100\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"110\" y=\"105\" font-size=\"13\" text-anchor=\"middle\">3 Na⁺</text><line x1=\"140\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"110\" y=\"145\" font-size=\"13\" text-anchor=\"middle\">2 K⁺</text><text x=\"300\" y=\"124\" font-size=\"13\" text-anchor=\"middle\">ATP → ADP + Pᵢ</text><rect x=\"166\" y=\"186\" width=\"68\" height=\"76\" fill=\"#f9e3e9\" stroke=\"#b31942\" stroke-width=\"2\" rx=\"12\"/><text x=\"200\" y=\"230\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">2</text><line x1=\"130\" y1=\"205\" x2=\"268\" y2=\"205\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"84\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">Na⁺</text><text x=\"300\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">Na⁺</text><line x1=\"130\" y1=\"245\" x2=\"268\" y2=\"245\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"84\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">glucose</text><text x=\"310\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">glucose</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Samples of red blood cells are placed in three solutions. In solution X, the cells swell and burst. In solution Y, the cells shrink. In solution Z, the cells keep their normal shape. Which statement correctly describes solutions X and Y relative to the cells' cytoplasm?",
+  "choices": [
+   "X is hypertonic, and Y is hypotonic.",
+   "X is hypotonic, and Y is hypertonic.",
+   "X is hypotonic, and Y is isotonic.",
+   "X is isotonic, and Y is hypertonic."
+  ],
+  "answer": 1,
+  "explanation": "Water moves into cells placed in a hypotonic solution (lower solute concentration outside), making animal cells swell and burst, and moves out in a hypertonic solution, making them shrink. Solution Z is isotonic."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "At approximately what sucrose concentration would the potato cylinders show no change in mass?",
+  "choices": [
+   "0.1 M",
+   "0.3 M",
+   "0.5 M",
+   "1.0 M"
+  ],
+  "answer": 1,
+  "explanation": "The line crosses 0% change between 0.2 M (+6%) and 0.4 M (−6%), at about 0.3 M; at this concentration there is no net movement of water, so the solution and the tissue have equal water potentials.",
+  "passage": "Cylinders of potato tissue were weighed and placed in sucrose solutions of different concentrations in open beakers at 22 °C. After 24 hours, the cylinders were reweighed, and the percent change in mass was calculated. The results are shown in the graph.\n\nThe solute potential of a solution is Ψs = −iCRT, where i is the ionization constant (1 for sucrose), C is the molar concentration, R = 0.0831 L·bar/(mol·K) and T is the temperature in kelvins (°C + 273). Assume that the pressure potential of the solutions in the open beakers is 0 and that, at the sucrose concentration where the mass does not change, the water potential of the potato cells equals that of the solution.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">-30</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">-20</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">-10</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.8</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1.0</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Sucrose concentration (M)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Change in mass (%)</text><path d=\"M62,46.1 L126.4,99.6 L190.8,142.4 L255.2,170.9 L319.6,192.3 L384,203\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"170.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"203\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Based on the data, what is the best estimate of the water potential of the potato cells?",
+  "choices": [
+   "−14.7 bars",
+   "−7.4 bars",
+   "−0.55 bars",
+   "+7.4 bars"
+  ],
+  "answer": 1,
+  "explanation": "At about 0.3 M sucrose there is no net water movement, so Ψcells = Ψs = −(1)(0.3)(0.0831)(295) ≈ −7.4 bars. Using i = 2 (for an ionizing solute) gives −14.7 bars, and using 22 instead of 295 K gives −0.55 bars.",
+  "passage": "Cylinders of potato tissue were weighed and placed in sucrose solutions of different concentrations in open beakers at 22 °C. After 24 hours, the cylinders were reweighed, and the percent change in mass was calculated. The results are shown in the graph.\n\nThe solute potential of a solution is Ψs = −iCRT, where i is the ionization constant (1 for sucrose), C is the molar concentration, R = 0.0831 L·bar/(mol·K) and T is the temperature in kelvins (°C + 273). Assume that the pressure potential of the solutions in the open beakers is 0 and that, at the sucrose concentration where the mass does not change, the water potential of the potato cells equals that of the solution.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">-30</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">-20</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">-10</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.8</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1.0</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Sucrose concentration (M)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Change in mass (%)</text><path d=\"M62,46.1 L126.4,99.6 L190.8,142.4 L255.2,170.9 L319.6,192.3 L384,203\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"170.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"203\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement correctly describes the net movement of water for a potato cylinder placed in the 0.6 M sucrose solution?",
+  "choices": [
+   "Water moved into the potato cells, because the solution had a lower (more negative) water potential than the cells.",
+   "Water moved out of the potato cells, because the solution had a higher water potential than the cells.",
+   "Water moved out of the potato cells, because the solution had a lower (more negative) water potential than the cells.",
+   "Sucrose moved into the potato cells, increasing their mass, because sucrose was more concentrated outside the cells."
+  ],
+  "answer": 2,
+  "explanation": "The cylinder lost about 14% of its mass in 0.6 M sucrose. Water moves from higher to lower water potential, and the more concentrated sucrose solution had the lower water potential, so water left the cells.",
+  "passage": "Cylinders of potato tissue were weighed and placed in sucrose solutions of different concentrations in open beakers at 22 °C. After 24 hours, the cylinders were reweighed, and the percent change in mass was calculated. The results are shown in the graph.\n\nThe solute potential of a solution is Ψs = −iCRT, where i is the ionization constant (1 for sucrose), C is the molar concentration, R = 0.0831 L·bar/(mol·K) and T is the temperature in kelvins (°C + 273). Assume that the pressure potential of the solutions in the open beakers is 0 and that, at the sucrose concentration where the mass does not change, the water potential of the potato cells equals that of the solution.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">-30</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">-20</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">-10</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.0</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.2</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.4</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0.8</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1.0</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Sucrose concentration (M)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Change in mass (%)</text><path d=\"M62,46.1 L126.4,99.6 L190.8,142.4 L255.2,170.9 L319.6,192.3 L384,203\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"46.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"170.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"203\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The solute potential of a solution can be calculated as Ψs = −iCRT, where i is the ionization constant, C is the molar concentration, R = 0.0831 L·bar/(mol·K), and T is the temperature in kelvins (°C + 273). What is the solute potential of a 0.2 M NaCl solution at 25 °C? Assume NaCl dissociates completely (i = 2).",
+  "choices": [
+   "−19.8 bars",
+   "−9.9 bars",
+   "−5.0 bars",
+   "−0.83 bars"
+  ],
+  "answer": 1,
+  "explanation": "Ψs = −(2)(0.2 mol/L)(0.0831 L·bar/(mol·K))(298 K) ≈ −9.9 bars. Using i = 1 gives about −5.0 bars, and using 25 °C instead of 298 K gives −0.83 bars."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A plant cell has a solute potential (Ψs) of −0.9 MPa and a pressure potential (Ψp) of +0.4 MPa. The cell is placed in a solution in an open beaker with a water potential of −0.7 MPa. Water potential is Ψ = Ψs + Ψp. Which statement correctly predicts the initial net movement of water?",
+  "choices": [
+   "Water moves into the cell, because the cell's solute potential (−0.9 MPa) is lower than the water potential of the solution.",
+   "There is no net movement of water, because the cell wall prevents any change in cell volume.",
+   "Water moves into the cell, because the positive pressure potential draws water into the cell.",
+   "Water moves out of the cell, because the cell's water potential (−0.5 MPa) is higher than that of the solution."
+  ],
+  "answer": 3,
+  "explanation": "The cell's water potential is −0.9 + 0.4 = −0.5 MPa, which is higher than −0.7 MPa, so water moves out of the cell toward the lower water potential and turgor pressure decreases. Comparing only solute potential ignores the pressure exerted by the wall."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A U-tube is divided at its bottom by a membrane (dashed line) that is permeable to water but not to glucose, Na⁺ or Cl⁻. Arm 1 is filled with 0.5 M glucose and arm 2 with 0.3 M NaCl, to the same initial height. NaCl dissociates completely in water. Which outcome is expected after the system reaches equilibrium?",
+  "choices": [
+   "The liquid level in arm 2 rises, because NaCl dissociates into two ions, giving arm 2 the higher total solute concentration.",
+   "The liquid level in arm 1 rises, because the molar concentration of glucose is higher than that of NaCl.",
+   "The liquid levels stay the same, because both solutions contain solutes that cannot cross the membrane.",
+   "The liquid level in arm 1 rises, because glucose molecules are larger than Na⁺ and Cl⁻ ions and attract more water."
+  ],
+  "answer": 0,
+  "explanation": "Arm 2 contains 0.3 × 2 = 0.6 M dissolved particles versus 0.5 M in arm 1, so arm 2 has the lower solute (and water) potential and gains water. Comparing molarities alone ignores the ionization of NaCl.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><path d=\"M70,40 L70,200 Q70,240 110,240 L230,240 Q270,240 270,200 L270,40\" fill=\"none\" stroke=\"#000\" stroke-width=\"3\"/><path d=\"M130,40 L130,190 Q130,200 140,200 L200,200 Q210,200 210,190 L210,40\" fill=\"none\" stroke=\"#000\" stroke-width=\"3\"/><path d=\"M71.5,90 L128.5,90 L128.5,190 Q128.5,201.5 140,201.5 L200,201.5 Q208.5,201.5 208.5,190 L208.5,90 L268.5,90 L268.5,200 Q268.5,238.5 230,238.5 L110,238.5 Q71.5,238.5 71.5,200 Z\" fill=\"#dfe7f5\" stroke=\"none\"/><line x1=\"170\" y1=\"201\" x2=\"170\" y2=\"239\" stroke=\"#b31942\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/><text x=\"100\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">0.5 M</text><text x=\"100\" y=\"138\" font-size=\"13\" text-anchor=\"middle\">glucose</text><text x=\"240\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">0.3 M</text><text x=\"240\" y=\"138\" font-size=\"13\" text-anchor=\"middle\">NaCl</text><text x=\"100\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Arm 1</text><text x=\"240\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Arm 2</text><line x1=\"178\" y1=\"228\" x2=\"288\" y2=\"252\" stroke=\"#666666\" stroke-width=\"2\"/><text x=\"292\" y=\"257\" font-size=\"13\" text-anchor=\"start\" fill=\"#b31942\">membrane</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Paramecium is a single-celled freshwater protist with a contractile vacuole that collects excess water from the cytoplasm and expels it from the cell. The graph shows the rate of contraction of the contractile vacuole when paramecia are kept in water containing different concentrations of NaCl. All concentrations tested are hypotonic to the cytoplasm. Which statement best explains the trend?",
+  "choices": [
+   "In more concentrated surroundings, more NaCl enters the cell, so the vacuole must expel salt more often.",
+   "In more dilute surroundings, water leaves the cell faster by osmosis, so the vacuole must take up water more often.",
+   "In more dilute surroundings, water enters the cell faster by osmosis, so the vacuole must expel water more often.",
+   "In more concentrated surroundings, the cell gains more water, which slows the vacuole by diluting the cytoplasm."
+  ],
+  "answer": 2,
+  "explanation": "The steeper the water potential difference between pond water and cytoplasm, the faster water enters by osmosis; the contraction rate is highest (12 per minute) in pure water and falls as external NaCl rises, reducing the gradient.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"197.4\" x2=\"384\" y2=\"197.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"201.9\" font-size=\"13\" text-anchor=\"end\">2</text><line x1=\"62\" y1=\"166.9\" x2=\"384\" y2=\"166.9\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"171.4\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"62\" y1=\"136.3\" x2=\"384\" y2=\"136.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"140.8\" font-size=\"13\" text-anchor=\"end\">6</text><line x1=\"62\" y1=\"105.7\" x2=\"384\" y2=\"105.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"110.2\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"62\" y1=\"75.1\" x2=\"384\" y2=\"75.1\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"79.6\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"44.6\" x2=\"384\" y2=\"44.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"49.1\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">14</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">25</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">75</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">100</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">NaCl in surrounding water (mM)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Contractions per minute</text><path d=\"M62,44.6 L142.5,105.7 L223,151.6 L303.5,182.1 L384,205.1\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"44.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"105.7\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"151.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"182.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"205.1\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A leaf of the aquatic plant Elodea is observed under a microscope after being placed in a concentrated salt solution. The cytoplasm and plasma membrane of each cell shrink away from the cell wall. Which statement best explains this observation?",
+  "choices": [
+   "Water entered the cells by osmosis, because the salt solution had a lower water potential than the cytoplasm.",
+   "Salt entered the cells and dissolved part of the plasma membrane, separating it from the wall.",
+   "The cell wall expanded outward as it absorbed salt, pulling away from the plasma membrane.",
+   "Water left the cells by osmosis, because the salt solution had a lower water potential than the cytoplasm."
+  ],
+  "answer": 3,
+  "explanation": "Water moves from higher to lower water potential; in a concentrated salt solution, water leaves the cytoplasm and the protoplast shrinks away from the rigid wall (plasmolysis)."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What was the main purpose of group 1?",
+  "choices": [
+   "To show how fast oocytes swell when protein P is produced but blocked by mercury",
+   "To show that the reducing agent increases the water permeability of the membrane",
+   "To show how fast oocytes swell after the injection procedure when protein P is not produced",
+   "To show that oocytes cannot swell when placed in a hypotonic solution"
+  ],
+  "answer": 2,
+  "explanation": "Group 1 received an injection but no mRNA, so it controls for the injection itself and gives the baseline rate of water entry without protein P. Its oocytes did swell, but slowly.",
+  "passage": "The plasma membrane of a frog egg cell (oocyte) is only slightly permeable to water. Researchers injected oocytes either with water (group 1) or with mRNA encoding a human membrane protein, P (groups 2–4), and waited 3 days. Oocytes were then transferred from an isotonic solution into a strongly hypotonic solution, and their swelling was measured. Before the transfer, group 3 was treated with mercury chloride (HgCl₂), which binds to cysteine R groups in proteins. Group 4 was treated with HgCl₂ and then with a reducing agent that removes the mercury from proteins.\n\nGroup | Treatment | Swelling rate (% volume increase per min) | Burst within 10 min?\n1 | Water injected | 0.3 | No\n2 | P mRNA | 4.8 | Yes\n3 | P mRNA + HgCl₂ | 0.5 | No\n4 | P mRNA + HgCl₂ + reducing agent | 4.1 | Yes"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which conclusion is best supported by comparing groups 1 and 2?",
+  "choices": [
+   "Protein P increases the permeability of the plasma membrane to water.",
+   "Protein P actively pumps water out of the oocyte using ATP.",
+   "Protein P makes the oocyte cytoplasm hypotonic to the surrounding solution.",
+   "Protein P increases the strength of the plasma membrane so that oocytes resist bursting."
+  ],
+  "answer": 0,
+  "explanation": "Oocytes making protein P swelled about 16 times faster (4.8 vs 0.3% per min) and burst, so P allows water to cross the membrane rapidly—consistent with P being a water channel (aquaporin).",
+  "passage": "The plasma membrane of a frog egg cell (oocyte) is only slightly permeable to water. Researchers injected oocytes either with water (group 1) or with mRNA encoding a human membrane protein, P (groups 2–4), and waited 3 days. Oocytes were then transferred from an isotonic solution into a strongly hypotonic solution, and their swelling was measured. Before the transfer, group 3 was treated with mercury chloride (HgCl₂), which binds to cysteine R groups in proteins. Group 4 was treated with HgCl₂ and then with a reducing agent that removes the mercury from proteins.\n\nGroup | Treatment | Swelling rate (% volume increase per min) | Burst within 10 min?\n1 | Water injected | 0.3 | No\n2 | P mRNA | 4.8 | Yes\n3 | P mRNA + HgCl₂ | 0.5 | No\n4 | P mRNA + HgCl₂ + reducing agent | 4.1 | Yes"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which claim is best supported by comparing groups 3 and 4?",
+  "choices": [
+   "Mercury increases water movement through protein P, and the reducing agent blocks this increase.",
+   "The reducing agent creates new water channels in the membrane that do not contain protein P.",
+   "Mercury prevents the oocytes from translating the injected mRNA into protein P.",
+   "The low swelling rate in group 3 resulted from a reversible change in protein P, not from damage that killed the oocytes."
+  ],
+  "answer": 3,
+  "explanation": "HgCl₂ nearly abolished rapid swelling, but removing the mercury restored it (4.1% per min), so the effect was reversible: mercury reversibly blocked the protein, and the cells and protein were still functional.",
+  "passage": "The plasma membrane of a frog egg cell (oocyte) is only slightly permeable to water. Researchers injected oocytes either with water (group 1) or with mRNA encoding a human membrane protein, P (groups 2–4), and waited 3 days. Oocytes were then transferred from an isotonic solution into a strongly hypotonic solution, and their swelling was measured. Before the transfer, group 3 was treated with mercury chloride (HgCl₂), which binds to cysteine R groups in proteins. Group 4 was treated with HgCl₂ and then with a reducing agent that removes the mercury from proteins.\n\nGroup | Treatment | Swelling rate (% volume increase per min) | Burst within 10 min?\n1 | Water injected | 0.3 | No\n2 | P mRNA | 4.8 | Yes\n3 | P mRNA + HgCl₂ | 0.5 | No\n4 | P mRNA + HgCl₂ + reducing agent | 4.1 | Yes"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The graph shows the activity of a lysosomal hydrolase at different pH values. The pH inside lysosomes is about 5, and the pH of the cytosol is about 7.2 (dashed line). If a lysosome in a healthy cell breaks open and releases a small amount of this enzyme into the cytosol, which outcome is most likely?",
+  "choices": [
+   "Little damage to the cell, because the enzyme has very low activity at the pH of the cytosol",
+   "Extensive damage to the cell, because the enzyme is most active at the pH of the cytosol",
+   "Little damage to the cell, because the enzyme is immediately enclosed by the Golgi complex",
+   "Extensive damage to the cell, because the cytosol lowers the pH of the enzyme to 5"
+  ],
+  "answer": 0,
+  "explanation": "The enzyme works best near pH 5 and is nearly inactive at pH 7.2, so compartmentalization in acidic lysosomes, together with pH-dependent activity, protects the cytosol from small leaks.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"189.1\" x2=\"384\" y2=\"189.1\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"193.6\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"150.2\" x2=\"384\" y2=\"150.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"154.7\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"111.3\" x2=\"384\" y2=\"111.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"115.8\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"72.4\" x2=\"384\" y2=\"72.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"76.9\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"62\" y1=\"33.5\" x2=\"384\" y2=\"33.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"38\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">3</text><line x1=\"126.4\" y1=\"228\" x2=\"126.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"190.8\" y1=\"228\" x2=\"190.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"255.2\" y1=\"228\" x2=\"255.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"319.6\" y1=\"228\" x2=\"319.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">7</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">pH</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Enzyme activity (% of max)</text><line x1=\"332.5\" y1=\"14\" x2=\"332.5\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"328.5\" y=\"28\" font-size=\"13\" text-anchor=\"end\">cytosol</text><path d=\"M62,222.4 C67.4,219 83.5,214.1 94.2,201.7 C104.9,189.3 115.7,169.6 126.4,148 C137.1,126.4 147.9,91.3 158.6,72.2 C169.3,53.1 180.1,33.5 190.8,33.5 C201.5,33.5 212.3,53.1 223,72.2 C233.7,91.3 244.5,126.4 255.2,148 C265.9,169.6 276.7,189.3 287.4,201.7 C298.1,214.1 308.9,218.2 319.6,222.4 C330.3,226.7 341.1,226.3 351.8,227.2 C362.5,228.2 378.6,227.8 384,227.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Liver cells are broken open and centrifuged at increasing speeds to produce four fractions: P1 (nuclei), P2 (mitochondria and lysosomes), P3 (fragments of ER and Golgi membranes, and ribosomes) and S (the remaining liquid, which corresponds to the cytosol). The activity of two enzymes is measured in each fraction.\n\nEnzyme | P1 | P2 | P3 | S\nEnzyme 1 | 3% | 90% | 4% | 3%\nEnzyme 2 | 2% | 3% | 5% | 90%\n\nEnzyme 2 most likely functions in which process?",
+  "choices": [
+   "The Krebs (citric acid) cycle",
+   "Modification of proteins in the Golgi complex",
+   "Glycolysis",
+   "Hydrolysis of macromolecules in lysosomes"
+  ],
+  "answer": 2,
+  "explanation": "Nearly all of enzyme 2 is in the soluble fraction, which corresponds to the cytosol, where glycolysis occurs. The Krebs cycle (mitochondria) and lysosomal hydrolysis would place an enzyme in P2, and Golgi enzymes would sediment with membranes in P3."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A secreted protein normally begins with a short signal sequence that directs the ribosome making it to the rough ER. Researchers alter the gene so that the protein is made without its signal sequence, but the rest of the protein is unchanged. Where would the altered protein most likely accumulate?",
+  "choices": [
+   "In the cytosol",
+   "In the lumen of the rough ER",
+   "In the Golgi complex",
+   "Outside the cell, after secretion"
+  ],
+  "answer": 0,
+  "explanation": "Without the signal sequence, translation is completed on a free ribosome and the protein is released into the cytosol; it never enters the endomembrane system, so it cannot be processed in the ER and Golgi complex or secreted."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The table shows the percentage of cell volume occupied by several structures in three cell types, K, L and M.\n\nStructure | Cell K | Cell L | Cell M\nChloroplasts | 0% | 22% | 0%\nCentral vacuole | 0% | 60% | 0%\nRough ER | 18% | 2% | 1%\nMitochondria | 7% | 2% | 34%\n\nWhich identification of the three cell types is most consistent with the data?",
+  "choices": [
+   "K: a heart muscle cell; L: a leaf cell; M: an antibody-secreting cell",
+   "K: an antibody-secreting cell; L: a leaf cell; M: a heart muscle cell",
+   "K: a leaf cell; L: an antibody-secreting cell; M: a heart muscle cell",
+   "K: an antibody-secreting cell; L: a heart muscle cell; M: a leaf cell"
+  ],
+  "answer": 1,
+  "explanation": "Cell K has abundant rough ER, as expected for a cell secreting proteins such as antibodies; cell L has chloroplasts and a large central vacuole, so it is a plant leaf cell; cell M devotes a third of its volume to mitochondria, matching the high ATP demand of heart muscle."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Cells from an early embryo normally attach to and sort with other cells of the same tissue type. When the embryonic cells are treated with an enzyme that removes carbohydrate chains from the outer surface of the plasma membrane, the cells still survive but no longer sort correctly. Which conclusion is best supported?",
+  "choices": [
+   "Carbohydrate chains form the hydrophobic interior of the plasma membrane.",
+   "Carbohydrate chains are required for the cells to carry out aerobic respiration.",
+   "Carbohydrates attached to membrane proteins and lipids function in cell-to-cell recognition.",
+   "Carbohydrate chains act as channels that allow water to cross the membrane."
+  ],
+  "answer": 2,
+  "explanation": "Glycoproteins and glycolipids on the extracellular surface act as identification tags; removing them disrupted recognition and sorting without killing the cells."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Surface proteins of a mouse cell were tagged with a green fluorescent label and those of a human cell with a red label. The two cells were fused into one hybrid cell. At 37 °C, the green and red labels were evenly mixed over the whole surface within 40 minutes, even when ATP production was blocked. At 15 °C, the labels stayed on separate halves of the cell for several hours. Which conclusion is best supported?",
+  "choices": [
+   "Membrane proteins are moved across the cell surface by ATP-powered motor proteins that work only at 37 °C.",
+   "Membrane proteins are fixed in place, and the mixing at 37 °C resulted from new proteins being synthesized.",
+   "Membrane proteins move only at low temperatures, when the bilayer becomes more fluid.",
+   "Membrane proteins move laterally within a fluid bilayer; this movement does not require ATP and is slower at lower temperature."
+  ],
+  "answer": 3,
+  "explanation": "Mixing still occurred without ATP, so it was diffusion of proteins within the fluid bilayer; at 15 °C the membrane is less fluid, so diffusion was greatly slowed. This supports the fluid mosaic model."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Red blood cells contain about 300 mOsm/L of solutes that cannot cross the plasma membrane. When placed in 300 mOsm/L sucrose (which cannot cross the membrane), the cells keep their shape. When placed in 300 mOsm/L urea, which crosses the membrane readily, the cells swell and burst. Which explanation best accounts for the result in urea?",
+  "choices": [
+   "Urea diffuses into the cells until its concentration is equal on both sides, so the total solute concentration inside exceeds that outside, and water follows into the cells.",
+   "The urea solution is hypertonic to the cells, so water moves out of the cells, which causes them to burst.",
+   "Urea dissolves the phospholipids of the plasma membrane, so the membrane breaks apart.",
+   "Urea is actively pumped out of the cells, which draws water into the cells along with it."
+  ],
+  "answer": 0,
+  "explanation": "Because urea crosses the membrane, it does not hold water outside the cell; it equilibrates across the membrane, adding to the trapped internal solutes, so the interior has the lower water potential and water enters. A solution can have the same osmolarity as the cell yet be hypotonic if its solute penetrates."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Developing red blood cells produce large amounts of hemoglobin, a protein that remains in the cytosol. Cells in the pancreas produce large amounts of insulin, a protein that is secreted. Which statement correctly predicts where these proteins are synthesized?",
+  "choices": [
+   "Hemoglobin is made by ribosomes bound to the rough ER, and insulin is made by free ribosomes in the cytosol.",
+   "Both proteins are made by ribosomes bound to the rough ER and then sorted by the Golgi complex.",
+   "Hemoglobin is made by free ribosomes in the cytosol, and insulin is made by ribosomes bound to the rough ER.",
+   "Both proteins are made by free ribosomes and then transported into the Golgi complex."
+  ],
+  "answer": 2,
+  "explanation": "Proteins that function in the cytosol are completed on free ribosomes, while proteins destined for secretion are made on ribosomes bound to the rough ER and travel through the endomembrane system."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In pancreatic beta cells, insulin is stored inside membrane-bound vesicles in the cytoplasm. When blood glucose rises, insulin is released from the cells within minutes. Which process releases the insulin?",
+  "choices": [
+   "Endocytosis, in which the plasma membrane folds inward and pinches off to form vesicles",
+   "Exocytosis, in which vesicles fuse with the plasma membrane and release their contents outside the cell",
+   "Simple diffusion, in which insulin crosses the phospholipid bilayer down its concentration gradient",
+   "Facilitated diffusion, in which insulin passes through channel proteins in the plasma membrane"
+  ],
+  "answer": 1,
+  "explanation": "Large molecules like proteins cannot cross the bilayer; they are secreted when vesicle membranes fuse with the plasma membrane (exocytosis). Endocytosis moves materials into the cell."
  }
 ]

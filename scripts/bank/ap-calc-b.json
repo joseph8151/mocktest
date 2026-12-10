@@ -1,0 +1,856 @@
+[
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is lim x→0 of (2ˣ − 1)/x ?",
+  "choices": [
+   "0.500",
+   "0.693",
+   "1.000",
+   "1.386"
+  ],
+  "answer": 1,
+  "explanation": "A table or graph of (2ˣ − 1)/x near x = 0 levels off at 0.693, which is ln 2. Treating the expression like (eˣ − 1)/x gives 1, which ignores that the base is 2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let g(x) = eˣ − 3x². How many zeros does g have on the closed interval [−1, 4]?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Graphing g shows sign changes on (−1, 0), (0, 1) and (3, 4), so the continuous function g has three zeros there. Checking only the endpoints, where g(−1) < 0 and g(4) > 0, would suggest just one."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let f(x) = 6eˣ/(2eˣ + 5). Since lim x→∞ f(x) = 3, the line y = 3 is a horizontal asymptote of the graph of f. For what value of x is f(x) equal to 90% of this limiting value?",
+  "choices": [
+   "0.993",
+   "2.120",
+   "2.603",
+   "3.114"
+  ],
+  "answer": 3,
+  "explanation": "Solve 6eˣ/(2eˣ + 5) = 2.7: 6eˣ = 5.4eˣ + 13.5, so eˣ = 22.5 and x = ln 22.5 ≈ 3.114 (or intersect y = f(x) with y = 2.7 on a calculator). Forgetting to multiply 2.7 by the 5 in the denominator leads to x ≈ 2.120."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is lim x→∞ of (√(9x² + 5x) − 3x) ?",
+  "choices": [
+   "0.000",
+   "0.556",
+   "0.833",
+   "1.667"
+  ],
+  "answer": 2,
+  "explanation": "Multiplying by the conjugate gives 5x/(√(9x² + 5x) + 3x), which approaches 5/6 ≈ 0.833 as x → ∞. Answering 0 treats ∞ − ∞ as 0."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is lim x→0 of (x − sin x)/x³ ?",
+  "choices": [
+   "0.000",
+   "0.167",
+   "0.500",
+   "1.000"
+  ],
+  "answer": 1,
+  "explanation": "Evaluating the expression at values of x close to 0 (for example x = 0.01 and x = −0.01) gives about 0.1667, so the limit is 1/6 ≈ 0.167. Answering 0 assumes x − sin x reaches 0 faster than x³ does, but it does not."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is lim x→0 of (1 + 2x)^(1/x) ?",
+  "choices": [
+   "1.000",
+   "2.718",
+   "5.437",
+   "7.389"
+  ],
+  "answer": 3,
+  "explanation": "Tables of (1 + 2x)^(1/x) on both sides of 0 approach 7.389 = e², because (1 + 2x)^(1/x) = [(1 + 2x)^(1/(2x))]² and the bracket approaches e. The form 1^∞ is indeterminate, so 1 is not the limit."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = kx + 3 for x ≤ 1 and f(x) = e^(kx) for x > 1, where k is a positive constant. For what value of k is f continuous at x = 1?",
+  "choices": [
+   "1.099",
+   "1.386",
+   "1.505",
+   "1.746"
+  ],
+  "answer": 2,
+  "explanation": "Continuity at x = 1 requires k + 3 = eᵏ. Intersecting y = x + 3 with y = eˣ gives the positive solution k ≈ 1.505. Using eᵏ = 3 ignores the k in the left-hand piece."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = (e^(x − 1) − x)/(x − 1)² for x ≠ 1. What value must be assigned to f(1) so that f is continuous at x = 1?",
+  "choices": [
+   "0.000",
+   "0.500",
+   "1.000",
+   "2.718"
+  ],
+  "answer": 1,
+  "explanation": "A table or graph of f near x = 1 shows the values approaching 0.5, so f(1) must equal lim x→1 f(x) = 0.500. Substituting x = 1 gives 0/0, which is indeterminate, not 0."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let f(x) = (1 − cos(kx))/x² for x ≠ 0 and f(0) = 5, where k is a positive constant. For what value of k is f continuous at x = 0?",
+  "choices": [
+   "2.236",
+   "3.162",
+   "5.000",
+   "10.000"
+  ],
+  "answer": 1,
+  "explanation": "Near 0, (1 − cos(kx))/x² approaches k²/2 (check with a table for a trial k). Continuity requires k²/2 = 5, so k = √10 ≈ 3.162. Setting k² = 5 forgets the factor 1/2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "What is lim x→0 of (cos x)^(1/x²) ?",
+  "choices": [
+   "0.368",
+   "0.607",
+   "1.000",
+   "1.649"
+  ],
+  "answer": 1,
+  "explanation": "ln[(cos x)^(1/x²)] = ln(cos x)/x² → −1/2, so the limit is e^(−1/2) ≈ 0.607; a table near x = 0 confirms this. The answer 1 comes from treating 1^∞ as 1."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "For what value of the constant a is lim x→∞ (1 + a/x)^(3x) = 10 ?",
+  "choices": [
+   "0.768",
+   "1.204",
+   "2.303",
+   "3.333"
+  ],
+  "answer": 0,
+  "explanation": "lim x→∞ (1 + a/x)^(3x) = e^(3a), so e^(3a) = 10 and a = (ln 10)/3 ≈ 0.768. Using ln 10 ≈ 2.303 ignores the 3 in the exponent."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let f(x) = x·2ˣ. What is the instantaneous rate of change of f at x = 1.5 ?",
+  "choices": [
+   "1.961",
+   "4.243",
+   "5.769",
+   "6.000"
+  ],
+  "answer": 2,
+  "explanation": "By the product rule f′(x) = 2ˣ + x·2ˣ·ln 2, so f′(1.5) ≈ 5.769 (a calculator's numerical derivative agrees). The value 6.000 is the average rate of change on [1, 2], not the instantaneous rate."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The amount of water W(t), in liters, in a tank is a differentiable function of time t, in minutes. Selected values are shown.\n\nt (minutes):   0     2     4     6     8\nW(t) (liters): 12.0  15.6  20.1  23.4  24.9\n\nUsing the data, what is the best estimate of W′(5), in liters per minute?",
+  "choices": [
+   "1.20",
+   "1.65",
+   "1.95",
+   "3.30"
+  ],
+  "answer": 1,
+  "explanation": "The best estimate uses the values that bracket t = 5 most closely: (W(6) − W(4))/(6 − 4) = (23.4 − 20.1)/2 = 1.65 L/min. The value 3.30 is the change in W without dividing by the 2-minute interval."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let h(x) = (x² + 1)/(eˣ + 1). What is h′(0.5) ?",
+  "choices": [
+   "0.084",
+   "0.472",
+   "0.607",
+   "0.671"
+  ],
+  "answer": 0,
+  "explanation": "By the quotient rule h′(x) = [2x(eˣ + 1) − (x² + 1)eˣ]/(eˣ + 1)², which gives h′(0.5) ≈ 0.084. Adding the two terms in the numerator instead of subtracting gives 0.671."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is lim h→0 of [(2 + h)^(2 + h) − 4]/h ?",
+  "choices": [
+   "2.773",
+   "4.000",
+   "6.773",
+   "7.496"
+  ],
+  "answer": 2,
+  "explanation": "The limit is the derivative of y = xˣ at x = 2. A numerical derivative gives 6.773, which equals 4(1 + ln 2). The value 7.496 is a single difference quotient with h = 0.1, only an estimate of the limit."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = √x + sin x. At what value of x in the interval (0, π) does the graph of f have a horizontal tangent line?",
+  "choices": [
+   "1.065",
+   "1.571",
+   "1.938",
+   "2.500"
+  ],
+  "answer": 2,
+  "explanation": "f′(x) = 1/(2√x) + cos x. Graphing f′ (or f) shows f′(x) = 0 at x ≈ 1.938. The choice π/2 ≈ 1.571 is where cos x = 0, but there f′ still equals 1/(2√x) > 0."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = 2ˣ and g(x) = x². What is the greatest value of x for which the lines tangent to the graphs of f and g are parallel?",
+  "choices": [
+   "0.485",
+   "2.000",
+   "3.212",
+   "4.000"
+  ],
+  "answer": 2,
+  "explanation": "Parallel tangents need f′(x) = g′(x): 2ˣ ln 2 = 2x. The solutions are x ≈ 0.485 and x ≈ 3.212, so the greatest is 3.212. The values 2 and 4 are where the graphs intersect (f = g), not where their slopes match."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The line tangent to the graph of f(x) = x³ − 2x at x = 1.3 intersects the graph of f at one other point. What is the x-coordinate of that point?",
+  "choices": [
+   "-2.600",
+   "-1.414",
+   "-1.300",
+   "2.600"
+  ],
+  "answer": 0,
+  "explanation": "The tangent line is y = f(1.3) + f′(1.3)(x − 1.3) = 3.07x − 4.394. Solving x³ − 2x = 3.07x − 4.394 on a calculator gives x = 1.3 (the point of tangency) and x = −2.6. The value −1.414 is a zero of f, not an intersection with the tangent line."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = 5(0.8)ˣ. What is f′(3) ?",
+  "choices": [
+   "-0.571",
+   "-0.114",
+   "2.560",
+   "9.600"
+  ],
+  "answer": 0,
+  "explanation": "For an exponential function, f′(x) = 5(0.8)ˣ·ln 0.8, so f′(3) ≈ −0.571. Applying the power rule (5x·0.8^(x − 1)) gives 9.600, which is not valid when the variable is in the exponent."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let f(x) = e^(kx) for x ≤ 1 and f(x) = mx + 0.5 for x > 1, where k and m are constants with k > 0. If f is differentiable at x = 1, what is the value of m?",
+  "choices": [
+   "-0.313",
+   "0.768",
+   "1.656",
+   "2.156"
+  ],
+  "answer": 2,
+  "explanation": "Continuity gives eᵏ = m + 0.5 and matching slopes gives keᵏ = m, so eᵏ(1 − k) = 0.5. The positive solution is k ≈ 0.768, so m = keᵏ ≈ 1.656. The value -0.313 comes from the negative solution for k, which the condition k > 0 excludes."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let y = x·e^(−x/2). The line normal to the graph at the point where x = 1 intersects the x-axis at what value of x?",
+  "choices": [
+   "-1.000",
+   "0.816",
+   "1.184",
+   "3.000"
+  ],
+  "answer": 2,
+  "explanation": "At x = 1, y ≈ 0.607 and y′ = e^(−x/2)(1 − x/2) ≈ 0.303, so the normal slope is −1/0.303 ≈ −3.297. Setting 0 = 0.607 − 3.297(x − 1) gives x ≈ 1.184. The value −1.000 is where the tangent line, not the normal line, crosses the x-axis."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "For some x > 0, the line y = 3x + b is tangent to the graph of f(x) = eˣ − x². What is the value of b?",
+  "choices": [
+   "-2.625",
+   "1.924",
+   "2.625",
+   "3.146"
+  ],
+  "answer": 0,
+  "explanation": "Tangency requires f′(x) = eˣ − 2x = 3; a calculator gives x ≈ 1.924. Then b = f(x) − 3x ≈ -2.625. The value 2.625 has the sign reversed (3x − f(x))."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "If y = ln(1 + e^(2x)), what is dy/dx at x = 0.3 ?",
+  "choices": [
+   "0.354",
+   "0.646",
+   "1.037",
+   "1.291"
+  ],
+  "answer": 3,
+  "explanation": "By the chain rule dy/dx = 2e^(2x)/(1 + e^(2x)), which is 1.291 at x = 0.3. Leaving out the factor 2 from the derivative of e^(2x) gives 0.646."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "If f(x) = arctan(3x), what is f′(0.4) ?",
+  "choices": [
+   "0.410",
+   "1.230",
+   "2.027",
+   "2.586"
+  ],
+  "answer": 1,
+  "explanation": "f′(x) = 3/(1 + 9x²), so f′(0.4) = 3/2.44 ≈ 1.230. Forgetting to square the 3 inside (using 1 + 3x²) gives 2.027."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let f(x) = √(x³ + 1) and g(x) = cos x. If h(x) = f(g(x)), what is h′(1) ?",
+  "choices": [
+   "-0.893",
+   "-0.342",
+   "0.342",
+   "0.407"
+  ],
+  "answer": 1,
+  "explanation": "h′(x) = f′(g(x))·g′(x) = f′(cos x)·(−sin x), so h′(1) ≈ -0.342. Using f′(1) instead of f′(cos 1) evaluates f′ at the wrong input."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = x + e^(x/2), and let g be the inverse function of f. What is g′(3) ?",
+  "choices": [
+   "0.309",
+   "0.525",
+   "1.188",
+   "1.906"
+  ],
+  "answer": 1,
+  "explanation": "Solve f(a) = 3 with a calculator: a ≈ 1.188. Then g′(3) = 1/f′(a) = 1/(1 + ½e^(a/2)) ≈ 0.525. Using 1/f′(3) evaluates f′ at the wrong point."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The point (1, b) lies on the curve x² + xy + y³ = 7. What is the slope of the line tangent to the curve at this point?",
+  "choices": [
+   "-0.454",
+   "-0.403",
+   "-0.250",
+   "0.403"
+  ],
+  "answer": 1,
+  "explanation": "Solve 1 + b + b³ = 7 to get b ≈ 1.634. Implicit differentiation gives 2x + y + x·y′ + 3y²y′ = 0, so y′ = −(2x + y)/(x + 3y²) ≈ -0.403. Dropping the x·y′ term from the product rule gives -0.454."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = x·e^(−x²). What is f″(0.8) ?",
+  "choices": [
+   "-1.451",
+   "-0.148",
+   "0.295",
+   "0.422"
+  ],
+  "answer": 0,
+  "explanation": "f′(x) = e^(−x²)(1 − 2x²) and f″(x) = e^(−x²)(4x³ − 6x), so f″(0.8) ≈ -1.451 (a calculator's second numerical derivative agrees). The value -0.148 is f′(0.8), the first derivative."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "If f(x) = x·arccos x, what is f′(0.5) ?",
+  "choices": [
+   "-0.577",
+   "0.470",
+   "1.047",
+   "1.625"
+  ],
+  "answer": 1,
+  "explanation": "f′(x) = arccos x − x/√(1 − x²), so f′(0.5) = π/3 − 0.5/√0.75 ≈ 0.470. Treating the derivative of arccos x as +1/√(1 − x²) gives 1.624."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The point (0.5, b) lies on the curve e^(xy) + y = 3. What is dy/dx at this point?",
+  "choices": [
+   "-2.153",
+   "-1.130",
+   "-0.951",
+   "1.130"
+  ],
+  "answer": 1,
+  "explanation": "Solving e^(0.5b) + b = 3 gives b ≈ 1.188. Differentiating: e^(xy)(y + xy′) + y′ = 0, so y′ = −ye^(xy)/(xe^(xy) + 1) ≈ -1.130. Forgetting the xy′ term inside the chain rule gives -2.153."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Consider the curve x³ + y³ = 6xy. At what x-coordinate does the curve have a horizontal tangent line at a point in the first quadrant?",
+  "choices": [
+   "1.587",
+   "2.520",
+   "3.000",
+   "3.175"
+  ],
+  "answer": 1,
+  "explanation": "Implicit differentiation gives dy/dx = (2y − x²)/(y² − 2x). Setting 2y = x² and substituting into the curve gives x⁶/8 = 2x³, so x³ = 16 and x ≈ 2.520. The value 3.175 is where the tangent is vertical (y² = 2x); 3.000 is where the curve meets y = x."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let f(x) = eˣ + x³, and let g be the inverse function of f. The line tangent to the graph of g at x = 5 crosses the y-axis at what y-value?",
+  "choices": [
+   "0.132",
+   "0.534",
+   "1.194",
+   "1.854"
+  ],
+  "answer": 1,
+  "explanation": "Solve f(a) = 5: a ≈ 1.194, so g(5) = a and g′(5) = 1/f′(a) = 1/(eᵃ + 3a²) ≈ 0.132. The tangent line y = g(5) + g′(5)(x − 5) has y-intercept a − 5g′(5) ≈ 0.534. The value 1.194 is g(5) itself, the y-value at x = 5."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "The point (2, b) lies on the curve x²y + y³ = 10. The line tangent to the curve at this point intersects the y-axis at what y-value?",
+  "choices": [
+   "0.452",
+   "1.557",
+   "2.662",
+   "3.270"
+  ],
+  "answer": 2,
+  "explanation": "Solving 4b + b³ = 10 gives b ≈ 1.557. From 2xy + x²y′ + 3y²y′ = 0, y′ = −2xy/(x² + 3y²) ≈ -0.553 at the point, so the y-intercept is b − 2y′ ≈ 2.662. Adding 2y′ instead of subtracting gives 0.452."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "A particle moves along the x-axis with velocity v(t) = t·cos t for t ≥ 0. What is the acceleration of the particle at time t = 2 ?",
+  "choices": [
+   "-2.235",
+   "-1.819",
+   "-0.832",
+   "1.402"
+  ],
+  "answer": 0,
+  "explanation": "Acceleration is v′(t) = cos t − t·sin t, so a(2) ≈ -2.235. The value -0.832 is the velocity at t = 2, not the acceleration."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is lim x→0 of (3ˣ − 1)/sin(2x) ?",
+  "choices": [
+   "0.000",
+   "0.500",
+   "0.549",
+   "1.099"
+  ],
+  "answer": 2,
+  "explanation": "Both numerator and denominator approach 0, so by L'Hospital's Rule the limit is (3ˣ ln 3)/(2cos 2x) at x = 0, which is (ln 3)/2 ≈ 0.549. Forgetting the factor 2 from the chain rule gives ln 3 ≈ 1.099."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "During a storm, the depth of snow on a field is modeled by D(t) = 2 + 3 ln(1 + t) − 0.1t² inches, where t is measured in hours. Which of the following best describes the depth of the snow at time t = 6 hours?",
+  "choices": [
+   "It is increasing at a rate of 0.771 inch per hour.",
+   "It is increasing at a rate of 1.629 inches per hour.",
+   "It is decreasing at a rate of 1.629 inches per hour.",
+   "It is decreasing at a rate of 0.771 inch per hour."
+  ],
+  "answer": 3,
+  "explanation": "D′(t) = 3/(1 + t) − 0.2t, so D′(6) = 3/7 − 1.2 ≈ −0.771. The negative derivative means the depth is decreasing at 0.771 inch per hour; 1.629 comes from adding 3/7 and 1.2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The number of fish in a pond t months after stocking is modeled by P(t) = 800/(1 + 3e^(−0.4t)). At what rate, in fish per month, is the population changing at t = 5 ?",
+  "choices": [
+   "60.000",
+   "64.867",
+   "65.722",
+   "73.798"
+  ],
+  "answer": 2,
+  "explanation": "The instantaneous rate is P′(5), found with a numerical derivative: about 65.722 fish per month. The value 73.798 is the average rate of change over the first 5 months."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "A particle moves along a line with velocity v(t) = 4cos t − t for 0 ≤ t ≤ 6. At what time t does the particle change direction?",
+  "choices": [
+   "1.252",
+   "1.571",
+   "2.133",
+   "3.394"
+  ],
+  "answer": 0,
+  "explanation": "The particle changes direction where v changes sign. Graphing v shows a single zero at t ≈ 1.252, where v goes from positive to negative. The value π/2 ≈ 1.571 is where 4cos t = 0, but there v = −π/2 ≠ 0."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Air is pumped into a spherical balloon so that its volume increases at a constant rate of 20 cubic centimeters per second. How fast, in centimeters per second, is the radius increasing at the instant the volume is 500 cubic centimeters? (The volume of a sphere is V = (4/3)πr³.)",
+  "choices": [
+   "0.040",
+   "0.066",
+   "0.197",
+   "0.323"
+  ],
+  "answer": 1,
+  "explanation": "At V = 500, r = (375/π)^(1/3) ≈ 4.924 cm. Since dV/dt = 4πr²·dr/dt, dr/dt = 20/(4πr²) ≈ 0.066 cm/s. Differentiating (4/3)πr³ as (4/3)πr² (losing the factor 3) gives 0.197."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = √(x³ + 2x). What is the approximation of f(2.3) found by using the line tangent to the graph of f at x = 2 ?",
+  "choices": [
+   "3.464",
+   "4.070",
+   "4.095",
+   "4.119"
+  ],
+  "answer": 1,
+  "explanation": "f(2) = √12 ≈ 3.464 and f′(2) = 14/(2√12) ≈ 2.021, so L(2.3) = 3.464 + 2.021(0.3) ≈ 4.070. The value 4.095 is the actual value f(2.3), not the tangent-line approximation."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The temperature of a cup of coffee, in degrees Celsius, is modeled by T(t) = 20 + 70e^(−0.04t), where t is in minutes. At what time t is the temperature of the coffee decreasing at a rate of 1.5 degrees Celsius per minute?",
+  "choices": [
+   "0.624",
+   "15.604",
+   "35.293",
+   "96.076"
+  ],
+  "answer": 1,
+  "explanation": "T′(t) = −2.8e^(−0.04t). Solving −2.8e^(−0.04t) = −1.5 gives t = 25 ln(2.8/1.5) ≈ 15.604 minutes. Omitting the chain-rule factor −0.04 (solving 70e^(−0.04t) = 1.5) gives about 96.076."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let g(x) = ln(1 + 3x). The line tangent to the graph of g at x = 1 is used to approximate g(1.2). Which of the following gives the approximation and correctly describes it?",
+  "choices": [
+   "1.536, an underestimate",
+   "1.526, an overestimate",
+   "1.526, an underestimate",
+   "1.536, an overestimate"
+  ],
+  "answer": 3,
+  "explanation": "L(x) = ln 4 + (3/4)(x − 1), so L(1.2) ≈ 1.536. Because g″(x) = −9/(1 + 3x)² < 0, the graph is concave down and lies below its tangent line, so the approximation is an overestimate (the actual value is 1.526)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Water drains from a conical tank (vertex down) with height 10 meters and top radius 4 meters at a constant rate of 2 cubic meters per minute. At what rate, in meters per minute, is the depth of the water changing at the instant the tank holds 30 cubic meters of water? (The volume of a cone is V = (1/3)πr²h.)",
+  "choices": [
+   "-0.125",
+   "-0.087",
+   "-0.040",
+   "0.125"
+  ],
+  "answer": 0,
+  "explanation": "By similar triangles r = 0.4h, so V = (0.16π/3)h³. V = 30 gives h ≈ 5.636 m, and dV/dt = 0.16πh²·dh/dt = −2 gives dh/dt ≈ -0.125 m/min. Holding r fixed at 4 m gives −0.040, which ignores that the radius shrinks as the water drains."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A point moves along the curve y = ln x so that its x-coordinate increases at a constant rate of 3 units per second. At what rate is the distance from the point to the origin changing when x = 2 ?",
+  "choices": [
+   "1.109",
+   "2.835",
+   "3.326",
+   "14.079"
+  ],
+  "answer": 2,
+  "explanation": "D = √(x² + (ln x)²), so dD/dt = (x + (ln x)/x)·(dx/dt)/D. At x = 2 this is (2 + 0.347)(3)/2.117 ≈ 3.326. Leaving out dx/dt = 3 gives 1.109, the rate with respect to x rather than time."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A particle moves along the x-axis with position x(t) = t³ − 6t² + 9t + sin t for 0 ≤ t ≤ 4. What is the total distance the particle travels over this interval?",
+  "choices": [
+   "3.243",
+   "12.644",
+   "12.845",
+   "16.845"
+  ],
+  "answer": 2,
+  "explanation": "The particle turns around where x′(t) = 3t² − 12t + 9 + cos t = 0, at t ≈ 1.082, 3.155. Adding |change in position| over each piece gives ≈ 12.845. Using the turning times t = 1 and t = 3 of the polynomial part alone (ignoring sin t) gives 12.644, and 3.243 is only the net displacement."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let f(x) = x³ − 2x. What value of c in the open interval (0, 2) satisfies the conclusion of the Mean Value Theorem for f on [0, 2] ?",
+  "choices": [
+   "1.000",
+   "1.155",
+   "1.414",
+   "2.000"
+  ],
+  "answer": 1,
+  "explanation": "The average rate of change is (f(2) − f(0))/2 = 2. Solving f′(c) = 3c² − 2 = 2 gives c = √(4/3) ≈ 1.155. The value 2.000 is the average rate of change itself, and 1.414 is a zero of f."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the absolute maximum value of f(x) = x·e^(−x/3) on the closed interval [0, 10] ?",
+  "choices": [
+   "0.357",
+   "0.717",
+   "1.104",
+   "3.000"
+  ],
+  "answer": 2,
+  "explanation": "f′(x) = e^(−x/3)(1 − x/3) is zero at x = 3, and comparing f(0) = 0, f(3) = 3/e ≈ 1.104 and f(10) ≈ 0.357 shows the maximum is 1.104. The value 3.000 is where the maximum occurs, not the maximum value."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The derivative of a function f is f′(x) = x³ − 4x + 1. What is the greatest value of x at which f has a relative minimum?",
+  "choices": [
+   "-2.115",
+   "0.254",
+   "1.155",
+   "1.861"
+  ],
+  "answer": 3,
+  "explanation": "The zeros of f′ are x ≈ -2.115, 0.254, 1.861. f′ changes from negative to positive at x ≈ -2.115 and x ≈ 1.861, so the greatest relative minimum is at 1.861. At x ≈ 0.254 f′ changes from positive to negative, which is a relative maximum."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the minimum value of f(x) = x² − 8 ln x on the interval [1, 4] ?",
+  "choices": [
+   "-1.545",
+   "1.000",
+   "2.000",
+   "4.910"
+  ],
+  "answer": 0,
+  "explanation": "f′(x) = 2x − 8/x = 0 at x = 2. Comparing f(1) = 1, f(2) = 4 − 8 ln 2 ≈ −1.545 and f(4) ≈ 4.910, the minimum value is −1.545. The value 2.000 is the location of the minimum."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "How many relative extrema does the function f(x) = x⁴ − 3x² + x have?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "f′(x) = 4x³ − 6x + 1 has three real zeros (x ≈ -1.301, 0.170, 1.131), and f′ changes sign at each, giving two relative minima and one relative maximum. A quick sketch that looks like a 'W' still has a middle maximum, so 2 undercounts."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The derivative of a function f is f′(x) = e^(sin x) − 1.5. On which of the following intervals within [0, π] is f increasing?",
+  "choices": [
+   "(0, 0.417) and (2.724, π)",
+   "(0.405, 2.736)",
+   "(0, 1.571)",
+   "(0.417, 2.724)"
+  ],
+  "answer": 3,
+  "explanation": "f is increasing where f′ > 0: e^(sin x) > 1.5, so sin x > ln 1.5 ≈ 0.405, which holds for 0.417 < x < 2.724. Using x > ln 1.5 directly confuses the value of sin x with x."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The derivative of a function f is f′(x) = sin(x²). At what value of x in the interval (0, 3) does f have a relative maximum?",
+  "choices": [
+   "1.253",
+   "1.772",
+   "2.171",
+   "2.507"
+  ],
+  "answer": 1,
+  "explanation": "f′(x) = 0 at x = √π ≈ 1.772 and x = √(2π) ≈ 2.507 in (0, 3). f′ changes from positive to negative at √π, so f has a relative maximum there; at √(2π) it has a relative minimum. The value 1.253 is where f′ is largest."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The derivative of a function f is f′(x) = x·sin x − 1. How many points of inflection does the graph of f have on the interval (0, 5) ?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Inflection points occur where f″(x) = sin x + x·cos x changes sign. Graphing f″ on (0, 5) shows sign changes at x ≈ 2.029 and 4.913, so there are 2. Counting the zeros of f′ instead finds critical points, not inflection points."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "A rectangle has its base on the x-axis and its upper two vertices on the graph of y = e^(−x²). What is the maximum possible area of the rectangle?",
+  "choices": [
+   "0.429",
+   "0.707",
+   "0.858",
+   "1.000"
+  ],
+  "answer": 2,
+  "explanation": "With upper vertices (±x, e^(−x²)), the area is A(x) = 2x·e^(−x²). A′(x) = 0 at x = 1/√2, so the maximum area is √2·e^(−1/2) ≈ 0.858. Using width x instead of 2x gives 0.429."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "An open box is made from a 20-inch by 30-inch sheet of cardboard by cutting equal squares of side x inches from each corner and folding up the sides. What value of x maximizes the volume of the box?",
+  "choices": [
+   "3.924",
+   "5.000",
+   "7.847",
+   "12.743"
+  ],
+  "answer": 0,
+  "explanation": "V(x) = x(20 − 2x)(30 − 2x) for 0 < x < 10. V′(x) = 0 at x ≈ 3.924 and x ≈ 12.743; only the first is in the domain, and it gives the maximum. Writing the sides as 20 − x and 30 − x (cutting only one square per side) gives 7.847."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The derivative of a function f is f′(x) = cos x + 0.3x. On which of the following intervals within (0, 6) is the graph of f concave down?",
+  "choices": [
+   "(2.837, 6)",
+   "(1.266, 5.017)",
+   "(0, 0.305)",
+   "(0.305, 2.837)"
+  ],
+  "answer": 3,
+  "explanation": "f is concave down where f″(x) = −sin x + 0.3 < 0, that is, where sin x > 0.3: 0.305 < x < 2.837. Solving cos x = 0.3 instead mixes up f′ and f″."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A function f satisfies f(0) = 2 and f′(x) = (x − 1)cos(2x). What is the absolute maximum value of f on the closed interval [0, 4] ?",
+  "choices": [
+   "1.643",
+   "2.000",
+   "3.198",
+   "3.213"
+  ],
+  "answer": 3,
+  "explanation": "Candidates are the endpoints and the critical points x = π/4, 1, 3π/4, 5π/4. Using f(x) = 2 + ∫₀ˣ f′(t) dt: f(5π/4) ≈ 3.213 is the largest, slightly more than f(4) ≈ 3.198. The value 3.927 is where the maximum occurs."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "What is the minimum distance between the point (2, 1) and a point on the graph of y = eˣ ?",
+  "choices": [
+   "0.583",
+   "1.623",
+   "2.000",
+   "2.634"
+  ],
+  "answer": 1,
+  "explanation": "Minimize D²(x) = (x − 2)² + (eˣ − 1)². Setting its derivative 2(x − 2) + 2eˣ(eˣ − 1) equal to 0 gives x ≈ 0.583, and the minimum distance is √D² ≈ 1.623. The value 2.000 is the horizontal distance to (0, 1), which is not the closest point."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A function f satisfies f(0) = 2 and f′(x) = e^(0.5x) − 3x. What is the value of f at its relative minimum on the interval (0, 8) ?",
+  "choices": [
+   "-16.163",
+   "-14.163",
+   "2.203",
+   "5.666"
+  ],
+  "answer": 1,
+  "explanation": "f′ = 0 at x ≈ 0.409 (f′ changes + to −, a relative maximum) and x ≈ 5.666 (− to +, the relative minimum). Then f(5.666) = 2 + ∫₀ f′(x) dx ≈ -14.163. Forgetting the initial value f(0) = 2 gives -16.163."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A swimmer is 2 km from the nearest point P on a straight shore. She wants to reach a point Q on the shore 6 km from P. She swims at 3 km/h to a point on the shore between P and Q, then runs along the shore to Q at 8 km/h. What is the minimum possible total time, in hours?",
+  "choices": [
+   "0.809",
+   "1.368",
+   "1.417",
+   "2.108"
+  ],
+  "answer": 1,
+  "explanation": "If she lands x km from P, the time is T(x) = √(4 + x²)/3 + (6 − x)/8. T′(x) = 0 at x ≈ 0.809, giving T ≈ 1.368 h. Swimming straight to P first gives 1.417 h, which is close but not minimal."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "The derivative of a function f is f′(x) = x·sin(x²) − 0.5. Which of the following is true about f at x = 1.5 ?",
+  "choices": [
+   "f is increasing and its graph is concave up.",
+   "f is decreasing and its graph is concave down.",
+   "f is decreasing and its graph is concave up.",
+   "f is increasing and its graph is concave down."
+  ],
+  "answer": 3,
+  "explanation": "f′(1.5) = 1.5 sin(2.25) − 0.5 ≈ 0.667 > 0, so f is increasing. f″(1.5) is the derivative of f′ at 1.5, ≈ -2.049 < 0, so the graph is concave down; f′ being positive says nothing about concavity."
+ }
+]
