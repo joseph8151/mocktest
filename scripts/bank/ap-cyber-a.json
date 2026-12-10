@@ -1741,7 +1741,7 @@
  {
   "exam_type": "AP_CYBER",
   "section": "mcq",
-  "difficulty": 3,
+  "difficulty": 2,
   "passage": "A school district evaluated its anomaly-based intrusion detection system (IDS) for one week. Investigators reviewed every alert and every confirmed attack event.\n\nTotal alerts raised:                        500\nAlerts matching a real attack event:         40\nAlerts caused by harmless activity:         460\nReal attack events with no alert at all:     10",
   "stem": "What percentage of the IDS alerts corresponded to real attack events?",
   "choices": [
@@ -2601,13 +2601,13 @@
    "Allow  source 10.5.9.20  →  destination 10.5.2.0/24  TCP 1433"
   ],
   "answer": 2,
-  "explanation": "The rule must limit the source to the accounting subnet, the destination to the database, and the service to TCP 1433. Using \"any\" for the source or the port opens access wider than needed, and the last rule reverses the direction of the connection."
+  "explanation": "The rule must limit the source to the accounting subnet, the destination to the database, and the service to TCP 1433. Using \"any\" for the source or the port opens access wider than needed, and a rule with the source and destination swapped reverses the direction of the connection."
  },
  {
   "exam_type": "AP_CYBER",
   "section": "mcq",
   "difficulty": 3,
-  "stem": "An administrator adds two rules to a firewall that uses first-match processing:\n\nRule 1: Deny  any → 10.9.0.5  TCP 22\nRule 2: Allow 10.9.1.0/24 (IT subnet) → 10.9.0.5  TCP 22\nRule 3: Deny  any → any  any\n\nIT staff now report they cannot SSH to 10.9.0.5. Which fix gives IT access while still blocking everyone else?",
+  "stem": "An administrator adds three rules to a firewall that uses first-match processing:\n\nRule 1: Deny  any → 10.9.0.5  TCP 22\nRule 2: Allow 10.9.1.0/24 (IT subnet) → 10.9.0.5  TCP 22\nRule 3: Deny  any → any  any\n\nIT staff now report they cannot SSH to 10.9.0.5. Which fix gives IT access while still blocking everyone else?",
   "choices": [
    "Move rule 3 above rule 1",
    "Delete rule 3 so that the default deny no longer applies",
