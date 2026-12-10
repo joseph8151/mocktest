@@ -125,7 +125,7 @@
    "The powder is pure NaCl."
   ],
   "answer": 0,
-  "explanation": "50% lies between 48% and 61%, so neither pure salt fits, and because 50% is much closer to KCl's 48% the mixture must be mostly KCl (about 82% by mass)."
+  "explanation": "50% lies between 48% and 61%, so neither pure salt fits, and because 50% is much closer to KCl's 48% the mixture must be mostly KCl (roughly 80–85% KCl by mass)."
  },
  {
   "exam_type": "AP_CHEM",
@@ -610,7 +610,7 @@
   ],
   "answer": 3,
   "explanation": "The much smaller C atoms occupy holes between Fe atoms (interstitial alloy, as in steel); they interfere with the sliding of layers of Fe atoms, so the alloy is harder, stronger and less malleable.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 144 208\" width=\"144\" height=\"208\" font-family=\"sans-serif\"><text x=\"72.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Particle diagram of a solid</text><rect x=\"15\" y=\"30\" width=\"114\" height=\"114\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"48\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"126\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"59\" cy=\"48\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"59\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"59\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"59\" cy=\"126\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"48\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"126\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"111\" cy=\"48\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"111\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"111\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"111\" cy=\"126\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"61\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"98\" cy=\"87\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"113\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"113\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"72.0\" y=\"164.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Solid</text><circle cx=\"25.0\" cy=\"184\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"41.0\" y=\"189.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Fe atom</text><circle cx=\"97.0\" cy=\"184\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"113.0\" y=\"189.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">C atom</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 232\" width=\"300\" height=\"232\" font-family=\"sans-serif\"><text x=\"150.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Particle diagram of a solid</text><rect x=\"93.0\" y=\"30\" width=\"114\" height=\"114\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"111.0\" cy=\"48\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"111.0\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"111.0\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"111.0\" cy=\"126\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"137.0\" cy=\"48\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"137.0\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"137.0\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"137.0\" cy=\"126\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"163.0\" cy=\"48\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"163.0\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"163.0\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"163.0\" cy=\"126\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"189.0\" cy=\"48\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"189.0\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"189.0\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"189.0\" cy=\"126\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"61\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"176.0\" cy=\"87\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"113\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"113\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"150.0\" y=\"164.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Solid</text><circle cx=\"105.0\" cy=\"184\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"121.0\" y=\"189.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Fe atom</text><circle cx=\"105.0\" cy=\"208\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"121.0\" y=\"213.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">C atom</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -926,14 +926,14 @@
   "difficulty": 1,
   "stem": "Which of the diagrams best represents the arrangement of particles in solid potassium chloride, KCl?",
   "choices": [
-   "Diagram 4",
-   "Diagram 3",
+   "Diagram 1",
    "Diagram 2",
-   "Diagram 1"
+   "Diagram 3",
+   "Diagram 4"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Solid KCl is an ionic lattice in which each K⁺ ion is surrounded by Cl⁻ ions in a regular alternating pattern; it does not contain discrete K–Cl molecules, segregated regions of like ions, or a random arrangement.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 174\" width=\"400\" height=\"174\" font-family=\"sans-serif\"><rect x=\"15\" y=\"10\" width=\"82\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"30\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"52\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"57\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"57\" cy=\"52\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"57\" cy=\"74\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"30\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"52\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"74\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"56.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">1</text><rect x=\"115\" y=\"10\" width=\"82\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"149.0\" y1=\"30.0\" x2=\"173.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"149\" cy=\"30\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"173\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"149.0\" y1=\"64.0\" x2=\"173.0\" y2=\"64.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"149\" cy=\"64\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"173\" cy=\"64\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"149.0\" y1=\"98.0\" x2=\"173.0\" y2=\"98.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"149\" cy=\"98\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"173\" cy=\"98\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"156.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">2</text><rect x=\"215\" y=\"10\" width=\"82\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"231\" cy=\"28\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"255\" cy=\"28\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"231\" cy=\"52\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"255\" cy=\"52\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"283\" cy=\"76\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"295\" cy=\"76\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"283\" cy=\"90\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"295\" cy=\"90\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"231\" cy=\"76\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"256.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">3</text><rect x=\"315\" y=\"10\" width=\"82\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"333\" cy=\"28\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"383\" cy=\"36\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"355\" cy=\"70\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"337\" cy=\"92\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"385\" cy=\"86\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"367\" cy=\"42\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"395\" cy=\"60\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"331\" cy=\"60\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"361\" cy=\"98\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"356.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">4</text><circle cx=\"25.0\" cy=\"150\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"41.0\" y=\"155.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Cl⁻ ion</text><circle cx=\"225.0\" cy=\"150\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"241.0\" y=\"155.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">K⁺ ion</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 202\" width=\"400\" height=\"202\" font-family=\"sans-serif\"><rect x=\"1.0\" y=\"10\" width=\"86\" height=\"104\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"18.0\" cy=\"30\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"18.0\" cy=\"60\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"18.0\" cy=\"90\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"44.0\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"44.0\" cy=\"60\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"44.0\" cy=\"90\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"70.0\" cy=\"30\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"70.0\" cy=\"60\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"70.0\" cy=\"90\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"44.0\" y=\"134.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">1</text><rect x=\"105.0\" y=\"10\" width=\"86\" height=\"104\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"121.0\" y1=\"30.0\" x2=\"141.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"121.0\" cy=\"30\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"141.0\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"121.0\" y1=\"62.0\" x2=\"141.0\" y2=\"62.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"121.0\" cy=\"62\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"141.0\" cy=\"62\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"121.0\" y1=\"94.0\" x2=\"141.0\" y2=\"94.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"121.0\" cy=\"94\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"141.0\" cy=\"94\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"148.0\" y=\"134.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">2</text><rect x=\"209.0\" y=\"10\" width=\"86\" height=\"104\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"225.0\" cy=\"28\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"249.0\" cy=\"28\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"225.0\" cy=\"52\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"249.0\" cy=\"52\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"225.0\" cy=\"76\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"269.0\" cy=\"80\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"283.0\" cy=\"80\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"269.0\" cy=\"96\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"283.0\" cy=\"96\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"252.0\" y=\"134.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">3</text><rect x=\"313.0\" y=\"10\" width=\"86\" height=\"104\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"331.0\" cy=\"28\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"379.0\" cy=\"36\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"355.0\" cy=\"68\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"333.0\" cy=\"98\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"381.0\" cy=\"94\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"359.0\" cy=\"36\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"385.0\" cy=\"64\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"329.0\" cy=\"62\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"357.0\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"356.0\" y=\"134.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">4</text><circle cx=\"13.0\" cy=\"154\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"29.0\" y=\"159.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Cl⁻ ion</text><circle cx=\"13.0\" cy=\"178\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"29.0\" y=\"183.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">K⁺ ion</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -941,12 +941,12 @@
   "difficulty": 2,
   "stem": "Electronegativity values: Li 1.0, H 2.2, C 2.6, O 3.4, Cl 3.2. In which compound does the hydrogen atom carry a partial or full NEGATIVE charge?",
   "choices": [
-   "LiH",
-   "H₂O",
    "CH₄",
-   "HCl"
+   "HCl",
+   "LiH",
+   "H₂O"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "H is more electronegative than Li, so in LiH the hydrogen gains electron density (it is a hydride, H⁻). In HCl, H₂O and CH₄, H is bonded to a more electronegative atom and carries a partial positive charge."
  },
  {
@@ -957,10 +957,10 @@
   "choices": [
    "Trigonal pyramidal",
    "Square planar",
-   "Seesaw",
-   "Tetrahedral"
+   "Tetrahedral",
+   "Seesaw"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "S has 6 valence electrons: four bond to F and two remain as one lone pair, giving five electron domains (trigonal bipyramidal); the lone pair sits in an equatorial position, leaving a seesaw shape. Tetrahedral ignores the lone pair."
  },
  {
@@ -970,11 +970,11 @@
   "stem": "In carbon dioxide, O=C=O, what is the hybridization of carbon, and how many π bonds does the molecule contain?",
   "choices": [
    "sp; 4 π bonds",
-   "sp²; 2 π bonds",
    "sp; 2 π bonds",
+   "sp²; 2 π bonds",
    "sp³; 0 π bonds"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Carbon has two electron domains (two double bonds), so it is linear and sp hybridized; each C=O double bond has one σ and one π bond, for 2 π bonds total."
  },
  {
@@ -997,12 +997,12 @@
   "difficulty": 1,
   "stem": "The alkanes CH₄, C₂H₆, C₃H₈ and C₄H₁₀ are all nonpolar. Which has the highest boiling point?",
   "choices": [
+   "CH₄",
    "C₂H₆",
-   "C₄H₁₀",
    "C₃H₈",
-   "CH₄"
+   "C₄H₁₀"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "The only intermolecular forces are London dispersion forces, which grow with the number of electrons (polarizability) and the surface area of the molecule, so the largest molecule, C₄H₁₀, has the strongest attractions and the highest boiling point."
  },
  {
@@ -1011,12 +1011,12 @@
   "difficulty": 2,
   "stem": "H₂O (molar mass 18 g/mol) boils at 100 °C, while H₂S (molar mass 34 g/mol) boils at −60 °C. Which best explains why H₂O has the higher boiling point?",
   "choices": [
-   "H₂O has stronger London dispersion forces because O has more electrons than S.",
-   "H₂O molecules are linear, while H₂S molecules are bent.",
+   "H₂O molecules form hydrogen bonds with one another, which are stronger than the dipole–dipole and dispersion forces between H₂S molecules.",
    "The O–H covalent bonds in H₂O are stronger than the S–H bonds in H₂S, so more energy is needed to break them during boiling.",
-   "H₂O molecules form hydrogen bonds with one another, which are stronger than the dipole–dipole and dispersion forces between H₂S molecules."
+   "H₂O molecules are linear, while H₂S molecules are bent.",
+   "H₂O has stronger London dispersion forces because O has more electrons than S."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Boiling separates molecules but does not break covalent bonds. H bonded to the small, highly electronegative O atom allows hydrogen bonding, which outweighs the larger dispersion forces of H₂S (S has more electrons than O)."
  },
  {
@@ -1025,12 +1025,12 @@
   "difficulty": 2,
   "stem": "Which of the following substances can form hydrogen bonds between its own molecules?",
   "choices": [
-   "Methanol, CH₃OH",
-   "Formaldehyde, H₂CO",
    "Dimethyl ether, CH₃OCH₃",
-   "Fluoromethane, CH₃F"
+   "Formaldehyde, H₂CO",
+   "Fluoromethane, CH₃F",
+   "Methanol, CH₃OH"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "A hydrogen bond requires an H atom covalently bonded to N, O or F. Only methanol has an O–H bond; the other molecules contain O or F, but their H atoms are bonded to carbon."
  },
  {
@@ -1039,12 +1039,12 @@
   "difficulty": 3,
   "stem": "Pentane and 2,2-dimethylpropane both have the formula C₅H₁₂. Pentane is an unbranched chain and boils at 36 °C; 2,2-dimethylpropane is nearly spherical and boils at 10 °C. Which best explains the difference?",
   "choices": [
-   "The elongated pentane molecules have more surface contact with neighbors, so the London dispersion forces between them are stronger.",
    "Pentane molecules form hydrogen bonds, but 2,2-dimethylpropane molecules do not.",
-   "2,2-dimethylpropane is polar, and its dipoles repel each other.",
-   "Pentane has more electrons, so its molecules are more polarizable."
+   "The elongated pentane molecules have more surface contact with neighbors, so the London dispersion forces between them are stronger.",
+   "Pentane has more electrons, so its molecules are more polarizable.",
+   "2,2-dimethylpropane is polar, and its dipoles repel each other."
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Both molecules have the same number of electrons, so their polarizabilities are similar; the difference comes from shape. Long, flexible chains can contact each other over a larger area than compact spheres, increasing dispersion forces."
  },
  {
@@ -1053,12 +1053,12 @@
   "difficulty": 2,
   "stem": "Acetone, (CH₃)₂CO (molar mass 58 g/mol), boils at 56 °C, while butane, C₄H₁₀ (molar mass 58 g/mol), boils at −1 °C. Which best accounts for this difference?",
   "choices": [
+   "Acetone is polar, so dipole–dipole attractions add to the dispersion forces between its molecules.",
    "The C=O double bond in acetone must be broken for acetone to boil.",
-   "Acetone forms hydrogen bonds with other acetone molecules.",
    "Butane has more electrons, so its dispersion forces are weaker.",
-   "Acetone is polar, so dipole–dipole attractions add to the dispersion forces between its molecules."
+   "Acetone forms hydrogen bonds with other acetone molecules."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "With similar molar masses and numbers of electrons, dispersion forces are comparable; the polar C=O group gives acetone permanent dipoles and stronger total attractions. Acetone has no O–H bond, so it cannot hydrogen bond with itself."
  },
  {
@@ -1068,11 +1068,11 @@
   "stem": "Which list orders the hydrogen halides by INCREASING normal boiling point?",
   "choices": [
    "HCl < HF < HBr < HI",
+   "HF < HCl < HBr < HI",
    "HCl < HBr < HI < HF",
-   "HI < HBr < HCl < HF",
-   "HF < HCl < HBr < HI"
+   "HI < HBr < HCl < HF"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "From HCl to HI, the number of electrons increases, so dispersion forces (and boiling points) increase. HF is an exception: hydrogen bonding gives it the highest boiling point of the four (20 °C, versus −35 °C for HI)."
  },
  {
@@ -1081,12 +1081,12 @@
   "difficulty": 2,
   "stem": "At room temperature, chlorine (Cl₂) is a gas, bromine (Br₂) is a liquid and iodine (I₂) is a solid. Which best explains this trend?",
   "choices": [
-   "The covalent bond between the two atoms becomes stronger from Cl₂ to I₂.",
    "The number of electrons increases from Cl₂ to I₂, making the electron clouds more polarizable and the dispersion forces stronger.",
-   "The molecules become more polar from Cl₂ to I₂.",
-   "Hydrogen bonding becomes stronger from Cl₂ to I₂."
+   "Hydrogen bonding becomes stronger from Cl₂ to I₂.",
+   "The covalent bond between the two atoms becomes stronger from Cl₂ to I₂.",
+   "The molecules become more polar from Cl₂ to I₂."
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "All three are nonpolar, so only London dispersion forces act between molecules; larger, more polarizable electron clouds give stronger dispersion forces, raising melting and boiling points. The I–I bond is actually weaker than the Cl–Cl bond."
  },
  {
@@ -1095,12 +1095,12 @@
   "difficulty": 1,
   "stem": "The diagram shows two water molecules. Which describes the interactions labeled X (solid line) and Y (dashed line)?",
   "choices": [
-   "X is an ionic bond; Y is a London dispersion force.",
-   "X is a hydrogen bond between molecules; Y is a covalent bond within a molecule.",
    "X and Y are both covalent bonds.",
-   "X is a covalent bond within a molecule; Y is a hydrogen bond between molecules."
+   "X is a covalent bond within a molecule; Y is a hydrogen bond between molecules.",
+   "X is a hydrogen bond between molecules; Y is a covalent bond within a molecule.",
+   "X is an ionic bond; Y is a London dispersion force."
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "The solid line joins O and H within one molecule (a polar covalent bond); the dashed line joins the partially positive H of one molecule to the partially negative O of another, an intermolecular hydrogen bond, which is much weaker than the covalent bond.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"sans-serif\"><line x1=\"132.0\" y1=\"100.0\" x2=\"208.0\" y2=\"100.0\" stroke=\"#0a1f44\" stroke-width=\"3\" stroke-dasharray=\"7,5\"/><line x1=\"80.0\" y1=\"100.0\" x2=\"120.0\" y2=\"100.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"80.0\" y1=\"100.0\" x2=\"60.0\" y2=\"64.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"80\" cy=\"100\" r=\"17\" fill=\"#b31942\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"100\" r=\"10\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"64\" r=\"10\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"228.0\" y1=\"100.0\" x2=\"258.0\" y2=\"70.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"228.0\" y1=\"100.0\" x2=\"258.0\" y2=\"132.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"228\" cy=\"100\" r=\"17\" fill=\"#b31942\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"258\" cy=\"70\" r=\"10\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"258\" cy=\"132\" r=\"10\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"170.0\" y=\"88.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#0a1f44\">Y</text><text x=\"98.0\" y=\"122.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">X</text><circle cx=\"30\" cy=\"170\" r=\"10\" fill=\"#b31942\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"46.0\" y=\"175.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">O</text><circle cx=\"90\" cy=\"170\" r=\"8\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"104.0\" y=\"175.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">H</text></svg>"
  },
@@ -1110,12 +1110,12 @@
   "difficulty": 1,
   "stem": "The table gives the vapor pressures of four liquids at 25 °C.\nLiquid W: 18 torr\nLiquid X: 44 torr\nLiquid Y: 230 torr\nLiquid Z: 520 torr\nWhich liquid has the strongest intermolecular forces?",
   "choices": [
+   "Liquid W",
    "Liquid X",
    "Liquid Y",
-   "Liquid W",
    "Liquid Z"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Stronger intermolecular forces hold molecules in the liquid, so fewer escape into the vapor at a given temperature; the lowest vapor pressure (18 torr) therefore indicates the strongest forces."
  },
  {
@@ -1124,12 +1124,12 @@
   "difficulty": 1,
   "stem": "SiO₂ (quartz) melts at about 1700 °C, while CO₂ sublimes at −78 °C. Which best explains this large difference?",
   "choices": [
-   "Melting SiO₂ requires breaking strong covalent bonds in a network solid, whereas subliming CO₂ requires overcoming only weak forces between molecules.",
-   "SiO₂ molecules have more electrons than CO₂ molecules, so their dispersion forces are much stronger.",
+   "CO₂ is ionic, and ionic bonds are weaker than covalent bonds.",
    "Si is less electronegative than C, so Si–O bonds are more polar and form hydrogen bonds.",
-   "CO₂ is ionic, and ionic bonds are weaker than covalent bonds."
+   "SiO₂ molecules have more electrons than CO₂ molecules, so their dispersion forces are much stronger.",
+   "Melting SiO₂ requires breaking strong covalent bonds in a network solid, whereas subliming CO₂ requires overcoming only weak forces between molecules."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Quartz is a covalent network in which every Si atom is bonded to four O atoms throughout the crystal; there are no discrete SiO₂ molecules. Solid CO₂ consists of separate nonpolar molecules held by dispersion forces."
  },
  {
@@ -1138,12 +1138,12 @@
   "difficulty": 2,
   "stem": "Based on the data, which solid is most likely a covalent network solid?",
   "choices": [
-   "Solid 3",
    "Solid 1",
    "Solid 2",
+   "Solid 3",
    "Solid 4"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "A very high melting point, great hardness and no conductivity in either state fit a covalent network, where all atoms are linked by strong localized covalent bonds. Solid 1 behaves like a metal and Solid 3 like an ionic solid.",
   "passage": "The properties of four solids are listed.\nSolid 1: melting point 1085 °C; conducts electricity as a solid and as a liquid; malleable\nSolid 2: melting point 1414 °C; very hard; does not conduct electricity in either state\nSolid 3: melting point 714 °C; brittle; conducts electricity only when melted or dissolved\nSolid 4: melting point 80 °C; soft; does not conduct electricity in either state"
  },
@@ -1153,12 +1153,12 @@
   "difficulty": 2,
   "stem": "Which pair of substances is most consistent with the properties of Solid 3 and Solid 4, respectively?",
   "choices": [
-   "Copper and silicon",
-   "MgCl₂ and copper",
    "Naphthalene, C₁₀H₈, and MgCl₂",
-   "MgCl₂ and naphthalene, C₁₀H₈"
+   "Copper and silicon",
+   "MgCl₂ and naphthalene, C₁₀H₈",
+   "MgCl₂ and copper"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Solid 3 is brittle and conducts only when its ions are mobile, which is characteristic of an ionic compound such as MgCl₂. Solid 4 is soft, melts at a low temperature and never conducts, which fits a molecular solid such as naphthalene.",
   "passage": "The properties of four solids are listed.\nSolid 1: melting point 1085 °C; conducts electricity as a solid and as a liquid; malleable\nSolid 2: melting point 1414 °C; very hard; does not conduct electricity in either state\nSolid 3: melting point 714 °C; brittle; conducts electricity only when melted or dissolved\nSolid 4: melting point 80 °C; soft; does not conduct electricity in either state"
  },
@@ -1168,12 +1168,12 @@
   "difficulty": 3,
   "stem": "Diamond and graphite are both made only of carbon atoms, but graphite conducts electricity and diamond does not. Which best explains this difference?",
   "choices": [
-   "Graphite contains C⁴⁺ and C⁴⁻ ions that move freely between layers.",
-   "In graphite each C atom is sp² hybridized and bonded to three others, leaving electrons in delocalized π systems that can move within the layers.",
+   "Diamond has weaker covalent bonds than graphite, so its electrons cannot move.",
    "In graphite each C atom is sp³ hybridized, so all of its valence electrons are delocalized.",
-   "Diamond has weaker covalent bonds than graphite, so its electrons cannot move."
+   "In graphite each C atom is sp² hybridized and bonded to three others, leaving electrons in delocalized π systems that can move within the layers.",
+   "Graphite contains C⁴⁺ and C⁴⁻ ions that move freely between layers."
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "In diamond every C uses all four valence electrons in localized σ bonds (sp³). In graphite each C forms three σ bonds within a sheet, and the remaining electron joins a delocalized π system that conducts along the layers."
  },
  {
@@ -1182,12 +1182,12 @@
   "difficulty": 2,
   "stem": "Solid iodine, I₂, slowly turns directly into a violet vapor at room temperature. Which classification of solid iodine is most consistent with this behavior?",
   "choices": [
-   "A molecular solid held together by London dispersion forces",
-   "A covalent network solid",
    "An ionic solid",
-   "A metallic solid"
+   "A covalent network solid",
+   "A metallic solid",
+   "A molecular solid held together by London dispersion forces"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Sublimation at room temperature means only weak forces hold the particles in the solid. Discrete nonpolar I₂ molecules attracted by dispersion forces fit this; network, ionic and metallic solids have strong bonding throughout and very low vapor pressures."
  },
  {
@@ -1196,12 +1196,12 @@
   "difficulty": 2,
   "stem": "For which of the following substances does melting require breaking covalent bonds?",
   "choices": [
-   "Iodine, I₂",
-   "Ice, H₂O",
+   "Sucrose, C₁₂H₂₂O₁₁",
    "Silicon carbide, SiC",
-   "Sucrose, C₁₂H₂₂O₁₁"
+   "Iodine, I₂",
+   "Ice, H₂O"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "SiC is a covalent network solid, so melting it breaks Si–C bonds. Ice, iodine and sucrose are molecular solids; melting overcomes intermolecular forces and leaves the molecules intact."
  },
  {
@@ -1210,14 +1210,14 @@
   "difficulty": 1,
   "stem": "The diagrams represent the same substance in three different states. Which statement correctly identifies the liquid?",
   "choices": [
-   "Diagram 3, because its particles are in contact but are not arranged in a regular pattern.",
-   "Diagram 2, because its particles are in contact with one another.",
+   "Diagram 1, because its particles are free to move in all directions.",
    "Diagram 3, because its particles are farther apart than those in Diagram 2.",
-   "Diagram 1, because its particles are free to move in all directions."
+   "Diagram 2, because its particles are in contact with one another.",
+   "Diagram 3, because its particles are in contact but are not arranged in a regular pattern."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "In a liquid, particles are close together and touching (density similar to the solid) but are not arranged in a regular, repeating pattern. Diagram 2 is an ordered solid and Diagram 1 is a gas; the liquid's particles are not significantly farther apart than the solid's.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 342 150\" width=\"342\" height=\"150\" font-family=\"sans-serif\"><rect x=\"15\" y=\"10\" width=\"92\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"30\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"81\" cy=\"40\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"74\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"91\" cy=\"94\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"98\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"61.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Diagram 1</text><rect x=\"125\" y=\"10\" width=\"92\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"141\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"141\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"161\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"161\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"181\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"181\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"201\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"201\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"141\" cy=\"56\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"161\" cy=\"56\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"181\" cy=\"56\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"201\" cy=\"56\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"171.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Diagram 2</text><rect x=\"235\" y=\"10\" width=\"92\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"249\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"98\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"287\" cy=\"95\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"307\" cy=\"98\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"257\" cy=\"77\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"277\" cy=\"78\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"297\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"315\" cy=\"79\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"266\" cy=\"59\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"59\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"309\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"248\" cy=\"58\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"281.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Diagram 3</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 342 150\" width=\"342\" height=\"150\" font-family=\"sans-serif\"><rect x=\"15.0\" y=\"10\" width=\"92\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33.0\" cy=\"30\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"81.0\" cy=\"40\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"55.0\" cy=\"74\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"91.0\" cy=\"94\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"35.0\" cy=\"98\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"61.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Diagram 1</text><rect x=\"125.0\" y=\"10\" width=\"92\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"141.0\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"141.0\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"181.0\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"181.0\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"201.0\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"201.0\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"141.0\" cy=\"56\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"161.0\" cy=\"56\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"181.0\" cy=\"56\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"201.0\" cy=\"56\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"171.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Diagram 2</text><rect x=\"235.0\" y=\"10\" width=\"92\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"249.0\" cy=\"96\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"268.0\" cy=\"98\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"287.0\" cy=\"95\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"307.0\" cy=\"98\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"257.0\" cy=\"77\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"277.0\" cy=\"78\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"297.0\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"315.0\" cy=\"79\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"266.0\" cy=\"59\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"290.0\" cy=\"59\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"309.0\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"248.0\" cy=\"58\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"281.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Diagram 3</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -1226,11 +1226,11 @@
   "stem": "A sealed syringe containing air can be compressed easily, but a sealed syringe completely filled with water can hardly be compressed at all. Which best explains this difference?",
   "choices": [
    "Gas particles move more slowly than water molecules, so they are pushed together more easily.",
-   "Gas particles have no attractions to each other, while water molecules repel each other strongly at all distances.",
    "Water molecules are larger than the molecules in air.",
-   "Gas particles are far apart relative to their size, while particles in a liquid are already in contact with one another."
+   "Gas particles are far apart relative to their size, while particles in a liquid are already in contact with one another.",
+   "Gas particles have no attractions to each other, while water molecules repel each other strongly at all distances."
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Most of the volume of a gas is empty space, so pushing particles closer is easy; liquid particles are already touching, so further compression would require overcoming strong repulsions at very short distances."
  },
  {
@@ -1239,12 +1239,12 @@
   "difficulty": 2,
   "stem": "The graph shows the distributions of molecular speeds for two samples of N₂ gas at different temperatures. Which statement is correct?",
   "choices": [
-   "Sample 1 is at the higher temperature, because more of its molecules have the most probable speed.",
    "Sample 2 is at the higher temperature, so its molecules have a greater average kinetic energy.",
-   "Sample 2 is at the higher temperature, but the two samples have the same average kinetic energy.",
-   "The samples are at the same temperature, because the areas under the two curves are equal."
+   "Sample 1 is at the higher temperature, because more of its molecules have the most probable speed.",
+   "The samples are at the same temperature, because the areas under the two curves are equal.",
+   "Sample 2 is at the higher temperature, but the two samples have the same average kinetic energy."
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "At higher temperature the distribution shifts to higher speeds and spreads out, so Sample 2 is hotter; average kinetic energy is proportional to Kelvin temperature. The taller peak of Sample 1 reflects a narrower distribution, not a higher temperature.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" font-family=\"sans-serif\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Speed distributions of N₂</text><line x1=\"62.0\" y1=\"205.0\" x2=\"62.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"136.5\" y1=\"205.0\" x2=\"136.5\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.5\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">500</text><line x1=\"211.0\" y1=\"205.0\" x2=\"211.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"211.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">1000</text><line x1=\"285.5\" y1=\"205.0\" x2=\"285.5\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"285.5\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">1500</text><line x1=\"360.0\" y1=\"205.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"360.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">2000</text><line x1=\"62.0\" y1=\"205.0\" x2=\"360.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62.0\" y1=\"40.0\" x2=\"62.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M62.0,205.0 L65.7,204.2 L69.5,201.9 L73.2,198.2 L76.9,193.1 L80.6,186.8 L84.3,179.5 L88.1,171.4 L91.8,162.7 L95.5,153.7 L99.2,144.6 L103.0,135.6 L106.7,127.1 L110.4,119.1 L114.2,111.9 L117.9,105.5 L121.6,100.3 L125.3,96.1 L129.1,93.2 L132.8,91.4 L136.5,90.8 L140.2,91.4 L143.9,93.0 L147.7,95.6 L151.4,99.1 L155.1,103.4 L158.8,108.2 L162.6,113.6 L166.3,119.3 L170.0,125.3 L173.8,131.4 L177.5,137.5 L181.2,143.6 L184.9,149.5 L188.7,155.2 L192.4,160.6 L196.1,165.6 L199.8,170.3 L203.6,174.7 L207.3,178.7 L211.0,182.3 L214.7,185.5 L218.4,188.4 L222.2,190.9 L225.9,193.1 L229.6,195.1 L233.3,196.7 L237.1,198.2 L240.8,199.4 L244.5,200.4 L248.2,201.3 L252.0,202.0 L255.7,202.6 L259.4,203.1 L263.1,203.5 L266.9,203.8 L270.6,204.0 L274.3,204.3 L278.1,204.4 L281.8,204.6 L285.5,204.7 L289.2,204.7 L292.9,204.8 L296.7,204.8 L300.4,204.9 L304.1,204.9 L307.9,204.9 L311.6,205.0 L315.3,205.0 L319.0,205.0 L322.8,205.0 L326.5,205.0 L330.2,205.0 L333.9,205.0 L337.6,205.0 L341.4,205.0 L345.1,205.0 L348.8,205.0 L352.6,205.0 L356.3,205.0 L360.0,205.0 L363.7,205.0 L367.4,205.0 L371.2,205.0 L374.9,205.0 L378.6,205.0 L382.4,205.0 L386.1,205.0 L389.8,205.0 L393.5,205.0 L397.2,205.0 L401.0,205.0 L404.7,205.0 L408.4,205.0 L412.1,205.0 L415.9,205.0 L419.6,205.0 L423.3,205.0 L427.1,205.0 L430.8,205.0 L434.5,205.0 L438.2,205.0 L441.9,205.0 L445.7,205.0 L449.4,205.0 L453.1,205.0 L456.9,205.0 L460.6,205.0 L464.3,205.0 L468.0,205.0 L471.8,205.0 L475.5,205.0 L479.2,205.0 L482.9,205.0 L486.6,205.0 L490.4,205.0 L494.1,205.0 L497.8,205.0 L501.6,205.0 L505.3,205.0 L509.0,205.0\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><path d=\"M62.0,205.0 L65.7,204.8 L69.5,204.2 L73.2,203.3 L76.9,202.0 L80.6,200.4 L84.3,198.4 L88.1,196.2 L91.8,193.6 L95.5,190.8 L99.2,187.8 L103.0,184.6 L106.7,181.3 L110.4,177.9 L114.2,174.3 L117.9,170.8 L121.6,167.2 L125.3,163.7 L129.1,160.3 L132.8,156.9 L136.5,153.7 L140.2,150.7 L143.9,147.9 L147.7,145.2 L151.4,142.8 L155.1,140.7 L158.8,138.8 L162.6,137.2 L166.3,135.9 L170.0,134.9 L173.8,134.2 L177.5,133.8 L181.2,133.7 L184.9,133.8 L188.7,134.2 L192.4,134.9 L196.1,135.8 L199.8,136.9 L203.6,138.2 L207.3,139.8 L211.0,141.5 L214.7,143.3 L218.4,145.3 L222.2,147.4 L225.9,149.6 L229.6,151.9 L233.3,154.2 L237.1,156.6 L240.8,159.0 L244.5,161.4 L248.2,163.8 L252.0,166.2 L255.7,168.5 L259.4,170.8 L263.1,173.0 L266.9,175.1 L270.6,177.2 L274.3,179.2 L278.1,181.1 L281.8,183.0 L285.5,184.7 L289.2,186.4 L292.9,187.9 L296.7,189.4 L300.4,190.8 L304.1,192.1 L307.9,193.3 L311.6,194.4 L315.3,195.4 L319.0,196.4 L322.8,197.2 L326.5,198.1 L330.2,198.8 L333.9,199.5 L337.6,200.1 L341.4,200.6 L345.1,201.1 L348.8,201.6 L352.6,202.0 L356.3,202.3 L360.0,202.7 L363.7,203.0 L367.4,203.2 L371.2,203.4 L374.9,203.6 L378.6,203.8 L382.4,204.0 L386.1,204.1 L389.8,204.2 L393.5,204.3 L397.2,204.4 L401.0,204.5 L404.7,204.6 L408.4,204.6 L412.1,204.7 L415.9,204.7 L419.6,204.8 L423.3,204.8 L427.1,204.8 L430.8,204.9 L434.5,204.9 L438.2,204.9 L441.9,204.9 L445.7,204.9 L449.4,204.9 L453.1,205.0 L456.9,205.0 L460.6,205.0 L464.3,205.0 L468.0,205.0 L471.8,205.0 L475.5,205.0 L479.2,205.0 L482.9,205.0 L486.6,205.0 L490.4,205.0 L494.1,205.0 L497.8,205.0 L501.6,205.0 L505.3,205.0 L509.0,205.0\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"8,5\"/><line x1=\"240\" y1=\"50\" x2=\"265\" y2=\"50\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"270.0\" y=\"55.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Sample 1</text><line x1=\"240\" y1=\"70\" x2=\"265\" y2=\"70\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"8,5\"/><text x=\"270.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Sample 2</text><text x=\"211.0\" y=\"248.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">Molecular speed (m/s)</text><text transform=\"rotate(-90 16 122.5)\" x=\"16.0\" y=\"122.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">Fraction of molecules</text></svg>"
  },
@@ -1254,8 +1254,8 @@
   "difficulty": 3,
   "stem": "The graph shows the speed distributions of two different noble gases, X and Y, at the same temperature, 298 K. One gas is helium and the other is argon. Which statement is correct?",
   "choices": [
-   "Gas Y is helium, and its atoms have a greater average kinetic energy than argon atoms.",
    "Gas Y is argon, because heavier atoms have more momentum and therefore greater speeds.",
+   "Gas Y is helium, and its atoms have a greater average kinetic energy than argon atoms.",
    "Gas Y is helium; both gases have the same average kinetic energy, but helium atoms have less mass and so move faster on average.",
    "Gas X is helium, because its curve has the higher peak."
   ],
@@ -1269,12 +1269,12 @@
   "difficulty": 2,
   "stem": "A rigid container holds an equimolar mixture of He and CH₄ gases at 300 K. Which statement about the two kinds of molecules is correct?",
   "choices": [
+   "He atoms have both the greater average kinetic energy and the greater average speed.",
    "They have the same average kinetic energy, but He atoms have the greater average speed.",
-   "They have the same average speed and the same average kinetic energy.",
    "They have the same average speed, but CH₄ molecules have the greater average kinetic energy.",
-   "He atoms have both the greater average kinetic energy and the greater average speed."
+   "They have the same average speed and the same average kinetic energy."
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Average kinetic energy depends only on Kelvin temperature, so it is the same for both gases; since KE = ½mv², the lighter He (4 g/mol vs 16 g/mol) moves faster."
  },
  {
@@ -1354,9 +1354,9 @@
   "stem": "A sample of an unknown gas has a density of 1.25 g/L at STP (0 °C and 1 atm), where one mole of an ideal gas occupies 22.4 L. Which gas could it be?",
   "choices": [
    "N₂",
+   "O₂",
    "CO₂",
-   "He",
-   "O₂"
+   "He"
   ],
   "answer": 0,
   "explanation": "Molar mass = density × molar volume = 1.25 g/L × 22.4 L/mol = 28 g/mol, which matches N₂. O₂ (32 g/mol) would have a density of 1.43 g/L."
@@ -1402,7 +1402,7 @@
   ],
   "answer": 3,
   "explanation": "There are 6 particles of X among 12 total, so its mole fraction is 0.50 and its partial pressure is 0.50 × 4.0 atm = 2.0 atm. 1.0 atm is the partial pressure of Y or Z (3 of 12 particles each).",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 238\" width=\"150\" height=\"238\" font-family=\"sans-serif\"><text x=\"75.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">A mixture of three gases</text><rect x=\"15\" y=\"30\" width=\"120\" height=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"50\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"48\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"113\" cy=\"64\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"94\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"93\" cy=\"126\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"37\" cy=\"130\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"63\" cy=\"74\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"115\" cy=\"100\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"71\" cy=\"128\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"80\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"57\" cy=\"106\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"74\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"75.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Gas mixture</text><circle cx=\"25.0\" cy=\"190\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"41.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">particle of gas X</text><circle cx=\"100.0\" cy=\"190\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"116.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">particle of gas Y</text><circle cx=\"25.0\" cy=\"214\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"41.0\" y=\"219.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">particle of gas Z</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 262\" width=\"300\" height=\"262\" font-family=\"sans-serif\"><text x=\"150.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">A mixture of three gases</text><rect x=\"90.0\" y=\"30\" width=\"120\" height=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"108.0\" cy=\"50\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"48\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"188.0\" cy=\"64\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"120.0\" cy=\"94\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"168.0\" cy=\"126\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"112.0\" cy=\"130\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"138.0\" cy=\"74\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"190.0\" cy=\"100\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"146.0\" cy=\"128\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"170.0\" cy=\"80\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"132.0\" cy=\"106\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"108.0\" cy=\"74\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"150.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Gas mixture</text><circle cx=\"102.0\" cy=\"190\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"118.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">particle of gas X</text><circle cx=\"102.0\" cy=\"214\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"118.0\" y=\"219.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">particle of gas Y</text><circle cx=\"102.0\" cy=\"238\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"118.0\" y=\"243.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">particle of gas Z</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -1424,14 +1424,14 @@
   "difficulty": 2,
   "stem": "The graph shows volume versus temperature for two samples of gas, each kept at constant pressure. When the lines are extrapolated, both reach zero volume at the same temperature. What does this temperature represent?",
   "choices": [
-   "The temperature at which the gas particles stop colliding with the walls but keep moving",
-   "The boiling point of the gases, below which they become liquids",
+   "Absolute zero, about −273 °C, the temperature at which the average kinetic energy of the particles would be zero",
    "A temperature that depends on the identity of each gas, which happens to be the same for these samples",
-   "Absolute zero, about −273 °C, the temperature at which the average kinetic energy of the particles would be zero"
+   "The temperature at which the gas particles stop colliding with the walls but keep moving",
+   "The boiling point of the gases, below which they become liquids"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Volume is proportional to Kelvin temperature at constant pressure, so all ideal-gas lines extrapolate to 0 K (−273 °C), where average kinetic energy is zero. Real gases condense before reaching that point, which is why the lines are dashed there.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" font-family=\"sans-serif\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Volume vs temperature at constant P</text><line x1=\"62.0\" y1=\"205.0\" x2=\"360.0\" y2=\"205.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"210.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"62.0\" y1=\"150.0\" x2=\"360.0\" y2=\"150.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"155.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">1</text><line x1=\"62.0\" y1=\"95.0\" x2=\"360.0\" y2=\"95.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"100.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">2</text><line x1=\"62.0\" y1=\"40.0\" x2=\"360.0\" y2=\"40.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"45.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">3</text><line x1=\"62.0\" y1=\"205.0\" x2=\"62.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">-300</text><line x1=\"136.5\" y1=\"205.0\" x2=\"136.5\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.5\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">-200</text><line x1=\"211.0\" y1=\"205.0\" x2=\"211.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"211.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">-100</text><line x1=\"285.5\" y1=\"205.0\" x2=\"285.5\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"285.5\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"360.0\" y1=\"205.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"360.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">100</text><line x1=\"62.0\" y1=\"205.0\" x2=\"360.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62.0\" y1=\"40.0\" x2=\"62.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M211.0,135.4 L360.0,54.8\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><path d=\"M82.1,205.0 L211.0,135.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-dasharray=\"4,4\"/><path d=\"M211.0,170.1 L360.0,129.6\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><path d=\"M82.1,205.0 L211.0,170.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"4,4\"/><line x1=\"240\" y1=\"50\" x2=\"265\" y2=\"50\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"270.0\" y=\"55.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Sample 1</text><line x1=\"240\" y1=\"70\" x2=\"265\" y2=\"70\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"270.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Sample 2</text><line x1=\"240\" y1=\"90\" x2=\"265\" y2=\"90\" stroke=\"#000\" stroke-width=\"2.5\" stroke-dasharray=\"4,4\"/><text x=\"270.0\" y=\"95.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">extrapolated</text><text x=\"211.0\" y=\"248.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">Temperature (°C)</text><text transform=\"rotate(-90 16 122.5)\" x=\"16.0\" y=\"122.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">Volume (L)</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" font-family=\"sans-serif\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Volume vs temperature at constant P</text><line x1=\"62.0\" y1=\"205.0\" x2=\"360.0\" y2=\"205.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"210.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"62.0\" y1=\"150.0\" x2=\"360.0\" y2=\"150.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"155.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">1</text><line x1=\"62.0\" y1=\"95.0\" x2=\"360.0\" y2=\"95.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"100.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">2</text><line x1=\"62.0\" y1=\"40.0\" x2=\"360.0\" y2=\"40.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"45.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">3</text><line x1=\"62.0\" y1=\"205.0\" x2=\"62.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">-300</text><line x1=\"136.5\" y1=\"205.0\" x2=\"136.5\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.5\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">-200</text><line x1=\"211.0\" y1=\"205.0\" x2=\"211.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"211.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">-100</text><line x1=\"285.5\" y1=\"205.0\" x2=\"285.5\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"285.5\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"360.0\" y1=\"205.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"360.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">100</text><line x1=\"62.0\" y1=\"205.0\" x2=\"360.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62.0\" y1=\"40.0\" x2=\"62.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M211.0,135.4 L360.0,54.8\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><path d=\"M82.1,205.0 L211.0,135.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-dasharray=\"4,4\"/><path d=\"M211.0,170.1 L360.0,129.6\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><path d=\"M82.1,205.0 L211.0,170.1\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"4,4\"/><line x1=\"74\" y1=\"50\" x2=\"99\" y2=\"50\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"104.0\" y=\"55.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Sample 1</text><line x1=\"74\" y1=\"70\" x2=\"99\" y2=\"70\" stroke=\"#b31942\" stroke-width=\"2.5\"/><text x=\"104.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Sample 2</text><line x1=\"74\" y1=\"90\" x2=\"99\" y2=\"90\" stroke=\"#000\" stroke-width=\"2.5\" stroke-dasharray=\"4,4\"/><text x=\"104.0\" y=\"95.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">extrapolated</text><text x=\"211.0\" y=\"248.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">Temperature (°C)</text><text transform=\"rotate(-90 16 122.5)\" x=\"16.0\" y=\"122.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">Volume (L)</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -1440,9 +1440,9 @@
   "stem": "At 1 atm and 25 °C, which of the following gases is expected to deviate MOST from ideal behavior?",
   "choices": [
    "NH₃",
+   "N₂",
    "He",
-   "Ne",
-   "N₂"
+   "Ne"
   ],
   "answer": 0,
   "explanation": "Deviations arise largely from intermolecular attractions; NH₃ molecules are polar and form hydrogen bonds, so their attractions are much stronger than the weak dispersion forces among He, Ne or N₂."
@@ -1453,12 +1453,12 @@
   "difficulty": 3,
   "stem": "For 1.00 mol of N₂ at 0 °C, the ratio PV/nRT is measured to be greater than 1 at 500 atm. Which best explains this deviation from ideal behavior?",
   "choices": [
-   "At very high pressure the volume of the N₂ molecules themselves is a significant fraction of the container volume, so the volume available for motion is smaller than V.",
    "At very high pressure the N₂ molecules move faster, increasing their average kinetic energy.",
    "At very high pressure the attractions between N₂ molecules become stronger, making the measured pressure larger than ideal.",
-   "At very high pressure N₂ molecules break into N atoms, increasing the number of particles."
+   "At very high pressure N₂ molecules break into N atoms, increasing the number of particles.",
+   "At very high pressure the volume of the N₂ molecules themselves is a significant fraction of the container volume, so the volume available for motion is smaller than V."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "An ideal gas is assumed to have particles of zero volume. When particles are crowded, their own volume reduces the free space, so the measured V is larger than the ideal value for the given P and the ratio exceeds 1. Attractions would make the ratio less than 1."
  },
  {
@@ -1467,8 +1467,8 @@
   "difficulty": 2,
   "stem": "Under which set of conditions does a real gas behave most like an ideal gas?",
   "choices": [
-   "Low temperature and high pressure",
    "Low temperature and low pressure",
+   "Low temperature and high pressure",
    "High temperature and high pressure",
    "High temperature and low pressure"
   ],
@@ -1481,12 +1481,12 @@
   "difficulty": 3,
   "stem": "A sample of SO₂ in a container of known volume and temperature exerts a measured pressure slightly LOWER than the pressure predicted by the ideal gas law. Which best explains this?",
   "choices": [
-   "The SO₂ molecules are nonpolar and do not interact with one another.",
+   "Attractions between SO₂ molecules reduce the frequency and force of their collisions with the container walls.",
    "SO₂ molecules react with one another to form larger molecules.",
    "The SO₂ molecules have a significant volume, so they collide with the walls more often.",
-   "Attractions between SO₂ molecules reduce the frequency and force of their collisions with the container walls."
+   "The SO₂ molecules are nonpolar and do not interact with one another."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "SO₂ is polar; a molecule about to hit the wall is pulled back slightly by its neighbors, lowering the observed pressure. Particle volume has the opposite effect, raising the pressure above the ideal value."
  },
  {
@@ -1551,12 +1551,12 @@
   "difficulty": 1,
   "stem": "A student must prepare 250.0 mL of a 0.1000 M solution of potassium dichromate as accurately as possible. After weighing the solid on an analytical balance, which piece of glassware should be used to make the solution?",
   "choices": [
-   "A 250.0 mL volumetric flask",
-   "A 100 mL graduated cylinder, used three times",
    "A 250 mL Erlenmeyer flask",
-   "A 250 mL beaker"
+   "A 250 mL beaker",
+   "A 100 mL graduated cylinder, used three times",
+   "A 250.0 mL volumetric flask"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "A volumetric flask is calibrated to contain one precise volume when filled to the mark, which is needed for a four-significant-figure concentration. Beakers and Erlenmeyer flasks have only rough volume markings, and repeated measurements with a graduated cylinder add error."
  },
  {
@@ -1565,14 +1565,14 @@
   "difficulty": 1,
   "stem": "Which diagram best represents the solute particles in an aqueous solution of calcium chloride, CaCl₂? (Water molecules are not shown.)",
   "choices": [
-   "Diagram 4",
    "Diagram 1",
    "Diagram 2",
-   "Diagram 3"
+   "Diagram 3",
+   "Diagram 4"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "CaCl₂ is a soluble ionic compound that dissociates into separate, hydrated ions in a 1 : 2 ratio of Ca²⁺ to Cl⁻. Diagram 3 shows intact formula units, Diagram 2 has a 1 : 1 ratio and Diagram 4 has the ratio reversed.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 184\" width=\"400\" height=\"184\" font-family=\"sans-serif\"><rect x=\"15\" y=\"10\" width=\"82\" height=\"110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"32\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"77\" cy=\"80\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"59\" cy=\"44\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"28\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"70\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"53\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"56.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">1</text><rect x=\"115\" y=\"10\" width=\"82\" height=\"110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"133\" cy=\"32\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"177\" cy=\"80\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"159\" cy=\"44\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"185\" cy=\"32\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"137\" cy=\"84\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"100\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"156.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">2</text><rect x=\"215\" y=\"10\" width=\"82\" height=\"110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"239\" cy=\"40\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"239.0\" y1=\"40.0\" x2=\"261.0\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"239.0\" y1=\"40.0\" x2=\"245.0\" y2=\"62.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"261\" cy=\"32\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"245\" cy=\"62\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"273\" cy=\"84\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"273.0\" y1=\"84.0\" x2=\"289.0\" y2=\"66.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"273.0\" y1=\"84.0\" x2=\"281.0\" y2=\"104.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"289\" cy=\"66\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"281\" cy=\"104\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"256.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">3</text><rect x=\"315\" y=\"10\" width=\"82\" height=\"110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"333\" cy=\"32\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"377\" cy=\"80\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"359\" cy=\"44\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"385\" cy=\"28\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"335\" cy=\"70\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"353\" cy=\"100\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"356.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">4</text><circle cx=\"25.0\" cy=\"160\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"41.0\" y=\"165.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Ca²⁺ ion</text><circle cx=\"225.0\" cy=\"160\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"241.0\" y=\"165.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Cl⁻ ion</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 208\" width=\"400\" height=\"208\" font-family=\"sans-serif\"><rect x=\"9.0\" y=\"10\" width=\"82\" height=\"110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"27.0\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"69.0\" cy=\"86\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"55.0\" cy=\"46\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"75.0\" cy=\"26\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"29.0\" cy=\"72\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"43.0\" cy=\"104\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"50.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">1</text><rect x=\"109.0\" y=\"10\" width=\"82\" height=\"110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"127.0\" cy=\"30\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"169.0\" cy=\"86\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"155.0\" cy=\"46\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"175.0\" cy=\"26\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"129.0\" cy=\"84\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"143.0\" cy=\"104\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"150.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">2</text><rect x=\"209.0\" y=\"10\" width=\"82\" height=\"110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"235.0\" y1=\"40.0\" x2=\"259.0\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"235.0\" y1=\"40.0\" x2=\"239.0\" y2=\"66.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"235.0\" cy=\"40\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"259.0\" cy=\"32\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"239.0\" cy=\"66\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"265.0\" y1=\"86.0\" x2=\"273.0\" y2=\"62.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"265.0\" y1=\"86.0\" x2=\"271.0\" y2=\"106.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"265.0\" cy=\"86\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"273.0\" cy=\"62\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"271.0\" cy=\"106\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"250.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">3</text><rect x=\"309.0\" y=\"10\" width=\"82\" height=\"110\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"327.0\" cy=\"30\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"369.0\" cy=\"86\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"355.0\" cy=\"46\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"375.0\" cy=\"26\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"329.0\" cy=\"72\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"343.0\" cy=\"104\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"350.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">4</text><circle cx=\"21.0\" cy=\"160\" r=\"6\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"37.0\" y=\"165.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Ca²⁺ ion</text><circle cx=\"21.0\" cy=\"184\" r=\"12\" fill=\"#cccccc\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"37.0\" y=\"189.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">Cl⁻ ion</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -1580,12 +1580,12 @@
   "difficulty": 2,
   "stem": "When KBr dissolves in water, the ions become surrounded by water molecules. Which statement correctly describes how the water molecules are oriented?",
   "choices": [
-   "Oxygen atoms point toward K⁺ ions, and hydrogen atoms point toward Br⁻ ions.",
-   "Oxygen atoms point toward both K⁺ and Br⁻ ions.",
    "Water molecules are randomly oriented, because ion–dipole attractions are negligible.",
-   "Hydrogen atoms point toward K⁺ ions, and oxygen atoms point toward Br⁻ ions."
+   "Oxygen atoms point toward both K⁺ and Br⁻ ions.",
+   "Hydrogen atoms point toward K⁺ ions, and oxygen atoms point toward Br⁻ ions.",
+   "Oxygen atoms point toward K⁺ ions, and hydrogen atoms point toward Br⁻ ions."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "The O end of a water molecule carries a partial negative charge and is attracted to cations, while the partially positive H atoms are attracted to anions; these ion–dipole attractions help to separate the ions from the lattice."
  },
  {
@@ -1616,7 +1616,7 @@
   "answer": 2,
   "explanation": "Rf = distance traveled by the spot ÷ distance traveled by the solvent front = 4.5 cm/6.0 cm = 0.75. Inverting the ratio gives 1.3, which is impossible because a spot cannot travel farther than the solvent.",
   "passage": "A student uses thin-layer chromatography (TLC) to separate a mixture of two compounds, P and Q. The plate is coated with silica, a very polar stationary phase, and the mobile phase is hexane, a nonpolar solvent. The developed plate is shown; the lower spot is compound P and the upper spot is compound Q.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 296\" width=\"180\" height=\"296\" font-family=\"sans-serif\"><text x=\"90.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Developed TLC plate</text><rect x=\"70\" y=\"36\" width=\"80\" height=\"220.0\" fill=\"#f4f4f4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"236.0\" x2=\"150.0\" y2=\"236.0\" stroke=\"#888888\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"150.0\" y2=\"80.0\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"64.0\" y=\"241.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">origin</text><text x=\"64.0\" y=\"85.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">front</text><line x1=\"158.0\" y1=\"236.0\" x2=\"158.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"236.0\" x2=\"164.0\" y2=\"236.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"241.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"158.0\" y1=\"210.0\" x2=\"164.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"184.0\" x2=\"164.0\" y2=\"184.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"189.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">2</text><line x1=\"158.0\" y1=\"158.0\" x2=\"164.0\" y2=\"158.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"132.0\" x2=\"164.0\" y2=\"132.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"137.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">4</text><line x1=\"158.0\" y1=\"106.0\" x2=\"164.0\" y2=\"106.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"80.0\" x2=\"164.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"85.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">6</text><text x=\"168.0\" y=\"256.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">cm</text><ellipse cx=\"110\" cy=\"197.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><ellipse cx=\"110\" cy=\"119.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"110.0\" y=\"276.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">mixture</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 296\" width=\"240\" height=\"296\" font-family=\"sans-serif\"><text x=\"120.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Developed TLC plate</text><rect x=\"70\" y=\"36\" width=\"80\" height=\"220.0\" fill=\"#f4f4f4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"236.0\" x2=\"150.0\" y2=\"236.0\" stroke=\"#888888\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"150.0\" y2=\"80.0\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"64.0\" y=\"241.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">origin</text><text x=\"64.0\" y=\"85.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">front</text><line x1=\"158.0\" y1=\"236.0\" x2=\"158.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"236.0\" x2=\"164.0\" y2=\"236.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"241.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"158.0\" y1=\"210.0\" x2=\"164.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"184.0\" x2=\"164.0\" y2=\"184.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"189.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">2</text><line x1=\"158.0\" y1=\"158.0\" x2=\"164.0\" y2=\"158.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"132.0\" x2=\"164.0\" y2=\"132.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"137.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">4</text><line x1=\"158.0\" y1=\"106.0\" x2=\"164.0\" y2=\"106.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"80.0\" x2=\"164.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"85.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">6</text><text x=\"168.0\" y=\"256.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">cm</text><ellipse cx=\"110\" cy=\"197.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><ellipse cx=\"110\" cy=\"119.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"110.0\" y=\"276.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">mixture</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -1624,15 +1624,15 @@
   "difficulty": 2,
   "stem": "Which conclusion about compounds P and Q is best supported by the results?",
   "choices": [
+   "Q is less polar than P, so Q interacts less with the silica and is carried farther by the hexane.",
    "P is less polar than Q, so P dissolves better in the hexane.",
    "Q has a greater molar mass than P, so Q travels farther.",
-   "Q is more polar than P, so Q is attracted more strongly to the polar silica.",
-   "Q is less polar than P, so Q interacts less with the silica and is carried farther by the hexane."
+   "Q is more polar than P, so Q is attracted more strongly to the polar silica."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "With a polar stationary phase and a nonpolar mobile phase, the less polar compound spends more time dissolved in the moving solvent and travels farther; Q's higher spot indicates it is less polar.",
   "passage": "A student uses thin-layer chromatography (TLC) to separate a mixture of two compounds, P and Q. The plate is coated with silica, a very polar stationary phase, and the mobile phase is hexane, a nonpolar solvent. The developed plate is shown; the lower spot is compound P and the upper spot is compound Q.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 296\" width=\"180\" height=\"296\" font-family=\"sans-serif\"><text x=\"90.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Developed TLC plate</text><rect x=\"70\" y=\"36\" width=\"80\" height=\"220.0\" fill=\"#f4f4f4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"236.0\" x2=\"150.0\" y2=\"236.0\" stroke=\"#888888\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"150.0\" y2=\"80.0\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"64.0\" y=\"241.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">origin</text><text x=\"64.0\" y=\"85.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">front</text><line x1=\"158.0\" y1=\"236.0\" x2=\"158.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"236.0\" x2=\"164.0\" y2=\"236.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"241.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"158.0\" y1=\"210.0\" x2=\"164.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"184.0\" x2=\"164.0\" y2=\"184.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"189.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">2</text><line x1=\"158.0\" y1=\"158.0\" x2=\"164.0\" y2=\"158.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"132.0\" x2=\"164.0\" y2=\"132.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"137.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">4</text><line x1=\"158.0\" y1=\"106.0\" x2=\"164.0\" y2=\"106.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"80.0\" x2=\"164.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"85.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">6</text><text x=\"168.0\" y=\"256.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">cm</text><ellipse cx=\"110\" cy=\"197.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><ellipse cx=\"110\" cy=\"119.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"110.0\" y=\"276.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">mixture</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 296\" width=\"240\" height=\"296\" font-family=\"sans-serif\"><text x=\"120.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Developed TLC plate</text><rect x=\"70\" y=\"36\" width=\"80\" height=\"220.0\" fill=\"#f4f4f4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"236.0\" x2=\"150.0\" y2=\"236.0\" stroke=\"#888888\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"150.0\" y2=\"80.0\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"64.0\" y=\"241.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">origin</text><text x=\"64.0\" y=\"85.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">front</text><line x1=\"158.0\" y1=\"236.0\" x2=\"158.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"236.0\" x2=\"164.0\" y2=\"236.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"241.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"158.0\" y1=\"210.0\" x2=\"164.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"184.0\" x2=\"164.0\" y2=\"184.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"189.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">2</text><line x1=\"158.0\" y1=\"158.0\" x2=\"164.0\" y2=\"158.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"132.0\" x2=\"164.0\" y2=\"132.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"137.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">4</text><line x1=\"158.0\" y1=\"106.0\" x2=\"164.0\" y2=\"106.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"80.0\" x2=\"164.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"85.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">6</text><text x=\"168.0\" y=\"256.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">cm</text><ellipse cx=\"110\" cy=\"197.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><ellipse cx=\"110\" cy=\"119.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"110.0\" y=\"276.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">mixture</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -1640,12 +1640,12 @@
   "difficulty": 3,
   "stem": "A food coloring M and three known dyes P, Q and R are spotted on the same strip of chromatography paper and developed with the same solvent. The result is shown. Which conclusion is best supported?",
   "choices": [
-   "M contains dyes P and R and at least one other component.",
+   "M contains dye Q and at least two other components.",
    "M contains dyes P, Q and R only.",
    "M contains dyes P and R only.",
-   "M contains dye Q and at least two other components."
+   "M contains dyes P and R and at least one other component."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Two of M's spots match the distances traveled by P (1.0 cm) and R (4.5 cm), but its middle spot at 3.0 cm matches none of the references (Q is at 2.0 cm), so M also contains a substance other than P, Q and R.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 283\" width=\"360\" height=\"283\" font-family=\"sans-serif\"><text x=\"180.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Paper chromatogram of dyes</text><rect x=\"70\" y=\"36\" width=\"260\" height=\"207.0\" fill=\"#f4f4f4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"223.0\" x2=\"330.0\" y2=\"223.0\" stroke=\"#888888\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"330.0\" y2=\"80.0\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"64.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">origin</text><text x=\"64.0\" y=\"85.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">front</text><line x1=\"338.0\" y1=\"223.0\" x2=\"338.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"338.0\" y1=\"223.0\" x2=\"344.0\" y2=\"223.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"348.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"338.0\" y1=\"197.0\" x2=\"344.0\" y2=\"197.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"338.0\" y1=\"171.0\" x2=\"344.0\" y2=\"171.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"348.0\" y=\"176.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">2</text><line x1=\"338.0\" y1=\"145.0\" x2=\"344.0\" y2=\"145.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"338.0\" y1=\"119.0\" x2=\"344.0\" y2=\"119.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"348.0\" y=\"124.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">4</text><line x1=\"338.0\" y1=\"93.0\" x2=\"344.0\" y2=\"93.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"348.0\" y=\"98.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">5</text><text x=\"348.0\" y=\"70.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">cm</text><ellipse cx=\"110\" cy=\"197.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><ellipse cx=\"110\" cy=\"145.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><ellipse cx=\"110\" cy=\"106.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><ellipse cx=\"170\" cy=\"197.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><ellipse cx=\"230\" cy=\"171.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><ellipse cx=\"290\" cy=\"106.0\" rx=\"9\" ry=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"110.0\" y=\"263.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">M</text><text x=\"170.0\" y=\"263.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">P</text><text x=\"230.0\" y=\"263.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">Q</text><text x=\"290.0\" y=\"263.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">R</text></svg>"
  },
@@ -1655,12 +1655,12 @@
   "difficulty": 1,
   "stem": "A mixture of ethanol (boiling point 78 °C) and water (boiling point 100 °C) is separated by distillation. Which statement about the first liquid collected is correct?",
   "choices": [
+   "It is richer in ethanol, because ethanol molecules have weaker intermolecular forces and vaporize more readily.",
    "It is richer in ethanol, because ethanol molecules cannot form hydrogen bonds.",
    "It has the same composition as the original mixture, because the two liquids are miscible.",
-   "It is richer in water, because water has a smaller molar mass and vaporizes first.",
-   "It is richer in ethanol, because ethanol molecules have weaker intermolecular forces and vaporize more readily."
+   "It is richer in water, because water has a smaller molar mass and vaporizes first."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Distillation separates liquids by differences in volatility; ethanol has the higher vapor pressure (weaker overall attractions), so the vapor and first distillate are enriched in ethanol. Ethanol does form hydrogen bonds, but fewer per molecule than water."
  },
  {
@@ -1670,8 +1670,8 @@
   "stem": "A mixture is separated by TLC on a polar silica plate using a mostly nonpolar solvent. If the student repeats the experiment with a more polar solvent and the same plate, what is the most likely effect on the Rf values of the components?",
   "choices": [
    "The Rf values will increase, because a more polar solvent competes better with the silica for the components and carries them farther.",
-   "The Rf values will not change, because Rf depends only on the identity of each compound.",
    "The Rf value of every component will become exactly 1.0.",
+   "The Rf values will not change, because Rf depends only on the identity of each compound.",
    "The Rf values will decrease, because polar solvents move more slowly up the plate."
   ],
   "answer": 0,
@@ -1683,10 +1683,10 @@
   "difficulty": 1,
   "stem": "Which of the following substances is expected to be most soluble in hexane, C₆H₁₄?",
   "choices": [
-   "KNO₃",
-   "I₂",
    "NaCl",
-   "CH₃OH"
+   "I₂",
+   "CH₃OH",
+   "KNO₃"
   ],
   "answer": 1,
   "explanation": "Hexane is nonpolar; nonpolar I₂ molecules interact with hexane through dispersion forces similar to those in the pure substances. Ionic solids and small polar molecules dissolve poorly because hexane cannot replace their strong ion or hydrogen-bond attractions."
@@ -1697,8 +1697,8 @@
   "difficulty": 3,
   "stem": "Methanol, CH₃OH, mixes with water in all proportions, but only about 2 g of 1-pentanol, CH₃(CH₂)₄OH, dissolves in 100 g of water. Which best explains this difference?",
   "choices": [
-   "1-pentanol has weaker London dispersion forces than methanol.",
    "Methanol is ionic, while 1-pentanol is molecular.",
+   "1-pentanol has weaker London dispersion forces than methanol.",
    "1-pentanol cannot form hydrogen bonds because its OH group is at the end of the chain.",
    "The long nonpolar hydrocarbon chain of 1-pentanol cannot form hydrogen bonds with water, and it disrupts the hydrogen bonding among water molecules."
   ],
@@ -1711,12 +1711,12 @@
   "difficulty": 3,
   "stem": "Dimethyl ether, CH₃OCH₃, cannot form hydrogen bonds with other dimethyl ether molecules, yet it is quite soluble in water. Which best explains its solubility?",
   "choices": [
-   "Dimethyl ether is nonpolar, and nonpolar substances dissolve in water.",
    "The O atom of dimethyl ether has lone pairs that can accept hydrogen bonds from the H atoms of water molecules.",
-   "The H atoms of dimethyl ether can donate hydrogen bonds to the O atoms of water molecules.",
-   "Dimethyl ether ionizes in water to form CH₃O⁻ and CH₃⁺ ions."
+   "Dimethyl ether ionizes in water to form CH₃O⁻ and CH₃⁺ ions.",
+   "Dimethyl ether is nonpolar, and nonpolar substances dissolve in water.",
+   "The H atoms of dimethyl ether can donate hydrogen bonds to the O atoms of water molecules."
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "A hydrogen bond needs an H on N, O or F (from water here) and a lone pair on N, O or F (the ether O). Its H atoms are bonded to carbon, so they cannot donate hydrogen bonds."
  },
  {
@@ -1725,9 +1725,9 @@
   "difficulty": 2,
   "stem": "Vitamin C contains several –OH groups on a small carbon framework, while vitamin E consists mostly of a long hydrocarbon chain and rings with a single –OH group. Which prediction is most consistent with these structures?",
   "choices": [
+   "Both vitamins are highly water-soluble, because each contains at least one –OH group.",
    "Vitamin E is water-soluble, and vitamin C dissolves better in fats and oils.",
    "Neither vitamin dissolves in water, because both contain carbon.",
-   "Both vitamins are highly water-soluble, because each contains at least one –OH group.",
    "Vitamin C is water-soluble, and vitamin E dissolves better in fats and oils."
   ],
   "answer": 3,
@@ -1753,12 +1753,12 @@
   "difficulty": 1,
   "stem": "A chemist records an infrared (IR) spectrum of a compound. Absorption of IR radiation by the molecules is associated mainly with which of the following?",
   "choices": [
+   "Removal of core electrons from atoms",
    "Changes in the vibrations of bonds",
    "Transitions of electrons to higher energy levels",
-   "Removal of core electrons from atoms",
    "Changes in molecular rotation only"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "IR photons have the right energy to excite molecular vibrations (bond stretching and bending). Electronic transitions require visible or ultraviolet photons, rotations require microwaves, and removing core electrons requires X-rays."
  },
  {
@@ -1768,11 +1768,11 @@
   "stem": "Which list orders these types of electromagnetic radiation by INCREASING energy per photon?",
   "choices": [
    "Infrared < microwave < visible < ultraviolet",
-   "Microwave < infrared < visible < ultraviolet",
    "Ultraviolet < visible < infrared < microwave",
+   "Microwave < infrared < visible < ultraviolet",
    "Visible < infrared < ultraviolet < microwave"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Photon energy is inversely proportional to wavelength (E = hc/λ). Microwaves have the longest wavelengths and lowest energies, followed by infrared, visible and ultraviolet."
  },
  {
@@ -1795,12 +1795,12 @@
   "difficulty": 3,
   "stem": "Ultraviolet light of wavelength 300 nm shines on a sample containing C–C bonds (bond energy 350 kJ/mol) and C–H bonds (bond energy 414 kJ/mol). Assuming one photon can break one bond, which bonds do the photons carry enough energy to break? (h = 6.6 × 10⁻³⁴ J·s, c = 3.0 × 10⁸ m/s, Avogadro's number = 6.0 × 10²³ mol⁻¹)",
   "choices": [
-   "C–C bonds only",
-   "Neither C–C nor C–H bonds",
    "C–H bonds only",
-   "Both C–C and C–H bonds"
+   "Neither C–C nor C–H bonds",
+   "Both C–C and C–H bonds",
+   "C–C bonds only"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "E per photon = hc/λ = (6.6 × 10⁻³⁴)(3.0 × 10⁸)/(3.0 × 10⁻⁷) = 6.6 × 10⁻¹⁹ J; per mole, × 6.0 × 10²³ ≈ 4.0 × 10⁵ J = 396 kJ/mol. That exceeds 350 kJ/mol but not 414 kJ/mol."
  },
  {
@@ -1823,12 +1823,12 @@
   "difficulty": 2,
   "stem": "The emission spectrum of hydrogen contains a red line at 656 nm and a violet line at 410 nm. Which statement about the electron transitions that produce these lines is correct?",
   "choices": [
-   "The 410 nm line comes from a transition with a larger energy difference between levels.",
    "Both lines come from transitions with the same energy difference.",
+   "The 410 nm line comes from a transition with a larger energy difference between levels.",
    "The lines come from electrons absorbing energy and moving to higher levels.",
    "The 656 nm line comes from a transition with a larger energy difference between levels."
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "The photon energy equals the energy difference between levels, and E = hc/λ, so the shorter-wavelength (410 nm) photon has more energy. Emission occurs when electrons drop to lower levels, not when they absorb energy."
  },
  {
@@ -1837,12 +1837,12 @@
   "difficulty": 3,
   "stem": "In a photoelectric experiment, red light shining on a metal surface ejects no electrons, but ultraviolet light of lower intensity does eject electrons. Which explanation is consistent with these observations?",
   "choices": [
-   "The metal absorbs red light only as heat, which does not affect electrons.",
    "Each ultraviolet photon carries enough energy to remove an electron, while each red photon does not, no matter how many red photons arrive.",
    "The red light is not intense enough; increasing its brightness will eventually eject electrons.",
+   "The metal absorbs red light only as heat, which does not affect electrons.",
    "Ultraviolet light has a longer wavelength, so its photons have more energy."
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Light behaves as particles (photons) whose energy depends on frequency, E = hν; one photon ejects one electron only if its energy exceeds the binding energy. Higher intensity adds more photons, not more energy per photon. UV has a shorter wavelength than red light."
  },
  {
@@ -1880,12 +1880,12 @@
   "difficulty": 2,
   "stem": "The absorption spectrum of a red food dye is shown. A student will use a spectrophotometer to determine the concentration of the dye in a drink. Which wavelength setting is best?",
   "choices": [
-   "400 nm",
-   "700 nm",
    "650 nm",
-   "520 nm"
+   "520 nm",
+   "400 nm",
+   "700 nm"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Measuring at the wavelength of maximum absorbance (about 520 nm) gives the largest change in absorbance per change in concentration and the most sensitive, reliable measurement. The dye looks red because it absorbs green light and transmits red, so 650–700 nm is absorbed very little.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" font-family=\"sans-serif\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Absorption spectrum of a red dye</text><line x1=\"62.0\" y1=\"205.0\" x2=\"360.0\" y2=\"205.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"210.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">0</text><line x1=\"62.0\" y1=\"172.0\" x2=\"360.0\" y2=\"172.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"177.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">0.2</text><line x1=\"62.0\" y1=\"139.0\" x2=\"360.0\" y2=\"139.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"144.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">0.4</text><line x1=\"62.0\" y1=\"106.0\" x2=\"360.0\" y2=\"106.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"111.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">0.6</text><line x1=\"62.0\" y1=\"73.0\" x2=\"360.0\" y2=\"73.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"78.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">0.8</text><line x1=\"62.0\" y1=\"40.0\" x2=\"360.0\" y2=\"40.0\" stroke=\"#e2e2e2\" stroke-width=\"2\"/><text x=\"56.0\" y=\"45.0\" font-size=\"13\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#000\">1.0</text><line x1=\"62.0\" y1=\"205.0\" x2=\"62.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">400</text><line x1=\"161.3\" y1=\"205.0\" x2=\"161.3\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"161.3\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">500</text><line x1=\"260.7\" y1=\"205.0\" x2=\"260.7\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"260.7\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">600</text><line x1=\"360.0\" y1=\"205.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"360.0\" y=\"225.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">700</text><line x1=\"62.0\" y1=\"205.0\" x2=\"360.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62.0\" y1=\"40.0\" x2=\"62.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M62.0,196.6 L67.0,196.6 L71.9,196.4 L76.9,196.2 L81.9,195.8 L86.8,195.2 L91.8,194.3 L96.8,193.0 L101.7,191.2 L106.7,188.5 L111.7,185.0 L116.6,180.4 L121.6,174.4 L126.6,167.1 L131.5,158.3 L136.5,148.2 L141.5,136.8 L146.4,124.7 L151.4,112.1 L156.4,99.8 L161.3,88.4 L166.3,78.6 L171.3,71.1 L176.2,66.4 L181.2,64.7 L186.2,66.4 L191.1,71.1 L196.1,78.6 L201.1,88.4 L206.0,99.8 L211.0,112.1 L216.0,124.7 L220.9,136.8 L225.9,148.2 L230.9,158.3 L235.8,167.1 L240.8,174.4 L245.8,180.4 L250.7,185.0 L255.7,188.5 L260.7,191.2 L265.6,193.0 L270.6,194.3 L275.6,195.2 L280.5,195.8 L285.5,196.2 L290.5,196.4 L295.4,196.6 L300.4,196.6 L305.4,196.7 L310.3,196.7 L315.3,196.7 L320.3,196.7 L325.2,196.7 L330.2,196.7 L335.2,196.7 L340.1,196.7 L345.1,196.7 L350.1,196.7 L355.0,196.7 L360.0,196.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"211.0\" y=\"248.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">Wavelength (nm)</text><text transform=\"rotate(-90 16 122.5)\" x=\"16.0\" y=\"122.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#000\">Absorbance</text></svg>"
  },
@@ -1896,11 +1896,11 @@
   "stem": "A student builds a calibration curve using a cuvette with a 1.0 cm path length. By mistake, the student measures the unknown solution in a cuvette with a 2.0 cm path length and then uses the calibration curve to find its concentration. How does the calculated concentration compare with the actual concentration?",
   "choices": [
    "It equals the actual concentration, because absorbance does not depend on path length.",
-   "It is twice the actual concentration, because doubling the path length doubles the absorbance.",
    "It is half the actual concentration, because doubling the path length halves the absorbance.",
-   "It is four times the actual concentration, because absorbance depends on the square of the path length."
+   "It is four times the actual concentration, because absorbance depends on the square of the path length.",
+   "It is twice the actual concentration, because doubling the path length doubles the absorbance."
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "By Beer's law, A = εbc, absorbance is directly proportional to path length b. The doubled absorbance is read from a 1.0 cm calibration curve as a doubled concentration."
  },
  {
@@ -1923,12 +1923,12 @@
   "difficulty": 3,
   "stem": "A student measures the absorbance of a solution in a cuvette that still has drops of distilled water inside from rinsing. How will this error affect the concentration determined from a calibration curve?",
   "choices": [
-   "There will be no effect, because water does not absorb visible light.",
    "The calculated concentration will be too high, because the water increases the path length.",
-   "The calculated concentration will be too high, because the water droplets scatter light and increase the absorbance.",
-   "The calculated concentration will be too low, because the water dilutes the sample and lowers its absorbance."
+   "The calculated concentration will be too low, because the water dilutes the sample and lowers its absorbance.",
+   "There will be no effect, because water does not absorb visible light.",
+   "The calculated concentration will be too high, because the water droplets scatter light and increase the absorbance."
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Water left in the cuvette dilutes the sample, so fewer absorbing particles are in the light path; the lower absorbance gives a concentration that is lower than the true value. Rinsing the cuvette with the sample solution prevents this."
  },
  {
@@ -1938,13 +1938,13 @@
   "stem": "The diagrams represent the contents of a closed container before and after a reaction goes to completion. Which balanced equation best represents the reaction?",
   "choices": [
    "A₂ + 2B₂ → 2AB₂",
-   "2A + 4B → 2AB₂",
    "A₂ + 4B → 2AB₂",
+   "2A + 4B → 2AB₂",
    "A₂ + B₂ → AB₂"
   ],
   "answer": 0,
   "explanation": "Before: 2 A₂ and 4 B₂ molecules; after: 4 AB₂ molecules, with every atom accounted for. The 2 : 4 : 4 ratio reduces to 1 : 2 : 2. The reactants are diatomic molecules, not separate atoms.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 214\" width=\"268\" height=\"214\" font-family=\"sans-serif\"><text x=\"134.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">A reaction in a closed container</text><rect x=\"15\" y=\"30\" width=\"110\" height=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"33.0\" y1=\"52.0\" x2=\"49.0\" y2=\"52.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"33\" cy=\"52\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"49\" cy=\"52\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"85.0\" y1=\"60.0\" x2=\"101.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"85\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"101\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"29.0\" y1=\"90.0\" x2=\"45.0\" y2=\"90.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"29\" cy=\"90\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"75.0\" y1=\"96.0\" x2=\"91.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"75\" cy=\"96\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"91\" cy=\"96\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"39.0\" y1=\"126.0\" x2=\"55.0\" y2=\"126.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"39\" cy=\"126\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"126\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"87.0\" y1=\"130.0\" x2=\"103.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"87\" cy=\"130\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"103\" cy=\"130\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"70.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Before</text><rect x=\"143\" y=\"30\" width=\"110\" height=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"54.0\" x2=\"188.0\" y2=\"54.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"158\" cy=\"54\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"54\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"173\" cy=\"54\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"204.0\" y1=\"76.0\" x2=\"234.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"204\" cy=\"76\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"234\" cy=\"76\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"219\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"102.0\" x2=\"190.0\" y2=\"102.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"102\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"102\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"175\" cy=\"102\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"202.0\" y1=\"128.0\" x2=\"232.0\" y2=\"128.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"202\" cy=\"128\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"128\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"217\" cy=\"128\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"198.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">After</text><circle cx=\"25.0\" cy=\"190\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"41.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">atom of A</text><circle cx=\"159.0\" cy=\"190\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"175.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">atom of B</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 238\" width=\"300\" height=\"238\" font-family=\"sans-serif\"><text x=\"150.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">A reaction in a closed container</text><rect x=\"31.0\" y=\"30\" width=\"110\" height=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"49.0\" y1=\"52.0\" x2=\"65.0\" y2=\"52.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"49.0\" cy=\"52\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"65.0\" cy=\"52\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"101.0\" y1=\"60.0\" x2=\"117.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"101.0\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"117.0\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"45.0\" y1=\"90.0\" x2=\"61.0\" y2=\"90.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"45.0\" cy=\"90\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"61.0\" cy=\"90\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"91.0\" y1=\"96.0\" x2=\"107.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"91.0\" cy=\"96\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"107.0\" cy=\"96\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"55.0\" y1=\"126.0\" x2=\"71.0\" y2=\"126.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"55.0\" cy=\"126\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"71.0\" cy=\"126\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"103.0\" y1=\"130.0\" x2=\"119.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"103.0\" cy=\"130\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"119.0\" cy=\"130\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"86.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Before</text><rect x=\"159.0\" y=\"30\" width=\"110\" height=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"174.0\" y1=\"54.0\" x2=\"204.0\" y2=\"54.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"174.0\" cy=\"54\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"204.0\" cy=\"54\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"189.0\" cy=\"54\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"220.0\" y1=\"76.0\" x2=\"250.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"220.0\" cy=\"76\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"250.0\" cy=\"76\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"235.0\" cy=\"76\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"176.0\" y1=\"102.0\" x2=\"206.0\" y2=\"102.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"176.0\" cy=\"102\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"206.0\" cy=\"102\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"191.0\" cy=\"102\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"218.0\" y1=\"128.0\" x2=\"248.0\" y2=\"128.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"218.0\" cy=\"128\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"248.0\" cy=\"128\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"233.0\" cy=\"128\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"214.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">After</text><circle cx=\"43.0\" cy=\"190\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"59.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">atom of A</text><circle cx=\"43.0\" cy=\"214\" r=\"9\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"59.0\" y=\"219.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">atom of B</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -1953,13 +1953,13 @@
   "stem": "The diagram represents a mixture of N₂ and H₂ molecules. They react according to the equation N₂(g) + 3H₂(g) → 2NH₃(g) until one reactant is used up. What does the container hold after the reaction?",
   "choices": [
    "4 NH₃ molecules and 2 N₂ molecules",
-   "3 NH₃ molecules and 3 H₂ molecules",
+   "4 NH₃ molecules and 1 N₂ molecule",
    "6 NH₃ molecules and no leftover reactant",
-   "4 NH₃ molecules and 1 N₂ molecule"
+   "3 NH₃ molecules and 3 H₂ molecules"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "The diagram shows 3 N₂ and 6 H₂. Six H₂ molecules react with only 2 N₂ (3 : 1 ratio), so H₂ is limiting; they make 4 NH₃ and leave 1 N₂ unreacted. Assuming N₂ is limiting would require 9 H₂.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 214\" width=\"150\" height=\"214\" font-family=\"sans-serif\"><text x=\"75.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Reactant mixture</text><rect x=\"15\" y=\"30\" width=\"120\" height=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"31.0\" y1=\"48.0\" x2=\"49.0\" y2=\"48.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"31\" cy=\"48\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"49\" cy=\"48\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"83.0\" y1=\"60.0\" x2=\"101.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"83\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"101\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"45.0\" y1=\"130.0\" x2=\"63.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"45\" cy=\"130\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"63\" cy=\"130\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"33.0\" y1=\"80.0\" x2=\"45.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"33\" cy=\"80\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"80\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"77.0\" y1=\"88.0\" x2=\"89.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"77\" cy=\"88\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"89\" cy=\"88\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"103.0\" y1=\"114.0\" x2=\"115.0\" y2=\"114.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"103\" cy=\"114\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"115\" cy=\"114\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"35.0\" y1=\"106.0\" x2=\"47.0\" y2=\"106.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"35\" cy=\"106\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"47\" cy=\"106\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"67.0\" y1=\"116.0\" x2=\"79.0\" y2=\"116.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"67\" cy=\"116\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"116\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"105.0\" y1=\"44.0\" x2=\"117.0\" y2=\"44.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"105\" cy=\"44\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"117\" cy=\"44\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"75.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Before reaction</text><circle cx=\"25.0\" cy=\"190\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"41.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">N atom</text><circle cx=\"100.0\" cy=\"190\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"116.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">H atom</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 238\" width=\"300\" height=\"238\" font-family=\"sans-serif\"><text x=\"150.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Reactant mixture</text><rect x=\"90.0\" y=\"30\" width=\"120\" height=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"106.0\" y1=\"48.0\" x2=\"124.0\" y2=\"48.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"106.0\" cy=\"48\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"48\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"60.0\" x2=\"176.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"158.0\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"176.0\" cy=\"60\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"120.0\" y1=\"130.0\" x2=\"138.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"120.0\" cy=\"130\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"138.0\" cy=\"130\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"108.0\" y1=\"80.0\" x2=\"120.0\" y2=\"80.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"108.0\" cy=\"80\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"120.0\" cy=\"80\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"152.0\" y1=\"88.0\" x2=\"164.0\" y2=\"88.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"152.0\" cy=\"88\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"164.0\" cy=\"88\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"178.0\" y1=\"114.0\" x2=\"190.0\" y2=\"114.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"178.0\" cy=\"114\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"190.0\" cy=\"114\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"110.0\" y1=\"106.0\" x2=\"122.0\" y2=\"106.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"110.0\" cy=\"106\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"122.0\" cy=\"106\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"142.0\" y1=\"116.0\" x2=\"154.0\" y2=\"116.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"142.0\" cy=\"116\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"154.0\" cy=\"116\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"180.0\" y1=\"44.0\" x2=\"192.0\" y2=\"44.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"180.0\" cy=\"44\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"192.0\" cy=\"44\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"150.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#000\">Before reaction</text><circle cx=\"102.0\" cy=\"190\" r=\"9\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"118.0\" y=\"195.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">N atom</text><circle cx=\"102.0\" cy=\"214\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"118.0\" y=\"219.0\" font-size=\"13\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#000\">H atom</text></svg>"
  },
  {
   "exam_type": "AP_CHEM",
@@ -1967,12 +1967,12 @@
   "difficulty": 1,
   "stem": "Which observation provides the strongest evidence that a chemical reaction has occurred?",
   "choices": [
-   "Sugar disappears when it is stirred into water.",
-   "A blue solution becomes paler when water is added to it.",
    "A yellow solid forms when two clear, colorless solutions are mixed.",
+   "A blue solution becomes paler when water is added to it.",
+   "Sugar disappears when it is stirred into water.",
    "Liquid wax solidifies when it cools."
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Formation of a new solid (a precipitate) from two solutions indicates that new substances formed. Dilution, freezing and dissolving a molecular solid change only the arrangement of particles, not their identity."
  },
  {
@@ -1981,12 +1981,12 @@
   "difficulty": 1,
   "stem": "Aqueous solutions of AgNO₃ and NaCl are mixed, and a white precipitate forms. What is the net ionic equation for the reaction?",
   "choices": [
+   "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(s)",
    "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)",
-   "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
    "Ag⁺(aq) + NO₃⁻(aq) + Na⁺(aq) + Cl⁻(aq) → AgCl(s) + NaNO₃(aq)",
-   "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(s)"
+   "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "All sodium and nitrate salts are soluble, so Na⁺ and NO₃⁻ are spectator ions. Only the ions that form the precipitate appear in the net ionic equation; the full molecular equation is not a net ionic equation."
  },
  {
@@ -1995,10 +1995,10 @@
   "difficulty": 2,
   "stem": "Solutions of barium nitrate and sodium sulfate are mixed. Barium sulfate is insoluble. Which equation is the net ionic equation for the reaction?",
   "choices": [
-   "Ba²⁺(aq) + 2NO₃⁻(aq) → Ba(NO₃)₂(s)",
+   "Ba(NO₃)₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaNO₃(aq)",
    "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
    "2Na⁺(aq) + SO₄²⁻(aq) → Na₂SO₄(s)",
-   "Ba(NO₃)₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaNO₃(aq)"
+   "Ba²⁺(aq) + 2NO₃⁻(aq) → Ba(NO₃)₂(s)"
   ],
   "answer": 1,
   "explanation": "The precipitate BaSO₄ forms from Ba²⁺ and SO₄²⁻; Na⁺ and NO₃⁻ remain dissolved and are spectators. The last equation is a balanced molecular equation, not a net ionic equation."
@@ -2009,12 +2009,12 @@
   "difficulty": 2,
   "stem": "Hydrochloric acid, a strong acid, is added to aqueous ammonia, a weak base. Which is the net ionic equation for the reaction?",
   "choices": [
+   "H₃O⁺(aq) + NH₃(aq) → NH₄⁺(aq) + H₂O(l)",
    "H₃O⁺(aq) + Cl⁻(aq) + NH₃(aq) → NH₄Cl(aq) + H₂O(l)",
    "H₃O⁺(aq) + OH⁻(aq) → 2H₂O(l)",
-   "HCl(aq) + NH₃(aq) → NH₄Cl(s)",
-   "H₃O⁺(aq) + NH₃(aq) → NH₄⁺(aq) + H₂O(l)"
+   "HCl(aq) + NH₃(aq) → NH₄Cl(s)"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "HCl ionizes completely, so it is written as H₃O⁺ (Cl⁻ is a spectator); NH₃ is a weak base and is mostly un-ionized, so it is written as NH₃. NH₄Cl is soluble, so no solid forms, and OH⁻ is not a major species in aqueous ammonia."
  },
  {
@@ -2023,12 +2023,12 @@
   "difficulty": 3,
   "stem": "Acetic acid, CH₃COOH, is a weak acid. Which is the net ionic equation for the reaction between aqueous acetic acid and aqueous sodium hydroxide?",
   "choices": [
-   "CH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l)",
    "CH₃COOH(aq) + NaOH(aq) → CH₃COONa(s) + H₂O(l)",
-   "H⁺(aq) + OH⁻(aq) → H₂O(l)",
-   "CH₃COO⁻(aq) + Na⁺(aq) → CH₃COONa(s)"
+   "CH₃COO⁻(aq) + Na⁺(aq) → CH₃COONa(s)",
+   "CH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l)",
+   "H⁺(aq) + OH⁻(aq) → H₂O(l)"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Because acetic acid is weak, it exists mainly as CH₃COOH molecules in solution and must be written in molecular form; Na⁺ is a spectator, and sodium acetate is soluble. H⁺ + OH⁻ → H₂O applies only to strong acids."
  },
  {
@@ -2037,12 +2037,12 @@
   "difficulty": 3,
   "stem": "Solid calcium carbonate is added to excess hydrochloric acid, and bubbles of gas form. Which is the net ionic equation?",
   "choices": [
+   "Ca²⁺(aq) + 2Cl⁻(aq) → CaCl₂(s)",
    "CO₃²⁻(aq) + 2H₃O⁺(aq) → CO₂(g) + 3H₂O(l)",
    "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂CO₃(aq)",
-   "CaCO₃(s) + 2H₃O⁺(aq) → Ca²⁺(aq) + CO₂(g) + 3H₂O(l)",
-   "Ca²⁺(aq) + 2Cl⁻(aq) → CaCl₂(s)"
+   "CaCO₃(s) + 2H₃O⁺(aq) → Ca²⁺(aq) + CO₂(g) + 3H₂O(l)"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "CaCO₃ is an insoluble solid, so it is written as a unit, not as free CO₃²⁻ ions; H₃O⁺ from the strong acid reacts with it to give dissolved Ca²⁺, CO₂ gas and water. Cl⁻ is a spectator, and CaCl₂ is soluble."
  },
  {
@@ -2051,12 +2051,12 @@
   "difficulty": 1,
   "stem": "When aqueous Pb(NO₃)₂ and KI are mixed, the yellow solid PbI₂ forms. Which ions are spectator ions?",
   "choices": [
-   "K⁺ and NO₃⁻",
-   "Pb²⁺ and NO₃⁻",
    "Pb²⁺ and I⁻",
-   "K⁺ and I⁻"
+   "K⁺ and I⁻",
+   "K⁺ and NO₃⁻",
+   "Pb²⁺ and NO₃⁻"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Pb²⁺ and I⁻ combine to form the precipitate; K⁺ and NO₃⁻ stay in solution unchanged before and after mixing, so they are spectator ions."
  },
  {
@@ -2191,12 +2191,12 @@
   "difficulty": 3,
   "stem": "A student rinses a buret with distilled water but forgets to rinse it with the NaOH titrant before filling it. The student then titrates an HCl sample to the equivalence point. How does this error affect the calculated concentration of the HCl?",
   "choices": [
-   "It will be too low, because the water in the buret adds to the volume of the HCl sample.",
-   "It will not be affected, because water does not react with HCl or NaOH.",
+   "It will be too high, because the diluted NaOH requires a larger volume, which is multiplied by the labeled NaOH concentration.",
    "It will be too low, because the diluted NaOH reacts with less HCl.",
-   "It will be too high, because the diluted NaOH requires a larger volume, which is multiplied by the labeled NaOH concentration."
+   "It will be too low, because the water in the buret adds to the volume of the HCl sample.",
+   "It will not be affected, because water does not react with HCl or NaOH."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Leftover water dilutes the titrant, so more milliliters are needed to deliver the required moles of OH⁻. The student multiplies this inflated volume by the original NaOH molarity, overestimating the moles of HCl and hence its concentration."
  },
  {
@@ -2220,9 +2220,9 @@
   "stem": "In a gravimetric analysis, a student collects a precipitate by filtration but weighs it before it is completely dry. How does this error affect the calculated mass percent of the analyte in the sample?",
   "choices": [
    "It will be too high, because the retained water adds to the measured mass of the precipitate.",
-   "It will be too low, because the water lowers the molar mass of the precipitate.",
    "It will not be affected, because water is not part of the precipitate's formula.",
-   "It will be too low, because water dissolves some of the precipitate."
+   "It will be too low, because water dissolves some of the precipitate.",
+   "It will be too low, because the water lowers the molar mass of the precipitate."
   ],
   "answer": 0,
   "explanation": "The calculation assumes all of the measured mass is the precipitate; extra water inflates that mass, so the moles of precipitate, the mass of analyte and the mass percent are all overestimated."
@@ -2233,12 +2233,12 @@
   "difficulty": 1,
   "stem": "Which of the following is an oxidation–reduction reaction?",
   "choices": [
-   "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)",
    "CaCO₃(s) → CaO(s) + CO₂(g)",
    "H₃O⁺(aq) + OH⁻(aq) → 2H₂O(l)",
-   "Ag⁺(aq) + Br⁻(aq) → AgBr(s)"
+   "Ag⁺(aq) + Br⁻(aq) → AgBr(s)",
+   "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Zn's oxidation number rises from 0 to +2 (oxidation) while Cu's falls from +2 to 0 (reduction). In the other reactions every element keeps the same oxidation number (precipitation, acid–base and a non-redox decomposition)."
  },
  {
@@ -2289,12 +2289,12 @@
   "difficulty": 1,
   "stem": "In the reaction NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq), which statement describes the role of water?",
   "choices": [
+   "Water acts as a Brønsted–Lowry acid because it donates a proton to NH₃.",
    "Water is only a solvent and does not participate in the reaction.",
-   "Water acts as an oxidizing agent because it gains electrons from NH₃.",
    "Water acts as a Brønsted–Lowry base because it accepts a proton from NH₃.",
-   "Water acts as a Brønsted–Lowry acid because it donates a proton to NH₃."
+   "Water acts as an oxidizing agent because it gains electrons from NH₃."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "H₂O transfers an H⁺ to NH₃, forming OH⁻ and NH₄⁺; a proton donor is a Brønsted–Lowry acid. No oxidation numbers change, so this is not a redox reaction."
  },
  {
@@ -2303,12 +2303,12 @@
   "difficulty": 2,
   "stem": "In the reaction HSO₄⁻(aq) + CO₃²⁻(aq) → SO₄²⁻(aq) + HCO₃⁻(aq), which is a conjugate acid–base pair?",
   "choices": [
-   "SO₄²⁻ and HCO₃⁻",
    "HCO₃⁻ and CO₃²⁻",
-   "HSO₄⁻ and HCO₃⁻",
-   "HSO₄⁻ and CO₃²⁻"
+   "HSO₄⁻ and CO₃²⁻",
+   "SO₄²⁻ and HCO₃⁻",
+   "HSO₄⁻ and HCO₃⁻"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "A conjugate pair differs by exactly one H⁺: CO₃²⁻ accepts a proton to become its conjugate acid, HCO₃⁻. (HSO₄⁻ and SO₄²⁻ form the other pair.)"
  },
  {
@@ -2317,12 +2317,12 @@
   "difficulty": 1,
   "stem": "A student places baking soda and vinegar in an open beaker on a balance. The mixture bubbles vigorously, and the reading on the balance decreases. Which explanation is correct?",
   "choices": [
+   "The reaction converts some of the mass of the reactants into heat.",
    "A gaseous product escapes from the open beaker, so its mass is no longer measured; mass is still conserved.",
-   "Mass is destroyed when the reactants are converted into products.",
    "The products have a lower density than the reactants, so they weigh less.",
-   "The reaction converts some of the mass of the reactants into heat."
+   "Mass is destroyed when the reactants are converted into products."
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "CO₂ gas is produced and leaves the beaker. In a closed container the total mass would stay constant, as required by conservation of mass (atoms are rearranged, not created or destroyed)."
  },
  {
@@ -2331,8 +2331,8 @@
   "difficulty": 3,
   "stem": "A sample of a hydrocarbon is burned completely in excess oxygen, producing 8.8 g of CO₂ and 3.6 g of H₂O. What is the empirical formula of the hydrocarbon? (Molar masses: CO₂ 44 g/mol, H₂O 18 g/mol)",
   "choices": [
-   "CH",
    "CH₄",
+   "CH",
    "CH₃",
    "CH₂"
   ],
@@ -2359,12 +2359,12 @@
   "difficulty": 3,
   "stem": "An aqueous solution contains one of the cations Ag⁺, Pb²⁺, Ba²⁺ or Na⁺. Adding NaCl(aq) produces no precipitate, but adding Na₂SO₄(aq) produces a white precipitate. (Insoluble salts: AgCl, PbCl₂, PbSO₄, BaSO₄. All sodium salts and all nitrates are soluble.) Which cation is present?",
   "choices": [
-   "Ba²⁺",
-   "Ag⁺",
+   "Pb²⁺",
    "Na⁺",
-   "Pb²⁺"
+   "Ag⁺",
+   "Ba²⁺"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Ag⁺ and Pb²⁺ would both precipitate with Cl⁻, and Na⁺ would not precipitate with sulfate; only Ba²⁺ fits both observations."
  },
  {
@@ -2388,9 +2388,9 @@
   "stem": "Which of the following processes involves breaking covalent bonds within molecules?",
   "choices": [
    "Decomposing water into H₂ and O₂ by electrolysis",
+   "Melting candle wax",
    "Boiling water",
-   "Dissolving sugar in water",
-   "Melting candle wax"
+   "Dissolving sugar in water"
   ],
   "answer": 0,
   "explanation": "Electrolysis is a chemical change: O–H bonds break and new H–H and O=O bonds form. Boiling, dissolving a molecular solid and melting only overcome intermolecular forces; the molecules remain intact."
@@ -2401,12 +2401,12 @@
   "difficulty": 2,
   "stem": "Which pair of reactions, carried out in aqueous solution, have the same net ionic equation?",
   "choices": [
-   "HCl + NaOH and CH₃COOH + NaOH",
-   "HNO₃ + KOH and HCl + NaOH",
+   "HCl + NH₃ and HCl + NaOH",
    "HNO₃ + KOH and HF + KOH",
-   "HCl + NH₃ and HCl + NaOH"
+   "HCl + NaOH and CH₃COOH + NaOH",
+   "HNO₃ + KOH and HCl + NaOH"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Both strong acid–strong base reactions reduce to H₃O⁺(aq) + OH⁻(aq) → 2H₂O(l) once spectator ions are removed. Reactions involving the weak acids CH₃COOH and HF, or the weak base NH₃, must show those species in molecular form."
  }
 ]

@@ -142,10 +142,10 @@
   "choices": [
    "Authenticity",
    "Confidentiality",
-   "Availability",
-   "Integrity"
+   "Integrity",
+   "Availability"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Authorized staff could not reach the data when they needed it, which is a loss of availability. Because nothing was copied or altered, confidentiality and integrity were not shown to be affected."
  },
  {
@@ -155,11 +155,11 @@
   "stem": "A student obtains a teacher's password and raises several quiz scores in the online gradebook. No one else sees the gradebook. Which CIA property was most directly violated?",
   "choices": [
    "Confidentiality",
-   "Integrity",
    "Non-repudiation",
+   "Integrity",
    "Availability"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Unauthorized modification of data is an integrity violation. Although a password was misused, the harm described is changed scores, not exposed or unavailable data."
  },
  {
@@ -252,12 +252,12 @@
   "difficulty": 2,
   "stem": "An analysis shows that a control for a low-rated risk would cost three times the expected annual loss. Leadership decides not to buy the control. Which statement best describes a sound way to handle this decision?",
   "choices": [
-   "Formally accept the risk, document the decision and its owner, and review it periodically.",
    "Treat the risk as transferred to leadership, since they made the decision.",
    "Treat the risk as avoided, since no money will be spent on it.",
+   "Formally accept the risk, document the decision and its owner, and review it periodically.",
    "Delete the risk from the register, since no action will be taken."
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Choosing not to act on a known risk is acceptance, and it should be recorded with an owner and revisited because conditions change. The activity still continues, so the risk has not been avoided or transferred."
  },
  {
@@ -280,12 +280,12 @@
   "difficulty": 2,
   "stem": "Investigators find that custom-built malware had been hidden on a defense contractor's network for 14 months. The attackers took only aircraft design documents, avoided disrupting any systems, and never contacted the company. Which threat actor profile best fits this evidence?",
   "choices": [
+   "A well-resourced, state-sponsored group conducting espionage",
    "An unskilled attacker using publicly available tools",
    "A hacktivist group planning a public protest",
-   "A well-resourced, state-sponsored group conducting espionage",
    "A ransomware gang preparing to extort the company"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Long, stealthy access, custom tools, and theft of strategic intellectual property without any demand are hallmarks of an advanced persistent threat backed by a state. A ransomware gang would eventually demand payment."
  },
  {
@@ -308,12 +308,12 @@
   "difficulty": 1,
   "stem": "A data-loss-prevention alert shows that an employee who submitted a resignation letter last week has emailed the full customer contact list to a personal email account. Which threat does this most likely indicate?",
   "choices": [
-   "A malicious insider taking data",
    "A worm spreading through email attachments",
+   "A malicious insider taking data",
    "A denial-of-service attack on the mail server",
    "An external attacker performing reconnaissance"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "A departing employee sending sensitive company data to a personal account is a common insider-threat indicator. The activity comes from a legitimate internal account, not an outside attacker or self-spreading malware."
  },
  {
@@ -322,12 +322,12 @@
   "difficulty": 1,
   "stem": "A web server also runs an FTP service, a remote-desktop service, and a test database that nobody uses. Which action most directly reduces the server's attack surface?",
   "choices": [
-   "Adding the server to a monitoring dashboard",
    "Disabling and removing the unused services",
+   "Adding the server to a monitoring dashboard",
    "Requiring staff to complete annual security training",
    "Increasing how long the server keeps its logs"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Each running service is a possible entry point; removing unneeded ones shrinks the attack surface. Logging and monitoring help detect attacks but leave every entry point in place."
  },
  {
@@ -337,11 +337,11 @@
   "stem": "A company installs a fingerprint scanner on the main door of its data center. A reviewer is asked to evaluate the plan using an adversarial mindset. Which question best reflects that mindset?",
   "choices": [
    "How many employees will need to enroll their fingerprints next month?",
+   "How could someone reach the servers or their data without ever passing the fingerprint scanner?",
    "How accurately does the scanner recognize enrolled employees on the first try?",
-   "How does the scanner's price compare with other scanners on the market?",
-   "How could someone reach the servers or their data without ever passing the fingerprint scanner?"
+   "How does the scanner's price compare with other scanners on the market?"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Thinking like an adversary means looking for the easiest path around a control, such as a loading dock, a ceiling space, or remote access to the data. The other questions evaluate usability or cost, not how an attacker would bypass it."
  },
  {
@@ -351,11 +351,11 @@
   "stem": "Which design best applies the principle of defense in depth to protect a company from malware delivered by email?",
   "choices": [
    "Two firewalls from the same vendor, placed one behind the other with identical rule sets",
-   "An email attachment filter, blocked macros, endpoint detection software on laptops, and offline backups",
    "Annual phishing training combined with a policy that makes employees responsible for infections",
+   "An email attachment filter, blocked macros, endpoint detection software on laptops, and offline backups",
    "A single advanced email filter that is configured to quarantine every attachment"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Defense in depth stacks independent controls of different kinds so that one failure is caught by the next. Two identical firewalls share the same weaknesses, and a single filter is one layer no matter how strict it is."
  },
  {
@@ -364,12 +364,12 @@
   "difficulty": 1,
   "stem": "After ransomware encrypts several laptops, the IT team wipes them and restores files from last night's backup. Restoring from backup is best classified as which type of control?",
   "choices": [
-   "Corrective",
    "Deterrent",
    "Detective",
-   "Preventive"
+   "Preventive",
+   "Corrective"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Corrective controls restore systems to normal after an incident. The backup did not stop or detect the ransomware; it repaired the damage afterward."
  },
  {
@@ -379,11 +379,11 @@
   "stem": "Every new employee must read and sign an acceptable-use policy before receiving a network account. This policy is best classified as which category of control?",
   "choices": [
    "Compensating",
-   "Physical",
    "Administrative (managerial)",
+   "Physical",
    "Technical"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Policies, procedures, and agreements that guide people's behavior are administrative controls. Technical controls are enforced by hardware or software, and physical controls guard spaces and equipment."
  },
  {
@@ -421,11 +421,11 @@
   "stem": "During a code review of a payroll system, an auditor finds a routine that deletes all payroll records if a particular employee ID is ever removed from the HR database. Which type of malicious code is this?",
   "choices": [
    "Spyware",
-   "Logic bomb",
    "Rootkit",
+   "Logic bomb",
    "Worm"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Code that lies dormant until a specific condition occurs and then causes harm is a logic bomb. It neither spreads nor hides other malware nor collects information."
  },
  {
@@ -435,11 +435,11 @@
   "stem": "A user downloads a free \"PDF converter\" that works as advertised. A week later, security tools find that the same program has been quietly allowing an outside party to control the computer. Which type of malware is this?",
   "choices": [
    "Adware",
-   "A logic bomb",
    "A Trojan (remote-access Trojan)",
+   "A logic bomb",
    "A worm"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Malware disguised as useful software that hides a malicious function, such as remote control, is a Trojan. It did not spread by itself, and it was not waiting on a trigger condition."
  },
  {
@@ -476,12 +476,12 @@
   "difficulty": 2,
   "stem": "A school keeps three copies of its data, on two kinds of storage, with one copy offline and disconnected from the network. Why is the offline copy especially important against ransomware?",
   "choices": [
-   "An offline copy prevents ransomware from infecting the school's computers in the first place",
    "Ransomware can encrypt any backups it can reach over the network, but not a copy that is disconnected",
+   "An offline copy prevents ransomware from infecting the school's computers in the first place",
    "An offline copy allows the school to pay a smaller ransom",
    "Offline storage compresses files so that they cannot be read by malware"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Modern ransomware looks for and encrypts connected backups; a disconnected copy survives and enables recovery. The offline copy aids recovery but does not prevent the initial infection."
  },
  {
@@ -490,12 +490,12 @@
   "difficulty": 2,
   "stem": "A security researcher announces that a popular web server has a flaw that attackers are already exploiting, and the vendor has not yet released a patch. Which response is most appropriate while waiting for a patch?",
   "choices": [
-   "Apply the vendor's temporary workaround, restrict access to the affected service, and watch closely for exploitation attempts",
    "Rely on the antivirus signature database, since it already covers unknown flaws",
+   "Apply the vendor's temporary workaround, restrict access to the affected service, and watch closely for exploitation attempts",
    "Take no action, because without a patch nothing can reduce the risk",
    "Disclose the flaw's technical details publicly so other organizations can respond faster"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "For a zero-day vulnerability, defenders use layered measures—workarounds, access restrictions, and monitoring—until a patch exists. Signature-based tools often miss new exploits, and doing nothing leaves the flaw open to active attacks."
  },
  {
@@ -504,12 +504,12 @@
   "difficulty": 3,
   "stem": "An IT team can patch only one system this week. Which system should be patched first?\n\nV1: Severity score 9.8 (critical). Internal test server with no sensitive data; reachable only from the IT lab.\nV2: Severity score 7.5 (high). Internet-facing customer portal; working exploit code is public and attacks are being reported.\nV3: Severity score 5.3 (medium). Internal printer; reachable from the office network.",
   "choices": [
+   "V2, because it is exposed to the internet and is being actively exploited",
    "V1, because test servers are often forgotten and left unmonitored",
    "V3, because printers are rarely patched and are easy targets",
-   "V1, because it has the highest severity score",
-   "V2, because it is exposed to the internet and is being actively exploited"
+   "V1, because it has the highest severity score"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Prioritization should weigh exposure and active exploitation, not just the severity score; V2 is reachable by anyone and already under attack. V1's high score is offset by its isolation and lack of sensitive data."
  },
  {
@@ -518,12 +518,12 @@
   "difficulty": 2,
   "stem": "Attackers break into a software company and insert malicious code into its signed update package. Thousands of customers install the update automatically. Which type of attack is this?",
   "choices": [
-   "A supply-chain attack",
    "A watering-hole attack",
    "A man-in-the-middle attack",
+   "A supply-chain attack",
    "A brute-force attack"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Compromising a trusted supplier so that its legitimate distribution channel delivers malware is a supply-chain attack. The customers were never attacked directly; they trusted the vendor's update."
  },
  {
@@ -562,10 +562,10 @@
   "choices": [
    "Report the payroll server to law enforcement as an unauthorized system",
    "Test the payroll server quietly and mention it only if a flaw is found",
-   "Stop and obtain written approval from the client before testing the payroll server",
-   "Test the payroll server, since it belongs to the same client"
+   "Test the payroll server, since it belongs to the same client",
+   "Stop and obtain written approval from the client before testing the payroll server"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Authorization covers only what is in the agreed scope; testing anything else without written permission is unauthorized access. Belonging to the same client does not extend that permission."
  },
  {
@@ -574,12 +574,12 @@
   "difficulty": 2,
   "stem": "An independent researcher discovers a serious flaw in a widely used smart-lock app. Which approach follows coordinated (responsible) disclosure?",
   "choices": [
-   "Tell no one, since revealing the flaw could help attackers",
    "Privately notify the vendor, allow a reasonable time for a fix, then publish details after users can protect themselves",
+   "Tell no one, since revealing the flaw could help attackers",
    "Sell the details to the highest bidder, since the researcher found the flaw",
    "Publish full details immediately so that every user learns about the danger at once"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Coordinated disclosure gives the vendor time to fix the flaw before details become public, protecting users. Immediate publication arms attackers before a fix exists, and silence leaves the flaw open indefinitely."
  },
  {
@@ -590,10 +590,10 @@
   "choices": [
    "The backup agent copying files to the company backup server overnight",
    "The user changing the desktop wallpaper and screen-saver timeout",
-   "The operating system installing updates during its scheduled maintenance window",
-   "An unfamiliar process making connections to an IP address listed on a threat-intelligence blocklist"
+   "An unfamiliar process making connections to an IP address listed on a threat-intelligence blocklist",
+   "The operating system installing updates during its scheduled maintenance window"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Communication with a known-malicious address by an unknown process is a strong indicator of compromise. The other events are expected, scheduled, or user-driven activities."
  },
  {
@@ -618,10 +618,10 @@
   "choices": [
    "Skip the assessment until enough historical incident data has been collected",
    "A quantitative assessment that calculates annualized loss expectancy in dollars",
-   "A qualitative assessment that rates likelihood and impact on scales such as low, medium, and high",
-   "Assume every risk has the same likelihood and rank risks by impact alone"
+   "Assume every risk has the same likelihood and rank risks by impact alone",
+   "A qualitative assessment that rates likelihood and impact on scales such as low, medium, and high"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Qualitative ratings let a team prioritize when trustworthy frequency and cost data are unavailable. A dollar-based ALE would rest on invented numbers, and waiting leaves risks unmanaged."
  },
  {
@@ -672,12 +672,12 @@
   "difficulty": 1,
   "stem": "Before any controls, a team rated a risk 16 out of 25. After adding a firewall and an intrusion detection system, they rate the same risk 6. What does the score of 6 represent?",
   "choices": [
-   "Residual risk",
    "Risk appetite",
+   "Residual risk",
    "Risk transfer",
    "Inherent risk"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Residual risk is the risk that remains after controls are applied. Inherent risk is the original level of 16, before any controls."
  },
  {
@@ -700,12 +700,12 @@
   "difficulty": 1,
   "stem": "An attacker studies a company's employee profiles on professional networking sites and collects names, job titles, and email formats before sending any messages. Which stage of an attack is this?",
   "choices": [
-   "Persistence",
    "Reconnaissance",
+   "Persistence",
    "Exploitation",
    "Exfiltration"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Gathering information about targets before acting is reconnaissance. No system has been touched yet, so exploitation, persistence, and exfiltration have not begun."
  },
  {
@@ -716,10 +716,10 @@
   "choices": [
    "A routine backup job has run, so no further action is needed",
    "The account is doing reconnaissance, so the attacker has not yet gained access",
-   "Ransomware has already encrypted the database, so it must be restored from backup",
-   "Data is being staged for exfiltration, so there may still be time to block the transfer"
+   "Data is being staged for exfiltration, so there may still be time to block the transfer",
+   "Ransomware has already encrypted the database, so it must be restored from backup"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Collecting and compressing data into archives in an unusual place at an unusual time by an atypical account is data staging, which comes just before exfiltration. Since nothing has left yet, defenders may still prevent the loss. The original files remain readable, so this is not encryption."
  },
  {
@@ -729,11 +729,11 @@
   "stem": "Which event would most likely INCREASE the likelihood that an unpatched flaw in a company's VPN appliance is exploited?",
   "choices": [
    "The company buys cyber insurance covering VPN breaches",
-   "The company moves its backups to a second data center",
    "Working exploit code for the flaw is published on a public website",
+   "The company moves its backups to a second data center",
    "The vendor lowers the flaw's severity rating after further analysis"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Public exploit code lets even unskilled attackers use the flaw, sharply raising likelihood. Insurance and backups change the impact or who pays, not how likely an attack is."
  },
  {
@@ -742,12 +742,12 @@
   "difficulty": 2,
   "stem": "An incident response team has isolated an infected server, removed the malware, deleted the attacker's accounts, and patched the flaw that was exploited. Which phase of incident response did these steps complete?",
   "choices": [
-   "Eradication",
    "Lessons learned",
+   "Eradication",
    "Detection and analysis",
    "Preparation"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Removing the threat and closing the hole it used is eradication, which follows containment and comes before recovery. Lessons learned happens after systems are back to normal."
  },
  {
@@ -757,11 +757,11 @@
   "stem": "An analyst confirms that a laptop is infected with malware that is actively trying to spread to other machines. What should the team do first?",
   "choices": [
    "Leave the laptop connected so that the attacker does not notice the response",
-   "Disconnect the laptop from the network while preserving its memory and disk for analysis",
    "Wipe and reinstall the laptop immediately to remove the malware",
-   "Email all employees to ask whether their computers seem slow"
+   "Email all employees to ask whether their computers seem slow",
+   "Disconnect the laptop from the network while preserving its memory and disk for analysis"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Containment comes first: isolating the laptop stops the spread while keeping evidence intact. Wiping destroys evidence and does nothing about machines that may already be infected."
  },
  {
@@ -772,10 +772,10 @@
   "choices": [
    "Keep each nightly backup for at least 4 days before deleting it",
    "Move the nightly backup to 4:00 a.m., when fewer orders are placed",
-   "Make sure the database can be restored within 4 hours of a failure",
-   "Back up (or replicate) the database at least every 4 hours"
+   "Back up (or replicate) the database at least every 4 hours",
+   "Make sure the database can be restored within 4 hours of a failure"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "RPO limits how much data can be lost, so backups must be no more than 4 hours apart; with nightly backups, a failure late in the day could lose almost 24 hours of orders. Restoring within 4 hours describes a recovery time objective, not an RPO."
  },
  {
@@ -784,12 +784,12 @@
   "difficulty": 2,
   "stem": "An online store uses two internet links from different providers, one load balancer, three web servers, and two database servers that copy data to each other. Which component is a single point of failure?",
   "choices": [
-   "Each database server",
    "The load balancer",
+   "Each database server",
    "Each web server",
    "Each internet link"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Every request passes through the only load balancer, so its failure stops the whole site. Each of the other components has at least one backup that can take over."
  },
  {
@@ -801,10 +801,10 @@
   "choices": [
    "The From address uses the word \"payroll\" instead of a department code",
    "The display name says \"Northfield Payroll\" instead of a person's name",
-   "The domain spells \"northfield\" with the digit 1 in place of the letter l",
-   "The From address is sent to only one employee instead of all staff"
+   "The From address is sent to only one employee instead of all staff",
+   "The domain spells \"northfield\" with the digit 1 in place of the letter l"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Lookalike domains swap similar characters, such as the digit 1 for the letter l, so the address looks familiar at a glance. A department display name or single recipient is normal for legitimate mail."
  },
  {
@@ -814,12 +814,12 @@
   "passage": "An employee at Northfield School District forwards this message to the help desk. The help desk views its full headers.\n\nFrom: \"Northfield Payroll\" <payroll@northfie1d-hr.com>\nReply-To: payroll.update@freemail-box.net\nTo: j.rivera@northfield.edu\nSubject: ACTION REQUIRED: Confirm direct deposit by 5 PM today\nAuthentication-Results: spf=pass (sender IP 203.0.113.77 is permitted by northfie1d-hr.com); dkim=pass (d=northfie1d-hr.com); dmarc=pass\n\nBody: \"Your next paycheck will be held unless you confirm your bank details today. Click here: https://payroll.northfield.edu/confirm\"\nWhen the employee hovers over the link, the status bar shows: http://northfield.edu.account-verify.co/confirm",
   "stem": "If the employee clicked the link, which domain would the browser actually contact?",
   "choices": [
-   "account-verify.co",
    "payroll.northfield.edu",
+   "account-verify.co",
    "freemail-box.net",
    "northfield.edu"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "The registered domain is read from the right end of the host name, so northfield.edu.account-verify.co belongs to account-verify.co; \"northfield.edu\" is only a subdomain label. The displayed link text is not where the link goes."
  },
  {
@@ -844,12 +844,12 @@
   "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it opens.\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
   "stem": "Which entries most strongly suggest that a badge has been cloned or is being shared?",
   "choices": [
-   "Badge 4471 granted at A-Main at 19:47",
    "Badge 2217 at A-Main at 08:02 and at B-Main at 08:05",
+   "Badge 4471 granted at A-Main at 19:47",
    "Badge 1043 granted at A-Main at 07:58 and at A-ServerRoom at 12:33",
    "Badge 3390 denied twice at A-ServerRoom at 12:30 and 12:31"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "One badge cannot travel between buildings 30 minutes apart in 3 minutes, so two physical badges (or people) must be using the same credential. The other entries raise different concerns or are normal movement."
  },
  {
@@ -861,10 +861,10 @@
   "choices": [
    "L. Chen swiped three times because the door lock jammed, setting off the held-open alarm",
    "The door sensor malfunctioned, since only one swipe was granted during the period",
-   "R. Patel's badge was faulty, so the reader denied it and then admitted Patel on the third try",
-   "Two people entered without valid swipes, likely by following L. Chen through the held-open door"
+   "Two people entered without valid swipes, likely by following L. Chen through the held-open door",
+   "R. Patel's badge was faulty, so the reader denied it and then admitted Patel on the third try"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "The door opened three times but only one swipe was granted, and the door was held open for 4 minutes, so two openings had no valid badge—classic tailgating. There is no logged third attempt by Patel, and nothing suggests a sensor fault."
  },
  {
@@ -921,10 +921,10 @@
   "choices": [
    "Give B. Kim Approve payment as well, so either clerk can approve the other's invoices",
    "Keep A. Diaz's permissions but have an auditor review her approvals once a year",
-   "Remove Approve payment from A. Diaz so that payments she enters must be approved by C. Lowe",
-   "Remove Create vendor from every user so that no new vendors can be added"
+   "Remove Create vendor from every user so that no new vendors can be added",
+   "Remove Approve payment from A. Diaz so that payments she enters must be approved by C. Lowe"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Taking approval away from the person who creates vendors and enters invoices splits the task between two people. Giving Kim approval would create a second conflict, and a yearly review only detects fraud long after it happens."
  },
  {
@@ -963,12 +963,12 @@
   "difficulty": 1,
   "stem": "An employee receives a phone call from someone claiming to be from the company help desk. The caller says the employee's account is locked and asks the employee to read back the six-digit code just sent to their phone. What kind of attack is this?",
   "choices": [
-   "Vishing",
    "Smishing",
+   "Vishing",
    "Tailgating",
    "Baiting"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Social engineering carried out by voice call is vishing. Smishing uses text messages, and tailgating and baiting involve physical access or planted media."
  },
  {
@@ -978,11 +978,11 @@
   "stem": "A student receives a text message: \"Your package could not be delivered. Pay a $1.99 redelivery fee within 24 hrs: [short link].\" The student has not ordered anything. What type of attack is this most likely?",
   "choices": [
    "Vishing",
-   "Smishing",
    "Whaling",
+   "Smishing",
    "Pretexting in person"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Phishing delivered by SMS text message is smishing; the small fee and deadline push the victim to act quickly. Vishing uses voice calls, and whaling targets senior executives."
  },
  {
@@ -991,12 +991,12 @@
   "difficulty": 2,
   "stem": "A company's chief executive officer receives a personalized email that appears to be a court subpoena naming the company. It asks her to open an attached \"case file.\" No other employees receive the message. Which term best describes this attack?",
   "choices": [
+   "Whaling",
    "Credential stuffing",
    "Watering-hole attack",
-   "Whaling",
    "Smishing"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Whaling is spear phishing aimed specifically at senior executives, often using legal or financial pretexts suited to their role. The message is email-based and targeted, not a text or an infected website."
  },
  {
@@ -1034,11 +1034,11 @@
   "stem": "Several USB drives labeled \"Salary Review 2027 – CONFIDENTIAL\" are found scattered in a company parking lot. Which social-engineering technique does this most likely represent?",
   "choices": [
    "Quid pro quo",
+   "Baiting",
    "Pretexting",
-   "Whaling",
-   "Baiting"
+   "Whaling"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Baiting leaves tempting physical media for victims to find and plug in, relying on curiosity. Quid pro quo offers a service in exchange for information, and pretexting involves an invented story told to the victim."
  },
  {
@@ -1077,10 +1077,10 @@
   "choices": [
    "Reciprocity",
    "Fear of punishment",
-   "Social proof",
-   "Scarcity"
+   "Scarcity",
+   "Social proof"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Pointing to what many peers have already done pressures the target to conform, which is social proof (consensus). Nothing is described as limited, offered as a favor, or threatened."
  },
  {
@@ -1091,10 +1091,10 @@
   "choices": [
    "Baiting, because the attacker leaves a physical device for the victim to find",
    "Pretexting, because any phone call with a false identity is considered pretexting",
-   "Whaling, because the attacker is asking for login credentials instead of money",
-   "Quid pro quo, because the attacker offers a service in exchange for the credentials"
+   "Quid pro quo, because the attacker offers a service in exchange for the credentials",
+   "Whaling, because the attacker is asking for login credentials instead of money"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Quid pro quo trades something the victim wants (a faster laptop) for information. Baiting relies on found media, and whaling is defined by targeting executives, not by what is requested."
  },
  {
@@ -1104,11 +1104,11 @@
   "stem": "Sales staff often work on confidential pricing spreadsheets on their laptops in airports and coffee shops. Which control most directly reduces the risk of shoulder surfing?",
   "choices": [
    "Longer and more complex passwords",
-   "Privacy screen filters on laptop displays",
    "A VPN for all public Wi-Fi connections",
+   "Privacy screen filters on laptop displays",
    "Full-disk encryption on every laptop"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "A privacy filter narrows the viewing angle so people nearby cannot read the screen. Encryption and VPNs protect stored and transmitted data, not information visible on the display."
  },
  {
@@ -1117,12 +1117,12 @@
   "difficulty": 1,
   "stem": "An investigator finds printed customer lists and old employee schedules in a clinic's outdoor recycling bin. Which control best addresses this risk?",
   "choices": [
-   "Locked shred bins and cross-cut shredding of paper that contains sensitive information",
    "A requirement that staff use stronger passwords on their workstations",
+   "Locked shred bins and cross-cut shredding of paper that contains sensitive information",
    "Security cameras pointed at the clinic's front entrance",
    "A firewall rule blocking access to the clinic's customer database from outside"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Discarded paper is exposed to dumpster diving; shredding destroys the information before disposal. Network and password controls do not protect paper in the trash."
  },
  {
@@ -1133,10 +1133,10 @@
   "choices": [
    "Her phone has malware that is generating fake notifications",
    "The company's MFA server is restarting and resending old requests",
-   "Someone who already knows her password is trying to wear her down into approving a login",
-   "An attacker is trying to guess her password using a list of common passwords"
+   "An attacker is trying to guess her password using a list of common passwords",
+   "Someone who already knows her password is trying to wear her down into approving a login"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "A push appears only after the correct password is entered, so repeated prompts mean the attacker has the password and hopes she will approve one (\"MFA fatigue\"). A password-guessing attack would fail before any push was sent."
  },
  {
@@ -1145,12 +1145,12 @@
   "difficulty": 3,
   "stem": "A company is concerned about attackers who repeatedly send multifactor push notifications until a tired user approves one. Which configuration change most directly defeats this tactic?",
   "choices": [
-   "Allowing users to approve logins by replying to a text message",
    "Number matching, so the user must type a code shown on the login screen into the app",
+   "Allowing users to approve logins by replying to a text message",
    "Requiring passwords to be changed every 30 days",
    "Sending the push notification only during business hours"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "With number matching, the user must see the actual login screen to approve, so blindly tapping \"Approve\" no longer works. Frequent password changes do not stop an attacker who already has the current password."
  },
  {
@@ -1161,10 +1161,10 @@
   "choices": [
    "Three factors, because the username also counts as a factor",
    "Two factors, because the security question is personal",
-   "Two factors, because two separate secrets are required",
-   "One factor, because both are something the user knows"
+   "One factor, because both are something the user knows",
+   "Two factors, because two separate secrets are required"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Factors are categories—something you know, have, or are. A password and a security answer are both knowledge, so this is single-factor authentication with two steps."
  },
  {
@@ -1173,12 +1173,12 @@
   "difficulty": 1,
   "stem": "To open a lab's supply cabinet, a researcher must place a finger on a scanner and then type a 4-digit PIN. Which factors are used?",
   "choices": [
-   "Something you are and something you know",
    "Something you know only",
+   "Something you are and something you know",
    "Something you have and something you know",
    "Something you are and something you have"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "A fingerprint is a biometric (something you are), and a PIN is something you know, so this is two-factor authentication."
  },
  {
@@ -1189,10 +1189,10 @@
   "choices": [
    "A one-time code sent by text message to the employee's phone",
    "A one-time code generated every 30 seconds by an authenticator app",
-   "A hardware security key that cryptographically checks the website's domain before responding",
-   "A second password that must be different from the first"
+   "A second password that must be different from the first",
+   "A hardware security key that cryptographically checks the website's domain before responding"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "A hardware key bound to the real domain will not respond to a lookalike site, so there is nothing to relay. Codes from texts or apps can be typed into a fake page and passed along by the attacker."
  },
  {
@@ -1201,12 +1201,12 @@
   "difficulty": 2,
   "stem": "Which password policy best reflects current guidance for user passwords?",
   "choices": [
+   "Require at least 15 characters, allow passphrases, and block passwords found in breach lists; require a change only when compromise is suspected",
    "Require exactly 8 characters with one uppercase letter, one number, and one symbol, and force a change every 30 days",
    "Require at least 6 characters, and let users store passwords in a shared spreadsheet so that they are not forgotten",
-   "Require at least 8 characters and force a change every week, so that stolen passwords expire quickly",
-   "Require at least 15 characters, allow passphrases, and block passwords found in breach lists; require a change only when compromise is suspected"
+   "Require at least 8 characters and force a change every week, so that stolen passwords expire quickly"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Current guidance favors length, passphrases, and screening against known-breached passwords, with changes only after suspected compromise. Frequent forced changes push users toward predictable patterns such as Spring2027!."
  },
  {
@@ -1215,12 +1215,12 @@
   "difficulty": 3,
   "stem": "Compare two password choices. Option 1: 8 random lowercase letters (26 possibilities per character). Option 2: 4 words chosen at random from a list of 7,776 words. Which has more possible combinations, and by roughly what factor?",
   "choices": [
-   "Option 2, by a factor of about 17,500",
    "They have about the same number of combinations",
+   "Option 2, by a factor of about 17,500",
    "Option 1, by a factor of about 17,500",
    "Option 2, by a factor of about 4"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "26⁸ ≈ 2.1 × 10¹¹, while 7,776⁴ ≈ 3.7 × 10¹⁵, so the passphrase has roughly 17,500 times as many possibilities. Counting only 4 words versus 8 letters ignores that each word is chosen from a far larger set."
  },
  {
@@ -1244,11 +1244,11 @@
   "stem": "Hackers steal usernames and passwords from a gaming site and then try them on bank websites. Which user habit best prevents this attack from reaching the user's bank account?",
   "choices": [
    "Logging out of the gaming site after every session",
-   "Using a password manager to create a different password for every site",
    "Clearing the web browser's history every day",
-   "Changing the bank password to a longer version of the gaming password"
+   "Changing the bank password to a longer version of the gaming password",
+   "Using a password manager to create a different password for every site"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Credential stuffing works only when passwords are reused; unique passwords per site make a stolen one useless elsewhere. A longer variant of the same password is still easy for attackers to guess."
  },
  {
@@ -1272,11 +1272,11 @@
   "stem": "A new marketing employee asks for administrator rights on her laptop so that she can install fonts for a project. Which response best applies the principle of least privilege?",
   "choices": [
    "Give her permanent administrator rights, since fonts are not dangerous",
-   "Keep her as a standard user and have IT install the approved fonts or provide them through a software portal",
    "Deny the request and tell her to finish the project without the fonts",
+   "Keep her as a standard user and have IT install the approved fonts or provide them through a software portal",
    "Give her the shared IT administrator password, then change it after she is done"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Least privilege gives users only the access their work needs; IT can supply the fonts without granting broad rights. Sharing an admin password also destroys accountability."
  },
  {
@@ -1286,11 +1286,11 @@
   "stem": "A bank requires employees who handle wire transfers to take two consecutive weeks of vacation each year, during which a coworker performs their duties. What is the main security purpose of this policy?",
   "choices": [
    "Employees who are well rested are less likely to click on phishing emails",
-   "It reduces the number of user accounts that must be reviewed each quarter",
    "Ongoing fraud that depends on one person's constant attention is likely to surface while someone else does the work",
+   "It reduces the number of user accounts that must be reviewed each quarter",
    "It prevents any single employee from ever approving a wire transfer"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Mandatory vacation is a detective control: a fraud scheme that needs constant concealment tends to be noticed by the substitute. It does not split approval authority, which is what separation of duties does."
  },
  {
@@ -1301,10 +1301,10 @@
   "choices": [
    "A visitor policy requiring escorts in the billing office at all times",
    "An acceptable-use policy that limits personal web browsing",
-   "A data-backup policy requiring nightly copies of billing records",
-   "A clean-desk policy that prohibits leaving credentials or sensitive papers in view"
+   "A clean-desk policy that prohibits leaving credentials or sensitive papers in view",
+   "A data-backup policy requiring nightly copies of billing records"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "A clean-desk policy keeps passwords and sensitive documents out of sight. Visitor escorts help, but employees, cleaners, and anyone on camera could still read the notes."
  },
  {
@@ -1327,12 +1327,12 @@
   "difficulty": 1,
   "stem": "A company places concrete bollards in front of the glass lobby of its headquarters. Which threat do the bollards primarily address?",
   "choices": [
+   "A vehicle being driven into the building",
    "Attackers cutting the building's network cables",
    "People tailgating through the lobby doors",
-   "A vehicle being driven into the building",
    "Visitors photographing employees' screens"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Bollards are physical barriers that stop vehicles from ramming entrances. They do not control people on foot or protect cables or screens."
  },
  {
@@ -1341,12 +1341,12 @@
   "difficulty": 2,
   "stem": "A hospital pharmacy door can be opened either with a metal key shared by six pharmacists or with individual ID badges that are logged by a card reader. After medication goes missing, why is the badge system more useful to investigators?",
   "choices": [
-   "Each badge entry is tied to a specific person and time, providing accountability",
    "Badge systems cost less to maintain than metal locks",
+   "Each badge entry is tied to a specific person and time, providing accountability",
    "Badges are harder to lose than metal keys",
    "Badge readers prevent the door from being propped open"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Individual credentials with logs show who entered and when, which a shared key cannot do. Being harder to lose or cheaper does not help identify who took the medication."
  },
  {
@@ -1355,12 +1355,12 @@
   "difficulty": 2,
   "stem": "A school's chemistry storeroom uses a keypad lock with one 4-digit code that all eight science teachers know and that has not changed in three years. What is the most significant weakness?",
   "choices": [
-   "Keypads cannot be used on doors that lead to storage rooms",
    "There is no individual accountability, and former staff or anyone who has seen the code can still enter",
+   "Keypads cannot be used on doors that lead to storage rooms",
    "The code allows only one teacher to enter at a time",
    "Four-digit codes are too long for teachers to remember reliably"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "A shared, unchanged code cannot show who entered, and it stays valid for anyone who ever learned it, including people who have left. Individual credentials would fix both problems."
  },
  {
@@ -1369,12 +1369,12 @@
   "difficulty": 1,
   "stem": "A software company often hosts visitors for meetings. Which set of practices best controls visitor access to the office?",
   "choices": [
-   "Sign visitors in, issue badges that expire the same day, and require an employee escort",
    "Ask visitors to write down their own arrival time when they leave",
    "Let visitors walk in freely during business hours, since the front door is in public view",
+   "Sign visitors in, issue badges that expire the same day, and require an employee escort",
    "Give each frequent visitor a permanent employee badge to save time"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Logging, short-lived visitor badges, and escorts let the company know who is inside and keep visitors out of restricted areas. Permanent employee badges give visitors far more access than they need."
  },
  {
@@ -1385,10 +1385,10 @@
   "choices": [
    "A cable lock for use at her desk",
    "A screen saver that starts after 10 minutes",
-   "Full-disk encryption with a strong passphrase",
-   "An antivirus program with daily updates"
+   "An antivirus program with daily updates",
+   "Full-disk encryption with a strong passphrase"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Encryption keeps the stolen files unreadable without the passphrase. A cable lock helps only at a desk, and antivirus does not protect data from someone holding the device."
  },
  {
@@ -1413,10 +1413,10 @@
   "choices": [
    "A surge protector on each server, plus nightly tape backups",
    "Moving every server to the same circuit as the office lights",
-   "A second internet connection from a different provider",
-   "An uninterruptible power supply (UPS) to cover short gaps, plus a backup generator for long outages"
+   "An uninterruptible power supply (UPS) to cover short gaps, plus a backup generator for long outages",
+   "A second internet connection from a different provider"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "A UPS bridges brief interruptions instantly, and a generator supplies power during long outages. Surge protectors and backups do not keep servers running when power is lost."
  },
  {
@@ -1440,11 +1440,11 @@
   "stem": "An employee receives an email from a coworker's real company account: \"Here's the updated budget—please review by noon.\" The link opens a page with the company logo asking for her email password. The coworker is on vacation. Which clue most strongly indicates a phishing attempt?",
   "choices": [
    "The page shows the company logo, which only the IT department can use",
-   "Opening a shared document should not require re-entering credentials on a page outside the company's usual sign-in site",
    "The email was sent from inside the company rather than from an outside domain",
-   "The message mentions a budget, which is a common topic in office email"
+   "The message mentions a budget, which is a common topic in office email",
+   "Opening a shared document should not require re-entering credentials on a page outside the company's usual sign-in site"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "A compromised internal account can send convincing messages, so the strongest red flag is a credential prompt on an unexpected page. Being sent internally does not make a message safe, and any page can copy a logo."
  },
  {
@@ -1455,10 +1455,10 @@
   "choices": [
    "A worm spreading between parking meters",
    "A denial-of-service attack against the parking meters",
-   "Tailgating at the parking garage entrance",
-   "QR-code phishing that sends victims to a fake payment page"
+   "QR-code phishing that sends victims to a fake payment page",
+   "Tailgating at the parking garage entrance"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Malicious QR codes are a phishing delivery method: the victim cannot easily see the URL before visiting it. The meters themselves are not attacked or infected."
  },
  {
@@ -1468,11 +1468,11 @@
   "stem": "Despite regular training, about 5% of employees still click phishing links in simulations. Which strategy best reduces the harm from the clicks that will inevitably happen?",
   "choices": [
    "Block all external email that contains any links",
-   "Discipline every employee who clicks so that the click rate eventually reaches 0%",
    "Make reporting suspicious messages one click and fast to act on, and require phishing-resistant MFA on accounts",
+   "Discipline every employee who clicks so that the click rate eventually reaches 0%",
    "Stop running simulations, since they cannot reach a 0% click rate"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Assuming some clicks will occur, quick reporting lets defenders respond early, and strong MFA makes stolen passwords less useful. Punishment discourages reporting, and blocking all links would halt normal business."
  },
  {
@@ -1496,11 +1496,11 @@
   "stem": "An IT manager learns that a system administrator will be fired this afternoon for misconduct. When should the administrator's accounts and remote access be disabled?",
   "choices": [
    "At the end of the week, after the administrator has handed over all work",
-   "During the termination meeting, so access ends as the person is being notified",
    "One month later, when the final paycheck is issued",
-   "Only after the administrator has returned the company laptop"
+   "Only after the administrator has returned the company laptop",
+   "During the termination meeting, so access ends as the person is being notified"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "A privileged user who is being fired could cause damage if access remains after learning the news, so access should be cut at the moment of notification. Waiting for handover or equipment return leaves a dangerous window."
  },
  {
@@ -1510,11 +1510,11 @@
   "stem": "A hospital grants access to patient records based on job title: nurses can view and update charts, billing staff can view insurance data, and receptionists can view appointments. Which access-control model is this?",
   "choices": [
    "Mandatory access control based on labels",
-   "Discretionary access control",
    "Role-based access control",
+   "Discretionary access control",
    "Rule-based access control by time of day"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Permissions are attached to roles and users receive them by holding a role, which is role-based access control. In discretionary control, each record's owner decides who may access it."
  },
  {
@@ -1525,10 +1525,10 @@
   "choices": [
    "Low, because a vault with only five users is unlikely to be targeted",
    "Medium, because a balanced setting is always the best choice",
-   "Low, because it rejects the fewest legitimate users",
-   "High, because letting in the wrong person is the costliest error and retries are acceptable"
+   "High, because letting in the wrong person is the costliest error and retries are acceptable",
+   "Low, because it rejects the fewest legitimate users"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "For a high-value asset, false acceptance (admitting an impostor) is the dangerous error, so the lowest FAR is best; the higher false rejection rate only means occasional retries, which users accept. A balanced setting is not automatically right for every risk level."
  },
  {
@@ -1551,12 +1551,12 @@
   "difficulty": 2,
   "stem": "A customer's phone shows an incoming call from her bank's real customer-service number. The caller says her card was used fraudulently and asks her to confirm her full card number and PIN. What should she do?",
   "choices": [
+   "Hang up and call the bank back using the number printed on her card",
    "Ask the caller to prove identity by reading her home address aloud",
    "Give the details, since the caller ID shows the bank's real number",
-   "Hang up and call the bank back using the number printed on her card",
    "Give only the card number, since PINs are more sensitive"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Caller ID can be spoofed, so a call that asks for secrets should be verified through a number the customer already trusts. Personal details like an address are easy for attackers to find."
  },
  {
@@ -1566,11 +1566,1069 @@
   "stem": "A finance officer receives a phone call in what sounds exactly like the CFO's voice, urgently asking for an immediate $250,000 wire transfer. Which control best protects against this type of AI-generated voice fraud?",
   "choices": [
    "Train staff to listen carefully for unnatural pauses in a caller's voice",
-   "Require a second approver and a callback to a known number for any transfer above a set amount",
    "Allow transfers only during business hours, when the CFO is in the office",
-   "Record all phone calls in the finance department for later review"
+   "Record all phone calls in the finance department for later review",
+   "Require a second approver and a callback to a known number for any transfer above a set amount"
+  ],
+  "answer": 3,
+  "explanation": "A process control—independent verification plus dual approval—works no matter how convincing the voice is. Listening for flaws is unreliable as voice cloning improves, and recordings only help after the money is gone."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A company's border firewall checks inbound packets against the rules below from top to bottom. The FIRST rule that matches a packet decides what happens to it; later rules are not checked. The web server is 192.0.2.10 and the mail server is 192.0.2.25.\n\nRule | Source            | Destination  | Protocol/Port | Action\n1    | any               | 192.0.2.10   | TCP 443       | Allow\n2    | any               | 192.0.2.10   | TCP 80        | Allow\n3    | any               | 192.0.2.25   | TCP 25        | Allow\n4    | 198.51.100.0/24   | any          | any           | Deny\n5    | 203.0.113.50      | 192.0.2.10   | TCP 22        | Allow\n6    | any               | any          | TCP 3389      | Allow\n7    | any               | any          | any           | Deny",
+  "stem": "A packet arrives from 198.51.100.7 addressed to 192.0.2.10 on TCP port 443. What happens to it?",
+  "choices": [
+   "It is denied by rule 7.",
+   "It is allowed by rule 1.",
+   "It is denied by rule 4.",
+   "It is allowed by rule 2."
   ],
   "answer": 1,
-  "explanation": "A process control—independent verification plus dual approval—works no matter how convincing the voice is. Listening for flaws is unreliable as voice cloning improves, and recordings only help after the money is gone."
+  "explanation": "With first-match processing, rule 1 (any source to 192.0.2.10 on TCP 443) matches before rule 4 is ever checked, so the packet is allowed. The deny for 198.51.100.0/24 only affects traffic that rules 1–3 do not already match."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "passage": "A company's border firewall checks inbound packets against the rules below from top to bottom. The FIRST rule that matches a packet decides what happens to it; later rules are not checked. The web server is 192.0.2.10 and the mail server is 192.0.2.25.\n\nRule | Source            | Destination  | Protocol/Port | Action\n1    | any               | 192.0.2.10   | TCP 443       | Allow\n2    | any               | 192.0.2.10   | TCP 80        | Allow\n3    | any               | 192.0.2.25   | TCP 25        | Allow\n4    | 198.51.100.0/24   | any          | any           | Deny\n5    | 203.0.113.50      | 192.0.2.10   | TCP 22        | Allow\n6    | any               | any          | TCP 3389      | Allow\n7    | any               | any          | any           | Deny",
+  "stem": "Which rule creates the greatest unnecessary risk and should be removed or tightly restricted?",
+  "choices": [
+   "Rule 3",
+   "Rule 1",
+   "Rule 6",
+   "Rule 7"
+  ],
+  "answer": 2,
+  "explanation": "Rule 6 lets anyone on the internet reach remote desktop (TCP 3389) on every internal host, a frequent target of password guessing and exploits. Rules 1 and 3 expose only the services the web and mail servers exist to provide, and rule 7 is the protective default deny."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A company's border firewall checks inbound packets against the rules below from top to bottom. The FIRST rule that matches a packet decides what happens to it; later rules are not checked. The web server is 192.0.2.10 and the mail server is 192.0.2.25.\n\nRule | Source            | Destination  | Protocol/Port | Action\n1    | any               | 192.0.2.10   | TCP 443       | Allow\n2    | any               | 192.0.2.10   | TCP 80        | Allow\n3    | any               | 192.0.2.25   | TCP 25        | Allow\n4    | 198.51.100.0/24   | any          | any           | Deny\n5    | 203.0.113.50      | 192.0.2.10   | TCP 22        | Allow\n6    | any               | any          | TCP 3389      | Allow\n7    | any               | any          | any           | Deny",
+  "stem": "The security team wants ALL traffic from 198.51.100.0/24 blocked, including traffic to the web and mail servers, without changing what other sources can reach. Which change accomplishes this?",
+  "choices": [
+   "Move rule 4 above rule 1",
+   "Delete rules 1, 2, and 3",
+   "Move rule 4 below rule 6",
+   "Change rule 7 to \"Allow\""
+  ],
+  "answer": 0,
+  "explanation": "Placing the deny for 198.51.100.0/24 first makes it match before any allow rule, blocking that network entirely while other sources still reach rules 1–3. Deleting the allow rules would cut off every legitimate visitor, and moving the rule lower only lets more of its traffic through."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "Excerpt from the authentication log of srv-app1, a Linux server that accepts SSH connections from the internet.\n\nMar 14 03:12:01 sshd: Failed password for invalid user admin from 45.33.12.8 port 51122\nMar 14 03:12:02 sshd: Failed password for root from 45.33.12.8 port 51140\nMar 14 03:12:02 sshd: Failed password for invalid user test from 45.33.12.8 port 51141\nMar 14 03:12:03 sshd: Failed password for invalid user oracle from 45.33.12.8 port 51163\nMar 14 03:12:04 sshd: Failed password for deploy from 45.33.12.8 port 51170\n   ... 1,180 similar \"Failed password\" lines from 45.33.12.8 between 03:12 and 03:31 ...\nMar 14 03:31:44 sshd: Accepted password for deploy from 45.33.12.8 port 60218\nMar 14 03:32:10 sudo: deploy : COMMAND=/usr/sbin/useradd -m support2\nMar 14 08:05:12 sshd: Accepted publickey for mchen from 10.1.4.22 port 50211",
+  "stem": "Which interpretation of the log is best supported?",
+  "choices": [
+   "An automated password-guessing attack eventually succeeded against the deploy account, and the attacker then created a new account",
+   "Many different attackers each tried one password, and none of them succeeded",
+   "An administrator mistyped several passwords before logging in, then created an account for a new employee",
+   "The server was flooded with connection requests until legitimate users could not log in"
+  ],
+  "answer": 0,
+  "explanation": "About 1,200 failures from one IP in 19 minutes across many common usernames is automated guessing; the success for deploy from that same IP, followed immediately by useradd, shows compromise plus an attempt at persistence. The mchen login uses a key from an internal address and looks normal."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "Excerpt from the authentication log of srv-app1, a Linux server that accepts SSH connections from the internet.\n\nMar 14 03:12:01 sshd: Failed password for invalid user admin from 45.33.12.8 port 51122\nMar 14 03:12:02 sshd: Failed password for root from 45.33.12.8 port 51140\nMar 14 03:12:02 sshd: Failed password for invalid user test from 45.33.12.8 port 51141\nMar 14 03:12:03 sshd: Failed password for invalid user oracle from 45.33.12.8 port 51163\nMar 14 03:12:04 sshd: Failed password for deploy from 45.33.12.8 port 51170\n   ... 1,180 similar \"Failed password\" lines from 45.33.12.8 between 03:12 and 03:31 ...\nMar 14 03:31:44 sshd: Accepted password for deploy from 45.33.12.8 port 60218\nMar 14 03:32:10 sudo: deploy : COMMAND=/usr/sbin/useradd -m support2\nMar 14 08:05:12 sshd: Accepted publickey for mchen from 10.1.4.22 port 50211",
+  "stem": "Which change would most effectively have prevented this compromise while still allowing legitimate SSH administration?",
+  "choices": [
+   "Disable direct SSH logins for the root account only",
+   "Move the SSH service from port 22 to port 2222",
+   "Disable password logins for SSH and require key-based authentication",
+   "Keep the authentication logs for one year instead of 90 days"
+  ],
+  "answer": 2,
+  "explanation": "With password authentication disabled, no amount of guessing can succeed, while administrators like mchen keep using keys. Blocking root alone would not have helped because the attacker got in as deploy, and changing the port only reduces noise from scanners."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "passage": "Excerpt from an office's internal DNS resolver log. The office has 60 computers on the 10.2.5.0/24 network.\n\nTime      | Client     | Query                                   | Type\n10:01:03  | 10.2.5.14  | www.wikipedia.org                       | A\n10:01:09  | 10.2.5.31  | a9f3kq7xz0b2m4d1.d8sync-cdn.net         | TXT\n10:01:10  | 10.2.5.31  | 7bq2mz0w1kd4y8sv.d8sync-cdn.net         | TXT\n10:01:12  | 10.2.5.31  | p0x8sk3lq9ye2hn6.d8sync-cdn.net         | TXT\n10:02:40  | 10.2.5.14  | mail.google.com                         | A\n10:03:05  | 10.2.5.77  | updates.vendorsoft.com                  | A\n\nSummary for 10:00–11:00: 10.2.5.31 made 4,200 TXT queries, each for a different random-looking subdomain of d8sync-cdn.net. The average computer on the network made 150 queries of all types during the same hour.",
+  "stem": "Which client is most likely compromised?",
+  "choices": [
+   "10.2.5.14",
+   "10.2.5.31",
+   "None—all of the queries are typical",
+   "10.2.5.77"
+  ],
+  "answer": 1,
+  "explanation": "10.2.5.31 sent about 28 times the average query volume, all TXT lookups for random subdomains of one domain. The other clients look up well-known sites with ordinary A records."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "Excerpt from an office's internal DNS resolver log. The office has 60 computers on the 10.2.5.0/24 network.\n\nTime      | Client     | Query                                   | Type\n10:01:03  | 10.2.5.14  | www.wikipedia.org                       | A\n10:01:09  | 10.2.5.31  | a9f3kq7xz0b2m4d1.d8sync-cdn.net         | TXT\n10:01:10  | 10.2.5.31  | 7bq2mz0w1kd4y8sv.d8sync-cdn.net         | TXT\n10:01:12  | 10.2.5.31  | p0x8sk3lq9ye2hn6.d8sync-cdn.net         | TXT\n10:02:40  | 10.2.5.14  | mail.google.com                         | A\n10:03:05  | 10.2.5.77  | updates.vendorsoft.com                  | A\n\nSummary for 10:00–11:00: 10.2.5.31 made 4,200 TXT queries, each for a different random-looking subdomain of d8sync-cdn.net. The average computer on the network made 150 queries of all types during the same hour.",
+  "stem": "The activity from the suspicious client is most consistent with which technique?",
+  "choices": [
+   "A DNS amplification attack that floods a victim with large responses",
+   "DNS cache poisoning, in which forged answers redirect users to fake websites",
+   "Typosquatting, in which users mistype a popular domain and land on a fake one",
+   "DNS tunneling, in which data or commands are encoded inside the subdomain names and TXT replies"
+  ],
+  "answer": 3,
+  "explanation": "Thousands of unique, random-looking labels under one domain, using TXT records that can carry arbitrary text, is the signature of data or commands hidden in DNS traffic. Cache poisoning involves forged answers to normal names, and amplification targets an outside victim."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "Excerpt from an office's internal DNS resolver log. The office has 60 computers on the 10.2.5.0/24 network.\n\nTime      | Client     | Query                                   | Type\n10:01:03  | 10.2.5.14  | www.wikipedia.org                       | A\n10:01:09  | 10.2.5.31  | a9f3kq7xz0b2m4d1.d8sync-cdn.net         | TXT\n10:01:10  | 10.2.5.31  | 7bq2mz0w1kd4y8sv.d8sync-cdn.net         | TXT\n10:01:12  | 10.2.5.31  | p0x8sk3lq9ye2hn6.d8sync-cdn.net         | TXT\n10:02:40  | 10.2.5.14  | mail.google.com                         | A\n10:03:05  | 10.2.5.77  | updates.vendorsoft.com                  | A\n\nSummary for 10:00–11:00: 10.2.5.31 made 4,200 TXT queries, each for a different random-looking subdomain of d8sync-cdn.net. The average computer on the network made 150 queries of all types during the same hour.",
+  "stem": "Which control would best help the office detect and limit this type of activity in the future?",
+  "choices": [
+   "Allow outbound DNS only from the internal resolver, and alert on unusual query volumes or long random subdomains to a single domain",
+   "Assign each computer a fixed IP address instead of using DHCP",
+   "Block outbound TCP port 80 so that malware cannot use web traffic",
+   "Enable DNSSEC validation on the resolver so that forged answers are rejected"
+  ],
+  "answer": 0,
+  "explanation": "Forcing DNS through one monitored resolver and flagging abnormal query patterns targets how tunneling works. DNSSEC protects the integrity of answers but does nothing to stop a host from encoding data in its own queries."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "passage": "Flow records from a small company's border router, Saturday 00:00–06:00 (the office is closed on weekends).\n\nSource                    | Destination                         | Dest. port | Bytes sent | Bytes received\n10.3.1.20 (file server)   | 185.220.4.9 (external)              | 443        | 14.2 GB    | 0.1 GB\n10.3.2.8 (workstation)    | 52.96.0.10 (company email provider) | 443        | 0.05 GB    | 0.4 GB\n10.3.1.20 (file server)   | 10.3.9.5 (company backup server)    | 873        | 22.0 GB    | 0.1 GB\n\nBaseline: on a typical night the file server sends less than 0.5 GB to the internet. A full backup to 10.3.9.5 runs every night at 01:00 and usually transfers 20–23 GB.",
+  "stem": "Which flow should the analyst investigate first?",
+  "choices": [
+   "None, because all three flows match the baseline",
+   "10.3.2.8 to 52.96.0.10",
+   "10.3.1.20 to 185.220.4.9",
+   "10.3.1.20 to 10.3.9.5"
+  ],
+  "answer": 2,
+  "explanation": "The file server sent 14.2 GB to an unknown external address while the office was closed—about 28 times its normal nightly internet traffic. The email flow is small and goes to the company's own provider."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "Flow records from a small company's border router, Saturday 00:00–06:00 (the office is closed on weekends).\n\nSource                    | Destination                         | Dest. port | Bytes sent | Bytes received\n10.3.1.20 (file server)   | 185.220.4.9 (external)              | 443        | 14.2 GB    | 0.1 GB\n10.3.2.8 (workstation)    | 52.96.0.10 (company email provider) | 443        | 0.05 GB    | 0.4 GB\n10.3.1.20 (file server)   | 10.3.9.5 (company backup server)    | 873        | 22.0 GB    | 0.1 GB\n\nBaseline: on a typical night the file server sends less than 0.5 GB to the internet. A full backup to 10.3.9.5 runs every night at 01:00 and usually transfers 20–23 GB.",
+  "stem": "The 22.0 GB flow is larger than the 14.2 GB flow. Why is it nevertheless less concerning?",
+  "choices": [
+   "It uses port 873, which cannot carry sensitive files",
+   "It happened on a weekend, when attackers are less active",
+   "Its bytes received are almost equal to the 14.2 GB flow's bytes received",
+   "It goes to an internal backup server at the scheduled time and is within the normal backup size"
+  ],
+  "answer": 3,
+  "explanation": "Context matters more than size: this flow matches a known, scheduled job to an internal destination and falls within its usual 20–23 GB range. Any port can carry sensitive data, and attackers often prefer weekends precisely because few staff are watching."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "Flow records from a small company's border router, Saturday 00:00–06:00 (the office is closed on weekends).\n\nSource                    | Destination                         | Dest. port | Bytes sent | Bytes received\n10.3.1.20 (file server)   | 185.220.4.9 (external)              | 443        | 14.2 GB    | 0.1 GB\n10.3.2.8 (workstation)    | 52.96.0.10 (company email provider) | 443        | 0.05 GB    | 0.4 GB\n10.3.1.20 (file server)   | 10.3.9.5 (company backup server)    | 873        | 22.0 GB    | 0.1 GB\n\nBaseline: on a typical night the file server sends less than 0.5 GB to the internet. A full backup to 10.3.9.5 runs every night at 01:00 and usually transfers 20–23 GB.",
+  "stem": "Which additional evidence would best help confirm whether the 14.2 GB flow is data exfiltration?",
+  "choices": [
+   "Whether the border router's firmware is the latest version",
+   "Which files on the file server were read just before the transfer, and whether 185.220.4.9 belongs to any service the company uses",
+   "Whether the workstation at 10.3.2.8 received more email than usual that night",
+   "How many bytes the backup server received on the previous Saturday"
+  ],
+  "answer": 1,
+  "explanation": "Exfiltration is confirmed by linking the transfer to sensitive data that was accessed and showing the destination is not an approved service. The workstation's email and the backup totals are unrelated to the suspicious flow."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A school district evaluated its anomaly-based intrusion detection system (IDS) for one week. Investigators reviewed every alert and every confirmed attack event.\n\nTotal alerts raised:                        500\nAlerts matching a real attack event:         40\nAlerts caused by harmless activity:         460\nReal attack events with no alert at all:     10",
+  "stem": "What percentage of the IDS alerts corresponded to real attack events?",
+  "choices": [
+   "8%",
+   "10%",
+   "80%",
+   "92%"
+  ],
+  "answer": 0,
+  "explanation": "Only 40 of 500 alerts were real, so 40/500 = 8%. The IDS detected 40 of 50 attacks (80%), but that detection rate is a different measure from the share of alerts that are real."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A school district evaluated its anomaly-based intrusion detection system (IDS) for one week. Investigators reviewed every alert and every confirmed attack event.\n\nTotal alerts raised:                        500\nAlerts matching a real attack event:         40\nAlerts caused by harmless activity:         460\nReal attack events with no alert at all:     10",
+  "stem": "To cut analyst workload, the district raises the IDS sensitivity threshold. Over the next week, total alerts fall to 100, and 30 of them match real attack events. Assume 50 real attack events occur again. Which statement correctly describes the trade-off?",
+  "choices": [
+   "30% of alerts are now real, but the number of attacks missed doubles from 10 to 20",
+   "8% of alerts are still real, but the number of attacks missed falls to 0",
+   "70% of alerts are now real, and the number of attacks missed falls to 5",
+   "30% of alerts are now real, and the number of attacks missed stays at 10"
+  ],
+  "answer": 0,
+  "explanation": "Alerts are now 30/100 = 30% real, but only 30 of 50 attacks trigger an alert, so 20 go unnoticed. Fewer false positives came at the cost of more false negatives."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A consultant performs a wireless survey of a high school and reports these networks.\n\nSSID         | Security         | How users authenticate                  | Notes\nNHS-Staff    | WPA2-Enterprise  | 802.1X with each user's own account     | School-owned access points\nNHS-Guest    | Open             | Web page asking users to accept terms   | On the same network segment as staff printers and the attendance server\nNHS-Labs     | WEP              | One shared key                          | Used by older science-lab sensors\nNHS-Staff    | Open             | None                                    | Seen only in the cafeteria; hardware address not in the school's access-point inventory",
+  "stem": "Which finding most likely indicates an evil-twin (rogue) access point?",
+  "choices": [
+   "The \"NHS-Labs\" network that uses WEP",
+   "The \"NHS-Guest\" network with a terms-of-use page",
+   "The open \"NHS-Staff\" network seen only in the cafeteria",
+   "The \"NHS-Staff\" network that uses WPA2-Enterprise"
+  ],
+  "answer": 2,
+  "explanation": "An unauthorized device copying the staff network's name but offering no security, and missing from the inventory, is built to lure staff into connecting. The other networks are school-owned, even if some are poorly secured."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A consultant performs a wireless survey of a high school and reports these networks.\n\nSSID         | Security         | How users authenticate                  | Notes\nNHS-Staff    | WPA2-Enterprise  | 802.1X with each user's own account     | School-owned access points\nNHS-Guest    | Open             | Web page asking users to accept terms   | On the same network segment as staff printers and the attendance server\nNHS-Labs     | WEP              | One shared key                          | Used by older science-lab sensors\nNHS-Staff    | Open             | None                                    | Seen only in the cafeteria; hardware address not in the school's access-point inventory",
+  "stem": "Which change best addresses the risk created by NHS-Guest?",
+  "choices": [
+   "Hide the NHS-Guest network name so that it is not broadcast",
+   "Lower the guest network's transmit power so that it covers fewer rooms",
+   "Replace the terms-of-use page with a page that asks users for their names",
+   "Move guest traffic to its own segment that can reach only the internet and blocks traffic between guest devices"
+  ],
+  "answer": 3,
+  "explanation": "The main problem is that untrusted guests share a segment with the attendance server and printers; isolating guests to internet-only access removes that path. Hiding the SSID or asking for names leaves guests on the same internal segment."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A consultant performs a wireless survey of a high school and reports these networks.\n\nSSID         | Security         | How users authenticate                  | Notes\nNHS-Staff    | WPA2-Enterprise  | 802.1X with each user's own account     | School-owned access points\nNHS-Guest    | Open             | Web page asking users to accept terms   | On the same network segment as staff printers and the attendance server\nNHS-Labs     | WEP              | One shared key                          | Used by older science-lab sensors\nNHS-Staff    | Open             | None                                    | Seen only in the cafeteria; hardware address not in the school's access-point inventory",
+  "stem": "The lab sensors cannot be upgraded beyond WEP. Which assessment of NHS-Labs is most accurate?",
+  "choices": [
+   "WEP is acceptable because a shared key is a form of encryption",
+   "WEP can be broken quickly, so the sensors' network should be isolated from all other school systems until they are replaced",
+   "WEP's weakness affects only the sensors, so it is not a risk to other school systems",
+   "WEP is secure as long as the shared key is longer than 10 characters"
+  ],
+  "answer": 1,
+  "explanation": "WEP's design flaws let attackers recover the key quickly no matter how long it is, so anyone nearby can join that network. Isolating it limits what an intruder could reach from it."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A company's firewall checks OUTBOUND packets (internal network to internet) against these rules from top to bottom; the first match decides. The company's DNS resolver is 10.0.5.10, and its mail servers are on 10.0.6.0/24. All internal hosts are in 10.0.0.0/8.\n\nRule | Source          | Destination | Protocol/Port   | Action\n1    | 10.0.0.0/8      | any         | TCP 443         | Allow\n2    | 10.0.0.0/8      | any         | TCP 80          | Allow\n3    | 10.0.5.10       | any         | UDP/TCP 53      | Allow\n4    | 10.0.6.0/24     | any         | TCP 25          | Allow\n5    | any             | any         | any             | Deny and log",
+  "stem": "A workstation at 10.0.8.44 sends a DNS query directly to a public resolver at 8.8.8.8 on UDP port 53. What happens?",
+  "choices": [
+   "It is denied and logged by rule 5",
+   "It is allowed by rule 1",
+   "It is allowed by rule 3",
+   "It is allowed by rule 2"
+  ],
+  "answer": 0,
+  "explanation": "Rule 3 allows DNS only from the internal resolver 10.0.5.10, and rules 1, 2, and 4 cover other ports, so the query falls through to the default deny. Workstations must use the internal resolver."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A company's firewall checks OUTBOUND packets (internal network to internet) against these rules from top to bottom; the first match decides. The company's DNS resolver is 10.0.5.10, and its mail servers are on 10.0.6.0/24. All internal hosts are in 10.0.0.0/8.\n\nRule | Source          | Destination | Protocol/Port   | Action\n1    | 10.0.0.0/8      | any         | TCP 443         | Allow\n2    | 10.0.0.0/8      | any         | TCP 80          | Allow\n3    | 10.0.5.10       | any         | UDP/TCP 53      | Allow\n4    | 10.0.6.0/24     | any         | TCP 25          | Allow\n5    | any             | any         | any             | Deny and log",
+  "stem": "The firewall log shows rule 5 denying hundreds of attempts per hour from workstation 10.0.8.44 to TCP port 25 on many different external IP addresses. What is the most likely explanation?",
+  "choices": [
+   "The mail servers are forwarding outgoing mail through the workstation",
+   "An outside attacker is scanning the workstation for open mail ports",
+   "The workstation is infected with malware that is trying to send spam or phishing email directly",
+   "The workstation's user is sending a large email newsletter through the company mail servers"
+  ],
+  "answer": 2,
+  "explanation": "Ordinary workstations send mail through the company mail servers, not directly to many outside mail servers on port 25; this pattern is typical of spam-sending malware. The traffic originates from the workstation, so it is not an inbound scan."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A company's firewall checks OUTBOUND packets (internal network to internet) against these rules from top to bottom; the first match decides. The company's DNS resolver is 10.0.5.10, and its mail servers are on 10.0.6.0/24. All internal hosts are in 10.0.0.0/8.\n\nRule | Source          | Destination | Protocol/Port   | Action\n1    | 10.0.0.0/8      | any         | TCP 443         | Allow\n2    | 10.0.0.0/8      | any         | TCP 80          | Allow\n3    | 10.0.5.10       | any         | UDP/TCP 53      | Allow\n4    | 10.0.6.0/24     | any         | TCP 25          | Allow\n5    | any             | any         | any             | Deny and log",
+  "stem": "Which malicious activity would this egress policy FAIL to block?",
+  "choices": [
+   "A workstation infected with spam malware delivering mail directly to outside servers",
+   "Malware on a workstation tunneling data through DNS queries to an outside DNS server",
+   "An infected workstation connecting to an attacker's chat server on TCP port 6667",
+   "Malware on a workstation sending regular HTTPS requests to an attacker's command-and-control server"
+  ],
+  "answer": 3,
+  "explanation": "Rule 1 allows any internal host to reach any address on TCP 443, so command-and-control over HTTPS passes through. Direct mail, direct DNS, and unusual ports such as 6667 are all denied by rule 5."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Network administrators at a city office still manage routers using Telnet. Why should they switch to SSH?",
+  "choices": [
+   "Telnet cannot be used to manage routers made after 2010",
+   "Telnet sends usernames, passwords, and commands in plaintext that anyone capturing traffic can read",
+   "SSH allows more administrators to be logged in at the same time",
+   "SSH sends data faster because it does not need to authenticate users"
+  ],
+  "answer": 1,
+  "explanation": "Telnet provides no encryption, so captured traffic reveals credentials and commands; SSH encrypts the whole session. Speed and session limits are not the security reason for the change."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A packet capture taken on a school network shows the following exchange to a server on TCP port 21:\n\nUSER webadmin\n331 Password required\nPASS Summer2026!\n230 Login successful\n\nWhat does this capture reveal?",
+  "choices": [
+   "A file-transfer service is sending login credentials unencrypted, so the password is exposed",
+   "The administrator account has been locked out after too many attempts",
+   "An attacker is guessing passwords against the web server",
+   "The server is using encryption correctly, since the password was accepted"
+  ],
+  "answer": 0,
+  "explanation": "Port 21 is FTP, which sends credentials in plaintext; anyone on the path can read the password, as this capture shows. A secure replacement such as SFTP would encrypt the login."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A scan of a company's public web server from the internet shows these open ports: 22 (SSH, limited to the IT office's IP address), 80 (HTTP, redirects to HTTPS), 443 (HTTPS), and 3306 (MySQL database). Which finding is the most serious?",
+  "choices": [
+   "Port 443 is open to the entire internet",
+   "Port 80 is open even though it only redirects to HTTPS",
+   "SSH is open to the IT office's IP address",
+   "The database port 3306 is reachable from the internet"
+  ],
+  "answer": 3,
+  "explanation": "A database exposed directly to the internet invites password guessing and exploits against the data store itself; it should be reachable only from the web application. Port 443 is the server's purpose, and the restricted SSH and redirecting HTTP are reasonable."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school monitors its switches with SNMP version 1 using the default community string \"public.\" Which change best improves security?",
+  "choices": [
+   "Turn off all switch monitoring so that SNMP is not needed",
+   "Upgrade to SNMPv3 with authentication and encryption, and allow SNMP only from the monitoring server",
+   "Move SNMP to a different port number while leaving the rest unchanged",
+   "Keep SNMPv1 but change the community string to \"private\""
+  ],
+  "answer": 1,
+  "explanation": "SNMPv1 sends its community string in plaintext, and default strings are widely known; SNMPv3 adds real authentication and encryption, and limiting sources reduces exposure. \"private\" is another well-known default."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A firewall administrator must allow students to visit secure (HTTPS) websites while blocking other outbound services. Which destination port must be allowed?",
+  "choices": [
+   "TCP 22",
+   "TCP 3389",
+   "TCP 443",
+   "TCP 25"
+  ],
+  "answer": 2,
+  "explanation": "HTTPS uses TCP port 443 by default. Port 22 is SSH, 25 is SMTP mail transfer, and 3389 is remote desktop."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Employees at a design firm connect to their office desktops from home through remote desktop (RDP), which is open to the internet on TCP 3389. Logs show thousands of failed RDP logins each day. Which change best reduces this risk?",
+  "choices": [
+   "Move RDP to TCP port 3390 so that attackers cannot find it",
+   "Allow RDP only during business hours",
+   "Keep port 3389 open but require desktop passwords to be changed every 30 days",
+   "Close port 3389 to the internet and require employees to connect through a VPN with multifactor authentication first"
+  ],
+  "answer": 3,
+  "explanation": "Removing RDP from direct internet exposure and placing it behind an MFA-protected VPN stops anonymous guessing entirely. Changing the port or the hours still leaves the service reachable by attackers."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A network device learns which MAC (hardware) address is connected to each of its ports and forwards each frame only to the port where the destination device is located. Which device is this?",
+  "choices": [
+   "A switch",
+   "A firewall",
+   "A modem",
+   "A router"
+  ],
+  "answer": 0,
+  "explanation": "Switches forward frames within a local network using MAC address tables. Routers forward packets between networks using IP addresses."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An internal user browses a website, and the reply packets return to the user on a high-numbered port. Later, an outside host sends an unsolicited packet marked as a \"reply\" (TCP ACK flag set) to a high-numbered port on the same user's machine. Why can a stateful firewall block this packet when a simple stateless rule that allows \"all TCP traffic to high ports\" cannot?",
+  "choices": [
+   "The stateful firewall decrypts every packet and checks its contents for malware",
+   "The stateful firewall blocks all packets with the ACK flag set",
+   "The stateful firewall tracks active connections and drops packets that do not belong to a connection started from inside",
+   "The stateful firewall allows only packets whose source port is lower than 1024"
+  ],
+  "answer": 2,
+  "explanation": "A stateful firewall keeps a table of connections and admits replies only for sessions that actually exist, so a forged \"reply\" with no matching session is dropped. Blocking all ACK packets would break every normal connection."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A web server becomes unresponsive. The firewall shows tens of thousands of TCP SYN packets per second from thousands of different source addresses. The server answers each with SYN-ACK, but almost none of the sources complete the handshake with a final ACK. What is happening?",
+  "choices": [
+   "An ARP spoofing attack is redirecting the server's traffic",
+   "A SYN flood is filling the server's table of half-open connections",
+   "A port scan is mapping every open port on the server",
+   "Legitimate users are overwhelming the server during a sale"
+  ],
+  "answer": 1,
+  "explanation": "Large volumes of SYNs that never complete the three-way handshake leave the server holding half-open connections until it runs out of resources. Legitimate users would complete the handshake, and a port scan targets many ports rather than sending floods."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An online retailer has been hit by repeated SYN floods from thousands of spoofed addresses. Which combination of defenses is most appropriate?",
+  "choices": [
+   "Add a firewall rule that blocks each attacking IP address as it appears",
+   "Enable SYN cookies on the servers and use an upstream DDoS mitigation service to absorb excess traffic",
+   "Require customers to log in before the web server will answer SYN packets",
+   "Increase the server's session timeout so that half-open connections wait longer"
+  ],
+  "answer": 1,
+  "explanation": "SYN cookies let servers avoid storing state for unfinished handshakes, and upstream scrubbing absorbs volume the link cannot handle. Blocking spoofed IPs one at a time cannot keep up, and longer timeouts make the problem worse."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A firewall log shows the following entries:\n\n09:14:02 DENY TCP 172.16.40.9 -> 10.8.0.15:21\n09:14:02 DENY TCP 172.16.40.9 -> 10.8.0.15:22\n09:14:02 DENY TCP 172.16.40.9 -> 10.8.0.15:23\n09:14:03 DENY TCP 172.16.40.9 -> 10.8.0.15:25\n   ... entries continue for every port up to 1024 ...\n\nWhat activity does this most likely show?",
+  "choices": [
+   "A horizontal scan looking for one service on many hosts",
+   "Normal traffic from a user browsing many websites",
+   "A SYN flood intended to take 10.8.0.15 offline",
+   "A port scan of one host to find which services are running"
+  ],
+  "answer": 3,
+  "explanation": "One source trying port after port on a single destination, seconds apart, is a vertical port scan used for reconnaissance. A horizontal scan would try one port across many hosts."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Within one minute, a single internal workstation attempts connections to TCP port 445 (SMB file sharing) on every address from 10.6.1.1 to 10.6.1.254. Workstations on this network do not normally connect to each other. What is the most likely cause?",
+  "choices": [
+   "Malware or an attacker on the workstation scanning for other machines to spread to",
+   "The DHCP server assigning addresses to new devices",
+   "A routine software update downloading from the vendor's website",
+   "The workstation's user opening a shared folder on the file server"
+  ],
+  "answer": 0,
+  "explanation": "Probing one service across an entire subnet is a horizontal scan, typical of worms and lateral movement hunting for vulnerable SMB hosts. Opening one share would contact a single server, not 254 addresses."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An analyst runs a command that shows the ARP table on a workstation twice, an hour apart.\n\n9:00 a.m.   10.0.0.1 (default gateway)  → 3c:22:fb:10:4a:01\n            10.0.0.57                  → a4:5e:60:d2:19:7c\n10:00 a.m.  10.0.0.1 (default gateway)  → a4:5e:60:d2:19:7c\n            10.0.0.57                  → a4:5e:60:d2:19:7c\n\nWhat does this most likely indicate?",
+  "choices": [
+   "The workstation's DNS settings were changed to a malicious server",
+   "The gateway was replaced with new hardware during the hour",
+   "The device at 10.0.0.57 is poisoning ARP caches to intercept traffic meant for the gateway",
+   "The DHCP server gave the workstation a new IP address"
+  ],
+  "answer": 2,
+  "explanation": "The gateway's IP now maps to the same MAC address as host 10.0.0.57, so the workstation is sending its internet-bound traffic to that host—an ARP-spoofing man-in-the-middle. New gateway hardware would have its own unique MAC, not one already used by another host."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A school wants to stop devices on its wired network from impersonating the default gateway through forged ARP replies. Which control directly addresses this?",
+  "choices": [
+   "A stricter password policy for every student and staff account",
+   "Dynamic ARP inspection on the switches, which checks ARP replies against trusted IP-to-MAC bindings",
+   "DNSSEC validation on the school's DNS resolver",
+   "WPA3 encryption on the school's wireless access points"
+  ],
+  "answer": 1,
+  "explanation": "Dynamic ARP inspection lets switches drop ARP replies that do not match known address bindings, blocking gateway impersonation on the wired LAN. WPA3 protects wireless links, and DNSSEC protects name lookups, not ARP."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Several laptops in an office suddenly receive IP addresses in 192.168.50.0/24 with a default gateway of 192.168.50.1, although the office network uses 10.20.0.0/16. Switch logs show DHCP offers coming from a port in a conference room. What is the most likely explanation, and which control prevents it?",
+  "choices": [
+   "An evil-twin access point is broadcasting the office SSID; WPA3 would prevent it",
+   "The official DHCP server ran out of addresses; adding a larger address pool would prevent it",
+   "The laptops are infected with a worm; updating antivirus signatures would prevent it",
+   "A rogue DHCP server is handing out its own settings; DHCP snooping on the switches would block offers from untrusted ports"
+  ],
+  "answer": 3,
+  "explanation": "Offers from an unexpected switch port with a foreign network and gateway point to a rogue DHCP server, which can route victims' traffic through an attacker. DHCP snooping allows offers only from trusted ports. An exhausted pool would leave clients without addresses, not on a different network."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The figure shows the times of outbound connections from two workstations to the same external IP address over 10 minutes. Neither host has software that is approved to contact this address. Which conclusion is best supported?",
+  "choices": [
+   "Host B is more likely beaconing to a command-and-control server, because its connections occur at a fixed interval",
+   "Host A is more likely beaconing, because its connections come in bursts",
+   "Neither host is suspicious, because both make fewer than 20 connections in 10 minutes",
+   "Both hosts are equally suspicious, because they contact the same IP address"
+  ],
+  "answer": 0,
+  "explanation": "Host B connects exactly once per minute, a machine-like rhythm typical of malware checking in for instructions. Host A's irregular bursts look like human activity, such as loading pages.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 210\" width=\"400\" height=\"210\" font-family=\"sans-serif\"><text x=\"10\" y=\"65\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Host A</text><line x1=\"120\" y1=\"60\" x2=\"385\" y2=\"60\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"125.3\" y1=\"46\" x2=\"125.3\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"129.3\" y1=\"46\" x2=\"129.3\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"133.3\" y1=\"46\" x2=\"133.3\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"175.7\" y1=\"46\" x2=\"175.7\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"178.3\" y1=\"46\" x2=\"178.3\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"179.6\" y1=\"46\" x2=\"179.6\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"196.8\" y1=\"46\" x2=\"196.8\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"268.4\" y1=\"46\" x2=\"268.4\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"271.1\" y1=\"46\" x2=\"271.1\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"279.0\" y1=\"46\" x2=\"279.0\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"342.6\" y1=\"46\" x2=\"342.6\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"343.9\" y1=\"46\" x2=\"343.9\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"361.1\" y1=\"46\" x2=\"361.1\" y2=\"74\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"10\" y=\"125\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\" font-weight=\"bold\">Host B</text><line x1=\"120\" y1=\"120\" x2=\"385\" y2=\"120\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"133.3\" y1=\"106\" x2=\"133.3\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"159.8\" y1=\"106\" x2=\"159.8\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"186.3\" y1=\"106\" x2=\"186.3\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"212.8\" y1=\"106\" x2=\"212.8\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"239.3\" y1=\"106\" x2=\"239.3\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"265.8\" y1=\"106\" x2=\"265.8\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"292.3\" y1=\"106\" x2=\"292.3\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"318.8\" y1=\"106\" x2=\"318.8\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"345.3\" y1=\"106\" x2=\"345.3\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"371.8\" y1=\"106\" x2=\"371.8\" y2=\"134\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"120\" y1=\"165\" x2=\"385\" y2=\"165\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"165\" x2=\"120\" y2=\"171\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"120\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">0</text><line x1=\"173\" y1=\"165\" x2=\"173\" y2=\"171\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"173\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">2</text><line x1=\"226\" y1=\"165\" x2=\"226\" y2=\"171\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">4</text><line x1=\"279\" y1=\"165\" x2=\"279\" y2=\"171\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"279\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">6</text><line x1=\"332\" y1=\"165\" x2=\"332\" y2=\"171\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"332\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">8</text><line x1=\"385\" y1=\"165\" x2=\"385\" y2=\"171\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"385\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">10</text><text x=\"252.5\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Time (minutes)</text><text x=\"10\" y=\"28\" font-size=\"13\" text-anchor=\"start\" fill=\"#666\">Each mark = one outbound connection</text></svg>"
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A web application's login log for one hour shows:\n• 2,400 failed logins spread across 2,400 different usernames\n• Every attempt used the password \"Winter2026!\"\n• Attempts came from 30 IP addresses, about 80 per address\n• 6 logins succeeded\n\nWhich attack does this pattern best match?",
+  "choices": [
+   "Credential stuffing: username-and-password pairs from another site's breach",
+   "A SYN flood aimed at the login server",
+   "Password spraying: one common password tried against many accounts",
+   "Brute force: many passwords tried against a single account"
+  ],
+  "answer": 2,
+  "explanation": "Trying one popular password across thousands of accounts stays under per-account lockout limits, which defines password spraying. Credential stuffing would use different, leaked passwords for each username."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A shopping site sees 50,000 login attempts in an hour from 4,000 IP addresses. Each attempt uses a different username with its own different password, and about 1% succeed. Customers whose accounts were accessed say they reused passwords from a game site that was breached last month. What is this?",
+  "choices": [
+   "A SYN flood",
+   "Password spraying",
+   "Credential stuffing",
+   "A dictionary attack on one account"
+  ],
+  "answer": 2,
+  "explanation": "Credential stuffing replays leaked username-password pairs on other sites and succeeds when users reuse passwords. Spraying would repeat one password across many accounts."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A company's DNS server is taken offline by a flood of very large DNS responses arriving from thousands of open resolvers around the internet. The company never sent any of the matching queries. What best explains this?",
+  "choices": [
+   "DNS cache poisoning: forged answers are being stored in the company's resolver",
+   "A DNS tunneling attack: malware inside the company is hiding data in DNS queries",
+   "A SYN flood: the resolvers are opening half-finished TCP connections",
+   "A reflection-amplification attack: an attacker sent small queries with the company's address forged as the source"
+  ],
+  "answer": 3,
+  "explanation": "Attackers spoof the victim's address in small queries so open resolvers send much larger replies to the victim, multiplying the attack volume. Tunneling and cache poisoning do not overwhelm a server with unrequested responses."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The figure shows a firewall with three network segments. The company will host a public website. Firewall rules will let internet users reach Segment 2 only on HTTPS and let Segment 2 reach Segment 3 only on the specific database port the website needs. Where should the web server be placed?",
+  "choices": [
+   "In Segment 1, between the router and the firewall",
+   "In Segment 2",
+   "In Segment 3, with the workstations",
+   "In Segment 3, with a port forwarded from the firewall"
+  ],
+  "answer": 1,
+  "explanation": "Segment 2 acts as a DMZ: the public can reach the server, but if it is compromised the attacker is still separated from internal systems by firewall rules. Segment 1 has no firewall protection, and Segment 3 would put a public-facing server beside the HR database.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"400\" height=\"250\" font-family=\"sans-serif\"><rect x=\"10\" y=\"100\" width=\"80\" height=\"44\" rx=\"20\" fill=\"#eee\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"50\" y=\"126.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Internet</text><line x1=\"90\" y1=\"122\" x2=\"120\" y2=\"122\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"120\" y=\"104\" width=\"60\" height=\"36\" rx=\"4\" fill=\"white\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"150\" y=\"126.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Router</text><line x1=\"180\" y1=\"122\" x2=\"225\" y2=\"122\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"202\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0a1f44\" font-weight=\"bold\">Seg 1</text><rect x=\"225\" y=\"98\" width=\"70\" height=\"48\" rx=\"4\" fill=\"#f6e3e8\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"260\" y=\"126.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Firewall</text><line x1=\"260\" y1=\"98\" x2=\"260\" y2=\"60\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"260\" y1=\"60\" x2=\"290\" y2=\"60\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"290\" y=\"18\" width=\"105\" height=\"84\" rx=\"4\" fill=\"white\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"342.5\" y=\"57\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0a1f44\">Segment 2</text><text x=\"342.5\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0a1f44\">(no hosts yet)</text><line x1=\"260\" y1=\"146\" x2=\"260\" y2=\"190\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"260\" y1=\"190\" x2=\"290\" y2=\"190\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"290\" y=\"148\" width=\"105\" height=\"92\" rx=\"4\" fill=\"white\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"342.5\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0a1f44\">Segment 3</text><text x=\"342.5\" y=\"191\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0a1f44\">Workstations</text><text x=\"342.5\" y=\"206\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0a1f44\">File server</text><text x=\"342.5\" y=\"221\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0a1f44\">HR database</text></svg>"
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A company's smart TVs, door cameras, and thermostats are on the same network as employees' laptops and the finance server. Which change best reduces the risk from these devices?",
+  "choices": [
+   "Put the smart devices on a separate network segment (VLAN) that cannot reach employee systems",
+   "Give each smart device a stronger Wi-Fi password than the laptops use",
+   "Turn off the smart devices every night",
+   "Install antivirus software on the finance server only"
+  ],
+  "answer": 0,
+  "explanation": "IoT devices are often hard to patch; segmenting them limits what an attacker who compromises one can reach. Turning them off at night still leaves them on the shared network during the day."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Ransomware entered a manufacturing company through one office workstation. Within hours it had encrypted HR, finance, and the computers that control the factory floor. All of these systems were on one flat network with no internal firewalls. Which statement best explains the extent of the damage and the most effective long-term fix?",
+  "choices": [
+   "The factory computers were too old, so replacing them would have stopped the spread to HR and finance",
+   "Ransomware always spreads everywhere, so only paying the ransom limits future damage",
+   "The workstation lacked a screen lock, so enforcing screen locks would contain future infections",
+   "Nothing limited traffic between systems, so segmenting the network with firewalls between zones would contain future infections"
+  ],
+  "answer": 3,
+  "explanation": "A flat network lets malware reach every host from any foothold; internal segmentation creates choke points that contain an outbreak. Screen locks and newer factory computers do not stop network-borne spread."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Administrators currently log in to production servers directly from their everyday laptops. Which design best reduces the risk that a compromised laptop leads to a compromised server?",
+  "choices": [
+   "Give every employee a server account so that administrators are less of a target",
+   "Allow administrative access only through a hardened jump server that requires MFA and records sessions",
+   "Let administrators use their laptops but require them to change passwords monthly",
+   "Allow administrative access only from the office Wi-Fi network"
+  ],
+  "answer": 1,
+  "explanation": "A jump (bastion) host is a single, hardened, monitored path into production, so malware on a laptop cannot reach servers directly. Limiting access to the office Wi-Fi still trusts any compromised laptop on that network."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "At a consulting firm, any employee who connects to the VPN can reach every internal system. An attacker who phished one consultant's VPN credentials browsed the HR, legal, and finance servers. Which approach best follows zero-trust principles?",
+  "choices": [
+   "Grant access per application, checking user identity, device health, and authorization for each request",
+   "Trust devices once they are inside the office network, but not VPN users",
+   "Require a longer VPN password and keep network-wide access for connected users",
+   "Allow VPN connections only from the consultant's home country"
+  ],
+  "answer": 0,
+  "explanation": "Zero trust gives no implicit trust based on network location; each request is verified and limited to what that user needs. Trusting the office network is the location-based model that zero trust replaces."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A library places its public computers on VLAN 20 and its staff computers on VLAN 10, both connected to the same physical switch. Which statement about this setup is accurate?",
+  "choices": [
+   "VLANs work only when each group has its own physical switch",
+   "VLANs encrypt all traffic, so public users cannot read staff data even on the same VLAN",
+   "The VLANs separate the two groups logically, and traffic between them is possible only if a router or firewall allows it",
+   "Because both VLANs share one switch, traffic flows freely between them"
+  ],
+  "answer": 2,
+  "explanation": "VLANs create separate broadcast domains on shared hardware; crossing between them requires a layer-3 device, where rules can block it. VLANs do not encrypt traffic."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A sales representative must check customer orders on the company's internal system while connected to hotel Wi-Fi. Which measure best protects the data in transit?",
+  "choices": [
+   "Choose the hotel network with the strongest signal",
+   "Use the browser's private (incognito) mode",
+   "Connect through the company VPN, which encrypts traffic between the laptop and the company network",
+   "Turn on the laptop's Bluetooth so that it uses a different radio"
+  ],
+  "answer": 2,
+  "explanation": "A VPN creates an encrypted tunnel so others on the hotel network cannot read or alter the traffic. Private browsing only stops the browser from saving history locally."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A company's VPN uses split tunneling: traffic to company systems goes through the VPN, but all other internet traffic goes directly out from the employee's home connection. Which risk is greater under split tunneling than under full tunneling?",
+  "choices": [
+   "The company cannot filter or monitor employees' general web traffic, so malicious downloads bypass its web defenses",
+   "The VPN server must handle all of the employees' internet traffic",
+   "Employees cannot reach internal systems while the VPN is connected",
+   "Company data sent to internal servers travels unencrypted"
+  ],
+  "answer": 0,
+  "explanation": "With split tunneling, internet traffic skips the company's proxies and filters, so threats picked up while browsing go unseen. Traffic to company systems is still encrypted, and the extra load on the VPN server is a drawback of full tunneling instead."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company opens a branch office and wants all of the branch's computers to reach the headquarters network over the internet securely, without each employee having to start a VPN connection. Which solution fits best?",
+  "choices": [
+   "Open the headquarters servers to the internet and rely on their passwords",
+   "A guest Wi-Fi network at the branch with a captive portal",
+   "A remote-access VPN client installed on each branch computer",
+   "A site-to-site VPN between the branch firewall and the headquarters firewall"
+  ],
+  "answer": 3,
+  "explanation": "A site-to-site VPN connects two networks through their gateways, so every branch device is covered automatically. Remote-access VPNs require each user to connect individually."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An employee connected through the company VPN downloads a malicious attachment from a phishing email, and his laptop becomes infected. Why did the VPN not prevent this?",
+  "choices": [
+   "VPNs protect only web traffic, not email",
+   "A VPN protects data while it travels between devices but does not inspect or block malicious content",
+   "The VPN must have been misconfigured, because VPNs block all malware",
+   "The infection must have happened before the VPN connected"
+  ],
+  "answer": 1,
+  "explanation": "A VPN provides an encrypted, authenticated tunnel; anything the user chooses to download still arrives through it. Stopping malware requires email filtering, endpoint protection, and user awareness."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A browser shows a padlock icon for https://secure-payments-portal.net. What does the padlock actually tell the user?",
+  "choices": [
+   "The user's payment details will be stored securely on the server",
+   "The website belongs to a legitimate, trustworthy business",
+   "The website has been scanned and contains no malware",
+   "The connection to that domain is encrypted, and its certificate was issued for that domain name"
+  ],
+  "answer": 3,
+  "explanation": "HTTPS confirms an encrypted connection to the named domain; phishing sites can obtain valid certificates too. It says nothing about the operator's honesty, malware, or how data is stored."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "While on airport Wi-Fi, an employee opens the company's webmail site and sees a browser warning: the certificate for mail.company.com was issued by an unknown authority. At the office, the same site loads without warnings. What is the most likely explanation, and what should she do?",
+  "choices": [
+   "The company's certificate has just expired; she should click through the warning",
+   "Her browser needs updating; she should install updates on the airport network and continue",
+   "Someone on the airport network may be intercepting the connection; she should not proceed and should report it",
+   "Airport networks always cause certificate warnings; she should proceed"
+  ],
+  "answer": 2,
+  "explanation": "A certificate from an unknown issuer that appears only on one network is a classic sign of a man-in-the-middle presenting its own certificate. An expired certificate would also fail at the office."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A small business is setting up a new wireless router. Its security options are WEP, WPA (TKIP), WPA2 (AES), and WPA3 (SAE). All of the business's devices support every option. Which should it choose?",
+  "choices": [
+   "WPA3 (SAE)",
+   "WEP",
+   "WPA (TKIP)",
+   "WPA2 (AES)"
+  ],
+  "answer": 0,
+  "explanation": "WPA3 is the newest standard and resists offline guessing of the network password. WPA2 is acceptable when WPA3 is unavailable, while WEP and TKIP have known weaknesses."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A coffee shop owner says her Wi-Fi is secure because she hid the network name (SSID) and allowed only approved device MAC addresses. Why is this reasoning flawed?",
+  "choices": [
+   "Hiding the SSID makes the network broadcast its password to nearby devices",
+   "Hidden SSIDs still appear in device traffic, and MAC addresses can be observed and copied by attackers",
+   "Hidden networks automatically turn off all encryption",
+   "MAC filtering blocks only wired devices, not wireless ones"
+  ],
+  "answer": 1,
+  "explanation": "Connecting devices reveal hidden SSIDs, and MAC addresses travel unencrypted and are easy to spoof, so neither measure stops a determined attacker. Real protection comes from WPA2/WPA3 encryption and authentication."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company of 200 employees protects its Wi-Fi with WPA2-Personal and one shared passphrase. When employees leave, IT must change the passphrase on every device. Which change solves this problem best?",
+  "choices": [
+   "Switch to an open network with a captive portal",
+   "Write the passphrase on a sign in the break room so that it is easy to update",
+   "Change the shared passphrase every week",
+   "Move to WPA2/WPA3-Enterprise with 802.1X so that each employee signs in with an individual account that can be disabled"
+  ],
+  "answer": 3,
+  "explanation": "Enterprise mode authenticates each user through a central server, so disabling one account removes only that person's access. A shared key, however often changed, must be redistributed to everyone."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A wireless intrusion detection system reports a flood of deauthentication frames that appear to come from the company's access point, and many employees keep getting disconnected. Moments later, a new access point with the same network name appears at a much stronger signal. What is most likely happening?",
+  "choices": [
+   "An attacker is forcing clients off the real network so that they reconnect to an evil-twin access point",
+   "Employees' laptops are switching to a less crowded radio channel",
+   "The real access point is rebooting to install a firmware update",
+   "The access point is reducing power to save energy at night"
+  ],
+  "answer": 0,
+  "explanation": "Forged deauthentication frames kick clients off, and a stronger rogue AP with the same name catches them when they reconnect, enabling interception. A firmware reboot would not create a second, stronger network with the same name."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A home router has Wi-Fi Protected Setup (WPS) PIN mode enabled so that guests can join by typing an 8-digit PIN. Which action best improves security?",
+  "choices": [
+   "Print the WPS PIN on the router so that it is easy to find",
+   "Enable WPS on a second router for backup access",
+   "Disable WPS and require the WPA2/WPA3 passphrase instead",
+   "Change the network name to something less obvious"
+  ],
+  "answer": 2,
+  "explanation": "The WPS PIN design can be guessed far faster than its length suggests, giving attackers the network key. Disabling it removes this weakness, while renaming the network changes nothing about access."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A company wants a device that examines network traffic and automatically drops packets that match known attacks before they reach its servers. Which should it deploy?",
+  "choices": [
+   "A log server that stores firewall logs",
+   "An intrusion prevention system placed inline",
+   "A network switch with VLANs",
+   "An intrusion detection system on a mirrored port"
+  ],
+  "answer": 1,
+  "explanation": "An IPS sits in the traffic path and can block malicious packets. An IDS on a mirrored port sees only a copy of the traffic, so it can alert but cannot stop packets."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A new strain of malware has never been seen before, so no signatures exist for it. Which detection approach is most likely to notice its network activity?",
+  "choices": [
+   "A weekly antivirus scan using last month's definitions",
+   "A firewall that allows all outbound HTTPS traffic",
+   "Signature-based detection that matches known attack patterns",
+   "Anomaly-based detection that compares traffic to a learned baseline of normal behavior"
+  ],
+  "answer": 3,
+  "explanation": "Anomaly-based tools flag behavior that differs from normal, so they can catch novel threats. Signature-based tools need a known pattern, which does not yet exist for this malware."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A company trains an anomaly-based IDS by recording \"normal\" traffic for 30 days. A later investigation finds that an attacker had been sending data out of the network every night throughout those 30 days. What is the most important consequence?",
+  "choices": [
+   "The IDS will alert on every connection, because the baseline is now corrupted",
+   "The attacker's traffic became part of the baseline, so the IDS will probably treat it as normal",
+   "The baseline is unaffected, because anomaly-based tools ignore night-time traffic",
+   "The IDS will detect the attacker more easily, because it saw the traffic so often"
+  ],
+  "answer": 1,
+  "explanation": "Anomaly detection learns whatever it observes as normal; malicious activity present during training is baked into the baseline and may never trigger an alert. Baselines should be built from verified clean periods and reviewed."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An IDS raises a \"SQL injection attempt\" alert. Investigation shows that a teacher posted a forum message explaining the SQL command \"SELECT * FROM students\" for a database class, and nothing else happened. How should this alert be classified?",
+  "choices": [
+   "True positive",
+   "True negative",
+   "False positive",
+   "False negative"
+  ],
+  "answer": 2,
+  "explanation": "The IDS alerted on harmless activity, which makes it a false positive. A false negative would be an actual attack that produced no alert."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A post-incident review finds that malware exchanged commands with its server for weeks over HTTPS, and the signature-based network IDS—working correctly and fully updated—never raised an alert. What best explains this false negative?",
+  "choices": [
+   "The IDS could not see the encrypted contents of the HTTPS sessions, so its content signatures could not match",
+   "HTTPS traffic travels on a port that the IDS is unable to monitor",
+   "The malware ran only during business hours, when IDS sensors are paused",
+   "The IDS was overwhelmed by false positives and deleted the alerts"
+  ],
+  "answer": 0,
+  "explanation": "Signature-based network IDS inspects packet contents, and TLS encryption hides them, so attacks inside HTTPS often go unseen unless traffic is decrypted or behavior is analyzed. The IDS can see port 443 traffic; it cannot read inside it."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A hospital installs an inline IPS between the internet and its patient portal and configures it to \"fail closed.\" What happens if the IPS crashes?",
+  "choices": [
+   "All traffic through it stops, protecting the portal from uninspected traffic but making it unavailable",
+   "The IPS automatically switches to detection-only mode and keeps forwarding traffic",
+   "Only traffic that previously triggered alerts is blocked",
+   "Traffic passes through uninspected, keeping the portal available but unprotected"
+  ],
+  "answer": 0,
+  "explanation": "Fail-closed means the device blocks everything when it fails, favoring confidentiality and integrity over availability. Fail-open would let traffic through without inspection."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The figure shows four possible locations for a network IDS sensor. S3 is a tap on the link between the firewall and the core switch; S4 is connected to a mirror port on the core switch that copies all traffic passing through that switch. The security team wants to detect attacks from internal workstations against the HR server. Which location is best?",
+  "choices": [
+   "S3",
+   "S1",
+   "S2",
+   "S4"
+  ],
+  "answer": 3,
+  "explanation": "Workstation-to-HR traffic passes through the core switch but never crosses the firewall link, so only the mirror port at S4 sees it. S1, S2, and S3 see traffic to or from the internet or the DMZ.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" font-family=\"sans-serif\"><rect x=\"10\" y=\"20\" width=\"90\" height=\"40\" rx=\"18\" fill=\"#eee\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"55\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Internet</text><line x1=\"100\" y1=\"40\" x2=\"160\" y2=\"40\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"160\" y=\"20\" width=\"80\" height=\"40\" rx=\"4\" fill=\"#f6e3e8\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"200\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Firewall</text><line x1=\"240\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"290\" y=\"20\" width=\"100\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"340\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">DMZ switch</text><line x1=\"340\" y1=\"60\" x2=\"340\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"290\" y=\"90\" width=\"100\" height=\"36\" rx=\"4\" fill=\"white\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"340\" y=\"112.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Web server</text><line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"150\" y=\"140\" width=\"100\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"200\" y=\"164.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Core switch</text><line x1=\"170\" y1=\"180\" x2=\"90\" y2=\"230\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"20\" y=\"230\" width=\"140\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"90\" y=\"254.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Workstations</text><line x1=\"230\" y1=\"180\" x2=\"300\" y2=\"230\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"240\" y=\"230\" width=\"140\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"310\" y=\"254.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">HR server</text><circle cx=\"130\" cy=\"40\" r=\"13\" fill=\"#0a1f44\"/><text x=\"130\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"white\" font-weight=\"bold\">S1</text><circle cx=\"265\" cy=\"40\" r=\"13\" fill=\"#0a1f44\"/><text x=\"265\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"white\" font-weight=\"bold\">S2</text><circle cx=\"200\" cy=\"110\" r=\"13\" fill=\"#0a1f44\"/><text x=\"200\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"white\" font-weight=\"bold\">S3</text><circle cx=\"272\" cy=\"160\" r=\"13\" fill=\"#0a1f44\"/><text x=\"272\" y=\"165\" font-size=\"13\" text-anchor=\"middle\" fill=\"white\" font-weight=\"bold\">S4</text><line x1=\"250\" y1=\"160\" x2=\"259\" y2=\"160\" stroke=\"#0a1f44\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "VPN logs show two successful logins for the same employee account:\n\n08:55  Login from IP in Columbus, Ohio (USA)\n09:20  Login from IP in Bucharest, Romania\n\nThe employee works in Columbus. What should the analyst conclude?",
+  "choices": [
+   "The employee probably flew to Romania during the morning",
+   "The account is likely compromised, because no one can travel that distance in 25 minutes",
+   "Two logins in one morning are normal, so no action is needed",
+   "The VPN server clock must be wrong, so the logs can be ignored"
+  ],
+  "answer": 1,
+  "explanation": "Logins from locations too far apart to travel between in the time given (\"impossible travel\") suggest someone else has the credentials. The account should be investigated and its sessions reset."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A SIEM correlates events from several sources. Which sequence most strongly suggests a compromised account?",
+  "choices": [
+   "A user mistypes her password twice at 8:59 a.m., then logs in and opens her email",
+   "An administrator installs approved patches on 50 servers during a scheduled maintenance window",
+   "30 failed VPN logins, then a success from a new country, then a 3 a.m. download of the entire finance share by the same account",
+   "A user logs in from home at 7 p.m. and edits documents in her own project folder"
+  ],
+  "answer": 2,
+  "explanation": "Repeated failures, a success from an unusual location, and off-hours bulk access to sensitive data together form a strong attack chain. Each of the other sequences fits normal, expected behavior."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During an investigation, an analyst cannot line up events from the firewall, web server, and domain controller because their timestamps disagree by several minutes. Which control would prevent this problem?",
+  "choices": [
+   "Delete logs older than 30 days to reduce clutter",
+   "Increase the storage space available for each log",
+   "Synchronize all devices to a common time source using NTP",
+   "Encrypt log files while they are stored on each device"
+  ],
+  "answer": 2,
+  "explanation": "Correlating events across systems requires consistent clocks, which NTP provides. More storage or encryption protects logs but does not fix mismatched timestamps."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school creates a network 10.4.8.0/26 for its security cameras. How many usable host addresses does this network provide? (Assume the network and broadcast addresses cannot be assigned to hosts.)",
+  "choices": [
+   "30",
+   "62",
+   "64",
+   "126"
+  ],
+  "answer": 1,
+  "explanation": "A /26 leaves 6 host bits, so 2⁶ = 64 addresses, minus the network and broadcast addresses, gives 62. 64 forgets to subtract those two, and 126 is the count for a /25."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A firewall rule allows SSH only from the IT subnet 10.20.30.0/25. An administrator's laptop has the address 10.20.30.200. Will the rule allow the laptop's SSH connections?",
+  "choices": [
+   "No, because 10.20.30.0/25 includes only 10.20.30.0 through 10.20.30.127",
+   "Yes, because /25 includes every address from 10.20.30.0 through 10.20.30.255",
+   "Yes, because the first three numbers of the address match the subnet",
+   "No, because addresses above 10.20.30.100 are reserved for routers"
+  ],
+  "answer": 0,
+  "explanation": "A /25 contains 2⁷ = 128 addresses, so 10.20.30.0/25 runs from .0 to .127, and .200 falls outside it. Matching the first three numbers is the rule for a /24, not a /25."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The border firewall logs an inbound packet arriving from the internet with source address 10.1.2.3 and destination address 192.0.2.10 (the company's web server). What does this most likely indicate, and how should the firewall handle such packets?",
+  "choices": [
+   "An employee is working from home, so the packet should be allowed",
+   "The source is spoofed, because private addresses cannot legitimately come from the internet; ingress filtering should drop them",
+   "The web server is misconfigured, so it should be moved inside the network",
+   "The packet is a normal reply from the internet provider, so it should be logged and allowed"
+  ],
+  "answer": 1,
+  "explanation": "Addresses in 10.0.0.0/8 are private and are not routed on the internet, so an inbound packet claiming one is forged. Ingress filtering drops traffic whose source addresses cannot be valid on that interface."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Users at a credit union were sent to a fake banking site even though they typed the correct address. Investigators found that the credit union's DNS resolver had stored a forged record for the bank's domain. Which control most directly prevents this?",
+  "choices": [
+   "A VPN for every user so that their traffic is encrypted",
+   "A rule that blocks outbound DNS from workstations to outside servers",
+   "Longer passwords for the users' online banking accounts",
+   "DNSSEC validation, so the resolver rejects DNS answers that are not properly signed"
+  ],
+  "answer": 3,
+  "explanation": "Cache poisoning inserts forged answers; DNSSEC lets the resolver verify that answers really come from the domain's owner. Encrypting traffic or blocking outside DNS does not stop the resolver itself from accepting a forged record."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A university wants to prevent laptops that are missing security updates from joining its campus network and spreading malware. Which control fits best?",
+  "choices": [
+   "Network access control (NAC) that checks each device's health and places noncompliant devices in a restricted network until they are updated",
+   "A captive portal that requires students to accept the acceptable-use policy",
+   "A stronger Wi-Fi passphrase that is shared with all students",
+   "An IDS that alerts after a missing-patch laptop is infected"
+  ],
+  "answer": 0,
+  "explanation": "NAC evaluates devices before granting access and can quarantine those that fail checks. A passphrase or captive portal admits any device whose user knows it, regardless of patch level."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Workstations at an accounting firm normally talk only to servers, never to each other. On Tuesday night, workstation WS-12 opens remote-desktop and file-sharing connections to 18 other workstations, using a domain administrator account. What is this most likely evidence of?",
+  "choices": [
+   "A denial-of-service attack against WS-12",
+   "Lateral movement by an attacker who has gained administrator credentials",
+   "Normal peer-to-peer file sharing among employees",
+   "A scheduled backup copying files to the backup server"
+  ],
+  "answer": 1,
+  "explanation": "An unusual workstation-to-workstation pattern using privileged credentials at night shows an attacker spreading from one foothold to others. Backups go to a backup server, not to other workstations."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Only the accounting subnet 10.5.2.0/24 should be able to reach the finance database 10.5.9.20 on TCP port 1433. Which firewall rule, placed above a default-deny rule, enforces this?",
+  "choices": [
+   "Allow  source any  →  destination 10.5.9.20  TCP 1433",
+   "Allow  source 10.5.2.0/24  →  destination 10.5.9.20  any port",
+   "Allow  source 10.5.2.0/24  →  destination 10.5.9.20  TCP 1433",
+   "Allow  source 10.5.9.20  →  destination 10.5.2.0/24  TCP 1433"
+  ],
+  "answer": 2,
+  "explanation": "The rule must limit the source to the accounting subnet, the destination to the database, and the service to TCP 1433. Using \"any\" for the source or the port opens access wider than needed, and the last rule reverses the direction of the connection."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An administrator adds two rules to a firewall that uses first-match processing:\n\nRule 1: Deny  any → 10.9.0.5  TCP 22\nRule 2: Allow 10.9.1.0/24 (IT subnet) → 10.9.0.5  TCP 22\nRule 3: Deny  any → any  any\n\nIT staff now report they cannot SSH to 10.9.0.5. Which fix gives IT access while still blocking everyone else?",
+  "choices": [
+   "Move rule 3 above rule 1",
+   "Delete rule 3 so that the default deny no longer applies",
+   "Change rule 1 to allow any source on TCP 22",
+   "Swap rules 1 and 2 so that the IT allow rule is checked first"
+  ],
+  "answer": 3,
+  "explanation": "Under first-match processing, rule 1 blocks IT traffic before rule 2 is reached; putting the specific allow first fixes it, and rule 1 still blocks everyone else. Deleting the default deny or allowing any source would open the server to all."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A web-proxy log for workstation WS-31 shows the following for three days in a row (staff at this firm use only web browsers):\n\n02:00:04  POST  https://paste-share.example/upload   user-agent: curl/8.4   18 KB\n02:00:05  POST  https://paste-share.example/upload   user-agent: curl/8.4   20 KB\n02:00:05  POST  https://paste-share.example/upload   user-agent: curl/8.4   19 KB\n\nWhat is the most likely interpretation?",
+  "choices": [
+   "An automated script is uploading data from the workstation to a text-sharing site on a schedule, a sign of exfiltration",
+   "The proxy is mislabeling ordinary web page downloads as uploads",
+   "The browser is uploading crash reports to its vendor",
+   "An employee is posting code snippets while working late each night"
+  ],
+  "answer": 0,
+  "explanation": "Uploads (POST) at the same time each night, made by a command-line tool rather than a browser, to a public paste site point to automated data theft. An employee or a browser would show a browser user agent and irregular timing."
  }
 ]
