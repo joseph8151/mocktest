@@ -187,16 +187,24 @@ app.get('/gift/mine', async (c) => {
 
 /* =============================== practice mode =============================== */
 // Untimed section drills for exams the member has bought (or was given) at least once. Graded one question at a time.
+/** May practise this bank section: an entitlement for some exam drawing on that bank and section (Star Reading / Math share STAR's bank). */
+const hasBankSection = async (c, bank, section) => {
+  for (const [t, e] of Object.entries(EXAMS)) if (bankOf(t) === bank && e.sections.some((x) => x.key === section) && (await hasExam(c, t))) return true;
+  return false;
+};
 const hasExam = async (c, exam) => c.get('user').role === 'admin' || !!(await db(c).prepare('SELECT 1 FROM entitlements WHERE user_id=? AND exam_type=? AND revoked=0 LIMIT 1').bind(c.get('user').id, exam).first());
 app.get('/practice/options', async (c) => {
   const out = [];
   for (const [type, e] of Object.entries(EXAMS)) if (await hasExam(c, type)) out.push({ type, title: e.title, sections: e.sections.filter((s) => !s.manual).map((s) => ({ key: s.key, name: s.name })) });
-  const stats = (await db(c).prepare(`SELECT exam_type,section,COUNT(*) n,SUM(correct) ok FROM practice_log WHERE user_id=? GROUP BY exam_type,section`).bind(c.get('user').id).all()).results;
+  const raw = (await db(c).prepare(`SELECT exam_type,section,COUNT(*) n,SUM(correct) ok FROM practice_log WHERE user_id=? GROUP BY exam_type,section`).bind(c.get('user').id).all()).results;
+  // practice is logged under the bank's exam type: show it under every exam the student holds that draws on that bank section
+  const stats = raw.concat(out.filter((x) => bankOf(x.type) !== x.type).flatMap((x) => raw.filter((r) => r.exam_type === bankOf(x.type) && x.sections.some((s) => s.key === r.section)).map((r) => ({ ...r, exam_type: x.type }))));
   return c.json({ exams: out, stats });
 });
 app.get('/practice/questions', async (c) => {
   const { exam, section, diff } = c.req.query();
   if (!EXAMS[exam] || !(await hasExam(c, exam))) return c.json({ error: '이 시험의 이용권을 구매하면 연습할 수 있습니다.' }, 403);
+  if (!EXAMS[exam].sections.some((x) => x.key === section)) return c.json({ error: '이 시험에 없는 영역입니다.' }, 400);
   if (await rateLimited(c.env, `practice|${c.get('user').id}`, 60, 3600000)) return tooMany(c, '연습 세트는 1시간에 60번까지 받을 수 있습니다.');
   const d = Math.max(0, Math.min(5, +diff || 0));
   const { results } = await db(c).prepare(`SELECT id,section,kind,difficulty,passage,stem,image_svg,choices FROM questions
@@ -207,7 +215,7 @@ app.post('/practice/check', async (c) => {
   const u = c.get('user'), b = await c.req.json().catch(() => ({}));
   if (await rateLimited(c.env, `practicecheck|${u.id}`, 400, 86400000)) return tooMany(c, '오늘 연습 한도(400문항)를 채웠습니다.');
   const q = await db(c).prepare('SELECT * FROM questions WHERE id=? AND active=1').bind(b.questionId).first();
-  if (!q || !(await hasExam(c, q.exam_type))) return c.json({ error: 'not found' }, 404);
+  if (!q || !(await hasBankSection(c, q.exam_type, q.section))) return c.json({ error: 'not found' }, 404);
   const correct = q.kind === 'num' ? numEqual(String(b.text ?? ''), JSON.parse(q.choices)) : Number.isInteger(b.choice) && b.choice === q.answer;
   await db(c).prepare('INSERT INTO practice_log (id,user_id,question_id,exam_type,section,difficulty,correct,at) VALUES (?,?,?,?,?,?,?,?)').bind(uid(), u.id, q.id, q.exam_type, q.section, q.difficulty, correct ? 1 : 0, now()).run();
   return c.json({ correct, answer: q.kind === 'num' ? null : q.answer, accepted: q.kind === 'num' ? JSON.parse(q.choices) : null, explanation: q.explanation });

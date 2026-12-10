@@ -205,8 +205,9 @@ async function ensureCurrent(env, a, st) {
    change answers and skip; unanswered questions are recorded as omitted when the section is submitted. ===== */
 /** Questions this student already got in earlier attempts of the same exam section: new attempts avoid them while the pool allows. */
 async function seenIds(env, a, section) {
+  const fam = Object.keys(EXAMS).filter((t) => bankOf(t) === bankOf(a.exam_type)); // Star set / Reading / Math share questions: avoid repeats across them
   const { results } = await env.DB.prepare(`SELECT DISTINCT x.question_id AS id FROM answers x JOIN attempts t ON t.id=x.attempt_id
-     WHERE t.user_id=? AND t.exam_type=? AND x.section=? AND t.id!=?`).bind(a.user_id, a.exam_type, section, a.id).all();
+     WHERE t.user_id=? AND t.exam_type IN (${fam.map(() => '?').join(',')}) AND x.section=? AND t.id!=?`).bind(a.user_id, ...fam, section, a.id).all();
   return new Set(results.map((r) => r.id));
 }
 async function buildSectionSet(env, a, st) {
