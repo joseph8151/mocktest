@@ -510,11 +510,11 @@
   "stem": "The number of fish in a pond t months after stocking is modeled by P(t) = 800/(1 + 3e^(−0.4t)). At what rate, in fish per month, is the population changing at t = 5 ?",
   "choices": [
    "60.000",
-   "64.867",
    "65.722",
-   "73.798"
+   "73.798",
+   "113.798"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "The instantaneous rate is P′(5), found with a numerical derivative: about 65.722 fish per month. The value 73.798 is the average rate of change over the first 5 months."
  },
  {
@@ -852,5 +852,546 @@
   ],
   "answer": 3,
   "explanation": "f′(1.5) = 1.5 sin(2.25) − 0.5 ≈ 0.667 > 0, so f is increasing. f″(1.5) is the derivative of f′ at 1.5, ≈ -2.049 < 0, so the graph is concave down; f′ being positive says nothing about concavity."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Using a left Riemann sum with the four subintervals indicated by the table, what is the approximation of ∫₀¹² r(t) dt ?",
+  "choices": [
+   "61.7",
+   "62.4",
+   "63.0",
+   "64.3"
+  ],
+  "answer": 3,
+  "explanation": "Left sum = 2(4.2) + 3(5.0) + 4(6.1) + 3(5.5) = 64.3 liters. Multiplying every value by the same width 3 gives 62.4, but the subintervals have widths 2, 3, 4 and 3.",
+  "passage": "Water flows into a tank at a rate of r(t) liters per minute, where r is a differentiable function of time t in minutes. Selected values of r(t) are shown.\n\nt (minutes):        0     2     5     9     12\nr(t) (liters/min):  4.2   5.0   6.1   5.5   3.8"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Using a trapezoidal sum with the four subintervals indicated by the table, what is the approximation of the total amount of water, in liters, that flows into the tank from t = 0 to t = 12 ?",
+  "choices": [
+   "61.7",
+   "62.4",
+   "63.0",
+   "64.3"
+  ],
+  "answer": 2,
+  "explanation": "Trapezoidal sum = ½[2(4.2 + 5.0) + 3(5.0 + 6.1) + 4(6.1 + 5.5) + 3(5.5 + 3.8)] = 63.0 liters, the average of the left (64.3) and right (61.7) sums.",
+  "passage": "Water flows into a tank at a rate of r(t) liters per minute, where r is a differentiable function of time t in minutes. Selected values of r(t) are shown.\n\nt (minutes):        0     2     5     9     12\nr(t) (liters/min):  4.2   5.0   6.1   5.5   3.8"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Suppose that r″(t) < 0 for 0 < t < 12. Let T be the trapezoidal-sum approximation of ∫₀¹² r(t) dt using the subintervals in the table. Which of the following is true?",
+  "choices": [
+   "T is less than ∫₀¹² r(t) dt, because the graph of r is concave down.",
+   "T is greater than ∫₀¹² r(t) dt, because the graph of r is concave down.",
+   "T is less than ∫₀¹² r(t) dt, because r is decreasing on part of the interval.",
+   "T equals ∫₀¹² r(t) dt, because trapezoids are exact for differentiable functions."
+  ],
+  "answer": 0,
+  "explanation": "When a graph is concave down, each chord lies below the curve, so each trapezoid misses some area and T underestimates the integral. Whether r increases or decreases does not decide the direction of the error for trapezoids.",
+  "passage": "Water flows into a tank at a rate of r(t) liters per minute, where r is a differentiable function of time t in minutes. Selected values of r(t) are shown.\n\nt (minutes):        0     2     5     9     12\nr(t) (liters/min):  4.2   5.0   6.1   5.5   3.8"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "To the nearest thousandth, how many cubic yards of sand are on the beach at time t = 8 ?",
+  "choices": [
+   "46.855",
+   "194.139",
+   "246.855",
+   "333.229"
+  ],
+  "answer": 2,
+  "explanation": "Amount = 200 + ∫₀⁸ (S(t) − R(t)) dt ≈ 246.855 cubic yards. Leaving out the initial 200 gives only the net change, 46.855.",
+  "passage": "Sand is added to a beach at a rate modeled by S(t) = 15 + 4 sin(t/2) cubic yards per hour, and erosion removes sand at a rate modeled by R(t) = 2 + 3t^0.8 cubic yards per hour, for 0 ≤ t ≤ 8 hours. At time t = 0 the beach holds 200 cubic yards of sand."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "What is the maximum amount of sand, in cubic yards, on the beach for 0 ≤ t ≤ 8 ?",
+  "choices": [
+   "6.269",
+   "246.855",
+   "252.123",
+   "310.036"
+  ],
+  "answer": 2,
+  "explanation": "The amount is greatest where S(t) − R(t) changes from positive to negative, at t ≈ 6.269. Then 200 + ∫₀^6.269 (S − R) dt ≈ 252.123, which exceeds the endpoint values 200 and 246.855.",
+  "passage": "Sand is added to a beach at a rate modeled by S(t) = 15 + 4 sin(t/2) cubic yards per hour, and erosion removes sand at a rate modeled by R(t) = 2 + 3t^0.8 cubic yards per hour, for 0 ≤ t ≤ 8 hours. At time t = 0 the beach holds 200 cubic yards of sand."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "At time t = 4, is the amount of sand on the beach increasing or decreasing, and at what rate?",
+  "choices": [
+   "Decreasing at 7.543 cubic yards per hour",
+   "Increasing at 18.637 cubic yards per hour",
+   "Decreasing at 11.094 cubic yards per hour",
+   "Increasing at 7.543 cubic yards per hour"
+  ],
+  "answer": 3,
+  "explanation": "The rate of change of the amount is S(4) − R(4) ≈ 18.637 − 11.094 = 7.543 > 0, so the amount is increasing. Looking at S(4) or R(4) alone ignores the other process.",
+  "passage": "Sand is added to a beach at a rate modeled by S(t) = 15 + 4 sin(t/2) cubic yards per hour, and erosion removes sand at a rate modeled by R(t) = 2 + 3t^0.8 cubic yards per hour, for 0 ≤ t ≤ 8 hours. At time t = 0 the beach holds 200 cubic yards of sand."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the value of ∫₀² √(1 + x³) dx ?",
+  "choices": [
+   "2.828",
+   "3.000",
+   "3.241",
+   "4.000"
+  ],
+  "answer": 2,
+  "explanation": "A calculator's numerical integration gives ∫₀² √(1 + x³) dx ≈ 3.241. The value 4.000 is the trapezoid estimate with one interval, ½·2·(1 + 3), which overestimates."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let F(x) = ∫₀ˣ cos(t²) dt. What is F′(1.5) ?",
+  "choices": [
+   "-2.334",
+   "-0.628",
+   "0.778",
+   "0.899"
+  ],
+  "answer": 1,
+  "explanation": "By the Fundamental Theorem of Calculus F′(x) = cos(x²), so F′(1.5) = cos 2.25 ≈ −0.628. The value 0.899 is F(1.5), the accumulated value, not its rate of change."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let g(x) = ∫₂ˣ (t² − 3)/(t + 1) dt. What is g(5) ?",
+  "choices": [
+   "3.333",
+   "3.667",
+   "3.916",
+   "6.114"
+  ],
+  "answer": 3,
+  "explanation": "g(5) = ∫₂⁵ (t² − 3)/(t + 1) dt ≈ 6.114 by numerical integration. The value 3.667 is the integrand at t = 5, which is g′(5)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the midpoint Riemann sum approximation of ∫₀⁶ ln(1 + x²) dx using three subintervals of equal length?",
+  "choices": [
+   "6.254",
+   "8.885",
+   "12.508",
+   "16.107"
+  ],
+  "answer": 2,
+  "explanation": "Each subinterval has width 2 and midpoints 1, 3 and 5, so the sum is 2[ln 2 + ln 10 + ln 26] ≈ 12.508. Using left endpoints 0, 2, 4 gives 8.885."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let G(x) = ∫₁^(x²) ln(1 + t) dt. What is G′(1.2) ?",
+  "choices": [
+   "0.788",
+   "0.892",
+   "1.892",
+   "2.141"
+  ],
+  "answer": 3,
+  "explanation": "By the Fundamental Theorem and the chain rule, G′(x) = ln(1 + x²)·2x, so G′(1.2) = 2.4·ln 2.44 ≈ 2.141. Forgetting the factor 2x gives 0.892."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "A function f satisfies f(2) = 5 and f′(x) = √(x³ + 1). What is f(4) ?",
+  "choices": [
+   "8.062",
+   "10.742",
+   "15.742",
+   "21.125"
+  ],
+  "answer": 2,
+  "explanation": "f(4) = f(2) + ∫₂⁴ f′(x) dx = 5 + 10.742 ≈ 15.742. Leaving out f(2) = 5 gives only the change in f."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Which of the following is the value of lim n→∞ Σₖ₌₁ⁿ √(1 + 3k/n)·(3/n) ?",
+  "choices": [
+   "1.556",
+   "3.464",
+   "4.667",
+   "14.000"
+  ],
+  "answer": 2,
+  "explanation": "The sum is a right Riemann sum with Δx = 3/n and xₖ = 1 + 3k/n on [1, 4], so the limit is ∫₁⁴ √x dx = 14/3 ≈ 4.667. Reading the interval as [0, 3] gives ∫₀³ √x dx ≈ 3.464."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "For what value of k is ∫₀ᵏ e^(0.2x) dx = 10 ?",
+  "choices": [
+   "3.466",
+   "5.493",
+   "11.989",
+   "19.659"
+  ],
+  "answer": 1,
+  "explanation": "∫₀ᵏ e^(0.2x) dx = 5(e^(0.2k) − 1) = 10, so e^(0.2k) = 3 and k = 5 ln 3 ≈ 5.493. Forgetting to subtract the value at 0 (5e^(0.2k) = 10) gives 5 ln 2 ≈ 3.466."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let F(x) = ∫₀ˣ (e^(−t) − 0.3) dt for x ≥ 0. What is the maximum value of F ?",
+  "choices": [
+   "0.300",
+   "0.339",
+   "0.700",
+   "1.204"
+  ],
+  "answer": 1,
+  "explanation": "F′(x) = e^(−x) − 0.3 changes from positive to negative at x = ln(10/3) ≈ 1.204, so the maximum is F(1.204) = 1 − 0.3 − 0.3(1.204) ≈ 0.339. The value 0.7 omits the −0.3t part of the integral."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "For what value of k > 1 is ∫₁ᵏ ln x dx = 2 ?",
+  "choices": [
+   "2.346",
+   "2.718",
+   "3.591",
+   "7.389"
+  ],
+  "answer": 2,
+  "explanation": "Graph y = ∫₁ˣ ln t dt (or use the antiderivative x ln x − x) and intersect with y = 2: k ln k − k + 1 = 2 gives k ≈ 3.591. Setting ln k = 2 (so k = e² ≈ 7.389) confuses the integrand with the integral."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Water leaks from a pipe at a rate of R(t) = 30 + 10 sin(t²/10) gallons per hour, where t is measured in hours. Starting at t = 0, after how many hours will a total of 200 gallons have leaked?",
+  "choices": [
+   "5.000",
+   "5.726",
+   "6.667",
+   "7.668"
+  ],
+  "answer": 1,
+  "explanation": "Solve ∫₀ᵀ R(t) dt = 200 by graphing the accumulation function and y = 200, giving T ≈ 5.726 hours. Using 200/30 ≈ 6.667 assumes a constant rate of 30, ignoring the sine term."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let H(x) = x·∫₀ˣ e^(−t²) dt. What is H′(1) ?",
+  "choices": [
+   "0.368",
+   "0.736",
+   "0.747",
+   "1.115"
+  ],
+  "answer": 3,
+  "explanation": "By the product rule and the Fundamental Theorem, H′(x) = ∫₀ˣ e^(−t²) dt + x·e^(−x²). At x = 1: ≈ 0.747 + 0.368 = 1.115. Applying only the Fundamental Theorem gives x·e^(−x²) = 0.368."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "A population grows at a rate proportional to its size. The population is 500 at t = 0 and 740 at t = 4 years. To the nearest whole number, what is the population at t = 10 years?",
+  "choices": [
+   "1100",
+   "1332",
+   "1660",
+   "1972"
+  ],
+  "answer": 1,
+  "explanation": "dP/dt = kP gives P = 500e^(kt) with e^(4k) = 1.48, so P(10) = 500(1.48)^(2.5) ≈ 1332. Assuming a constant increase of 60 per year gives 1100, a linear model."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The temperature T of a metal rod, in degrees Celsius, satisfies dT/dt = −0.05(T − 21), where t is in minutes, and T(0) = 90. What is T(15) ?",
+  "choices": [
+   "32.593",
+   "38.250",
+   "42.513",
+   "53.593"
+  ],
+  "answer": 3,
+  "explanation": "The solution is T = 21 + 69e^(−0.05t), so T(15) = 21 + 69e^(−0.75) ≈ 53.593. Writing T = 90e^(−0.05t) ignores that the temperature approaches 21, not 0."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The amount y of a substance satisfies dy/dt = 0.06y with y(0) = 250, where t is in hours. At what time t is y = 1000 ?",
+  "choices": [
+   "23.105",
+   "50.000",
+   "110.335",
+   "115.129"
+  ],
+  "answer": 0,
+  "explanation": "y = 250e^(0.06t), so e^(0.06t) = 4 and t = (ln 4)/0.06 ≈ 23.105 hours. Using the initial rate 15 per hour as constant gives 50, which ignores that the rate grows with y."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let y = f(x) be the solution to dy/dx = y²·cos x with f(0) = 0.5. What is f(1.2) ?",
+  "choices": [
+   "0.341",
+   "0.936",
+   "1.270",
+   "1.432"
+  ],
+  "answer": 1,
+  "explanation": "Separating, −1/y = sin x + C; f(0) = 0.5 gives C = −2, so y = 1/(2 − sin x) and f(1.2) ≈ 0.936. Losing the negative sign from ∫ y⁻² dy gives 1/(2 + sin x) ≈ 0.341."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let y = f(x) be the solution to dy/dx = (x + 1)/y with f(0) = 2. What is f(2) ?",
+  "choices": [
+   "2.828",
+   "3.162",
+   "3.464",
+   "6.000"
+  ],
+  "answer": 2,
+  "explanation": "Separating, y²/2 = x²/2 + x + C, and f(0) = 2 gives C = 2, so y² = x² + 2x + 4 and f(2) = √12 ≈ 3.464. Omitting the constant gives √8 ≈ 2.828; not doubling it gives √10 ≈ 3.162."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let y = f(x) be the solution to dy/dx = xy with f(0) = 3. What is f(1.5) ?",
+  "choices": [
+   "4.125",
+   "6.080",
+   "9.241",
+   "28.463"
+  ],
+  "answer": 2,
+  "explanation": "Separating gives ln|y| = x²/2 + C, so y = 3e^(x²/2) and f(1.5) = 3e^1.125 ≈ 9.241. Adding the constant as eˣ²/² + 3 instead of multiplying gives 6.080."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "A student's typing speed y, in words per minute, after t weeks of practice satisfies dy/dt = k(30 − y), where k is a positive constant. If y(0) = 5 and y(2) = 12, what is y(6) ?",
+  "choices": [
+   "9.331",
+   "20.669",
+   "26.000",
+   "26.517"
+  ],
+  "answer": 1,
+  "explanation": "The solution is 30 − y = 25e^(−kt). From y(2) = 12, e^(−2k) = 18/25, so y(6) = 30 − 25(18/25)³ ≈ 20.669. A constant gain of 3.5 per week would give 26.000, but the rate shrinks as y approaches 30."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let y = f(x) be the solution to dy/dx = (1 + y²)cos x with f(0) = 1. What is f(0.5) ?",
+  "choices": [
+   "1.479",
+   "1.520",
+   "3.166",
+   "10.914"
+  ],
+  "answer": 2,
+  "explanation": "Separating, arctan y = sin x + C, and f(0) = 1 gives C = π/4. So f(x) = tan(sin x + π/4) and f(0.5) ≈ 3.166. Adding the initial value outside the tangent, tan(sin x) + 1, misplaces the constant."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "The balance B, in dollars, of an account satisfies dB/dt = 0.04B − 30, where t is in years, and B(0) = 1000. At what time t is the balance 1500 dollars?",
+  "choices": [
+   "10.137",
+   "17.329",
+   "27.465",
+   "50.000"
+  ],
+  "answer": 2,
+  "explanation": "Write dB/dt = 0.04(B − 750), so B − 750 = 250e^(0.04t). Setting B = 1500 gives e^(0.04t) = 3 and t = 25 ln 3 ≈ 27.465 years. Ignoring the withdrawals (B = 1000e^(0.04t)) gives 10.137."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the average value of f(x) = √x·e^(−x/4) on the interval [0, 8] ?",
+  "choices": [
+   "0.048",
+   "0.191",
+   "0.655",
+   "5.236"
+  ],
+  "answer": 2,
+  "explanation": "Average value = (1/8)∫₀⁸ √x·e^(−x/4) dx ≈ 5.236/8 ≈ 0.655. Forgetting to divide by the length of the interval gives 5.236."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "A particle moves along the x-axis with velocity v(t) = 2t·e^(−t/2). At time t = 0 the particle is at x = 3. What is the position of the particle at t = 5 ?",
+  "choices": [
+   "0.821",
+   "3.821",
+   "5.702",
+   "8.702"
+  ],
+  "answer": 3,
+  "explanation": "x(5) = x(0) + ∫₀⁵ v(t) dt = 3 + 5.702 ≈ 8.702. The value 5.702 is only the displacement."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Visitors enter a museum at a rate of E(t) = 120 + 80 sin(πt/6) people per hour, where t is the number of hours after 9 a.m. To the nearest whole number, how many people enter the museum between 10 a.m. and 1 p.m.?",
+  "choices": [
+   "304",
+   "480",
+   "569",
+   "709"
+  ],
+  "answer": 2,
+  "explanation": "10 a.m. and 1 p.m. correspond to t = 1 and t = 4, so the number is ∫₁⁴ E(t) dt ≈ 569. Using t = 10 to t = 13 treats t as clock time instead of hours after 9 a.m."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the area of the region bounded by the graph of y = ln(x + 1), the x-axis, and the line x = 3 ?",
+  "choices": [
+   "1.386",
+   "2.079",
+   "2.545",
+   "4.159"
+  ],
+  "answer": 2,
+  "explanation": "The region lies above the x-axis on [0, 3], so the area is ∫₀³ ln(x + 1) dx ≈ 2.545. The value 3 ln 4 ≈ 4.159 is the rectangle of height ln 4 and width 3, which overestimates."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "A particle moves along a line with velocity v(t) = t·cos t for 0 ≤ t ≤ 4. What is the total distance traveled by the particle over this interval?",
+  "choices": [
+   "-4.681",
+   "0.571",
+   "4.681",
+   "5.822"
+  ],
+  "answer": 3,
+  "explanation": "Total distance is ∫₀⁴ |t·cos t| dt ≈ 5.822 (v changes sign at π/2 and 3π/2). ∫₀⁴ v(t) dt ≈ -4.681 is the displacement, in which motion in opposite directions cancels."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the area of R ?",
+  "choices": [
+   "2.658",
+   "5.966",
+   "6.745",
+   "10.667"
+  ],
+  "answer": 2,
+  "explanation": "The curves intersect at x ≈ -1.901 and x ≈ 1.407. The area is ∫ (4 − x² − e^(x/2)) dx between these values ≈ 6.745. Integrating from −2 to 2 uses the zeros of 4 − x² instead of the intersection points.",
+  "passage": "Let R be the region in the first and second quadrants enclosed by the graphs of y = 4 − x² and y = e^(x/2)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "What is the volume of the solid generated when R is revolved about the x-axis?",
+  "choices": [
+   "21.190",
+   "29.315",
+   "51.824",
+   "92.094"
+  ],
+  "answer": 3,
+  "explanation": "Washers: V = π∫[(4 − x²)² − (e^(x/2))²] dx from x ≈ -1.901 to 1.407, which is ≈ 92.094. Squaring the difference (4 − x² − e^(x/2))² instead of subtracting the squares gives 51.824.",
+  "passage": "Let R be the region in the first and second quadrants enclosed by the graphs of y = 4 − x² and y = e^(x/2)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "What is the volume of the solid generated when R is revolved about the horizontal line y = −1 ?",
+  "choices": [
+   "49.714",
+   "92.094",
+   "113.285",
+   "134.475"
+  ],
+  "answer": 3,
+  "explanation": "The radii are measured from y = −1: outer radius (4 − x²) + 1 and inner radius e^(x/2) + 1. So V = π∫[(5 − x²)² − (e^(x/2) + 1)²] dx ≈ 134.475. Subtracting 1 from each radius measures distances from y = 1 instead.",
+  "passage": "Let R be the region in the first and second quadrants enclosed by the graphs of y = 4 − x² and y = e^(x/2)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The base of a solid is the region bounded by y = sin x and the x-axis for 0 ≤ x ≤ π. Cross sections perpendicular to the x-axis are semicircles whose diameters lie in the base. What is the volume of the solid?",
+  "choices": [
+   "0.617",
+   "1.234",
+   "1.571",
+   "2.467"
+  ],
+  "answer": 0,
+  "explanation": "A semicircle with diameter sin x has area (π/8)sin²x, so V = ∫₀^π (π/8)sin²x dx = π²/16 ≈ 0.617. Using sin x as the radius gives (π/2)∫ sin²x dx = π²/4 ≈ 2.467."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "What is the area of the region enclosed by the graphs of y = ln x and y = (x − 2)² ?",
+  "choices": [
+   "0.629",
+   "0.822",
+   "1.284",
+   "2.100"
+  ],
+  "answer": 1,
+  "explanation": "The graphs intersect at x ≈ 1.412 and x ≈ 3.057, with ln x on top between them. The area is ∫ (ln x − (x − 2)²) dx over that interval ≈ 0.822. Using the convenient bounds 1 and 3 instead of the intersections gives 0.629."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A particle moves along the x-axis with velocity v(t) = t·sin t − 1 for 0 ≤ t ≤ 6, and x(0) = 2. What is the least x-coordinate (leftmost position) of the particle during this time interval?",
+  "choices": [
+   "-12.040",
+   "-10.040",
+   "1.292",
+   "2.174"
+  ],
+  "answer": 1,
+  "explanation": "The particle moves left when v < 0. v changes sign at t ≈ 1.114 and t ≈ 2.773. Comparing x(1.114) ≈ 1.292 with x(6) ≈ -10.040 shows the leftmost position occurs at the endpoint t = 6, not at the first turning point."
  }
 ]
