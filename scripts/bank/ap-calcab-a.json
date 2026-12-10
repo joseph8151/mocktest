@@ -416,11 +416,11 @@
   "stem": "Water is pumped into a tank. The amount of water in the tank, W(t) liters, at time t minutes is a differentiable function, and selected values are shown below.\nt (minutes):   0    3    8    12\nW(t) (liters): 40   49   69   75\nUsing the data in the table, what is the best estimate of W′(5)?",
   "choices": [
    "1.5 liters per minute",
-   "4 liters per minute",
    "3 liters per minute",
+   "4 liters per minute",
    "20 liters per minute"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "t = 5 lies between the data points t = 3 and t = 8, so W′(5) ≈ (69 − 49)/(8 − 3) = 4 liters per minute. The value 20 is the change in water, not the rate of change."
  },
  {
@@ -558,11 +558,11 @@
   "stem": "If f(x) = sin(3x²), which of the following is f′(x)?",
   "choices": [
    "cos(3x²)",
-   "6x cos(6x)",
    "6x cos(3x²)",
+   "6x cos(6x)",
    "−6x cos(3x²)"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "The derivative of the outer sine is cosine evaluated at the same inner function, multiplied by the derivative of the inner function 3x², which is 6x. The inner function itself stays 3x² inside the cosine."
  },
  {
@@ -902,8 +902,8 @@
   "choices": [
    "5/12 feet per second",
    "5/6 feet per second",
-   "24/5 feet per second",
-   "2 feet per second"
+   "2 feet per second",
+   "24/5 feet per second"
   ],
   "answer": 1,
   "explanation": "With x² + y² = 169, 2x·dx/dt + 2y·dy/dt = 0. When x = 5, y = 12, so 5(2) + 12·dy/dt = 0 and dy/dt = −5/6; the top slides down at 5/6 ft/s. Inverting the ratio of the legs gives 24/5."
@@ -928,12 +928,12 @@
   "difficulty": 3,
   "stem": "A person 6 feet tall walks directly away from a 15-foot-tall streetlight at 3 feet per second. At what rate is the tip of the person's shadow moving away from the base of the streetlight?",
   "choices": [
-   "15/2 feet per second",
-   "5 feet per second",
    "2 feet per second",
-   "3 feet per second"
+   "3 feet per second",
+   "5 feet per second",
+   "15/2 feet per second"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "If x is the person's distance from the light and s the shadow length, similar triangles give s/6 = (x + s)/15, so s = 2x/3. The tip is at x + s = 5x/3, which changes at (5/3)(3) = 5 ft/s; 2 ft/s is the rate the shadow lengthens."
  },
  {
@@ -1012,12 +1012,12 @@
   "difficulty": 1,
   "stem": "A point moves along the curve y = x² so that its x-coordinate increases at a constant rate of 3 units per second. How fast is the y-coordinate changing when x = 2?",
   "choices": [
-   "12 units per second",
    "3 units per second",
    "4 units per second",
-   "6 units per second"
+   "6 units per second",
+   "12 units per second"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "dy/dt = 2x·dx/dt = 2(2)(3) = 12 units per second. The value 4 is dy/dx at x = 2, which still must be multiplied by dx/dt."
  },
  {
@@ -1042,12 +1042,12 @@
   "difficulty": 1,
   "stem": "At which times does the particle change direction?",
   "choices": [
+   "t = 1 and t = 5",
    "t = 2 and t = 4",
    "t = 1 only",
-   "t = 3 only",
-   "t = 1 and t = 5"
+   "t = 3 only"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "The particle changes direction where v(t) changes sign: from positive to negative at t = 1 and from negative to positive at t = 5. At t = 2 and t = 4 the velocity graph has corners, which change the acceleration, not the direction.",
   "passage": "A particle moves along a straight line. The graph of its velocity v(t), for 0 ≤ t ≤ 6, consists of three line segments, as shown.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"54.3\" y1=\"190.0\" x2=\"54.3\" y2=\"22.0\"/><line x1=\"94.8\" y1=\"190.0\" x2=\"94.8\" y2=\"22.0\"/><line x1=\"135.4\" y1=\"190.0\" x2=\"135.4\" y2=\"22.0\"/><line x1=\"176.0\" y1=\"190.0\" x2=\"176.0\" y2=\"22.0\"/><line x1=\"216.5\" y1=\"190.0\" x2=\"216.5\" y2=\"22.0\"/><line x1=\"257.1\" y1=\"190.0\" x2=\"257.1\" y2=\"22.0\"/><line x1=\"297.7\" y1=\"190.0\" x2=\"297.7\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"190.0\" x2=\"322.0\" y2=\"190.0\"/><line x1=\"34.0\" y1=\"162.0\" x2=\"322.0\" y2=\"162.0\"/><line x1=\"34.0\" y1=\"134.0\" x2=\"322.0\" y2=\"134.0\"/><line x1=\"34.0\" y1=\"106.0\" x2=\"322.0\" y2=\"106.0\"/><line x1=\"34.0\" y1=\"78.0\" x2=\"322.0\" y2=\"78.0\"/><line x1=\"34.0\" y1=\"50.0\" x2=\"322.0\" y2=\"50.0\"/><line x1=\"34.0\" y1=\"22.0\" x2=\"322.0\" y2=\"22.0\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"106.0\" x2=\"330.0\" y2=\"106.0\"/><polygon points=\"334.0,106.0 326.0,102.0 326.0,110.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"54.3\" y1=\"190.0\" x2=\"54.3\" y2=\"14.0\"/><polygon points=\"54.3,10.0 50.3,18.0 58.3,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"94.8\" y=\"122.0\" text-anchor=\"middle\">1</text><text x=\"135.4\" y=\"122.0\" text-anchor=\"middle\">2</text><text x=\"176.0\" y=\"122.0\" text-anchor=\"middle\">3</text><text x=\"216.5\" y=\"122.0\" text-anchor=\"middle\">4</text><text x=\"257.1\" y=\"122.0\" text-anchor=\"middle\">5</text><text x=\"297.7\" y=\"122.0\" text-anchor=\"middle\">6</text><text x=\"49.3\" y=\"195.0\" text-anchor=\"end\">-3</text><text x=\"49.3\" y=\"167.0\" text-anchor=\"end\">-2</text><text x=\"49.3\" y=\"139.0\" text-anchor=\"end\">-1</text><text x=\"49.3\" y=\"83.0\" text-anchor=\"end\">1</text><text x=\"49.3\" y=\"55.0\" text-anchor=\"end\">2</text><text x=\"49.3\" y=\"27.0\" text-anchor=\"end\">3</text><text x=\"49.3\" y=\"122.0\" text-anchor=\"end\">O</text><text x=\"332.0\" y=\"98.0\" font-style=\"italic\">t</text><text x=\"62.3\" y=\"20.0\" font-style=\"italic\">v</text></g><polyline points=\"54.3,50.0 135.4,162.0 216.5,162.0 297.7,50.0\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"54.3\" cy=\"50.0\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"297.7\" cy=\"50.0\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"269.3\" y=\"38.8\" text-anchor=\"end\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">v(t)</text></svg>"
@@ -1086,12 +1086,12 @@
   "difficulty": 2,
   "stem": "An airplane flies horizontally at a constant altitude of 3 miles and a speed of 400 miles per hour, passing directly over a radar station. At the moment when the straight-line distance from the station to the plane is 5 miles, how fast is that distance increasing?",
   "choices": [
-   "320 miles per hour",
    "240 miles per hour",
+   "320 miles per hour",
    "400 miles per hour",
    "500 miles per hour"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "With horizontal distance x and D² = x² + 9, D·dD/dt = x·dx/dt. When D = 5, x = 4, so dD/dt = (4/5)(400) = 320 mph. Using the ratio 3/5 gives 240."
  },
  {
@@ -1142,12 +1142,12 @@
   "difficulty": 1,
   "stem": "At which value(s) of x in the open interval (−3, 5) does f have a relative maximum?",
   "choices": [
+   "x = 1 only",
    "x = −1 only",
    "x = −2 and x = 3",
-   "x = 1 and x = 4",
-   "x = 1 only"
+   "x = 1 and x = 4"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "f has a relative maximum where f′ changes from positive to negative, which happens only at x = 1. At x = −1 the graph of f′ has its highest point, which marks an inflection point of f, not a maximum of f.",
   "passage": "The function f is differentiable on the closed interval [−3, 5]. The graph of f′, the derivative of f, consists of four line segments, as shown.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"51.1\" y1=\"190.0\" x2=\"51.1\" y2=\"22.0\"/><line x1=\"85.3\" y1=\"190.0\" x2=\"85.3\" y2=\"22.0\"/><line x1=\"119.6\" y1=\"190.0\" x2=\"119.6\" y2=\"22.0\"/><line x1=\"153.8\" y1=\"190.0\" x2=\"153.8\" y2=\"22.0\"/><line x1=\"188.0\" y1=\"190.0\" x2=\"188.0\" y2=\"22.0\"/><line x1=\"222.2\" y1=\"190.0\" x2=\"222.2\" y2=\"22.0\"/><line x1=\"256.4\" y1=\"190.0\" x2=\"256.4\" y2=\"22.0\"/><line x1=\"290.7\" y1=\"190.0\" x2=\"290.7\" y2=\"22.0\"/><line x1=\"324.9\" y1=\"190.0\" x2=\"324.9\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"173.2\" x2=\"342.0\" y2=\"173.2\"/><line x1=\"34.0\" y1=\"139.6\" x2=\"342.0\" y2=\"139.6\"/><line x1=\"34.0\" y1=\"106.0\" x2=\"342.0\" y2=\"106.0\"/><line x1=\"34.0\" y1=\"72.4\" x2=\"342.0\" y2=\"72.4\"/><line x1=\"34.0\" y1=\"38.8\" x2=\"342.0\" y2=\"38.8\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"106.0\" x2=\"350.0\" y2=\"106.0\"/><polygon points=\"354.0,106.0 346.0,102.0 346.0,110.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"153.8\" y1=\"190.0\" x2=\"153.8\" y2=\"14.0\"/><polygon points=\"153.8,10.0 149.8,18.0 157.8,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"51.1\" y=\"122.0\" text-anchor=\"middle\">-3</text><text x=\"85.3\" y=\"122.0\" text-anchor=\"middle\">-2</text><text x=\"119.6\" y=\"122.0\" text-anchor=\"middle\">-1</text><text x=\"188.0\" y=\"122.0\" text-anchor=\"middle\">1</text><text x=\"222.2\" y=\"122.0\" text-anchor=\"middle\">2</text><text x=\"256.4\" y=\"122.0\" text-anchor=\"middle\">3</text><text x=\"290.7\" y=\"122.0\" text-anchor=\"middle\">4</text><text x=\"324.9\" y=\"122.0\" text-anchor=\"middle\">5</text><text x=\"148.8\" y=\"178.2\" text-anchor=\"end\">-2</text><text x=\"148.8\" y=\"144.6\" text-anchor=\"end\">-1</text><text x=\"148.8\" y=\"77.4\" text-anchor=\"end\">1</text><text x=\"148.8\" y=\"43.8\" text-anchor=\"end\">2</text><text x=\"148.8\" y=\"122.0\" text-anchor=\"end\">O</text><text x=\"352.0\" y=\"98.0\" font-style=\"italic\">x</text><text x=\"161.8\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"51.1,173.2 119.6,38.8 222.2,139.6 290.7,72.4 324.9,72.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"51.1\" cy=\"173.2\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"324.9\" cy=\"72.4\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"235.9\" y=\"43.8\" text-anchor=\"start\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f′(x)</text></svg>"
@@ -1260,12 +1260,12 @@
   "difficulty": 2,
   "stem": "On which intervals is f(x) = x²eˣ increasing?",
   "choices": [
-   "x < −2 and x > 0",
    "−2 < x < 0",
    "x > 0 only",
-   "x > −2 only"
+   "x > −2 only",
+   "x < −2 and x > 0"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "f′(x) = 2xeˣ + x²eˣ = xeˣ(x + 2). Since eˣ > 0, f′ > 0 when x(x + 2) > 0, that is, for x < −2 or x > 0."
  },
  {
@@ -1372,12 +1372,12 @@
   "difficulty": 1,
   "stem": "The derivative of a function g is g′(x) = (x² − 9)/(x² + 1). On which interval is g decreasing?",
   "choices": [
+   "−3 < x < 3",
    "x < −3 and x > 3",
    "−1 < x < 1",
-   "x > 3 only",
-   "−3 < x < 3"
+   "x > 3 only"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Since x² + 1 > 0, g′ has the sign of x² − 9, which is negative for −3 < x < 3. That is where g decreases."
  },
  {
@@ -1473,10 +1473,10 @@
   "choices": [
    "The graph of f has a point of inflection at x = 3.",
    "f has a relative minimum at x = 1 and a relative maximum at x = 5.",
-   "f has a relative maximum at x = 1 and a relative minimum at x = 5.",
-   "f is increasing at x = 3."
+   "f is increasing at x = 3.",
+   "f has a relative maximum at x = 1 and a relative minimum at x = 5."
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "By the Second Derivative Test, f′(1) = 0 with f″(1) < 0 gives a relative maximum, and f′(5) = 0 with f″(5) > 0 gives a relative minimum. f″(3) = 0 alone does not guarantee a change in concavity, and f′(3) < 0 means f is decreasing at x = 3."
  },
  {
