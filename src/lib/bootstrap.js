@@ -21,6 +21,7 @@ import m16 from '../../migrations/0016_validity_90.sql';
 import m18 from '../../migrations/0018_kangaroo_skku.sql';
 import m19 from '../../migrations/0019_star_split.sql';
 import m20 from '../../migrations/0020_skku_high.sql';
+import m21 from '../../migrations/0021_ap.sql';
 import manifest from '../../seed/manifest.json'; // small: version + products. The question bank itself is a private static file.
 
 // [name, sql, a table that exists once this migration has been applied]
@@ -37,7 +38,7 @@ const statements = (sql) => {
 };
 
 // One-time data updates, applied AFTER seeding (so a fresh database is not left with only these rows).
-const DATA_FIXES = [['0004_prices', m4], ['0005_admin_and_kcp', m5], ['0006_new_exams', m6], ['0007_integrity', m7], ['0008_security_features', m8], ['0009_records', m9], ['0010_family_and_more', m10], ['0011_kr_tests', m11], ['0012_ai_grading', m12], ['0013_contact', m13], ['0014_listening_audio', m14], ['0015_toeic_bridge', m15], ['0016_validity_90', m16], ['0017_new_exams_2612', m17], ['0018_kangaroo_skku', m18], ['0019_star_split', m19], ['0020_skku_high', m20]];
+const DATA_FIXES = [['0004_prices', m4], ['0005_admin_and_kcp', m5], ['0006_new_exams', m6], ['0007_integrity', m7], ['0008_security_features', m8], ['0009_records', m9], ['0010_family_and_more', m10], ['0011_kr_tests', m11], ['0012_ai_grading', m12], ['0013_contact', m13], ['0014_listening_audio', m14], ['0015_toeic_bridge', m15], ['0016_validity_90', m16], ['0017_new_exams_2612', m17], ['0018_kangaroo_skku', m18], ['0019_star_split', m19], ['0020_skku_high', m20], ['0021_ap', m21]];
 
 let ready = null, syncing = null;
 /**

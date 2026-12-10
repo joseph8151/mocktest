@@ -1,0 +1,795 @@
+[
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "passage": "A small credit union keeps the risk register below. Likelihood (L) and impact (I) are each rated from 1 (lowest) to 5 (highest). Risk score = L × I. Scores of 15 or more are rated High, 8–14 Medium, and 7 or less Low.\n\nID | Risk | L | I\nR1 | Ransomware encrypts the shared file server | 4 | 5\nR2 | Unencrypted laptop with member records is lost | 3 | 4\nR3 | Public website is defaced | 3 | 2\nR4 | Insider deletes payroll records | 2 | 5\nR5 | Power outage takes the server room offline | 2 | 3\nR6 | Phishing email steals staff credentials | 5 | 3",
+  "stem": "Which risks in the register are rated High?",
+  "choices": [
+   "R1, R4, and R6",
+   "R1 only",
+   "R1, R2, and R6",
+   "R1 and R6 only"
+  ],
+  "answer": 3,
+  "explanation": "R1 scores 4 × 5 = 20 and R6 scores 5 × 3 = 15; both meet the threshold of 15. R4 has the maximum impact but scores only 2 × 5 = 10, which is Medium."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A small credit union keeps the risk register below. Likelihood (L) and impact (I) are each rated from 1 (lowest) to 5 (highest). Risk score = L × I. Scores of 15 or more are rated High, 8–14 Medium, and 7 or less Low.\n\nID | Risk | L | I\nR1 | Ransomware encrypts the shared file server | 4 | 5\nR2 | Unencrypted laptop with member records is lost | 3 | 4\nR3 | Public website is defaced | 3 | 2\nR4 | Insider deletes payroll records | 2 | 5\nR5 | Power outage takes the server room offline | 2 | 3\nR6 | Phishing email steals staff credentials | 5 | 3",
+  "stem": "The credit union requires full-disk encryption on every laptop. Analysts decide that a lost laptop is just as likely as before, but its impact drops to 1 because the data cannot be read. What is the residual risk score for R2?",
+  "choices": [
+   "3",
+   "4",
+   "9",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Encryption changes the impact, not how often laptops are lost, so the residual score is 3 × 1 = 3. A score of 4 comes from wrongly lowering likelihood instead of impact."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A small credit union keeps the risk register below. Likelihood (L) and impact (I) are each rated from 1 (lowest) to 5 (highest). Risk score = L × I. Scores of 15 or more are rated High, 8–14 Medium, and 7 or less Low.\n\nID | Risk | L | I\nR1 | Ransomware encrypts the shared file server | 4 | 5\nR2 | Unencrypted laptop with member records is lost | 3 | 4\nR3 | Public website is defaced | 3 | 2\nR4 | Insider deletes payroll records | 2 | 5\nR5 | Power outage takes the server room offline | 2 | 3\nR6 | Phishing email steals staff credentials | 5 | 3",
+  "stem": "A manager proposes funding controls only for risks rated High and ignoring all others. Which concern about this plan is best supported by the register?",
+  "choices": [
+   "R6 is rated High only because phishing is common, so its score overstates its importance.",
+   "R1 and R2 involve different assets, so their scores cannot be compared on the same scale.",
+   "R4 could cause maximum damage even though its score is only Medium, so ranking by score alone may underweight it.",
+   "R3 and R5 have equal scores, so the register cannot rank them and both must be treated as High."
+  ],
+  "answer": 2,
+  "explanation": "Multiplying likelihood by impact can hide low-likelihood, high-impact events: R4 has an impact of 5 but a Medium score. Equal scores or frequent events do not make a register invalid."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A clinic's patient-scheduling database is valued at $400,000. Analysts estimate that a single breach of the database would cost 25% of its value (the exposure factor). Based on industry data, such a breach is expected about once every 4 years, so the annualized rate of occurrence (ARO) is 0.25.\n\nA vendor offers a monitoring and data-loss-prevention service for $15,000 per year. Analysts estimate that the service would reduce the ARO to 0.05 while leaving the cost of a single breach unchanged.\n\nUse: single loss expectancy (SLE) = asset value × exposure factor; annualized loss expectancy (ALE) = SLE × ARO.",
+  "stem": "What is the annualized loss expectancy (ALE) for a breach of the database before the service is purchased?",
+  "choices": [
+   "$6,250",
+   "$25,000",
+   "$100,000",
+   "$1,600,000"
+  ],
+  "answer": 1,
+  "explanation": "SLE = $400,000 × 0.25 = $100,000, and ALE = $100,000 × 0.25 = $25,000. $100,000 is the loss from one breach, not the expected yearly loss."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A clinic's patient-scheduling database is valued at $400,000. Analysts estimate that a single breach of the database would cost 25% of its value (the exposure factor). Based on industry data, such a breach is expected about once every 4 years, so the annualized rate of occurrence (ARO) is 0.25.\n\nA vendor offers a monitoring and data-loss-prevention service for $15,000 per year. Analysts estimate that the service would reduce the ARO to 0.05 while leaving the cost of a single breach unchanged.\n\nUse: single loss expectancy (SLE) = asset value × exposure factor; annualized loss expectancy (ALE) = SLE × ARO.",
+  "stem": "What is the net annual value of buying the service (reduction in ALE minus the annual cost of the service)?",
+  "choices": [
+   "−$10,000",
+   "$5,000",
+   "$10,000",
+   "$20,000"
+  ],
+  "answer": 1,
+  "explanation": "ALE falls from $25,000 to $100,000 × 0.05 = $5,000, a $20,000 reduction; subtracting the $15,000 cost leaves $5,000 per year. $20,000 ignores the cost, and $10,000 ignores the remaining loss."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A clinic's patient-scheduling database is valued at $400,000. Analysts estimate that a single breach of the database would cost 25% of its value (the exposure factor). Based on industry data, such a breach is expected about once every 4 years, so the annualized rate of occurrence (ARO) is 0.25.\n\nA vendor offers a monitoring and data-loss-prevention service for $15,000 per year. Analysts estimate that the service would reduce the ARO to 0.05 while leaving the cost of a single breach unchanged.\n\nUse: single loss expectancy (SLE) = asset value × exposure factor; annualized loss expectancy (ALE) = SLE × ARO.",
+  "stem": "Suppose the vendor raises the price of the service to $22,000 per year. Based only on the quantitative analysis, what should the clinic conclude?",
+  "choices": [
+   "The service is still justified, because $22,000 is less than the $100,000 cost of a single breach.",
+   "The service is no longer justified, because the ALE after the service would rise above $22,000.",
+   "The service is still justified, because it lowers the ARO by 80%, which outweighs any price.",
+   "The service is no longer cost-justified, because it would cost more than the $20,000 reduction in expected annual loss."
+  ],
+  "answer": 3,
+  "explanation": "The service reduces ALE by $20,000 per year, so paying $22,000 per year costs more than it saves. Comparing the price to a single-breach loss ignores how rarely breaches occur."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "An analyst reconstructs the following timeline after an incident at an engineering firm.\n\nMon 09:12  Twenty employees receive an email from an outside address with the attachment Q3_Bonus.xlsm.\nMon 09:40  One employee opens the attachment on workstation WS-17 and clicks \"Enable Content.\"\nMon 09:41  WS-17 downloads a file named upd.exe from a domain registered two days earlier.\nMon 09:45  A new scheduled task appears on WS-17 that runs upd.exe every time any user logs on.\nMon–Wed    WS-17 sends a small HTTPS request to the same external IP address every 300 seconds.\nWed 02:10  WS-17 logs in to file server FS-2 with the account of an IT administrator.\nWed 02:30  6 GB of data leaves FS-2 for the external IP address contacted by WS-17.",
+  "stem": "Which timeline entry is the first evidence that the attacker established persistence on WS-17?",
+  "choices": [
+   "Mon 09:41, the downloaded upd.exe",
+   "Mon 09:40, the enabled document content",
+   "Mon 09:45, the new scheduled task",
+   "Wed 02:10, the administrator login to FS-2"
+  ],
+  "answer": 2,
+  "explanation": "Persistence means surviving reboots and logoffs; a scheduled task that relaunches the program at every logon does exactly that. The download delivers the tool but does not by itself keep it running."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "An analyst reconstructs the following timeline after an incident at an engineering firm.\n\nMon 09:12  Twenty employees receive an email from an outside address with the attachment Q3_Bonus.xlsm.\nMon 09:40  One employee opens the attachment on workstation WS-17 and clicks \"Enable Content.\"\nMon 09:41  WS-17 downloads a file named upd.exe from a domain registered two days earlier.\nMon 09:45  A new scheduled task appears on WS-17 that runs upd.exe every time any user logs on.\nMon–Wed    WS-17 sends a small HTTPS request to the same external IP address every 300 seconds.\nWed 02:10  WS-17 logs in to file server FS-2 with the account of an IT administrator.\nWed 02:30  6 GB of data leaves FS-2 for the external IP address contacted by WS-17.",
+  "stem": "What is the most likely explanation for the requests WS-17 sent every 300 seconds from Monday to Wednesday?",
+  "choices": [
+   "Malware beaconing to a command-and-control server for instructions",
+   "An attacker scanning the internal network for open ports",
+   "Routine software checking a vendor site for updates",
+   "Data being exfiltrated in small pieces to avoid detection"
+  ],
+  "answer": 0,
+  "explanation": "Small, perfectly regular requests to the same new external address are a classic command-and-control beacon. Exfiltration would show large or growing transfers, and a port scan would target many internal hosts, not one external IP."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "An analyst reconstructs the following timeline after an incident at an engineering firm.\n\nMon 09:12  Twenty employees receive an email from an outside address with the attachment Q3_Bonus.xlsm.\nMon 09:40  One employee opens the attachment on workstation WS-17 and clicks \"Enable Content.\"\nMon 09:41  WS-17 downloads a file named upd.exe from a domain registered two days earlier.\nMon 09:45  A new scheduled task appears on WS-17 that runs upd.exe every time any user logs on.\nMon–Wed    WS-17 sends a small HTTPS request to the same external IP address every 300 seconds.\nWed 02:10  WS-17 logs in to file server FS-2 with the account of an IT administrator.\nWed 02:30  6 GB of data leaves FS-2 for the external IP address contacted by WS-17.",
+  "stem": "Which single control would most likely have stopped this attack at the earliest stage shown in the timeline?",
+  "choices": [
+   "Requiring multifactor authentication for the IT administrator account",
+   "Alerting on outbound transfers larger than 5 GB from file servers",
+   "Rotating all administrator passwords every 90 days",
+   "Blocking macros in Office files that come from the internet"
+  ],
+  "answer": 3,
+  "explanation": "The attack began when a macro ran from an emailed spreadsheet; blocking internet-origin macros stops it before any download occurs. MFA and transfer alerts act only at later stages, after the workstation is already compromised."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Ransomware encrypts a hospital's electronic health records. For two days, nurses cannot open patient charts. Investigators find no evidence that any records were copied or changed. Which property of the CIA triad was most directly harmed?",
+  "choices": [
+   "Authenticity",
+   "Confidentiality",
+   "Availability",
+   "Integrity"
+  ],
+  "answer": 2,
+  "explanation": "Authorized staff could not reach the data when they needed it, which is a loss of availability. Because nothing was copied or altered, confidentiality and integrity were not shown to be affected."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A student obtains a teacher's password and raises several quiz scores in the online gradebook. No one else sees the gradebook. Which CIA property was most directly violated?",
+  "choices": [
+   "Integrity",
+   "Confidentiality",
+   "Non-repudiation",
+   "Availability"
+  ],
+  "answer": 0,
+  "explanation": "Unauthorized modification of data is an integrity violation. Although a password was misused, the harm described is changed scores, not exposed or unavailable data."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A cloud storage folder holding customers' tax forms was shared with \"anyone with the link.\" Access logs show downloads from dozens of unfamiliar IP addresses, but file hashes show no files were modified and the folder remained online. Which CIA property was compromised?",
+  "choices": [
+   "Availability",
+   "Integrity and availability",
+   "Integrity",
+   "Confidentiality"
+  ],
+  "answer": 3,
+  "explanation": "Unauthorized people read sensitive data, which breaks confidentiality. Unchanged hashes rule out an integrity impact, and the folder stayed reachable, so availability was preserved."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An attacker alters the readings sent by temperature sensors in a data center so that they report 18 °C when the room is actually 35 °C. The cooling system never activates and servers shut down from overheating. Which description best matches the CIA impacts, in order?",
+  "choices": [
+   "An availability loss only, because no data was stolen",
+   "A confidentiality violation only, because sensor data was intercepted",
+   "An integrity violation that leads to an availability loss",
+   "A confidentiality violation that leads to an integrity loss"
+  ],
+  "answer": 2,
+  "explanation": "Falsified sensor values are unauthorized changes to data (integrity), and the resulting shutdown makes services unavailable. Nothing indicates the readings were disclosed to anyone."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A school's web server runs an old content-management plugin with a publicly documented flaw that has not been patched. In risk terms, the unpatched flaw itself is best described as a",
+  "choices": [
+   "risk",
+   "vulnerability",
+   "threat actor",
+   "threat"
+  ],
+  "answer": 1,
+  "explanation": "A vulnerability is a weakness that could be exploited. A threat is the potential event or actor that might exploit it, and risk combines the likelihood and impact of that happening."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An online bakery's ordering site runs a plugin with a known flaw. Which action reduces the LIKELIHOOD of a successful attack rather than only reducing its impact?",
+  "choices": [
+   "Restoring the site from nightly backups after an attack",
+   "Buying a cyber insurance policy that covers breaches",
+   "Storing fewer customer details in the site database",
+   "Applying the vendor's patch for the plugin"
+  ],
+  "answer": 3,
+  "explanation": "Patching removes the weakness an attacker would use, so a successful attack becomes less likely. Backups, insurance, and data minimization all limit the damage after an attack instead."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A retail company buys a cyber insurance policy that pays for breach notification and legal costs if customer data is stolen. Which risk response is this?",
+  "choices": [
+   "Transfer",
+   "Acceptance",
+   "Mitigation",
+   "Avoidance"
+  ],
+  "answer": 0,
+  "explanation": "Insurance shifts the financial consequences to another party, which is risk transfer. It does not make a breach less likely, so it is not mitigation."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A school district planned to launch a public chat app for parents and teachers. After a review shows it cannot protect student data in the app, the district cancels the project. Which risk response did the district choose?",
+  "choices": [
+   "Transfer",
+   "Avoidance",
+   "Acceptance",
+   "Mitigation"
+  ],
+  "answer": 1,
+  "explanation": "Eliminating the activity that creates the risk is avoidance. No controls were added (mitigation) and no third party took on the risk (transfer)."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An analysis shows that a control for a low-rated risk would cost three times the expected annual loss. Leadership decides not to buy the control. Which statement best describes a sound way to handle this decision?",
+  "choices": [
+   "Treat the risk as transferred to leadership, since they made the decision.",
+   "Treat the risk as avoided, since no money will be spent on it.",
+   "Formally accept the risk, document the decision and its owner, and review it periodically.",
+   "Delete the risk from the register, since no action will be taken."
+  ],
+  "answer": 2,
+  "explanation": "Choosing not to act on a known risk is acceptance, and it should be recorded with an owner and revisited because conditions change. The activity still continues, so the risk has not been avoided or transferred."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The day after a city council votes to cut funding for a public park, the city's website is replaced with a political message criticizing the vote. No data is taken and no ransom is demanded. Which type of threat actor is most likely responsible?",
+  "choices": [
+   "A financially motivated criminal group",
+   "A competitor engaged in corporate espionage",
+   "A nation-state group",
+   "A hacktivist"
+  ],
+  "answer": 3,
+  "explanation": "A public, political message tied to a recent decision, with no profit motive, fits a hacktivist. Criminal groups seek money, and nation-state groups usually aim for stealthy, long-term access."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Investigators find that custom-built malware had been hidden on a defense contractor's network for 14 months. The attackers took only aircraft design documents, avoided disrupting any systems, and never contacted the company. Which threat actor profile best fits this evidence?",
+  "choices": [
+   "A well-resourced, state-sponsored group conducting espionage",
+   "An unskilled attacker using publicly available tools",
+   "A hacktivist group planning a public protest",
+   "A ransomware gang preparing to extort the company"
+  ],
+  "answer": 0,
+  "explanation": "Long, stealthy access, custom tools, and theft of strategic intellectual property without any demand are hallmarks of an advanced persistent threat backed by a state. A ransomware gang would eventually demand payment."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A firewall records thousands of noisy connection attempts from one address, using the default settings of a well-known free scanning tool, against every port on a school's servers. Which attacker profile is most consistent with this activity?",
+  "choices": [
+   "A supply-chain attacker targeting a software vendor",
+   "A nation-state group running a covert operation",
+   "An unskilled attacker running off-the-shelf tools",
+   "A trusted insider with administrator access"
+  ],
+  "answer": 2,
+  "explanation": "Loud, untuned scans with default tool settings suggest an unsophisticated attacker. Advanced groups work to stay quiet, and an insider with administrator access would not need to scan from outside."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A data-loss-prevention alert shows that an employee who submitted a resignation letter last week has emailed the full customer contact list to a personal email account. Which threat does this most likely indicate?",
+  "choices": [
+   "A worm spreading through email attachments",
+   "A malicious insider taking data",
+   "A denial-of-service attack on the mail server",
+   "An external attacker performing reconnaissance"
+  ],
+  "answer": 1,
+  "explanation": "A departing employee sending sensitive company data to a personal account is a common insider-threat indicator. The activity comes from a legitimate internal account, not an outside attacker or self-spreading malware."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A web server also runs an FTP service, a remote-desktop service, and a test database that nobody uses. Which action most directly reduces the server's attack surface?",
+  "choices": [
+   "Disabling and removing the unused services",
+   "Adding the server to a monitoring dashboard",
+   "Requiring staff to complete annual security training",
+   "Increasing how long the server keeps its logs"
+  ],
+  "answer": 0,
+  "explanation": "Each running service is a possible entry point; removing unneeded ones shrinks the attack surface. Logging and monitoring help detect attacks but leave every entry point in place."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company installs a fingerprint scanner on the main door of its data center. A reviewer is asked to evaluate the plan using an adversarial mindset. Which question best reflects that mindset?",
+  "choices": [
+   "How many employees will need to enroll their fingerprints next month?",
+   "How could someone reach the servers or their data without ever passing the fingerprint scanner?",
+   "How accurately does the scanner recognize enrolled employees on the first try?",
+   "How does the scanner's price compare with other scanners on the market?"
+  ],
+  "answer": 1,
+  "explanation": "Thinking like an adversary means looking for the easiest path around a control, such as a loading dock, a ceiling space, or remote access to the data. The other questions evaluate usability or cost, not how an attacker would bypass it."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which design best applies the principle of defense in depth to protect a company from malware delivered by email?",
+  "choices": [
+   "Two firewalls from the same vendor, placed one behind the other with identical rule sets",
+   "Annual phishing training combined with a policy that makes employees responsible for infections",
+   "An email attachment filter, blocked macros, endpoint detection software on laptops, and offline backups",
+   "A single advanced email filter that is configured to quarantine every attachment"
+  ],
+  "answer": 2,
+  "explanation": "Defense in depth stacks independent controls of different kinds so that one failure is caught by the next. Two identical firewalls share the same weaknesses, and a single filter is one layer no matter how strict it is."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After ransomware encrypts several laptops, the IT team wipes them and restores files from last night's backup. Restoring from backup is best classified as which type of control?",
+  "choices": [
+   "Deterrent",
+   "Detective",
+   "Preventive",
+   "Corrective"
+  ],
+  "answer": 3,
+  "explanation": "Corrective controls restore systems to normal after an incident. The backup did not stop or detect the ransomware; it repaired the damage afterward."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Every new employee must read and sign an acceptable-use policy before receiving a network account. This policy is best classified as which category of control?",
+  "choices": [
+   "Compensating",
+   "Administrative (managerial)",
+   "Physical",
+   "Technical"
+  ],
+  "answer": 1,
+  "explanation": "Policies, procedures, and agreements that guide people's behavior are administrative controls. Technical controls are enforced by hardware or software, and physical controls guard spaces and equipment."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A laboratory instrument is controlled by a computer running an operating system that no longer receives security updates. The instrument maker states that upgrading the operating system will stop the instrument from working. Which response best manages the risk?",
+  "choices": [
+   "Keep the computer on the main network and rely on users to avoid risky websites",
+   "Upgrade the operating system anyway, because unsupported software is never acceptable",
+   "Install a current antivirus product, even though it does not support that operating system",
+   "Place the computer on an isolated network segment that allows only the traffic the instrument needs, and monitor that segment"
+  ],
+  "answer": 3,
+  "explanation": "When a weakness cannot be fixed, a compensating control such as strict network isolation plus monitoring limits who can reach it. Upgrading breaks the instrument, and unsupported antivirus or user caution gives little real protection."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Within an hour, a malicious program spreads from one computer to 300 others on a company network by exploiting a file-sharing flaw. No user opens any file or clicks any link. Which type of malware does this describe?",
+  "choices": [
+   "Worm",
+   "Logic bomb",
+   "Virus",
+   "Trojan"
+  ],
+  "answer": 0,
+  "explanation": "A worm self-replicates across networks without user action. A virus needs a user to run an infected file, and a Trojan relies on tricking a user into installing it."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During a code review of a payroll system, an auditor finds a routine that deletes all payroll records if a particular employee ID is ever removed from the HR database. Which type of malicious code is this?",
+  "choices": [
+   "Spyware",
+   "Rootkit",
+   "Logic bomb",
+   "Worm"
+  ],
+  "answer": 2,
+  "explanation": "Code that lies dormant until a specific condition occurs and then causes harm is a logic bomb. It neither spreads nor hides other malware nor collects information."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A user downloads a free \"PDF converter\" that works as advertised. A week later, security tools find that the same program has been quietly allowing an outside party to control the computer. Which type of malware is this?",
+  "choices": [
+   "Adware",
+   "A Trojan (remote-access Trojan)",
+   "A logic bomb",
+   "A worm"
+  ],
+  "answer": 1,
+  "explanation": "Malware disguised as useful software that hides a malicious function, such as remote control, is a Trojan. It did not spread by itself, and it was not waiting on a trigger condition."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Network monitoring shows that 40 unrelated home computers on an internet provider's network contact the same unusual domain every few minutes. Later, all 40 send floods of traffic to a single gaming website at the same moment. What best explains this pattern?",
+  "choices": [
+   "A worm is scanning the provider's network for open ports",
+   "The gaming website pushed a large update to its players",
+   "The computers share a misconfigured home router model",
+   "The computers are infected bots controlled as part of a botnet"
+  ],
+  "answer": 3,
+  "explanation": "Regular check-ins to a common controller followed by coordinated floods at a single target is the signature of a botnet used for a distributed denial-of-service attack. A worm's scanning would spread across many targets, not hit one site in unison."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which observation on a shared file server is the strongest indicator that ransomware is actively encrypting data?",
+  "choices": [
+   "A user opens several large spreadsheets in a row during a busy workday",
+   "The nightly backup job reads every file on the server between 1:00 and 3:00 a.m.",
+   "Thousands of files are rewritten and renamed with the same new extension within a few minutes by one user session",
+   "An administrator updates the permissions on one department folder"
+  ],
+  "answer": 2,
+  "explanation": "Ransomware rapidly reads, encrypts, and rewrites many files, often adding one new extension. Backup jobs read files on a schedule but do not rename or rewrite them."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school keeps three copies of its data, on two kinds of storage, with one copy offline and disconnected from the network. Why is the offline copy especially important against ransomware?",
+  "choices": [
+   "Ransomware can encrypt any backups it can reach over the network, but not a copy that is disconnected",
+   "An offline copy prevents ransomware from infecting the school's computers in the first place",
+   "An offline copy allows the school to pay a smaller ransom",
+   "Offline storage compresses files so that they cannot be read by malware"
+  ],
+  "answer": 0,
+  "explanation": "Modern ransomware looks for and encrypts connected backups; a disconnected copy survives and enables recovery. The offline copy aids recovery but does not prevent the initial infection."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A security researcher announces that a popular web server has a flaw that attackers are already exploiting, and the vendor has not yet released a patch. Which response is most appropriate while waiting for a patch?",
+  "choices": [
+   "Rely on the antivirus signature database, since it already covers unknown flaws",
+   "Apply the vendor's temporary workaround, restrict access to the affected service, and watch closely for exploitation attempts",
+   "Take no action, because without a patch nothing can reduce the risk",
+   "Disclose the flaw's technical details publicly so other organizations can respond faster"
+  ],
+  "answer": 1,
+  "explanation": "For a zero-day vulnerability, defenders use layered measures—workarounds, access restrictions, and monitoring—until a patch exists. Signature-based tools often miss new exploits, and doing nothing leaves the flaw open to active attacks."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An IT team can patch only one system this week. Which system should be patched first?\n\nV1: Severity score 9.8 (critical). Internal test server with no sensitive data; reachable only from the IT lab.\nV2: Severity score 7.5 (high). Internet-facing customer portal; working exploit code is public and attacks are being reported.\nV3: Severity score 5.3 (medium). Internal printer; reachable from the office network.",
+  "choices": [
+   "V2, because it is exposed to the internet and is being actively exploited",
+   "V1, because test servers are often forgotten and left unmonitored",
+   "V3, because printers are rarely patched and are easy targets",
+   "V1, because it has the highest severity score"
+  ],
+  "answer": 0,
+  "explanation": "Prioritization should weigh exposure and active exploitation, not just the severity score; V2 is reachable by anyone and already under attack. V1's high score is offset by its isolation and lack of sensitive data."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Attackers break into a software company and insert malicious code into its signed update package. Thousands of customers install the update automatically. Which type of attack is this?",
+  "choices": [
+   "A watering-hole attack",
+   "A man-in-the-middle attack",
+   "A supply-chain attack",
+   "A brute-force attack"
+  ],
+  "answer": 2,
+  "explanation": "Compromising a trusted supplier so that its legitimate distribution channel delivers malware is a supply-chain attack. The customers were never attacked directly; they trusted the vendor's update."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A hospital worries that a vendor's software update could be tampered with before it reaches the hospital. Which combination of practices best reduces this risk?",
+  "choices": [
+   "Turn off all updates permanently so that no tampered code can be installed",
+   "Ask the vendor to email the update directly to staff instead of using the update server",
+   "Install every update the moment it is released, so that fixes arrive as fast as possible",
+   "Verify each update's digital signature, install it first on a small test group, and monitor that group for unusual behavior"
+  ],
+  "answer": 3,
+  "explanation": "Signature checks catch tampering in transit, and staged rollout with monitoring limits the damage if a compromised update is still signed. Turning off updates leaves known flaws unpatched, creating a larger risk."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "While using the school portal, a student notices that changing a number in the page address displays another student's grades. What is the most ethical next step?",
+  "choices": [
+   "Post a warning about the flaw on social media so other students can protect themselves",
+   "Stop, avoid viewing any more records, and report the issue to the school's IT staff",
+   "Check a few more numbers to confirm the flaw before reporting it",
+   "Keep quiet, since the student did not create the flaw"
+  ],
+  "answer": 1,
+  "explanation": "Responsible behavior is to stop accessing data you are not authorized to see and report the flaw privately to those who can fix it. Testing further means accessing more private records without permission."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company hires a team to perform an authorized penetration test of its web servers. During testing, the team finds a payroll server that is not listed in the written scope. What should the team do?",
+  "choices": [
+   "Report the payroll server to law enforcement as an unauthorized system",
+   "Test the payroll server quietly and mention it only if a flaw is found",
+   "Test the payroll server, since it belongs to the same client",
+   "Stop and obtain written approval from the client before testing the payroll server"
+  ],
+  "answer": 3,
+  "explanation": "Authorization covers only what is in the agreed scope; testing anything else without written permission is unauthorized access. Belonging to the same client does not extend that permission."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An independent researcher discovers a serious flaw in a widely used smart-lock app. Which approach follows coordinated (responsible) disclosure?",
+  "choices": [
+   "Privately notify the vendor, allow a reasonable time for a fix, then publish details after users can protect themselves",
+   "Tell no one, since revealing the flaw could help attackers",
+   "Sell the details to the highest bidder, since the researcher found the flaw",
+   "Publish full details immediately so that every user learns about the danger at once"
+  ],
+  "answer": 0,
+  "explanation": "Coordinated disclosure gives the vendor time to fix the flaw before details become public, protecting users. Immediate publication arms attackers before a fix exists, and silence leaves the flaw open indefinitely."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which event on an employee's laptop is most likely an indicator of compromise?",
+  "choices": [
+   "The backup agent copying files to the company backup server overnight",
+   "The user changing the desktop wallpaper and screen-saver timeout",
+   "An unfamiliar process making connections to an IP address listed on a threat-intelligence blocklist",
+   "The operating system installing updates during its scheduled maintenance window"
+  ],
+  "answer": 2,
+  "explanation": "Communication with a known-malicious address by an unknown process is a strong indicator of compromise. The other events are expected, scheduled, or user-driven activities."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Before writing any code for a new student-records app, a team lists the data it will store, every way data enters or leaves, who can reach each component, and how attackers might misuse each part. What is this activity called?",
+  "choices": [
+   "Threat modeling",
+   "Incident response",
+   "Penetration testing",
+   "Vulnerability scanning"
+  ],
+  "answer": 0,
+  "explanation": "Systematically identifying assets, entry points, and possible attacks during design is threat modeling. Penetration testing and scanning require a built system, and incident response follows an actual event."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A startup wants to rank its cyber risks but has no reliable data on how often incidents occur or how much they would cost. Which approach is most appropriate?",
+  "choices": [
+   "Skip the assessment until enough historical incident data has been collected",
+   "A quantitative assessment that calculates annualized loss expectancy in dollars",
+   "Assume every risk has the same likelihood and rank risks by impact alone",
+   "A qualitative assessment that rates likelihood and impact on scales such as low, medium, and high"
+  ],
+  "answer": 3,
+  "explanation": "Qualitative ratings let a team prioritize when trustworthy frequency and cost data are unavailable. A dollar-based ALE would rest on invented numbers, and waiting leaves risks unmanaged."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company's customer-order server is valued at $80,000. A successful attack would destroy 40% of its value. Such an attack is expected once every 2 years. What is the annualized loss expectancy (ALE)?",
+  "choices": [
+   "$16,000",
+   "$32,000",
+   "$40,000",
+   "$64,000"
+  ],
+  "answer": 0,
+  "explanation": "SLE = $80,000 × 0.40 = $32,000, and an attack every 2 years gives an ARO of 0.5, so ALE = $32,000 × 0.5 = $16,000. $32,000 is the single-loss value, not the yearly expectation."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A company's ALE for a risk is $30,000. It is comparing two controls:\nControl X costs $8,000 per year and would reduce the ALE to $12,000.\nControl Y costs $3,000 per year and would reduce the ALE to $20,000.\nWhich control gives the greater net annual benefit (ALE reduction minus annual cost), and by how much?",
+  "choices": [
+   "Control Y, by $5,000 per year",
+   "Control Y, by $3,000 per year",
+   "Control X, by $3,000 per year",
+   "Control X, by $8,000 per year"
+  ],
+  "answer": 2,
+  "explanation": "Control X saves $18,000 − $8,000 = $10,000; Control Y saves $10,000 − $3,000 = $7,000, so X is better by $3,000. Choosing Y because it costs less ignores how much loss each control prevents."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Over the past 10 years, a regional water utility suffered 3 successful phishing-related account takeovers. Each one cost about $50,000. Assuming this history predicts the future, what is the annualized loss expectancy for this risk?",
+  "choices": [
+   "$5,000",
+   "$15,000",
+   "$50,000",
+   "$150,000"
+  ],
+  "answer": 1,
+  "explanation": "Three events in 10 years gives an ARO of 0.3, so ALE = $50,000 × 0.3 = $15,000. $150,000 is the total loss over the decade, not the annual expectation."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Before any controls, a team rated a risk 16 out of 25. After adding a firewall and an intrusion detection system, they rate the same risk 6. What does the score of 6 represent?",
+  "choices": [
+   "Risk appetite",
+   "Residual risk",
+   "Risk transfer",
+   "Inherent risk"
+  ],
+  "answer": 1,
+  "explanation": "Residual risk is the risk that remains after controls are applied. Inherent risk is the original level of 16, before any controls."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school labels its data Public, Internal, or Confidential. Which item is most clearly MISLABELED?\n1. Lunch menu posted on the website — Public\n2. Staff meeting agenda — Internal\n3. Student medical and allergy records — Internal\n4. Teacher login credentials — Confidential",
+  "choices": [
+   "Item 2",
+   "Item 4",
+   "Item 1",
+   "Item 3"
+  ],
+  "answer": 3,
+  "explanation": "Medical records are sensitive personal data whose disclosure could cause real harm, so they belong in the most restricted category. The menu, agenda, and credentials are labeled at sensible levels."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An attacker studies a company's employee profiles on professional networking sites and collects names, job titles, and email formats before sending any messages. Which stage of an attack is this?",
+  "choices": [
+   "Reconnaissance",
+   "Persistence",
+   "Exploitation",
+   "Exfiltration"
+  ],
+  "answer": 0,
+  "explanation": "Gathering information about targets before acting is reconnaissance. No system has been touched yet, so exploitation, persistence, and exfiltration have not begun."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "On a database server, an analyst finds several large password-protected archive files created at 1:55 a.m. in a temporary folder by an account that normally only reads reports during the day. No outbound transfer has been seen yet. What does this most likely indicate, and why does it matter?",
+  "choices": [
+   "A routine backup job has run, so no further action is needed",
+   "The account is doing reconnaissance, so the attacker has not yet gained access",
+   "Data is being staged for exfiltration, so there may still be time to block the transfer",
+   "Ransomware has already encrypted the database, so it must be restored from backup"
+  ],
+  "answer": 2,
+  "explanation": "Collecting and compressing data into archives in an unusual place at an unusual time by an atypical account is data staging, which comes just before exfiltration. Since nothing has left yet, defenders may still prevent the loss. The original files remain readable, so this is not encryption."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which event would most likely INCREASE the likelihood that an unpatched flaw in a company's VPN appliance is exploited?",
+  "choices": [
+   "The company buys cyber insurance covering VPN breaches",
+   "Working exploit code for the flaw is published on a public website",
+   "The company moves its backups to a second data center",
+   "The vendor lowers the flaw's severity rating after further analysis"
+  ],
+  "answer": 1,
+  "explanation": "Public exploit code lets even unskilled attackers use the flaw, sharply raising likelihood. Insurance and backups change the impact or who pays, not how likely an attack is."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An incident response team has isolated an infected server, removed the malware, deleted the attacker's accounts, and patched the flaw that was exploited. Which phase of incident response did these steps complete?",
+  "choices": [
+   "Lessons learned",
+   "Eradication",
+   "Detection and analysis",
+   "Preparation"
+  ],
+  "answer": 1,
+  "explanation": "Removing the threat and closing the hole it used is eradication, which follows containment and comes before recovery. Lessons learned happens after systems are back to normal."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An analyst confirms that a laptop is infected with malware that is actively trying to spread to other machines. What should the team do first?",
+  "choices": [
+   "Leave the laptop connected so that the attacker does not notice the response",
+   "Wipe and reinstall the laptop immediately to remove the malware",
+   "Email all employees to ask whether their computers seem slow",
+   "Disconnect the laptop from the network while preserving its memory and disk for analysis"
+  ],
+  "answer": 3,
+  "explanation": "Containment comes first: isolating the laptop stops the spread while keeping evidence intact. Wiping destroys evidence and does nothing about machines that may already be infected."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A company backs up its order database every night at midnight. Management sets a recovery point objective (RPO) of 4 hours, meaning no more than 4 hours of orders may ever be lost. Which change is needed?",
+  "choices": [
+   "Keep each nightly backup for at least 4 days before deleting it",
+   "Move the nightly backup to 4:00 a.m., when fewer orders are placed",
+   "Back up (or replicate) the database at least every 4 hours",
+   "Make sure the database can be restored within 4 hours of a failure"
+  ],
+  "answer": 2,
+  "explanation": "RPO limits how much data can be lost, so backups must be no more than 4 hours apart; with nightly backups, a failure late in the day could lose almost 24 hours of orders. Restoring within 4 hours describes a recovery time objective, not an RPO."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An online store uses two internet links from different providers, one load balancer, three web servers, and two database servers that copy data to each other. Which component is a single point of failure?",
+  "choices": [
+   "The load balancer",
+   "Each database server",
+   "Each web server",
+   "Each internet link"
+  ],
+  "answer": 0,
+  "explanation": "Every request passes through the only load balancer, so its failure stops the whole site. Each of the other components has at least one backup that can take over."
+ }
+]

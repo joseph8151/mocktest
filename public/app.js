@@ -121,6 +121,7 @@ function renderNav() {
   $nav.replaceChildren(...[
     h('button', { class: 'menu-toggle', 'aria-label': '메뉴', onclick: (e) => { e.stopPropagation(); $nav.parentElement.classList.toggle('nav-on', $nav.classList.toggle('open')); } }, h('span'), h('span'), h('span')),
     h('a', { href: '#/' }, '미국 시험'),
+    apLive() ? h('a', { href: '#/ap' }, 'AP') : null,
     h('a', { href: '#/kr' }, '레테'),
     ...(me ? [
       h('a', { class: 'keep', href: '#/me' }, me.isChild ? `내 시험 (${me.name})` : '내 시험'),
@@ -194,6 +195,20 @@ Object.assign(EXAM_META, {
     points: ['정답이면 어려워지는 적응형 출제', 'Scale Score와 학년 대비 배치 수준(Placement)', '파닉스부터 고등 수준 독해·수학까지'] },
   HSPT: { name: 'HSPT', ico: 'H', accent: 'var(--hspt)', sub: '가톨릭 사립고 입시 · 5개 영역',
     points: ['Verbal · Quantitative · Reading · Math · Language', '논리·수열·비교 등 HSPT 고유 유형', '영역별 200–800 점수와 종합 점수 추정'] },
+  AP_CALCAB: { ap: true, label: 'AP', name: 'AP Calculus AB', ico: '∫', accent: 'var(--ap-math)', sub: 'Section I 객관식 · Part A(계산기 불가) + Part B(계산기)',
+    points: ['극한·미분·적분 8개 단원을 실제 출제 비율대로', 'Part B는 그래핑 계산기(Desmos 등) 사용', '객관식 정답률로 예상 AP 점수(1–5) 산출'] },
+  AP_PRECALC: { ap: true, label: 'AP', name: 'AP Precalculus', ico: 'ƒ', accent: 'var(--ap-math)', sub: 'Section I 객관식 · Part A(계산기 불가) + Part B(계산기)',
+    points: ['다항·유리·지수·로그·삼각·극좌표 함수 (Units 1–3)', '그래프·표로 주어진 함수 해석 문항', '객관식 정답률로 예상 AP 점수(1–5) 산출'] },
+  AP_STAT: { ap: true, label: 'AP', name: 'AP Statistics', ico: 'σ', accent: 'var(--ap-stat)', sub: 'Section I 객관식 · 42문항 · 90분',
+    points: ['자료 탐색·표본 설계·확률·추론 전 단원', '그래프·표 해석 중심 (계산기 사용 가능)', '객관식 정답률로 예상 AP 점수(1–5) 산출'] },
+  AP_BIO: { ap: true, label: 'AP', name: 'AP Biology', ico: '🧬', accent: 'var(--ap-sci)', sub: 'Section I 객관식 · 60문항 · 90분',
+    points: ['생명의 화학부터 생태까지 8개 단원', '실험 설계·데이터 해석 문항 중심', '객관식 정답률로 예상 AP 점수(1–5) 산출'] },
+  AP_CHEM: { ap: true, label: 'AP', name: 'AP Chemistry', ico: '⚗', accent: 'var(--ap-sci)', sub: 'Section I 객관식 · 60문항 · 90분 · 계산기 불가',
+    points: ['원자 구조부터 전기화학까지 9개 단원', '입자 모형·PES·그래프 해석 문항', '객관식 정답률로 예상 AP 점수(1–5) 산출'] },
+  AP_PSYCH: { ap: true, label: 'AP', name: 'AP Psychology', ico: 'Ψ', accent: 'var(--ap-soc)', sub: 'Section I 객관식 · 75문항 · 90분 (2025 개편)',
+    points: ['생물학적 기초·인지·발달·사회·정신건강 5개 단원', '상황 적용형 문항과 연구 방법·자료 해석', '객관식 정답률로 예상 AP 점수(1–5) 산출'] },
+  AP_CYBER: { ap: true, label: 'AP', name: 'AP Cybersecurity', ico: '🔒', accent: 'var(--ap-cyber)', sub: 'Section I 객관식 · 60문항 (2027 첫 시행)',
+    points: ['위험 분석 · 위험 완화 · 공격 탐지 3가지 기술', '로그·방화벽 규칙·위험 매트릭스 해석', '객관식 정답률로 예상 AP 점수(1–5) 산출'] },
   ACT: { name: 'ACT', ico: 'A', accent: 'var(--act)', sub: '대학입시 · English / Math / Reading / Science',
     points: ['2025년 개편 ACT 형식 (모두 4지선다)', '밑줄 수정형 English, 데이터 해석 Science', 'Composite(1–36)·STEM 점수 추정'] },
 });
@@ -205,7 +220,7 @@ const FAQ = [
   ['WIDA 쓰기·말하기 결과는 언제 나오나요?', '교사가 채점을 마치면 이메일로 알려드리고, 리포트에 종합 레벨이 표시됩니다.'],
   ['환불이 가능한가요?', '결제 후 7일 이내 미사용 이용권은 전액 환불됩니다. “내 시험 > 결제 내역”에서 환불을 요청하세요.'],
 ];
-const EXAM_TAGS = { MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'], TOSEL: ['Pre-Starter', 'Starter', 'Basic', 'Junior', 'High Junior'], KHIST: ['기본 4–6급', '심화 1–3급'], AMC8: ['8학년 이하', '25문항'], AMC10: ['10학년 이하', '25문항'], KANGAROO: ['Levels 1–2', '3–4', '5–6', '7–8', '9–10', '11–12'], SKKU: ['초1', '초2', '초3', '초4', '초5', '초6', '중1', '중2', '중3', '고1', '고2'], NNAT: ['Level A–B', 'C–D', 'E–F', 'G'], OLSAT: ['Level A–B', 'C–D', 'E–F', 'G'], STAR: ['K–G12', 'Reading + Math'], STARR: ['K–G12', 'Reading'], STARM: ['K–G12', 'Math'], IREADY: ['K–G12', '학년별 13단계'], HSPT: ['8학년', '5개 영역'], ACT: ['10–12학년', 'Composite 1–36'] };
+const EXAM_TAGS = { MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'], TOSEL: ['Pre-Starter', 'Starter', 'Basic', 'Junior', 'High Junior'], KHIST: ['기본 4–6급', '심화 1–3급'], AMC8: ['8학년 이하', '25문항'], AMC10: ['10학년 이하', '25문항'], KANGAROO: ['Levels 1–2', '3–4', '5–6', '7–8', '9–10', '11–12'], SKKU: ['초1', '초2', '초3', '초4', '초5', '초6', '중1', '중2', '중3', '고1', '고2'], NNAT: ['Level A–B', 'C–D', 'E–F', 'G'], OLSAT: ['Level A–B', 'C–D', 'E–F', 'G'], STAR: ['K–G12', 'Reading + Math'], STARR: ['K–G12', 'Reading'], STARM: ['K–G12', 'Math'], IREADY: ['K–G12', '학년별 13단계'], HSPT: ['8학년', '5개 영역'], ACT: ['10–12학년', 'Composite 1–36'], AP_CALCAB: ['45문항', 'AP 1–5'], AP_PRECALC: ['40문항', 'AP 1–5'], AP_STAT: ['42문항', 'AP 1–5'], AP_BIO: ['60문항', 'AP 1–5'], AP_CHEM: ['60문항', 'AP 1–5'], AP_PSYCH: ['75문항', 'AP 1–5'], AP_CYBER: ['60문항', 'AP 1–5'] };
 // Extra words people type when looking for a test (Korean spellings, publishers, purposes).
 const EXAM_ALIASES = {
   MAP: '맵 맵테스트 nwea growth 미국 학교 학년 적응형 국제학교', CAT4: '캣포 캣4 cat 인지능력 영국 국제학교 gl', COGAT: '코그앳 코갯 영재 인지능력 gifted',
@@ -215,6 +230,9 @@ const EXAM_ALIASES = {
   TOSEL: '토셀 tosel 국제토셀 영어 인증 초등 중등', KHIST: '한국사 한능검 한국사능력검정 역사 급수 자격증', AMC8: 'amc amc8 수학경시 경시대회 maa 올림피아드', AMC10: 'amc amc10 수학경시 경시대회 maa aime 올림피아드', KANGAROO: '캥거루 매스캥거루 수학캥거루 math kangaroo 국제 수학경시 경시대회', SKKU: '성대경시 성대 경시 성균관대 수학경시 학력경시 경시대회 초등 중등 고등',
   NNAT: '엔냇 nnat 나글리에리 naglieri 영재 비언어 gifted', OLSAT: '올샛 olsat 오티스 otis 영재 gifted', STAR: '스타 star renaissance 르네상스 진단 미국 학교 리딩 수학 세트', STARR: '스타 리딩 star reading renaissance 르네상스 진단 읽기', STARM: '스타 매스 star math renaissance 르네상스 진단 수학', IREADY: '아이레디 아이레디 iready curriculum 진단 미국 학교',
   HSPT: 'hspt 가톨릭 사립고 고등학교 입시', ACT: '에이씨티 act 대학 입시 칼리지',
+  AP_CALCAB: 'ap 에이피 미적분 미적 캘큘러스 calculus calc ab 수학 칼리지보드 대학과목', AP_PRECALC: 'ap 에이피 프리캘 프리캘큘러스 precalculus precalc 수학 함수 칼리지보드',
+  AP_STAT: 'ap 에이피 통계 스탯 statistics stats 수학 칼리지보드', AP_BIO: 'ap 에이피 생물 바이오 biology bio 과학 칼리지보드', AP_CHEM: 'ap 에이피 화학 케미 chemistry chem 과학 칼리지보드',
+  AP_PSYCH: 'ap 에이피 심리 심리학 사이크 psychology psych 칼리지보드', AP_CYBER: 'ap 에이피 사이버보안 보안 사이버 cybersecurity cyber security 네트워크 칼리지보드',
 };
 const norm = (x) => String(x).toLowerCase().replace(/[\s·\-–/&()]+/g, '');
 const examHaystack = (type, m) => norm([type, m.name, m.sub, ...(m.points || []), ...(EXAM_TAGS[type] || []), EXAM_ALIASES[type] || ''].join(' '));
@@ -257,7 +275,9 @@ function examCard(type, m, i, products, payment) {
     );
 }
 
-const catTabs = (cur) => h('div', { class: 'cattabs', role: 'tablist' }, [['us', '#/', '미국 시험', 'MAP · SSAT · ISEE · SAT …'], ['kr', '#/kr', '국내 레테 · 검정', '영어 · 국어 · 수학 레테 · 검정']].map(([k, href, t, d]) => h('a', { href, class: k === cur ? 'on' : '', role: 'tab', 'aria-selected': k === cur ? 'true' : 'false' }, h('b', {}, t), h('span', {}, d))));
+// AP shows up in the menu and tabs once an AP product is on sale (its banks are verified).
+const apLive = () => !!productsCache?.v?.products?.some((p) => /^AP_/.test(p.exam_type));
+const catTabs = (cur) => h('div', { class: 'cattabs', role: 'tablist' }, [['us', '#/', '미국 시험', 'MAP · SSAT · ISEE · SAT …'], ...(apLive() || cur === 'ap' ? [['ap', '#/ap', 'AP', 'Calculus · Statistics · Biology …']] : []), ['kr', '#/kr', '국내 레테 · 검정', '영어 · 국어 · 수학 레테 · 검정']].map(([k, href, t, d]) => h('a', { href, class: k === cur ? 'on' : '', role: 'tab', 'aria-selected': k === cur ? 'true' : 'false' }, h('b', {}, t), h('span', {}, d))));
 
 async function pageKr() {
   const { products, payment } = await getProducts();
@@ -292,13 +312,41 @@ async function pageKr() {
   );
 }
 
+async function pageAp() {
+  const { products, payment } = await getProducts();
+  const apTypes = Object.entries(EXAM_META).filter(([, m]) => m.ap);
+  const head = (n, k, t, d) => h('div', { class: 'section-title' }, h('div', {}, h('div', { class: 'kicker' }, `${n} — ${k}`), h('h2', {}, t), d ? h('p', {}, d) : null));
+  const rows = [['AP Calculus AB', 'Part A 30문항 · 60분 (계산기 불가)', 'Part B 15문항 · 45분 (그래핑 계산기)'], ['AP Precalculus', 'Part A 28문항 · 80분 (계산기 불가)', 'Part B 12문항 · 40분 (그래핑 계산기)'], ['AP Statistics', '42문항 · 90분', '계산기 사용 가능'], ['AP Biology', '60문항 · 90분', '4지선다'], ['AP Chemistry', '60문항 · 90분', '계산기 불가'], ['AP Psychology', '75문항 · 90분', '4지선다'], ['AP Cybersecurity', '60문항 · 80분', '4지선다']];
+  mount(
+    h('section', { class: 'hero kr-hero' },
+      h('div', {},
+        h('span', { class: 'eyebrow' }, '★ Advanced Placement · Section I'),
+        h('h1', {}, 'AP, ', h('span', { class: 'hl' }, '5점'), '을 향해.', h('em', {}, 'Calculus AB · Precalculus · Statistics · Biology · Chemistry · Psychology · Cybersecurity')),
+        h('p', { class: 'lead' }, 'AP 시험의 객관식(Section I)을 실제와 같은 문항 수와 시간으로 풀어 보세요. 끝나는 즉시 단원별 해설과 함께 예상 AP 점수(1–5)를 알려 드립니다.'),
+        h('div', { class: 'row' }, h('a', { class: 'btn lg', href: '#ap-tests', onclick: (e) => { e.preventDefault(); document.getElementById('ap-tests')?.scrollIntoView({ behavior: 'smooth' }); } }, '과목 고르기 →'), me ? h('a', { class: 'btn lg alt', href: '#/me' }, '내 시험') : h('a', { class: 'btn lg alt', href: '#/register' }, '회원가입'))),
+      h('div', { class: 'kr-levels', 'aria-hidden': 'true' },
+        h('div', { class: 'kicker' }, '예상 AP 점수'),
+        [['5', 'Extremely well qualified', 92], ['4', 'Well qualified', 74], ['3', 'Qualified', 56], ['2', 'Possibly qualified', 38]].map(([a, t, w]) => h('div', { class: 'krl' }, h('b', {}, a), h('span', { class: 'bar' }, h('i', { style: `width:${w}%` })), h('em', {}, t))),
+        h('p', { class: 'small muted' }, '객관식 정답률로 추정합니다. 서술형(FRQ)은 포함하지 않습니다.'))),
+    catTabs('ap'),
+    h('div', { id: 'ap-tests' }), head('01', 'Subjects', 'AP 과목 고르기', '각 과목은 1회 응시마다 겹치지 않는 문항으로 출제됩니다. 계산기 파트에서는 본인의 그래핑 계산기나 Desmos 계산기를 쓰세요.'),
+    (() => { const grid = h('div', { class: 'index kr-index' }); const cards = (l) => onSale(l, products).map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(apTypes)); return [examSearch(grid, cards, ([, m]) => m.ap), grid]; })(),
+    payment.bank === undefined || products.some((p) => apTypes.some(([t]) => t === p.exam_type)) ? null : h('p', { class: 'notice' }, 'AP 문항을 검수하고 있습니다. 곧 구매하실 수 있습니다.'),
+    head('02', 'Structure', '구성과 시간 (Section I)'),
+    h('div', { class: 'card' }, h('table', {}, rows.map((r) => h('tr', {}, r.map((c, i) => (i ? h('td', {}, c) : h('td', {}, h('b', {}, c)))))))),
+    head('03', 'Result', '결과는 이렇게 나옵니다'),
+    h('div', { class: 'steps' }, [['예상 AP 점수', '객관식 정답률을 1–5점 척도로 환산'], ['파트별 정답률', 'Calculus·Precalculus는 계산기 불가/가능 파트를 따로'], ['문항별 해설', '틀린 문제는 오답 노트로 다시 풀기']].map(([t, d]) => h('div', { class: 'step' }, h('h3', {}, t), h('p', {}, d)))),
+    h('p', { class: 'small muted', style: 'margin-top:18px' }, '※ AP®는 College Board의 등록상표이며, 이 사이트는 College Board와 무관합니다. 모든 문항은 과목 체계와 난이도를 참고해 새로 만든 연습용 문항입니다.'),
+  );
+}
+
 let prefetchProducts = null;
 // The home pages never wait long for prices: after 1.5 s they render with "가격 불러오는 중" and redraw when the list arrives.
 let productsCache = null;
 const getProducts = async () => {
   if (productsCache && Date.now() - productsCache.at < 60000) return productsCache.v;
   const pre = prefetchProducts; prefetchProducts = null;
-  const p = (pre ? pre.then((v) => v || Promise.reject(new Error('products'))) : api('GET', '/products')).then((v) => { productsCache = { at: Date.now(), v }; return v; });
+  const p = (pre ? pre.then((v) => v || Promise.reject(new Error('products'))) : api('GET', '/products')).then((v) => { productsCache = { at: Date.now(), v }; if (apLive() && !$nav.querySelector('a[href="#/ap"]')) renderNav(); return v; });
   const quick = await Promise.race([p, new Promise((r) => setTimeout(() => r(null), 1500))]);
   if (quick) return quick;
   const hash = location.hash;
@@ -310,7 +358,7 @@ async function pageHome() {
   const { products, payment } = await getProducts();
   const toExams = () => document.getElementById('exams')?.scrollIntoView({ behavior: 'smooth' });
   const head = (n, k, t, d) => h('div', { class: 'section-title' }, h('div', {}, h('div', { class: 'kicker' }, `${n} — ${k}`), h('h2', {}, t), d ? h('p', {}, d) : null));
-  const live = onSale(Object.entries(EXAM_META).filter(([, m]) => !m.kr), products).map(([, m]) => m.name);
+  const live = onSale(Object.entries(EXAM_META).filter(([, m]) => !m.kr && !m.ap), products).map(([, m]) => m.name);
   mount(
     h('section', { class: 'hero' },
       h('div', {},
@@ -327,7 +375,7 @@ async function pageHome() {
     ),
     h('div', { class: 'marquee', 'aria-hidden': 'true' }, h('div', {}, [0, 1].map(() => live.map((x) => h('span', {}, x, h('i', {}, '★')))))),
     h('div', { id: 'exams' }), catTabs('us'), head('01', 'Exams', 'Choose your test', '원하는 시험과 횟수권을 고르세요. 결제가 확인되면 이용권이 즉시 지급됩니다.'),
-    (() => { const grid = h('div', { class: 'index' }); const cards = (l) => onSale(l, products).map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(Object.entries(EXAM_META).filter(([, m]) => !m.kr))); return [examSearch(grid, cards, ([, m]) => !m.kr), grid]; })(),
+    (() => { const grid = h('div', { class: 'index' }); const cards = (l) => onSale(l, products).map(([type, m], i) => examCard(type, m, i, products, payment)); grid.replaceChildren(...cards(Object.entries(EXAM_META).filter(([, m]) => !m.kr && !m.ap))); return [examSearch(grid, cards, ([, m]) => !m.kr && !m.ap), grid]; })(),
     head('02', 'Process', 'How it works', '가입부터 리포트까지, 군더더기 없이.'),
     h('div', { class: 'steps' }, [['회원가입', '이메일로 가입하고 학년을 입력합니다.'], ['결제', '결제가 확인되면 이용권이 바로 지급됩니다. 무통장입금은 입금 확인 후 지급됩니다.'], ['응시', '영역별 타이머와 함께 실전처럼 응시합니다.'], ['리포트', '점수·해설·성장 추이를 확인하고 PDF로 저장합니다.']].map(([t, d]) => h('div', { class: 'step' }, h('h3', {}, t), h('p', {}, d)))),
     head('03', 'Features', 'What you get'),
@@ -630,6 +678,20 @@ const EXAM_INFO = {
     tips: ['Verbal 논리 문항은 앞의 두 문장만으로 판단하세요(상식 금지).', '수량 비교는 계산 전에 같은 부분을 지우세요.', 'Language는 "No mistakes"도 정답일 수 있습니다.', '영역마다 시간이 짧으니 쉬운 문제부터 빠르게 푸세요.'] },
   ACT: { about: 'ACT 형식의 대학 입학 시험 모의고사입니다(2025년 개편 형식, 모두 4지선다). English·Math·Reading과 선택 영역 Science로 구성되며, 이 모의고사는 각 영역의 약 절반 분량입니다.', who: '미국 대학 지원을 준비하는 고등학생', score: '영역별 1–36점, Composite(English·Math·Reading 평균)와 STEM(Math·Science 평균)을 추정합니다.',
     tips: ['English는 밑줄 부분을 바꿀 필요가 없으면 NO CHANGE를 고르세요. 짧고 명확한 표현이 대개 정답입니다.', 'Science는 배경지식보다 그래프·표 읽기가 핵심입니다. 축과 단위를 먼저 보세요.', 'Reading은 지문 하나에 9분 안팎으로 시간을 나누세요.', 'Math는 오답 감점이 없으니 모든 문항에 답하세요.'] },
+  AP_CALCAB: { about: 'College Board AP Calculus AB 시험의 객관식(Section I) 형식입니다. Part A는 계산기 없이 30문항 60분, Part B는 그래핑 계산기를 써서 15문항 45분입니다. 극한·미분·적분 8개 단원을 실제 출제 비율대로 냅니다.', who: 'AP Calculus AB를 듣거나 5월 시험을 준비하는 9–12학년 학생', score: '두 파트를 합한 객관식 정답률로 예상 AP 점수(1–5)를 추정합니다. 서술형(FRQ)은 포함하지 않습니다.',
+    tips: ['Part A는 그래프·표에서 기울기와 넓이를 읽는 문항이 많습니다. 단위와 구간을 꼭 확인하세요.', 'Part B는 계산기(Desmos 등)로 교점·수치 미분·정적분을 빠르게 구하세요. 답은 소수 셋째 자리까지 맞춥니다.', 'f, f′, f″ 그래프 중 무엇이 주어졌는지 먼저 확인하세요.', '오답 감점이 없으니 모든 문항에 답하세요.'] },
+  AP_PRECALC: { about: 'College Board AP Precalculus 시험의 객관식(Section I) 형식입니다. Part A는 계산기 없이 28문항 80분, Part B는 그래핑 계산기를 써서 12문항 40분입니다. 시험 범위인 Units 1–3(다항·유리, 지수·로그, 삼각·극좌표 함수)에서 출제합니다.', who: 'AP Precalculus를 듣거나 시험을 준비하는 9–12학년 학생', score: '두 파트를 합한 객관식 정답률로 예상 AP 점수(1–5)를 추정합니다. 서술형(FRQ)은 포함하지 않습니다.',
+    tips: ['평균 변화율은 "두 점을 잇는 직선의 기울기"로 생각하세요.', '함수 변환은 안쪽(x) 변화는 반대로, 바깥 변화는 그대로 적용됩니다.', 'Part B에서는 회귀식(지수·삼각)을 계산기로 구하는 문항이 나옵니다.', '오답 감점이 없으니 모든 문항에 답하세요.'] },
+  AP_STAT: { about: 'College Board AP Statistics 시험의 객관식(Section I) 형식입니다. 42문항 90분이며 자료 탐색, 표본 추출과 실험 설계, 확률과 확률분포, 통계적 추론을 다룹니다.', who: 'AP Statistics를 듣거나 시험을 준비하는 10–12학년 학생', score: '객관식 정답률로 예상 AP 점수(1–5)를 추정합니다. 서술형(FRQ)은 포함하지 않습니다.',
+    tips: ['자료의 맥락(무엇을, 누구에게서 측정했는지)을 먼저 확인하세요.', '관찰 연구와 실험을 구분하세요. 인과 관계는 무작위 배정 실험에서만 결론지을 수 있습니다.', '신뢰구간·검정 문항은 조건(무작위, 10%, 정규성)부터 점검하세요.', '계산기를 쓸 수 있지만 해석 문항이 더 많습니다.'] },
+  AP_BIO: { about: 'College Board AP Biology 시험의 객관식(Section I) 형식입니다. 60문항 90분이며 생명의 화학, 세포, 에너지 대사, 세포 신호, 유전, 유전자 발현, 진화, 생태 8개 단원에서 나옵니다.', who: 'AP Biology를 듣거나 시험을 준비하는 10–12학년 학생', score: '객관식 정답률로 예상 AP 점수(1–5)를 추정합니다. 서술형(FRQ)은 포함하지 않습니다.',
+    tips: ['실험 문항은 독립변인·종속변인·대조군부터 찾으세요.', '그래프는 축과 단위를 읽은 뒤 추세를 말로 정리하세요.', '수분 퍼텐셜·카이제곱 같은 계산식을 익혀 두세요.', '오답 감점이 없으니 모든 문항에 답하세요.'] },
+  AP_CHEM: { about: 'College Board AP Chemistry 시험의 객관식(Section I) 형식입니다. 60문항 90분, 계산기 없이 풀며 원자 구조부터 열역학·전기화학까지 9개 단원에서 나옵니다.', who: 'AP Chemistry를 듣거나 시험을 준비하는 10–12학년 학생', score: '객관식 정답률로 예상 AP 점수(1–5)를 추정합니다. 서술형(FRQ)은 포함하지 않습니다.',
+    tips: ['계산기 없이 풀도록 수가 깔끔합니다. 어림셈으로 보기를 먼저 좁히세요.', '입자 모형 그림은 입자 수와 종류를 세어 확인하세요.', '평형·속도 문항은 무엇이 일정하게 유지되는지 먼저 정하세요.', '오답 감점이 없으니 모든 문항에 답하세요.'] },
+  AP_PSYCH: { about: 'College Board AP Psychology(2025 개편) 시험의 객관식(Section I) 형식입니다. 75문항 90분이며 생물학적 기초, 인지, 발달과 학습, 사회 심리와 성격, 정신 건강 5개 단원에서 나옵니다.', who: 'AP Psychology를 듣거나 시험을 준비하는 9–12학년 학생', score: '객관식 정답률로 예상 AP 점수(1–5)를 추정합니다. 서술형(AAQ·EBQ)은 포함하지 않습니다.',
+    tips: ['개념 정의보다 "이 상황에 해당하는 개념"을 고르는 문항이 많습니다.', '연구 방법 문항은 변인·표본·설계를 먼저 찾으세요.', '상관은 인과가 아닙니다.', '1문항에 1분 남짓이니 빠르게 넘어가세요.'] },
+  AP_CYBER: { about: 'College Board가 2027년 5월 첫 시행하는 AP Cybersecurity의 객관식 형식을 참고한 모의고사입니다. 위험 분석(Analyze Risk), 위험 완화(Mitigate Risk), 공격 탐지(Detect Attacks) 세 가지 기술을 시나리오·로그·규칙표 문항으로 평가합니다.', who: 'AP Cybersecurity를 듣거나 보안·네트워크에 관심 있는 9–12학년 학생', score: '객관식 정답률로 예상 AP 점수(1–5)를 추정합니다. 첫 시행 과목이라 점수 기준은 추정치입니다.',
+    tips: ['로그 문항은 시간·출발지·반복 패턴을 먼저 보세요.', '방화벽 규칙은 위에서부터 처음 일치하는 규칙이 적용됩니다.', '위험 = 가능성 × 영향. 가장 먼저 줄일 위험을 고르는 문항이 많습니다.', '방어 대책은 "가장 효과적이고 현실적인 것"을 고르세요.'] },
   WIDA: { about: 'WIDA ACCESS는 미국 K-12 영어 학습자의 영어 숙달도를 듣기·말하기·읽기·쓰기로 평가합니다.', who: '미국 공립학교 영어 학습자(ELL/EL), 영어 숙달도를 확인하려는 학생', score: '영역별 Proficiency Level 1~6. 종합 레벨은 읽기·쓰기 35%씩, 듣기·말하기 15%씩 가중합니다. 쓰기·말하기는 교사가 채점합니다.',
     tips: ['듣기는 핵심어(누가·언제·어디)를 메모하듯 들으세요.', '말하기는 완전한 문장으로 이유와 예시를 덧붙여 말해 보세요.', '쓰기는 첫 문장에 주제를 쓰고 연결어(first, then, because)를 활용하세요.'] },
 };
@@ -647,6 +709,13 @@ const SCORE_HELP = {
   STARM: 'Scaled Score와 GE(학년 환산)를 함께 보세요. GE 4.5는 4학년 5개월 수준이라는 뜻입니다.',
   IREADY: 'Scale Score와 배치 수준(Placement)을 함께 보세요. 같은 영역을 반복 응시해 변화를 확인하세요.',
   HSPT: '영역별 200–800 점수입니다. 500이 평균이며 종합 점수는 영역 평균입니다.',
+  AP_CALCAB: '객관식 정답률로 예상 AP 점수를 냅니다: 68%↑ 5 · 52%↑ 4 · 40%↑ 3 · 28%↑ 2. 서술형(FRQ)은 포함하지 않습니다.',
+  AP_PRECALC: '객관식 정답률로 예상 AP 점수를 냅니다: 65%↑ 5 · 52%↑ 4 · 40%↑ 3 · 28%↑ 2. 서술형(FRQ)은 포함하지 않습니다.',
+  AP_STAT: '객관식 정답률로 예상 AP 점수를 냅니다: 72%↑ 5 · 58%↑ 4 · 44%↑ 3 · 30%↑ 2. 서술형(FRQ)은 포함하지 않습니다.',
+  AP_BIO: '객관식 정답률로 예상 AP 점수를 냅니다: 72%↑ 5 · 58%↑ 4 · 44%↑ 3 · 30%↑ 2. 서술형(FRQ)은 포함하지 않습니다.',
+  AP_CHEM: '객관식 정답률로 예상 AP 점수를 냅니다: 72%↑ 5 · 58%↑ 4 · 44%↑ 3 · 30%↑ 2. 서술형(FRQ)은 포함하지 않습니다.',
+  AP_PSYCH: '객관식 정답률로 예상 AP 점수를 냅니다: 78%↑ 5 · 64%↑ 4 · 50%↑ 3 · 36%↑ 2. 서술형(AAQ·EBQ)은 포함하지 않습니다.',
+  AP_CYBER: '객관식 정답률로 예상 AP 점수를 냅니다: 72%↑ 5 · 58%↑ 4 · 44%↑ 3 · 30%↑ 2. 2027년 첫 시행 과목이라 기준은 추정치입니다.',
   ACT: '영역별 1–36점이며 Composite는 English·Math·Reading 평균입니다. Science는 STEM 점수에 반영됩니다.',
   KR_ENG: '추정 SR은 객관식 정답률을 해당 나이 기준 SR에 맞춰 환산한 값입니다. 정답률 70% 이상이면 입학 기준 충족, 85% 이상이면 상위 반을 추천합니다.',
   KR_KOR: '영역별 점수는 100점 환산입니다. 90점↑ 최상위 · 75↑ 상위 · 55↑ 중위 · 35↑ 기본 · 그 아래 기초로 판정합니다.',
@@ -1030,11 +1099,11 @@ async function pageExam(id) {
 /* ---------- exam integrity: focus loss / copy / fullscreen exit are recorded and shown on the report ---------- */
 const fsOk = () => !!document.documentElement.requestFullscreen;
 const fsButton = () => (fsOk() ? h('button', { class: 'btn sm alt fs-btn', title: '전체 화면', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {})) }, document.fullscreenElement ? '전체 화면 끄기' : '⛶ 전체 화면') : null);
-let integLast = 0, wasFull = false;
+let integLast = 0, wasFull = false, calcAllowed = false; // AP calculator parts: switching to a calculator window is not an integrity event
 function integrity(type) {
   const m = location.hash.match(/^#\/exam\/([\w-]+)/);
   if (!m || !document.querySelector('.qcard')) return;
-  const t = Date.now(); if (type === 'leave') { if (t - integLast < 2000) return; integLast = t; }
+  const t = Date.now(); if (type === 'leave') { if (calcAllowed) return; if (t - integLast < 2000) return; integLast = t; }
   fetch(`/api/attempts/${m[1]}/integrity`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ type }) }).catch(() => {});
   if (type === 'leave') toast('시험 화면을 벗어났습니다. 이탈 기록은 결과 리포트에 표시됩니다.');
   if (type === 'copy') toast('시험 문제는 복사할 수 없습니다. 복사 시도는 기록됩니다.');
@@ -1083,6 +1152,7 @@ function pageExamSection(id, state) {
           h('li', {}, state.penalty ? '이 시험은 오답 −¼점, 무응답 0점입니다. 확신이 없으면 비워 두는 것도 전략입니다.' : '안 푼 문항은 오답으로 처리되니 시간이 남으면 모두 답하세요.'),
           h('li', {}, '시간이 끝나면 이 영역은 자동으로 제출됩니다.')),
         sec.manual ? h('p', { class: 'muted' }, '이 영역은 교사가 직접 채점합니다.') : null,
+        sec.key === 'calc' ? h('p', { class: 'notice' }, '이 파트는 그래핑 계산기를 씁니다. 본인 계산기나 ', h('a', { href: 'https://www.desmos.com/calculator', target: '_blank', rel: 'noopener' }, 'Desmos 계산기'), '(새 창)를 쓰세요. 계산기 창으로 이동해도 이탈로 기록되지 않습니다.') : sec.key === 'noncalc' ? h('p', { class: 'notice' }, '이 파트는 계산기 없이 풉니다.') : null,
         h('button', { class: 'btn lg', onclick: () => { shownAt = Date.now(); draw(); } }, '시작하기')));
     }
     draw();
@@ -1090,6 +1160,7 @@ function pageExamSection(id, state) {
   const draw = () => {
     clearInterval(timerInt); stopSpeech();
     const sec = state.section, qs = state.questions, q = qs[cur], flags = getFlags();
+    calcAllowed = sec.key === 'calc';
     const timer = h('span', { class: 'timer' });
     const tick = () => { const left = Math.max(0, sec.deadline - (Date.now() + offset)); const m = Math.floor(left / 60000), s2 = Math.floor((left % 60000) / 1000); timer.textContent = `${m}:${String(s2).padStart(2, '0')}`; timer.classList.toggle('low', left < 60000); if (left <= 0) { clearInterval(timerInt); submitSection(true); } };
     const go = (i) => { if (i < 0 || i >= qs.length) return; cur = i; shownAt = Date.now(); draw(); };
@@ -1141,7 +1212,7 @@ function pageExamSection(id, state) {
     const last = cur === qs.length - 1;
     mount(h('div', { class: 'exam-shell' },
       h('div', { class: 'exam-top' },
-        h('div', { class: 'exam-head' }, h('div', { class: 'sec-pill' }, sec.name, h('i', {}, `${sec.pos ?? sec.index + 1}/${sec.count ?? sec.total}`)), counter, fsButton(), h('span', {}, '⏱ ', timer)),
+        h('div', { class: 'exam-head' }, h('div', { class: 'sec-pill' }, sec.name, h('i', {}, `${sec.pos ?? sec.index + 1}/${sec.count ?? sec.total}`)), counter, calcAllowed ? h('a', { class: 'btn sm alt', href: 'https://www.desmos.com/calculator', target: '_blank', rel: 'noopener' }, '계산기 열기') : null, fsButton(), h('span', {}, '⏱ ', timer)),
         palette),
       h('div', { class: 'qcard' + (longP ? ' split' : '') }, h('div', { class: 'qmeta' }, h('b', {}, `Question ${cur + 1}`, q.part ? h('span', { class: 'muted small', style: 'font-weight:500;margin-left:8px' }, q.part) : null), h('span', { class: 'row', style: 'gap:6px' }, clearBtn, flagBtn)), longP ? h('div', { class: 'splitwrap' }, body[0], h('div', { class: 'qside' }, body.slice(1))) : body,
         h('div', { class: 'exam-foot' },
@@ -1321,7 +1392,7 @@ function renderReport(r, id) {
     }
     return h('div', { class: 'ring' }, svg, h('div', { class: 'c' }, h('b', {}, big), h('span', {}, small)));
   };
-  const accent = { MAP: 'var(--map)', CAT4: 'var(--cat4)', WIDA: 'var(--wida)', SCAT: 'var(--scat)', SSAT: 'var(--ssat)', ISEE: 'var(--isee)', COGAT: 'var(--cogat)', SAT: 'var(--sat)', TOEFLJ: 'var(--toeflj)', TOEICB: 'var(--toeicb)', TOSEL: 'var(--tosel)', KHIST: 'var(--khist)', AMC8: 'var(--amc)', AMC10: 'var(--amc)', KANGAROO: 'var(--kangaroo)', SKKU: 'var(--skku)', NNAT: 'var(--nnat)', OLSAT: 'var(--olsat)', STAR: 'var(--star)', STARR: 'var(--star)', STARM: 'var(--star)', IREADY: 'var(--iready)', HSPT: 'var(--hspt)', ACT: 'var(--act)' }[t];
+  const accent = { MAP: 'var(--map)', CAT4: 'var(--cat4)', WIDA: 'var(--wida)', SCAT: 'var(--scat)', SSAT: 'var(--ssat)', ISEE: 'var(--isee)', COGAT: 'var(--cogat)', SAT: 'var(--sat)', TOEFLJ: 'var(--toeflj)', TOEICB: 'var(--toeicb)', TOSEL: 'var(--tosel)', KHIST: 'var(--khist)', AMC8: 'var(--amc)', AMC10: 'var(--amc)', KANGAROO: 'var(--kangaroo)', SKKU: 'var(--skku)', NNAT: 'var(--nnat)', OLSAT: 'var(--olsat)', STAR: 'var(--star)', STARR: 'var(--star)', STARM: 'var(--star)', IREADY: 'var(--iready)', HSPT: 'var(--hspt)', ACT: 'var(--act)', AP_CALCAB: 'var(--ap-math)', AP_PRECALC: 'var(--ap-math)', AP_STAT: 'var(--ap-stat)', AP_BIO: 'var(--ap-sci)', AP_CHEM: 'var(--ap-sci)', AP_PSYCH: 'var(--ap-soc)', AP_CYBER: 'var(--ap-cyber)' }[t];
   // Each section arrives formatted the way the real test reports it (main value, sub line, optional chip).
   const cards = Object.entries(sc.sections).map(([key, s]) => h('div', { class: 'ring-card' }, h('div', { class: 'muted small' }, s.name),
     ring(s.ring ?? s.pct ?? 0, s.main ?? '–', '', accent),
@@ -1620,7 +1691,7 @@ async function adminProducts(b) {
   };
   b.append(h('p', {}, h('button', { class: 'btn sm', onclick: () => edit() }, '+ 새 상품')), h('table', {}, products.map((p) => h('tr', {}, h('td', {}, p.exam_type), h('td', {}, p.title), h('td', {}, `${money(p.price_krw, 'KRW')} / ${money(p.price_usd_cents, 'USD')}`), h('td', {}, `${p.attempts}회/${p.valid_days}일`), h('td', {}, p.active ? '판매중' : '중지'), h('td', {}, h('button', { class: 'btn sm alt', onclick: () => edit(p) }, '수정'))))));
 }
-const SECTIONS = { MAP: ['reading', 'language', 'math'], CAT4: ['verbal', 'quantitative', 'nonverbal', 'spatial'], WIDA: ['listening', 'reading', 'writing', 'speaking'], SCAT: ['verbal', 'quantitative'], SSAT: ['writing', 'quantitative', 'reading', 'verbal'], ISEE: ['verbal', 'quantitative', 'reading', 'math', 'essay'], COGAT: ['verbal', 'quantitative', 'nonverbal'], SAT: ['rw', 'math'], TOEFLJ: ['listening', 'lfm', 'reading'], TOEICB: ['listening', 'reading'], TOSEL: ['listening', 'reading'], KHIST: ['history'], AMC8: ['math'], AMC10: ['math'], KANGAROO: ['math'], SKKU: ['math'], NNAT: ['nonverbal'], OLSAT: ['verbal', 'nonverbal'], STAR: ['reading', 'math'], IREADY: ['reading', 'math'], HSPT: ['verbal', 'quantitative', 'reading', 'math', 'language'], ACT: ['english', 'math', 'reading', 'science'], KR_ENG: ['reading', 'vocab', 'grammar', 'writing_creative', 'writing_expository'], KR_KOR: ['nonfiction', 'literature', 'vocab', 'writing'], KR_MATH: ['number', 'geometry', 'pattern', 'problem'] };
+const SECTIONS = { MAP: ['reading', 'language', 'math'], CAT4: ['verbal', 'quantitative', 'nonverbal', 'spatial'], WIDA: ['listening', 'reading', 'writing', 'speaking'], SCAT: ['verbal', 'quantitative'], SSAT: ['writing', 'quantitative', 'reading', 'verbal'], ISEE: ['verbal', 'quantitative', 'reading', 'math', 'essay'], COGAT: ['verbal', 'quantitative', 'nonverbal'], SAT: ['rw', 'math'], TOEFLJ: ['listening', 'lfm', 'reading'], TOEICB: ['listening', 'reading'], TOSEL: ['listening', 'reading'], KHIST: ['history'], AMC8: ['math'], AMC10: ['math'], KANGAROO: ['math'], SKKU: ['math'], NNAT: ['nonverbal'], OLSAT: ['verbal', 'nonverbal'], STAR: ['reading', 'math'], IREADY: ['reading', 'math'], HSPT: ['verbal', 'quantitative', 'reading', 'math', 'language'], ACT: ['english', 'math', 'reading', 'science'], AP_CALCAB: ['noncalc', 'calc'], AP_PRECALC: ['noncalc', 'calc'], AP_STAT: ['mcq'], AP_BIO: ['mcq'], AP_CHEM: ['mcq'], AP_PSYCH: ['mcq'], AP_CYBER: ['mcq'], KR_ENG: ['reading', 'vocab', 'grammar', 'writing_creative', 'writing_expository'], KR_KOR: ['nonfiction', 'literature', 'vocab', 'writing'], KR_MATH: ['number', 'geometry', 'pattern', 'problem'] };
 async function adminQuestions(b) {
   const fe = h('select', {}, h('option', { value: '' }, '전체 시험'), ...Object.keys(SECTIONS).map((x) => h('option', {}, x)));
   const list = h('div', {});
@@ -1812,6 +1883,7 @@ async function route() {
       case 'report': return await pageReport(seg[1]);
       case 'shared': return await pageShared(seg[1]);
       case 'kr': return await pageKr();
+      case 'ap': return await pageAp();
       case 'family': return await pageFamily();
       case 'classes': return await pageClasses(seg[1]);
       case 'practice': return await pagePractice(q);

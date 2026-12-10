@@ -206,6 +206,16 @@ EXAMS.ACT = { // enhanced ACT (2025+): Composite = English · Math · Reading; S
   ],
 };
 
+// AP (multiple-choice section only): one level, item difficulty 1–3; result = MCQ % → estimated AP score 1–5 (`ap.cuts` = % for 5/4/3/2).
+const AP = (subject, cuts, sections) => ({ title: `AP ${subject} 스타일 모의고사 (객관식)`, category: 'ap', adaptive: false, ap: { subject, cuts }, sections });
+EXAMS.AP_CALCAB = AP('Calculus AB', [68, 52, 40, 28], [{ key: 'noncalc', name: 'Part A · 계산기 불가', n: 30, minutes: 60 }, { key: 'calc', name: 'Part B · 그래핑 계산기', n: 15, minutes: 45 }]);
+EXAMS.AP_PRECALC = AP('Precalculus', [65, 52, 40, 28], [{ key: 'noncalc', name: 'Part A · 계산기 불가', n: 28, minutes: 80 }, { key: 'calc', name: 'Part B · 그래핑 계산기', n: 12, minutes: 40 }]);
+EXAMS.AP_STAT = AP('Statistics', [72, 58, 44, 30], [{ key: 'mcq', name: 'Multiple Choice', n: 42, minutes: 90 }]);
+EXAMS.AP_BIO = AP('Biology', [72, 58, 44, 30], [{ key: 'mcq', name: 'Multiple Choice', n: 60, minutes: 90 }]);
+EXAMS.AP_CHEM = AP('Chemistry', [72, 58, 44, 30], [{ key: 'mcq', name: 'Multiple Choice · 계산기 불가', n: 60, minutes: 90 }]);
+EXAMS.AP_PSYCH = AP('Psychology', [78, 64, 50, 36], [{ key: 'mcq', name: 'Multiple Choice', n: 75, minutes: 90 }]);
+EXAMS.AP_CYBER = AP('Cybersecurity', [72, 58, 44, 30], [{ key: 'mcq', name: 'Multiple Choice', n: 60, minutes: 80 }]);
+
 /**
  * Levels / grade bands. The bank is tagged by difficulty (1-5), not by grade, so a level selects a difficulty window
  * (and, where the real test reports on a different scale per level, that scale). Windows widen automatically when a
@@ -243,6 +253,7 @@ EXAMS.SKKU.levels = ['초1', '초2', '초3', '초4', '초5', '초6', '중1', '�
   .map((g, i) => L(`g${i + 1}`, `${g} 성대경시`, `${{ 초: '초등', 중: '중학교', 고: '고등학교' }[g[0]]} ${g.slice(1)}학년`, 3 * i + 1, 3 * i + 3, { cap: 3 * i + 3, floor: 3 * i + 1 }));
 EXAMS.NNAT.levels = [L('ab', 'Level A–B', '유치원–1학년', 1, 2), L('cd', 'Level C–D', '2–5학년', 2, 3), L('ef', 'Level E–F', '6–9학년', 3, 4), L('g', 'Level G', '10–12학년', 4, 5)];
 EXAMS.OLSAT.levels = [L('ab', 'Level A–B', '유치원–1학년', 1, 2), L('cd', 'Level C–D', '2–3학년', 2, 3), L('ef', 'Level E–F', '4–8학년', 3, 4), L('g', 'Level G', '9–12학년', 4, 5)];
+for (const t of ['AP_CALCAB', 'AP_PRECALC', 'AP_STAT', 'AP_BIO', 'AP_CHEM', 'AP_PSYCH', 'AP_CYBER']) EXAMS[t].levels = [L('std', `AP ${EXAMS[t].ap.subject}`, '9–12학년', 1, 3, { cap: 3 })];
 EXAMS.HSPT.levels = [L('std', 'HSPT', '8학년 (9학년 입학)', 1, 3, { cap: 3 })];
 EXAMS.ACT.levels = [L('std', 'ACT', '10–12학년', 1, 3, { cap: 3 })];
 

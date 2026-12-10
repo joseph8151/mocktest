@@ -1,0 +1,655 @@
+[
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "What was the concordance rate for identical twins raised together?",
+  "choices": [
+   "30%",
+   "52%",
+   "60%",
+   "65%"
+  ],
+  "answer": 3,
+  "explanation": "Concordance is the proportion of pairs in which both twins have the trait: 52 of 80 pairs is 65%. The value 52 is the raw count of pairs, not a rate.",
+  "passage": "A research team studied a diagnosed reading disability in same-sex twin pairs drawn from a national twin registry. A pair was counted as concordant if both twins had the diagnosis.\n\nTwin type | Pairs studied | Concordant pairs\nIdentical (monozygotic), raised together | 80 | 52\nFraternal (dizygotic), raised together | 100 | 30\nIdentical (monozygotic), raised apart | 20 | 12"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which conclusion is best supported by the data?",
+  "choices": [
+   "Genes likely contribute to the disability, but other factors also matter, because identical twins are more concordant than fraternal twins yet are not 100% concordant.",
+   "Genes play no role in the disability, because some identical twins differ in whether they have it.",
+   "The shared home environment is the main cause of the disability, because every group of twins was raised together.",
+   "Genes fully determine the disability, because identical twins are more concordant than fraternal twins."
+  ],
+  "answer": 0,
+  "explanation": "Identical twins share nearly all their genes and fraternal twins about half, so higher identical-twin concordance points to a genetic contribution; concordance well below 100% shows that nongenetic factors also play a role.",
+  "passage": "A research team studied a diagnosed reading disability in same-sex twin pairs drawn from a national twin registry. A pair was counted as concordant if both twins had the diagnosis.\n\nTwin type | Pairs studied | Concordant pairs\nIdentical (monozygotic), raised together | 80 | 52\nFraternal (dizygotic), raised together | 100 | 30\nIdentical (monozygotic), raised apart | 20 | 12"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which statement about the identical twins raised apart is most accurate?",
+  "choices": [
+   "Because these twins share no environment at all, their concordance rate is a direct measure of the heritability of the disability.",
+   "Their concordance is only slightly lower than that of identical twins raised together, suggesting the shared home adds little, but the small number of pairs makes this estimate imprecise.",
+   "Their lower concordance shows that the home environment is the main cause of the disability.",
+   "Because twins were randomly assigned to different homes, this group allows a causal conclusion about genes."
+  ],
+  "answer": 1,
+  "explanation": "Concordance of 60% (12 of 20) versus 65% suggests a modest role for the shared home, but 20 pairs is a small sample. Separated twins still shared a prenatal environment and were not randomly placed, so the rate is neither a pure heritability estimate nor experimental evidence.",
+  "passage": "A research team studied a diagnosed reading disability in same-sex twin pairs drawn from a national twin registry. A pair was counted as concordant if both twins had the diagnosis.\n\nTwin type | Pairs studied | Concordant pairs\nIdentical (monozygotic), raised together | 80 | 52\nFraternal (dizygotic), raised together | 100 | 30\nIdentical (monozygotic), raised apart | 20 | 12"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What is the dependent variable in this study?",
+  "choices": [
+   "Each participant's average reaction time over the 50 trials",
+   "The 30-minute wait between drinking and testing",
+   "The amount of caffeine in the beverage each participant drank",
+   "Whether the assistant knew which beverage a participant received"
+  ],
+  "answer": 0,
+  "explanation": "The dependent variable is the outcome measured to see whether it changes with the independent variable; here that is reaction time. The caffeine dose is the manipulated independent variable.",
+  "passage": "Forty-five adult volunteers were randomly assigned to drink a beverage containing 0 mg, 100 mg, or 200 mg of caffeine (15 per group). The beverages looked and tasted identical, and neither the participants nor the assistant who ran the sessions knew which beverage each person received. Thirty minutes later, each participant pressed a key as quickly as possible whenever a light flashed, and the researchers recorded the person's average reaction time over 50 trials.\n\nCaffeine group | Mean reaction time (ms) | Standard deviation (ms)\n0 mg | 312 | 30\n100 mg | 285 | 28\n200 mg | 281 | 41"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "What is the main purpose of keeping both the participants and the assistant unaware of which beverage each person drank?",
+  "choices": [
+   "To make informed consent unnecessary because participants cannot know their condition",
+   "To prevent participants' expectations and the assistant's behavior from influencing the reaction times",
+   "To eliminate differences in caffeine tolerance among the participants",
+   "To make the sample representative of all adults so that results can be generalized"
+  ],
+  "answer": 1,
+  "explanation": "A double-blind procedure controls for placebo or expectancy effects in participants and experimenter bias in the researcher. Representativeness comes from random sampling, and individual differences are handled by random assignment, not blinding.",
+  "passage": "Forty-five adult volunteers were randomly assigned to drink a beverage containing 0 mg, 100 mg, or 200 mg of caffeine (15 per group). The beverages looked and tasted identical, and neither the participants nor the assistant who ran the sessions knew which beverage each person received. Thirty minutes later, each participant pressed a key as quickly as possible whenever a light flashed, and the researchers recorded the person's average reaction time over 50 trials.\n\nCaffeine group | Mean reaction time (ms) | Standard deviation (ms)\n0 mg | 312 | 30\n100 mg | 285 | 28\n200 mg | 281 | 41"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which interpretation of the results is most appropriate?",
+  "choices": [
+   "The 200 mg group had the most consistent reaction times, so 200 mg is the most reliable dose for improving speed.",
+   "Caffeine slowed reaction time, because the groups that received caffeine had smaller numbers in the table.",
+   "Because the 200 mg mean was the lowest, the study demonstrated a statistically significant improvement from 100 mg to 200 mg.",
+   "Mean reaction time was faster with caffeine than without it, but the 200 mg group barely differed from the 100 mg group and was more variable, so the data do not show a clear added benefit of the higher dose."
+  ],
+  "answer": 3,
+  "explanation": "Lower reaction times mean faster responses, so both caffeine groups were faster than the 0 mg group. The 200 mg group had the largest standard deviation (least consistent), and a 4 ms difference in means cannot be called significant without an inferential test.",
+  "passage": "Forty-five adult volunteers were randomly assigned to drink a beverage containing 0 mg, 100 mg, or 200 mg of caffeine (15 per group). The beverages looked and tasted identical, and neither the participants nor the assistant who ran the sessions knew which beverage each person received. Thirty minutes later, each participant pressed a key as quickly as possible whenever a light flashed, and the researchers recorded the person's average reaction time over 50 trials.\n\nCaffeine group | Mean reaction time (ms) | Standard deviation (ms)\n0 mg | 312 | 30\n100 mg | 285 | 28\n200 mg | 281 | 41"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The graph shows the membrane potential of a single neuron that received two stimuli of different strengths. Which principle does the graph best illustrate?",
+  "choices": [
+   "Refractory period: the first stimulus left the neuron unable to respond until the second stimulus",
+   "Reuptake: neurotransmitter reabsorbed after the first stimulus prevented a full response to it",
+   "Graded firing: the size of an action potential grows in proportion to the strength of the stimulus",
+   "All-or-none response: an action potential occurs only when depolarization reaches threshold"
+  ],
+  "answer": 3,
+  "explanation": "The weak first stimulus produced a small change that stayed below threshold, so no action potential occurred; the stronger second stimulus crossed threshold and produced a full spike. Action potentials do not vary in size with stimulus strength.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 270\" width=\"400\" height=\"270\" font-family=\"sans-serif\"><line x1=\"60\" y1=\"225\" x2=\"385\" y2=\"225\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"225\" stroke=\"black\" stroke-width=\"2\"/><text x=\"54\" y=\"230.0\" font-size=\"13\" text-anchor=\"end\">-90</text><line x1=\"56\" y1=\"225.0\" x2=\"60\" y2=\"225.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"54\" y=\"200.7\" font-size=\"13\" text-anchor=\"end\">-70</text><line x1=\"56\" y1=\"195.7\" x2=\"60\" y2=\"195.7\" stroke=\"black\" stroke-width=\"2\"/><text x=\"54\" y=\"178.8\" font-size=\"13\" text-anchor=\"end\">-55</text><line x1=\"56\" y1=\"173.8\" x2=\"60\" y2=\"173.8\" stroke=\"black\" stroke-width=\"2\"/><text x=\"54\" y=\"98.2\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"56\" y1=\"93.2\" x2=\"60\" y2=\"93.2\" stroke=\"black\" stroke-width=\"2\"/><text x=\"54\" y=\"39.6\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"56\" y1=\"34.6\" x2=\"60\" y2=\"34.6\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"173.8\" x2=\"385\" y2=\"173.8\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"385\" y=\"167.8\" font-size=\"13\" text-anchor=\"end\" fill=\"#666666\">threshold</text><polyline points=\"60.0,195.7 61.6,195.7 63.2,195.7 64.9,195.7 66.5,195.7 68.1,195.7 69.8,195.7 71.4,195.7 73.0,195.7 74.6,195.7 76.2,195.7 77.9,195.7 79.5,195.7 81.1,195.7 82.8,195.7 84.4,195.7 86.0,195.7 87.6,195.7 89.2,195.7 90.9,195.7 92.5,195.7 94.1,195.7 95.8,195.7 97.4,195.7 99.0,195.7 100.6,195.7 102.3,195.7 103.9,195.7 105.5,195.7 107.1,195.7 108.8,195.7 110.4,195.6 112.0,195.5 113.6,195.3 115.3,195.1 116.9,194.7 118.5,194.2 120.1,193.5 121.8,192.5 123.4,191.4 125.0,190.1 126.6,188.7 128.2,187.3 129.9,186.0 131.5,184.9 133.1,184.2 134.8,184.0 136.4,184.2 138.0,184.9 139.6,186.0 141.2,187.3 142.9,188.7 144.5,190.1 146.1,191.4 147.7,192.5 149.4,193.5 151.0,194.2 152.6,194.7 154.2,195.1 155.9,195.3 157.5,195.5 159.1,195.6 160.7,195.7 162.4,195.7 164.0,195.7 165.6,195.7 167.2,195.7 168.9,195.7 170.5,195.7 172.1,195.7 173.7,195.7 175.4,195.7 177.0,195.7 178.6,195.7 180.2,195.7 181.9,195.7 183.5,195.7 185.1,195.7 186.7,195.7 188.4,195.7 190.0,195.7 191.6,195.7 193.2,195.7 194.9,195.7 196.5,195.7 198.1,195.7 199.7,195.7 201.4,195.7 203.0,195.7 204.6,195.7 206.2,195.7 207.9,195.7 209.5,195.7 211.1,195.7 212.7,195.7 214.4,195.7 216.0,195.7 217.6,195.7 219.2,195.7 220.9,195.7 222.5,195.7 224.1,195.7 225.7,195.7 227.4,195.7 229.0,195.7 230.6,195.7 232.2,195.7 233.9,193.5 235.5,191.3 237.1,189.1 238.7,186.9 240.4,184.7 242.0,182.5 243.6,180.3 245.2,178.1 246.9,175.9 248.5,173.8 250.1,159.8 251.7,145.9 253.4,132.0 255.0,118.1 256.6,104.2 258.2,90.3 259.9,76.4 261.5,62.5 263.1,48.6 264.7,34.6 266.4,47.4 268.0,60.2 269.6,72.9 271.2,85.7 272.9,98.4 274.5,111.2 276.1,124.0 277.7,136.7 279.4,149.5 281.0,162.2 282.6,175.0 284.2,187.8 285.9,200.5 287.5,213.3 289.1,212.7 290.7,212.2 292.4,211.6 294.0,211.1 295.6,210.5 297.2,210.0 298.9,209.4 300.5,208.9 302.1,208.3 303.7,207.8 305.4,207.2 307.0,206.7 308.6,206.1 310.2,205.6 311.9,205.0 313.5,204.5 315.1,204.0 316.7,203.4 318.4,202.9 320.0,202.3 321.6,201.8 323.2,201.2 324.9,200.7 326.5,200.1 328.1,199.6 329.7,199.0 331.4,198.5 333.0,197.9 334.6,197.4 336.2,196.8 337.9,196.3 339.5,195.7 341.1,195.7 342.7,195.7 344.4,195.7 346.0,195.7 347.6,195.7 349.2,195.7 350.9,195.7 352.5,195.7 354.1,195.7 355.7,195.7 357.4,195.7 359.0,195.7 360.6,195.7 362.2,195.7 363.9,195.7 365.5,195.7 367.1,195.7 368.8,195.7 370.4,195.7 372.0,195.7 373.6,195.7 375.3,195.7 376.9,195.7 378.5,195.7 380.1,195.7 381.8,195.7 383.4,195.7 385.0,195.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><line x1=\"125.0\" y1=\"227\" x2=\"125.0\" y2=\"213\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"125.0\" y=\"243\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">Stimulus 1</text><line x1=\"229.0\" y1=\"227\" x2=\"229.0\" y2=\"213\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"229.0\" y=\"243\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b31942\">Stimulus 2</text><text x=\"222.5\" y=\"266\" font-size=\"13\" text-anchor=\"middle\">Time (ms)</text><text x=\"14\" y=\"122.5\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 122.5)\">Membrane potential (mV)</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A researcher asked 14 high school students how many hours they used screens in the two hours before bed and recorded how many minutes they slept that night. Which value is the best estimate of the correlation coefficient for these data?",
+  "choices": [
+   "about −0.95",
+   "about −0.30",
+   "about +0.30",
+   "about +0.95"
+  ],
+  "answer": 0,
+  "explanation": "The points fall close to a straight line that slopes downward, which indicates a strong negative correlation near −1. A positive value would require sleep to increase as screen time increases.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><line x1=\"65\" y1=\"230\" x2=\"385\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"65\" y1=\"15\" x2=\"65\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"65.0\" y1=\"230\" x2=\"65.0\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"65.0\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"123.2\" y1=\"230\" x2=\"123.2\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"123.2\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">1</text><line x1=\"181.4\" y1=\"230\" x2=\"181.4\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"181.4\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"239.5\" y1=\"230\" x2=\"239.5\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"239.5\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">3</text><line x1=\"297.7\" y1=\"230\" x2=\"297.7\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"297.7\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"355.9\" y1=\"230\" x2=\"355.9\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"355.9\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"60\" y1=\"206.1\" x2=\"65\" y2=\"206.1\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"211.1\" font-size=\"13\" text-anchor=\"end\">340</text><line x1=\"60\" y1=\"158.3\" x2=\"65\" y2=\"158.3\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"163.3\" font-size=\"13\" text-anchor=\"end\">380</text><line x1=\"60\" y1=\"110.6\" x2=\"65\" y2=\"110.6\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"115.6\" font-size=\"13\" text-anchor=\"end\">420</text><line x1=\"60\" y1=\"62.8\" x2=\"65\" y2=\"62.8\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"67.8\" font-size=\"13\" text-anchor=\"end\">460</text><line x1=\"60\" y1=\"15.0\" x2=\"65\" y2=\"15.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"20.0\" font-size=\"13\" text-anchor=\"end\">500</text><circle cx=\"94.1\" cy=\"50.8\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"123.2\" cy=\"68.8\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"123.2\" cy=\"98.6\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"152.3\" cy=\"80.7\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"181.4\" cy=\"110.6\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"181.4\" cy=\"134.4\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"210.5\" cy=\"122.5\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"239.5\" cy=\"158.3\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"239.5\" cy=\"128.5\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"268.6\" cy=\"176.2\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"297.7\" cy=\"164.3\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"297.7\" cy=\"194.2\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"326.8\" cy=\"206.1\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"355.9\" cy=\"200.1\" r=\"5\" fill=\"#0a1f44\"/><text x=\"225.0\" y=\"274\" font-size=\"13\" text-anchor=\"middle\">Screen time in the 2 h before bed (h, self-report)</text><text x=\"14\" y=\"122.5\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 122.5)\">Sleep (min)</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Based on the scatterplot, which conclusion is justified?",
+  "choices": [
+   "Reducing screen time before bed would cause these students to sleep longer.",
+   "Screen time before bed is the only factor that determines how long students sleep.",
+   "Students who reported more screen time before bed tended to sleep less, but the data cannot show that screen time causes shorter sleep.",
+   "Because the relationship is negative, screen time and sleep are unrelated."
+  ],
+  "answer": 2,
+  "explanation": "A correlational study shows how two variables are related but not why; a third variable such as stress or homework load could affect both. A negative correlation is a relationship, not the absence of one.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><line x1=\"65\" y1=\"230\" x2=\"385\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"65\" y1=\"15\" x2=\"65\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"65.0\" y1=\"230\" x2=\"65.0\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"65.0\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"123.2\" y1=\"230\" x2=\"123.2\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"123.2\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">1</text><line x1=\"181.4\" y1=\"230\" x2=\"181.4\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"181.4\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"239.5\" y1=\"230\" x2=\"239.5\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"239.5\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">3</text><line x1=\"297.7\" y1=\"230\" x2=\"297.7\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"297.7\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"355.9\" y1=\"230\" x2=\"355.9\" y2=\"235\" stroke=\"black\" stroke-width=\"2\"/><text x=\"355.9\" y=\"250\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"60\" y1=\"206.1\" x2=\"65\" y2=\"206.1\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"211.1\" font-size=\"13\" text-anchor=\"end\">340</text><line x1=\"60\" y1=\"158.3\" x2=\"65\" y2=\"158.3\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"163.3\" font-size=\"13\" text-anchor=\"end\">380</text><line x1=\"60\" y1=\"110.6\" x2=\"65\" y2=\"110.6\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"115.6\" font-size=\"13\" text-anchor=\"end\">420</text><line x1=\"60\" y1=\"62.8\" x2=\"65\" y2=\"62.8\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"67.8\" font-size=\"13\" text-anchor=\"end\">460</text><line x1=\"60\" y1=\"15.0\" x2=\"65\" y2=\"15.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"57\" y=\"20.0\" font-size=\"13\" text-anchor=\"end\">500</text><circle cx=\"94.1\" cy=\"50.8\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"123.2\" cy=\"68.8\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"123.2\" cy=\"98.6\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"152.3\" cy=\"80.7\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"181.4\" cy=\"110.6\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"181.4\" cy=\"134.4\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"210.5\" cy=\"122.5\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"239.5\" cy=\"158.3\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"239.5\" cy=\"128.5\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"268.6\" cy=\"176.2\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"297.7\" cy=\"164.3\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"297.7\" cy=\"194.2\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"326.8\" cy=\"206.1\" r=\"5\" fill=\"#0a1f44\"/><circle cx=\"355.9\" cy=\"200.1\" r=\"5\" fill=\"#0a1f44\"/><text x=\"225.0\" y=\"274\" font-size=\"13\" text-anchor=\"middle\">Screen time in the 2 h before bed (h, self-report)</text><text x=\"14\" y=\"122.5\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 14 122.5)\">Sleep (min)</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A study reports that the heritability of height in a large, well-fed population is about 0.80. Which statement correctly interprets this value?",
+  "choices": [
+   "About 80% of the variation in height among people in that population is associated with genetic differences.",
+   "About 80% of any one person's height is produced by genes and 20% by environment.",
+   "Height differences between this population and a poorly fed population are 80% genetic.",
+   "Height will be 80% the same in every population, regardless of diet or living conditions."
+  ],
+  "answer": 0,
+  "explanation": "Heritability describes the proportion of variation within a particular population that is attributable to genetic differences; it says nothing about how much of an individual's trait is genetic. It can change across environments and cannot explain differences between groups."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In one community every child receives identical, high-quality schooling and nutrition. Compared with a community where these conditions vary widely, how would the heritability of a test score most likely differ?",
+  "choices": [
+   "Heritability would be identical, because heritability is a fixed property of a trait.",
+   "Heritability would be lower, because a good environment reduces the influence of genes on behavior.",
+   "Heritability would be higher, because less environmental variation leaves genetic differences to account for more of the remaining variation.",
+   "Heritability would be zero, because everyone in the community has the same environment."
+  ],
+  "answer": 2,
+  "explanation": "When environments are made more uniform, a larger share of the remaining differences among people reflects genetic differences, so heritability rises. Heritability is population-specific, and it would reach zero only if genetic variation were absent."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Children adopted at birth are found to resemble their biological parents more than their adoptive parents in a measure of shyness. What does this finding most directly suggest?",
+  "choices": [
+   "Parenting style is the main source of differences in shyness.",
+   "Genetic factors contribute to differences in shyness.",
+   "Shyness cannot be measured reliably in adopted children.",
+   "Shyness is learned mainly through observing the adoptive parents."
+  ],
+  "answer": 1,
+  "explanation": "Adoptees share genes but not the home environment with biological parents, so greater resemblance to them points to a genetic contribution. If parenting were the main influence, the children would resemble the adoptive parents more."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Young children around the world readily develop fears of snakes and heights but rarely develop fears of electrical outlets, which are more dangerous today. An evolutionary psychologist would most likely explain this pattern by arguing that",
+  "choices": [
+   "fears of threats that endangered ancestors were more likely to aid survival and be passed on",
+   "electrical outlets are too unfamiliar for children to perceive as threats",
+   "children learn fears mainly by observing which objects their parents avoid",
+   "fear responses are entirely determined by recent personal experience"
+  ],
+  "answer": 0,
+  "explanation": "Evolutionary psychology explains behavior in terms of natural selection: ancestors who quickly feared snakes and heights were more likely to survive and reproduce. Outlets are too recent to have shaped inherited predispositions."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Researchers find that rat pups that received little licking and grooming from their mothers show lasting changes in how stress-related genes are switched on, even though their DNA sequence is unchanged. This finding illustrates",
+  "choices": [
+   "natural selection, in which the environment favors certain inherited traits",
+   "mutation, in which experience permanently alters the DNA sequence",
+   "heritability, in which genes explain variation within a population",
+   "epigenetics, in which experience influences gene expression"
+  ],
+  "answer": 3,
+  "explanation": "Epigenetic marks, such as chemical tags on DNA, change whether genes are expressed without altering the genetic code. Mutation changes the DNA sequence itself, which did not happen here."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "While hiking, Dana suddenly sees a large bear on the trail. Her heart races, her pupils dilate, and digestion slows. Which division of the nervous system is mainly responsible for these changes?",
+  "choices": [
+   "Sympathetic nervous system",
+   "Somatic nervous system",
+   "Central nervous system",
+   "Parasympathetic nervous system"
+  ],
+  "answer": 0,
+  "explanation": "The sympathetic division of the autonomic nervous system arouses the body for fight or flight. The parasympathetic division does the opposite, calming the body afterward."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After finishing a stressful job interview, Malik sits in his car and notices his heartbeat slowing and his breathing becoming steady. Which division of the nervous system is most active now?",
+  "choices": [
+   "Somatic nervous system",
+   "Parasympathetic nervous system",
+   "Spinal reflex system",
+   "Sympathetic nervous system"
+  ],
+  "answer": 1,
+  "explanation": "The parasympathetic division conserves energy and returns the body to a calm state after arousal. The sympathetic division produced the racing heart during the interview."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "After an injury, a patient cannot voluntarily move his right hand, although his heart rate, digestion, and breathing are normal. Damage to which part of the nervous system best explains these symptoms?",
+  "choices": [
+   "The parasympathetic nervous system",
+   "The autonomic nervous system",
+   "The somatic nervous system",
+   "The endocrine system"
+  ],
+  "answer": 2,
+  "explanation": "The somatic nervous system controls voluntary movement of skeletal muscles, while the autonomic system regulates internal organs such as the heart, so intact autonomic functions point to somatic damage."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A child touches a hot pan and pulls her hand back before she feels any pain. What best explains why the withdrawal happens before the pain is felt?",
+  "choices": [
+   "The withdrawal is triggered by a reflex circuit in the spinal cord before the pain signal reaches the brain.",
+   "The cerebellum detects heat and moves the hand automatically.",
+   "Pain signals travel faster than motor signals, so the brain orders the movement first.",
+   "The motor cortex responds to heat before the sensory cortex does."
+  ],
+  "answer": 0,
+  "explanation": "In a spinal reflex, sensory neurons connect through interneurons in the spinal cord directly to motor neurons, so the hand moves without waiting for the brain. The conscious feeling of pain arrives slightly later, after the signal reaches the brain."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A person whose spinal cord was completely severed at the lower back cannot feel a pinprick on her leg. Yet when a doctor taps just below her kneecap, her leg kicks. What best explains this observation?",
+  "choices": [
+   "The kick is a voluntary movement that the motor cortex produces without sensory input.",
+   "The injury damaged only motor neurons, leaving the sensory pathway to the brain intact.",
+   "The brain receives the tap signal through the autonomic nervous system instead of the spinal cord.",
+   "The knee-jerk reflex is controlled by circuits in the spinal cord below the injury that do not require the brain."
+  ],
+  "answer": 3,
+  "explanation": "Simple reflexes are organized in the spinal cord, so they can occur even when the connection to the brain is cut. Her inability to feel the pinprick shows the sensory pathway to the brain is interrupted, so conscious, brain-based routes cannot explain the kick."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In multiple sclerosis, the immune system damages the myelin around axons in the brain and spinal cord. Which symptom is most likely to result?",
+  "choices": [
+   "Loss of the ability to produce hormones, leading to growth problems",
+   "Faster neural transmission, leading to muscle spasms and heightened senses",
+   "Slowed or disrupted communication between neurons, leading to problems with movement and sensation",
+   "Excess neurotransmitter release, leading to hallucinations"
+  ],
+  "answer": 2,
+  "explanation": "Myelin insulates axons and speeds the transmission of neural impulses, so its loss slows or disrupts signaling. This produces symptoms such as weakness, numbness, and poor coordination."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A student compares the effects of a sudden scare and of a slow-acting hormone released during a stressful week. Which statement correctly compares the endocrine system with the nervous system?",
+  "choices": [
+   "Endocrine messages act only on the brain, whereas neural messages act only on the body.",
+   "Endocrine messages are faster and shorter-lived than neural messages.",
+   "Endocrine messages travel through the bloodstream and act more slowly, but their effects usually last longer.",
+   "Endocrine messages travel along axons and act faster than neural messages."
+  ],
+  "answer": 2,
+  "explanation": "Hormones are carried by the blood and take longer to reach target tissues, but their effects tend to persist. Neural messages travel quickly along neurons and end quickly."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A gentle touch and a hard press on the skin each cause a sensory neuron to fire. How does the neuron signal that the hard press is stronger?",
+  "choices": [
+   "It releases a different neurotransmitter.",
+   "It fires action potentials more frequently.",
+   "It fires action potentials that travel more slowly.",
+   "It fires action potentials of greater size."
+  ],
+  "answer": 1,
+  "explanation": "Because action potentials are all-or-none and always the same size, stimulus intensity is coded by firing rate and by the number of neurons activated."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Immediately after a neuron fires, a second stimulus of normal strength fails to trigger another action potential. Which concept explains this result?",
+  "choices": [
+   "Myelination",
+   "Refractory period",
+   "Threshold",
+   "Reuptake"
+  ],
+  "answer": 1,
+  "explanation": "During the refractory period, the neuron is resetting its resting potential and cannot fire again right away. Threshold is the level of stimulation required to fire, not a period of unresponsiveness."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A neuron receives signals from several other neurons at the same moment: five release excitatory neurotransmitters and five release inhibitory neurotransmitters of equal strength. A researcher then blocks the inhibitory inputs. What is the most likely result?",
+  "choices": [
+   "The neuron becomes more likely to reach threshold and fire.",
+   "The neuron becomes less likely to reach threshold and fire.",
+   "The neuron stops responding to the excitatory inputs.",
+   "The neuron fires a larger action potential than before."
+  ],
+  "answer": 0,
+  "explanation": "Whether a neuron fires depends on whether the sum of excitatory and inhibitory input reaches threshold. Removing the inhibition leaves the excitatory input unopposed, making firing more likely; the action potential itself would not grow larger."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A medication for depression blocks the presynaptic neuron from reabsorbing serotonin. What is the immediate effect at the synapse?",
+  "choices": [
+   "Serotonin receptors on the receiving neuron are blocked.",
+   "The presynaptic neuron stops producing serotonin.",
+   "Serotonin is broken down faster and has a weaker effect.",
+   "Serotonin remains in the synapse longer and continues to act on receiving neurons."
+  ],
+  "answer": 3,
+  "explanation": "Reuptake inhibitors keep neurotransmitter molecules in the synaptic gap longer, increasing their opportunity to bind to receptors on the receiving neuron."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Morphine binds to the same receptors as the body's endorphins and activates them, reducing pain. In this case, morphine is acting as",
+  "choices": [
+   "a hormone",
+   "an agonist",
+   "an antagonist",
+   "a reuptake inhibitor"
+  ],
+  "answer": 1,
+  "explanation": "An agonist mimics a neurotransmitter by binding to its receptors and producing a similar effect. An antagonist binds to receptors but blocks them."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A poison used by some hunters binds to acetylcholine receptors on muscle cells without activating them, causing paralysis. This poison acts as",
+  "choices": [
+   "a reuptake inhibitor that increases acetylcholine",
+   "a stimulant that releases acetylcholine",
+   "an antagonist that blocks acetylcholine",
+   "an agonist that mimics acetylcholine"
+  ],
+  "answer": 2,
+  "explanation": "By occupying the receptors without activating them, the poison prevents acetylcholine from signaling muscles to contract. That blocking action defines an antagonist."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In myasthenia gravis, the immune system attacks acetylcholine receptors at the junctions between nerves and muscles. Which symptom would be expected?",
+  "choices": [
+   "Muscle weakness that worsens with repeated use",
+   "Loss of the sense of smell",
+   "Uncontrollable muscle spasms",
+   "Disrupted sleep–wake cycles"
+  ],
+  "answer": 0,
+  "explanation": "Acetylcholine carries the signal from motor neurons to muscles, so fewer working receptors means weaker muscle contractions, especially after repeated use. Spasms would suggest too much stimulation, not too little."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A sleep medication increases the activity of the brain's major inhibitory neurotransmitter, calming neural activity. Which neurotransmitter does the medication most likely affect?",
+  "choices": [
+   "Glutamate",
+   "Norepinephrine",
+   "Dopamine",
+   "GABA"
+  ],
+  "answer": 3,
+  "explanation": "GABA is the main inhibitory neurotransmitter, and enhancing it reduces neural firing, producing sedation. Glutamate is the main excitatory neurotransmitter."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers note that after a stroke, neurons near the damaged region release excessive amounts of a neurotransmitter, overstimulating and killing nearby cells. Which neurotransmitter is most likely involved?",
+  "choices": [
+   "Serotonin",
+   "GABA",
+   "Glutamate",
+   "Endorphins"
+  ],
+  "answer": 2,
+  "explanation": "Glutamate is the brain's main excitatory neurotransmitter; in excess it overexcites neurons and can damage them. GABA is inhibitory and would reduce firing."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After running for 45 minutes, a marathoner feels a sense of well-being and barely notices the pain in her legs. Which neurotransmitters most likely contribute to this experience?",
+  "choices": [
+   "Melatonin",
+   "Endorphins",
+   "Acetylcholine",
+   "Glutamate"
+  ],
+  "answer": 1,
+  "explanation": "Endorphins are the body's natural opioids, released during stress and exertion to reduce pain and produce pleasant feelings."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Researchers develop a cream that reduces the release of a neurotransmitter that carries pain signals from the skin to the spinal cord. Which neurotransmitter is the target?",
+  "choices": [
+   "Serotonin",
+   "Melatonin",
+   "Substance P",
+   "Oxytocin"
+  ],
+  "answer": 2,
+  "explanation": "Substance P is involved in transmitting pain signals to the central nervous system, so reducing its release would lessen pain. Oxytocin and melatonin are hormones that are not specialized for pain signaling."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A patient with Parkinson's disease, which involves the loss of dopamine-producing neurons, is given a drug that raises dopamine levels. If the dose is too high, which side effect is most likely?",
+  "choices": [
+   "Hallucinations or other psychotic-like symptoms",
+   "Excessive sleepiness from melatonin release",
+   "Increased tremors and muscle rigidity",
+   "Severe muscle paralysis"
+  ],
+  "answer": 0,
+  "explanation": "Low dopamine in motor pathways produces Parkinson's symptoms, while excess dopamine activity is associated with hallucinations and other symptoms of psychosis. Tremors and rigidity reflect too little dopamine, not too much."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which neurotransmitter is most closely linked to the regulation of mood, sleep, and appetite and is the target of many antidepressant medications?",
+  "choices": [
+   "Glutamate",
+   "Acetylcholine",
+   "Substance P",
+   "Serotonin"
+  ],
+  "answer": 3,
+  "explanation": "Low serotonin activity has been linked to depression, and many antidepressants work by increasing serotonin availability."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A student pulling an all-nighter takes a medication that increases the release of norepinephrine. Which effect is most likely?",
+  "choices": [
+   "Increased drowsiness",
+   "Enhanced muscle relaxation",
+   "Increased alertness and arousal",
+   "Reduced heart rate"
+  ],
+  "answer": 2,
+  "explanation": "Norepinephrine helps control alertness and arousal and contributes to sympathetic activation, so increasing it would make the student more alert."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Ava skipped lunch, and by late afternoon her stomach is producing high levels of a hormone that signals hunger to the brain. Which hormone is this?",
+  "choices": [
+   "Oxytocin",
+   "Ghrelin",
+   "Leptin",
+   "Melatonin"
+  ],
+  "answer": 1,
+  "explanation": "Ghrelin is secreted by an empty stomach and signals hunger. Leptin, secreted by fat cells, signals fullness and reduces appetite."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Mice with a genetic mutation that prevents their fat cells from producing a particular hormone eat constantly and become obese. Which hormone is most likely missing?",
+  "choices": [
+   "Melatonin",
+   "Ghrelin",
+   "Leptin",
+   "Adrenaline"
+  ],
+  "answer": 2,
+  "explanation": "Leptin is released by fat cells and signals the brain to reduce appetite; without it, the brain behaves as if the body has too little fat. A lack of ghrelin would reduce hunger rather than increase it."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A teenager uses a bright phone screen late at night and has trouble falling asleep. Which explanation best fits the role of hormones?",
+  "choices": [
+   "Light exposure increases leptin, making the teenager too full to sleep.",
+   "Light exposure blocks oxytocin, preventing the teenager from relaxing.",
+   "Light exposure suppresses the release of melatonin, which helps signal that it is time to sleep.",
+   "Light exposure increases melatonin release, making the brain too alert to sleep."
+  ],
+  "answer": 2,
+  "explanation": "Melatonin, released by the pineal gland as darkness falls, promotes sleepiness; bright light, especially blue light from screens, suppresses its release."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Researchers observe high levels of a hormone in new parents as they hold and feed their infants, and the hormone is associated with feelings of closeness. The hormone is most likely",
+  "choices": [
+   "melatonin",
+   "oxytocin",
+   "adrenaline",
+   "ghrelin"
+  ],
+  "answer": 1,
+  "explanation": "Oxytocin is associated with social bonding, trust, and caregiving, including bonding between parents and infants."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Just before giving a speech, Jordan's adrenal glands release a hormone that increases heart rate and blood sugar. Which hormone is this?",
+  "choices": [
+   "Leptin",
+   "Melatonin",
+   "Ghrelin",
+   "Adrenaline (epinephrine)"
+  ],
+  "answer": 3,
+  "explanation": "The adrenal glands release adrenaline during stress, supporting the sympathetic fight-or-flight response."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Six months ago, one cup of coffee made Lena feel alert. Now she needs three cups to feel the same effect. This change best illustrates",
+  "choices": [
+   "tolerance",
+   "withdrawal",
+   "addiction",
+   "sensitization"
+  ],
+  "answer": 0,
+  "explanation": "Tolerance is the reduced effect of a drug with repeated use, so a larger dose is needed for the same effect. Withdrawal refers to discomfort when use stops."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "When a regular coffee drinker stops drinking coffee, she experiences headaches, fatigue, and low mood for several days. These symptoms are best described as",
+  "choices": [
+   "sensory adaptation, which reduces responses to a constant stimulus",
+   "withdrawal, which often involves effects opposite to those of the drug",
+   "tolerance, which involves needing more of the drug for the same effect",
+   "a placebo effect, which reflects expectations about the drug"
+  ],
+  "answer": 1,
+  "explanation": "Withdrawal symptoms appear when a drug a person depends on is discontinued and often oppose the drug's effects—here, fatigue replaces the alertness caffeine produced."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "At a party, a usually quiet person drinks several alcoholic drinks and begins telling jokes loudly and dancing. Which explanation best fits alcohol's effects?",
+  "choices": [
+   "Alcohol is a stimulant that speeds up brain activity, increasing energy.",
+   "Alcohol increases the activity of the prefrontal cortex, increasing confidence.",
+   "Alcohol is a depressant that slows brain activity, including activity that normally restrains behavior.",
+   "Alcohol is a hallucinogen that distorts perception, causing unusual actions."
+  ],
+  "answer": 2,
+  "explanation": "Alcohol depresses central nervous system activity; slowing the brain areas involved in judgment and inhibition produces disinhibited behavior that can look like stimulation."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Cocaine produces intense euphoria and energy by blocking the reuptake of certain neurotransmitters. Which drug category does cocaine belong to, and which neurotransmitter is most associated with its rewarding effects?",
+  "choices": [
+   "Opioid; endorphins",
+   "Depressant; GABA",
+   "Hallucinogen; serotonin",
+   "Stimulant; dopamine"
+  ],
+  "answer": 3,
+  "explanation": "Cocaine is a stimulant that blocks the reuptake of dopamine (along with norepinephrine and serotonin), and the resulting increase in dopamine in reward pathways produces euphoria."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A drug produces vivid visual distortions and a sense that colors can be heard, effects linked to its action at serotonin receptors. Which drug class is this, and which statement about it is accurate?",
+  "choices": [
+   "A depressant, which slows neural activity by enhancing GABA",
+   "An opioid, which reduces pain by mimicking endorphins",
+   "A stimulant, which increases arousal by blocking dopamine reuptake",
+   "A hallucinogen, which alters perception largely by acting on serotonin receptors"
+  ],
+  "answer": 3,
+  "explanation": "Hallucinogens such as LSD and psilocybin distort perception and sensation, and many act as agonists at serotonin receptors. The perceptual distortions, not arousal or pain relief, are their defining effect."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A person who used heroin heavily stops for several months during treatment. After relapsing, she takes the same dose she used before treatment and overdoses. Which explanation is most consistent with drug research?",
+  "choices": [
+   "Heroin is a stimulant, and stimulant effects become stronger with each use.",
+   "Her tolerance decreased during abstinence, so the previous dose was now far more powerful for her body.",
+   "Withdrawal symptoms during treatment permanently increased the number of endorphin receptors.",
+   "Her tolerance increased during abstinence, so she needed a larger dose to feel any effect."
+  ],
+  "answer": 1,
+  "explanation": "Tolerance develops with repeated use and fades during abstinence; taking a dose that was previously tolerated can then dangerously depress breathing. Heroin is an opioid, not a stimulant."
+ }
+]

@@ -85,6 +85,8 @@ export function computeScore(examType, exFull, lv, answers, skip = []) {
       const auto = a.filter((x) => x.correct === 0 || x.correct === 1), max = auto.reduce((m, x) => m + pts(x), 0);
       s.score = auto.filter((x) => x.correct === 1).reduce((m, x) => m + pts(x), 0); s.max = max;
       s.main = s.score; s.sub = `${max}점 만점 · 정답 ${s.correct}/${s.total}`; s.ring = max ? (s.score / max) * 100 : 0;
+    } else if (ex.ap) { // AP: per-part % correct (no guessing penalty)
+      s.score = Math.round(p * 100); s.main = `${s.score}%`; s.sub = `${s.correct}/${s.total} 정답`; s.ring = s.score;
     } else if (ex.amc) { // AMC 8: 1 point each · AMC 10: 6 right, 1.5 blank, 0 wrong
       s.score = ex.amc === 8 ? s.correct : r1(6 * s.correct + 1.5 * s.omitted);
       const max = ex.amc === 8 ? s.total : 6 * s.total;
@@ -176,6 +178,14 @@ export function computeScore(examType, exFull, lv, answers, skip = []) {
     out.headline = { label: '점수 (100점 만점)', value: sc ?? '–' };
     if (sc != null) out.extras.push({ label: '예상 수상권 (참고)', value: sc >= 90 ? '대상·금상권' : sc >= 80 ? '은상권' : sc >= 70 ? '동상권' : sc >= 60 ? '장려상권' : '수상권 밖 — 심화 학습 권장' });
     out.notes.push('성대경시는 학년별 30문항 단답형, 90분 시험입니다. 실제 시상은 회차별 응시자 분포에 따른 상대평가이므로 예상 수상권은 참고용입니다.');
+  } else if (ex.ap) {
+    const auto = Object.values(sections).filter((x) => x.total), c = auto.reduce((m, x) => m + x.correct, 0), t = auto.reduce((m, x) => m + x.total, 0);
+    const pct = t ? Math.round((c / t) * 100) : null, [c5, c4, c3, c2] = ex.ap.cuts;
+    const ap = pct == null ? null : pct >= c5 ? 5 : pct >= c4 ? 4 : pct >= c3 ? 3 : pct >= c2 ? 2 : 1;
+    out.overall = ap; out.headline = { label: '예상 AP 점수 (1–5)', value: ap ?? '–' };
+    out.extras.push({ label: '객관식 정답률', value: pct == null ? '–' : `${pct}% (${c}/${t})` });
+    if (ap != null) out.extras.push({ label: '판정', value: ['', 'No recommendation', 'Possibly qualified', 'Qualified', 'Well qualified', 'Extremely well qualified'][ap] });
+    out.notes.push(`이 모의고사는 AP ${ex.ap.subject}의 객관식(Section I)만 다룹니다. 예상 점수는 객관식 정답률을 실제 시험 전체 수준으로 환산한 추정치이며(5점 ${c5}% · 4점 ${c4}% · 3점 ${c3}% · 2점 ${c2}% 이상), 서술형(FRQ) 성적에 따라 달라질 수 있습니다. 오답 감점은 없습니다.`);
   } else if (ex.amc) {
     const sc = sections.math?.score; out.overall = sc ?? null;
     out.headline = { label: ex.amc === 8 ? 'Score (0–25)' : 'Score (0–150)', value: sc ?? '–' };

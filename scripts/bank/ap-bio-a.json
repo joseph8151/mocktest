@@ -1,0 +1,484 @@
+[
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A student dips the end of a vertical strip of paper towel into a beaker of water. Within a minute, water has moved several centimeters up the strip, against gravity. Paper towel is made mostly of cellulose, a polymer with many polar hydroxyl (–OH) groups. Which explanation best accounts for the observation?",
+  "choices": [
+   "Water molecules form hydrogen bonds with the polar cellulose fibers and with one another, so water is drawn up the strip.",
+   "Water absorbs heat from the paper and expands, which pushes the water column upward.",
+   "Water molecules are nonpolar and dissolve into hydrophobic pockets between cellulose fibers.",
+   "Water molecules form covalent bonds with glucose units of cellulose, pulling the water upward."
+  ],
+  "answer": 0,
+  "explanation": "Adhesion (hydrogen bonding of water to polar cellulose) pulls water up the fibers, and cohesion (hydrogen bonding between water molecules) drags more water along. Water is polar and does not form covalent bonds with cellulose in this process."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Two cities lie at the same latitude. City X is on an ocean coast, and City Y is 1,000 km inland. Average air temperatures are shown.\n\nCity | January | July\nX (coastal) | 8 °C | 19 °C\nY (inland) | −4 °C | 27 °C\n\nWhich property of water best explains the smaller seasonal temperature range in City X?",
+  "choices": [
+   "Water is highly cohesive, so the ocean surface resists mixing with the air above it.",
+   "Ice is less dense than liquid water, so floating ice insulates the coast during the summer.",
+   "Water has a high specific heat, so the ocean absorbs and releases large amounts of heat while changing temperature only slightly.",
+   "Water is a good solvent, so dissolved salts in the ocean raise the temperature of the coastal air."
+  ],
+  "answer": 2,
+  "explanation": "Much of the heat added to water goes into breaking hydrogen bonds, so a large body of water warms and cools slowly and moderates nearby air temperatures in both seasons."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During winter, the surface of a pond freezes, but fish survive in liquid water below the ice. Which statement best explains how the structure of water contributes to the fishes' survival?",
+  "choices": [
+   "As water freezes, hydrogen bonds between molecules break, so ice sinks to the bottom and leaves the warmer water near the surface.",
+   "As water freezes, hydrogen bonds lock molecules into an open lattice, so ice is less dense than liquid water, floats, and insulates the water beneath it.",
+   "Water has a low specific heat, so the water under the ice warms quickly whenever sunlight strikes the pond.",
+   "Water molecules are nonpolar in the solid state, so ice cannot conduct heat away from the water below."
+  ],
+  "answer": 1,
+  "explanation": "In ice each molecule is hydrogen-bonded to four neighbors in a spaced-out lattice, making ice less dense than liquid water. The floating layer insulates the liquid water below; ice that sank would let ponds freeze from the bottom up."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Bacteria are grown in a medium in which the only sulfur source is sulfate containing the radioactive isotope ³⁵S. After several generations, the cells are broken open and their macromolecules are separated. Which class of macromolecule would contain the most ³⁵S?",
+  "choices": [
+   "DNA",
+   "Phospholipids",
+   "Ribosomal RNA",
+   "Proteins"
+  ],
+  "answer": 3,
+  "explanation": "Sulfur is found in the R groups of the amino acids cysteine and methionine, so it is incorporated into proteins. Nucleic acids contain phosphorus and nitrogen but no sulfur."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "E. coli cells are transferred to a growth medium in which the only nitrogen source is ammonium chloride containing the heavy isotope ¹⁵N. After several generations, which pair of macromolecules in the cells would both contain ¹⁵N?",
+  "choices": [
+   "Proteins and nucleic acids",
+   "Proteins and glycogen",
+   "Nucleic acids and fatty acids",
+   "Glycogen and fatty acids"
+  ],
+  "answer": 0,
+  "explanation": "Nitrogen is part of every amino acid (amino group) and every nucleotide (nitrogenous base), so both proteins and nucleic acids become labeled. Glycogen and fatty acids contain only carbon, hydrogen and oxygen."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Cultured plant cells are given phosphate containing the radioactive isotope ³²P for several days. Which cell component would be expected to remain unlabeled?",
+  "choices": [
+   "The plasma membrane",
+   "Ribosomes",
+   "Chromatin in the nucleus",
+   "Cellulose microfibrils of the cell wall"
+  ],
+  "answer": 3,
+  "explanation": "Cellulose is a polymer of glucose and contains no phosphorus. Membranes contain phospholipids, ribosomes contain rRNA, and chromatin contains DNA, all of which have phosphate groups."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A cell synthesizes a single unbranched polypeptide that is 52 amino acids long. How many water molecules are released as the peptide bonds of this polypeptide form?",
+  "choices": [
+   "50",
+   "51",
+   "52",
+   "53"
+  ],
+  "answer": 1,
+  "explanation": "Each peptide bond forms by dehydration synthesis and releases one water molecule; a chain of 52 amino acids has 51 peptide bonds. The tempting count of 52 forgets that the first amino acid has no bond before it."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The amino acid glycine has a molecular mass of 75 daltons (Da), and alanine has a molecular mass of 89 Da. The mass of a water molecule is 18 Da. What is the molecular mass of a dipeptide formed from one glycine and one alanine?",
+  "choices": [
+   "128 Da",
+   "146 Da",
+   "164 Da",
+   "182 Da"
+  ],
+  "answer": 1,
+  "explanation": "Forming the peptide bond is a dehydration reaction, so one water molecule (18 Da) is lost: 75 + 89 − 18 = 146 Da. Simply adding the two masses (164 Da) ignores the water released."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a soluble enzyme, a leucine (nonpolar R group) located in the interior of the folded protein is replaced by aspartate (negatively charged R group) because of a mutation. Which prediction about the mutant enzyme is best supported?",
+  "choices": [
+   "It is likely to fold normally, because protein shape depends only on the number of amino acids in the chain, not on their R groups.",
+   "It cannot be synthesized, because aspartate lacks the amino group needed to form peptide bonds.",
+   "It is likely to misfold, because a charged R group buried in the nonpolar interior disrupts the hydrophobic interactions that stabilize the tertiary structure.",
+   "It is likely to be more stable, because aspartate forms additional hydrophobic interactions with nearby nonpolar R groups."
+  ],
+  "answer": 2,
+  "explanation": "Nonpolar R groups cluster in the interior, away from water; placing a charged R group there is energetically unfavorable and can disrupt folding. All amino acids form peptide bonds through their backbone amino and carboxyl groups."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A purified enzyme is placed in a solution containing a high concentration of urea, which disrupts hydrogen bonds and hydrophobic interactions, and a reducing agent, which breaks disulfide bonds. The enzyme loses all activity. The urea and reducing agent are then slowly removed, with no other proteins present, and the enzyme regains about 90% of its original activity. Which conclusion is best supported?",
+  "choices": [
+   "The information needed for the enzyme to fold into its active three-dimensional shape is contained in its amino acid sequence.",
+   "Urea and the reducing agent broke the peptide bonds of the enzyme, and the bonds re-formed when the chemicals were removed.",
+   "Enzyme activity depends only on the primary structure of the enzyme, not on its three-dimensional shape.",
+   "The enzyme can refold only with the help of other proteins that remained in the solution."
+  ],
+  "answer": 0,
+  "explanation": "The treatments destroyed the folded shape (and activity) without changing the sequence; once removed, the chain refolded on its own into an active shape, so the sequence specifies the structure. No other proteins were present, and urea does not hydrolyze peptide bonds."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In part of a protein, the polypeptide backbone coils into a helix that is stabilized by hydrogen bonds between the C=O group of one amino acid and the N–H group of the amino acid four positions farther along the chain. Which level of protein structure does this helix represent?",
+  "choices": [
+   "Primary structure",
+   "Tertiary structure",
+   "Secondary structure",
+   "Quaternary structure"
+  ],
+  "answer": 2,
+  "explanation": "Secondary structures (α-helices and β-pleated sheets) are stabilized by hydrogen bonds between backbone atoms. Tertiary structure, by contrast, results from interactions among R groups."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "One strand of a short DNA molecule has the sequence 5′-GATTCAG-3′. Which is the sequence of the complementary strand, written in the 5′ → 3′ direction?",
+  "choices": [
+   "5′-CTAAGTC-3′",
+   "5′-GACTTAG-3′",
+   "5′-CUGAAUC-3′",
+   "5′-CTGAATC-3′"
+  ],
+  "answer": 3,
+  "explanation": "The strands are antiparallel, so the complement must be written in reverse: pairing gives 3′-CTAAGTC-5′, which reads 5′-CTGAATC-3′. Writing the complement without reversing gives the strand in the wrong orientation, and uracil does not occur in DNA."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An analysis of the double-stranded DNA of a bacterial species shows that 22% of its nitrogenous bases are adenine (A). What percentage of the bases in this DNA are cytosine (C)?",
+  "choices": [
+   "22%",
+   "28%",
+   "39%",
+   "56%"
+  ],
+  "answer": 1,
+  "explanation": "In double-stranded DNA, A pairs with T and G pairs with C, so A = T = 22%, leaving 56% for G + C, or 28% each."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The base composition of the genome of a newly discovered virus is measured: adenine 22%, thymine 31%, guanine 18%, cytosine 29%. Which conclusion about the genome is best supported by these data?",
+  "choices": [
+   "It is double-stranded DNA, because the percentages of the four bases add up to 100%.",
+   "It is double-stranded DNA, because purines (A + G) make up less than half of the bases.",
+   "It is single-stranded DNA, because the amount of A does not equal the amount of T and the amount of G does not equal the amount of C.",
+   "It is single-stranded RNA, because the percentage of adenine differs from that of thymine."
+  ],
+  "answer": 2,
+  "explanation": "The genome contains thymine, so it is DNA, and in double-stranded DNA complementary base pairing forces A = T and G = C. Because neither equality holds, the bases are not paired, so the DNA is single-stranded. Purines equal pyrimidines in double-stranded DNA, so a purine total of 40% argues against, not for, a double strand."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When phospholipids are shaken in water, they form tiny hollow spheres (liposomes) that have water both inside and outside. Which arrangement of phospholipids in the wall of a liposome is expected?",
+  "choices": [
+   "Two layers, with the phosphate-containing heads facing the water inside and outside and the fatty acid tails facing each other in the middle",
+   "Two layers, with the fatty acid tails facing the water inside and outside and the phosphate-containing heads facing each other in the middle",
+   "One layer, with the phosphate-containing heads facing the water inside and the fatty acid tails facing the water outside",
+   "One layer, with the fatty acid tails facing the water inside and the phosphate-containing heads facing the water outside"
+  ],
+  "answer": 0,
+  "explanation": "Phospholipids are amphipathic: the polar heads interact with water on both surfaces, while the nonpolar tails are shielded from water in the interior of the bilayer. A single layer would leave tails exposed to water on one side."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The table shows melting points of four fatty acids, each with a chain of 18 carbon atoms.\n\nFatty acid | Number of C=C double bonds (all cis) | Melting point\nStearic | 0 | 69 °C\nOleic | 1 | 13 °C\nLinoleic | 2 | −5 °C\nLinolenic | 3 | −11 °C\n\nWhich statement best explains the trend in the data?",
+  "choices": [
+   "Each double bond makes the hydrocarbon chain more polar, so the fatty acid forms hydrogen bonds with water and melts more easily.",
+   "Each double bond adds hydrogen atoms to the chain, which increases the spacing between neighboring molecules.",
+   "Each double bond weakens the covalent backbone of the chain, so the molecule breaks apart at a lower temperature.",
+   "Each cis double bond puts a bend in the hydrocarbon chain, so the chains pack less closely and less energy is needed to separate them."
+  ],
+  "answer": 3,
+  "explanation": "Cis double bonds kink the chain, reducing close packing and the number of hydrophobic (van der Waals) interactions between chains, so melting occurs at lower temperatures. Double bonds remove, not add, hydrogen atoms, and melting does not break covalent bonds."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An ecologist compares cell membranes from a fish species living in Antarctic seawater (−1.8 °C) with those from a closely related species living in tropical water (28 °C). Membranes must remain fluid enough for membrane proteins to move and function. Compared with the tropical species, the Antarctic species is most likely to have membranes with",
+  "choices": [
+   "a higher proportion of unsaturated fatty acid tails, which keep the membrane fluid at low temperature",
+   "a higher proportion of saturated fatty acid tails, which keep the membrane fluid at low temperature",
+   "a higher proportion of saturated fatty acid tails, which prevent the membrane from becoming too fluid at low temperature",
+   "fewer phospholipids and more carbohydrates, which keep the membrane from freezing at low temperature"
+  ],
+  "answer": 0,
+  "explanation": "Kinked unsaturated tails pack loosely and lower the temperature at which a membrane becomes rigid, so cold-adapted organisms have more of them. Saturated tails pack tightly and make membranes less fluid."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Humans produce the enzyme amylase, which hydrolyzes starch into sugars, but humans cannot digest cellulose. Both starch and cellulose are polymers of glucose. Which statement best explains the difference?",
+  "choices": [
+   "Cellulose is a polymer of fructose rather than glucose, so amylase cannot recognize its monomers.",
+   "The glucose monomers in cellulose are held together by hydrogen bonds rather than covalent bonds, so no hydrolysis is possible.",
+   "Cellulose is a nonpolar lipid, so water molecules cannot reach its bonds during hydrolysis.",
+   "The glucose monomers in cellulose are joined by β-linkages, which do not fit the active site of amylase, an enzyme specific for α-linkages."
+  ],
+  "answer": 3,
+  "explanation": "Starch and cellulose differ in the orientation of the glycosidic linkages between glucose units. Enzymes are specific to substrate shape, and human amylase acts on α-linkages but not on the β-linkages of cellulose."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The figure shows a single DNA nucleotide, with the carbon atoms of the sugar numbered 1′ to 5′. When this nucleotide is added to the end of a growing DNA strand, a covalent bond forms between its phosphate group and which part of the strand?",
+  "choices": [
+   "The nitrogenous base of the last nucleotide in the strand",
+   "The hydroxyl group on the 3′ carbon of the sugar of the last nucleotide in the strand",
+   "The phosphate group on the 5′ carbon of the last nucleotide in the strand",
+   "The 1′ carbon of the sugar of the last nucleotide in the strand"
+  ],
+  "answer": 1,
+  "explanation": "The sugar–phosphate backbone is built by linking the 5′ phosphate of the incoming nucleotide to the 3′ –OH of the strand, so DNA grows in the 5′ → 3′ direction. Bases are attached at the 1′ carbon and form hydrogen bonds with the other strand, not backbone bonds.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\"><circle cx=\"52\" cy=\"56\" r=\"40\" fill=\"#f2f2f2\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52\" y=\"61\" font-size=\"13\" text-anchor=\"middle\">Phosphate</text><path d=\"M175,70 L222,108 L205,165 L145,165 L128,108 z\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"175\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">O</text><text x=\"228\" y=\"130\" font-size=\"13\">1′</text><text x=\"213\" y=\"185\" font-size=\"13\">2′</text><text x=\"130\" y=\"185\" font-size=\"13\">3′</text><text x=\"106\" y=\"128\" font-size=\"13\">4′</text><line x1=\"128\" y1=\"108\" x2=\"110\" y2=\"70\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"116\" y=\"66\" font-size=\"13\">5′</text><line x1=\"110\" y1=\"70\" x2=\"92\" y2=\"62\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"222\" y1=\"108\" x2=\"262\" y2=\"108\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"262\" y=\"84\" width=\"86\" height=\"48\" fill=\"#f9e3e9\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"305\" y=\"113\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">Base</text><line x1=\"145\" y1=\"165\" x2=\"135\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"122\" y=\"220\" font-size=\"14\" font-weight=\"bold\">OH</text><line x1=\"205\" y1=\"165\" x2=\"215\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"209\" y=\"220\" font-size=\"14\" font-weight=\"bold\">H</text><text x=\"175\" y=\"245\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0a1f44\">Deoxyribose</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "R groups of four amino acids are listed below. In a soluble protein that folds in the watery cytosol, which R group is most likely to be found on the surface of the protein, in contact with water?",
+  "choices": [
+   "–CH(CH₃)₂",
+   "–CH₂–C₆H₅ (a ring of six carbons)",
+   "–CH₂–COO⁻",
+   "–CH₂–CH(CH₃)₂"
+  ],
+  "answer": 2,
+  "explanation": "The charged carboxylate R group is hydrophilic and interacts favorably with water, so it tends to lie on the protein surface. The other R groups are hydrocarbons, which are nonpolar and tend to be buried in the protein interior."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A protein is analyzed by gel electrophoresis, which separates polypeptides by mass. Without any treatment, the protein runs as a single band of about 150 kilodaltons (kDa). After treatment with a reducing agent that breaks only disulfide bonds, two bands appear, one at about 50 kDa and one at about 25 kDa, and staining shows equal numbers of molecules in the two bands. Which model of the protein is consistent with these results?",
+  "choices": [
+   "Four polypeptides—two of about 50 kDa and two of about 25 kDa—held together by covalent disulfide bonds",
+   "A single 150-kDa polypeptide whose peptide bonds are broken by the reducing agent at two specific sites",
+   "Two polypeptides—one of about 50 kDa and one of about 25 kDa—held together only by hydrogen bonds",
+   "Three polypeptides of about 50 kDa each, linked to one another by disulfide bonds"
+  ],
+  "answer": 0,
+  "explanation": "The reducing agent separates subunits linked by disulfide bonds without breaking peptide bonds. With equal numbers of 50-kDa and 25-kDa chains, 150 = 2 × (50 + 25), so the protein is two of each—a quaternary structure held together covalently."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Starch in plants is stored partly as amylose, an unbranched chain of glucose, whereas animals store glucose as glycogen, which branches every 8–12 glucose units. The enzymes that release glucose from these polymers can remove glucose only from the ends of chains. Which statement best explains how the structure of glycogen fits its function in animals?",
+  "choices": [
+   "The branches make glycogen insoluble and resistant to hydrolysis, so glucose can be stored indefinitely without being used.",
+   "The many branch ends allow many enzyme molecules to release glucose at the same time, supplying glucose rapidly when energy demand rises.",
+   "The branch points are β-linkages that animal enzymes cannot hydrolyze, so glycogen provides structural support.",
+   "The branches add extra glucose monomers to each gram of polymer, so glycogen stores more energy per gram than amylose."
+  ],
+  "answer": 1,
+  "explanation": "Because glucose is removed only from chain ends, a highly branched molecule offers many ends for simultaneous hydrolysis, allowing rapid mobilization of glucose. Glycogen is a readily hydrolyzed energy store, not a structural polymer."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Solid sodium chloride (NaCl) dissolves readily in water. Which statement correctly describes how water molecules surround a dissolved sodium ion (Na⁺)?",
+  "choices": [
+   "The hydrogen atoms of the water molecules, which carry partial negative charges, face the Na⁺ ion.",
+   "The hydrogen atoms of the water molecules, which carry partial positive charges, face the Na⁺ ion.",
+   "The oxygen atoms of the water molecules, which carry partial negative charges, face the Na⁺ ion.",
+   "The water molecules form covalent bonds with the Na⁺ ion through their hydrogen atoms."
+  ],
+  "answer": 2,
+  "explanation": "Oxygen is more electronegative than hydrogen, so it carries a partial negative charge that is attracted to the positive Na⁺ ion; a hydration shell of oriented water molecules keeps the ion in solution."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A student heats 100 g of water and 100 g of ethanol, each starting at 20 °C, and records the temperature after each 2 kJ of heat is added. The results are shown in the graph. Ethanol molecules form fewer hydrogen bonds with one another than water molecules do. Which conclusion is best supported?",
+  "choices": [
+   "More heat is needed to raise the temperature of ethanol by 1 °C, because ethanol molecules form fewer hydrogen bonds than water molecules.",
+   "The same amount of heat raises both liquids by the same amount, because the masses of the two samples are equal.",
+   "Water warms more slowly because water molecules are nonpolar and absorb less of the heat that is added.",
+   "More heat is needed to raise the temperature of water by 1 °C, consistent with heat being used to break the more extensive hydrogen bonding between water molecules."
+  ],
+  "answer": 3,
+  "explanation": "The water line is less steep: 8 kJ raises water by about 19 °C but ethanol by about 33 °C, so water has the higher specific heat. Energy absorbed by water first disrupts its many hydrogen bonds before molecular motion (temperature) increases.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Heat added (kJ)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Temperature (°C)</text><path d=\"M62,185.2 L142.5,150.1 L223,115 L303.5,80 L384,44.9\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"57.5\" y=\"180.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"138\" y=\"145.6\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"218.5\" y=\"110.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"299\" y=\"75.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"40.4\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"247.2\" y=\"48.2\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Ethanol</text><path d=\"M62,185.2 L142.5,164.7 L223,144.2 L303.5,123.8 L384,103.3\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"164.7\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"144.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"123.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"103.3\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"307.5\" y=\"151\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Water</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which variant provides the best evidence that a covalent bond between the R groups of two amino acids contributes to the stability of the folded enzyme?",
+  "choices": [
+   "C30S",
+   "K12E",
+   "V45D",
+   "L60A"
+  ],
+  "answer": 0,
+  "explanation": "Replacing cysteine 30 with serine removes the disulfide bond (a covalent bond between two cysteine R groups), and Tm falls from 62 °C to 48 °C. V45D destabilizes the enzyme more, but by placing a charge in the hydrophobic core, not by removing a covalent bond.",
+  "passage": "A biochemist studied the stability of a small soluble enzyme by measuring its melting temperature (Tm), the temperature at which half of the enzyme molecules are unfolded. A higher Tm means a more stable folded structure. The wild-type enzyme and four single-substitution variants were tested.\n\nVariant | Amino acid change and its location | Tm\nWild type | — | 62 °C\nK12E | Lysine (positively charged) → glutamate (negatively charged); on the surface, in contact with water, not near other charged R groups | 61 °C\nV45D | Valine (nonpolar) → aspartate (negatively charged); buried in the interior | 41 °C\nC30S | Cysteine → serine; in the wild type, C30 forms a disulfide bond with cysteine 77 | 48 °C\nL60A | Leucine (nonpolar) → alanine (smaller, nonpolar); buried in the interior | 55 °C"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement best explains why the K12E substitution had almost no effect on Tm?",
+  "choices": [
+   "Lysine and glutamate have identical R groups, so the substitution does not change the primary structure of the enzyme.",
+   "Surface amino acids are not part of the polypeptide backbone, so changing them cannot affect any level of protein structure.",
+   "Both lysine and glutamate have hydrophilic R groups that interact with water at the surface, so the change does not disrupt the interactions that hold the folded structure together.",
+   "The negative charge of glutamate forms a new disulfide bond with a nearby cysteine, replacing the stability lost from lysine."
+  ],
+  "answer": 2,
+  "explanation": "At a surface position not near other charged groups, a charged R group mainly interacts with water whether it is positive or negative, so folding is not disturbed. The primary structure does change; it simply does not alter the stabilizing interactions.",
+  "passage": "A biochemist studied the stability of a small soluble enzyme by measuring its melting temperature (Tm), the temperature at which half of the enzyme molecules are unfolded. A higher Tm means a more stable folded structure. The wild-type enzyme and four single-substitution variants were tested.\n\nVariant | Amino acid change and its location | Tm\nWild type | — | 62 °C\nK12E | Lysine (positively charged) → glutamate (negatively charged); on the surface, in contact with water, not near other charged R groups | 61 °C\nV45D | Valine (nonpolar) → aspartate (negatively charged); buried in the interior | 41 °C\nC30S | Cysteine → serine; in the wild type, C30 forms a disulfide bond with cysteine 77 | 48 °C\nL60A | Leucine (nonpolar) → alanine (smaller, nonpolar); buried in the interior | 55 °C"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Both V45D and L60A change an amino acid buried in the interior of the enzyme, but V45D lowered the Tm much more than L60A did. Which explanation best accounts for this difference?",
+  "choices": [
+   "L60A adds a new hydrogen bond in the interior, whereas V45D removes a disulfide bond between two buried amino acids.",
+   "L60A leaves a nonpolar R group in the hydrophobic interior, whereas V45D places a charged R group there, which is far less compatible with the nonpolar environment.",
+   "L60A changes only the secondary structure of the enzyme, whereas V45D changes the primary structure of the enzyme.",
+   "L60A removes a charged R group from the interior, whereas V45D removes a nonpolar R group from the surface."
+  ],
+  "answer": 1,
+  "explanation": "Alanine is still nonpolar, so L60A only slightly weakens hydrophobic packing; aspartate is charged, and burying a charge among nonpolar R groups strongly destabilizes the folded state. Both substitutions change the primary structure.",
+  "passage": "A biochemist studied the stability of a small soluble enzyme by measuring its melting temperature (Tm), the temperature at which half of the enzyme molecules are unfolded. A higher Tm means a more stable folded structure. The wild-type enzyme and four single-substitution variants were tested.\n\nVariant | Amino acid change and its location | Tm\nWild type | — | 62 °C\nK12E | Lysine (positively charged) → glutamate (negatively charged); on the surface, in contact with water, not near other charged R groups | 61 °C\nV45D | Valine (nonpolar) → aspartate (negatively charged); buried in the interior | 41 °C\nC30S | Cysteine → serine; in the wild type, C30 forms a disulfide bond with cysteine 77 | 48 °C\nL60A | Leucine (nonpolar) → alanine (smaller, nonpolar); buried in the interior | 55 °C"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a model of liquid water, a student draws a dashed line between two neighboring water molecules to represent a hydrogen bond. Between which atoms should the dashed line be drawn?",
+  "choices": [
+   "A hydrogen atom of one molecule and a hydrogen atom of the other molecule",
+   "The oxygen atom of one molecule and the oxygen atom of the other molecule",
+   "The oxygen atom and a hydrogen atom within the same molecule",
+   "The oxygen atom of one molecule and a hydrogen atom of the other molecule"
+  ],
+  "answer": 3,
+  "explanation": "A hydrogen bond is an attraction between the partially positive hydrogen of one polar molecule and the partially negative oxygen of another. The bond between oxygen and hydrogen within one molecule is a polar covalent bond."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Triglycerides (fats) placed in water clump into oily droplets, whereas phospholipids placed in water form bilayers. Which structural difference between the two molecules is most responsible for this difference in behavior?",
+  "choices": [
+   "In a phospholipid, a polar phosphate-containing group replaces one of the three fatty acids, so the molecule has a hydrophilic head as well as hydrophobic tails.",
+   "A phospholipid has more fatty acid tails than a triglyceride, so it forms more hydrophobic interactions with water.",
+   "A triglyceride is a polar molecule that dissolves in water, whereas a phospholipid is completely nonpolar.",
+   "A phospholipid always has unsaturated fatty acid tails, whereas a triglyceride always has saturated tails."
+  ],
+  "answer": 0,
+  "explanation": "The phospholipid is amphipathic: its polar head faces water while its two nonpolar tails face each other, producing a bilayer. A triglyceride has three nonpolar tails and no polar head, so its molecules simply aggregate away from water."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Heating double-stranded DNA separates its two strands. The graph shows the melting temperature (the temperature at which half of the DNA is single-stranded) for DNA samples with different percentages of G–C base pairs. Based on the trend, which is the best prediction of the melting temperature of a DNA sample that is 55% G + C?",
+  "choices": [
+   "84 °C",
+   "88 °C",
+   "92 °C",
+   "96 °C"
+  ],
+  "answer": 2,
+  "explanation": "The line rises about 4 °C for every 10% increase in G + C, from 90 °C at 50% to about 94 °C at 60%, so 55% is about 92 °C. G–C pairs form three hydrogen bonds versus two for A–T pairs, so more energy is needed to separate G–C-rich DNA.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">78</text><line x1=\"62\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">82</text><line x1=\"62\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">86</text><line x1=\"62\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">90</text><line x1=\"62\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">94</text><line x1=\"62\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">98</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">102</text><line x1=\"94.2\" y1=\"228\" x2=\"94.2\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"94.2\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"158.6\" y1=\"228\" x2=\"158.6\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"158.6\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"287.4\" y1=\"228\" x2=\"287.4\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"287.4\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"351.8\" y1=\"228\" x2=\"351.8\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"351.8\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">70</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">G + C content of DNA (%)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Melting temperature (°C)</text><path d=\"M94.2,195.9 L158.6,159.3 L223,122.8 L287.4,86.2 L351.8,49.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"94.2\" cy=\"195.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"158.6\" cy=\"159.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"122.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"287.4\" cy=\"86.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"351.8\" cy=\"49.7\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A researcher hypothesized that bacteria living at high temperatures have genomic DNA with a high G + C content, which would help keep their DNA double-stranded. She collected the data below for six species. In each species, the ribosomal RNA (rRNA) folds into double-stranded stem regions held together by base pairing.\n\nSpecies | Optimal growth temperature | G + C in genomic DNA | G + C in rRNA stems\nA | 30 °C | 66% | 53%\nB | 37 °C | 38% | 54%\nC | 55 °C | 52% | 58%\nD | 70 °C | 31% | 61%\nE | 85 °C | 45% | 64%\nF | 100 °C | 35% | 67%\n\nWhich conclusion is best supported by the data?",
+  "choices": [
+   "Genomic G + C content increases with growth temperature, so the hypothesis is supported for genomic DNA.",
+   "G + C content of rRNA stems increases with growth temperature, but genomic G + C content does not, so the hypothesis is not supported for genomic DNA.",
+   "Neither genomic nor rRNA G + C content shows any relationship with growth temperature.",
+   "Genomic G + C content decreases steadily as growth temperature increases, so high temperatures favor A–T base pairs in DNA."
+  ],
+  "answer": 1,
+  "explanation": "rRNA stem G + C rises steadily from 53% to 67% as temperature increases, but genomic G + C rises and falls with no consistent trend (66%, 38%, 52%, 31%, 45%, 35%). The data therefore do not support the hypothesis for genomic DNA."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A membrane protein crosses the plasma membrane once. Its amino acid sequence is analyzed in windows of 20 consecutive amino acids. Which window is most likely to be the segment that spans the lipid bilayer?",
+  "choices": [
+   "10 amino acids with nonpolar R groups, 6 with charged R groups and 4 with polar, uncharged R groups",
+   "4 amino acids with nonpolar R groups, 8 with charged R groups and 8 with polar, uncharged R groups",
+   "12 amino acids with charged R groups and 8 with polar, uncharged R groups",
+   "18 amino acids with nonpolar R groups and 2 with polar, uncharged R groups"
+  ],
+  "answer": 3,
+  "explanation": "The interior of the bilayer is made of nonpolar fatty acid tails, so a segment that spans it is dominated by nonpolar R groups that form hydrophobic interactions with the tails. Charged R groups are strongly excluded from this region."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Salivary amylase converts starch, a long chain of glucose monomers, into maltose, which consists of two glucose units. Which type of reaction does amylase catalyze?",
+  "choices": [
+   "Hydrolysis of glycosidic bonds, in which a water molecule is used to break each bond",
+   "Dehydration synthesis of glycosidic bonds, in which a water molecule is released as each bond forms",
+   "Hydrolysis of peptide bonds, in which a water molecule is used to break each bond",
+   "Dehydration synthesis of ester bonds, in which a water molecule is released as each bond forms"
+  ],
+  "answer": 0,
+  "explanation": "Breaking a polymer into smaller units is hydrolysis, which adds water across the covalent bond; the bonds between sugar monomers are glycosidic bonds. Peptide bonds join amino acids, not sugars."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The dipeptide alanylglycine (alanine at the amino end, glycine at the carboxyl end) is hydrolyzed by an enzyme in water in which the oxygen atoms are the heavy isotope ¹⁸O. Before the reaction, neither amino acid contains ¹⁸O. Immediately after hydrolysis, where would ¹⁸O be found?",
+  "choices": [
+   "In the amino group of glycine",
+   "In the carboxyl group of alanine",
+   "In the carboxyl groups of both alanine and glycine",
+   "In the R group of alanine"
+  ],
+  "answer": 1,
+  "explanation": "In the peptide bond, the carbonyl carbon comes from alanine and the nitrogen from glycine. Hydrolysis adds –OH from water to that carbonyl carbon (re-forming alanine's carboxyl group) and H to glycine's nitrogen, so only alanine's carboxyl group gains ¹⁸O. Glycine's carboxyl group was never part of the bond."
+ }
+]
