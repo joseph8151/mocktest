@@ -67,7 +67,7 @@
    "1.000"
   ],
   "answer": 0,
-  "explanation": "Evaluating the expression at values of x close to 0 (for example x = 0.01 and x = −0.01) gives about 0.1667, so the limit is 1/6 ≈ 0.167. Answering 0 assumes x − sin x reaches 0 faster than x³ does, but it does not."
+  "explanation": "Evaluating the expression at values of x close to 0 (for example x = 0.01 and x = −0.01) gives about 0.1667, so the limit is 1/6 ≈ 0.167. Answering 1/3 or 1/2 comes from misremembering how closely sin x matches x near 0."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -277,7 +277,7 @@
    "2.156"
   ],
   "answer": 2,
-  "explanation": "Continuity gives eᵏ = m + 0.5 and matching slopes gives keᵏ = m, so eᵏ(1 − k) = 0.5. The positive solution is k ≈ 0.768, so m = keᵏ ≈ 1.656. The value -0.313 comes from the negative solution for k, which the condition k > 0 excludes."
+  "explanation": "Continuity gives eᵏ = m + 0.5 and matching slopes gives keᵏ = m, so eᵏ(1 − k) = 0.5. The positive solution is k ≈ 0.768, so m = keᵏ ≈ 1.656. The value −0.313 comes from the negative solution for k, which the condition k > 0 excludes."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -305,7 +305,7 @@
    "3.146"
   ],
   "answer": 0,
-  "explanation": "Tangency requires f′(x) = eˣ − 2x = 3; a calculator gives x ≈ 1.924. Then b = f(x) − 3x ≈ -2.625. The value 2.625 has the sign reversed (3x − f(x))."
+  "explanation": "Tangency requires f′(x) = eˣ − 2x = 3; a calculator gives x ≈ 1.924. Then b = f(x) − 3x ≈ −2.625. The value 2.625 has the sign reversed (3x − f(x))."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -347,7 +347,7 @@
    "0.407"
   ],
   "answer": 1,
-  "explanation": "h′(x) = f′(g(x))·g′(x) = f′(cos x)·(−sin x), so h′(1) ≈ -0.342. Using f′(1) instead of f′(cos 1) evaluates f′ at the wrong input."
+  "explanation": "h′(x) = f′(g(x))·g′(x) = f′(cos x)·(−sin x), so h′(1) ≈ −0.342. Using f′(1) instead of f′(cos 1) evaluates f′ at the wrong input."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -375,7 +375,7 @@
    "0.403"
   ],
   "answer": 1,
-  "explanation": "Solve 1 + b + b³ = 7 to get b ≈ 1.634. Implicit differentiation gives 2x + y + x·y′ + 3y²y′ = 0, so y′ = −(2x + y)/(x + 3y²) ≈ -0.403. Dropping the x·y′ term from the product rule gives -0.454."
+  "explanation": "Solve 1 + b + b³ = 7 to get b ≈ 1.634. Implicit differentiation gives 2x + y + x·y′ + 3y²y′ = 0, so y′ = −(2x + y)/(x + 3y²) ≈ −0.403. Dropping the x·y′ term from the product rule gives −0.454."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -389,7 +389,7 @@
    "0.422"
   ],
   "answer": 0,
-  "explanation": "f′(x) = e^(−x²)(1 − 2x²) and f″(x) = e^(−x²)(4x³ − 6x), so f″(0.8) ≈ -1.451 (a calculator's second numerical derivative agrees). The value -0.148 is f′(0.8), the first derivative."
+  "explanation": "f′(x) = e^(−x²)(1 − 2x²) and f″(x) = e^(−x²)(4x³ − 6x), so f″(0.8) ≈ −1.451 (a calculator's second numerical derivative agrees). The value −0.148 is f′(0.8), the first derivative."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -417,7 +417,7 @@
    "1.130"
   ],
   "answer": 1,
-  "explanation": "Solving e^(0.5b) + b = 3 gives b ≈ 1.188. Differentiating: e^(xy)(y + xy′) + y′ = 0, so y′ = −ye^(xy)/(xe^(xy) + 1) ≈ -1.130. Forgetting the xy′ term inside the chain rule gives -2.153."
+  "explanation": "Solving e^(0.5b) + b = 3 gives b ≈ 1.188. Differentiating: e^(xy)(y + xy′) + y′ = 0, so y′ = −ye^(xy)/(xe^(xy) + 1) ≈ −1.130. Forgetting the xy′ term inside the chain rule gives −2.153."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -459,7 +459,7 @@
    "3.270"
   ],
   "answer": 2,
-  "explanation": "Solving 4b + b³ = 10 gives b ≈ 1.557. From 2xy + x²y′ + 3y²y′ = 0, y′ = −2xy/(x² + 3y²) ≈ -0.553 at the point, so the y-intercept is b − 2y′ ≈ 2.662. Adding 2y′ instead of subtracting gives 0.452."
+  "explanation": "Solving 4b + b³ = 10 gives b ≈ 1.557. From 2xy + x²y′ + 3y²y′ = 0, y′ = −2xy/(x² + 3y²) ≈ −0.553 at the point, so the y-intercept is b − 2y′ ≈ 2.662. Adding 2y′ instead of subtracting gives 0.452."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -473,7 +473,7 @@
    "1.402"
   ],
   "answer": 0,
-  "explanation": "Acceleration is v′(t) = cos t − t·sin t, so a(2) ≈ -2.235. The value -0.832 is the velocity at t = 2, not the acceleration."
+  "explanation": "Acceleration is v′(t) = cos t − t·sin t, so a(2) ≈ −2.235. The value −0.832 is the velocity at t = 2, not the acceleration."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -512,7 +512,7 @@
    "60.000",
    "65.722",
    "73.798",
-   "113.798"
+   "568.988"
   ],
   "answer": 1,
   "explanation": "The instantaneous rate is P′(5), found with a numerical derivative: about 65.722 fish per month. The value 73.798 is the average rate of change over the first 5 months."
@@ -599,7 +599,7 @@
    "0.125"
   ],
   "answer": 0,
-  "explanation": "By similar triangles r = 0.4h, so V = (0.16π/3)h³. V = 30 gives h ≈ 5.636 m, and dV/dt = 0.16πh²·dh/dt = −2 gives dh/dt ≈ -0.125 m/min. Holding r fixed at 4 m gives −0.040, which ignores that the radius shrinks as the water drains."
+  "explanation": "By similar triangles r = 0.4h, so V = (0.16π/3)h³. V = 30 gives h ≈ 5.636 m, and dV/dt = 0.16πh²·dh/dt = −2 gives dh/dt ≈ −0.125 m/min. Holding r fixed at 4 m gives −0.040, which ignores that the radius shrinks as the water drains."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -669,7 +669,7 @@
    "1.861"
   ],
   "answer": 3,
-  "explanation": "The zeros of f′ are x ≈ -2.115, 0.254, 1.861. f′ changes from negative to positive at x ≈ -2.115 and x ≈ 1.861, so the greatest relative minimum is at 1.861. At x ≈ 0.254 f′ changes from positive to negative, which is a relative maximum."
+  "explanation": "The zeros of f′ are x ≈ −2.115, 0.254, 1.861. f′ changes from negative to positive at x ≈ −2.115 and x ≈ 1.861, so the greatest relative minimum is at 1.861. At x ≈ 0.254 f′ changes from positive to negative, which is a relative maximum."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -697,7 +697,7 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "f′(x) = 4x³ − 6x + 1 has three real zeros (x ≈ -1.301, 0.170, 1.131), and f′ changes sign at each, giving two relative minima and one relative maximum. A quick sketch that looks like a 'W' still has a middle maximum, so 2 undercounts."
+  "explanation": "f′(x) = 4x³ − 6x + 1 has three real zeros (x ≈ −1.301, 0.170, 1.131), and f′ changes sign at each, giving two relative minima and one relative maximum. A quick sketch that looks like a 'W' still has a middle maximum, so 2 undercounts."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -725,7 +725,7 @@
    "3.000"
   ],
   "answer": 0,
-  "explanation": "f′(x) = 0 at x = √π ≈ 1.772 and x = √(2π) ≈ 2.507 in (0, 3). f′ changes from positive to negative at √π, so f has a relative maximum there; at √(2π) it has a relative minimum. The value 1.253 is where f′ is largest."
+  "explanation": "f′(x) = 0 at x = √π ≈ 1.772 and x = √(2π) ≈ 2.507 in (0, 3). f′ changes from positive to negative at √π, so f has a relative maximum there; at √(2π) it has a relative minimum. At x ≈ 2.507 f′ changes from negative to positive, which is a relative minimum."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -795,7 +795,7 @@
    "3.213"
   ],
   "answer": 3,
-  "explanation": "Candidates are the endpoints and the critical points x = π/4, 1, 3π/4, 5π/4. Using f(x) = 2 + ∫₀ˣ f′(t) dt: f(5π/4) ≈ 3.213 is the largest, slightly more than f(4) ≈ 3.198. The value 3.927 is where the maximum occurs."
+  "explanation": "Candidates are the endpoints and the critical points x = π/4, 1, 3π/4, 5π/4. Using f(x) = 2 + ∫₀ˣ f′(t) dt: f(5π/4) ≈ 3.213 is the largest, slightly more than f(4) ≈ 3.198. Checking only the endpoints would miss the interior maximum."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -823,7 +823,7 @@
    "5.666"
   ],
   "answer": 1,
-  "explanation": "f′ = 0 at x ≈ 0.409 (f′ changes + to −, a relative maximum) and x ≈ 5.666 (− to +, the relative minimum). Then f(5.666) = 2 + ∫₀ f′(x) dx ≈ -14.163. Forgetting the initial value f(0) = 2 gives -16.163."
+  "explanation": "f′ = 0 at x ≈ 0.409 (f′ changes + to −, a relative maximum) and x ≈ 5.666 (− to +, the relative minimum). Then f(5.666) = 2 + ∫₀ f′(x) dx ≈ −14.163. Forgetting the initial value f(0) = 2 gives −16.163."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -851,7 +851,7 @@
    "f is increasing and its graph is concave down."
   ],
   "answer": 3,
-  "explanation": "f′(1.5) = 1.5 sin(2.25) − 0.5 ≈ 0.667 > 0, so f is increasing. f″(1.5) is the derivative of f′ at 1.5, ≈ -2.049 < 0, so the graph is concave down; f′ being positive says nothing about concavity."
+  "explanation": "f′(1.5) = 1.5 sin(2.25) − 0.5 ≈ 0.667 > 0, so f is increasing. f″(1.5) is the derivative of f′ at 1.5, ≈ −2.049 < 0, so the graph is concave down; f′ being positive says nothing about concavity."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -955,7 +955,7 @@
    "3.241"
   ],
   "answer": 3,
-  "explanation": "A calculator's numerical integration gives ∫₀² √(1 + x³) dx ≈ 3.241. The value 4.000 is the trapezoid estimate with one interval, ½·2·(1 + 3), which overestimates."
+  "explanation": "A calculator's numerical integration gives ∫₀² √(1 + x³) dx ≈ 3.241. The value 2.000 is a one-rectangle left estimate, 2·f(0), which underestimates."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -1193,7 +1193,7 @@
    "28.463"
   ],
   "answer": 2,
-  "explanation": "Separating gives ln|y| = x²/2 + C, so y = 3e^(x²/2) and f(1.5) = 3e^1.125 ≈ 9.241. Adding the constant as eˣ²/² + 3 instead of multiplying gives 6.080."
+  "explanation": "Separating gives ln|y| = x²/2 + C, so y = 3e^(x²/2) and f(1.5) = 3e^1.125 ≈ 9.241. Adding the constant as e^(x²/2) + 3 instead of multiplying gives 6.080."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -1305,7 +1305,7 @@
    "5.822"
   ],
   "answer": 3,
-  "explanation": "Total distance is ∫₀⁴ |t·cos t| dt ≈ 5.822 (v changes sign at π/2 and 3π/2). ∫₀⁴ v(t) dt ≈ -4.681 is the displacement, in which motion in opposite directions cancels."
+  "explanation": "Total distance is ∫₀⁴ |t·cos t| dt ≈ 5.822 (v changes sign at π/2 and 3π/2). ∫₀⁴ v(t) dt ≈ −4.681 is the displacement, in which motion in opposite directions cancels."
  },
  {
   "exam_type": "AP_CALCAB",
@@ -1319,7 +1319,7 @@
    "10.667"
   ],
   "answer": 2,
-  "explanation": "The curves intersect at x ≈ -1.901 and x ≈ 1.407. The area is ∫ (4 − x² − e^(x/2)) dx between these values ≈ 6.745. Integrating from −2 to 2 uses the zeros of 4 − x² instead of the intersection points.",
+  "explanation": "The curves intersect at x ≈ −1.901 and x ≈ 1.407. The area is ∫ (4 − x² − e^(x/2)) dx between these values ≈ 6.745. Integrating from −2 to 2 uses the zeros of 4 − x² instead of the intersection points.",
   "passage": "Let R be the region in the first and second quadrants enclosed by the graphs of y = 4 − x² and y = e^(x/2)."
  },
  {
@@ -1334,7 +1334,7 @@
    "92.094"
   ],
   "answer": 3,
-  "explanation": "Washers: V = π∫[(4 − x²)² − (e^(x/2))²] dx from x ≈ -1.901 to 1.407, which is ≈ 92.094. Squaring the difference (4 − x² − e^(x/2))² instead of subtracting the squares gives 51.824.",
+  "explanation": "Washers: V = π∫[(4 − x²)² − (e^(x/2))²] dx from x ≈ −1.901 to 1.407, which is ≈ 92.094. Squaring the difference (4 − x² − e^(x/2))² instead of subtracting the squares gives 51.824.",
   "passage": "Let R be the region in the first and second quadrants enclosed by the graphs of y = 4 − x² and y = e^(x/2)."
  },
  {
@@ -1392,7 +1392,7 @@
    "2.174"
   ],
   "answer": 1,
-  "explanation": "The particle moves left when v < 0. v changes sign at t ≈ 1.114 and t ≈ 2.773. Comparing x(1.114) ≈ 1.292 with x(6) ≈ -10.040 shows the leftmost position occurs at the endpoint t = 6, not at the first turning point."
+  "explanation": "The particle moves left when v < 0. v changes sign at t ≈ 1.114 and t ≈ 2.773. Comparing x(1.114) ≈ 1.292 with x(6) ≈ −10.040 shows the leftmost position occurs at the endpoint t = 6, not at the first turning point."
  },
  {
   "exam_type": "AP_CALCAB",
