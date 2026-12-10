@@ -1329,5 +1329,868 @@
   ],
   "answer": 2,
   "explanation": "Activity survived removal of most proteins but not destruction of RNA, so the catalytic component is RNA: rRNA acts as a ribozyme. The experiment involved isolated ribosomes, not tRNA or mRNA alone."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What is the frequency of the b allele in the population?",
+  "choices": [
+   "0.16",
+   "0.40",
+   "0.60",
+   "0.84"
+  ],
+  "answer": 1,
+  "explanation": "The frequency of bb frogs is q² = 400/2,500 = 0.16, so q = √0.16 = 0.40. The value 0.16 is the genotype frequency q², not the allele frequency.",
+  "passage": "In a large population of 2,500 frogs, skin color is controlled by one gene with two alleles. Blue skin is caused by a recessive allele (b); frogs with at least one dominant allele (B) are green. A survey finds 400 blue frogs. Assume the population is in Hardy–Weinberg equilibrium for this gene unless told otherwise."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "How many frogs in the population are expected to be heterozygous (Bb)?",
+  "choices": [
+   "400",
+   "900",
+   "1,200",
+   "2,100"
+  ],
+  "answer": 2,
+  "explanation": "2pq = 2(0.6)(0.4) = 0.48, and 0.48 × 2,500 = 1,200 frogs. The value 2,100 counts every green frog, including the 900 that are BB.",
+  "passage": "In a large population of 2,500 frogs, skin color is controlled by one gene with two alleles. Blue skin is caused by a recessive allele (b); frogs with at least one dominant allele (B) are green. A survey finds 400 blue frogs. Assume the population is in Hardy–Weinberg equilibrium for this gene unless told otherwise."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A new predator arrives and eats every blue frog before it can reproduce, but it does not affect green frogs. If the surviving frogs mate randomly, approximately what percentage of the offspring in the next generation will be blue?",
+  "choices": [
+   "4%",
+   "8%",
+   "12%",
+   "16%"
+  ],
+  "answer": 1,
+  "explanation": "Among survivors (900 BB and 1,200 Bb), the b allele frequency is 1,200 ÷ (2 × 2,100) ≈ 0.286, so blue offspring are expected at about 0.286² ≈ 0.08, or 8%. Selection lowers but does not eliminate the recessive allele, because it persists in heterozygotes.",
+  "passage": "In a large population of 2,500 frogs, skin color is controlled by one gene with two alleles. Blue skin is caused by a recessive allele (b); frogs with at least one dominant allele (B) are green. A survey finds 400 blue frogs. Assume the population is in Hardy–Weinberg equilibrium for this gene unless told otherwise."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What is the frequency of the Sᴬ allele in the sample?",
+  "choices": [
+   "0.4",
+   "0.5",
+   "0.6",
+   "0.8"
+  ],
+  "answer": 2,
+  "explanation": "Sᴬ alleles = 2(200) + 200 = 600 out of 2 × 500 = 1,000 alleles, so p = 0.6. Counting only SᴬSᴬ snails (200/500 = 0.4) leaves out the Sᴬ alleles carried by heterozygotes.",
+  "passage": "Shell banding in a land snail is controlled by a gene with two codominant alleles, Sᴬ and Sᴮ, so every genotype can be identified from its shell. A researcher sampled 500 snails from one population.\n\nGenotype | SᴬSᴬ | SᴬSᴮ | SᴮSᴮ\nNumber | 200 | 200 | 100\n\nThe researcher used a chi-square test of the null hypothesis that the population is in Hardy–Weinberg equilibrium, with 1 degree of freedom because the allele frequencies were estimated from the same data.\n\nChi-square critical values\np | df = 1 | 2 | 3 | 4 | 5\n0.05 | 3.84 | 5.99 | 7.81 | 9.49 | 11.07\n0.01 | 6.63 | 9.21 | 11.34 | 13.28 | 15.09"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "How many SᴬSᴮ snails are expected in the sample if the population is in Hardy–Weinberg equilibrium?",
+  "choices": [
+   "120",
+   "200",
+   "240",
+   "250"
+  ],
+  "answer": 2,
+  "explanation": "Expected SᴬSᴮ = 2pq × 500 = 2(0.6)(0.4)(500) = 240. The observed 200 is fewer than expected.",
+  "passage": "Shell banding in a land snail is controlled by a gene with two codominant alleles, Sᴬ and Sᴮ, so every genotype can be identified from its shell. A researcher sampled 500 snails from one population.\n\nGenotype | SᴬSᴬ | SᴬSᴮ | SᴮSᴮ\nNumber | 200 | 200 | 100\n\nThe researcher used a chi-square test of the null hypothesis that the population is in Hardy–Weinberg equilibrium, with 1 degree of freedom because the allele frequencies were estimated from the same data.\n\nChi-square critical values\np | df = 1 | 2 | 3 | 4 | 5\n0.05 | 3.84 | 5.99 | 7.81 | 9.49 | 11.07\n0.01 | 6.63 | 9.21 | 11.34 | 13.28 | 15.09"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which statement best describes the result of the chi-square test and a possible explanation?",
+  "choices": [
+   "χ² ≈ 13.9, so the null hypothesis is not rejected; the population is in Hardy–Weinberg equilibrium.",
+   "χ² ≈ 2.2, so the null hypothesis is not rejected; the differences from expected numbers are due to chance.",
+   "χ² ≈ 2.2, so the null hypothesis is rejected; the excess of heterozygotes is consistent with heterozygote advantage.",
+   "χ² ≈ 13.9, so the null hypothesis is rejected; the shortage of heterozygotes is consistent with nonrandom mating such as inbreeding."
+  ],
+  "answer": 3,
+  "explanation": "Expected counts are 180, 240 and 80, so χ² = 20²/180 + 40²/240 + 20²/80 ≈ 2.2 + 6.7 + 5.0 = 13.9, well above 3.84. There are fewer heterozygotes than expected, a pattern produced by inbreeding; 2.2 is only the first term of the sum.",
+  "passage": "Shell banding in a land snail is controlled by a gene with two codominant alleles, Sᴬ and Sᴮ, so every genotype can be identified from its shell. A researcher sampled 500 snails from one population.\n\nGenotype | SᴬSᴬ | SᴬSᴮ | SᴮSᴮ\nNumber | 200 | 200 | 100\n\nThe researcher used a chi-square test of the null hypothesis that the population is in Hardy–Weinberg equilibrium, with 1 degree of freedom because the allele frequencies were estimated from the same data.\n\nChi-square critical values\np | df = 1 | 2 | 3 | 4 | 5\n0.05 | 3.84 | 5.99 | 7.81 | 9.49 | 11.07\n0.01 | 6.63 | 9.21 | 11.34 | 13.28 | 15.09"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which organism is the outgroup in this cladogram?",
+  "choices": [
+   "Green alga",
+   "Moss",
+   "Fern",
+   "Lily"
+  ],
+  "answer": 0,
+  "explanation": "The outgroup branches off first and lacks all four derived characteristics, which is true only of the green alga. The lily has all four characteristics and is part of the ingroup.",
+  "passage": "The cladogram shows the relationships among five photosynthetic organisms. Numbered marks show where four characteristics first appeared:\n1 = embryo develops within tissues of the parent plant\n2 = vascular tissue (xylem and phloem)\n3 = seeds\n4 = flowers",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 234\" width=\"400\" height=\"234\" font-family=\"sans-serif\"><text x=\"308\" y=\"49\" font-size=\"14\" fill=\"#000\">Green alga</text><text x=\"308\" y=\"89\" font-size=\"14\" fill=\"#000\">Moss</text><text x=\"308\" y=\"129\" font-size=\"14\" fill=\"#000\">Fern</text><text x=\"308\" y=\"169\" font-size=\"14\" fill=\"#000\">Pine</text><text x=\"308\" y=\"209\" font-size=\"14\" fill=\"#000\">Lily</text><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230\" y1=\"164\" x2=\"300\" y2=\"164\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230\" y1=\"204\" x2=\"300\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"124\" x2=\"160\" y2=\"184\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"124\" x2=\"300\" y2=\"124\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"184\" x2=\"230\" y2=\"184\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"84\" x2=\"90\" y2=\"154\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"84\" x2=\"300\" y2=\"84\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"154\" x2=\"160\" y2=\"154\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"44\" x2=\"20\" y2=\"119\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"44\" x2=\"300\" y2=\"44\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"119\" x2=\"90\" y2=\"119\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"6\" y1=\"81.5\" x2=\"20\" y2=\"81.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"55\" y1=\"111\" x2=\"55\" y2=\"127\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"55\" y=\"107\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">1</text><line x1=\"125\" y1=\"146\" x2=\"125\" y2=\"162\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"125\" y=\"142\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">2</text><line x1=\"195\" y1=\"176\" x2=\"195\" y2=\"192\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"195\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">3</text><line x1=\"265\" y1=\"196\" x2=\"265\" y2=\"212\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"265\" y=\"192\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">4</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which characteristic is shared by the fern, the pine and the lily but is absent from the moss?",
+  "choices": [
+   "Embryos that develop within the parent plant",
+   "Seeds",
+   "Flowers",
+   "Vascular tissue"
+  ],
+  "answer": 3,
+  "explanation": "Mark 2 lies on the branch leading to the clade of fern, pine and lily, after the moss branched off. Embryo retention (mark 1) is shared by the moss as well, and seeds (mark 3) are absent from the fern.",
+  "passage": "The cladogram shows the relationships among five photosynthetic organisms. Numbered marks show where four characteristics first appeared:\n1 = embryo develops within tissues of the parent plant\n2 = vascular tissue (xylem and phloem)\n3 = seeds\n4 = flowers",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 234\" width=\"400\" height=\"234\" font-family=\"sans-serif\"><text x=\"308\" y=\"49\" font-size=\"14\" fill=\"#000\">Green alga</text><text x=\"308\" y=\"89\" font-size=\"14\" fill=\"#000\">Moss</text><text x=\"308\" y=\"129\" font-size=\"14\" fill=\"#000\">Fern</text><text x=\"308\" y=\"169\" font-size=\"14\" fill=\"#000\">Pine</text><text x=\"308\" y=\"209\" font-size=\"14\" fill=\"#000\">Lily</text><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230\" y1=\"164\" x2=\"300\" y2=\"164\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230\" y1=\"204\" x2=\"300\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"124\" x2=\"160\" y2=\"184\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"124\" x2=\"300\" y2=\"124\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"184\" x2=\"230\" y2=\"184\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"84\" x2=\"90\" y2=\"154\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"84\" x2=\"300\" y2=\"84\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"154\" x2=\"160\" y2=\"154\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"44\" x2=\"20\" y2=\"119\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"44\" x2=\"300\" y2=\"44\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"119\" x2=\"90\" y2=\"119\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"6\" y1=\"81.5\" x2=\"20\" y2=\"81.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"55\" y1=\"111\" x2=\"55\" y2=\"127\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"55\" y=\"107\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">1</text><line x1=\"125\" y1=\"146\" x2=\"125\" y2=\"162\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"125\" y=\"142\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">2</text><line x1=\"195\" y1=\"176\" x2=\"195\" y2=\"192\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"195\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">3</text><line x1=\"265\" y1=\"196\" x2=\"265\" y2=\"212\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"265\" y=\"192\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">4</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement is best supported by the cladogram?",
+  "choices": [
+   "The pine and the lily share a more recent common ancestor with each other than either shares with the fern.",
+   "The lily evolved from the pine.",
+   "The fern is more closely related to the moss than to the pine.",
+   "The moss is less evolved than the lily because it lacks vascular tissue."
+  ],
+  "answer": 0,
+  "explanation": "The pine and lily join at the most recent node, so they are each other's closest relatives among these organisms. A cladogram shows shared ancestry, not descent of one living species from another, and all living lineages have evolved for the same length of time.",
+  "passage": "The cladogram shows the relationships among five photosynthetic organisms. Numbered marks show where four characteristics first appeared:\n1 = embryo develops within tissues of the parent plant\n2 = vascular tissue (xylem and phloem)\n3 = seeds\n4 = flowers",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 234\" width=\"400\" height=\"234\" font-family=\"sans-serif\"><text x=\"308\" y=\"49\" font-size=\"14\" fill=\"#000\">Green alga</text><text x=\"308\" y=\"89\" font-size=\"14\" fill=\"#000\">Moss</text><text x=\"308\" y=\"129\" font-size=\"14\" fill=\"#000\">Fern</text><text x=\"308\" y=\"169\" font-size=\"14\" fill=\"#000\">Pine</text><text x=\"308\" y=\"209\" font-size=\"14\" fill=\"#000\">Lily</text><line x1=\"230\" y1=\"164\" x2=\"230\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230\" y1=\"164\" x2=\"300\" y2=\"164\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"230\" y1=\"204\" x2=\"300\" y2=\"204\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"124\" x2=\"160\" y2=\"184\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"124\" x2=\"300\" y2=\"124\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"184\" x2=\"230\" y2=\"184\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"84\" x2=\"90\" y2=\"154\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"84\" x2=\"300\" y2=\"84\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"154\" x2=\"160\" y2=\"154\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"44\" x2=\"20\" y2=\"119\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"44\" x2=\"300\" y2=\"44\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"119\" x2=\"90\" y2=\"119\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"6\" y1=\"81.5\" x2=\"20\" y2=\"81.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"55\" y1=\"111\" x2=\"55\" y2=\"127\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"55\" y=\"107\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">1</text><line x1=\"125\" y1=\"146\" x2=\"125\" y2=\"162\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"125\" y=\"142\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">2</text><line x1=\"195\" y1=\"176\" x2=\"195\" y2=\"192\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"195\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">3</text><line x1=\"265\" y1=\"196\" x2=\"265\" y2=\"212\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"265\" y=\"192\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b31942\">4</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which explanation best accounts for the change in the burned area?",
+  "choices": [
+   "Heat from the fire caused mutations that turned brown grasshoppers black.",
+   "Brown grasshoppers became black during their lifetime to blend in with the darker ground.",
+   "Black grasshoppers produced more offspring because the fire increased the amount of food.",
+   "Black grasshoppers were less visible to birds on the blackened ground, so they survived and reproduced more than brown grasshoppers."
+  ],
+  "answer": 3,
+  "explanation": "An inherited variant that was already present (5%) increased only where the background changed, consistent with differential survival under bird predation. Color changes within an individual's life or fire-induced mutations would not explain why the unburned area stayed at 5%.",
+  "passage": "A grasshopper species has two color forms: a common light brown form and a rare black form. Color is inherited. A large wildfire blackened part of a grassland, while a nearby area was unburned. Researchers recorded the percentage of black grasshoppers in each area for four years. Birds are the main predators of the grasshoppers.\n\nYear | Burned area | Unburned area\n0 (before fire) | 5% | 5%\n1 | 22% | 6%\n2 | 41% | 5%\n3 | 38% | 5%"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which additional experiment would most directly test whether bird predation causes the change in the burned area?",
+  "choices": [
+   "Place equal numbers of brown and black model grasshoppers on burned and unburned ground and compare the rates of bird attacks on each type in each area.",
+   "Count the eggs laid by brown and black females kept in cages in the laboratory.",
+   "Compare the DNA sequences of the color gene in brown and black grasshoppers from the burned area.",
+   "Measure the percentage of black grasshoppers in the burned area for ten more years."
+  ],
+  "answer": 0,
+  "explanation": "Comparing attack rates on each color in each habitat directly tests whether birds take more of the conspicuous form, with the unburned area as a comparison. Continued surveys or DNA sequencing would not show what causes the difference in survival.",
+  "passage": "A grasshopper species has two color forms: a common light brown form and a rare black form. Color is inherited. A large wildfire blackened part of a grassland, while a nearby area was unburned. Researchers recorded the percentage of black grasshoppers in each area for four years. Birds are the main predators of the grasshoppers.\n\nYear | Burned area | Unburned area\n0 (before fire) | 5% | 5%\n1 | 22% | 6%\n2 | 41% | 5%\n3 | 38% | 5%"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a species of fish, males with larger orange spots on their fins are more often chosen as mates by females. In an experiment, researchers painted the fins of some males to enlarge their spots and painted others with clear paint as a control. Painted-spot males fathered 70% of the offspring in mixed tanks. Which conclusion is best supported?",
+  "choices": [
+   "Females prefer males with large spots because spot size is caused by the paint.",
+   "Spot size influences female mate choice, so sexual selection can favor larger spots even if they make males more visible to predators.",
+   "Larger spots evolved because males that were painted passed the paint to their offspring.",
+   "Spot size has no effect on reproduction, because the paint does not change the males' genes."
+  ],
+  "answer": 1,
+  "explanation": "Changing spot size alone changed mating success, showing that females select on this trait; this is sexual selection, which can favor conspicuous traits that carry survival costs. The paint is not inherited, which is why the control group is painted too."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a region where a deadly parasitic disease is common, people who are heterozygous for allele H are more resistant to the parasite than people homozygous for the more common allele, while people homozygous for H have a serious blood disorder. Which statement best explains why allele H remains at a relatively high frequency in this region?",
+  "choices": [
+   "Heterozygotes have higher fitness than either homozygote, so selection maintains both alleles in the population.",
+   "Allele H is dominant, so it is expressed in every person who carries it.",
+   "Mutation produces allele H at a high rate in this region because of the parasite.",
+   "People homozygous for H reproduce more than others because the blood disorder protects them from the parasite."
+  ],
+  "answer": 0,
+  "explanation": "The H allele is removed in HH individuals but favored in heterozygotes, which survive the parasite better; this heterozygote advantage keeps H in the population. The parasite does not cause the mutation."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Two populations of a meadow plant differ in the frequency of an allele for early flowering: 0.80 in population 1 and 0.20 in population 2. A new road allows bees to carry pollen regularly between the populations. If no other factors change, what change in allele frequencies is most likely over many generations?",
+  "choices": [
+   "The allele frequencies in the two populations will become more different.",
+   "The allele frequencies in the two populations will become more similar.",
+   "Both populations will lose the early-flowering allele.",
+   "The allele frequencies will not change, because pollen movement does not move alleles."
+  ],
+  "answer": 1,
+  "explanation": "Pollen carries alleles between populations, and this gene flow tends to make their allele frequencies more alike. Pollen grains contain sperm nuclei, so they do move alleles."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An island was colonized about 200 years ago by 30 settlers from a large mainland population. Today, a recessive form of hereditary deafness affects 1 in 200 islanders but only 1 in 20,000 people on the mainland. Which explanation is most likely?",
+  "choices": [
+   "Deafness increased the survival and reproduction of islanders, so natural selection favored the allele.",
+   "The island environment causes mutations in the gene for hearing.",
+   "By chance, the small founding group carried the deafness allele at a higher frequency than the mainland population did.",
+   "Gene flow from the mainland has continuously introduced the allele into the island population."
+  ],
+  "answer": 2,
+  "explanation": "When a small group starts a new population, its allele frequencies may differ by chance from the source population (the founder effect), and drift in a small, isolated population can keep the difference. Gene flow from a mainland where the allele is rare would lower, not raise, its island frequency."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Hunting reduced a population of a large mammal to about 20 individuals. After hunting was banned, the population grew to more than 30,000. Genetic studies show that today's population has very little genetic variation compared with related species. Which process best explains the low genetic variation?",
+  "choices": [
+   "Gene flow from a related species with little variation",
+   "Directional selection by hunters for one body size",
+   "A high mutation rate during the recovery of the population",
+   "A bottleneck, in which many alleles were lost by chance when the population was very small"
+  ],
+  "answer": 3,
+  "explanation": "When a population shrinks drastically, the few survivors carry only a sample of the original alleles, and drift removes more; regrowth does not restore lost variation. Mutation would add variation, not remove it."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Most bananas grown for export come from a single variety that is propagated by planting cuttings, so the plants are genetically identical. A fungal disease that kills this variety has spread to many countries. Why is this crop especially vulnerable?",
+  "choices": [
+   "Because the plants lack genetic variation, few or none are likely to carry alleles for resistance to the fungus.",
+   "Because the plants are produced from cuttings, they mutate faster than plants grown from seed.",
+   "Because the plants are genetically identical, the fungus cannot evolve to infect them.",
+   "Because cuttings are grown in many countries, gene flow spreads the disease."
+  ],
+  "answer": 0,
+  "explanation": "A population with little genetic diversity is unlikely to contain resistant individuals, so a single pathogen can destroy the whole crop. Genetic variation is what allows some individuals to survive environmental change."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After a mass extinction removed most large reptiles about 66 million years ago, the number of mammal lineages increased rapidly, and mammals came to occupy many different ecological roles. Which concept does this pattern best illustrate?",
+  "choices": [
+   "Convergent evolution of unrelated species",
+   "Genetic drift in a small population",
+   "Adaptive radiation into newly available niches",
+   "Stabilizing selection on body size"
+  ],
+  "answer": 2,
+  "explanation": "The loss of competitors opened many niches, and surviving mammals diversified rapidly into many forms, an adaptive radiation. Convergent evolution describes unrelated lineages becoming similar, not one lineage diversifying."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The forelimbs of a human, a whale, a bat and a horse have very different functions, yet each contains the same set of bones (one upper-arm bone, two forearm bones, wrist bones and digit bones) in the same arrangement. What is the best explanation for this similarity?",
+  "choices": [
+   "The four species live in similar environments and evolved the same structures independently.",
+   "The four species inherited the forelimb structure from a common ancestor.",
+   "Each species needed the same bones to perform the same function.",
+   "The forelimbs of the four species are analogous structures."
+  ],
+  "answer": 1,
+  "explanation": "Structures with the same underlying arrangement but different functions are homologous and indicate common ancestry. Analogous structures share function, not underlying anatomy, and arise independently."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The wings of a bird and the wings of a butterfly both allow flight. Bird wings are modified forelimbs supported by bones, while butterfly wings are extensions of the body wall supported by veins of cuticle. Which statement best describes these wings?",
+  "choices": [
+   "They are homologous structures, because they both evolved for flight.",
+   "They are vestigial structures, because they have lost their original function.",
+   "They show that birds and butterflies share a more recent common ancestor than birds and bats.",
+   "They are analogous structures produced by convergent evolution, because they serve the same function but have different structures and origins."
+  ],
+  "answer": 3,
+  "explanation": "Similar function with different structure and developmental origin indicates analogy, arising when similar selective pressures act on unrelated lineages. Sharing a function does not make structures homologous."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Some whale species have small pelvic and thigh bones embedded in the body wall that are not attached to the backbone and have no role in movement. What do these bones most likely indicate?",
+  "choices": [
+   "Whales descended from ancestors that had functional hind limbs.",
+   "Whales are developing hind limbs for a future life on land.",
+   "The bones are analogous to the hind limbs of land mammals.",
+   "The bones evolved recently to help whales swim faster."
+  ],
+  "answer": 0,
+  "explanation": "Reduced structures with little or no function are vestigial structures, remnants of features that were functional in ancestors. Evolution does not produce structures in anticipation of future needs."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Fossils of several extinct mammals from rocks 50 to 40 million years old show a series of changes: nostrils positioned progressively farther back on the skull, shorter hind limbs, and ankle bones with a distinctive shape found today only in hippos and their relatives. Which conclusion is best supported?",
+  "choices": [
+   "The fossils show that whales evolved from fish that developed legs.",
+   "The fossils show that hippos evolved from early whales.",
+   "The fossils show that all modern mammals evolved from whales.",
+   "The fossils represent transitional forms linking modern whales to land-dwelling ancestors related to hippos."
+  ],
+  "answer": 3,
+  "explanation": "The gradual shift toward aquatic features, combined with an ankle bone shared with the hippo lineage, supports a common ancestry of whales and hippos and a transition from land to water. The fossils do not show that a living group (hippos) descended from whales."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "All known organisms use DNA as their genetic material, use nearly the same genetic code, and make proteins from the same 20 amino acids. What do these shared features best support?",
+  "choices": [
+   "All living organisms live in the same type of environment.",
+   "All living organisms descended from a common ancestor.",
+   "The genetic code changes rapidly when organisms colonize new habitats.",
+   "Each group of organisms evolved its own genetic code independently."
+  ],
+  "answer": 1,
+  "explanation": "A shared, essentially arbitrary code is very unlikely to have arisen many times independently, so it is evidence that all life descends from a common ancestor. The code is highly conserved, not rapidly changing."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Bacteria were spread on a plate without antibiotic and grew into colonies. A velvet pad was pressed onto this master plate and then onto a plate containing an antibiotic, transferring cells from each colony to the same position. A few colonies grew on the antibiotic plate. When cells were taken from the matching colonies on the master plate, which had never been exposed to the antibiotic, they also grew on antibiotic. Which conclusion is best supported?",
+  "choices": [
+   "The antibiotic caused the bacteria to mutate, producing resistance in the cells that touched it.",
+   "The velvet pad transferred antibiotic back to the master plate, making those colonies resistant.",
+   "The resistance mutations were present before exposure to the antibiotic; the antibiotic selected resistant cells rather than causing resistance.",
+   "All cells on the master plate were resistant, but most could not grow after being transferred."
+  ],
+  "answer": 2,
+  "explanation": "Cells from master-plate colonies that never touched the antibiotic were already resistant, so resistance arose by random mutation before exposure; the antibiotic only revealed and selected them. If the antibiotic induced resistance, the matching master colonies would be sensitive."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A farmer sprayed the same insecticide on a field every year. In the first year, the spray killed 98% of a pest beetle species; by the sixth year, it killed only 35%. Which explanation is most consistent with natural selection?",
+  "choices": [
+   "A few beetles were resistant at the start, and they survived and passed resistance alleles to their offspring.",
+   "Each beetle that was sprayed gradually became resistant and passed this acquired trait to its offspring.",
+   "The insecticide caused beetles to mutate in ways that made them resistant.",
+   "The insecticide broke down faster each year because the beetles needed it to."
+  ],
+  "answer": 0,
+  "explanation": "Spraying removed susceptible beetles, so the rare resistant individuals left more offspring and the resistance allele increased over generations. Traits acquired during an individual's life are not inherited."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a plant population, very small seeds often fail to germinate and very large seeds are often eaten by rodents. The graph shows the distribution of seed mass in the population in generation 1 and generation 20. Which type of selection is shown?",
+  "choices": [
+   "Directional selection",
+   "Stabilizing selection",
+   "Disruptive selection",
+   "Sexual selection"
+  ],
+  "answer": 1,
+  "explanation": "Both extremes are selected against, so the mean stays the same while the distribution becomes narrower, the signature of stabilizing selection. Directional selection would shift the mean.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"400\" height=\"250\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"34\" y1=\"198\" x2=\"34\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"34\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"104\" y1=\"198\" x2=\"104\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"104\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"174\" y1=\"198\" x2=\"174\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"174\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"244\" y1=\"198\" x2=\"244\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"244\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"314\" y1=\"198\" x2=\"314\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"314\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"384\" y1=\"198\" x2=\"384\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"34\" y1=\"14\" x2=\"34\" y2=\"198\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"34\" y1=\"198\" x2=\"384\" y2=\"198\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"209\" y=\"241\" font-size=\"13\" text-anchor=\"middle\">Seed mass (mg)</text><text x=\"16\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 106)\">Number of plants</text><path d=\"M34,196.1 C35.5,195.9 39.8,195.5 42.8,195.2 C45.7,194.8 48.6,194.4 51.5,194 C54.4,193.5 57.3,193 60.3,192.3 C63.2,191.7 66.1,191 69,190.2 C71.9,189.4 74.8,188.5 77.8,187.5 C80.7,186.5 83.6,185.4 86.5,184.1 C89.4,182.9 92.3,181.5 95.3,180 C98.2,178.5 101.1,176.8 104,175.1 C106.9,173.3 109.8,171.4 112.8,169.4 C115.7,167.3 118.6,165.2 121.5,162.9 C124.4,160.7 127.3,158.3 130.3,155.9 C133.2,153.5 136.1,150.9 139,148.4 C141.9,145.8 144.8,143.2 147.8,140.6 C150.7,138.1 153.6,135.5 156.5,133 C159.4,130.5 162.3,128 165.3,125.7 C168.2,123.4 171.1,121.2 174,119.2 C176.9,117.1 179.8,115.3 182.8,113.6 C185.7,112 188.6,110.6 191.5,109.5 C194.4,108.4 197.3,107.5 200.3,106.9 C203.2,106.3 206.1,106 209,106 C211.9,106 214.8,106.3 217.8,106.9 C220.7,107.5 223.6,108.4 226.5,109.5 C229.4,110.6 232.3,112 235.2,113.6 C238.2,115.3 241.1,117.1 244,119.2 C246.9,121.2 249.8,123.4 252.8,125.7 C255.7,128 258.6,130.5 261.5,133 C264.4,135.5 267.3,138.1 270.3,140.6 C273.2,143.2 276.1,145.8 279,148.4 C281.9,150.9 284.8,153.5 287.8,155.9 C290.7,158.3 293.6,160.7 296.5,162.9 C299.4,165.2 302.3,167.3 305.3,169.4 C308.2,171.4 311.1,173.3 314,175.1 C316.9,176.8 319.8,178.5 322.8,180 C325.7,181.5 328.6,182.9 331.5,184.1 C334.4,185.4 337.3,186.5 340.3,187.5 C343.2,188.5 346.1,189.4 349,190.2 C351.9,191 354.8,191.7 357.8,192.3 C360.7,193 363.6,193.5 366.5,194 C369.4,194.4 372.3,194.8 375.3,195.2 C378.2,195.5 382.5,195.9 384,196.1\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><text x=\"286\" y=\"114.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Generation 1</text><path d=\"M34,198 C35.5,198 39.8,198 42.8,198 C45.7,198 48.6,198 51.5,198 C54.4,198 57.3,198 60.3,198 C63.2,198 66.1,198 69,198 C71.9,198 74.8,198 77.8,198 C80.7,198 83.6,197.9 86.5,197.9 C89.4,197.9 92.3,197.8 95.3,197.8 C98.2,197.7 101.1,197.6 104,197.4 C106.9,197.1 109.8,196.9 112.8,196.4 C115.7,195.9 118.6,195.4 121.5,194.5 C124.4,193.5 127.3,192.4 130.3,190.7 C133.2,188.9 136.1,186.8 139,183.8 C141.9,180.9 144.8,177.3 147.8,172.7 C150.7,168.1 153.6,162.7 156.5,156.3 C159.4,149.9 162.3,142.3 165.3,134.2 C168.2,126.2 171.1,116.8 174,107.8 C176.9,98.7 179.8,88.7 182.8,79.8 C185.7,70.9 188.6,61.8 191.5,54.6 C194.4,47.5 197.3,41 200.3,37.1 C203.2,33.1 206.1,30.7 209,30.7 C211.9,30.7 214.8,33.1 217.8,37.1 C220.7,41 223.6,47.5 226.5,54.6 C229.4,61.8 232.3,70.9 235.2,79.8 C238.2,88.7 241.1,98.7 244,107.8 C246.9,116.8 249.8,126.2 252.8,134.2 C255.7,142.3 258.6,149.9 261.5,156.3 C264.4,162.7 267.3,168.1 270.3,172.7 C273.2,177.3 276.1,180.9 279,183.8 C281.9,186.8 284.8,188.9 287.8,190.7 C290.7,192.4 293.6,193.5 296.5,194.5 C299.4,195.4 302.3,195.9 305.3,196.4 C308.2,196.9 311.1,197.1 314,197.4 C316.9,197.6 319.8,197.7 322.8,197.8 C325.7,197.8 328.6,197.9 331.5,197.9 C334.4,197.9 337.3,198 340.3,198 C343.2,198 346.1,198 349,198 C351.9,198 354.8,198 357.8,198 C360.7,198 363.6,198 366.5,198 C369.4,198 372.3,198 375.3,198 C378.2,198 382.5,198 384,198\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"244\" y=\"39.1\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Generation 20</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A lake fish population feeds on two main foods: soft insect larvae, eaten most efficiently by fish with narrow jaws, and hard-shelled snails, eaten most efficiently by fish with wide jaws. The graph shows the distribution of jaw widths before and after many generations. Which statement best describes the change?",
+  "choices": [
+   "Stabilizing selection favored intermediate jaw widths, because they allowed fish to eat both foods.",
+   "Directional selection favored wide jaws, because snails provide more energy than larvae.",
+   "Disruptive selection favored both extreme jaw widths, because intermediate fish fed less efficiently on either food.",
+   "Genetic drift produced two peaks by chance, because the population became very small."
+  ],
+  "answer": 2,
+  "explanation": "The single peak split into two peaks at the extremes, with few intermediate fish, which is the pattern of disruptive selection; it matches an advantage for specialists on each food. Directional selection would move the whole distribution one way.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"400\" height=\"250\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"34\" y1=\"198\" x2=\"34\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"34\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"92.3\" y1=\"198\" x2=\"92.3\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"92.3\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"150.7\" y1=\"198\" x2=\"150.7\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"150.7\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"209\" y1=\"198\" x2=\"209\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"209\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"267.3\" y1=\"198\" x2=\"267.3\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"267.3\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"325.7\" y1=\"198\" x2=\"325.7\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"325.7\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"384\" y1=\"198\" x2=\"384\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"34\" y1=\"14\" x2=\"34\" y2=\"198\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"34\" y1=\"198\" x2=\"384\" y2=\"198\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"209\" y=\"241\" font-size=\"13\" text-anchor=\"middle\">Lower-jaw width (mm)</text><text x=\"16\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 106)\">Number of fish</text><path d=\"M34,197.9 C35.2,197.8 38.9,197.8 41.3,197.8 C43.7,197.7 46.2,197.7 48.6,197.6 C51,197.5 53.4,197.4 55.9,197.3 C58.3,197.1 60.7,197 63.2,196.8 C65.6,196.6 68,196.4 70.5,196.1 C72.9,195.8 75.3,195.4 77.8,195 C80.2,194.5 82.6,194 85,193.4 C87.5,192.7 89.9,192 92.3,191.1 C94.8,190.2 97.2,189.1 99.6,187.9 C102.1,186.6 104.5,185.2 106.9,183.6 C109.3,181.9 111.8,180.1 114.2,178 C116.6,175.8 119.1,173.5 121.5,170.8 C123.9,168.1 126.4,165.2 128.8,162 C131.2,158.8 133.7,155.2 136.1,151.5 C138.5,147.7 140.9,143.6 143.4,139.3 C145.8,135 148.2,130.5 150.7,125.8 C153.1,121.1 155.5,116.2 158,111.3 C160.4,106.4 162.8,101.3 165.3,96.4 C167.7,91.5 170.1,86.4 172.5,81.8 C175,77.1 177.4,72.4 179.8,68.3 C182.3,64.1 184.7,60.1 187.1,56.7 C189.6,53.3 192,50.2 194.4,47.8 C196.8,45.4 199.3,43.5 201.7,42.2 C204.1,40.9 206.6,40.3 209,40.3 C211.4,40.3 213.9,40.9 216.3,42.2 C218.7,43.5 221.2,45.4 223.6,47.8 C226,50.2 228.4,53.3 230.9,56.7 C233.3,60.1 235.7,64.1 238.2,68.3 C240.6,72.4 243,77.1 245.5,81.8 C247.9,86.4 250.3,91.5 252.8,96.4 C255.2,101.3 257.6,106.4 260,111.3 C262.5,116.2 264.9,121.1 267.3,125.8 C269.8,130.5 272.2,135 274.6,139.3 C277.1,143.6 279.5,147.7 281.9,151.5 C284.3,155.2 286.8,158.8 289.2,162 C291.6,165.2 294.1,168.1 296.5,170.8 C298.9,173.5 301.4,175.8 303.8,178 C306.2,180.1 308.7,181.9 311.1,183.6 C313.5,185.2 315.9,186.6 318.4,187.9 C320.8,189.1 323.2,190.2 325.7,191.1 C328.1,192 330.5,192.7 333,193.4 C335.4,194 337.8,194.5 340.3,195 C342.7,195.4 345.1,195.8 347.5,196.1 C350,196.4 352.4,196.6 354.8,196.8 C357.3,197 359.7,197.1 362.1,197.3 C364.6,197.4 367,197.5 369.4,197.6 C371.8,197.7 374.3,197.7 376.7,197.8 C379.1,197.8 382.8,197.8 384,197.9\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><text x=\"209\" y=\"29.8\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#666666\">Before</text><path d=\"M34,198 C35.2,198 38.9,197.9 41.3,197.9 C43.7,197.8 46.2,197.8 48.6,197.7 C51,197.6 53.4,197.5 55.9,197.3 C58.3,197 60.7,196.8 63.2,196.3 C65.6,195.8 68,195.3 70.5,194.3 C72.9,193.4 75.3,192.4 77.8,190.7 C80.2,189.1 82.6,187.2 85,184.6 C87.5,182.1 89.9,179 92.3,175.3 C94.8,171.5 97.2,167.1 99.6,162.2 C102.1,157.2 104.5,151.5 106.9,145.7 C109.3,139.9 111.8,133.3 114.2,127.3 C116.6,121.3 119.1,114.8 121.5,109.5 C123.9,104.2 126.4,99.1 128.8,95.5 C131.2,91.9 133.7,89.1 136.1,87.9 C138.5,86.8 140.9,87 143.4,88.5 C145.8,90 148.2,93.1 150.7,96.9 C153.1,100.7 155.5,106 158,111.2 C160.4,116.5 162.8,122.7 165.3,128.5 C167.7,134.2 170.1,140.3 172.5,145.6 C175,150.8 177.4,155.9 179.8,160.2 C182.3,164.5 184.7,168.2 187.1,171.2 C189.6,174.3 192,176.7 194.4,178.5 C196.8,180.4 199.3,181.7 201.7,182.5 C204.1,183.4 206.6,183.8 209,183.8 C211.4,183.8 213.9,183.4 216.3,182.5 C218.7,181.7 221.2,180.4 223.6,178.5 C226,176.7 228.4,174.3 230.9,171.2 C233.3,168.2 235.7,164.5 238.2,160.2 C240.6,155.9 243,150.8 245.5,145.6 C247.9,140.3 250.3,134.2 252.8,128.5 C255.2,122.7 257.6,116.5 260,111.2 C262.5,106 264.9,100.7 267.3,96.9 C269.8,93.1 272.2,90 274.6,88.5 C277.1,87 279.5,86.8 281.9,87.9 C284.3,89.1 286.8,91.9 289.2,95.5 C291.6,99.1 294.1,104.2 296.5,109.5 C298.9,114.8 301.4,121.3 303.8,127.3 C306.2,133.3 308.7,139.9 311.1,145.7 C313.5,151.5 315.9,157.2 318.4,162.2 C320.8,167.1 323.2,171.5 325.7,175.3 C328.1,179 330.5,182.1 333,184.6 C335.4,187.2 337.8,189.1 340.3,190.7 C342.7,192.4 345.1,193.4 347.5,194.3 C350,195.3 352.4,195.8 354.8,196.3 C357.3,196.8 359.7,197 362.1,197.3 C364.6,197.5 367,197.6 369.4,197.7 C371.8,197.8 374.3,197.8 376.7,197.9 C379.1,197.9 382.8,198 384,198\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"314\" y=\"87.6\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">After</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A computer model followed the frequency of a neutral allele (one with no effect on fitness) in eight separate populations, each starting at a frequency of 0.5. Four populations had 8 individuals each and four had 500 individuals each; there was no mutation, migration or selection. The results are shown. Which conclusion is best supported?",
+  "choices": [
+   "Natural selection eliminated allele A from some of the small populations because it was harmful.",
+   "Large populations evolve faster than small populations because they contain more individuals.",
+   "Allele frequencies change only in populations that are exposed to migration.",
+   "Random changes in allele frequency are much larger in small populations and can lead to the loss or fixation of an allele."
+  ],
+  "answer": 3,
+  "explanation": "The allele is neutral, so the fluctuations are genetic drift, which is strong in the small populations (several reach 0 or 1) and weak in the large ones. Selection was excluded from the model.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"181\" x2=\"384\" y2=\"181\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"185.5\" font-size=\"13\" text-anchor=\"end\">0.25</text><line x1=\"62\" y1=\"134\" x2=\"384\" y2=\"134\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"138.5\" font-size=\"13\" text-anchor=\"end\">0.5</text><line x1=\"62\" y1=\"87\" x2=\"384\" y2=\"87\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"91.5\" font-size=\"13\" text-anchor=\"end\">0.75</text><line x1=\"62\" y1=\"40\" x2=\"384\" y2=\"40\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"44.5\" font-size=\"13\" text-anchor=\"end\">1</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"169.3\" y1=\"228\" x2=\"169.3\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"169.3\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"276.7\" y1=\"228\" x2=\"276.7\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"276.7\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"62\" y1=\"40\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Generation</text><text x=\"16\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 134)\">Frequency of allele A</text><path d=\"M62,134 L72.7,75.3 L83.5,75.3 L94.2,75.3 L104.9,75.3 L115.7,98.8 L126.4,75.3 L137.1,87 L147.9,87 L158.6,75.3 L169.3,87 L180.1,87 L190.8,75.3 L201.5,75.3 L212.3,98.8 L223,87 L233.7,98.8 L244.5,87 L255.2,87 L265.9,110.5 L276.7,51.8 L287.4,51.8 L298.1,40 L308.9,40 L319.6,40 L330.3,40 L341.1,40 L351.8,40 L362.5,40 L373.3,40 L384,40\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M62,134 L72.7,122.3 L83.5,122.3 L94.2,145.8 L104.9,122.3 L115.7,145.8 L126.4,110.5 L137.1,98.8 L147.9,134 L158.6,75.3 L169.3,75.3 L180.1,75.3 L190.8,75.3 L201.5,98.8 L212.3,75.3 L223,87 L233.7,87 L244.5,75.3 L255.2,87 L265.9,87 L276.7,75.3 L287.4,75.3 L298.1,98.8 L308.9,87 L319.6,98.8 L330.3,87 L341.1,87 L351.8,110.5 L362.5,51.8 L373.3,51.8 L384,40\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M62,134 L72.7,145.8 L83.5,181 L94.2,192.8 L104.9,204.5 L115.7,228 L126.4,228 L137.1,228 L147.9,228 L158.6,228 L169.3,228 L180.1,228 L190.8,228 L201.5,228 L212.3,228 L223,228 L233.7,228 L244.5,228 L255.2,228 L265.9,228 L276.7,228 L287.4,228 L298.1,228 L308.9,228 L319.6,228 L330.3,228 L341.1,228 L351.8,228 L362.5,228 L373.3,228 L384,228\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M62,134 L72.7,122.3 L83.5,145.8 L94.2,110.5 L104.9,98.8 L115.7,134 L126.4,75.3 L137.1,75.3 L147.9,75.3 L158.6,75.3 L169.3,98.8 L180.1,75.3 L190.8,87 L201.5,87 L212.3,75.3 L223,87 L233.7,87 L244.5,75.3 L255.2,75.3 L265.9,98.8 L276.7,87 L287.4,98.8 L298.1,87 L308.9,87 L319.6,110.5 L330.3,51.8 L341.1,51.8 L351.8,40 L362.5,40 L373.3,40 L384,40\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M62,134 L72.7,139.1 L83.5,138.7 L94.2,138.9 L104.9,139.5 L115.7,139.1 L126.4,138.3 L137.1,139.5 L147.9,138.5 L158.6,139.1 L169.3,138.9 L180.1,139.8 L190.8,138.3 L201.5,138.9 L212.3,138.9 L223,138.7 L233.7,139.3 L244.5,139.3 L255.2,139.1 L265.9,138.3 L276.7,139.1 L287.4,138.7 L298.1,138.9 L308.9,139.5 L319.6,139.1 L330.3,138.3 L341.1,139.5 L351.8,138.5 L362.5,139.1 L373.3,138.9 L384,139.8\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><path d=\"M62,134 L72.7,138.3 L83.5,138.9 L94.2,138.9 L104.9,138.7 L115.7,139.3 L126.4,139.3 L137.1,139.1 L147.9,138.3 L158.6,139.1 L169.3,138.7 L180.1,138.9 L190.8,139.5 L201.5,139.1 L212.3,138.3 L223,139.5 L233.7,138.5 L244.5,139.1 L255.2,138.9 L265.9,139.8 L276.7,138.3 L287.4,138.9 L298.1,138.9 L308.9,138.7 L319.6,139.3 L330.3,139.3 L341.1,139.1 L351.8,138.3 L362.5,139.1 L373.3,138.7 L384,138.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><path d=\"M62,134 L72.7,139.5 L83.5,139.1 L94.2,138.3 L104.9,139.5 L115.7,138.5 L126.4,139.1 L137.1,138.9 L147.9,139.8 L158.6,138.3 L169.3,138.9 L180.1,138.9 L190.8,138.7 L201.5,139.3 L212.3,139.3 L223,139.1 L233.7,138.3 L244.5,139.1 L255.2,138.7 L265.9,138.9 L276.7,139.5 L287.4,139.1 L298.1,138.3 L308.9,139.5 L319.6,138.5 L330.3,139.1 L341.1,138.9 L351.8,139.8 L362.5,138.3 L373.3,138.9 L384,138.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><path d=\"M62,134 L72.7,138.7 L83.5,139.3 L94.2,139.3 L104.9,139.1 L115.7,138.3 L126.4,139.1 L137.1,138.7 L147.9,138.9 L158.6,139.5 L169.3,139.1 L180.1,138.3 L190.8,139.5 L201.5,138.5 L212.3,139.1 L223,138.9 L233.7,139.8 L244.5,138.3 L255.2,138.9 L265.9,138.9 L276.7,138.7 L287.4,139.3 L298.1,139.3 L308.9,139.1 L319.6,138.3 L330.3,139.1 L341.1,138.7 L351.8,138.9 L362.5,139.5 L373.3,139.1 L384,138.3\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"70\" y1=\"16\" x2=\"95\" y2=\"16\" stroke=\"#b31942\" stroke-width=\"3\"/><text x=\"100\" y=\"21\" font-size=\"13\">8 individuals</text><line x1=\"210\" y1=\"16\" x2=\"235\" y2=\"16\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"240\" y=\"21\" font-size=\"13\">500 individuals</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The graph shows the average shell width in a lineage of fossil snails over 20 million years, based on a well-dated sequence of rock layers. Which pattern of evolution do the data best illustrate?",
+  "choices": [
+   "Punctuated equilibrium: long periods of little change interrupted by brief periods of rapid change",
+   "Gradualism: slow, steady change at a constant rate",
+   "Convergent evolution: unrelated lineages evolving similar shell widths",
+   "Stabilizing selection that prevented any change in shell width"
+  ],
+  "answer": 0,
+  "explanation": "Shell width stays nearly constant for millions of years and then shifts within a short interval, twice, which is the pattern described as punctuated equilibrium. Gradualism would show a steady slope.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"400\" height=\"250\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"198\" x2=\"384\" y2=\"198\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"202.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"136.7\" x2=\"384\" y2=\"136.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"141.2\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"62\" y1=\"75.3\" x2=\"384\" y2=\"75.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"79.8\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">30</text><line x1=\"62\" y1=\"198\" x2=\"62\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"142.5\" y1=\"198\" x2=\"142.5\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"223\" y1=\"198\" x2=\"223\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303.5\" y1=\"198\" x2=\"303.5\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"384\" y1=\"198\" x2=\"384\" y2=\"203\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"218\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"198\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"198\" x2=\"384\" y2=\"198\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"241\" font-size=\"13\" text-anchor=\"middle\">Millions of years ago</text><text x=\"16\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 106)\">Shell width (mm)</text><path d=\"M62,148.9 L168.3,147.1 L174.7,106 L181.1,102.3 L287.4,104.8 L293.8,56.9 L300.3,54.5 L384,56.9\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Starting from one corn population with a mean kernel oil content of 5%, breeders planted only the highest-oil kernels each generation in one line and only the lowest-oil kernels in another line. In the original population, oil content ranged from about 4% to 6%. Which conclusion is best supported by the results shown?",
+  "choices": [
+   "Oil content is determined entirely by the environment, so selection had no effect.",
+   "Selection created new alleles for oil content in each generation.",
+   "The original population contained heritable variation in oil content, and selection over many generations produced values far outside the original range.",
+   "Oil content is controlled by a single gene, so it reached its final value in one generation."
+  ],
+  "answer": 2,
+  "explanation": "Both lines responded steadily and in opposite directions, so the trait is heritable; recombination of many existing alleles (plus occasional new mutations) let selection move the mean beyond the original 4–6% range. Selection acts on variation but does not direct the creation of alleles.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"208\" x2=\"384\" y2=\"208\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"212.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"159.5\" x2=\"384\" y2=\"159.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"164\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"62\" y1=\"111\" x2=\"384\" y2=\"111\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"115.5\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"62\" y1=\"62.5\" x2=\"384\" y2=\"62.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"67\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">16</text><line x1=\"62\" y1=\"208\" x2=\"62\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"126.4\" y1=\"208\" x2=\"126.4\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"126.4\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"190.8\" y1=\"208\" x2=\"190.8\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"190.8\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"255.2\" y1=\"208\" x2=\"255.2\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"255.2\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"319.6\" y1=\"208\" x2=\"319.6\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"319.6\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"384\" y1=\"208\" x2=\"384\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"208\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"208\" x2=\"384\" y2=\"208\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"251\" font-size=\"13\" text-anchor=\"middle\">Generation</text><text x=\"16\" y=\"111\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 111)\">Kernel oil content (%)</text><path d=\"M62,147.4 L126.4,121.9 L190.8,96.5 L255.2,74.6 L319.6,49.2 L384,28.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"147.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"126.4\" cy=\"121.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"190.8\" cy=\"96.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"255.2\" cy=\"74.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"319.6\" cy=\"49.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"28.5\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"74.9\" y=\"56.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">High-oil line</text><path d=\"M62,147.4 L126.4,164.4 L190.8,176.5 L255.2,185 L319.6,191 L384,194.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"57.5\" y=\"142.9\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"121.9\" y=\"159.9\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"186.3\" y=\"172\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"250.7\" y=\"180.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"315.1\" y=\"186.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"190.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"255.2\" y=\"157.1\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Low-oil line</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The phylogenetic tree is drawn to scale, with branch points placed at the times when lineages diverged. How many million years ago did the most recent common ancestor of species B and species C live?",
+  "choices": [
+   "10",
+   "15",
+   "25",
+   "40"
+  ],
+  "answer": 2,
+  "explanation": "Following B and C back in time, their lineages first meet at the node at 25 million years ago. The node at 10 million years ago joins A and C only, and B branched off before that.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 244\" width=\"400\" height=\"244\" font-family=\"sans-serif\"><line x1=\"257.5\" y1=\"30\" x2=\"330\" y2=\"30\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"257.5\" y1=\"120\" x2=\"330\" y2=\"120\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"257.5\" y1=\"30\" x2=\"257.5\" y2=\"120\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"148.8\" y1=\"75\" x2=\"257.5\" y2=\"75\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"148.8\" y1=\"75\" x2=\"330\" y2=\"75\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"148.8\" y1=\"75\" x2=\"148.8\" y2=\"75\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"40\" y1=\"75\" x2=\"148.8\" y2=\"75\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"40\" y1=\"165\" x2=\"330\" y2=\"165\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"40\" y1=\"75\" x2=\"40\" y2=\"165\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"338\" y=\"35\" font-size=\"13\">Species A</text><text x=\"338\" y=\"125\" font-size=\"13\">Species C</text><text x=\"338\" y=\"80\" font-size=\"13\">Species B</text><text x=\"338\" y=\"170\" font-size=\"13\">Species D</text><line x1=\"40\" y1=\"200\" x2=\"330\" y2=\"200\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"206\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"40\" y=\"222\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"112.5\" y1=\"200\" x2=\"112.5\" y2=\"206\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"112.5\" y=\"222\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"185\" y1=\"200\" x2=\"185\" y2=\"206\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"185\" y=\"222\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"257.5\" y1=\"200\" x2=\"257.5\" y2=\"206\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"257.5\" y=\"222\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"330\" y1=\"200\" x2=\"330\" y2=\"206\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"330\" y=\"222\" font-size=\"13\" text-anchor=\"middle\">0</text><text x=\"185\" y=\"238\" font-size=\"13\" text-anchor=\"middle\">Millions of years ago</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A student examines the cladogram shown and claims that species R is more closely related to species Q than to species P because R is drawn next to Q. Which statement correctly evaluates the claim?",
+  "choices": [
+   "The claim is correct: species drawn next to each other on a cladogram are most closely related.",
+   "The claim is incorrect: R is more closely related to S than to either P or Q.",
+   "The claim is correct: R evolved from Q after Q split from P.",
+   "The claim is incorrect: R is equally related to P and Q, because P and Q share a common ancestor with R only through the same node."
+  ],
+  "answer": 3,
+  "explanation": "Relatedness is read from branch points, not from the order of names; P and Q diverged from each other after their shared lineage split from R, so R is equally related to both. Rotating the branches at the P–Q node would put P next to R without changing the tree.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"400\" height=\"220\" font-family=\"sans-serif\"><text x=\"328\" y=\"44\" font-size=\"14\" fill=\"#000\">P</text><text x=\"328\" y=\"82\" font-size=\"14\" fill=\"#000\">Q</text><line x1=\"220\" y1=\"39\" x2=\"220\" y2=\"77\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220\" y1=\"39\" x2=\"320\" y2=\"39\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220\" y1=\"77\" x2=\"320\" y2=\"77\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"328\" y=\"120\" font-size=\"14\" fill=\"#000\">R</text><line x1=\"120\" y1=\"58\" x2=\"120\" y2=\"115\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"58\" x2=\"220\" y2=\"58\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"115\" x2=\"320\" y2=\"115\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"328\" y=\"158\" font-size=\"14\" fill=\"#000\">S</text><text x=\"328\" y=\"196\" font-size=\"14\" fill=\"#000\">T</text><line x1=\"220\" y1=\"153\" x2=\"220\" y2=\"191\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220\" y1=\"153\" x2=\"320\" y2=\"153\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220\" y1=\"191\" x2=\"320\" y2=\"191\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"86.5\" x2=\"20\" y2=\"172\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"86.5\" x2=\"120\" y2=\"86.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"172\" x2=\"220\" y2=\"172\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"6\" y1=\"129.3\" x2=\"20\" y2=\"129.3\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The table shows the percentage of nucleotide differences in a 1,000-bp region of one gene among four species of beetle.\n\nSpecies | W | X | Y | Z\nW | – | 4 | 13 | 21\nX | 4 | – | 13 | 21\nY | 13 | 13 | – | 21\nZ | 21 | 21 | 21 | –\n\nWhich phylogeny is best supported by these data?",
+  "choices": [
+   "W and Z are each other's closest relatives, and X and Y form a separate pair.",
+   "W and X are each other's closest relatives, Y is the next most closely related, and Z diverged from the others earliest.",
+   "Y and Z are each other's closest relatives, and W diverged from the others earliest.",
+   "All four species are equally related, because each differs from the others by some nucleotides."
+  ],
+  "answer": 1,
+  "explanation": "W and X differ least (4%), Y differs equally from both (13%), and Z differs equally and most from all three (21%), giving the nested grouping ((W, X), Y), Z. Fewer differences indicate more recent common ancestry."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The number of amino acid differences between the human form of a respiratory protein and the forms in four other animals is shown.\n\nAnimal | Differences from human\nMacaque | 1\nCow | 10\nChicken | 13\nTuna | 21\n\nWhich animal most likely shares the most recent common ancestor with humans?",
+  "choices": [
+   "Cow",
+   "Chicken",
+   "Tuna",
+   "Macaque"
+  ],
+  "answer": 3,
+  "explanation": "Differences accumulate after lineages split, so the species with the fewest differences (the macaque, with 1) shares the most recent common ancestor with humans. The tuna, with the most differences, diverged earliest."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A volcanic ash layer lies directly below a fossil. A radioactive isotope in the ash has a half-life of 1.3 billion years, and measurements show that 25% of the original amount of the isotope remains. What is the age of the ash layer, in billions of years?",
+  "choices": [
+   "0.33",
+   "1.3",
+   "2.6",
+   "3.9"
+  ],
+  "answer": 2,
+  "explanation": "25% remaining means two half-lives have passed (100% → 50% → 25%), so the age is 2 × 1.3 = 2.6 billion years. The value 3.9 would correspond to three half-lives, or 12.5% remaining."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Red–green color-vision deficiency is caused by an X-linked recessive allele. In a population in Hardy–Weinberg equilibrium, 8% of males have the deficiency. What percentage of females are expected to have it?",
+  "choices": [
+   "0.32%",
+   "0.64%",
+   "4%",
+   "8%"
+  ],
+  "answer": 1,
+  "explanation": "Males have one X, so the allele frequency equals the male frequency, q = 0.08; females need two copies, so the expected frequency is q² = 0.0064, or 0.64%. Answering 8% treats females like males."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a large cattle herd in Hardy–Weinberg equilibrium, 1% of calves show a recessive coat trait. What percentage of the herd is expected to be heterozygous carriers of the recessive allele?",
+  "choices": [
+   "1%",
+   "10%",
+   "18%",
+   "81%"
+  ],
+  "answer": 2,
+  "explanation": "q² = 0.01, so q = 0.1 and p = 0.9; carriers = 2pq = 2(0.9)(0.1) = 0.18, or 18%. The value 10% is q, the allele frequency, and 81% is p², the homozygous dominant frequency."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A diploid plant species has 2n = 14. An error in meiosis produces a tetraploid plant (4n = 28) that can self-fertilize. If this tetraploid plant is crossed with a diploid plant of the original species, how many chromosomes will the offspring have?",
+  "choices": [
+   "14",
+   "21",
+   "28",
+   "42"
+  ],
+  "answer": 1,
+  "explanation": "The tetraploid makes gametes with 14 chromosomes and the diploid makes gametes with 7, giving triploid offspring with 21 chromosomes. Triploids are usually sterile because their chromosomes cannot pair evenly in meiosis, so the tetraploid is reproductively isolated from its parent species."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Two closely related frog species occur together in some ponds (sympatric populations) but live alone in others (allopatric populations). Hybrids between the species are viable but have low fertility. Researchers measured how often females chose males of their own species over males of the other species (0.5 = no preference).\n\nPopulation type | Proportion of females choosing own species\nAllopatric | 0.55\nSympatric | 0.93\n\nWhich explanation best accounts for the data?",
+  "choices": [
+   "In sympatric populations, selection against low-fitness hybrids has favored females that avoid mating with the other species.",
+   "Allopatric females cannot recognize males of their own species because they have never encountered the other species.",
+   "Hybrids in sympatric populations have high fertility, so females choose males at random.",
+   "Females in allopatric populations have been selected to prefer males of the other species."
+  ],
+  "answer": 0,
+  "explanation": "Where the species meet, females that mate with the wrong species produce low-fertility hybrids, so selection strengthens prezygotic isolation (reinforcement). Allopatric females face no such selection, so their preference is weak, not reversed."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Some RNA molecules, called ribozymes, can catalyze reactions, including joining nucleotides together, and RNA can also store genetic information in its base sequence. How do these properties support the hypothesis that RNA was the genetic material of the earliest forms of life?",
+  "choices": [
+   "RNA is more stable than DNA, so it would have lasted longer in the early environment.",
+   "RNA can be translated without ribosomes, so it could make proteins on its own.",
+   "RNA contains the sugar deoxyribose, which forms easily without enzymes.",
+   "A single type of molecule could both carry heritable information and catalyze its own replication, before DNA and proteins evolved."
+  ],
+  "answer": 3,
+  "explanation": "Early life needed something that could store information and catalyze reactions; RNA can do both, so self-replicating RNA could have preceded the DNA–protein system. RNA is actually less stable than DNA and contains ribose, not deoxyribose."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers sealed mixtures of gases with water in glass flasks, passed electric sparks through them for one week, and then measured the amino acids formed.\n\nGas mixture | Amino acids formed (relative yield)\nMethane, ammonia, hydrogen | 100\nCarbon dioxide, nitrogen | 4\nMethane, ammonia, hydrogen, oxygen | 0\n\nWhich conclusion is best supported by the data?",
+  "choices": [
+   "Organic monomers form abiotically most readily in a reducing atmosphere with little or no oxygen.",
+   "Amino acids can form only if living cells are present in the flask.",
+   "Oxygen is required for the abiotic synthesis of amino acids.",
+   "The type of gas mixture has no effect on the formation of amino acids."
+  ],
+  "answer": 0,
+  "explanation": "Amino acids formed abundantly in the reducing mixture and not at all when oxygen was added, so abiotic synthesis of monomers is favored when oxygen is scarce. The flasks contained no cells."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A patient carries about 10¹⁰ HIV particles. For each of three drugs, about 1 in 10⁵ particles carries a mutation that makes it resistant, and resistance to each drug arises independently. About how many particles are expected to be resistant to all three drugs at once, and what does this suggest about treatment?",
+  "choices": [
+   "About 10⁵ particles, so a three-drug combination will fail as often as a single drug.",
+   "About 10¹⁰ × 10⁻¹⁵ = 10⁻⁵ particles, so a three-drug combination is unlikely to be overcome by a virus already present.",
+   "About 3 × 10⁵ particles, so adding drugs increases the number of resistant particles.",
+   "About 1 particle, so each drug should be given alone, one after another."
+  ],
+  "answer": 1,
+  "explanation": "For independent mutations the probabilities multiply: (10⁻⁵)³ = 10⁻¹⁵ per particle, so among 10¹⁰ particles about 10⁻⁵ are expected to resist all three drugs. About 10⁵ particles are resistant to any one drug, which is why single-drug therapy fails quickly."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a large population, individuals mate only with others that have the same genotype at gene F (for example, FF with FF and Ff with Ff). There is no selection, mutation, migration or drift. Over several generations, what will happen at gene F?",
+  "choices": [
+   "The frequency of heterozygotes will decrease, but the allele frequencies will stay the same.",
+   "The allele frequencies will change until one allele is lost.",
+   "Both the allele frequencies and the genotype frequencies will remain at Hardy–Weinberg proportions.",
+   "The frequency of heterozygotes will increase, and the frequency of the recessive allele will increase."
+  ],
+  "answer": 0,
+  "explanation": "FF × FF and ff × ff produce only homozygotes, and Ff × Ff produces only half heterozygotes, so heterozygotes decline each generation. No alleles are gained or lost by this mating pattern, so allele frequencies do not change; the genotypes simply depart from Hardy–Weinberg proportions."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "On an island, a seed-eating bird species was measured before and after a severe drought, during which small, soft seeds became scarce and only large, hard seeds remained. Beak depth is highly heritable.\n\nGroup | Mean beak depth (mm)\nAll birds before drought | 9.2\nBirds that survived the drought | 9.8\n\nWhich prediction is best supported?",
+  "choices": [
+   "The offspring of the survivors will have a mean beak depth of exactly 9.2 mm, because beak depth is not changed by drought.",
+   "Each surviving bird's beak grew deeper during the drought, and its offspring will inherit the deeper beak.",
+   "The offspring will have shallower beaks, because the drought has ended.",
+   "The offspring of the survivors will have a mean beak depth greater than 9.2 mm."
+  ],
+  "answer": 3,
+  "explanation": "Birds with deeper beaks survived better because they could crack large seeds; because the trait is heritable, the next generation's mean should shift toward the survivors' mean. The change happens through differential survival, not through growth of individual beaks."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Two species of field crickets look nearly identical and live in the same fields, but males of each species produce a distinct song, and females approach only males singing their own species' song. Which type of reproductive barrier keeps these species separate?",
+  "choices": [
+   "Behavioral isolation",
+   "Habitat isolation",
+   "Hybrid sterility",
+   "Mechanical isolation"
+  ],
+  "answer": 0,
+  "explanation": "Differences in courtship signals that prevent mating are behavioral isolation, a prezygotic barrier. The species share the same fields, so habitat isolation does not apply."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Two species of sea urchins release eggs and sperm into the same water at the same time of year. When eggs of one species are mixed with sperm of the other in the laboratory, fewer than 1% of eggs are fertilized, compared with over 90% with sperm of their own species. A protein on the sperm surface must bind a receptor on the egg. Which barrier is most likely responsible?",
+  "choices": [
+   "Temporal isolation, because the species spawn at different times",
+   "Hybrid inviability, because hybrid embryos die early in development",
+   "Behavioral isolation, because the species have different courtship displays",
+   "Gametic isolation, because sperm proteins of one species do not bind the egg receptors of the other"
+  ],
+  "answer": 3,
+  "explanation": "The species spawn together, yet fertilization fails when gametes are mixed directly, pointing to incompatible molecules on the egg and sperm. The barrier acts before a zygote forms, so it is not hybrid inviability."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A horse (2n = 64) and a donkey (2n = 62) can mate and produce a mule, which is healthy but cannot produce functional gametes. Which statement best explains why horses and donkeys are considered separate species?",
+  "choices": [
+   "They cannot mate with each other, because of mechanical isolation.",
+   "Their hybrid offspring are sterile, so genes cannot flow between the two populations.",
+   "Their hybrid offspring die before birth.",
+   "They live in different habitats and never meet."
+  ],
+  "answer": 1,
+  "explanation": "Mules are viable but sterile, a postzygotic barrier that prevents gene flow even though mating occurs. The chromosome numbers differ, so mule chromosomes cannot pair properly in meiosis."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A large lake once contained a single population of a small fish. As the climate became drier, the water level dropped and the lake split into two separate lakes. After thousands of years, fish from the two lakes no longer interbreed when placed together. What process is most likely responsible?",
+  "choices": [
+   "Sympatric speciation, because the fish became reproductively isolated while living in the same lake",
+   "Gene flow, because the populations exchanged alleles while the lakes were separate",
+   "Allopatric speciation, because geographic separation blocked gene flow and the populations diverged",
+   "Convergent evolution, because the fish in both lakes evolved the same traits"
+  ],
+  "answer": 2,
+  "explanation": "A physical barrier divided one population into two, stopping gene flow; mutation, drift and selection then caused divergence until reproductive isolation evolved. Sympatric speciation occurs without geographic separation."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An insect species originally laid its eggs only on the fruit of one tree species. Some individuals began laying eggs on a second, introduced tree that fruits three weeks earlier. Insects mate on the fruit where they will lay eggs. Within a few decades, insects on the two trees showed differences in allele frequencies at several genes. Which factor most directly reduces gene flow between the two groups?",
+  "choices": [
+   "The groups mate at different times and on different host trees.",
+   "The groups are separated by a mountain range.",
+   "Hybrid offspring between the groups are always sterile.",
+   "The groups have different numbers of chromosomes."
+  ],
+  "answer": 0,
+  "explanation": "Because mating happens on the host fruit and the hosts fruit at different times, insects using different hosts rarely meet to mate, a combination of habitat and temporal isolation within the same area. No geographic barrier separates them."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Two species differ by 30 nucleotide substitutions in a gene. Assume that substitutions accumulate in this gene at a constant rate of 1.5 substitutions per million years along each lineage. About how many million years ago did the two species last share a common ancestor?",
+  "choices": [
+   "5",
+   "10",
+   "20",
+   "45"
+  ],
+  "answer": 1,
+  "explanation": "After the split, both lineages accumulate substitutions, so differences build up at 2 × 1.5 = 3 per million years, and 30 ÷ 3 = 10 million years. Using only one lineage's rate gives 20 million years."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Bat wings and bird wings are both modified vertebrate forelimbs, but bats evolved flight from a nonflying mammal ancestor and birds evolved flight from a nonflying reptile ancestor. Which description is most accurate?",
+  "choices": [
+   "The wings are homologous as structures for flight because they both contain forelimb bones.",
+   "The wings are analogous as forelimbs, because bats and birds are not closely related.",
+   "The bones of the wings are homologous as forelimbs, but the wings are analogous as structures for flight.",
+   "The wings are vestigial forelimbs that have lost their original function."
+  ],
+  "answer": 2,
+  "explanation": "Both groups inherited the forelimb bones from a common tetrapod ancestor, so the bones are homologous; flight evolved independently in each lineage, so the wings as flight structures are analogous. Both descriptions apply at different levels."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A student says, \"Each giraffe stretched its neck to reach high leaves, so its offspring were born with longer necks.\" Which statement best corrects the student's explanation in terms of natural selection?",
+  "choices": [
+   "Giraffes changed their own genes by stretching, so their offspring inherited longer necks.",
+   "All giraffes evolved longer necks at the same rate because they all needed to reach leaves.",
+   "Neck length increased because giraffes wanted to reach the leaves at the tops of trees.",
+   "Giraffes varied in neck length; those with longer necks, for genetic reasons, survived and reproduced more, so the trait became more common over generations."
+  ],
+  "answer": 3,
+  "explanation": "Natural selection acts on inherited variation already present in a population; individuals do not evolve, populations do. Traits acquired during an animal's life, such as stretching, are not passed to offspring."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a population of beetles exposed to a toxin, the percentages of individuals of each genotype that survive to reproduce are: RR 80%, Rr 80%, rr 20%. What is the relative fitness of the rr genotype compared with the most fit genotype?",
+  "choices": [
+   "0.20",
+   "0.25",
+   "0.60",
+   "0.80"
+  ],
+  "answer": 1,
+  "explanation": "Relative fitness compares each genotype with the most successful one: 20% ÷ 80% = 0.25. The value 0.20 is the survival rate itself, not the relative fitness."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Soils formed from serpentine rock contain high levels of nickel, which kills most plants. A grass species grows both on serpentine soil and on normal soil nearby. Grass plants from serpentine soil survive in nickel-rich pots, but most plants from normal soil do not. Which explanation is most consistent with these observations?",
+  "choices": [
+   "Every plant that grows on serpentine soil becomes tolerant by absorbing nickel.",
+   "Nickel causes mutations that make grass tolerant to nickel.",
+   "Nickel tolerance is an inherited trait that was favored by natural selection in the serpentine population.",
+   "Grass on normal soil lost its tolerance because it did not need it."
+  ],
+  "answer": 2,
+  "explanation": "Plants from the serpentine population keep their tolerance when grown elsewhere, consistent with heritable tolerance that increased because tolerant plants survived on nickel-rich soil. Nickel exposure selects among existing variants rather than creating the needed mutations."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A bacterial population was grown for 10 weeks in a medium with a low concentration of an antibiotic that was raised slowly over time. Each week, researchers measured the lowest antibiotic concentration that stops the population from growing. Which statement best explains the results?",
+  "choices": [
+   "Each week, cells with mutations giving greater resistance survived and multiplied, so the population became more resistant over time.",
+   "The antibiotic was broken down faster each week, so more of it was needed.",
+   "Every cell gradually became used to the antibiotic during its lifetime.",
+   "The antibiotic caused the bacteria to grow faster, so more antibiotic was needed to stop them."
+  ],
+  "answer": 0,
+  "explanation": "Rising antibiotic levels repeatedly selected cells carrying resistance mutations, so the population's resistance increased step by step, by directional selection. The measurement tests the bacteria, not the breakdown of the drug.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"66\" y1=\"208\" x2=\"384\" y2=\"208\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"212.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"66\" y1=\"159.5\" x2=\"384\" y2=\"159.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"164\" font-size=\"13\" text-anchor=\"end\">16</text><line x1=\"66\" y1=\"111\" x2=\"384\" y2=\"111\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"115.5\" font-size=\"13\" text-anchor=\"end\">32</text><line x1=\"66\" y1=\"62.5\" x2=\"384\" y2=\"62.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"67\" font-size=\"13\" text-anchor=\"end\">48</text><line x1=\"66\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">64</text><line x1=\"66\" y1=\"208\" x2=\"66\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"66\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"129.6\" y1=\"208\" x2=\"129.6\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"129.6\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"193.2\" y1=\"208\" x2=\"193.2\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"193.2\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"256.8\" y1=\"208\" x2=\"256.8\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"256.8\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"320.4\" y1=\"208\" x2=\"320.4\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"320.4\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"384\" y1=\"208\" x2=\"384\" y2=\"213\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"228\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"66\" y1=\"14\" x2=\"66\" y2=\"208\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"66\" y1=\"208\" x2=\"384\" y2=\"208\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"225\" y=\"251\" font-size=\"13\" text-anchor=\"middle\">Weeks of exposure</text><text x=\"16\" y=\"111\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 111)\">Drug needed to stop growth (µg/mL)</text><path d=\"M66,205 L129.6,201.9 L193.2,195.9 L256.8,183.8 L320.4,111 L384,14\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"66\" cy=\"205\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"129.6\" cy=\"201.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"193.2\" cy=\"195.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"256.8\" cy=\"183.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"320.4\" cy=\"111\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"14\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Researchers counted the number of genera of marine animals in the fossil record across several geologic periods. They found five intervals in which more than half of all genera disappeared within a few million years, and each was followed by a rise in the number of new genera. Which statement best interprets this pattern?",
+  "choices": [
+   "Extinction rates were constant through time, so the five drops are errors in the fossil record.",
+   "New genera arose before each extinction and caused the older genera to disappear.",
+   "Mass extinctions reduced the rate of speciation permanently.",
+   "Mass extinctions removed many lineages, and surviving lineages later diversified into the niches left open."
+  ],
+  "answer": 3,
+  "explanation": "The sharp losses mark mass extinctions; afterward, reduced competition and open niches allowed rapid diversification of survivors. The recovery after each drop shows that speciation rates were not permanently reduced."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A researcher states that mutation is the original source of all new alleles in a population, while natural selection acts on alleles that already exist. Which observation best supports this statement?",
+  "choices": [
+   "In a culture started from a single bacterial cell, rare antibiotic-resistant cells appear even before any antibiotic is added.",
+   "All the cells in a culture started from a single bacterial cell are genetically identical forever.",
+   "Antibiotic-resistant cells appear only after the antibiotic has been added to the culture.",
+   "Antibiotics cause the same resistance mutation in every bacterial cell."
+  ],
+  "answer": 0,
+  "explanation": "Resistance alleles that arise without exposure to the antibiotic must come from random mutation; the antibiotic then selects them. If the antibiotic caused resistance, resistant cells would not appear beforehand."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Some biologists have hypothesized that lampreys are more closely related to jawed fishes than to hagfish. Based on the cladogram shown, which statement is correct?",
+  "choices": [
+   "The cladogram supports the hypothesis, because the lamprey is drawn next to the shark.",
+   "The cladogram supports the hypothesis, because hagfish branch off before all the other groups.",
+   "The cladogram does not support the hypothesis, because lampreys are the ancestors of jawed fishes.",
+   "The cladogram does not support the hypothesis, because lampreys share their most recent common ancestor with hagfish."
+  ],
+  "answer": 3,
+  "explanation": "In this tree the lamprey and hagfish join at a node before connecting to the jawed fishes, so lampreys are shown as closest to hagfish. Being drawn next to the shark is a matter of layout, and living groups are never ancestors of other living groups in a cladogram.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 210\" width=\"400\" height=\"210\" font-family=\"sans-serif\"><text x=\"318\" y=\"43\" font-size=\"14\" fill=\"#000\">Hagfish</text><text x=\"318\" y=\"79\" font-size=\"14\" fill=\"#000\">Lamprey</text><line x1=\"213.3\" y1=\"38\" x2=\"213.3\" y2=\"74\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"213.3\" y1=\"38\" x2=\"310\" y2=\"38\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"213.3\" y1=\"74\" x2=\"310\" y2=\"74\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"318\" y=\"115\" font-size=\"14\" fill=\"#000\">Shark</text><text x=\"318\" y=\"151\" font-size=\"14\" fill=\"#000\">Ray</text><line x1=\"213.3\" y1=\"110\" x2=\"213.3\" y2=\"146\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"213.3\" y1=\"110\" x2=\"310\" y2=\"110\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"213.3\" y1=\"146\" x2=\"310\" y2=\"146\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"318\" y=\"187\" font-size=\"14\" fill=\"#000\">Perch</text><line x1=\"116.7\" y1=\"128\" x2=\"116.7\" y2=\"182\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.7\" y1=\"128\" x2=\"213.3\" y2=\"128\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"116.7\" y1=\"182\" x2=\"310\" y2=\"182\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"56\" x2=\"20\" y2=\"155\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"56\" x2=\"213.3\" y2=\"56\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"155\" x2=\"116.7\" y2=\"155\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"6\" y1=\"105.5\" x2=\"20\" y2=\"105.5\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a lizard species, tail color is controlled by one gene. A population that had been in Hardy–Weinberg equilibrium for many generations is then studied for five generations. Which observation would most strongly indicate that the population is no longer in equilibrium for this gene?",
+  "choices": [
+   "The population remained very large, with about 50,000 lizards each generation.",
+   "The frequency of the allele for blue tails rose from 0.30 to 0.45 over the five generations.",
+   "Lizards mated randomly with respect to tail color.",
+   "Genotype frequencies each generation equaled p², 2pq and q² for the current allele frequencies."
+  ],
+  "answer": 1,
+  "explanation": "A change in allele frequency over generations is evolution, which means at least one Hardy–Weinberg condition is not being met. The other observations are all consistent with equilibrium."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A cladogram is built from four characters scored as present (1) or absent (0). Species M is the outgroup.\n\nSpecies | Character 1 | Character 2 | Character 3 | Character 4\nM | 0 | 0 | 0 | 0\nN | 1 | 0 | 0 | 0\nO | 1 | 1 | 0 | 0\nP | 1 | 1 | 1 | 0\nQ | 1 | 1 | 1 | 1\n\nAssuming each character arose only once, which pair of species share the most recent common ancestor?",
+  "choices": [
+   "N and O",
+   "M and N",
+   "P and Q",
+   "O and Q"
+  ],
+  "answer": 2,
+  "explanation": "P and Q share three derived characters (1, 2 and 3), more than any other pair, so they form the most recent clade. Shared ancestral (absent) states, such as those of M and N, do not indicate close relationship."
  }
 ]
