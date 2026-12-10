@@ -1637,7 +1637,7 @@
    "12.00"
   ],
   "answer": 2,
-  "explanation": "HCl: 4.0 mmol; NaOH: 3.0 mmol. After neutralization, 1.0 mmol H₃O⁺ remains in 100.0 mL, so [H₃O⁺] = 0.010 M and pH = 2.00. Forgetting to use the total volume (dividing by 40.0 mL) gives 1.40."
+  "explanation": "HCl: 4.0 mmol; NaOH: 3.0 mmol. After neutralization, 1.0 mmol H₃O⁺ remains in 100.0 mL, so [H₃O⁺] = 0.010 M and pH = 2.00. Ignoring the NaOH entirely (4.0 mmol in 100.0 mL = 0.040 M) gives 1.40."
  },
  {
   "exam_type": "AP_CHEM",

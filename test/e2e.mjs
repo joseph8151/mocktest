@@ -179,8 +179,8 @@ const exList = await kid.get('/api/exams'); assert.ok(exList.exams.find((e) => e
 const guide = await new Client().get('/api/exam-info'); const core = ['MAP', 'CAT4', 'WIDA', 'SCAT', 'SSAT', 'ISEE', 'COGAT', 'SAT', 'TOEFLJ', 'TOEICB', 'KR_ENG', 'KR_KOR', 'KR_MATH']; assert.ok(core.every((t) => guide.exams.some((e) => e.type === t)), 'core exams listed'); assert.ok(['KR_ENG', 'KR_KOR', 'KR_MATH'].every((t) => guide.exams.find((e) => e.type === t).category === 'kr'), '레테 category'); assert.ok(!(await new Client().get('/api/products')).products.some((p) => /^KR_/.test(p.exam_type) && false)); assert.ok(guide.exams.find((e) => e.type === 'SAT').sections.some((x) => x.key === 'math'));
 for (const ex of ['MAP', 'CAT4', 'COGAT', 'SAT', 'TOEFLJ', 'TOEICB', 'WIDA']) {
   const smp = await new Client().get(`/api/sample/${ex}`); assert.equal(smp.questions.length, 5, `${ex} sample size`);
-  assert.ok(smp.questions.every((q) => !('answer' in q) && !('explanation' in q) && q.choices.length >= 3), 'sample must not leak answers');
-  const g = await new Client().post('/api/sample/grade', { answers: smp.questions.map((q) => ({ id: q.id, choice: cheat.get(q.id) })) });
+  assert.ok(smp.questions.every((q) => !('answer' in q) && !('explanation' in q) && (q.kind === 'num' ? q.choices === null : q.choices.length >= 3)), 'sample must not leak answers');
+  const g = await new Client().post('/api/sample/grade', { answers: smp.questions.map((q) => (q.kind === 'num' ? { id: q.id, text: String(numKey.get(q.id)) } : { id: q.id, choice: cheat.get(q.id) })) });
   assert.equal(g.score, 5, `${ex} sample graded`); assert.ok(g.results.every((x) => typeof x.explanation === 'string'));
 }
 assert.equal((await new Client().get('/api/sample/NOPE')).status, 404);

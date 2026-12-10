@@ -20,11 +20,11 @@
   "stem": "A medication used to treat memory problems in Alzheimer's disease blocks the enzyme that normally breaks down acetylcholine in the synapse. Which effect on neural communication is most likely?",
   "choices": [
    "Presynaptic neurons release less acetylcholine because their vesicles are blocked.",
-   "Acetylcholine remains in the synapse longer, increasing its stimulation of postsynaptic receptors.",
    "Acetylcholine is reabsorbed more quickly into the presynaptic neuron.",
+   "Acetylcholine remains in the synapse longer, increasing its stimulation of postsynaptic receptors.",
    "Postsynaptic acetylcholine receptors are blocked, so acetylcholine cannot bind to them."
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "If the enzyme cannot break acetylcholine down, the neurotransmitter lingers in the synapse and keeps acting on receptors, so the drug works like an agonist. It does not block receptors, which would make it an antagonist."
  },
  {
@@ -34,11 +34,11 @@
   "stem": "Two toxins act at the junction between motor neurons and skeletal muscles, where acetylcholine (ACh) triggers muscle contraction. Toxin X prevents ACh from being released by the motor neuron. Toxin Y causes the motor neuron to release a flood of ACh. Which pair of effects is most likely?",
   "choices": [
    "Toxin X causes muscle spasms and cramping; toxin Y causes muscle weakness or paralysis.",
-   "Both toxins cause muscle paralysis, because each changes the normal amount of ACh in the synapse.",
    "Toxin X causes muscle weakness or paralysis; toxin Y causes muscle spasms and cramping.",
+   "Both toxins cause muscle paralysis, because each changes the normal amount of ACh in the synapse.",
    "Both toxins cause muscle spasms, because each changes the normal amount of ACh in the synapse."
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "With no ACh released, muscles receive no signal to contract, producing weakness or paralysis; excess ACh overstimulates the muscle, producing spasms. The reversed pairing ignores that ACh is the excitatory signal for contraction."
  },
  {
@@ -103,12 +103,12 @@
   "difficulty": 1,
   "stem": "With her eyes closed, a dancer can tell exactly how her arms and legs are positioned and whether her knees are bent. Which sense provides this information?",
   "choices": [
-   "Kinesthesis",
    "Vestibular sense",
    "Olfaction",
+   "Kinesthesis",
    "Sensory adaptation"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Kinesthesis uses receptors in muscles, tendons, and joints to signal the position and movement of body parts. The vestibular sense signals head position and balance rather than the positions of the limbs."
  },
  {
@@ -146,11 +146,11 @@
   "stem": "A 65-year-old man punches and kicks in his sleep, and when awakened he reports dreaming that he was fighting off an intruder. Sleep recordings show that the episodes occur during periods with rapid eye movements and fast, irregular brain waves. Which explanation is most likely?",
   "choices": [
    "He is sleepwalking, which typically occurs during REM sleep when dreams are most vivid.",
-   "He has narcolepsy, which causes him to fall directly into deep N3 sleep.",
    "The muscle paralysis that normally accompanies REM sleep is not occurring, so he acts out his dreams.",
+   "He has narcolepsy, which causes him to fall directly into deep N3 sleep.",
    "He has sleep apnea, which causes him to wake each time his breathing stops."
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "During REM sleep the brain normally blocks signals to the major muscles; when this paralysis fails, people physically act out their dreams, a pattern called REM sleep behavior disorder. Sleepwalking typically occurs during deep N3 sleep, not REM."
  },
  {
@@ -160,11 +160,11 @@
   "stem": "Jasmine dreams that she is flying over her school while her math teacher sings opera. Her friend explains that during REM sleep the brainstem sends out random bursts of neural activity, and the cortex tries to weave these signals into a story. The friend's explanation reflects which theory of dreaming?",
   "choices": [
    "Consolidation theory",
-   "Activation-synthesis theory",
    "Freud's wish-fulfillment theory",
-   "Restoration theory"
+   "Restoration theory",
+   "Activation-synthesis theory"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Activation-synthesis theory proposes that dreams are the cortex's attempt to make sense of random brainstem activity during REM sleep. Freud's theory instead treats dreams as disguised expressions of hidden wishes."
  },
  {
@@ -175,10 +175,10 @@
   "choices": [
    "Opponent-process theory",
    "Place theory",
-   "Frequency theory",
-   "Trichromatic theory"
+   "Trichromatic theory",
+   "Frequency theory"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Trichromatic theory holds that color vision depends on three types of cones, each most sensitive to a different range of wavelengths, so losing one type reduces the colors a person can tell apart. Place and frequency theories explain pitch perception, not color."
  },
  {
@@ -187,12 +187,12 @@
   "difficulty": 1,
   "stem": "After years of working near loud machinery without ear protection, a man has difficulty hearing high-pitched sounds. Testing shows that many of the hair cells in his cochlea are damaged. He most likely has",
   "choices": [
-   "conduction hearing loss",
    "sensorineural hearing loss",
+   "conduction hearing loss",
    "sensory adaptation to loud sounds",
    "damage to his vestibular sense"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Damage to the hair cells of the cochlea or to the auditory nerve causes sensorineural hearing loss. Conduction hearing loss involves the eardrum or middle-ear bones that carry vibrations to the cochlea."
  },
  {
@@ -202,26 +202,26 @@
   "stem": "In a video, a speaker's lips form the syllable \"ga\" while the soundtrack plays the syllable \"ba.\" Most viewers report hearing \"da,\" but when they close their eyes, they hear \"ba.\" Which conclusion is best supported?",
   "choices": [
    "Vision completely overrides hearing, so viewers perceive the syllable the lips are forming.",
-   "Hearing is processed before vision, so the sound determines what viewers perceive.",
    "Information from vision and hearing interacts, so what people see can change what they hear.",
+   "Hearing is processed before vision, so the sound determines what viewers perceive.",
    "Viewers' auditory receptors adapt to the repeated sound, so its perceived identity changes."
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Viewers hear a blend of the two inputs only while watching, which shows sensory interaction between vision and hearing. They hear \"da\" rather than \"ga,\" so vision does not simply override sound."
  },
  {
   "exam_type": "AP_PSYCH",
   "section": "mcq",
   "difficulty": 3,
-  "stem": "Researchers classified 800 young adults by whether they carry a particular gene variant and by how many highly stressful life events they had experienced. The table shows the percentage in each group who developed a depressive episode.\n\nGene variant | 0 stressful events | 3 or more stressful events\nAbsent | 10% | 15%\nPresent | 11% | 33%\n\nWhich conclusion is best supported by the data?",
+  "stem": "To test whether a small region of the hypothalamus regulates eating, researchers randomly assign rats to two groups. In one group, the region is destroyed in surgery. The other group undergoes the identical surgery, including anesthesia and the insertion of the instrument, except that the region is not destroyed. What is the main purpose of the second group?",
   "choices": [
-   "The gene variant is associated with much higher risk mainly among people who experienced many stressful events, suggesting a gene–environment interaction.",
-   "The gene variant raises the risk of depression by about the same amount regardless of stressful events.",
-   "Stressful events are associated with higher risk only among people who carry the gene variant.",
-   "The gene variant causes depression, because carriers had higher rates in both stress groups."
+   "To rule out the possibility that changes in eating are caused by the stress and effects of surgery itself rather than by destroying the region",
+   "To make the sample of rats representative of all rats, so the results can be generalized",
+   "To ensure that the researchers measuring food intake do not know which rats received which procedure",
+   "To provide a second experimental group that shows the effect of destroying a different brain region"
   ],
   "answer": 0,
-  "explanation": "Carriers and noncarriers differ by only 1 point with no stressful events but by 18 points with many, so the variant's effect depends on the environment. Stress is linked to higher rates even without the variant (10% to 15%), and correlational data cannot show that the variant causes depression."
+  "explanation": "This sham-surgery control group experiences everything except the lesion, so any difference in eating between the groups can be attributed to destroying the region. Keeping observers unaware of group membership is blinding, a separate safeguard that this procedure does not provide by itself."
  },
  {
   "exam_type": "AP_PSYCH",
@@ -236,5 +236,957 @@
   ],
   "answer": 3,
   "explanation": "Two separate clusters produce a distribution with two peaks, and the mean of about 6.5 hours falls in the gap where almost no one is. The data are spread far from the mean, so the standard deviation is large, not small."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A diagram shows two smooth, curving cables that cross each other at one point. Viewers describe it as two continuous curves crossing, rather than as four separate curved pieces that meet at a point. Which Gestalt principle best explains this perception?",
+  "choices": [
+   "Proximity",
+   "Similarity",
+   "Continuity",
+   "Closure"
+  ],
+  "answer": 2,
+  "explanation": "The principle of continuity (good continuation) states that people perceive smooth, continuous lines rather than abrupt changes in direction. Closure refers to filling in gaps to see a complete figure, and there are no gaps here."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Looking out the side window of a moving train with one eye closed, Kenji notices that nearby fence posts seem to rush past in the direction opposite to the train's motion, while a distant hill seems to drift slowly. His brain uses this difference to judge how far away objects are. Which depth cue is he using?",
+  "choices": [
+   "Retinal disparity",
+   "Motion parallax",
+   "Linear perspective",
+   "Texture gradient"
+  ],
+  "answer": 1,
+  "explanation": "In motion parallax, objects closer to a moving observer appear to move faster across the visual field than distant objects, providing a monocular cue to distance. Retinal disparity requires both eyes, and Kenji has one eye closed."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "On each trial of a computer task, participants classify a number either as odd or even or as greater or less than 5, depending on a cue. When the same rule repeats on consecutive trials, the average response time is 520 milliseconds; when the rule switches from one trial to the next, the average is 690 milliseconds, and participants make more errors. Which conclusion is best supported?",
+  "choices": [
+   "Once each rule has been practiced, people can apply two rules at once without any cost.",
+   "Switching tasks slows responses, but because accuracy is unaffected, switching has no meaningful cost.",
+   "Shifting between task rules draws on executive control that takes time, so switching tasks has a cost in speed and accuracy.",
+   "Repeating a rule causes habituation, which slows responses on repeat trials."
+  ],
+  "answer": 2,
+  "explanation": "Switch trials were about 170 milliseconds slower and less accurate, showing that reconfiguring for a new rule, an executive function, is costly. Accuracy did fall on switch trials, and repeat trials were faster, not slower."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A student council describes a budget plan to half of the students as one that \"keeps 3 out of every 4 after-school clubs running\" and to the other half as one that \"cancels 1 out of every 4 after-school clubs.\" Students who hear the first description are far more likely to vote for the plan. This result best illustrates",
+  "choices": [
+   "the availability heuristic",
+   "confirmation bias",
+   "belief perseverance",
+   "the framing effect"
+  ],
+  "answer": 3,
+  "explanation": "The framing effect occurs when the way equivalent information is presented changes decisions; keeping 3 of 4 clubs and canceling 1 of 4 describe the same plan. The availability heuristic involves judging likelihood by how easily examples come to mind."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After struggling for an hour to fit all of her furniture into a small dorm room, Priya takes a break. While walking to lunch, the complete solution, raising the bed on risers and sliding the desk underneath, suddenly pops into her head. This sudden realization illustrates",
+  "choices": [
+   "insight",
+   "an algorithm",
+   "trial and error",
+   "mental set"
+  ],
+  "answer": 0,
+  "explanation": "Insight is a sudden realization of a problem's solution, often after a break from working on it. An algorithm is a step-by-step procedure, and trial and error involves trying one solution after another."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Participants read a list of adjectives such as \"generous\" and \"stubborn.\" One group decides whether each word describes them personally; another group decides whether each word has a positive meaning. On a surprise recall test, the first group remembers the most words. Which explanation is best supported?",
+  "choices": [
+   "Judging a word's meaning is shallow processing, so the second group could not encode the words.",
+   "Relating information to oneself produces especially rich, elaborate encoding.",
+   "Personal judgments took less time, leaving the first group more time for maintenance rehearsal.",
+   "The first group chunked the words into categories, which expanded their sensory memory."
+  ],
+  "answer": 1,
+  "explanation": "Both groups processed meaning, yet relating the words to the self produced better recall, the self-reference effect, because personal connections create many retrieval cues. Judging whether a word is positive is semantic processing, not shallow processing."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "To log in to a school computer, Aiden repeats a new eight-character password to himself over and over until he types it in. An hour later, he cannot remember it at all. Which statement best explains this?",
+  "choices": [
+   "The password faded from sensory memory before Aiden could pay attention to it.",
+   "Proactive interference from an older password blocked his recall of the new one.",
+   "The password was stored as a procedural memory, which cannot be consciously recalled.",
+   "Maintenance rehearsal kept the password in short-term memory but did little to encode it into long-term memory."
+  ],
+  "answer": 3,
+  "explanation": "Simple repetition, or maintenance rehearsal, holds information in short-term memory while it is repeated but produces little long-term storage. Aiden did attend to the password long enough to type it, so it did not fade from sensory memory."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Tomás knows that the Nile is one of the longest rivers in the world, but he cannot remember when or where he learned this fact. This knowledge is an example of",
+  "choices": [
+   "episodic memory",
+   "procedural memory",
+   "semantic memory",
+   "prospective memory"
+  ],
+  "answer": 2,
+  "explanation": "Semantic memory holds general facts and knowledge that are not tied to the time and place they were learned. Episodic memory holds personally experienced events, including when and where they happened."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Students who could not write the name of Australia's capital on a fill-in-the-blank quiz easily chose \"Canberra\" when it appeared among four options. This difference best illustrates that",
+  "choices": [
+   "recognition is usually easier than recall, because the correct answer itself serves as a retrieval cue",
+   "relearning information is faster than learning it for the first time",
+   "the students never encoded the information, so it was not stored in memory",
+   "the answer options produced retroactive interference with the stored information"
+  ],
+  "answer": 0,
+  "explanation": "Recognition requires identifying information that is presented, while recall requires retrieving it with few cues, so recognition is typically easier. Because students could pick the right answer, the information was stored, which rules out encoding failure."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During a period of feeling very low, Daniel finds that the memories that come to mind most easily are of past failures and disappointments. When his mood improves, happier memories come back more readily. This pattern best illustrates",
+  "choices": [
+   "context-dependent memory",
+   "mood-congruent memory",
+   "repression",
+   "retroactive interference"
+  ],
+  "answer": 1,
+  "explanation": "In mood-congruent memory, people more easily recall experiences whose emotional tone matches their current mood. Context-dependent memory concerns the match between the external setting at learning and at retrieval."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "After a car accident causes a concussion, Lena cannot recall anything from the 30 minutes before the crash. She remembers the rest of that morning clearly and has no trouble forming new memories after waking up in the hospital. Which statement best describes her memory loss?",
+  "choices": [
+   "Retrograde amnesia, most likely because memories from just before the injury had not yet been consolidated",
+   "Anterograde amnesia, because the injury prevented new information from being transferred into long-term memory",
+   "Retrograde amnesia, because the injury erased long-term memories evenly across her life",
+   "Anterograde amnesia, because she cannot retrieve information she encoded before the crash"
+  ],
+  "answer": 0,
+  "explanation": "Loss of memories formed before an injury is retrograde amnesia; the most recent memories are most vulnerable because they had not yet been consolidated, which is why the rest of her morning is intact. She forms new memories normally, so she does not have anterograde amnesia."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Participants hear a list of words: bed, rest, tired, dream, snore, pillow, nap, yawn. On a recognition test a few minutes later, many confidently report that the word \"sleep\" was on the list, although it was not. Which explanation is best supported?",
+  "choices": [
+   "The list exceeded the capacity of short-term memory, so participants guessed at random on the recognition test.",
+   "Misleading information given by the experimenter after the list was presented altered participants' memories.",
+   "Participants deliberately reported \"sleep\" to please the experimenter, showing that demand characteristics were present.",
+   "The listed words activated the related concept \"sleep,\" and participants later mistook this internally generated activation for having heard the word."
+  ],
+  "answer": 3,
+  "explanation": "Hearing many associated words spreads activation to the related concept, and people then misattribute that activation to the list, producing a confident false memory. Random guessing would not produce a systematic error on one specific word, and no misleading information was given after the list."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An intelligence test was standardized in 1995 so that the average score was 100. In 2025, a large, representative sample of adults takes the original 1995 version, scored with the 1995 norms, and averages about 106. Which conclusion is most appropriate?",
+  "choices": [
+   "The test has become unreliable, because scores today differ from scores in 1995.",
+   "The 2025 sample cannot be representative, because a standardized test always produces a mean of 100.",
+   "The result is consistent with the Flynn effect, and the test should be restandardized on a current sample so that 100 again represents the average.",
+   "The rise shows that intelligence is determined entirely by the environment, because genes could not change this quickly."
+  ],
+  "answer": 2,
+  "explanation": "Average scores on intelligence tests have risen across generations (the Flynn effect), so old norms overstate how far a current test taker is above average; restandardizing on a current sample resets the mean. A shift in the average says nothing about consistency of measurement, and it does not show that genes play no role."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A small study of 30 students found that listening to classical music for 10 minutes raised scores on a spatial-reasoning test taken immediately afterward. Several later studies, each with more than 500 participants and with procedures and analyses registered in advance, found no difference between music and silence groups. What is the most reasonable conclusion?",
+  "choices": [
+   "The original result is correct, because it was the first study conducted on this question.",
+   "The original result may have been a chance finding or a much smaller effect than reported, so confidence in it should decrease.",
+   "The later studies must have used invalid procedures, because the original result was statistically significant.",
+   "Both sets of results are equally trustworthy, so music both does and does not improve spatial reasoning."
+  ],
+  "answer": 1,
+  "explanation": "Repeated failures to replicate in large, preregistered studies suggest that the small original study's result was a false positive or an overestimate. Statistical significance in one small study does not guarantee that an effect is real."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A researcher randomly selects 200 students from all high schools in her state. She then flips a coin to decide whether each student will study for a quiz by taking practice tests or by rereading notes. What is the main purpose of the coin flip?",
+  "choices": [
+   "To make the sample representative of all high school students in the state",
+   "To keep participants unaware of the researcher's hypothesis",
+   "To make the two study groups similar in other characteristics, so that differences in quiz scores can be attributed to the study method",
+   "To allow other researchers to replicate the study using the same procedure"
+  ],
+  "answer": 2,
+  "explanation": "The coin flip is random assignment, which spreads other participant differences evenly across conditions and supports causal conclusions. Random selection from all students in the state, the earlier step, is what makes the sample representative."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a driving simulator, 60 participants were randomly assigned to drive while not using a phone, while talking on a hands-free phone, or while talking on a handheld phone. Mean braking reaction times were 0.80 seconds (no phone), 1.02 seconds (hands-free), and 1.05 seconds (handheld). Assume that each phone condition differed significantly from the no-phone condition, but the two phone conditions did not differ significantly from each other. Which conclusion is best supported?",
+  "choices": [
+   "Hands-free phones do not slow reaction time, because their reaction times were close to those in the handheld condition.",
+   "Holding the phone accounts for most of the slowing, because the handheld condition had the slowest reaction times.",
+   "Phone conversations slow reaction time only among inexperienced drivers.",
+   "The attention demanded by the conversation, rather than holding the phone, accounts for most of the slowing."
+  ],
+  "answer": 3,
+  "explanation": "Hands-free talking added 0.22 second of the 0.25-second slowing seen with a handheld phone, so most of the cost comes from dividing attention, not from manual handling. The study did not compare drivers by experience."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "After reading a long article, Grace cannot remember a key statistic, but she is certain it appeared near the bottom of a left-hand page, even though she never tried to remember its location. Her memory for the location reflects",
+  "choices": [
+   "automatic processing, which encodes information such as location and frequency with little effort",
+   "effortful processing, which requires attention and deliberate rehearsal",
+   "iconic memory, which holds a detailed visual image for several minutes",
+   "the method of loci, which links items to a series of imagined locations"
+  ],
+  "answer": 0,
+  "explanation": "Some information, such as where and how often something occurred, is encoded automatically without deliberate effort. Iconic memory lasts only a fraction of a second, and Grace did not use any deliberate strategy."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A 5-month-old watches intently as her father hides a rattle under a blanket, then turns her attention elsewhere and makes no attempt to search for it. A few months later, she lifts the blanket to retrieve a hidden rattle. According to Piaget, the older infant has developed",
+  "choices": [
+   "conservation",
+   "object permanence",
+   "egocentrism",
+   "abstract reasoning"
+  ],
+  "answer": 1,
+  "explanation": "Object permanence, the understanding that objects continue to exist when out of sight, develops during the sensorimotor stage and shows up as searching for hidden objects. Conservation does not develop until the concrete operational stage."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "At 24 months, Maya says \"Daddy go car\" and \"want more juice,\" leaving out small words such as \"the\" and \"is\" while keeping the words that carry meaning. This stage of language development is called",
+  "choices": [
+   "babbling",
+   "the one-word stage",
+   "overgeneralization",
+   "telegraphic speech"
+  ],
+  "answer": 3,
+  "explanation": "Telegraphic speech consists of short phrases made mostly of content words, like a telegram, and typically appears around age 2. Maya is already combining words, so she is past the one-word stage."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Three-year-old Leo used to say \"I went\" and \"two feet\" correctly. Now he says \"I goed to the park\" and \"my foots are cold.\" Which interpretation is best supported?",
+  "choices": [
+   "Leo is imitating the speech he hears from the adults around him.",
+   "Leo's language development is moving backward and should be evaluated by a specialist.",
+   "Leo has learned general grammatical rules and is applying them to irregular words, a sign of progress in language development.",
+   "Leo is in the telegraphic stage and is leaving out words that carry little meaning."
+  ],
+  "answer": 2,
+  "explanation": "Overgeneralization (overregularization) shows that a child has learned rules such as \"add -ed for past tense\" and applies them too broadly, which is a normal step forward. Adults do not say \"goed,\" so imitation cannot explain the errors."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Researchers test the English grammar of adults who immigrated to the United States at different ages and have all lived there for at least 10 years. Those who arrived before about age 7 perform like native speakers, while performance declines steadily with later ages of arrival. These findings best support the idea that",
+  "choices": [
+   "there is a sensitive period in childhood during which language is acquired most easily",
+   "grammar is learned entirely through reinforcement of correct sentences",
+   "adults are unable to learn any features of a second language",
+   "the number of years spent in a country is the main factor in mastering its language"
+  ],
+  "answer": 0,
+  "explanation": "Grammar skill depended on age of arrival even though everyone had lived in the country for years, consistent with a sensitive period for language learning. Later arrivals still learned some grammar, so adults are not unable to learn."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a study, infants who have been crawling for several weeks are placed on a table with a sturdy glass surface that appears to drop off sharply on one side. Most refuse to crawl over the apparent drop, even when their mothers call to them from the other side. Why can't researchers conclude from this result alone that depth perception is present at birth?",
+  "choices": [
+   "The infants were not randomly assigned to crawl or not crawl over the glass.",
+   "The infants had weeks of crawling experience, during which they may have learned to perceive depth.",
+   "Refusing to crawl shows only that the infants could not see the glass, not that they perceived depth.",
+   "The study used a case-study design, so its results cannot be generalized."
+  ],
+  "answer": 1,
+  "explanation": "Because the infants were tested only after they had experience moving through the world, learning could explain their reaction; testing newborn animals or younger infants addresses this limitation. The study tested many infants, so it is not a case study."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "During puberty, 13-year-old Marcus's voice deepens and facial hair begins to grow. These changes are best described as",
+  "choices": [
+   "secondary sex characteristics",
+   "primary sex characteristics",
+   "effects of the final maturation of the prefrontal cortex",
+   "signs of the onset of formal operational thought"
+  ],
+  "answer": 0,
+  "explanation": "Secondary sex characteristics are nonreproductive physical traits, such as a deeper voice and body hair, that develop during puberty. Primary sex characteristics are the reproductive organs themselves."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Brain imaging studies show that during adolescence, the number of synapses in the cortex declines even as thinking becomes faster and more efficient. Which process best explains this pattern?",
+  "choices": [
+   "Neurons in the cortex lose their myelin, which slows the transmission of signals.",
+   "Teratogens encountered in adolescence destroy unneeded neurons.",
+   "Reflexes present at birth disappear as the cortex shrinks.",
+   "Synaptic pruning eliminates rarely used connections while frequently used connections are strengthened."
+  ],
+  "answer": 3,
+  "explanation": "Synaptic pruning removes unused connections, making neural networks more efficient. Myelination actually increases during adolescence, which speeds rather than slows transmission."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "At 26, Andre has a satisfying career, but he worries that he keeps people at a distance and has never let himself form a close, committed relationship. According to Erikson, Andre is struggling with which psychosocial stage?",
+  "choices": [
+   "Identity versus role confusion",
+   "Generativity versus stagnation",
+   "Intimacy versus isolation",
+   "Trust versus mistrust"
+  ],
+  "answer": 2,
+  "explanation": "In early adulthood, Erikson's main task is forming close, committed relationships; failure leads to isolation. Identity versus role confusion is the adolescent task of developing a sense of self."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Many 18- to 25-year-olds in industrialized countries say they feel \"in between\"—no longer adolescents but not yet fully adults—as they explore careers, continue their education, and delay marriage. Psychologists refer to this period as",
+  "choices": [
+   "puberty",
+   "emerging adulthood",
+   "the formal operational stage",
+   "generativity versus stagnation"
+  ],
+  "answer": 1,
+  "explanation": "Emerging adulthood describes the extended period between adolescence and full adult independence common in many industrialized societies. Puberty is the period of sexual maturation that begins in early adolescence."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "To study how memory changes with age, researchers test groups of 40-, 50-, and 60-year-olds in 2020 and then retest the same people in 2025 and 2030. What is the main advantage of this design over a purely cross-sectional study?",
+  "choices": [
+   "It eliminates the problem of participants dropping out over time.",
+   "It takes less time to complete than a cross-sectional study.",
+   "It can help separate the effects of aging from cohort effects by tracking change within the same people across groups born in different years.",
+   "It allows researchers to randomly assign participants to age groups."
+  ],
+  "answer": 2,
+  "explanation": "This cross-sequential design combines cross-sectional comparisons with longitudinal follow-up, so researchers can check whether change within people matches differences between cohorts. Because it follows people over time, it is still vulnerable to dropout, and age can never be randomly assigned."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A longitudinal study follows 1,000 adults from age 60 to age 80 and reports that average scores on a vocabulary test barely changed over the 20 years. By age 80, only 400 of the original participants remained, and those who left the study had lower scores at age 60 than those who stayed. Why might the study's conclusion be misleading?",
+  "choices": [
+   "Cohort effects make longitudinal studies less accurate than cross-sectional studies.",
+   "A correlation cannot be computed when all participants are the same age.",
+   "Practice from taking the test repeatedly would cause scores to decline over time.",
+   "The remaining participants were not representative of the original sample, so the stable average may overstate how well vocabulary is maintained."
+  ],
+  "answer": 3,
+  "explanation": "Because lower scorers dropped out, the 80-year-old group was a select subset, and attrition can make the average look more stable than it is for the whole population. Cohort effects mainly threaten cross-sectional comparisons, not longitudinal ones."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A dog jumps on the couch only when its owner is away. When the owner is home, jumping on the couch is always followed by a firm \"Off!\" and being led away. Over time, whether the owner's car is in the driveway comes to control whether the dog jumps on the couch. In operant terms, the car in the driveway functions as",
+  "choices": [
+   "a discriminative stimulus signaling that couch-jumping will be punished",
+   "an unconditioned stimulus that naturally produces fear",
+   "a conditioned stimulus that elicits couch-jumping as a reflex",
+   "a negative reinforcer that increases couch-jumping"
+  ],
+  "answer": 0,
+  "explanation": "A discriminative stimulus signals whether a behavior will be followed by a particular consequence; the car signals that jumping will be punished, so the dog jumps only when it is absent. The car does not reflexively elicit a response, so it is not acting as a classically conditioned stimulus."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Ava is waiting for a friend to text her back. The friend replies at unpredictable times, and checking the phone more often does not make a reply arrive sooner; Ava is rewarded only on the first check after a reply has arrived. This arrangement is a",
+  "choices": [
+   "variable-ratio schedule, which tends to produce rapid, high-rate checking",
+   "variable-interval schedule, which tends to produce slow, steady checking",
+   "fixed-interval schedule, which tends to produce a burst of checking just before each reply is due",
+   "fixed-ratio schedule, which tends to produce a pause after each reply"
+  ],
+  "answer": 1,
+  "explanation": "Reinforcement depends on an unpredictable amount of time passing, not on the number of checks, which defines a variable-interval schedule and produces a moderate, steady response rate. A ratio schedule would reward checking more often with more rewards."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "After living through a strong earthquake, residents of a town startle intensely at minor noises, such as a door slamming, that had not bothered them before. Over several months, these startle reactions fade back to normal. The initial heightened response best illustrates",
+  "choices": [
+   "habituation, in which repeated exposure reduces responsiveness to a stimulus",
+   "stimulus generalization, in which a conditioned response spreads to stimuli similar to a conditioned stimulus",
+   "spontaneous recovery, in which an extinguished response reappears after a pause",
+   "sensitization, in which an intense or threatening experience increases responsiveness to a range of stimuli"
+  ],
+  "answer": 3,
+  "explanation": "Sensitization is a nonassociative increase in responsiveness after an intense experience; the door slam was never paired with the earthquake, so no conditioned stimulus was involved. Habituation would decrease, not increase, responding."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Researchers recording from neurons in a monkey's frontal lobe find that the same cells fire both when the monkey grasps a peanut and when it watches a researcher grasp a peanut. These findings have been used to suggest a neural basis for",
+  "choices": [
+   "classical conditioning of reflexes",
+   "habituation to repeated stimuli",
+   "observational learning and imitation",
+   "the refractory period of neurons"
+  ],
+  "answer": 2,
+  "explanation": "Mirror neurons fire both when an animal acts and when it observes the same action, which may help explain imitation and observational learning. Classical conditioning involves pairing stimuli, not observing others' actions."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A researcher records the age, in months, at which each of nine infants took their first independent steps: 11, 12, 12, 12, 13, 14, 15, 16, 18. What is the mode of these ages?",
+  "choices": [
+   "12",
+   "13",
+   "13.7",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "The mode is the most frequent score, and 12 months appears three times. The median is 13 and the mean is about 13.7."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Rats are randomly assigned to learn to press a lever for food. For Group 1, food arrives immediately after each press; for Group 2, it arrives 30 seconds later. Group 1 needs an average of 3 sessions to reach a set rate of pressing, while Group 2 needs 11. Which conclusion is best supported?",
+  "choices": [
+   "Reinforcement strengthens behavior more effectively when it immediately follows the behavior.",
+   "Delayed food acts as punishment, so it decreases lever pressing.",
+   "Group 2 learned more slowly because its rats were on a variable-ratio schedule.",
+   "Because both groups eventually reached the same rate, the timing of reinforcement makes no meaningful difference."
+  ],
+  "answer": 0,
+  "explanation": "With random assignment, the only planned difference was timing, and immediate reinforcement produced much faster learning. Group 2 still learned to press, so delayed food was a weaker reinforcer, not a punisher."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Interviewers rate a well-dressed, physically attractive job applicant as more intelligent and more trustworthy than a less attractive applicant whose résumé and interview answers are identical. This tendency best illustrates",
+  "choices": [
+   "the self-serving bias",
+   "the halo effect",
+   "the mere-exposure effect",
+   "the foot-in-the-door phenomenon"
+  ],
+  "answer": 1,
+  "explanation": "The halo effect occurs when one positive characteristic, such as attractiveness, leads people to assume other positive traits. The self-serving bias concerns how people explain their own successes and failures."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "While traveling abroad, Kyle sees people eating with their hands and remarks that his own country's custom of using forks is the \"proper\" way to eat and that other customs are \"strange.\" Kyle's reaction best illustrates",
+  "choices": [
+   "ethnocentrism",
+   "out-group homogeneity",
+   "the just-world phenomenon",
+   "social facilitation"
+  ],
+  "answer": 0,
+  "explanation": "Ethnocentrism is judging other cultures by the standards of one's own culture and viewing one's own customs as correct. Out-group homogeneity is perceiving members of another group as all alike, which Kyle does not express."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A psychologist hired by a manufacturing company designs a new test for selecting job applicants, studies how shift schedules affect worker fatigue, and recommends changes to improve employee motivation and job satisfaction. This psychologist most likely specializes in",
+  "choices": [
+   "clinical psychology",
+   "developmental psychology",
+   "biological psychology",
+   "industrial-organizational psychology"
+  ],
+  "answer": 3,
+  "explanation": "Industrial-organizational psychologists apply psychological principles to the workplace, including employee selection, motivation, and well-being. Clinical psychologists assess and treat psychological disorders."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Students who went through a demanding, weeks-long tryout to join a selective choir rate their choir as more enjoyable than students who joined a similar choir with no tryout, even though observers judge the two choirs' rehearsals to be equally dull. Which explanation is most consistent with cognitive dissonance theory?",
+  "choices": [
+   "Students who invested great effort conformed to the opinions of the choir director.",
+   "The demanding tryout acted as a foot-in-the-door that led students to agree to later requests.",
+   "Students who invested great effort reduced the tension between that effort and the dull rehearsals by valuing the choir more highly.",
+   "Repeated exposure to the choir's music made it more likable to the students who tried out."
+  ],
+  "answer": 2,
+  "explanation": "Admitting that a hard-won membership is dull would clash with the effort invested, so people reduce the dissonance by valuing the group more (effort justification). Both groups heard their choirs' music equally often, so mere exposure cannot explain the difference."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After he is not accepted to a summer program he badly wanted, Felipe tells his friends, \"I didn't really want to go anyway—it would have ruined my summer.\" Felipe is most likely using the defense mechanism of",
+  "choices": [
+   "projection",
+   "rationalization",
+   "regression",
+   "sublimation"
+  ],
+  "answer": 1,
+  "explanation": "Rationalization replaces the real, threatening reason for an outcome or behavior with a more comfortable, self-justifying explanation. Projection is attributing one's own unacceptable feelings to others."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During a stressful week of final exams, 17-year-old Jamie starts sleeping with her childhood stuffed animal, speaking in baby talk, and asking her parents to tuck her in, behaviors she had outgrown years earlier. From a psychodynamic perspective, this best illustrates",
+  "choices": [
+   "reaction formation",
+   "displacement",
+   "regression",
+   "denial"
+  ],
+  "answer": 2,
+  "explanation": "Regression is a retreat to behaviors from an earlier stage of development when facing anxiety. Displacement involves redirecting feelings, such as anger, toward a safer target."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Harper keeps a detailed planner, finishes assignments days before they are due, and double-checks her work for errors. On a Big Five personality inventory, she would most likely score high in",
+  "choices": [
+   "agreeableness",
+   "extraversion",
+   "neuroticism",
+   "conscientiousness"
+  ],
+  "answer": 3,
+  "explanation": "Conscientiousness reflects being organized, dependable, and careful. Agreeableness reflects warmth and cooperation with others, which the description does not address."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers gave the same personality inventory to a group of adults several times. The table shows the correlation between each person's conscientiousness score at age 30 and that person's score at later ages.\n\nLater age | 40 | 50 | 60\nCorrelation with age-30 score | +0.75 | +0.65 | +0.55\n\nWhich conclusion is best supported?",
+  "choices": [
+   "People's relative standing on the trait is fairly stable, although stability decreases as the time between measurements increases.",
+   "The average level of conscientiousness declined steadily between ages 30 and 60.",
+   "Conscientiousness is unrelated across adulthood, because none of the correlations equal +1.00.",
+   "Conscientiousness at age 30 causes conscientiousness at later ages."
+  ],
+  "answer": 0,
+  "explanation": "Strong positive correlations mean that people who scored high at 30 still tended to score high later, and the shrinking values show stability weakening over longer intervals. Correlations describe consistency of rank order, not whether average scores rose or fell."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "After losing 15% of his body weight on a strict diet, Ray finds that he feels hungrier than before and that his body burns fewer calories at rest. He gradually regains much of the weight. Which concept best explains this pattern?",
+  "choices": [
+   "Incentive theory, which says behavior is pulled by external rewards",
+   "Set point, a weight the body tends to defend by adjusting hunger and metabolism",
+   "The Yerkes-Dodson law, which links arousal level to performance",
+   "Self-determination theory, which emphasizes autonomy, competence, and relatedness"
+  ],
+  "answer": 1,
+  "explanation": "When weight drops below the body's set point, hunger increases and metabolism slows, pushing weight back toward the set point. Incentive theory focuses on external pulls such as appealing food, not internal metabolic adjustments."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a survey, people say they would be more willing to take a serious personal risk to save a sibling than to save a close friend, even when they report feeling equally close to both and expect no repayment from either. Which explanation of helping does this finding most directly support?",
+  "choices": [
+   "Social exchange theory, because people expect greater rewards from relatives",
+   "The reciprocity norm, because people expect to be repaid by those they help",
+   "The bystander effect, because the presence of relatives diffuses responsibility",
+   "An evolutionary explanation, because helping close relatives helps pass on shared genes"
+  ],
+  "answer": 3,
+  "explanation": "Evolutionary psychologists propose kin selection: helping genetic relatives can increase the survival of shared genes. Participants expected no repayment from either person, which rules out reciprocity and social exchange explanations."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which research finding would provide the strongest support for the claim that the Big Five traits describe personality structure across cultures, rather than reflecting only the cultures in which the model was developed?",
+  "choices": [
+   "Scores on each of the five traits are normally distributed among American college students.",
+   "People in some countries score higher on extraversion, on average, than people in other countries.",
+   "When personality inventories are carefully translated and given to people in dozens of countries, factor analysis yields similar five-factor structures in most of them.",
+   "A questionnaire given each year to students at one U.S. university yields the same five factors every year."
+  ],
+  "answer": 2,
+  "explanation": "Finding the same five dimensions emerging independently in many languages and cultures supports the model's cross-cultural generality. Data from a single university or a single culture cannot show universality, and differences in average scores do not address whether the same traits exist."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which finding would pose the greatest challenge to the James-Lange theory of emotion?",
+  "choices": [
+   "People whose spinal cord injuries greatly reduce feedback from their bodies still report experiencing strong emotions.",
+   "Holding a pencil in the teeth, which forces a smile, makes cartoons seem funnier.",
+   "Different emotions are accompanied by somewhat different patterns of physiological arousal.",
+   "People who have just exercised rate an upsetting film as more upsetting than people who have rested."
+  ],
+  "answer": 0,
+  "explanation": "The James-Lange theory holds that emotion is the perception of bodily responses, so strong emotion despite greatly reduced bodily feedback contradicts it. Facial feedback effects and distinct physiological patterns are consistent with the theory."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which observation would most directly challenge Maslow's claim that people satisfy their needs in the order of his hierarchy?",
+  "choices": [
+   "People who have stable food and housing spend more time pursuing creative goals than people who lack them.",
+   "During a long famine, many people risked their own food supply to keep creating art and to maintain close community ties.",
+   "Children who receive little affection tend to show poorer social development.",
+   "Most adults report that they have not fully reached self-actualization."
+  ],
+  "answer": 1,
+  "explanation": "Pursuing belonging and self-actualization while basic physiological needs remain unmet contradicts the idea that lower needs must be satisfied first. More creativity among people whose basic needs are met is what Maslow's theory predicts."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "When Luis was growing up, his parents praised and showed affection mainly when he earned top grades. As an adult, he feels worthwhile only when he is succeeding and feels worthless after any mistake. Which concept from humanistic theory best explains his self-view?",
+  "choices": [
+   "Conditions of worth, which make self-regard depend on meeting others' standards",
+   "Unconditional positive regard, which leads people to accept themselves despite their faults",
+   "Reaction formation, which turns unacceptable impulses into their opposites",
+   "Reciprocal determinism, in which behavior, thoughts, and environment influence one another"
+  ],
+  "answer": 0,
+  "explanation": "Rogers argued that acceptance given only when certain standards are met creates conditions of worth, so self-esteem depends on meeting those standards. Luis received conditional, not unconditional, positive regard."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A new laboratory employee disposes of chemicals in a way she believes is unsafe because her supervisor directly tells her to do it that way. Her behavior best illustrates",
+  "choices": [
+   "conformity",
+   "the foot-in-the-door phenomenon",
+   "group polarization",
+   "obedience"
+  ],
+  "answer": 3,
+  "explanation": "Obedience is following a direct command from an authority figure. Conformity involves changing behavior to match a group without being ordered to do so."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Using data from 20 countries, a researcher finds a correlation of +0.60 between how collectivist each country's culture is rated and the average amount of conformity found in that country's line-judgment studies. Which conclusion is most appropriate?",
+  "choices": [
+   "Living in a collectivist culture causes people to conform more.",
+   "About 60% of people in collectivist countries conform in line-judgment studies.",
+   "Countries with more collectivist cultures tended to show more conformity on average, but the data do not show that any particular person with collectivist values conforms more.",
+   "Because the correlation is less than +1.00, culture is unrelated to conformity."
+  ],
+  "answer": 2,
+  "explanation": "The correlation describes country averages, so it shows a moderately strong country-level relationship but cannot be applied directly to individuals, and correlation does not establish causation. A correlation coefficient is not a percentage of people."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a field study, shoppers who had just received an unexpected free cookie sample were more likely than other shoppers to help a stranger who dropped a stack of papers. This result best illustrates",
+  "choices": [
+   "the bystander effect, in which more onlookers reduce helping",
+   "the feel-good, do-good effect, in which positive moods increase helping",
+   "the reciprocity norm, in which people help those who have helped them",
+   "social loafing, in which people exert less effort in a group"
+  ],
+  "answer": 1,
+  "explanation": "People in a good mood are more likely to help others. The reciprocity norm applies to repaying the person who helped you, but the stranger who dropped the papers had given the shoppers nothing."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Participants are randomly assigned to watch a short clip that induces joy, a neutral clip, or a clip that induces anxiety. Afterward, each person lists everything he or she would like to do right now. The joy group lists the largest and most varied set of possibilities. This finding best supports which idea from positive psychology?",
+  "choices": [
+   "Negative emotions widen attention, so anxious people consider the most options.",
+   "Positive emotions reduce motivation, so happy people list activities they do not intend to do.",
+   "Positive emotions broaden the range of thoughts and actions people consider, which can help them build lasting resources.",
+   "Emotions do not affect thinking when participants are randomly assigned to conditions."
+  ],
+  "answer": 2,
+  "explanation": "The broaden-and-build idea holds that positive emotions widen people's thinking and openness to action, which over time builds skills and relationships. The anxiety group did not list the most options, and random assignment is what lets the researchers attribute the difference to the emotions."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A long-term study of middle-aged adults finds that people who are highly competitive, impatient, and often angry toward others have higher rates of heart disease, and that the frequent anger and hostility predict heart disease most strongly. Which explanation is most consistent with health psychology research?",
+  "choices": [
+   "Competitive people exercise more intensely, and the extra exercise strains the heart.",
+   "Hostile people face fewer stressors, because other people tend to avoid them.",
+   "Anger activates the parasympathetic nervous system, which raises heart rate and blood pressure.",
+   "Frequent anger repeatedly activates the body's stress response, which over time can damage the cardiovascular system."
+  ],
+  "answer": 3,
+  "explanation": "Research on Type A behavior found that hostility is its most harmful component, likely because chronic anger keeps stress hormones and blood pressure elevated. The sympathetic, not parasympathetic, division raises heart rate and blood pressure."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "For more than a year, Nadia has felt intense fear in situations in which others might evaluate her, such as speaking in class or eating in the cafeteria, because she worries she will embarrass herself. She avoids these situations whenever possible, and the fear is interfering with her schoolwork. Which diagnosis best fits?",
+  "choices": [
+   "Social anxiety disorder",
+   "Generalized anxiety disorder",
+   "Panic disorder",
+   "Specific phobia"
+  ],
+  "answer": 0,
+  "explanation": "Social anxiety disorder involves persistent fear of being scrutinized or embarrassed in social or performance situations, leading to avoidance and impairment. Generalized anxiety disorder involves widespread worry about many areas of life, not fear focused on others' evaluation."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Diego spends several hours a day checking his nose in mirrors, comparing it with other people's noses, and asking friends whether it looks deformed, although others see nothing unusual about it. He has missed school to avoid being seen. Which diagnosis is most appropriate, and in which DSM-5-TR category is it placed?",
+  "choices": [
+   "Body dysmorphic disorder, classified with feeding and eating disorders",
+   "Body dysmorphic disorder, classified with obsessive-compulsive and related disorders",
+   "Social anxiety disorder, classified with anxiety disorders",
+   "Anorexia nervosa, classified with feeding and eating disorders"
+  ],
+  "answer": 1,
+  "explanation": "Preoccupation with a perceived flaw in appearance that others do not notice, with repetitive checking and comparing, defines body dysmorphic disorder, which the DSM-5-TR groups with obsessive-compulsive and related disorders. His concern is a specific feature, not body weight or eating, so it is not an eating disorder."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Ten days after witnessing a serious car crash, Tamika has intrusive memories of the crash, nightmares, and trouble sleeping, and she avoids riding in cars. The symptoms began right after the crash. Which statement is most accurate according to DSM-5-TR criteria?",
+  "choices": [
+   "She should be diagnosed with PTSD, because her symptoms followed a traumatic event.",
+   "She should be diagnosed with generalized anxiety disorder, because she has been anxious for more than a week.",
+   "She cannot have a trauma-related disorder, because she witnessed the crash rather than being injured in it.",
+   "Her symptoms are more consistent with acute stress disorder, because a PTSD diagnosis requires symptoms lasting more than one month."
+  ],
+  "answer": 3,
+  "explanation": "Acute stress disorder covers trauma-related symptoms lasting from three days to one month; PTSD is diagnosed only when symptoms persist beyond a month. Witnessing a traumatic event can qualify as trauma exposure."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A patient sits motionless in the same rigid posture for hours, does not respond to questions, and resists when staff try to move his arms. Which symptom of a psychotic disorder does this pattern best illustrate?",
+  "choices": [
+   "A delusion",
+   "A hallucination",
+   "Catatonic behavior",
+   "Disorganized speech"
+  ],
+  "answer": 2,
+  "explanation": "Catatonia is a marked disturbance in movement and responsiveness, such as holding rigid postures, not responding, and resisting being moved. Delusions and hallucinations are disturbances of belief and perception, not of movement."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "For several months, Ellie has repeatedly felt as if she were watching herself from outside her body and as if the world around her were unreal or dreamlike, although she knows these experiences are not actually true. The episodes cause her significant distress. Which diagnosis best fits?",
+  "choices": [
+   "Depersonalization/derealization disorder",
+   "Dissociative identity disorder",
+   "Schizophrenia",
+   "Dissociative amnesia"
+  ],
+  "answer": 0,
+  "explanation": "Depersonalization/derealization disorder involves persistent experiences of detachment from oneself or one's surroundings while reality testing stays intact. Because Ellie knows the experiences are not real, they are not psychotic symptoms such as those of schizophrenia."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A psychiatrist prescribes a medication that increases dopamine and norepinephrine activity to help a 10-year-old with ADHD sustain attention in school. Which type of medication is this most likely to be?",
+  "choices": [
+   "An antipsychotic, which blocks dopamine receptors",
+   "A stimulant",
+   "A benzodiazepine, which enhances the effect of GABA",
+   "Lithium, which stabilizes mood"
+  ],
+  "answer": 1,
+  "explanation": "Stimulant medications, which increase dopamine and norepinephrine activity, are commonly prescribed for ADHD and can improve attention and impulse control. Antipsychotics reduce dopamine activity, the opposite effect."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A therapist asks a client to say whatever comes to mind—no matter how trivial, embarrassing, or illogical—without censoring anything, so that the therapist can look for clues to unconscious conflicts. This technique is called",
+  "choices": [
+   "free association",
+   "systematic desensitization",
+   "active listening",
+   "cognitive restructuring"
+  ],
+  "answer": 0,
+  "explanation": "Free association is a psychodynamic technique in which uncensored talk is used to reveal unconscious material. Active listening is a humanistic technique in which the therapist reflects the client's feelings."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a weekly session led by a therapist, eight teenagers who have each recently lost a parent share their experiences with one another. Many say it helps to learn that they are not the only ones with such feelings. This approach is best described as",
+  "choices": [
+   "family therapy",
+   "exposure therapy",
+   "biomedical therapy",
+   "group therapy"
+  ],
+  "answer": 3,
+  "explanation": "Group therapy treats several unrelated clients together, letting members learn that others share their struggles and offer one another support. Family therapy treats members of the same family together."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Many people diagnosed with major depressive disorder also meet the criteria for an anxiety disorder at the same time. The presence of two or more disorders in the same person is called",
+  "choices": [
+   "the diathesis-stress model",
+   "the biopsychosocial model",
+   "comorbidity",
+   "spontaneous remission"
+  ],
+  "answer": 2,
+  "explanation": "Comorbidity is the co-occurrence of two or more disorders in one person. The diathesis-stress model explains how a vulnerability and stressors combine to produce a disorder."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a national survey of 3,000 randomly selected adults, 240 met the criteria for a particular anxiety disorder at some point in the past 12 months. What is the estimated 12-month prevalence of the disorder in this population?",
+  "choices": [
+   "0.8%",
+   "8%",
+   "12.5%",
+   "24%"
+  ],
+  "answer": 1,
+  "explanation": "Prevalence is the proportion of a population with a disorder: 240 ÷ 3,000 = 0.08, or 8%. Dividing 3,000 by 240 gives 12.5, which is not a proportion of the sample."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers randomly assign participants to watch the same video of a man calmly describing his weekend. One group is told that the man has been diagnosed with schizophrenia; the other group is told nothing about him. The first group rates him as more unpredictable and says they would be less willing to work with him. Which conclusion is best supported?",
+  "choices": [
+   "People with schizophrenia behave more unpredictably than other people, as the ratings show.",
+   "A diagnostic label alone can change how people perceive and treat a person, contributing to stigma.",
+   "The groups differed because of the participants' personalities rather than the label.",
+   "Diagnostic labels have no clinical value and should never be used."
+  ],
+  "answer": 1,
+  "explanation": "Both groups watched identical behavior, and random assignment makes preexisting differences between the groups unlikely, so the label itself caused the more negative ratings. The study says nothing about how people with schizophrenia actually behave or about the clinical usefulness of diagnoses."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "As a child, Amira often watched her older brother scream and run from spiders. Although she was never bitten or harmed by a spider, she now has an intense fear of them. Which explanation of her phobia is best supported?",
+  "choices": [
+   "Classical conditioning, in which a spider was directly paired with a painful experience",
+   "Biological preparedness alone, because fears of spiders require no learning",
+   "Observational learning, in which fear is acquired by watching another person's fearful reactions",
+   "Displacement, in which unconscious anxiety is shifted onto spiders"
+  ],
+  "answer": 2,
+  "explanation": "Amira developed the fear without any direct bad experience, after repeatedly seeing her brother's fear, which fits observational (vicarious) learning. Preparedness may make spiders easy to fear, but it does not explain why this particular child acquired the fear."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Adults with major depressive disorder were randomly assigned to 16 weeks of an antidepressant, cognitive-behavioral therapy (CBT), both, or a placebo pill. Participants who improved were then followed for one year after treatment ended.\n\nGroup | Improved by week 16 | Relapsed within 1 year (of those who improved)\nAntidepressant | 55% | 45%\nCBT | 52% | 20%\nBoth | 68% | 22%\nPlacebo | 30% | 40%\n\nWhich conclusion is best supported?",
+  "choices": [
+   "The antidepressant was the most effective treatment, because it produced the highest improvement rate.",
+   "The placebo was completely ineffective, because no one in the placebo group improved.",
+   "Combining the treatments provided no short-term advantage over either treatment alone.",
+   "The antidepressant and CBT produced similar short-term improvement, but improvement after CBT was more likely to last after treatment ended."
+  ],
+  "answer": 3,
+  "explanation": "Improvement rates for the antidepressant and CBT were close (55% and 52%), but relapse after CBT (20%) was much lower than after the antidepressant (45%). The combined group improved most (68%), and 30% of the placebo group improved."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "When her best friend seems quiet and distracted at lunch, Rosa immediately concludes, \"She must be upset with me—I did something wrong,\" although nothing suggests the friend's mood has anything to do with her. In cognitive therapy, this thinking error is best described as",
+  "choices": [
+   "personalization, assuming one is responsible for events that likely have other causes",
+   "catastrophizing, expecting that a situation will turn out as badly as possible",
+   "overgeneralization, drawing a sweeping conclusion from a single event",
+   "all-or-nothing thinking, seeing situations in only two extreme categories"
+  ],
+  "answer": 0,
+  "explanation": "Personalization is the distortion of attributing others' behavior or outside events to oneself without evidence. Rosa does not predict a disaster or draw a broad rule from one event; she assumes she caused her friend's mood."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers measure life satisfaction in people before and after a major positive event, such as winning a large prize or earning a long-sought promotion. Satisfaction rises sharply at first, but within a year or two it returns close to each person's earlier level. Which concept best explains this pattern?",
+  "choices": [
+   "Relative deprivation, in which people feel worse after a gain because they compare themselves with others who have more",
+   "The adaptation-level phenomenon, in which people adjust to new circumstances so that they become the new neutral point",
+   "Posttraumatic growth, in which major life events produce lasting increases in well-being",
+   "Learned helplessness, in which people stop trying after experiencing events they cannot control"
+  ],
+  "answer": 1,
+  "explanation": "People quickly adapt to improved conditions, which become the new baseline against which they judge experiences, so satisfaction drifts back toward its earlier level. Relative deprivation would predict satisfaction dropping below the earlier level, but it simply returned to it."
  }
 ]
