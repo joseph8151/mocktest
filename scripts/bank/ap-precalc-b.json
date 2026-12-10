@@ -1,0 +1,482 @@
+[
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the average rate of change of f(x) = x³ − 2x² + 3 over the interval [1.5, 3.2] ?",
+  "choices": [
+   "7.168",
+   "7.890",
+   "8.582",
+   "13.413"
+  ],
+  "answer": 1,
+  "explanation": "Average rate of change = (f(3.2) − f(1.5))/(3.2 − 1.5) = (15.288 − 1.875)/1.7 ≈ 7.890. Forgetting to divide by the interval length gives 13.413."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the least real zero of p(x) = 2x³ − 5x² − 4x + 6 ?",
+  "choices": [
+   "−3.000",
+   "−1.209",
+   "0.876",
+   "2.832"
+  ],
+  "answer": 1,
+  "explanation": "Graphing p shows three x-intercepts, at x ≈ −1.209, 0.876, 2.832. The least is −1.209."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The table shows the hours six students studied and their test scores.\n\nHours studied, x:  2   3   5   6   8   9\nTest score, y:    61  66  72  77  84  88\n\nUsing the linear regression model for these data, what score is predicted for a student who studies 7.5 hours?",
+  "choices": [
+   "28.40",
+   "61.34",
+   "80.50",
+   "82.24"
+  ],
+  "answer": 3,
+  "explanation": "Linear regression gives y ≈ 3.787x + 53.840, so the predicted score at x = 7.5 is about 82.24. Averaging the two neighboring scores gives 80.50, which is not the regression prediction."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the maximum value of f(x) = −x⁴ + 3x² + x ?",
+  "choices": [
+   "−0.084",
+   "1.070",
+   "1.301",
+   "3.514"
+  ],
+  "answer": 3,
+  "explanation": "Graphing f shows two local maxima; the higher one, at x ≈ 1.301, gives the maximum value ≈ 3.514. The value 1.070 is the lower local maximum."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let f(x) = 0.3x³ − x + 2 and g(x) = 2f(x − 3) + 1. What is g(5) ?",
+  "choices": [
+   "4.8",
+   "5.8",
+   "6.8",
+   "296.2"
+  ],
+  "answer": 1,
+  "explanation": "g(5) = 2f(5 − 3) + 1 = 2f(2) + 1 = 2(2.4) + 1 = 5.8. Using f(5 + 3) shifts in the wrong direction; 6.8 comes from 2(f(2) + 1), adding before multiplying."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "A cubic polynomial p has leading coefficient 0.5 and zeros x = −2, x = 1 and x = 3. What is p(4.2) ?",
+  "choices": [
+   "−11.904",
+   "11.904",
+   "23.808",
+   "41.184"
+  ],
+  "answer": 1,
+  "explanation": "p(x) = 0.5(x + 2)(x − 1)(x − 3), so p(4.2) = 0.5(6.2)(3.2)(1.2) ≈ 11.904. Writing the factors as (x − 2)(x + 1)(x + 3) reverses the signs of the zeros."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "How many real zeros does p(x) = 0.5x³ − 2x² + x + 3 have?",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Graphing p shows only one x-intercept, near x ≈ −0.920; the local minimum near x ≈ 2.4 is above the x-axis, so the other two zeros are nonreal. A cubic always has at least one real zero."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "A company's average cost per unit for producing x units is A(x) = (2000 + 3.5x)/x dollars. What is the least number of units the company must produce for the average cost to be at most $5.00 per unit?",
+  "choices": [
+   "400",
+   "572",
+   "1333",
+   "1334"
+  ],
+  "answer": 3,
+  "explanation": "Solve (2000 + 3.5x)/x = 5: 2000 = 1.5x, so x ≈ 1333.3. Since A decreases as x increases, the least whole number of units is 1334; 1333 units still cost slightly more than $5.00 each."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Values of a function f are shown.\n\nx:     0    1    2    3    4\nf(x):  2.0  2.5  3.6  5.4  8.0\n\nWhich statement is supported by the average rates of change over consecutive intervals?",
+  "choices": [
+   "f is increasing and its graph is concave up, because the rates of change are positive and increasing.",
+   "f is increasing and its graph is concave down, because the rates of change are positive and increasing.",
+   "f is increasing and its graph is concave up, because the function values are positive.",
+   "f is linear, because the function values increase on every interval."
+  ],
+  "answer": 0,
+  "explanation": "The average rates of change are 0.5, 1.1, 1.8 and 2.6: positive, so f is increasing, and increasing, so the graph is concave up. Positive function values alone say nothing about concavity."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Let r(x) = (3x − 1)/(x + 2). For what value of x is r(x) = 2.4 ?",
+  "choices": [
+   "1.933",
+   "3.000",
+   "5.800",
+   "9.667"
+  ],
+  "answer": 3,
+  "explanation": "Solve 3x − 1 = 2.4(x + 2): 0.6x = 5.8, so x ≈ 9.667 (or intersect y = r(x) with y = 2.4). The value 3.000 is the horizontal asymptote's y-value, which r never reaches."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "According to the cubic regression model, what are the predicted sales, in thousands of dollars, at x = 8 months?",
+  "choices": [
+   "15.129",
+   "18.629",
+   "22.400",
+   "32.379"
+  ],
+  "answer": 3,
+  "explanation": "The cubic regression is S ≈ 0.1917x³ − 1.8917x² + 5.6333x + 10.2452, which gives S(8) ≈ 32.379. A linear or quadratic regression gives a different prediction because the cubic term grows quickly beyond the data.",
+  "passage": "A company records its monthly sales S, in thousands of dollars, x months after launching a product.\n\nx (months):   0     1     2     3     4     5     6\nS (thousand $): 10.3  14.0  15.7  15.1  15.0  14.9  17.4\n\nA cubic regression is used to model S as a function of x."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "According to the cubic regression model, at what value of x after the last data point (x > 6) do sales first reach 25 thousand dollars?",
+  "choices": [
+   "7.286",
+   "8.000",
+   "9.040",
+   "15.964"
+  ],
+  "answer": 0,
+  "explanation": "Intersect the cubic regression curve with y = 25: the solution beyond x = 6 is x ≈ 7.286. Extending the last observed increase (2.5 per month) linearly gives 9.040.",
+  "passage": "A company records its monthly sales S, in thousands of dollars, x months after launching a product.\n\nx (months):   0     1     2     3     4     5     6\nS (thousand $): 10.3  14.0  15.7  15.1  15.0  14.9  17.4\n\nA cubic regression is used to model S as a function of x."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "According to the quadratic regression model, what is the maximum height of the ball, in meters?",
+  "choices": [
+   "1.425",
+   "1.539",
+   "9.949",
+   "11.488"
+  ],
+  "answer": 3,
+  "explanation": "The model is h ≈ −4.900t² + 13.963t + 1.539. Its vertex is at t ≈ 1.425, giving a maximum height of about 11.488 m. Leaving out the constant term when evaluating the vertex gives 9.949, and 1.425 is the time of the maximum, not the height.",
+  "passage": "A ball is thrown upward. Its height h, in meters, is measured at several times t, in seconds.\n\nt (s):  0     0.4   0.8   1.2   1.6   2.0\nh (m):  1.6   6.2   9.7   11.1  11.5  9.8\n\nA quadratic regression is used to model h as a function of t."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "According to the quadratic regression model, at what time t does the ball reach the ground (h = 0)?",
+  "choices": [
+   "1.425",
+   "2.606",
+   "2.850",
+   "2.956"
+  ],
+  "answer": 3,
+  "explanation": "Solve −4.900t² + 13.963t + 1.539 = 0; the positive solution is t ≈ 2.956 s. Doubling the time of the vertex (2.850) would be correct only if the ball started at height 0, but it starts above the ground.",
+  "passage": "A ball is thrown upward. Its height h, in meters, is measured at several times t, in seconds.\n\nt (s):  0     0.4   0.8   1.2   1.6   2.0\nh (m):  1.6   6.2   9.7   11.1  11.5  9.8\n\nA quadratic regression is used to model h as a function of t."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Which of the following describes all values of x for which x³ − 3x + 1 > 0.5 ?",
+  "choices": [
+   "−1.810 < x < 0.168 or x > 1.642",
+   "x < -1.810 or 0.168 < x < 1.642",
+   "−1.810 < x < 1.642",
+   "x > 1.642"
+  ],
+  "answer": 0,
+  "explanation": "Graph y = x³ − 3x + 1 and y = 0.5; they intersect at x ≈ −1.810, 0.168, 1.642. The cubic is above the line between the first two intersections and to the right of the third."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let r(x) = (3x + 2)/(x − 1). What is the positive value of x at which the graph of r intersects the line y = 2x ?",
+  "choices": [
+   "−0.351",
+   "1.000",
+   "1.500",
+   "2.851"
+  ],
+  "answer": 3,
+  "explanation": "Set (3x + 2)/(x − 1) = 2x: 2x² − 5x − 2 = 0, so x = (5 ± √41)/4. The positive solution is x ≈ 2.851; x = 1 is the vertical asymptote, where r is undefined."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The graph of r(x) = (x² − 4)/(x³ − 8) has a hole at x = 2. What is the y-coordinate of the hole?",
+  "choices": [
+   "0.000",
+   "0.083",
+   "0.333",
+   "0.500"
+  ],
+  "answer": 2,
+  "explanation": "Factoring, r(x) = (x − 2)(x + 2)/[(x − 2)(x² + 2x + 4)], which equals (x + 2)/(x² + 2x + 4) for x ≠ 2. At x = 2 this is 4/12 ≈ 0.333. Substituting into the original gives 0/0, not 0."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "How many nonreal zeros does p(x) = x⁴ − 2x³ + 3x² − 8x + 4 have?",
+  "choices": [
+   "0",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "The graph of p crosses the x-axis only at x = 2 and x ≈ 0.596. A degree-4 polynomial has 4 zeros counting multiplicity, so the remaining 2 are nonreal (a conjugate pair)."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Values of a function f are shown.\n\nx:     1   2   3   4   5\nf(x):  3   7   14  24  37\n\nAssuming that f follows the pattern suggested by its rates of change, what is f(7) ?",
+  "choices": [
+   "63",
+   "66",
+   "72",
+   "88"
+  ],
+  "answer": 2,
+  "explanation": "The first differences 4, 7, 10, 13 increase by 3 each time (constant second differences), so f is quadratic. Continuing, f(6) = 37 + 16 = 53 and f(7) = 53 + 19 = 72. Continuing with a constant difference of 13 gives 63."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "An open box is made from a 16-inch by 10-inch sheet by cutting squares of side x inches from each corner. Its volume is V(x) = x(16 − 2x)(10 − 2x). What is the smallest value of x for which the volume is 100 cubic inches?",
+  "choices": [
+   "0.839",
+   "1.000",
+   "2.000",
+   "3.402"
+  ],
+  "answer": 0,
+  "explanation": "Intersect y = V(x) with y = 100 for 0 < x < 5: the solutions are x ≈ 0.839 and x ≈ 3.402. The smaller is 0.839; x ≈ 2.000 gives the maximum volume, not a volume of 100."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The graph of r(x) = (x² + 3x − 1)/(x − 2) has the slant asymptote y = x + 5. At x = 40, what is r(x) − (x + 5) ?",
+  "choices": [
+   "−0.237",
+   "0.225",
+   "0.237",
+   "1.000"
+  ],
+  "answer": 2,
+  "explanation": "Division gives r(x) = x + 5 + 9/(x − 2), so r(40) − 45 = 9/38 ≈ 0.237. Using 9/x instead of 9/(x − 2) gives 0.225."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = x³. For what value b > 1 is the average rate of change of f over [1, b] equal to 10 ?",
+  "choices": [
+   "1.826",
+   "2.154",
+   "2.224",
+   "2.541"
+  ],
+  "answer": 3,
+  "explanation": "(b³ − 1)/(b − 1) = b² + b + 1 = 10, so b² + b − 9 = 0 and b = (−1 + √37)/2 ≈ 2.541. Setting the instantaneous rate 3b² equal to 10 gives 1.826; solving b³ = 11 ignores the division by b − 1."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "On which interval is f(x) = 0.4x³ − 2x² + x + 5 decreasing?",
+  "choices": [
+   "(0.272, 3.061)",
+   "(−∞, 0.272)",
+   "(3.061, ∞)",
+   "(0, 3.333)"
+  ],
+  "answer": 0,
+  "explanation": "The graph of f has a local maximum at x ≈ 0.272 and a local minimum at x ≈ 3.061, so f decreases between them. The interval (0, 3.333) uses the x-intercepts of 0.4x³ − 2x² rather than the turning points."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "For h(x) = −0.25x³ + 1.5x² + 2x − 1, the rate of change of h is increasing and then decreasing. At what value of x does the rate of change of h switch from increasing to decreasing?",
+  "choices": [
+   "−0.582",
+   "1.000",
+   "2.000",
+   "4.582"
+  ],
+  "answer": 2,
+  "explanation": "The graph of h changes from concave up to concave down at its point of inflection, x = −b/(3a) = −1.5/(3·(−0.25)) = 2. The values −0.582 and 4.582 are where h has turning points (rate of change equal to 0)."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The concentration of a medication in the bloodstream, in milligrams per liter, t hours after a dose is C(t) = 30t/(t² + 2t + 9). What is the greatest concentration?",
+  "choices": [
+   "2.500",
+   "3.000",
+   "3.750",
+   "15.000"
+  ],
+  "answer": 2,
+  "explanation": "Graphing C for t ≥ 0 shows a maximum at t = 3, where C(3) = 90/24 = 3.75 mg/L. The value 3.000 is the time of the maximum, not the concentration."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "At what value of x does the graph of r(x) = (x² + 2x − 3)/(x² − 4) cross its horizontal asymptote?",
+  "choices": [
+   "−3.0",
+   "−2.0",
+   "−0.5",
+   "1.0"
+  ],
+  "answer": 2,
+  "explanation": "The horizontal asymptote is y = 1. Solving (x² + 2x − 3)/(x² − 4) = 1 gives 2x − 3 = −4, so x = −0.5. The values −3 and 1 are zeros of r, and −2 is a vertical asymptote."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Which of the following is the solution set of (x + 3)/(x − 2) ≤ x ?",
+  "choices": [
+   "−0.791 ≤ x < 2 or x ≥ 3.791",
+   "x ≤ -0.791 or 2 < x ≤ 3.791",
+   "−0.791 ≤ x ≤ 3.791",
+   "x ≥ 3.791"
+  ],
+  "answer": 0,
+  "explanation": "Rewrite as (−x² + 3x + 3)/(x − 2) ≤ 0. The numerator is 0 at x = (3 ± √21)/2 and the denominator at x = 2; testing each interval (or graphing both sides) gives −0.791 ≤ x < 2 or x ≥ 3.791. Multiplying both sides by x − 2 without considering its sign loses the interval near 2."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let r(x) = (5x² + 1)/(2x² + x). For x > 0, beyond what value of x do the values of r(x) stay within 0.01 of the horizontal asymptote?",
+  "choices": [
+   "0.4",
+   "124.1",
+   "125.0",
+   "250.0"
+  ],
+  "answer": 1,
+  "explanation": "The asymptote is y = 2.5, and r(x) − 2.5 = (1 − 2.5x)/(2x² + x). Solving (2.5x − 1)/(2x² + x) = 0.01 gives x ≈ 124.1 (and x ≈ 0.4, near where the gap is 0 before it grows again). The estimate 125 comes from approximating the gap as 1.25/x."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "The concentration of a drug, in mg/L, t hours after an injection is C(t) = 50t/(t² + 9). For how many hours is the concentration at least 6 mg/L?",
+  "choices": [
+   "3.000",
+   "5.783",
+   "7.058",
+   "8.000"
+  ],
+  "answer": 1,
+  "explanation": "Solve 50t/(t² + 9) = 6: 6t² − 50t + 54 = 0, so t ≈ 1.275 or t ≈ 7.058. The concentration is at least 6 between these times, for ≈ 5.783 hours. The value 7.058 is when the concentration drops below 6, not the length of time."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let f(x) = (2x + 1)/(x − 3) and g(x) = x² − 2. What is the positive solution of f(g(x)) = 4 ?",
+  "choices": [
+   "2.449",
+   "2.550",
+   "2.915",
+   "6.500"
+  ],
+  "answer": 2,
+  "explanation": "f(u) = 4 gives 2u + 1 = 4u − 12, so u = 6.5. Then g(x) = x² − 2 = 6.5, so x = √8.5 ≈ 2.915. Stopping at u = 6.5 solves f(x) = 4, not f(g(x)) = 4."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Which of the following describes all x for which x⁴ − 5x² + x + 2 < 0 ?",
+  "choices": [
+   "−2.247 < x < -0.555 or 0.802 < x < 2.000",
+   "x < -2.247 or -0.555 < x < 0.802 or x > 2.000",
+   "−2.247 < x < 2.000",
+   "−0.555 < x < 0.802"
+  ],
+  "answer": 0,
+  "explanation": "The quartic has zeros x ≈ −2.247, −0.555, 0.802, 2.000 (x = 2 exactly). With a positive leading coefficient, it is negative on the first and third intervals between consecutive zeros."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A cubic function p passes through the points (0, 2), (1, −1), (3, 5) and (4, 18). What is the local minimum value of p ?",
+  "choices": [
+   "−1.382",
+   "−1.000",
+   "1.442",
+   "11.111"
+  ],
+  "answer": 0,
+  "explanation": "A cubic regression on the four points fits them exactly: p(x) ≈ 0.3333x³ + 0.6667x² + −4.0000x + 2.0000. Its local minimum is at x ≈ 1.442, with value ≈ −1.382. The data value −1 at x = 1 is not the lowest point of the curve."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Let r(x) = 10/(x² + 1). For what value b > 1 is the average rate of change of r over [1, b] equal to −1 ?",
+  "choices": [
+   "1.225",
+   "2.449",
+   "3.000",
+   "5.702"
+  ],
+  "answer": 3,
+  "explanation": "Solve (r(b) − r(1))/(b − 1) = −1, that is, (10/(b² + 1) − 5)/(b − 1) = −1, by graphing; the only solution with b > 1 is b ≈ 5.702. Solving r(b) − r(1) = −1 without dividing by b − 1 gives b ≈ 1.225; the value 2.449 is where the instantaneous rate of change is −1."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A closed cylindrical can must hold 500 cubic centimeters. Its surface area as a function of radius r is S(r) = 2πr² + 1000/r. What is the minimum possible surface area, in square centimeters?",
+  "choices": [
+   "4.301",
+   "219.689",
+   "348.734",
+   "357.080"
+  ],
+  "answer": 2,
+  "explanation": "Graphing S for r > 0 shows a minimum at r ≈ 4.301 cm, where S ≈ 348.734 cm². The value 357.080 is the surface area for r = 5, which is near but not at the minimum."
+ }
+]

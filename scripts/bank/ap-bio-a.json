@@ -1527,7 +1527,7 @@
   "answer": 1,
   "explanation": "Respiration consumes O₂ and releases CO₂ in roughly equal volumes; absorbing the CO₂ with KOH means the gas volume decreases only as O₂ is used.",
   "passage": "Respirometers were set up at 25 °C and 10 °C, containing either 25 germinating peas or 25 dry (dormant) peas plus glass beads to make the volumes equal. A respirometer with glass beads only was used to correct for changes in temperature and air pressure. Each vial contained potassium hydroxide (KOH), which absorbs CO₂. The corrected volume of O₂ consumed is shown in the graph.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"60\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"60\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"60\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"60\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"60\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"141\" y1=\"228\" x2=\"141\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"222\" y1=\"228\" x2=\"222\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303\" y1=\"228\" x2=\"303\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">O₂ consumed (mL)</text><path d=\"M60,228 L141,185.2 L222,140.3 L303,99.6 L384,54.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"141\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"140.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"54.7\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"76.2\" y=\"86.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Germinating, 25 °C</text><path d=\"M60,228 L141,208.7 L222,189.5 L303,170.2 L384,151\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"55.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"136.5\" y=\"204.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"217.5\" y=\"185\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"298.5\" y=\"165.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"146.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"205.8\" y=\"157.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Germinating, 10 °C</text><path d=\"M60,228 L141,225.9 L222,225.9 L303,223.7 L384,223.7\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M60,222.5 L65,232 L55,232 z\" fill=\"#666666\"/><path d=\"M141,220.4 L146,229.9 L136,229.9 z\" fill=\"#666666\"/><path d=\"M222,220.4 L227,229.9 L217,229.9 z\" fill=\"#666666\"/><path d=\"M303,218.2 L308,227.7 L298,227.7 z\" fill=\"#666666\"/><path d=\"M384,218.2 L389,227.7 L379,227.7 z\" fill=\"#666666\"/><text x=\"254.4\" y=\"210.9\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Dry, 25 °C</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"60\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"60\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"60\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"60\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"60\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"141\" y1=\"228\" x2=\"141\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"222\" y1=\"228\" x2=\"222\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303\" y1=\"228\" x2=\"303\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">O₂ consumed (mL)</text><path d=\"M60,228 L141,185.2 L222,140.3 L303,99.6 L384,54.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"141\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"140.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"54.7\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"69.7\" y=\"29\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Germinating, 25 °C</text><path d=\"M60,228 L141,208.7 L222,189.5 L303,170.2 L384,151\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"55.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"136.5\" y=\"204.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"217.5\" y=\"185\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"298.5\" y=\"165.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"146.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"69.7\" y=\"50.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Germinating, 10 °C</text><path d=\"M60,228 L141,225.9 L222,225.9 L303,223.7 L384,223.7\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M60,222.5 L65,232 L55,232 z\" fill=\"#666666\"/><path d=\"M141,220.4 L146,229.9 L136,229.9 z\" fill=\"#666666\"/><path d=\"M222,220.4 L227,229.9 L217,229.9 z\" fill=\"#666666\"/><path d=\"M303,218.2 L308,227.7 L298,227.7 z\" fill=\"#666666\"/><path d=\"M384,218.2 L389,227.7 L379,227.7 z\" fill=\"#666666\"/><text x=\"69.7\" y=\"71.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Dry, 25 °C</text></svg>"
  },
  {
   "exam_type": "AP_BIO",
@@ -1543,7 +1543,7 @@
   "answer": 1,
   "explanation": "Rate = 0.81 mL ÷ 20 min ≈ 0.041 mL/min. The value 0.018 mL/min is the rate at 10 °C, and 0.81 is the total volume, not a rate.",
   "passage": "Respirometers were set up at 25 °C and 10 °C, containing either 25 germinating peas or 25 dry (dormant) peas plus glass beads to make the volumes equal. A respirometer with glass beads only was used to correct for changes in temperature and air pressure. Each vial contained potassium hydroxide (KOH), which absorbs CO₂. The corrected volume of O₂ consumed is shown in the graph.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"60\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"60\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"60\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"60\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"60\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"141\" y1=\"228\" x2=\"141\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"222\" y1=\"228\" x2=\"222\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303\" y1=\"228\" x2=\"303\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">O₂ consumed (mL)</text><path d=\"M60,228 L141,185.2 L222,140.3 L303,99.6 L384,54.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"141\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"140.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"54.7\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"76.2\" y=\"86.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Germinating, 25 °C</text><path d=\"M60,228 L141,208.7 L222,189.5 L303,170.2 L384,151\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"55.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"136.5\" y=\"204.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"217.5\" y=\"185\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"298.5\" y=\"165.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"146.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"205.8\" y=\"157.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Germinating, 10 °C</text><path d=\"M60,228 L141,225.9 L222,225.9 L303,223.7 L384,223.7\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M60,222.5 L65,232 L55,232 z\" fill=\"#666666\"/><path d=\"M141,220.4 L146,229.9 L136,229.9 z\" fill=\"#666666\"/><path d=\"M222,220.4 L227,229.9 L217,229.9 z\" fill=\"#666666\"/><path d=\"M303,218.2 L308,227.7 L298,227.7 z\" fill=\"#666666\"/><path d=\"M384,218.2 L389,227.7 L379,227.7 z\" fill=\"#666666\"/><text x=\"254.4\" y=\"210.9\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Dry, 25 °C</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"60\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"60\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"60\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"60\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"60\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"141\" y1=\"228\" x2=\"141\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"222\" y1=\"228\" x2=\"222\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303\" y1=\"228\" x2=\"303\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">O₂ consumed (mL)</text><path d=\"M60,228 L141,185.2 L222,140.3 L303,99.6 L384,54.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"141\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"140.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"54.7\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"69.7\" y=\"29\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Germinating, 25 °C</text><path d=\"M60,228 L141,208.7 L222,189.5 L303,170.2 L384,151\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"55.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"136.5\" y=\"204.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"217.5\" y=\"185\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"298.5\" y=\"165.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"146.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"69.7\" y=\"50.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Germinating, 10 °C</text><path d=\"M60,228 L141,225.9 L222,225.9 L303,223.7 L384,223.7\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M60,222.5 L65,232 L55,232 z\" fill=\"#666666\"/><path d=\"M141,220.4 L146,229.9 L136,229.9 z\" fill=\"#666666\"/><path d=\"M222,220.4 L227,229.9 L217,229.9 z\" fill=\"#666666\"/><path d=\"M303,218.2 L308,227.7 L298,227.7 z\" fill=\"#666666\"/><path d=\"M384,218.2 L389,227.7 L379,227.7 z\" fill=\"#666666\"/><text x=\"69.7\" y=\"71.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Dry, 25 °C</text></svg>"
  },
  {
   "exam_type": "AP_BIO",
@@ -1559,7 +1559,7 @@
   "answer": 3,
   "explanation": "After 20 minutes, 0.81 mL versus 0.36 mL were consumed, a ratio of about 2.3; the enzymes of respiration work faster at 25 °C than at 10 °C. Less, not more, O₂ dissolves in warmer water, and dry peas consumed almost no O₂.",
   "passage": "Respirometers were set up at 25 °C and 10 °C, containing either 25 germinating peas or 25 dry (dormant) peas plus glass beads to make the volumes equal. A respirometer with glass beads only was used to correct for changes in temperature and air pressure. Each vial contained potassium hydroxide (KOH), which absorbs CO₂. The corrected volume of O₂ consumed is shown in the graph.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"60\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"60\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"60\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"60\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"60\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"141\" y1=\"228\" x2=\"141\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"222\" y1=\"228\" x2=\"222\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303\" y1=\"228\" x2=\"303\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">O₂ consumed (mL)</text><path d=\"M60,228 L141,185.2 L222,140.3 L303,99.6 L384,54.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"141\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"140.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"54.7\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"76.2\" y=\"86.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Germinating, 25 °C</text><path d=\"M60,228 L141,208.7 L222,189.5 L303,170.2 L384,151\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"55.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"136.5\" y=\"204.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"217.5\" y=\"185\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"298.5\" y=\"165.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"146.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"205.8\" y=\"157.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Germinating, 10 °C</text><path d=\"M60,228 L141,225.9 L222,225.9 L303,223.7 L384,223.7\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M60,222.5 L65,232 L55,232 z\" fill=\"#666666\"/><path d=\"M141,220.4 L146,229.9 L136,229.9 z\" fill=\"#666666\"/><path d=\"M222,220.4 L227,229.9 L217,229.9 z\" fill=\"#666666\"/><path d=\"M303,218.2 L308,227.7 L298,227.7 z\" fill=\"#666666\"/><path d=\"M384,218.2 L389,227.7 L379,227.7 z\" fill=\"#666666\"/><text x=\"254.4\" y=\"210.9\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Dry, 25 °C</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0.0</text><line x1=\"60\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"60\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">0.4</text><line x1=\"60\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">0.6</text><line x1=\"60\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">0.8</text><line x1=\"60\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"53\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">1.0</text><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"141\" y1=\"228\" x2=\"141\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"141\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"222\" y1=\"228\" x2=\"222\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"303\" y1=\"228\" x2=\"303\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"60\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">O₂ consumed (mL)</text><path d=\"M60,228 L141,185.2 L222,140.3 L303,99.6 L384,54.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"141\" cy=\"185.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"222\" cy=\"140.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"54.7\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"69.7\" y=\"29\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Germinating, 25 °C</text><path d=\"M60,228 L141,208.7 L222,189.5 L303,170.2 L384,151\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"55.5\" y=\"223.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"136.5\" y=\"204.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"217.5\" y=\"185\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"298.5\" y=\"165.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"146.5\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"69.7\" y=\"50.4\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Germinating, 10 °C</text><path d=\"M60,228 L141,225.9 L222,225.9 L303,223.7 L384,223.7\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M60,222.5 L65,232 L55,232 z\" fill=\"#666666\"/><path d=\"M141,220.4 L146,229.9 L136,229.9 z\" fill=\"#666666\"/><path d=\"M222,220.4 L227,229.9 L217,229.9 z\" fill=\"#666666\"/><path d=\"M303,218.2 L308,227.7 L298,227.7 z\" fill=\"#666666\"/><path d=\"M384,218.2 L389,227.7 L379,227.7 z\" fill=\"#666666\"/><text x=\"69.7\" y=\"71.8\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Dry, 25 °C</text></svg>"
  },
  {
   "exam_type": "AP_BIO",
@@ -1593,7 +1593,7 @@
   "exam_type": "AP_BIO",
   "section": "mcq",
   "difficulty": 3,
-  "stem": "The graph shows the rate of O₂ consumption by cultured cells. At the dashed lines, the researchers added oligomycin (which blocks the H⁺ channel of ATP synthase), then an uncoupler (which lets H⁺ leak across the inner mitochondrial membrane), and finally drugs that block the electron transport chain. Which statement best explains the drop in O₂ consumption after oligomycin was added?",
+  "stem": "The graph shows the rate of O₂ consumption by cultured cells. At the dashed lines, the researchers added (1) oligomycin, which blocks the H⁺ channel of ATP synthase; (2) an uncoupler, which lets H⁺ leak across the inner mitochondrial membrane; and (3) drugs that block the electron transport chain. Which statement best explains the drop in O₂ consumption after oligomycin was added?",
   "choices": [
    "H⁺ could no longer flow back through ATP synthase, so the H⁺ gradient grew until it opposed further pumping, slowing electron transport and O₂ use.",
    "Oligomycin bound to O₂ directly, preventing it from accepting electrons at the end of the electron transport chain.",
@@ -1602,7 +1602,7 @@
   ],
   "answer": 0,
   "explanation": "Electron transport and ATP synthesis are coupled through the H⁺ gradient: when ATP synthase is blocked, the gradient builds up and slows H⁺ pumping and electron flow. The uncoupler then dissipated the gradient, letting O₂ consumption rise above its starting rate. The chain is powered by electrons from NADH and FADH₂, not ATP.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"183.9\" x2=\"384\" y2=\"183.9\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"188.4\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"62\" y1=\"139.8\" x2=\"384\" y2=\"139.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"144.3\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"95.7\" x2=\"384\" y2=\"95.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"100.2\" font-size=\"13\" text-anchor=\"end\">150</text><line x1=\"62\" y1=\"51.6\" x2=\"384\" y2=\"51.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"56.1\" font-size=\"13\" text-anchor=\"end\">200</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">80</text><line x1=\"62\" y1=\"34\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 131)\">O₂ consumption (% of start)</text><line x1=\"134.5\" y1=\"34\" x2=\"134.5\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"138.5\" y=\"30\" font-size=\"13\" text-anchor=\"middle\">Oligo-</text><line x1=\"215\" y1=\"34\" x2=\"215\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"219\" y=\"30\" font-size=\"13\" text-anchor=\"middle\">Uncoupler</text><line x1=\"295.5\" y1=\"34\" x2=\"295.5\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"299.5\" y=\"30\" font-size=\"13\" text-anchor=\"middle\">ETC</text><path d=\"M62,139.8 L82.1,139.8 L102.3,139.8 L122.4,139.8 L142.5,197.1 L162.6,197.1 L182.8,197.1 L202.9,197.1 L223,69.3 L243.1,69.3 L263.3,69.3 L283.4,69.3 L303.5,219.2 L323.6,219.2 L343.8,219.2 L363.9,219.2 L384,219.2\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"82.1\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"102.3\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"122.4\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"162.6\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"182.8\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"202.9\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"243.1\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"263.3\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"283.4\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"323.6\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"343.8\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"363.9\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"134.5\" y=\"39.3\" font-size=\"13\" text-anchor=\"middle\">mycin</text><text x=\"295.5\" y=\"39.3\" font-size=\"13\" text-anchor=\"middle\">blockers</text></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"183.9\" x2=\"384\" y2=\"183.9\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"188.4\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"62\" y1=\"139.8\" x2=\"384\" y2=\"139.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"144.3\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"95.7\" x2=\"384\" y2=\"95.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"100.2\" font-size=\"13\" text-anchor=\"end\">150</text><line x1=\"62\" y1=\"51.6\" x2=\"384\" y2=\"51.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"56.1\" font-size=\"13\" text-anchor=\"end\">200</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">80</text><line x1=\"62\" y1=\"34\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (min)</text><text x=\"16\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 131)\">O₂ consumption (% of start)</text><line x1=\"134.5\" y1=\"34\" x2=\"134.5\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"138.5\" y=\"32\" font-size=\"13\" text-anchor=\"middle\">1</text><line x1=\"215\" y1=\"34\" x2=\"215\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"219\" y=\"32\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"295.5\" y1=\"34\" x2=\"295.5\" y2=\"228\" stroke=\"#666666\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"299.5\" y=\"32\" font-size=\"13\" text-anchor=\"middle\">3</text><path d=\"M62,139.8 L82.1,139.8 L102.3,139.8 L122.4,139.8 L142.5,197.1 L162.6,197.1 L182.8,197.1 L202.9,197.1 L223,69.3 L243.1,69.3 L263.3,69.3 L283.4,69.3 L303.5,219.2 L323.6,219.2 L343.8,219.2 L363.9,219.2 L384,219.2\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"82.1\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"102.3\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"122.4\" cy=\"139.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"162.6\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"182.8\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"202.9\" cy=\"197.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"243.1\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"263.3\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"283.4\" cy=\"69.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"323.6\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"343.8\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"363.9\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"219.2\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
  },
  {
   "exam_type": "AP_BIO",
@@ -1717,7 +1717,7 @@
   "answer": 1,
   "explanation": "Leaf cells respire continuously, in light and dark. Net exchange of zero (the light compensation point) means O₂ released by photosynthesis exactly balances O₂ used by respiration.",
   "passage": "The net rate of O₂ exchange by a leaf was measured at different light intensities, with temperature held constant. Positive values indicate net O₂ release; negative values indicate net O₂ uptake. The results are shown in the graph.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"54\" y1=\"206.6\" x2=\"384\" y2=\"206.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"211.1\" font-size=\"13\" text-anchor=\"end\">−4</text><line x1=\"54\" y1=\"163.8\" x2=\"384\" y2=\"163.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"168.3\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"54\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">2</text><line x1=\"54\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"54\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">6</text><line x1=\"54\" y1=\"78.2\" x2=\"384\" y2=\"78.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"82.7\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"54\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"54\" y1=\"35.4\" x2=\"384\" y2=\"35.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"39.9\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"54\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">14</text><line x1=\"54\" y1=\"228\" x2=\"54\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"54\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"136.5\" y1=\"228\" x2=\"136.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">200</text><line x1=\"219\" y1=\"228\" x2=\"219\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">400</text><line x1=\"301.5\" y1=\"228\" x2=\"301.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"301.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">600</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">800</text><line x1=\"54\" y1=\"163.8\" x2=\"384\" y2=\"163.8\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"54\" y1=\"14\" x2=\"54\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Light intensity (µmol photons m⁻² s⁻¹)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Net O₂ exchange (µmol m⁻² s⁻¹)</text><path d=\"M54,206.6 L95.3,142.4 L136.5,99.6 L219,56.8 L301.5,35.4 L384,30\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"206.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"95.3\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.5\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"219\" cy=\"56.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"301.5\" cy=\"35.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"30\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">−8</text><line x1=\"54\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">−4</text><line x1=\"54\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"54\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"54\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"54\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"54\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">16</text><line x1=\"54\" y1=\"228\" x2=\"54\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"54\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"136.5\" y1=\"228\" x2=\"136.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">200</text><line x1=\"219\" y1=\"228\" x2=\"219\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">400</text><line x1=\"301.5\" y1=\"228\" x2=\"301.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"301.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">600</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">800</text><line x1=\"54\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"54\" y1=\"14\" x2=\"54\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Light intensity (µmol photons m⁻² s⁻¹)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Net O₂ exchange (µmol m⁻² s⁻¹)</text><path d=\"M54,192.3 L95.3,138.8 L136.5,103.2 L219,67.5 L301.5,49.7 L384,45.2\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"95.3\" cy=\"138.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.5\" cy=\"103.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"219\" cy=\"67.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"301.5\" cy=\"49.7\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"45.2\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
  },
  {
   "exam_type": "AP_BIO",
@@ -1733,7 +1733,7 @@
   "answer": 3,
   "explanation": "In darkness the leaf takes up 4 µmol m⁻² s⁻¹ of O₂, which is its respiration rate. At 400 the net release is 10, so gross photosynthesis = net + respiration = 10 + 4 = 14 µmol m⁻² s⁻¹. Reading the net value (10) ignores O₂ used by respiration.",
   "passage": "The net rate of O₂ exchange by a leaf was measured at different light intensities, with temperature held constant. Positive values indicate net O₂ release; negative values indicate net O₂ uptake. The results are shown in the graph.",
-  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"54\" y1=\"206.6\" x2=\"384\" y2=\"206.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"211.1\" font-size=\"13\" text-anchor=\"end\">−4</text><line x1=\"54\" y1=\"163.8\" x2=\"384\" y2=\"163.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"168.3\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"54\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">2</text><line x1=\"54\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"54\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">6</text><line x1=\"54\" y1=\"78.2\" x2=\"384\" y2=\"78.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"82.7\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"54\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">10</text><line x1=\"54\" y1=\"35.4\" x2=\"384\" y2=\"35.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"39.9\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"54\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">14</text><line x1=\"54\" y1=\"228\" x2=\"54\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"54\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"136.5\" y1=\"228\" x2=\"136.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">200</text><line x1=\"219\" y1=\"228\" x2=\"219\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">400</text><line x1=\"301.5\" y1=\"228\" x2=\"301.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"301.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">600</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">800</text><line x1=\"54\" y1=\"163.8\" x2=\"384\" y2=\"163.8\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"54\" y1=\"14\" x2=\"54\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Light intensity (µmol photons m⁻² s⁻¹)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Net O₂ exchange (µmol m⁻² s⁻¹)</text><path d=\"M54,206.6 L95.3,142.4 L136.5,99.6 L219,56.8 L301.5,35.4 L384,30\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"206.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"95.3\" cy=\"142.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.5\" cy=\"99.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"219\" cy=\"56.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"301.5\" cy=\"35.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"30\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">−8</text><line x1=\"54\" y1=\"192.3\" x2=\"384\" y2=\"192.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"196.8\" font-size=\"13\" text-anchor=\"end\">−4</text><line x1=\"54\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"161.2\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"54\" y1=\"121\" x2=\"384\" y2=\"121\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"125.5\" font-size=\"13\" text-anchor=\"end\">4</text><line x1=\"54\" y1=\"85.3\" x2=\"384\" y2=\"85.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"89.8\" font-size=\"13\" text-anchor=\"end\">8</text><line x1=\"54\" y1=\"49.7\" x2=\"384\" y2=\"49.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"54.2\" font-size=\"13\" text-anchor=\"end\">12</text><line x1=\"54\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"47\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">16</text><line x1=\"54\" y1=\"228\" x2=\"54\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"54\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"136.5\" y1=\"228\" x2=\"136.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"136.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">200</text><line x1=\"219\" y1=\"228\" x2=\"219\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">400</text><line x1=\"301.5\" y1=\"228\" x2=\"301.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"301.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">600</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">800</text><line x1=\"54\" y1=\"156.7\" x2=\"384\" y2=\"156.7\" stroke=\"#666666\" stroke-width=\"2\"/><line x1=\"54\" y1=\"14\" x2=\"54\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"54\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Light intensity (µmol photons m⁻² s⁻¹)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Net O₂ exchange (µmol m⁻² s⁻¹)</text><path d=\"M54,192.3 L95.3,138.8 L136.5,103.2 L219,67.5 L301.5,49.7 L384,45.2\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"192.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"95.3\" cy=\"138.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.5\" cy=\"103.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"219\" cy=\"67.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"301.5\" cy=\"49.7\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"45.2\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
  },
  {
   "exam_type": "AP_BIO",
@@ -1804,5 +1804,658 @@
   ],
   "answer": 0,
   "explanation": "The energy available from electron transport depends on the difference in electron attraction between the donor (NADH) and the final acceptor. A weaker acceptor than O₂ releases less energy, supporting a smaller H⁺ gradient and less ATP; anaerobic respiration does still make ATP by chemiosmosis."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When a blood vessel in the skin is cut, platelets at the wound release platelet-derived growth factor (PDGF). PDGF diffuses a short distance and stimulates nearby fibroblast cells to divide, helping to repair the wound. Which type of cell signaling does this describe?",
+  "choices": [
+   "Endocrine signaling, because the signal travels through the blood to target cells throughout the body",
+   "Autocrine signaling, because the signal acts only on the same cells that released it",
+   "Juxtacrine signaling, because the signal is passed through direct contact between cell-surface molecules",
+   "Paracrine signaling, because the signal acts on target cells near the cells that released it"
+  ],
+  "answer": 3,
+  "explanation": "A secreted signal that diffuses locally to act on neighboring cells is paracrine signaling. Endocrine hormones travel through the circulatory system to distant targets."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A helper T cell is activated when a receptor on its surface binds to a protein displayed on the surface of an antigen-presenting cell. No molecule is released into the fluid between the cells, and activation occurs only while the two cells are touching. This is an example of",
+  "choices": [
+   "signaling by a hormone that travels through the blood to distant target cells",
+   "signaling by direct contact between cell-surface molecules of adjacent cells",
+   "signaling by a local regulator that diffuses through the fluid around nearby cells",
+   "signaling by a molecule that a cell releases and that binds to receptors on the same cell"
+  ],
+  "answer": 1,
+  "explanation": "The signal is a membrane-bound protein that is recognized only when the cells touch, which is contact-dependent (juxtacrine) signaling; no secreted messenger diffuses between the cells."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Liver cells of a mutant mouse strain fail to break down glycogen in response to the hormone glucagon, even when glucagon is present at high concentrations. The mutant cells have normal amounts of the glucagon receptor in their plasma membranes, but the receptor has an altered amino acid sequence in its extracellular region. Which explanation is best supported?",
+  "choices": [
+   "Glucagon binds to the altered receptor but cannot cross the plasma membrane to reach glycogen in the cytoplasm.",
+   "The altered receptor is not inserted into the plasma membrane, so the cells have no glucagon receptors.",
+   "Glucagon cannot bind to the altered receptor, so the signal is not received and the transduction pathway is not started.",
+   "The mutant cells lack glycogen, so there is nothing for the pathway to break down."
+  ],
+  "answer": 2,
+  "explanation": "The extracellular region of a cell-surface receptor contains the ligand-binding site; altering it can prevent binding, so reception—and every later step—fails. The receptor is present in normal amounts, and glucagon acts without entering the cell."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Hormone H triggers a response in its target cells. Researchers attached H covalently to plastic beads far too large to enter cells. The bead-bound hormone triggered the same response as free H. Radioactively labeled H, whether free or bead-bound, was never detected inside the target cells. Which conclusion is best supported?",
+  "choices": [
+   "The receptor for H is on the cell surface, and the signal is relayed into the cell by a transduction pathway.",
+   "H is a lipid-soluble hormone that must diffuse into the cell to bind to a receptor in the cytoplasm.",
+   "H must be broken into smaller fragments that enter the cell before it can trigger a response.",
+   "H acts without binding to any receptor, by directly changing the permeability of the plasma membrane."
+  ],
+  "answer": 0,
+  "explanation": "Because H works without ever entering the cell, it must act by binding a cell-surface receptor that transmits the signal inward. A hormone that needs an intracellular receptor would be inactive when trapped on a bead."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a liver cell, each epinephrine-bound receptor activates 10 G proteins. Each activated G protein activates one adenylyl cyclase molecule, and each adenylyl cyclase produces 100 molecules of cAMP per second. If 5 receptors are bound by epinephrine, how many cAMP molecules are produced per second?",
+  "choices": [
+   "115",
+   "500",
+   "1,000",
+   "5,000"
+  ],
+  "answer": 3,
+  "explanation": "Each step multiplies the signal: 5 receptors × 10 G proteins × 100 cAMP = 5,000 cAMP per second. Adding the numbers (115) or omitting a step misses this amplification."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In intestinal cells, a G protein is activated when its receptor binds a signal; the active G protein, bound to GTP, stimulates adenylyl cyclase to make cAMP. The G protein normally inactivates itself by hydrolyzing GTP to GDP. Cholera toxin chemically modifies the G protein so that it can no longer hydrolyze GTP. Which outcome is predicted in cells exposed to cholera toxin?",
+  "choices": [
+   "The G protein can never be activated, so cAMP is not produced even when the signal is present.",
+   "The G protein stays active, so cAMP levels remain high and the response continues even after the signal is gone.",
+   "The G protein binds GDP permanently, so adenylyl cyclase is continuously stimulated.",
+   "The receptor can no longer bind its signal, so the cells stop responding to the signal."
+  ],
+  "answer": 1,
+  "explanation": "Hydrolysis of GTP is the G protein's \"off switch.\" When it cannot hydrolyze GTP, the G protein remains in its active GTP-bound form and keeps stimulating adenylyl cyclase, so cAMP stays high regardless of the signal."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a signal transduction pathway, a series of protein kinases are activated by phosphorylation. Protein phosphatases continuously remove these phosphate groups. If a drug that inhibits the phosphatases is added just after the signal molecule is removed from the cells, which outcome is most likely?",
+  "choices": [
+   "The kinases are immediately dephosphorylated, so the cellular response stops sooner than normal.",
+   "The signal molecule rebinds to the receptor, so the response is restarted.",
+   "The kinases remain phosphorylated and active, so the cellular response lasts longer than normal.",
+   "The kinases can no longer be phosphorylated, so the response cannot occur."
+  ],
+  "answer": 2,
+  "explanation": "Phosphatases turn the pathway off by removing phosphates once the signal is gone; inhibiting them leaves the kinases phosphorylated, prolonging the response."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A receptor tyrosine kinase forms a pair (dimer) when two receptor molecules bind their ligand, and each receptor in the pair then phosphorylates the other; both receptors must be phosphorylated for the pair to activate relay proteins. A mutant form of the receptor binds the ligand and pairs normally but lacks the kinase region. Cells that make normal and mutant receptors in equal amounts respond very weakly to the ligand. Which explanation is best supported?",
+  "choices": [
+   "Most pairs contain at least one mutant receptor, which cannot phosphorylate its partner, so few pairs become fully activated.",
+   "The mutant receptor cannot bind the ligand, so only half of the receptors receive the signal.",
+   "The mutant receptor phosphorylates the normal receptor too strongly, which blocks the relay proteins.",
+   "The normal receptor cannot form pairs when the mutant receptor is present, so no dimers form."
+  ],
+  "answer": 0,
+  "explanation": "If receptors pair at random, only about one-quarter of dimers consist of two normal receptors (0.5 × 0.5); in the rest, the normal receptor is not phosphorylated by its kinase-dead partner, so the mutant protein interferes with the normal one (a dominant-negative effect)."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In heart muscle cells, epinephrine increases the level of the second messenger cAMP, which activates protein kinase A and increases the force of contraction. The enzyme phosphodiesterase converts cAMP to AMP, which is inactive. Caffeine inhibits phosphodiesterase. How would caffeine most likely affect the cells' response to epinephrine?",
+  "choices": [
+   "The response would be weaker and shorter, because less cAMP would be produced.",
+   "The response would be unchanged, because caffeine acts after protein kinase A in the pathway.",
+   "The response would be stronger and last longer, because cAMP would remain at high levels.",
+   "The response would be blocked, because caffeine prevents epinephrine from binding to its receptor."
+  ],
+  "answer": 2,
+  "explanation": "With phosphodiesterase inhibited, cAMP is broken down more slowly, so it accumulates and keeps protein kinase A active, intensifying and prolonging the response."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement best explains the result for strain 5?",
+  "choices": [
+   "K1 acts after K2 in the pathway, so deleting K1 has no effect on the response.",
+   "K2 acts after K1 in the pathway, so when K2 is always active, K1 is no longer needed for the response.",
+   "K2* activates the receptor, which then produces the signal molecule inside the cell.",
+   "Deleting K1 activates transcription factor T directly, without the need for K2."
+  ],
+  "answer": 1,
+  "explanation": "In strain 3, deleting K1 blocks the response, but in strain 5 an always-active K2 restores it even without K1 or the signal. A constitutively active downstream component bypasses the need for upstream components.",
+  "passage": "In yeast, a mating signal is detected and relayed by the pathway shown in the figure. Researchers tested several strains for the mating response. Δ means that the gene for that protein has been deleted. K2* is a mutant form of kinase K2 that is always active, even when it is not phosphorylated.\n\nStrain | Signal present? | Mating response?\n1. Wild type | No | No\n2. Wild type | Yes | Yes\n3. ΔK1 | Yes | No\n4. K2* | No | Yes\n5. ΔK1 and K2* | No | Yes\n6. ΔT and K2* | No | No",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><rect x=\"40\" y=\"6\" width=\"176\" height=\"28\" fill=\"#f2f2f2\" stroke=\"#000\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Signal</text><line x1=\"128\" y1=\"34\" x2=\"128\" y2=\"47\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"48\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"67\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Receptor R</text><line x1=\"128\" y1=\"76\" x2=\"128\" y2=\"89\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"90\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"109\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">G protein</text><line x1=\"128\" y1=\"118\" x2=\"128\" y2=\"131\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"132\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"151\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Kinase K1</text><line x1=\"128\" y1=\"160\" x2=\"128\" y2=\"173\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"174\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"193\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Kinase K2</text><line x1=\"128\" y1=\"202\" x2=\"128\" y2=\"215\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"216\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Transcription factor T</text><line x1=\"128\" y1=\"244\" x2=\"128\" y2=\"257\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"258\" width=\"176\" height=\"28\" fill=\"#f2f2f2\" stroke=\"#000\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"277\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Mating genes ON</text><text x=\"226\" y=\"151\" font-size=\"13\">(phosphorylates K2)</text><text x=\"226\" y=\"193\" font-size=\"13\">(phosphorylates T)</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A new strain lacks receptor R (ΔR) and carries K2*. Based on the model and the data, which result is expected when this strain is grown without the signal?",
+  "choices": [
+   "No mating response, because the receptor is needed to activate K2*",
+   "No mating response, because the signal is needed to activate transcription factor T",
+   "A mating response only if the signal is added, because K2* must be phosphorylated by K1",
+   "A mating response, because K2* acts downstream of the receptor and does not require it"
+  ],
+  "answer": 3,
+  "explanation": "K2* is active without phosphorylation, and strain 4 shows it triggers the response without the signal; everything K2* needs lies downstream (transcription factor T), so loss of the receptor upstream should not matter.",
+  "passage": "In yeast, a mating signal is detected and relayed by the pathway shown in the figure. Researchers tested several strains for the mating response. Δ means that the gene for that protein has been deleted. K2* is a mutant form of kinase K2 that is always active, even when it is not phosphorylated.\n\nStrain | Signal present? | Mating response?\n1. Wild type | No | No\n2. Wild type | Yes | Yes\n3. ΔK1 | Yes | No\n4. K2* | No | Yes\n5. ΔK1 and K2* | No | Yes\n6. ΔT and K2* | No | No",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><rect x=\"40\" y=\"6\" width=\"176\" height=\"28\" fill=\"#f2f2f2\" stroke=\"#000\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Signal</text><line x1=\"128\" y1=\"34\" x2=\"128\" y2=\"47\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"48\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"67\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Receptor R</text><line x1=\"128\" y1=\"76\" x2=\"128\" y2=\"89\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"90\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"109\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">G protein</text><line x1=\"128\" y1=\"118\" x2=\"128\" y2=\"131\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"132\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"151\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Kinase K1</text><line x1=\"128\" y1=\"160\" x2=\"128\" y2=\"173\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"174\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"193\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Kinase K2</text><line x1=\"128\" y1=\"202\" x2=\"128\" y2=\"215\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"216\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Transcription factor T</text><line x1=\"128\" y1=\"244\" x2=\"128\" y2=\"257\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"258\" width=\"176\" height=\"28\" fill=\"#f2f2f2\" stroke=\"#000\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"277\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Mating genes ON</text><text x=\"226\" y=\"151\" font-size=\"13\">(phosphorylates K2)</text><text x=\"226\" y=\"193\" font-size=\"13\">(phosphorylates T)</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which comparison provides the best evidence that transcription factor T is required for K2 to trigger the mating response?",
+  "choices": [
+   "Strain 4 with strain 6",
+   "Strain 2 with strain 3",
+   "Strain 1 with strain 2",
+   "Strain 3 with strain 5"
+  ],
+  "answer": 0,
+  "explanation": "Strains 4 and 6 both have an always-active K2 and no signal; they differ only in whether T is present, and the response occurs only when T is present. The other comparisons test the signal or K1, not T.",
+  "passage": "In yeast, a mating signal is detected and relayed by the pathway shown in the figure. Researchers tested several strains for the mating response. Δ means that the gene for that protein has been deleted. K2* is a mutant form of kinase K2 that is always active, even when it is not phosphorylated.\n\nStrain | Signal present? | Mating response?\n1. Wild type | No | No\n2. Wild type | Yes | Yes\n3. ΔK1 | Yes | No\n4. K2* | No | Yes\n5. ΔK1 and K2* | No | Yes\n6. ΔT and K2* | No | No",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><rect x=\"40\" y=\"6\" width=\"176\" height=\"28\" fill=\"#f2f2f2\" stroke=\"#000\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Signal</text><line x1=\"128\" y1=\"34\" x2=\"128\" y2=\"47\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"48\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"67\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Receptor R</text><line x1=\"128\" y1=\"76\" x2=\"128\" y2=\"89\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"90\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"109\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">G protein</text><line x1=\"128\" y1=\"118\" x2=\"128\" y2=\"131\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"132\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"151\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Kinase K1</text><line x1=\"128\" y1=\"160\" x2=\"128\" y2=\"173\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"174\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"193\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Kinase K2</text><line x1=\"128\" y1=\"202\" x2=\"128\" y2=\"215\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"216\" width=\"176\" height=\"28\" fill=\"#e8ecf5\" stroke=\"#0a1f44\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Transcription factor T</text><line x1=\"128\" y1=\"244\" x2=\"128\" y2=\"257\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"40\" y=\"258\" width=\"176\" height=\"28\" fill=\"#f2f2f2\" stroke=\"#000\" stroke-width=\"2\" rx=\"6\"/><text x=\"128\" y=\"277\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Mating genes ON</text><text x=\"226\" y=\"151\" font-size=\"13\">(phosphorylates K2)</text><text x=\"226\" y=\"193\" font-size=\"13\">(phosphorylates T)</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The graphs show the blood glucose and blood insulin concentrations of a healthy person after a meal. Insulin causes body cells to take up glucose from the blood. Which statement best describes the regulation shown?",
+  "choices": [
+   "Rising blood glucose stimulates insulin release, and insulin raises blood glucose even further, an example of positive feedback.",
+   "Rising insulin causes blood glucose to rise, so insulin release must occur before the meal is digested.",
+   "Blood glucose and insulin change independently of each other, because both peak at the same time.",
+   "Rising blood glucose stimulates insulin release, and insulin lowers blood glucose back toward its normal level, an example of negative feedback."
+  ],
+  "answer": 3,
+  "explanation": "Glucose and insulin both peak at 30 minutes; as insulin acts, glucose falls back to about 90 mg/dL and insulin release then declines. A response that counteracts the original change is negative feedback.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 370\" width=\"400\" height=\"370\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"150\" x2=\"384\" y2=\"150\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"154.5\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"94.8\" x2=\"384\" y2=\"94.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"99.3\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"39.6\" x2=\"384\" y2=\"39.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"44.1\" font-size=\"13\" text-anchor=\"end\">140</text><line x1=\"62\" y1=\"12\" x2=\"62\" y2=\"150\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"150\" x2=\"384\" y2=\"150\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"161\" font-size=\"13\" text-anchor=\"middle\"></text><text x=\"16\" y=\"81\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 81)\">Glucose (mg/dL)</text><path d=\"M62,108.6 L115.7,25.8 L169.3,46.5 L223,78.2 L276.7,100.3 L330.3,108.6 L384,111.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"108.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"115.7\" cy=\"25.8\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"169.3\" cy=\"46.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"78.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"276.7\" cy=\"100.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"330.3\" cy=\"108.6\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"111.4\" r=\"4.5\" fill=\"#0a1f44\"/><g transform=\"translate(0 170)\"><line x1=\"62\" y1=\"148\" x2=\"384\" y2=\"148\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"152.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"102.7\" x2=\"384\" y2=\"102.7\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"107.2\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"57.3\" x2=\"384\" y2=\"57.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"61.8\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"12\" x2=\"384\" y2=\"12\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"16.5\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"148\" x2=\"62\" y2=\"153\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"168\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"115.7\" y1=\"148\" x2=\"115.7\" y2=\"153\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"115.7\" y=\"168\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"169.3\" y1=\"148\" x2=\"169.3\" y2=\"153\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"169.3\" y=\"168\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"223\" y1=\"148\" x2=\"223\" y2=\"153\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"168\" font-size=\"13\" text-anchor=\"middle\">90</text><line x1=\"276.7\" y1=\"148\" x2=\"276.7\" y2=\"153\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"276.7\" y=\"168\" font-size=\"13\" text-anchor=\"middle\">120</text><line x1=\"330.3\" y1=\"148\" x2=\"330.3\" y2=\"153\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"330.3\" y=\"168\" font-size=\"13\" text-anchor=\"middle\">150</text><line x1=\"384\" y1=\"148\" x2=\"384\" y2=\"153\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"168\" font-size=\"13\" text-anchor=\"middle\">180</text><line x1=\"62\" y1=\"12\" x2=\"62\" y2=\"148\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"148\" x2=\"384\" y2=\"148\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"191\" font-size=\"13\" text-anchor=\"middle\">Time after meal (min)</text><text x=\"16\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 80)\">Insulin (µU/mL)</text><path d=\"M62,129.9 L115.7,39.2 L169.3,57.3 L223,91.3 L276.7,116.3 L330.3,127.6 L384,129.9\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\"/><rect x=\"57.5\" y=\"125.4\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"111.2\" y=\"34.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"164.8\" y=\"52.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"218.5\" y=\"86.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"272.2\" y=\"111.8\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"325.8\" y=\"123.1\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"125.4\" width=\"9\" height=\"9\" fill=\"#b31942\"/></g></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Ripening fruits release ethylene gas, which stimulates ripening, and ripening fruits release more ethylene. A single ripe banana placed in a closed bag with unripe bananas causes all of them to ripen quickly. Which type of regulation does this describe?",
+  "choices": [
+   "Negative feedback, because the response reduces the production of the signal that causes it",
+   "Positive feedback, because the response increases the production of the signal that causes it",
+   "Negative feedback, because the ripe banana inhibits ripening in the unripe bananas",
+   "Positive feedback, because ethylene production stops once the fruits are ripe"
+  ],
+  "answer": 1,
+  "explanation": "Ethylene promotes ripening, which produces more ethylene, amplifying the change; this self-reinforcing loop is positive feedback and quickly spreads ripening through the bag."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Three people drank the same glucose solution after fasting. Their blood glucose and insulin levels were measured 2 hours later.\n\nPerson | Blood glucose (mg/dL) | Blood insulin (µU/mL)\nHealthy | 110 | 30\nPatient 1 | 250 | 3\nPatient 2 | 240 | 95\n\nWhich explanation is most consistent with the data for patient 2?",
+  "choices": [
+   "Patient 2's pancreas produces too little insulin in response to high blood glucose.",
+   "Patient 2's insulin causes liver cells to release more glucose into the blood.",
+   "Patient 2's target cells respond poorly to insulin, such as through a defect in the insulin receptor or its transduction pathway.",
+   "Patient 2's blood glucose is high because the patient produces too much glucagon in response to insulin."
+  ],
+  "answer": 2,
+  "explanation": "Patient 2 has high glucose despite very high insulin, so the signal is present but cells are not responding (insulin resistance). Patient 1, with high glucose and very little insulin, fits a failure to produce insulin."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When a person's body temperature rises above about 37 °C during exercise, sensors in the brain trigger sweat glands to secrete sweat. Evaporation of sweat cools the body, and sweating decreases as body temperature returns to about 37 °C. Which statement describes this process?",
+  "choices": [
+   "It is negative feedback, because the response counteracts the change in body temperature.",
+   "It is positive feedback, because the response counteracts the change in body temperature.",
+   "It is negative feedback, because the response increases the change in body temperature.",
+   "It is positive feedback, because the response increases the change in body temperature."
+  ],
+  "answer": 0,
+  "explanation": "Sweating lowers a temperature that has risen, moving it back toward the set point, and the response stops as the stimulus disappears; responses that oppose the change are negative feedback."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statement best explains why the culture produced almost no light at densities below about 3 × 10⁸ cells/mL?",
+  "choices": [
+   "At low density, the cells do not make any LuxR, so AI has nothing to bind to.",
+   "At low density, AI diffuses away from the few cells and stays below the threshold needed to activate LuxR.",
+   "At low density, AI cannot cross the cell membranes, so it remains outside the cells.",
+   "At low density, each cell makes more AI, which inhibits the light-production genes."
+  ],
+  "answer": 1,
+  "explanation": "Each cell releases AI continuously, but with few cells AI is diluted; only when many cells are present does AI accumulate above the threshold, so light output rises sharply above about 4 × 10⁸ cells/mL (quorum sensing).",
+  "passage": "The marine bacterium Vibrio fischeri produces a small signal molecule, AI, that diffuses freely across cell membranes. Inside a cell, AI binds to the receptor protein LuxR only when AI is above a threshold concentration; AI-bound LuxR activates genes for light production. The graph shows the light output of a growing culture as cell density increased.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Cell density (×10⁸ cells/mL)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Light output (% of max)</text><path d=\"M82.1,228 L102.3,228 L142.5,226.9 L182.8,225.9 L223,219.4 L263.3,168.1 L303.5,73.9 L384,24.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"82.1\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"102.3\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"226.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"182.8\" cy=\"225.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"219.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"263.3\" cy=\"168.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"73.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"24.7\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Mutant A cannot make AI but has normal LuxR. Mutant B makes AI normally but lacks LuxR. Each mutant grown alone at high density produces no light. If the two mutants are grown together in the same culture at high density, which cells would produce light?",
+  "choices": [
+   "Only mutant B cells, because they produce the AI needed for light production",
+   "Both mutant A and mutant B cells, because AI from B activates LuxR in both strains",
+   "Only mutant A cells, because they can respond to the AI produced by mutant B cells",
+   "Neither mutant, because each lacks one part of the signaling system"
+  ],
+  "answer": 2,
+  "explanation": "AI diffuses between cells, so AI made by mutant B reaches mutant A, whose LuxR can bind it and turn on the light genes. Mutant B cells, lacking LuxR, cannot respond however much AI is present.",
+  "passage": "The marine bacterium Vibrio fischeri produces a small signal molecule, AI, that diffuses freely across cell membranes. Inside a cell, AI binds to the receptor protein LuxR only when AI is above a threshold concentration; AI-bound LuxR activates genes for light production. The graph shows the light output of a growing culture as cell density increased.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"185.2\" x2=\"384\" y2=\"185.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"189.7\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"142.4\" x2=\"384\" y2=\"142.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"146.9\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"99.6\" x2=\"384\" y2=\"99.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"104.1\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"56.8\" x2=\"384\" y2=\"56.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"61.3\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"62\" y1=\"14\" x2=\"384\" y2=\"14\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"18.5\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Cell density (×10⁸ cells/mL)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Light output (% of max)</text><path d=\"M82.1,228 L102.3,228 L142.5,226.9 L182.8,225.9 L223,219.4 L263.3,168.1 L303.5,73.9 L384,24.7\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"82.1\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"102.3\" cy=\"228\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.5\" cy=\"226.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"182.8\" cy=\"225.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"219.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"263.3\" cy=\"168.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"303.5\" cy=\"73.9\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"24.7\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a developing human hand, the cells in the tissue between the future fingers receive signals that trigger apoptosis (programmed cell death). If apoptosis were blocked in this tissue, what would be the most likely result?",
+  "choices": [
+   "The fingers would fail to form, because the cells within them would die.",
+   "The cells between the fingers would divide uncontrollably and form a tumor.",
+   "The fingers would be shorter, because cells would be removed from their tips.",
+   "The tissue between the fingers would remain, producing webbed fingers."
+  ],
+  "answer": 3,
+  "explanation": "Apoptosis removes the cells between the digits during development; without it, those cells survive and the fingers remain joined by tissue."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The cells in the 12-pg bar are in which stage of the cell cycle?",
+  "choices": [
+   "G₂ or mitosis, because they have replicated their DNA but have not yet divided",
+   "G₁, because they have not yet replicated their DNA",
+   "S phase, because they are in the process of replicating their DNA",
+   "G₀, because they have permanently stopped dividing"
+  ],
+  "answer": 0,
+  "explanation": "Twice the unreplicated amount of DNA means replication (S phase) is complete; such cells are in G₂ or in mitosis before cytokinesis halves the DNA content per cell.",
+  "passage": "Cultured human cells were stained with a fluorescent dye that binds to DNA, and the DNA content of each of 10,000 cells was measured. Cells with 6 picograms (pg) of DNA have not yet replicated their DNA, and cells with 12 pg have completely replicated it. The results are shown in the histogram.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><line x1=\"66\" y1=\"224\" x2=\"386\" y2=\"224\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"228.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"66\" y1=\"182.4\" x2=\"386\" y2=\"182.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"186.9\" font-size=\"13\" text-anchor=\"end\">1,000</text><line x1=\"66\" y1=\"140.8\" x2=\"386\" y2=\"140.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"145.3\" font-size=\"13\" text-anchor=\"end\">2,000</text><line x1=\"66\" y1=\"99.2\" x2=\"386\" y2=\"99.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"103.7\" font-size=\"13\" text-anchor=\"end\">3,000</text><line x1=\"66\" y1=\"57.6\" x2=\"386\" y2=\"57.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"62.1\" font-size=\"13\" text-anchor=\"end\">4,000</text><line x1=\"66\" y1=\"16\" x2=\"386\" y2=\"16\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"20.5\" font-size=\"13\" text-anchor=\"end\">5,000</text><rect x=\"72.9\" y=\"16\" width=\"29\" height=\"208\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"88.9\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">6</text><rect x=\"118.6\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"134.6\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">7</text><rect x=\"164.3\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"180.3\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">8</text><rect x=\"210\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">9</text><rect x=\"255.7\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"271.7\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">10</text><rect x=\"301.4\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"317.4\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">11</text><rect x=\"347.1\" y=\"99.2\" width=\"29\" height=\"124.8\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"363.1\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"66\" y1=\"16\" x2=\"66\" y2=\"224\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"66\" y1=\"224\" x2=\"386\" y2=\"224\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226\" y=\"272\" font-size=\"13\" text-anchor=\"middle\">DNA content per cell (pg)</text><text x=\"16\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 120)\">Number of cells</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The cells are treated for 24 hours (longer than one complete cell cycle) with a drug that blocks the start of DNA replication but does not affect other stages. Which change in the histogram is expected?",
+  "choices": [
+   "Nearly all cells would be in the 12-pg bar, with very few at 6–11 pg.",
+   "The cells would be spread evenly between 6 pg and 12 pg.",
+   "Nearly all cells would be in the 6-pg bar, with very few at 7–12 pg.",
+   "The histogram would be unchanged, because the drug does not affect mitosis."
+  ],
+  "answer": 2,
+  "explanation": "Cells already past the start of S phase finish the cycle and divide, returning to 6 pg, but no cell can begin replication, so over a full cycle cells pile up at the G₁/S boundary with 6 pg of DNA.",
+  "passage": "Cultured human cells were stained with a fluorescent dye that binds to DNA, and the DNA content of each of 10,000 cells was measured. Cells with 6 picograms (pg) of DNA have not yet replicated their DNA, and cells with 12 pg have completely replicated it. The results are shown in the histogram.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><line x1=\"66\" y1=\"224\" x2=\"386\" y2=\"224\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"228.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"66\" y1=\"182.4\" x2=\"386\" y2=\"182.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"186.9\" font-size=\"13\" text-anchor=\"end\">1,000</text><line x1=\"66\" y1=\"140.8\" x2=\"386\" y2=\"140.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"145.3\" font-size=\"13\" text-anchor=\"end\">2,000</text><line x1=\"66\" y1=\"99.2\" x2=\"386\" y2=\"99.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"103.7\" font-size=\"13\" text-anchor=\"end\">3,000</text><line x1=\"66\" y1=\"57.6\" x2=\"386\" y2=\"57.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"62.1\" font-size=\"13\" text-anchor=\"end\">4,000</text><line x1=\"66\" y1=\"16\" x2=\"386\" y2=\"16\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"20.5\" font-size=\"13\" text-anchor=\"end\">5,000</text><rect x=\"72.9\" y=\"16\" width=\"29\" height=\"208\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"88.9\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">6</text><rect x=\"118.6\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"134.6\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">7</text><rect x=\"164.3\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"180.3\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">8</text><rect x=\"210\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">9</text><rect x=\"255.7\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"271.7\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">10</text><rect x=\"301.4\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"317.4\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">11</text><rect x=\"347.1\" y=\"99.2\" width=\"29\" height=\"124.8\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"363.1\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"66\" y1=\"16\" x2=\"66\" y2=\"224\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"66\" y1=\"224\" x2=\"386\" y2=\"224\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226\" y=\"272\" font-size=\"13\" text-anchor=\"middle\">DNA content per cell (pg)</text><text x=\"16\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 120)\">Number of cells</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Approximately what percentage of the cells were in S phase when the measurements were made?",
+  "choices": [
+   "4%",
+   "20%",
+   "30%",
+   "50%"
+  ],
+  "answer": 1,
+  "explanation": "Cells in S phase have between 6 and 12 pg of DNA: 5 bars × 400 = 2,000 of 10,000 cells, or 20%. One intermediate bar alone is 4%, and the 12-pg bar (G₂/M) is 30%.",
+  "passage": "Cultured human cells were stained with a fluorescent dye that binds to DNA, and the DNA content of each of 10,000 cells was measured. Cells with 6 picograms (pg) of DNA have not yet replicated their DNA, and cells with 12 pg have completely replicated it. The results are shown in the histogram.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><line x1=\"66\" y1=\"224\" x2=\"386\" y2=\"224\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"228.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"66\" y1=\"182.4\" x2=\"386\" y2=\"182.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"186.9\" font-size=\"13\" text-anchor=\"end\">1,000</text><line x1=\"66\" y1=\"140.8\" x2=\"386\" y2=\"140.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"145.3\" font-size=\"13\" text-anchor=\"end\">2,000</text><line x1=\"66\" y1=\"99.2\" x2=\"386\" y2=\"99.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"103.7\" font-size=\"13\" text-anchor=\"end\">3,000</text><line x1=\"66\" y1=\"57.6\" x2=\"386\" y2=\"57.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"62.1\" font-size=\"13\" text-anchor=\"end\">4,000</text><line x1=\"66\" y1=\"16\" x2=\"386\" y2=\"16\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"59\" y=\"20.5\" font-size=\"13\" text-anchor=\"end\">5,000</text><rect x=\"72.9\" y=\"16\" width=\"29\" height=\"208\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"88.9\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">6</text><rect x=\"118.6\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"134.6\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">7</text><rect x=\"164.3\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"180.3\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">8</text><rect x=\"210\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">9</text><rect x=\"255.7\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"271.7\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">10</text><rect x=\"301.4\" y=\"207.4\" width=\"29\" height=\"16.6\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"317.4\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">11</text><rect x=\"347.1\" y=\"99.2\" width=\"29\" height=\"124.8\" fill=\"#c9d3e8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"363.1\" y=\"243\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"66\" y1=\"16\" x2=\"66\" y2=\"224\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"66\" y1=\"224\" x2=\"386\" y2=\"224\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"226\" y=\"272\" font-size=\"13\" text-anchor=\"middle\">DNA content per cell (pg)</text><text x=\"16\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 120)\">Number of cells</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What is the mitotic index of the control root tip?",
+  "choices": [
+   "2%",
+   "5%",
+   "10%",
+   "90%"
+  ],
+  "answer": 2,
+  "explanation": "Cells in mitosis = 10 + 4 + 3 + 3 = 20 of 200 cells, so the mitotic index is 10%. The value 90% is the percentage in interphase.",
+  "passage": "To test whether compound X affects cell division, a student examined onion root tips that were either untreated (control) or treated with compound X. In each, 200 cells were classified by stage.\n\nStage | Control | Treated\nInterphase | 180 | 150\nProphase | 10 | 22\nMetaphase | 4 | 12\nAnaphase | 3 | 8\nTelophase | 3 | 8\nTotal | 200 | 200\n\nThe mitotic index is the percentage of cells that are in mitosis. Chi-square critical values (p = 0.05): df = 1, 3.84; df = 2, 5.99; df = 3, 7.81; df = 4, 9.49."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Assume that the control cells complete the cell cycle in 24 hours and that the fraction of cells observed in each stage is proportional to the time spent in that stage. Approximately how long does metaphase last in the control cells?",
+  "choices": [
+   "About 4.8 hours",
+   "About 10 minutes",
+   "About 29 minutes",
+   "About 48 minutes"
+  ],
+  "answer": 2,
+  "explanation": "Metaphase cells are 4/200 = 2% of the total, so metaphase lasts about 0.02 × 24 h = 0.48 h ≈ 29 minutes. Using only the 20 mitotic cells as the denominator gives 4.8 hours.",
+  "passage": "To test whether compound X affects cell division, a student examined onion root tips that were either untreated (control) or treated with compound X. In each, 200 cells were classified by stage.\n\nStage | Control | Treated\nInterphase | 180 | 150\nProphase | 10 | 22\nMetaphase | 4 | 12\nAnaphase | 3 | 8\nTelophase | 3 | 8\nTotal | 200 | 200\n\nThe mitotic index is the percentage of cells that are in mitosis. Chi-square critical values (p = 0.05): df = 1, 3.84; df = 2, 5.99; df = 3, 7.81; df = 4, 9.49."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The student uses a chi-square test with the null hypothesis that compound X has no effect, so the treated root tip is expected to have the same proportions of interphase and mitotic cells as the control. Comparing the observed numbers of interphase and mitotic cells in the treated root tip with the expected numbers, which result and conclusion are correct?",
+  "choices": [
+   "χ² = 5.0; fail to reject the null hypothesis, because χ² is less than 5.99 (df = 2).",
+   "χ² = 24; reject the null hypothesis, because χ² is greater than 3.84 (df = 1).",
+   "χ² = 50; reject the null hypothesis, because χ² is greater than 3.84 (df = 1).",
+   "χ² = 50; fail to reject the null hypothesis, because χ² is greater than 3.84 (df = 1)."
+  ],
+  "answer": 2,
+  "explanation": "Expected counts are 180 interphase and 20 mitotic; χ² = (150 − 180)²/180 + (50 − 20)²/20 = 5 + 45 = 50 with 2 − 1 = 1 degree of freedom. Because 50 > 3.84, the difference is unlikely to be due to chance and the null hypothesis is rejected. Dividing by observed instead of expected values gives 24.",
+  "passage": "To test whether compound X affects cell division, a student examined onion root tips that were either untreated (control) or treated with compound X. In each, 200 cells were classified by stage.\n\nStage | Control | Treated\nInterphase | 180 | 150\nProphase | 10 | 22\nMetaphase | 4 | 12\nAnaphase | 3 | 8\nTelophase | 3 | 8\nTotal | 200 | 200\n\nThe mitotic index is the percentage of cells that are in mitosis. Chi-square critical values (p = 0.05): df = 1, 3.84; df = 2, 5.99; df = 3, 7.81; df = 4, 9.49."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The protein p53 is activated when DNA is damaged. Active p53 halts the cell cycle at the G₁ checkpoint, allowing time for DNA repair, and triggers apoptosis if the damage cannot be repaired. Cells with a nonfunctional p53 protein are exposed to radiation that damages DNA. Which outcome is most likely?",
+  "choices": [
+   "The cells stop dividing permanently, because they cannot pass the G₁ checkpoint without p53.",
+   "The cells repair the damaged DNA faster, because p53 normally slows DNA repair.",
+   "The cells undergo apoptosis immediately, because p53 normally prevents apoptosis.",
+   "The cells continue to divide with damaged DNA, so mutations accumulate in their descendants."
+  ],
+  "answer": 3,
+  "explanation": "Without p53, damaged cells are neither halted for repair nor eliminated by apoptosis, so they pass the checkpoint and replicate damaged DNA, passing mutations on—one reason p53 loss is common in cancers."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The graph shows the amounts of cyclin and of cyclin-dependent kinase (Cdk) and the activity of MPF (a cyclin–Cdk complex) during three cell cycles; M marks the times of mitosis. Which statement best explains why MPF activity falls sharply at the end of each mitosis?",
+  "choices": [
+   "Cdk is rapidly degraded at the end of mitosis, so no MPF can form until new Cdk is made.",
+   "Cyclin is rapidly degraded, so Cdk is no longer bound to cyclin and becomes inactive, even though the amount of Cdk does not change.",
+   "Cyclin accumulates to its highest level at the end of mitosis, which inhibits Cdk activity.",
+   "MPF activity falls because the cell stops making Cdk during mitosis."
+  ],
+  "answer": 1,
+  "explanation": "The Cdk level stays constant, while cyclin builds up during interphase and drops abruptly at the end of mitosis. Cdk is active only when bound to cyclin, so destruction of cyclin switches MPF off, allowing the cell to exit mitosis.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"195\" x2=\"384\" y2=\"195\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"199.5\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"162\" x2=\"384\" y2=\"162\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"166.5\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"129\" x2=\"384\" y2=\"129\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"133.5\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"96\" x2=\"384\" y2=\"96\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"100.5\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"62\" y1=\"63\" x2=\"384\" y2=\"63\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"67.5\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"30\" x2=\"384\" y2=\"30\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"34.5\" font-size=\"13\" text-anchor=\"end\">120</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"115.7\" y1=\"228\" x2=\"115.7\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"115.7\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"169.3\" y1=\"228\" x2=\"169.3\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"169.3\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"276.7\" y1=\"228\" x2=\"276.7\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"276.7\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"330.3\" y1=\"228\" x2=\"330.3\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"330.3\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"62\" y1=\"30\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (hours)</text><text x=\"16\" y=\"129\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 129)\">Relative amount or activity</text><path d=\"M62,211.5 L153.2,63 L164,211.5 L169.3,211.5 L260.6,63 L271.3,211.5 L276.7,211.5 L367.9,63 L378.6,211.5 L384,211.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"67.4\" y=\"96\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Cyclin</text><path d=\"M62,228 L137.1,228 L153.2,63 L164,228 L169.3,228 L244.5,228 L260.6,63 L271.3,228 L276.7,228 L351.8,228 L367.9,63 L378.6,228 L384,228\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><text x=\"174.7\" y=\"43.2\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">MPF activity</text><path d=\"M62,145.5 L384,145.5\" fill=\"none\" stroke=\"#666666\" stroke-width=\"3\" stroke-dasharray=\"2 4\"/><text x=\"67.4\" y=\"135.6\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#666666\">Cdk</text><text x=\"155.9\" y=\"21.7\" font-size=\"13\" text-anchor=\"middle\">M</text><text x=\"263.3\" y=\"21.7\" font-size=\"13\" text-anchor=\"middle\">M</text><text x=\"370.6\" y=\"21.7\" font-size=\"13\" text-anchor=\"middle\">M</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In cell fusion experiments, a cell in G₁ was fused with a cell in S phase; the G₁ nucleus immediately began replicating its DNA. In other experiments, a cell in G₁ was fused with a cell in M phase; the G₁ nucleus immediately began condensing its chromatin, even though its DNA had not been replicated. Which conclusion is best supported?",
+  "choices": [
+   "Molecules in the cytoplasm of S-phase and M-phase cells can drive a nucleus into those stages of the cell cycle.",
+   "A nucleus controls its own progress through the cell cycle, independent of the cytoplasm around it.",
+   "DNA replication must be completed before chromatin can condense.",
+   "Fusion with any other cell causes a G₁ nucleus to begin dividing immediately."
+  ],
+  "answer": 0,
+  "explanation": "The G₁ nucleus adopted the activity of its partner's phase, so cytoplasmic factors (now known to be cyclin–Cdk complexes) control cell-cycle transitions. Chromatin condensed without replication, so replication is not required first."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Mutations in two genes, R and S, are studied in cultured cells. A cell with one mutant copy and one normal copy of gene R divides uncontrollably. A cell divides uncontrollably only when both copies of gene S carry loss-of-function mutations. Which interpretation is best supported?",
+  "choices": [
+   "Gene R is a tumor-suppressor gene whose protein normally restrains division, and gene S is a proto-oncogene whose mutant form is overactive.",
+   "Both genes are proto-oncogenes, because mutations in either can cause uncontrolled division.",
+   "Both genes are tumor-suppressor genes, because loss of their proteins causes uncontrolled division.",
+   "Gene R is a proto-oncogene whose mutant form is overactive, and gene S is a tumor-suppressor gene whose protein normally restrains division."
+  ],
+  "answer": 3,
+  "explanation": "One mutant allele of R is enough, consistent with a gain-of-function (oncogene) acting dominantly. For S, one normal copy still restrains division, so both must be lost—the pattern of a tumor-suppressor gene."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Colchicine binds to tubulin and prevents microtubules from forming. When onion root tips are treated with colchicine for several hours, the percentage of cells with condensed chromosomes that are not separating increases greatly. Which explanation is best supported?",
+  "choices": [
+   "Colchicine prevents DNA replication, so the cells cannot leave interphase.",
+   "Without spindle microtubules, chromosomes cannot attach and align, so a checkpoint prevents the cells from entering anaphase.",
+   "Colchicine causes the chromosomes to uncoil, so they cannot be separated.",
+   "Without microtubules, cytokinesis happens before mitosis, so chromosomes remain condensed."
+  ],
+  "answer": 1,
+  "explanation": "Chromosomes condense in prophase, but separation requires a spindle; without microtubules, kinetochores remain unattached, the spindle (M) checkpoint blocks anaphase, and cells accumulate in mitosis with condensed, unseparated chromosomes."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The body cells of a species of plant have 16 chromosomes (2n = 16). During anaphase of mitosis, after sister chromatids have separated, how many chromosomes are in one of these cells?",
+  "choices": [
+   "8",
+   "16",
+   "32",
+   "64"
+  ],
+  "answer": 2,
+  "explanation": "After S phase each of the 16 chromosomes consists of two sister chromatids; when they separate in anaphase, each chromatid counts as a chromosome, giving 32 until cytokinesis produces two cells with 16 each."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Mature nerve cells in adult humans rarely divide, and their nuclei contain the amount of DNA found in a cell that has not replicated its DNA. These cells are best described as being in",
+  "choices": [
+   "G₀, a nondividing state that cells enter from G₁",
+   "G₂, preparing to divide after DNA replication",
+   "S phase, replicating their DNA very slowly",
+   "Metaphase, waiting for the spindle to attach"
+  ],
+  "answer": 0,
+  "explanation": "Cells that stop dividing exit the cycle from G₁ into G₀, keeping unreplicated (G₁-level) DNA content; G₂ and metaphase cells would have replicated DNA."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Normal cells grown in a culture dish divide until they form a single layer covering the dish and then stop. If a strip of cells is scraped away, cells at the edge of the gap divide until the gap is filled. Cancer cells in the same conditions keep dividing and pile up in layers. Which statement best explains the behavior of the normal cells?",
+  "choices": [
+   "Normal cells divide only when they are not attached to a surface, and cancer cells require attachment.",
+   "Normal cells run out of DNA after a single layer forms, while cancer cells make extra DNA.",
+   "Scraping damages the normal cells, which then divide by meiosis to replace lost cells.",
+   "Contact with neighboring cells sends signals that inhibit division, and cancer cells do not respond to these signals."
+  ],
+  "answer": 3,
+  "explanation": "Density-dependent inhibition—cell-to-cell contact signals that stop division—explains why normal cells form a monolayer and refill a gap; cancer cells have lost this control."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Fibroblasts were grown for 48 hours with or without platelet-derived growth factor (PDGF), and the percentage of cells in each stage was determined.\n\nCondition | G₁ | S | G₂ and M\nWith PDGF | 55% | 25% | 20%\nWithout PDGF | 95% | 2% | 3%\n\nWhich conclusion is best supported?",
+  "choices": [
+   "Without PDGF, most cells stop in mitosis, so PDGF is needed to separate the chromosomes.",
+   "PDGF causes cells to leave the cell cycle and enter G₀.",
+   "PDGF has no effect on the cell cycle, because some cells were in G₁ under both conditions.",
+   "Without PDGF, most cells stop before S phase, so PDGF signaling is needed for cells to pass the G₁ checkpoint."
+  ],
+  "answer": 3,
+  "explanation": "Without the growth factor, 95% of cells were held in G₁ and very few entered S phase, so external growth signals are required to pass the G₁ checkpoint and commit to division."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "During cytokinesis in a plant cell, vesicles from the Golgi complex gather at the middle of the cell and fuse to form a cell plate, which develops into a new cell wall. In an animal cell, a ring of protein filaments pinches the cell in two. Which feature of plant cells best explains this difference?",
+  "choices": [
+   "Plant cells lack microtubules, so a spindle cannot form during mitosis.",
+   "Plant cells are surrounded by a rigid cell wall, so a new wall must be built between the daughter cells.",
+   "Plant cells have a central vacuole, which prevents the nucleus from dividing.",
+   "Plant cells have chloroplasts, which must be divided before the cell can split."
+  ],
+  "answer": 1,
+  "explanation": "A rigid wall prevents the plasma membrane from being pinched in, so plant cells divide by building a cell plate of new membrane and wall material between the daughter nuclei."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The hormone epinephrine causes liver cells to break down glycogen but causes smooth muscle cells in the walls of some blood vessels to relax. Which statement best explains how the same signal produces different responses?",
+  "choices": [
+   "The two cell types have different receptors for epinephrine and/or different proteins in their transduction pathways and responses.",
+   "Epinephrine is converted into a different hormone in the blood before it reaches the muscle cells.",
+   "Liver cells have receptors for epinephrine, while smooth muscle cells respond without receptors.",
+   "Epinephrine enters liver cells but not muscle cells, so only liver cells can change their gene expression."
+  ],
+  "answer": 0,
+  "explanation": "A cell's response depends on which receptor types and which relay and response proteins it expresses; the same ligand can thus trigger glycogen breakdown in one cell type and relaxation in another."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "At the junction between a nerve and a skeletal muscle cell, acetylcholine binds to a receptor that is also an ion channel. Binding opens the channel, allowing Na⁺ to enter the muscle cell and trigger contraction. The poison curare binds to the same receptor but does not open the channel. What is the effect of curare?",
+  "choices": [
+   "It opens the channels permanently, so the muscle stays contracted.",
+   "It allows Na⁺ to leave the muscle cell, so the muscle contracts more strongly.",
+   "It increases the amount of acetylcholine released, so the muscle contracts more often.",
+   "It prevents acetylcholine from binding, so the channels stay closed and the muscle does not contract."
+  ],
+  "answer": 3,
+  "explanation": "Curare occupies the acetylcholine-binding site without opening the ligand-gated channel, so Na⁺ cannot enter and the muscle is paralyzed."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The graph shows the response of cells to increasing concentrations of a hormone, with and without drug D. Which conclusion about drug D is best supported?",
+  "choices": [
+   "Drug D reduces the maximum response without changing the hormone concentration that gives a half-maximal response, so increasing the hormone cannot overcome it.",
+   "Drug D competes with the hormone for the receptor's binding site, because higher hormone concentrations completely overcome its effect.",
+   "Drug D increases the cells' sensitivity to the hormone, because the response begins at a lower hormone concentration.",
+   "Drug D has no effect at high hormone concentrations, because both curves reach the same maximum."
+  ],
+  "answer": 0,
+  "explanation": "With drug D, the response levels off at about 50% even at 1,000 nM hormone, while both curves reach half of their own maximum at about 10 nM. A competitive blocker would be overcome by high hormone concentrations; this drug instead acts in a way that extra hormone cannot reverse (for example, inactivating receptors or a downstream step).",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"189.1\" x2=\"384\" y2=\"189.1\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"193.6\" font-size=\"13\" text-anchor=\"end\">20</text><line x1=\"62\" y1=\"150.2\" x2=\"384\" y2=\"150.2\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"154.7\" font-size=\"13\" text-anchor=\"end\">40</text><line x1=\"62\" y1=\"111.3\" x2=\"384\" y2=\"111.3\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"115.8\" font-size=\"13\" text-anchor=\"end\">60</text><line x1=\"62\" y1=\"72.4\" x2=\"384\" y2=\"72.4\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"76.9\" font-size=\"13\" text-anchor=\"end\">80</text><line x1=\"62\" y1=\"33.5\" x2=\"384\" y2=\"33.5\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"38\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1</text><line x1=\"169.3\" y1=\"228\" x2=\"169.3\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"169.3\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"276.7\" y1=\"228\" x2=\"276.7\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"276.7\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">100</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">1000</text><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Hormone concentration (nM, log scale)</text><text x=\"16\" y=\"121\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 121)\">Response (% of max)</text><path d=\"M62,210.3 L115.7,181.3 L169.3,130.7 L223,80.2 L276.7,51.1 L330.3,39.4 L384,35.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><circle cx=\"62\" cy=\"210.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"115.7\" cy=\"181.3\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"169.3\" cy=\"130.7\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"223\" cy=\"80.2\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"276.7\" cy=\"51.1\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"330.3\" cy=\"39.4\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"384\" cy=\"35.4\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"228.4\" y=\"33.5\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#0a1f44\">Hormone alone</text><path d=\"M62,219.2 L115.7,204.6 L169.3,179.4 L223,154.1 L276.7,139.6 L330.3,133.7 L384,131.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><rect x=\"57.5\" y=\"214.7\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"111.2\" y=\"200.1\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"164.8\" y=\"174.9\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"218.5\" y=\"149.6\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"272.2\" y=\"135.1\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"325.8\" y=\"129.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><rect x=\"379.5\" y=\"127.2\" width=\"9\" height=\"9\" fill=\"#b31942\"/><text x=\"265.9\" y=\"169.6\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#b31942\">Hormone + drug D</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The hypothalamus releases TRH, which stimulates the pituitary gland to release TSH; TSH stimulates the thyroid gland to release the hormone T₄. High levels of T₄ inhibit the release of both TRH and TSH. A patient has a thyroid tumor that secretes large amounts of T₄ regardless of TSH levels. Which pattern of blood hormone levels is expected?",
+  "choices": [
+   "T₄ high and TSH high",
+   "T₄ high and TSH low",
+   "T₄ low and TSH high",
+   "T₄ low and TSH low"
+  ],
+  "answer": 1,
+  "explanation": "The tumor makes T₄ independently, so T₄ is high; through negative feedback, the high T₄ suppresses TRH and TSH release, so TSH is low. High TSH with high T₄ would point to a pituitary problem instead."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Radioactive thymidine, a nucleoside used only in making DNA, is added for 20 minutes to a culture of cells that are dividing at different times. The cells are then washed and examined immediately. Which cells will contain radioactive nuclei?",
+  "choices": [
+   "Only cells that were in S phase during the 20 minutes, because thymidine is incorporated into newly synthesized DNA",
+   "Only cells that were in mitosis during the 20 minutes, because thymidine binds to condensed chromosomes",
+   "All cells, because every cell continuously replaces its DNA",
+   "Only cells in G₁, because thymidine is stored there until DNA replication begins"
+  ],
+  "answer": 0,
+  "explanation": "Thymidine is built into DNA only as DNA is replicated, so a short pulse labels only cells in S phase at that time; other cells contain no new DNA."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Cells in a growing population were exposed to radioactive thymidine for a brief pulse, then washed and placed in unlabeled medium. Samples were taken every hour. Labeled cells in mitosis first appeared 4 hours after the pulse. Which conclusion is best supported?",
+  "choices": [
+   "The S phase lasts about 4 hours, because labeled cells first appeared in mitosis 4 hours after the pulse.",
+   "The G₂ phase lasts about 4 hours, because cells that had just finished S phase took that long to reach mitosis.",
+   "The G₁ phase lasts about 4 hours, because cells must pass through G₁ before mitosis.",
+   "Mitosis lasts about 4 hours, because labeled cells were seen in mitosis after 4 hours."
+  ],
+  "answer": 1,
+  "explanation": "The first labeled mitoses come from cells that were at the very end of S phase during the pulse; the delay before they reach mitosis equals the length of G₂. G₁ follows mitosis and is not crossed on the way from S to M."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The graph shows the amount of DNA per cell during one cell cycle of a eukaryotic cell. Which labeled segment represents S phase?",
+  "choices": [
+   "I",
+   "II",
+   "III",
+   "IV"
+  ],
+  "answer": 1,
+  "explanation": "In S phase, DNA is replicated, so the DNA content per cell rises gradually from 1 to 2. It stays at 2 through G₂ and mitosis and is halved when the cell divides.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" width=\"400\" height=\"280\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"232.5\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"144.8\" x2=\"384\" y2=\"144.8\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"149.3\" font-size=\"13\" text-anchor=\"end\">1</text><line x1=\"62\" y1=\"61.6\" x2=\"384\" y2=\"61.6\" stroke=\"#e6e6e6\" stroke-width=\"2\"/><text x=\"55\" y=\"66.1\" font-size=\"13\" text-anchor=\"end\">2</text><line x1=\"62\" y1=\"228\" x2=\"62\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"142.5\" y1=\"228\" x2=\"142.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"223\" y1=\"228\" x2=\"223\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"303.5\" y1=\"228\" x2=\"303.5\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"303.5\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">18</text><line x1=\"384\" y1=\"228\" x2=\"384\" y2=\"233\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"384\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">24</text><line x1=\"62\" y1=\"20\" x2=\"62\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"62\" y1=\"228\" x2=\"384\" y2=\"228\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"223\" y=\"271\" font-size=\"13\" text-anchor=\"middle\">Time (hours)</text><text x=\"16\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 124)\">DNA per cell (relative)</text><path d=\"M62,144.8 L142.5,144.8 L249.8,61.6 L316.9,61.6 L317.1,144.8 L384,144.8\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"102.3\" y=\"132.3\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">I</text><text x=\"185.4\" y=\"94.9\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">II</text><text x=\"283.4\" y=\"49.1\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">III</text><text x=\"350.5\" y=\"132.3\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">IV</text></svg>"
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When the skin is cut, cells near the wound divide by mitosis to replace lost cells. Compared with the parent cell, each daughter cell produced by this division has",
+  "choices": [
+   "half the number of chromosomes and half of the genetic information",
+   "the same number of chromosomes but a new combination of genetic information",
+   "twice the number of chromosomes and twice the genetic information",
+   "the same number of chromosomes and the same genetic information"
+  ],
+  "answer": 3,
+  "explanation": "Mitosis distributes identical copies of each replicated chromosome to the two daughter cells, so they are genetically identical to the parent—what is needed for growth and tissue repair."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "During anaphase, researchers used a laser to bleach a narrow band across the kinetochore microtubules between a chromosome and the spindle pole. As the chromosome moved toward the pole, the bleached band stayed at the same distance from the pole, while the distance between the chromosome and the band decreased. Which conclusion is best supported?",
+  "choices": [
+   "The microtubules shorten by losing tubulin subunits at their pole ends, pulling the chromosome along with them.",
+   "The microtubules lengthen as the chromosome moves, pushing the chromosome toward the pole.",
+   "The microtubules shorten by losing tubulin subunits at their kinetochore ends as the chromosome moves toward the pole.",
+   "The chromosome moves toward the pole by the action of the cleavage furrow, independent of the microtubules."
+  ],
+  "answer": 2,
+  "explanation": "If subunits were lost at the pole, the bleached band would move toward the pole with the chromosome. Instead, the band stayed fixed relative to the pole while the chromosome approached it, so microtubules disassembled at the kinetochore end as the chromosome moved."
+ },
+ {
+  "exam_type": "AP_BIO",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In liver cells, epinephrine binding to its receptor raises cAMP levels, which leads to glycogen breakdown. Researchers treated liver cells that lack the epinephrine receptor with a form of cAMP that can cross the plasma membrane. Glycogen breakdown occurred. Which conclusion is best supported?",
+  "choices": [
+   "cAMP binds to the epinephrine receptor and activates it, even in cells that lack the receptor.",
+   "Glycogen breakdown does not require a signal transduction pathway in liver cells.",
+   "cAMP acts after the receptor in the pathway, and the components downstream of cAMP are functional in these cells.",
+   "The cells must have made new epinephrine receptors in response to cAMP."
+  ],
+  "answer": 2,
+  "explanation": "Supplying the second messenger directly bypassed the missing receptor and still produced the response, showing that cAMP is downstream of reception and that the rest of the pathway works."
  }
 ]
