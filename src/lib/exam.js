@@ -174,6 +174,11 @@ EXAMS.STAR = {
     { key: 'math', name: 'Star Math', n: 24, minutes: 25 },
   ],
 };
+// Star Reading and Star Math are also sold on their own: same question bank as STAR (`bank`), one section each.
+EXAMS.STARR = { title: 'Star Reading 스타일 진단평가', adaptive: true, growth: 'star', bank: 'STAR', sections: [EXAMS.STAR.sections[0]] };
+EXAMS.STARM = { title: 'Star Math 스타일 진단평가', adaptive: true, growth: 'star', bank: 'STAR', sections: [EXAMS.STAR.sections[1]] };
+/** exam_type whose questions an exam draws on (STARR / STARM share STAR's bank). */
+export const bankOf = (t) => EXAMS[t]?.bank || t;
 EXAMS.IREADY = {
   title: 'i-Ready 스타일 진단평가', adaptive: true, growth: 'iready',
   sections: [
@@ -226,13 +231,14 @@ EXAMS.WIDA.levels = [L('g1', 'Grade 1', '1학년', 1, 2), L('g23', 'Grades 2–3
 
 const GRADE_LEVELS = (g) => L(g === 0 ? 'k' : `g${g}`, g === 0 ? 'Kindergarten' : `Grade ${g}`, g === 0 ? '유치원(K)' : `${g}학년`, ...MAPW[g]);
 EXAMS.STAR.levels = MAPW.map((_, g) => GRADE_LEVELS(g));
+EXAMS.STARR.levels = EXAMS.STAR.levels; EXAMS.STARM.levels = EXAMS.STAR.levels;
 EXAMS.IREADY.levels = MAPW.map((_, g) => GRADE_LEVELS(g));
 EXAMS.TOSEL.levels = [L('ps', 'Pre-Starter', '초등 1–2학년', 1, 2, { cap: 6 }), L('st', 'Starter', '초등 3–4학년', 2, 3, { cap: 6 }), L('ba', 'Basic', '초등 5–6학년', 3, 4, { cap: 6 }), L('ju', 'Junior', '중학생', 4, 5, { cap: 6 }), L('hj', 'High Junior', '고등학생', 5, 6, { cap: 6 })];
 EXAMS.KHIST.levels = [L('basic', '기본 (4–6급)', '초등 고학년–중학생', 1, 2, { cap: 2, grades3: ['4급', '5급', '6급'] }), L('adv', '심화 (1–3급)', '고등학생–성인', 3, 4, { cap: 4, grades3: ['1급', '2급', '3급'] })];
 EXAMS.AMC8.levels = [L('std', 'AMC 8', '8학년 이하', 1, 3, { cap: 3 })];
 EXAMS.AMC10.levels = [L('std', 'AMC 10', '10학년 이하', 1, 3, { cap: 3 })];
 EXAMS.KANGAROO.levels = [['12', 'Levels 1–2', '1–2학년'], ['34', 'Levels 3–4', '3–4학년'], ['56', 'Levels 5–6', '5–6학년'], ['78', 'Levels 7–8', '7–8학년'], ['910', 'Levels 9–10', '9–10학년'], ['1112', 'Levels 11–12', '11–12학년']]
-  .map(([k, name, grades], i) => L(`l${k}`, name, grades, 3 * i + 1, 3 * i + 3, { cap: 3 * i + 3, floor: 3 * i + 1 }));
+  .map(([k, name, grades], i) => L(`l${k}`, name, grades, 3 * i + 1, 3 * i + 3, { cap: 3 * i + 3, floor: 3 * i + 1 })); // KANGAROO_30: grades 5+ will sit 30 (add n: { math: 30 }) once the supplement banks are verified
 EXAMS.SKKU.levels = ['초1', '초2', '초3', '초4', '초5', '초6', '중1', '중2', '중3']
   .map((g, i) => L(`g${i + 1}`, `${g} 성대경시`, g.startsWith('초') ? `초등 ${g.slice(1)}학년` : `중학교 ${g.slice(1)}학년`, 3 * i + 1, 3 * i + 3, { cap: 3 * i + 3, floor: 3 * i + 1 }));
 EXAMS.NNAT.levels = [L('ab', 'Level A–B', '유치원–1학년', 1, 2), L('cd', 'Level C–D', '2–5학년', 2, 3), L('ef', 'Level E–F', '6–9학년', 3, 4), L('g', 'Level G', '10–12학년', 4, 5)];
@@ -251,7 +257,7 @@ export function levelForGrade(examType, grade) {
   if (!lv.length || !grade) return null;
   const g = /^\s*(k|kg|kinder(garten)?|유치원)\b/i.test(grade) ? 0 : parseInt(String(grade).replace(/[^0-9]/g, ''), 10);
   if (Number.isNaN(g)) return null;
-  if (examType === 'MAP' || examType === 'STAR' || examType === 'IREADY') return g === 0 ? 'k' : `g${Math.min(12, Math.max(1, g))}`;
+  if (['MAP', 'STAR', 'STARR', 'STARM', 'IREADY'].includes(examType)) return g === 0 ? 'k' : `g${Math.min(12, Math.max(1, g))}`;
   if (EXAMS[examType]?.category === 'kr' && lv[0].age) { // "9세" → age 9; "초3"/"3학년"/"G3" → age grade+7 (Korean school age)
     const age = /세/.test(grade) ? g : g === 0 ? 7 : g + 7;
     const ok = lv.find((l) => l.age === age) || (age < lv[0].age ? lv[0] : lv[lv.length - 1]);
@@ -327,8 +333,10 @@ export function pickGrouped(pool, target, lo, hi) {
   return ids;
 }
 
-export function sectionTarget(examType, si, bankSize) {
-  return Math.min(EXAMS[examType].sections[si].n, bankSize);
+/** Questions in a section for this level (a level may override the exam's default, e.g. Kangaroo grades 5+ sit 30). */
+export const secN = (sec, lv) => lv?.n?.[sec.key] ?? sec.n;
+export function sectionTarget(examType, si, bankSize, lv = null) {
+  return Math.min(secN(EXAMS[examType].sections[si], lv), bankSize);
 }
 
 export function adaptDifficulty(diff, correct, lo = 1, hi = 5) {

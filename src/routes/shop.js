@@ -12,7 +12,7 @@ import { sendMail, mailBankOrder } from '../lib/email.js';
 import { operatorAlert, maskTail } from '../lib/notify.js';
 import { manualSettings } from '../lib/sections.js';
 
-import { EXAMS } from '../lib/exam.js';
+import { EXAMS, bankOf } from '../lib/exam.js';
 const app = new Hono();
 
 // Per-isolate caches for values that change rarely (saves a D1 round trip on every page load).
@@ -24,7 +24,7 @@ export async function readyExams(env) {
   const rows = (await env.DB.prepare(`SELECT exam_type, section, difficulty d, COUNT(*) n FROM questions WHERE active=1 GROUP BY exam_type, section, difficulty`).all()).results;
   const have = new Map(rows.map((r) => [`${r.exam_type}|${r.section}|${r.d}`, r.n]));
   const inBand = (t, sec, lo, hi) => { let n = 0; for (let d = lo; d <= hi; d++) n += have.get(`${t}|${sec}|${d}`) || 0; return n; };
-  const v = new Set(Object.entries(EXAMS).filter(([t, ex]) => (ex.levels?.length ? ex.levels : [{ dmin: 1, dmax: 6 }]).every((lv) => ex.sections.filter((x) => !x.manual).every((x) => inBand(t, x.key, lv.dmin, lv.dmax) >= x.n))).map(([t]) => t));
+  const v = new Set(Object.entries(EXAMS).filter(([t, ex]) => (ex.levels?.length ? ex.levels : [{ dmin: 1, dmax: 6 }]).every((lv) => ex.sections.filter((x) => !x.manual).every((x) => inBand(bankOf(t), x.key, lv.dmin, lv.dmax) >= (lv.n?.[x.key] ?? x.n)))).map(([t]) => t));
   readyCache = { at: Date.now(), v }; return v;
 }
 async function siteNotice(env) {

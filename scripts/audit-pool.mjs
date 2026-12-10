@@ -1,7 +1,7 @@
 // Question-pool depth: for every exam / level / section, how many complete NON-REPEATING tests the paid pool supports.
 // (passage sections are counted in passages: a test uses whole passages.) Usage: node scripts/audit-pool.mjs [--all]
 import fs from 'node:fs';
-import { EXAMS, levelBank } from '../src/lib/exam.js';
+import { EXAMS, levelBank, secN } from '../src/lib/exam.js';
 const seed = JSON.parse(fs.readFileSync(new URL('../public/_seed/seed.json', import.meta.url)));
 const Q = seed.questions.map(([id, exam, section, kind, difficulty, passage]) => ({ id, exam, section, kind, difficulty, pk: passage ? passage.slice(0, 160) : null }))
   .filter((q) => !/[08]$/.test(q.id));
@@ -12,12 +12,12 @@ for (const [exam, ex] of Object.entries(EXAMS)) {
     for (const sec of ex.sections) {
       if (sec.manual) continue;
       const bank = Q.filter((q) => q.exam === exam && q.section === sec.key);
-      const { pool, lo, hi } = levelBank(bank, lv, sec.n);
+      const { pool, lo, hi } = levelBank(bank, lv, secN(sec, lv)); const N = secN(sec, lv);
       const passages = new Set(pool.map((q) => q.pk).filter(Boolean)).size, grouped = pool.filter((q) => q.pk).length * 2 > pool.length;
       let tests;
-      if (ex.adaptive) tests = Math.floor(pool.length / sec.n); // adaptive: ~n served per section from the level band
-      else if (grouped) { const perTest = Math.max(1, Math.round(sec.n / (pool.filter((q) => q.pk).length / passages))); tests = Math.floor(passages / perTest); }
-      else tests = Math.floor(pool.length / sec.n);
+      if (ex.adaptive) tests = Math.floor(pool.length / N); // adaptive: ~n served per section from the level band
+      else if (grouped) { const perTest = Math.max(1, Math.round(N / (pool.filter((q) => q.pk).length / passages))); tests = Math.floor(passages / perTest); }
+      else tests = Math.floor(pool.length / N);
       worst = Math.min(worst, tests);
       detail.push(`${sec.key} ${pool.length}q${grouped ? `/${passages}p` : ''} d${lo}-${hi}${lo !== lv.dmin || hi !== lv.dmax ? '*' : ''} →${tests}`);
     }

@@ -1,6 +1,6 @@
 // Public endpoints: exam structure (for the info pages) and a free 5-question sample test (no login).
 import { Hono } from 'hono';
-import { EXAMS } from '../lib/exam.js';
+import { EXAMS, bankOf } from '../lib/exam.js';
 import { buildReport } from './exams.js';
 import { sha256hex, now } from '../lib/util.js';
 import { clientIp, rateLimited, tooMany, audit } from '../lib/security.js';
@@ -13,7 +13,7 @@ const app = new Hono();
 app.get('/exam-info', async (c) => { const ready = await readyExams(c.env); return c.json({
   exams: Object.entries(EXAMS).filter(([type]) => ready.has(type)).map(([type, e]) => ({
     type, title: e.title, adaptive: !!e.adaptive, category: e.category || 'us', levels: e.levels || [],
-    sections: e.sections.map((s) => ({ key: s.key, name: s.name, n: s.n, minutes: s.minutes, manual: !!s.manual })),
+    sections: e.sections.map((s) => ({ key: s.key, name: s.name, n: s.n, nMax: Math.max(s.n, ...(e.levels || []).map((l) => l.n?.[s.key] || 0)), minutes: s.minutes, manual: !!s.manual })),
   })),
 }); });
 
@@ -27,7 +27,7 @@ app.get('/sample/:exam', async (c) => {
   if (!EXAMS[exam] || !(await readyExams(c.env)).has(exam)) return c.json({ error: 'unknown exam' }, 404);
   const secs = EXAMS[exam].sections.filter((s) => !s.manual).map((s) => s.key);
   const { results } = await c.env.DB.prepare(
-    `SELECT * FROM questions WHERE exam_type=? AND kind='mcq' AND active=1 AND substr(id,-1) IN ('0','8') AND section IN (${secs.map(() => '?').join(',')}) ORDER BY RANDOM() LIMIT 400`).bind(exam, ...secs).all();
+    `SELECT * FROM questions WHERE exam_type=? AND kind='mcq' AND active=1 AND substr(id,-1) IN ('0','8') AND section IN (${secs.map(() => '?').join(',')}) ORDER BY RANDOM() LIMIT 400`).bind(bankOf(exam), ...secs).all();
   const picked = [], used = new Set();
   for (const d of [1, 2, 3, 4, 5]) { // difficulty ramp, spread across sections
     const cands = results.filter((q) => q.difficulty === d && !used.has(q.id)).sort((a, b) => Number(picked.some((p) => p.section === a.section)) - Number(picked.some((p) => p.section === b.section)));

@@ -3,7 +3,7 @@ import { uid, now, bufToB64, numEqual, randomToken, sha256hex } from '../lib/uti
 import { requireUser, accountGate } from '../lib/auth.js';
 import { HTTPException } from 'hono/http-exception';
 import { manualSettings, skipKeys } from '../lib/sections.js';
-import { EXAMS, GRACE_MS, sectionPos, initialState, pickNext, pickGrouped, sectionTarget, adaptDifficulty, scoreAttempt, getLevel, levelBank, levelForGrade } from '../lib/exam.js';
+import { EXAMS, GRACE_MS, sectionPos, initialState, pickNext, pickGrouped, sectionTarget, secN, bankOf, adaptDifficulty, scoreAttempt, getLevel, levelBank, levelForGrade } from '../lib/exam.js';
 import { sendMail, mailReport } from '../lib/email.js';
 import { audit, logEvent } from '../lib/security.js';
 import { alimtalk, phoneFor } from '../lib/notify.js';
@@ -29,9 +29,9 @@ const publicQ = (q, aud = null) => ({
 async function levelReady(env, examType) {
   const ex = EXAMS[examType];
   if (ex.category !== 'kr') return null;
-  const { results } = await env.DB.prepare(`SELECT section, difficulty, COUNT(*) n FROM questions WHERE exam_type=? AND active=1 AND substr(id,-1) NOT IN ('0','8') GROUP BY section, difficulty`).bind(examType).all();
+  const { results } = await env.DB.prepare(`SELECT section, difficulty, COUNT(*) n FROM questions WHERE exam_type=? AND active=1 AND substr(id,-1) NOT IN ('0','8') GROUP BY section, difficulty`).bind(bankOf(examType)).all();
   const have = (sec, d) => results.find((r) => r.section === sec && r.difficulty === d)?.n || 0;
-  return Object.fromEntries(ex.levels.map((l) => [l.key, ex.sections.every((sec) => have(sec.key, l.dmin) >= (sec.manual ? 1 : sec.n))]));
+  return Object.fromEntries(ex.levels.map((l) => [l.key, ex.sections.every((sec) => have(sec.key, l.dmin) >= (sec.manual ? 1 : secN(sec, l)))]));
 }
 app.get('/exams', async (c) => c.json({
   exams: await Promise.all(Object.entries(EXAMS).map(async ([k, e]) => { const skip = skipKeys(k, await manualSettings(c.env)); const ready = await levelReady(c.env, k); return { type: k, title: e.title, category: e.category || 'us', sections: e.sections.map((x) => (skip.includes(x.key) ? { ...x, off: true } : x)), levels: (e.levels || []).map((l) => (ready ? { ...l, ready: ready[l.key] } : l)), suggested: levelForGrade(k, c.get('user')?.grade) }; })),
@@ -183,10 +183,10 @@ async function ensureCurrent(env, a, st) {
     if (now() > st.deadline + GRACE_MS) { nextSection(a, st); continue; }
     if (!st.current) {
       const { results: bank } = await env.DB.prepare(
-        `SELECT id,difficulty FROM questions WHERE exam_type=? AND section=? AND active=1 AND substr(id,-1) NOT IN ('0','8')`).bind(a.exam_type, sec.key).all(); // '0' = free-sample pool
+        `SELECT id,difficulty FROM questions WHERE exam_type=? AND section=? AND active=1 AND substr(id,-1) NOT IN ('0','8')`).bind(bankOf(a.exam_type), sec.key).all(); // '0' = free-sample pool
       const lv = getLevel(a.exam_type, st.level);
-      const { pool, lo, hi } = levelBank(bank, lv, sec.n);
-      const target = sectionTarget(a.exam_type, st.si, pool.length);
+      const { pool, lo, hi } = levelBank(bank, lv, secN(sec, lv));
+      const target = sectionTarget(a.exam_type, st.si, pool.length, lv);
       st.target = target; st.lo = lo; st.hi = hi;
       if (st.qi >= target) { nextSection(a, st); continue; }
       const seen = await seenIds(env, a, sec.key), fresh = pool.filter((q) => !seen.has(q.id));
@@ -211,10 +211,10 @@ async function seenIds(env, a, section) {
 }
 async function buildSectionSet(env, a, st) {
   const sec = EXAMS[a.exam_type].sections[st.si];
-  const { results: bank } = await env.DB.prepare(`SELECT id,difficulty,substr(passage,1,160) AS pk${sec.parts ? ',stem' : ''} FROM questions WHERE exam_type=? AND section=? AND active=1 AND substr(id,-1) NOT IN ('0','8')`).bind(a.exam_type, sec.key).all(); // '0'/'8' = free-sample pool
+  const { results: bank } = await env.DB.prepare(`SELECT id,difficulty,substr(passage,1,160) AS pk${sec.parts ? ',stem' : ''} FROM questions WHERE exam_type=? AND section=? AND active=1 AND substr(id,-1) NOT IN ('0','8')`).bind(bankOf(a.exam_type), sec.key).all(); // '0'/'8' = free-sample pool
   const lv = getLevel(a.exam_type, st.level);
-  const { pool, lo, hi } = levelBank(bank, lv, sec.n);
-  const target = sectionTarget(a.exam_type, st.si, pool.length);
+  const { pool, lo, hi } = levelBank(bank, lv, secN(sec, lv));
+  const target = sectionTarget(a.exam_type, st.si, pool.length, lv);
   let ids = [];
   const seen = await seenIds(env, a, sec.key);
   const pick = (from, want) => { // reading / listening: whole passages, kept together; otherwise spread over the difficulty band

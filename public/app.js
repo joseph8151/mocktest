@@ -184,7 +184,11 @@ Object.assign(EXAM_META, {
     points: ['패턴 완성·유추·계열·공간 시각화 4가지 유형', '언어 없이 도형만으로 푸는 문항 (모두 그림)', 'NAI(평균 100)와 백분위 추정'] },
   OLSAT: { name: 'OLSAT', ico: 'O', accent: 'var(--olsat)', sub: '영재 선발 · Verbal / Nonverbal',
     points: ['언어 이해·언어 추론, 도형·수량 추론', '레벨 A–G 학년별 난이도', 'SAI(평균 100)와 백분위 추정'] },
-  STAR: { name: 'Star', ico: '★', accent: 'var(--star)', sub: '적응형 진단 · Star Reading / Star Math',
+  STARR: { name: 'Star Reading', ico: '★R', accent: 'var(--star)', sub: '적응형 진단 · Star Reading 단독',
+    points: ['정답이면 어려워지는 적응형 출제', 'Scaled Score · 학년 환산(GE) · 백분위(PR)', '읽기 영역만 따로 응시'] },
+  STARM: { name: 'Star Math', ico: '★M', accent: 'var(--star)', sub: '적응형 진단 · Star Math 단독',
+    points: ['정답이면 어려워지는 적응형 출제', 'Scaled Score · 학년 환산(GE) · 백분위(PR)', '수학 영역만 따로 응시'] },
+  STAR: { name: 'Star Reading + Math', ico: '★', accent: 'var(--star)', sub: '적응형 진단 · Reading·Math 세트',
     points: ['정답이면 어려워지는 적응형 출제', 'Scaled Score · 학년 환산(GE) · 백분위(PR)', '미국 학교 정기 진단평가 대비'] },
   IREADY: { name: 'i-Ready', ico: 'i', accent: 'var(--iready)', sub: '적응형 진단 · Reading / Math',
     points: ['정답이면 어려워지는 적응형 출제', 'Scale Score와 학년 대비 배치 수준(Placement)', '파닉스부터 고등 수준 독해·수학까지'] },
@@ -201,7 +205,7 @@ const FAQ = [
   ['WIDA 쓰기·말하기 결과는 언제 나오나요?', '교사가 채점을 마치면 이메일로 알려드리고, 리포트에 종합 레벨이 표시됩니다.'],
   ['환불이 가능한가요?', '결제 후 7일 이내 미사용 이용권은 전액 환불됩니다. “내 시험 > 결제 내역”에서 환불을 요청하세요.'],
 ];
-const EXAM_TAGS = { MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'], TOSEL: ['Pre-Starter', 'Starter', 'Basic', 'Junior', 'High Junior'], KHIST: ['기본 4–6급', '심화 1–3급'], AMC8: ['8학년 이하', '25문항'], AMC10: ['10학년 이하', '25문항'], KANGAROO: ['Levels 1–2', '3–4', '5–6', '7–8', '9–10', '11–12'], SKKU: ['초1', '초2', '초3', '초4', '초5', '초6', '중1', '중2', '중3'], NNAT: ['Level A–B', 'C–D', 'E–F', 'G'], OLSAT: ['Level A–B', 'C–D', 'E–F', 'G'], STAR: ['K–G12', '학년별 13단계'], IREADY: ['K–G12', '학년별 13단계'], HSPT: ['8학년', '5개 영역'], ACT: ['10–12학년', 'Composite 1–36'] };
+const EXAM_TAGS = { MAP: ['K–G12', '학년별 13단계'], CAT4: ['Level A', 'B/C', 'D', 'E–G'], COGAT: ['L7–8', 'L9–11', 'L12–14', 'L15–18'], SCAT: ['Elementary', 'Intermediate', 'Advanced'], SSAT: ['Elementary', 'Middle', 'Upper'], ISEE: ['Lower', 'Middle', 'Upper'], SAT: ['PSAT 8/9', 'PSAT 10', 'SAT'], KR_ENG: ['9세 SR3.5', '10세 SR4.5', '11세 SR5.5', '12세 SR6.5'], KR_KOR: ['7세', '8세', '9세', '10세', '11세', '12세'], KR_MATH: ['7세', '8세', '9세', '10세', '11세', '12세'], TOEFLJ: ['Primary 1', 'Primary 2', 'Junior'], TOEICB: ['Listening & Reading', 'CEFR Pre-A1–B1'], WIDA: ['G1', 'G2–3', 'G4–5', 'G6–8', 'G9–12'], TOSEL: ['Pre-Starter', 'Starter', 'Basic', 'Junior', 'High Junior'], KHIST: ['기본 4–6급', '심화 1–3급'], AMC8: ['8학년 이하', '25문항'], AMC10: ['10학년 이하', '25문항'], KANGAROO: ['Levels 1–2', '3–4', '5–6', '7–8', '9–10', '11–12'], SKKU: ['초1', '초2', '초3', '초4', '초5', '초6', '중1', '중2', '중3'], NNAT: ['Level A–B', 'C–D', 'E–F', 'G'], OLSAT: ['Level A–B', 'C–D', 'E–F', 'G'], STAR: ['K–G12', 'Reading + Math'], STARR: ['K–G12', 'Reading'], STARM: ['K–G12', 'Math'], IREADY: ['K–G12', '학년별 13단계'], HSPT: ['8학년', '5개 영역'], ACT: ['10–12학년', 'Composite 1–36'] };
 // Extra words people type when looking for a test (Korean spellings, publishers, purposes).
 const EXAM_ALIASES = {
   MAP: '맵 맵테스트 nwea growth 미국 학교 학년 적응형 국제학교', CAT4: '캣포 캣4 cat 인지능력 영국 국제학교 gl', COGAT: '코그앳 코갯 영재 인지능력 gifted',
@@ -209,7 +213,7 @@ const EXAM_ALIASES = {
   SAT: '에스에이티 sat psat 피샛 대학 입시 칼리지보드', TOEFLJ: '토플 토플주니어 토플프라이머리 primary 프라이머리 ets 영어', TOEICB: '토익 토익브릿지 브릿지 bridge ets 영어',
   WIDA: '위다 와이다 access ell esl 영어능력 국제학교', KR_ENG: '영어 레테 레벨테스트 학원 리딩 sr 어학원', KR_KOR: '국어 문해력 레테 레벨테스트 독해 어휘', KR_MATH: '수학 사고력 레테 레벨테스트 경시',
   TOSEL: '토셀 tosel 국제토셀 영어 인증 초등 중등', KHIST: '한국사 한능검 한국사능력검정 역사 급수 자격증', AMC8: 'amc amc8 수학경시 경시대회 maa 올림피아드', AMC10: 'amc amc10 수학경시 경시대회 maa aime 올림피아드', KANGAROO: '캥거루 매스캥거루 수학캥거루 math kangaroo 국제 수학경시 경시대회', SKKU: '성대경시 성대 경시 성균관대 수학경시 학력경시 경시대회 초등 중등',
-  NNAT: '엔냇 nnat 나글리에리 naglieri 영재 비언어 gifted', OLSAT: '올샛 olsat 오티스 otis 영재 gifted', STAR: '스타 star renaissance 르네상스 진단 미국 학교 리딩 수학', IREADY: '아이레디 아이레디 iready curriculum 진단 미국 학교',
+  NNAT: '엔냇 nnat 나글리에리 naglieri 영재 비언어 gifted', OLSAT: '올샛 olsat 오티스 otis 영재 gifted', STAR: '스타 star renaissance 르네상스 진단 미국 학교 리딩 수학 세트', STARR: '스타 리딩 star reading renaissance 르네상스 진단 읽기', STARM: '스타 매스 star math renaissance 르네상스 진단 수학', IREADY: '아이레디 아이레디 iready curriculum 진단 미국 학교',
   HSPT: 'hspt 가톨릭 사립고 고등학교 입시', ACT: '에이씨티 act 대학 입시 칼리지',
 };
 const norm = (x) => String(x).toLowerCase().replace(/[\s·\-–/&()]+/g, '');
@@ -614,6 +618,10 @@ const EXAM_INFO = {
     tips: ['가로줄과 세로줄 규칙을 각각 따로 확인하세요.', '모양·색·방향·개수 중 무엇이 바뀌는지 하나씩 점검하세요.', '보기를 모두 대입해 보고 규칙에 어긋나는 것부터 지우세요.', '한 문제에 1분 이상 쓰지 마세요.'] },
   OLSAT: { about: 'Pearson의 Otis-Lennon School Ability Test 형식입니다. 언어(Verbal)와 비언어(Nonverbal) 영역에서 추론 능력을 측정하며 영재 프로그램 선발에 널리 쓰입니다.', who: '미국 영재 프로그램 선발·사립학교 지원 학생(K~12)', score: '영역별·전체 SAI(School Ability Index, 평균 100·표준편차 16)와 백분위로 보고합니다.',
     tips: ['유추 문제는 두 단어(도형)의 관계를 문장으로 말해 보세요.', '수 계열은 차이 → 비율 → 두 칸 건너뛰기 순서로 규칙을 찾으세요.', '분류 문제는 "나머지 셋의 공통점"을 먼저 찾으세요.', '모르는 문제는 표시하고 넘어갔다가 돌아오세요.'] },
+  STARR: { about: 'Renaissance의 Star Reading 형식 적응형 진단평가(읽기 단독)입니다. 정답이면 더 어려운 문제, 오답이면 더 쉬운 문제가 나옵니다.', who: '미국 학교에서 Star Reading을 보는 K–12 학생, 국제학교 학생', score: 'Scaled Score, 학년 환산 점수(GE), 백분위(PR)를 추정합니다.',
+    tips: ['빈칸 문항은 문장 전체 뜻이 통하는 단어를 고르세요.', '한 문항에 오래 머물지 마세요. 난이도는 정답률로 조정됩니다.', '모르는 문제는 찍지 말고 가장 그럴듯한 답을 고르세요. 무작위로 찍으면 점수가 크게 낮아집니다.', '반복 응시해 GE 변화를 보세요.'] },
+  STARM: { about: 'Renaissance의 Star Math 형식 적응형 진단평가(수학 단독)입니다. 정답이면 더 어려운 문제, 오답이면 더 쉬운 문제가 나옵니다.', who: '미국 학교에서 Star Math를 보는 K–12 학생, 국제학교 학생', score: 'Scaled Score, 학년 환산 점수(GE), 백분위(PR)를 추정합니다.',
+    tips: ['수학은 단위와 질문(무엇을 구하는지)을 꼭 다시 확인하세요.', '한 문항에 오래 머물지 마세요. 난이도는 정답률로 조정됩니다.', '모르는 문제는 찍지 말고 가장 그럴듯한 답을 고르세요. 무작위로 찍으면 점수가 크게 낮아집니다.', '반복 응시해 GE 변화를 보세요.'] },
   STAR: { about: 'Renaissance의 Star Reading·Star Math 형식의 적응형 진단평가입니다. 정답이면 더 어려운 문제, 오답이면 더 쉬운 문제가 나옵니다.', who: '미국 학교에서 Star 진단을 보는 K–12 학생, 국제학교 학생', score: '영역별 Scaled Score, 학년 환산 점수(GE), 백분위(PR)를 추정합니다.',
     tips: ['빈칸 문항은 문장 전체 뜻이 통하는 단어를 고르세요.', '한 문항에 오래 머물지 마세요. 난이도는 정답률로 조정됩니다.', '수학은 단위와 질문(무엇을 구하는지)을 꼭 다시 확인하세요.', '같은 영역을 반복 응시해 GE 변화를 보세요.'] },
   IREADY: { about: 'Curriculum Associates의 i-Ready Diagnostic 형식의 적응형 진단평가입니다. 파닉스부터 고등 수준 독해, 수와 연산부터 대수·기하까지 학년을 넘나들며 수준을 찾습니다.', who: '미국 학교에서 i-Ready 진단을 보는 K–12 학생, 국제학교 학생', score: '영역별 Scale Score(100–800)와 학년 대비 배치 수준(On grade level, 1 grade below …)을 추정합니다.',
@@ -635,6 +643,8 @@ const SCORE_HELP = {
   NNAT: 'NAI 100이 평균(표준편차 15)입니다. 영재 프로그램은 보통 백분위 95~98 이상을 기준으로 봅니다.',
   OLSAT: 'SAI 100이 평균(표준편차 16)입니다. 영재 프로그램은 보통 백분위 95~98 이상을 기준으로 봅니다.',
   STAR: 'Scaled Score와 GE(학년 환산)를 함께 보세요. GE 4.5는 4학년 5개월 수준이라는 뜻입니다.',
+  STARR: 'Scaled Score와 GE(학년 환산)를 함께 보세요. GE 4.5는 4학년 5개월 수준이라는 뜻입니다.',
+  STARM: 'Scaled Score와 GE(학년 환산)를 함께 보세요. GE 4.5는 4학년 5개월 수준이라는 뜻입니다.',
   IREADY: 'Scale Score와 배치 수준(Placement)을 함께 보세요. 같은 영역을 반복 응시해 변화를 확인하세요.',
   HSPT: '영역별 200–800 점수입니다. 500이 평균이며 종합 점수는 영역 평균입니다.',
   ACT: '영역별 1–36점이며 Composite는 English·Math·Reading 평균입니다. Science는 STEM 점수에 반영됩니다.',
@@ -897,12 +907,12 @@ async function pageInfo(type) {
   const e0 = exams.find((x) => x.type === type);
   if (!e0) return mount(h('div', { class: 'card' }, h('h2', {}, `${meta.name} 문제은행을 준비하고 있습니다.`), h('p', { class: 'muted' }, '검수가 끝나는 대로 응시할 수 있도록 열어 드릴게요.')));
   const e = { ...e0, sections: e0.sections.filter((x) => !x.manual || (x.key === 'speaking' ? speakingOn() : essayOn())) }, mine = products.filter((p) => p.exam_type === type && p.id !== 'p-test');
-  const totalMin = e.sections.reduce((a, s) => a + s.minutes, 0), totalQ = e.sections.reduce((a, s) => a + s.n, 0);
+  const totalMin = e.sections.reduce((a, s) => a + s.minutes, 0), totalQ = e.sections.reduce((a, s) => a + s.n, 0), totalMax = e.sections.reduce((a, s) => a + (s.nMax || s.n), 0);
   mount(
     h('div', { class: 'kicker' }, 'Test guide'), h('h1', { style: 'font-family:var(--serif);font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.05em;margin:6px 0 10px' }, meta.name),
     h('p', { class: 'lead muted', style: 'max-width:42em' }, inf.about),
-    h('div', { class: 'stats', style: 'margin:22px 0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))' }, [['총 문항', `${totalQ}`], ['총 시간', `${totalMin}분`], ['영역', `${e.sections.length}개`], ['출제 방식', e.adaptive ? '적응형' : '고정형']].map(([l, v]) => h('div', { class: 'stat' }, h('div', { class: 'muted small' }, l), h('b', {}, v)))),
-    h('div', { class: 'card' }, h('h3', {}, '시험 구성'), h('table', {}, h('tr', {}, ['영역', '문항', '시간', '채점'].map((x) => h('th', {}, x))), e.sections.filter((s) => !s.off).map((s) => h('tr', {}, h('td', {}, s.name), h('td', {}, s.n), h('td', {}, `${s.minutes}분`), h('td', {}, s.manual ? '교사 채점' : '자동 채점'))))),
+    h('div', { class: 'stats', style: 'margin:22px 0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))' }, [['총 문항', totalMax > totalQ ? `${totalQ}–${totalMax}` : `${totalQ}`], ['총 시간', `${totalMin}분`], ['영역', `${e.sections.length}개`], ['출제 방식', e.adaptive ? '적응형' : '고정형']].map(([l, v]) => h('div', { class: 'stat' }, h('div', { class: 'muted small' }, l), h('b', {}, v)))),
+    h('div', { class: 'card' }, h('h3', {}, '시험 구성'), h('table', {}, h('tr', {}, ['영역', '문항', '시간', '채점'].map((x) => h('th', {}, x))), e.sections.filter((s) => !s.off).map((s) => h('tr', {}, h('td', {}, s.name), h('td', {}, s.nMax > s.n ? `${s.n}–${s.nMax}` : s.n), h('td', {}, `${s.minutes}분`), h('td', {}, s.manual ? '교사 채점' : '자동 채점'))))),
     e.levels.length > 1 ? h('div', { class: 'card' }, h('h3', {}, '레벨 · 학년'), h('p', { class: 'muted small' }, '응시할 때 레벨을 고를 수 있습니다. 레벨에 따라 출제 난이도 구간(1~5)과 점수 척도가 달라집니다.'), h('table', {}, h('tr', {}, ['레벨', '대상', '난이도 구간', '점수 척도'].map((x) => h('th', {}, x))), e.levels.map((l) => h('tr', {}, h('td', {}, h('b', {}, l.name)), h('td', {}, l.grades), h('td', {}, `${l.dmin}–${l.dmax}`), h('td', {}, l.scaled ? `영역별 ${l.scaled.min}–${l.scaled.max}` : '공통'))))) : null,
     h('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fit,minmax(300px,1fr))' },
       h('div', { class: 'card' }, h('div', { class: 'kicker' }, 'Who takes it'), h('p', {}, inf.who)),
@@ -1306,7 +1316,7 @@ function renderReport(r, id) {
     }
     return h('div', { class: 'ring' }, svg, h('div', { class: 'c' }, h('b', {}, big), h('span', {}, small)));
   };
-  const accent = { MAP: 'var(--map)', CAT4: 'var(--cat4)', WIDA: 'var(--wida)', SCAT: 'var(--scat)', SSAT: 'var(--ssat)', ISEE: 'var(--isee)', COGAT: 'var(--cogat)', SAT: 'var(--sat)', TOEFLJ: 'var(--toeflj)', TOEICB: 'var(--toeicb)', TOSEL: 'var(--tosel)', KHIST: 'var(--khist)', AMC8: 'var(--amc)', AMC10: 'var(--amc)', KANGAROO: 'var(--kangaroo)', SKKU: 'var(--skku)', NNAT: 'var(--nnat)', OLSAT: 'var(--olsat)', STAR: 'var(--star)', IREADY: 'var(--iready)', HSPT: 'var(--hspt)', ACT: 'var(--act)' }[t];
+  const accent = { MAP: 'var(--map)', CAT4: 'var(--cat4)', WIDA: 'var(--wida)', SCAT: 'var(--scat)', SSAT: 'var(--ssat)', ISEE: 'var(--isee)', COGAT: 'var(--cogat)', SAT: 'var(--sat)', TOEFLJ: 'var(--toeflj)', TOEICB: 'var(--toeicb)', TOSEL: 'var(--tosel)', KHIST: 'var(--khist)', AMC8: 'var(--amc)', AMC10: 'var(--amc)', KANGAROO: 'var(--kangaroo)', SKKU: 'var(--skku)', NNAT: 'var(--nnat)', OLSAT: 'var(--olsat)', STAR: 'var(--star)', STARR: 'var(--star)', STARM: 'var(--star)', IREADY: 'var(--iready)', HSPT: 'var(--hspt)', ACT: 'var(--act)' }[t];
   // Each section arrives formatted the way the real test reports it (main value, sub line, optional chip).
   const cards = Object.entries(sc.sections).map(([key, s]) => h('div', { class: 'ring-card' }, h('div', { class: 'muted small' }, s.name),
     ring(s.ring ?? s.pct ?? 0, s.main ?? '–', '', accent),

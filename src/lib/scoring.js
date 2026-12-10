@@ -20,11 +20,15 @@ const MAP_NORMS = {
   math: { mean: [151, 168, 182, 194, 205, 214, 219, 224, 229, 231, 233, 235, 237], sd: [12, 13, 13, 13, 14, 15, 16, 17, 18, 18, 19, 19, 19] },
 };
 const ITEM_RIT = [0, 150, 170, 190, 210, 230]; // difficulty 1..5 -> item RIT
-function rasch(items, prior, sdPrior = 18) { // posterior mode with a normal prior (handles all-right / all-wrong)
+function rasch(items, prior, sdPrior = 18, guess = 0.25) { // posterior mode with a normal prior (handles all-right / all-wrong)
+  // Guessing correction: with 4 choices a blind guesser still gets ~25% right, which a plain Rasch model reads as real ability
+  // (and the level window keeps items from dropping low enough to expose it). The total score is the Rasch sufficient
+  // statistic, so we fit on the guess-corrected count (right − guess·n)/(1 − guess): chance-level answering → near-zero mastery.
+  const n = items.length, right = items.reduce((m, x) => m + (x.correct ? 1 : 0), 0), eff = Math.max(0, (right - guess * n) / (1 - guess));
   let th = prior;
   for (let it = 0; it < 80; it++) {
-    let g = -(th - prior) / (sdPrior * sdPrior), h = -1 / (sdPrior * sdPrior);
-    for (const x of items) { const p = 1 / (1 + Math.exp(-(th - ITEM_RIT[x.difficulty]) / 10)); g += ((x.correct ? 1 : 0) - p) / 10; h -= (p * (1 - p)) / 100; }
+    let g = -(th - prior) / (sdPrior * sdPrior) + eff / 10, h = -1 / (sdPrior * sdPrior);
+    for (const x of items) { const p = 1 / (1 + Math.exp(-(th - ITEM_RIT[x.difficulty]) / 10)); g -= p / 10; h -= (p * (1 - p)) / 100; }
     const step = clamp(g / h, -8, 8); th -= step; if (Math.abs(step) < 0.01) break; // damped: an undamped Newton step overshoots when every item has the same difficulty
   }
   let info = 1 / (sdPrior * sdPrior); for (const x of items) { const p = 1 / (1 + Math.exp(-(th - ITEM_RIT[x.difficulty]) / 10)); info += (p * (1 - p)) / 100; }

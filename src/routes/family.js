@@ -4,7 +4,7 @@ import { uid, now, randomToken, numEqual } from '../lib/util.js';
 import { requireUser, createSession, accountGate, hashPassword, verifyPassword } from '../lib/auth.js';
 import { audit, rateLimited, tooMany, clientIp } from '../lib/security.js';
 import { operatorAlert } from '../lib/notify.js';
-import { EXAMS } from '../lib/exam.js';
+import { EXAMS, bankOf } from '../lib/exam.js';
 import { giftCode } from '../lib/payments.js';
 
 const app = new Hono();
@@ -200,7 +200,7 @@ app.get('/practice/questions', async (c) => {
   if (await rateLimited(c.env, `practice|${c.get('user').id}`, 60, 3600000)) return tooMany(c, '연습 세트는 1시간에 60번까지 받을 수 있습니다.');
   const d = Math.max(0, Math.min(5, +diff || 0));
   const { results } = await db(c).prepare(`SELECT id,section,kind,difficulty,passage,stem,image_svg,choices FROM questions
-    WHERE exam_type=? AND section=? AND active=1 AND kind IN ('mcq','num') AND (?3=0 OR difficulty=?3) ORDER BY RANDOM() LIMIT 10`).bind(exam, section, d).all();
+    WHERE exam_type=? AND section=? AND active=1 AND kind IN ('mcq','num') AND (?3=0 OR difficulty=?3) ORDER BY RANDOM() LIMIT 10`).bind(bankOf(exam), section, d).all();
   return c.json({ questions: results.map((q) => ({ ...q, choices: q.kind === 'num' ? null : JSON.parse(q.choices) })) });
 });
 app.post('/practice/check', async (c) => {
