@@ -1,0 +1,641 @@
+[
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "Which positive number x satisfies x² = 2024 · 2026 + 1?",
+    "choices": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "answer": 2,
+    "explanation": "2024 · 2026 = (2025 − 1)(2025 + 1) = 2025² − 1, so x² = 2025² and x = 2025."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "How many of the whole numbers from 1 to 100 can be written as the sum of four consecutive positive whole numbers?",
+    "choices": [
+      "20",
+      "21",
+      "22",
+      "23",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "Such a sum is a + (a + 1) + (a + 2) + (a + 3) = 4a + 6 with a ≥ 1, i.e. one of 10, 14, 18, …, 98. These are (98 − 10)/4 + 1 = 23 numbers."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "A square of side 6 and a square of side 4 overlap. One corner of the small square lies exactly at the centre of the large square, as shown. What is the area of the shaded overlap?",
+    "choices": [
+      "9",
+      "10",
+      "12",
+      "16",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "Extend the two sides of the small square through the centre: they cut the large square into four pieces that are congruent (a quarter turn about the centre maps each onto the next). The overlap is one of them, so its area is 36/4 = 9, whatever the angle.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 310\" width=\"300\" height=\"310\" font-family=\"sans-serif\"><polygon points=\"34,286 226,286 226,94 34,94\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"130,190 226,145.2 226,94 85.2,94\" fill=\"#b31942\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"2\"/><polygon points=\"130,190 246,135.9 191.9,19.9 75.9,74\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"34,286 226,286 226,94 34,94\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"190\" r=\"3.5\" fill=\"#111\"/><text x=\"130\" y=\"302\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">6</text><text x=\"223.9\" y=\"54.4\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">4</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "Lily writes all the whole numbers from 1 to 2026 on the board. How many of the numbers she writes have an odd number of digits?",
+    "choices": [
+      "900",
+      "909",
+      "990",
+      "1000",
+      "1017"
+    ],
+    "answer": 1,
+    "explanation": "Only one-digit and three-digit numbers have an odd number of digits (no number up to 2026 has five). There are 9 + 900 = 909 of them."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "In a box, 60% of the marbles are red. After 30 red marbles are taken out, only 20% of the marbles left in the box are red. How many marbles were in the box at the start?",
+    "choices": [
+      "36",
+      "45",
+      "50",
+      "60",
+      "90"
+    ],
+    "answer": 3,
+    "explanation": "The non-red marbles do not change: they are 40% of the starting number and 80% of the final number. So the box shrank from N to N/2 marbles; the 30 removed marbles are half of N, and N = 60."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "In a 100 m race, Ann finishes 10 m ahead of Ben, and Ben finishes 10 m ahead of Cy. Everybody runs at a constant speed. How many metres is Cy behind when Ann finishes?",
+    "choices": [
+      "10",
+      "15",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": 4,
+    "explanation": "Ben runs 90 m while Ann runs 100 m, and Cy runs 90% of what Ben runs. So when Ann finishes, Cy has run 90% of 90 m = 81 m and is 19 m behind."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "Sam writes the numbers 1, 11, 111, 1111, …, the last one consisting of 2026 ones. How many of the numbers he writes are divisible by 3?",
+    "choices": [
+      "674",
+      "675",
+      "676",
+      "1012",
+      "1013"
+    ],
+    "answer": 1,
+    "explanation": "A number made of k ones has digit sum k, so it is divisible by 3 exactly when k is. There are 675 multiples of 3 from 1 to 2026 (as 3 · 675 = 2025)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "Each card has a letter on one side and a whole number on the other. Four cards lie on a table showing A, K, 4 and 7. Which cards must be turned over to check the rule \"Every card with a vowel on one side has an even number on the other side\"?",
+    "choices": [
+      "only A",
+      "A and 4",
+      "A and 7",
+      "A, 4 and 7",
+      "all four cards"
+    ],
+    "answer": 2,
+    "explanation": "The rule is broken only by a card with a vowel and an odd number. Such a card could be hiding behind A or behind 7, but not behind K (a consonant) or 4 (an even number), so exactly A and 7 must be turned."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "Four points are marked on a line and three points are marked on a second line parallel to it, as shown. How many triangles have all three of their corners among these seven points?",
+    "choices": [
+      "18",
+      "21",
+      "24",
+      "28",
+      "30"
+    ],
+    "answer": 4,
+    "explanation": "A triangle needs two points on one line and one on the other: C(4,2) · 3 + C(3,2) · 4 = 18 + 12 = 30. (Equivalently, C(7,3) = 35 minus the 4 + 1 collinear triples.)",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\" font-family=\"sans-serif\"><line x1=\"15\" y1=\"115\" x2=\"305\" y2=\"115\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"15\" y1=\"35\" x2=\"305\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"115\" r=\"6\" fill=\"#b31942\"/><circle cx=\"123\" cy=\"115\" r=\"6\" fill=\"#b31942\"/><circle cx=\"196\" cy=\"115\" r=\"6\" fill=\"#b31942\"/><circle cx=\"269\" cy=\"115\" r=\"6\" fill=\"#b31942\"/><circle cx=\"86.5\" cy=\"35\" r=\"6\" fill=\"#b31942\"/><circle cx=\"159.5\" cy=\"35\" r=\"6\" fill=\"#b31942\"/><circle cx=\"232.5\" cy=\"35\" r=\"6\" fill=\"#b31942\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "Thirty numbers are written in a row. Any three neighbouring numbers add up to 20. The 1st number is 3 and the 8th number is 9. What is the 30th number?",
+    "choices": [
+      "8",
+      "9",
+      "11",
+      "12",
+      "17"
+    ],
+    "answer": 0,
+    "explanation": "Comparing two overlapping triples shows that each number equals the number three places further on, so the row repeats with period 3. The 8th number sits in the 2nd position of a block and the 30th in the 3rd, so the 30th is 20 − 3 − 9 = 8."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "One angle of an isosceles triangle is 40°. What is the sum of all the possible values of the largest angle of the triangle?",
+    "choices": [
+      "100°",
+      "140°",
+      "170°",
+      "180°",
+      "210°"
+    ],
+    "answer": 2,
+    "explanation": "Either 40° is one of the two equal angles, giving 40°, 40°, 100°, or it is the third angle, giving 40°, 70°, 70°. The largest angle is 100° or 70°, and 100° + 70° = 170°."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "Two different cards are drawn at random from five cards numbered 1, 2, 3, 4 and 5. What is the probability that one of the two numbers drawn divides the other?",
+    "choices": [
+      "2/5",
+      "1/2",
+      "3/5",
+      "7/10",
+      "4/5"
+    ],
+    "answer": 1,
+    "explanation": "Of the 10 equally likely pairs, five work: 1 with each of 2, 3, 4, 5, and the pair 2, 4. The probability is 5/10 = 1/2."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "Ten numbers have an average of 10. The first number is increased by 1, the second by 2, the third by 3, and so on, until the tenth number, which is increased by 10. What is the average of the ten new numbers?",
+    "choices": [
+      "15.5",
+      "16",
+      "20",
+      "55",
+      "65"
+    ],
+    "answer": 0,
+    "explanation": "The total grows from 100 by 1 + 2 + … + 10 = 55 to 155, so the new average is 155/10 = 15.5."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 13,
+    "stem": "A rope lies tightly around the equator of a perfectly round planet as large as the Earth. The rope is made 6.28 m longer and then lifted so that it is the same height above the ground everywhere. Roughly how high above the ground is it?",
+    "choices": [
+      "less than 1 mm",
+      "about 1 cm",
+      "about 10 cm",
+      "about 1 m",
+      "about 100 m"
+    ],
+    "answer": 3,
+    "explanation": "A circle of radius r has length 2πr, so increasing the radius by h adds exactly 2πh to the length, no matter how big the circle is. From 2πh = 6.28 m we get h ≈ 1 m."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "The numbers 1, 2, 3, …, 10 are split into two groups, and the numbers in each group are multiplied together. What is the smallest possible value of the larger of the two products?",
+    "choices": [
+      "1680",
+      "1800",
+      "1890",
+      "1920",
+      "2016"
+    ],
+    "answer": 3,
+    "explanation": "The two products multiply to 10! = 3 628 800, so the larger one is at least √3 628 800 ≈ 1905; no divisor of 10! lies between 1905 and 1920. And 1920 works: 2 · 4 · 5 · 6 · 8 = 1920 and 1 · 3 · 7 · 9 · 10 = 1890."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "Four circles of radius 1 lie inside a square. Each circle touches two sides of the square and two of the other circles. A fifth, smaller circle in the middle touches all four circles, as shown. What is the radius of the small circle?",
+    "choices": [
+      "1/3",
+      "√2 − 1",
+      "1/2",
+      "2 − √2",
+      "√3 − 1"
+    ],
+    "answer": 1,
+    "explanation": "The centre of a big circle and the centre of the square are √2 apart (a diagonal of a 1 × 1 square). This distance equals 1 + r, so r = √2 − 1.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 260\" width=\"260\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"30,30 230,30 230,230 30,230\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"80\" r=\"50\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"80\" r=\"50\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"180\" r=\"50\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"180\" r=\"50\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"130\" r=\"20.7\" fill=\"#b31942\" fill-opacity=\"0.25\" stroke=\"#111\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "For how many integers n is the number |n² − 8n + 12| a prime number?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "n² − 8n + 12 = (n − 2)(n − 6), and a product of two integers can only be ± a prime if one factor is ±1. That gives n = 1, 3, 5, 7, with values 5, 3, 3, 5, all prime: 4 integers."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "In how many different ways can the eight letters of the word KANGAROO be arranged in a row so that the two letters O stand next to each other?",
+    "choices": [
+      "630",
+      "840",
+      "1260",
+      "2520",
+      "5040"
+    ],
+    "answer": 3,
+    "explanation": "Glue the two O’s into one block; then we arrange 7 objects K, A, N, G, A, R, OO, in which the two A’s are alike. That gives 7!/2 = 2520 arrangements."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "A parabola y = ax² + bx + c passes through the points (−1, 0), (5, 0) and (0, 10). What is the largest value of y on this parabola?",
+    "choices": [
+      "18",
+      "20",
+      "24",
+      "25",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "The parabola is y = a(x + 1)(x − 5), and x = 0 gives −5a = 10, so a = −2. The top is midway between the roots, at x = 2: y = −2 · 3 · (−3) = 18."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "A point P is chosen at random inside the square ABCD. What is the probability that the angle APB is obtuse?",
+    "choices": [
+      "1/4",
+      "π/8",
+      "1/2",
+      "3/4",
+      "π/4"
+    ],
+    "answer": 1,
+    "explanation": "Angle APB is obtuse exactly when P lies inside the circle with diameter AB. Inside the square this is a half-disc of radius 1/2 (taking side 1), with area π/8, which is the probability."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "The points A, B, C, D, E lie on a circle in this order and divide it into five arcs AB, BC, CD, DE, EA whose lengths are in the ratio 1 : 2 : 3 : 4 : 5, as shown. What is the size of the largest angle of the pentagon ABCDE?",
+    "choices": [
+      "108°",
+      "120°",
+      "126°",
+      "135°",
+      "144°"
+    ],
+    "answer": 4,
+    "explanation": "The arcs measure 24°, 48°, 72°, 96°, 120°. An angle of the pentagon is half of the arc opposite to it, i.e. half of 360° minus its two neighbouring arcs; this is largest at B, whose neighbouring arcs are the two smallest: (360° − 72°)/2 = 144°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\" width=\"300\" height=\"280\" font-family=\"sans-serif\"><circle cx=\"150\" cy=\"140\" r=\"110\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"130.9,31.7 176.6,33.3 247.1,88.4 229.1,216.4 65.7,210.7\" fill=\"#0a1f44\" fill-opacity=\"0.12\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"130.9\" cy=\"31.7\" r=\"4\" fill=\"#111\"/><text x=\"127.9\" y=\"14.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><circle cx=\"176.6\" cy=\"33.3\" r=\"4\" fill=\"#111\"/><text x=\"180.7\" y=\"16.8\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><circle cx=\"247.1\" cy=\"88.4\" r=\"4\" fill=\"#111\"/><text x=\"262.1\" y=\"80.4\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><circle cx=\"229.1\" cy=\"216.4\" r=\"4\" fill=\"#111\"/><text x=\"241.4\" y=\"228.2\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text><circle cx=\"65.7\" cy=\"210.7\" r=\"4\" fill=\"#111\"/><text x=\"52.7\" y=\"221.6\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">E</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "The number 2026 is written as a sum of different positive whole numbers. At most how many numbers can there be in such a sum?",
+    "choices": [
+      "62",
+      "63",
+      "64",
+      "1012",
+      "1013"
+    ],
+    "answer": 1,
+    "explanation": "k different positive numbers add up to at least 1 + 2 + … + k = k(k + 1)/2, and 64 · 65/2 = 2080 > 2026. With 63 numbers it works: 1 + 2 + … + 62 + 73 = 1953 + 73 = 2026."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "An ant wants to walk along all 12 edges of a cube with edge length 1. It may start and finish at any corners and may walk along an edge more than once. What is the length of the shortest such walk?",
+    "choices": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "answer": 4,
+    "explanation": "Each corner other than the start and the end is entered as often as it is left, so an even number of edge-walks meet it; with 3 edges at every corner, one of its edges must be walked twice. These 6 corners need at least 3 repeated edges, so the walk has length at least 12 + 3 = 15, and a walk of length 15 exists."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "How many different planes pass through at least three of the eight vertices of a cube?",
+    "choices": [
+      "14",
+      "16",
+      "18",
+      "20",
+      "26"
+    ],
+    "answer": 3,
+    "explanation": "Each such plane contains 4 vertices (the 6 faces and the 6 rectangles through two opposite edges) or exactly 3 (the 8 corner-cut triangles). Check: the 56 triples split as 12 · 4 + 8 = 56. So there are 6 + 6 + 8 = 20 planes."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "A sequence starts with 1, and each next term is the previous term plus the sum of its digits: 1, 2, 4, 8, 16, 23, 28, 38, …. How many of the first 100 terms are divisible by 3?",
+    "choices": [
+      "0",
+      "1",
+      "33",
+      "34",
+      "50"
+    ],
+    "answer": 0,
+    "explanation": "A number and its digit sum leave the same remainder r on division by 3, so the next term leaves remainder 2r. Starting from r = 1 the remainders alternate 1, 2, 1, 2, … and never become 0."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "Which of these triangles has the same area as the triangle with side lengths 5, 5 and 6?",
+    "choices": [
+      "sides 3, 4, 5",
+      "sides 4, 4, 6",
+      "sides 4, 5, 6",
+      "sides 6, 6, 6",
+      "sides 5, 5, 8"
+    ],
+    "answer": 4,
+    "explanation": "The 5-5-6 triangle consists of two 3-4-5 right triangles glued along the side 4, with area 12. Gluing the same two triangles along the side 3 gives the 5-5-8 triangle, also of area 12; the other areas are 6, about 7.9, about 9.9 and about 15.6."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "The figure shows the six vertices and the centre of a regular hexagon. How many equilateral triangles have all three of their vertices among these seven points?",
+    "choices": [
+      "8",
+      "10",
+      "12",
+      "14",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "The distances between the points are 1, √3 and 2 (side 1). Side 1 gives the 6 small triangles around the centre, side √3 gives the 2 triangles on alternate vertices, and side 2 gives none: 8 in total.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 240\" width=\"280\" height=\"240\" font-family=\"sans-serif\"><polygon points=\"230,120 185,42.1 95,42.1 50,120 95,197.9 185,197.9\" fill=\"none\" stroke=\"#999\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"120\" r=\"7\" fill=\"#b31942\"/><circle cx=\"230\" cy=\"120\" r=\"7\" fill=\"#b31942\"/><circle cx=\"185\" cy=\"42.1\" r=\"7\" fill=\"#b31942\"/><circle cx=\"95\" cy=\"42.1\" r=\"7\" fill=\"#b31942\"/><circle cx=\"50\" cy=\"120\" r=\"7\" fill=\"#b31942\"/><circle cx=\"95\" cy=\"197.9\" r=\"7\" fill=\"#b31942\"/><circle cx=\"185\" cy=\"197.9\" r=\"7\" fill=\"#b31942\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 14,
+    "stem": "What is the sum of all positive divisors of 2026 (including 1 and 2026)?",
+    "choices": [
+      "2027",
+      "3039",
+      "3042",
+      "4052",
+      "6078"
+    ],
+    "answer": 2,
+    "explanation": "2026 = 2 · 1013 and 1013 is prime (it has no prime factor up to 31). So the divisors are 1, 2, 1013, 2026, with sum 3 · 1014 = 3042."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "For how many integers n with 1 ≤ n ≤ 2026 does ⌊n/2⌋ + ⌊n/3⌋ + ⌊n/6⌋ = n hold? (⌊x⌋ is the largest integer not greater than x.)",
+    "choices": [
+      "336",
+      "337",
+      "338",
+      "675",
+      "1013"
+    ],
+    "answer": 1,
+    "explanation": "Since n/2 + n/3 + n/6 = n exactly and each ⌊·⌋ can only make a term smaller, equality needs every fraction to be a whole number, i.e. 6 divides n. There are ⌊2026/6⌋ = 337 such n."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "In a right-angled triangle, the altitude and the median drawn from the vertex of the right angle make an angle of 20° with each other. What is the size of the smallest angle of the triangle?",
+    "choices": [
+      "25°",
+      "30°",
+      "35°",
+      "40°",
+      "45°"
+    ],
+    "answer": 2,
+    "explanation": "Let the right angle be at C and the acute angles be α < β at A and B. The median CM is half the hypotenuse, so MC = MA and CM makes the angle α with CA, while the altitude makes the angle 90° − α = β with CA. So β − α = 20°, and with α + β = 90° the smallest angle is α = 35°."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "A fair die is rolled four times. What is the probability that each number rolled is at least as large as the number before it?",
+    "choices": [
+      "1/36",
+      "1/24",
+      "5/72",
+      "7/72",
+      "1/6"
+    ],
+    "answer": 3,
+    "explanation": "A non-decreasing sequence of four rolls is the same as choosing 4 values from 1–6 with repetition allowed, which can be done in C(9, 4) = 126 ways. The probability is 126/1296 = 7/72."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "A robot travels along the lines of the grid shown from A to B. Each step goes one unit right, up or down (never left), and the robot never visits the same point twice. How many different routes are possible?",
+    "choices": [
+      "27",
+      "48",
+      "64",
+      "81",
+      "256"
+    ],
+    "answer": 2,
+    "explanation": "On each of the first three vertical lines the robot simply moves up or down to some height and then steps right; the route is fixed by the three heights at which it steps right, each one of 4. On the last line it must go straight up to B, so there are 4³ = 64 routes.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" height=\"280\" font-family=\"sans-serif\"><line x1=\"50\" y1=\"240\" x2=\"50\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"50\" y1=\"240\" x2=\"260\" y2=\"240\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"120\" y1=\"240\" x2=\"120\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"50\" y1=\"170\" x2=\"260\" y2=\"170\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"190\" y1=\"240\" x2=\"190\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"50\" y1=\"100\" x2=\"260\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"260\" y1=\"240\" x2=\"260\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"50\" y1=\"30\" x2=\"260\" y2=\"30\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"240\" r=\"6\" fill=\"#b31942\"/><circle cx=\"260\" cy=\"30\" r=\"6\" fill=\"#b31942\"/><text x=\"32\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\" font-weight=\"bold\">A</text><text x=\"278\" y=\"18\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\" font-weight=\"bold\">B</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "Call a positive integer a record number if it has more positive divisors than every smaller positive integer. For example, 1, 2, 4 and 6 are record numbers, but 3 and 5 are not. How many record numbers are there from 1 to 100?",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "The divisor counts reach new highs at 1, 2, 4, 6, 12, 24, 36, 48, 60 (with 1, 2, 3, 4, 6, 8, 9, 10, 12 divisors), and nothing up to 100 beats 12 divisors. That is 9 record numbers."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "The centres of the four faces of a regular tetrahedron are the vertices of a smaller tetrahedron. What fraction of the volume of the large tetrahedron is the volume of the small one?",
+    "choices": [
+      "1/64",
+      "1/27",
+      "1/16",
+      "1/9",
+      "1/8"
+    ],
+    "answer": 1,
+    "explanation": "The centroid of a tetrahedron divides each segment from a vertex to the centre of the opposite face in the ratio 3 : 1, so each face centre is the image of the opposite vertex under a scaling by factor −1/3 about the centroid. The small tetrahedron is therefore the large one scaled by 1/3, with (1/3)³ = 1/27 of its volume."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "The equilateral triangle ABC is inscribed in a circle. The point P lies on the arc BC that does not contain A, with PB = 3 and PC = 5, as shown. How long is PA?",
+    "choices": [
+      "√34",
+      "6",
+      "7",
+      "15/2",
+      "8"
+    ],
+    "answer": 4,
+    "explanation": "Take the point Q on PA with PQ = PB. Since angle BPA = angle BCA = 60°, triangle BPQ is equilateral, and rotating about B by 60° maps triangle BQA onto triangle BPC, so QA = PC. Hence PA = PB + PC = 8.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"300\" height=\"290\" font-family=\"sans-serif\"><circle cx=\"150\" cy=\"140\" r=\"115\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"150,25 50.4,197.5 249.6,197.5\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"117.5\" y1=\"250.3\" x2=\"150\" y2=\"25\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"117.5\" y1=\"250.3\" x2=\"50.4\" y2=\"197.5\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"117.5\" y1=\"250.3\" x2=\"249.6\" y2=\"197.5\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"25\" r=\"3.5\" fill=\"#111\"/><text x=\"150\" y=\"9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><circle cx=\"50.4\" cy=\"197.5\" r=\"3.5\" fill=\"#111\"/><text x=\"36.4\" y=\"203.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><circle cx=\"249.6\" cy=\"197.5\" r=\"3.5\" fill=\"#111\"/><text x=\"263.6\" y=\"203.5\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><circle cx=\"117.5\" cy=\"250.3\" r=\"3.5\" fill=\"#111\"/><text x=\"123.5\" y=\"267.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">P</text><text x=\"77.9\" y=\"235.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">3</text><text x=\"191.5\" y=\"235.9\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">5</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "How many six-digit numbers use only the digits 1, 2, 3 and 4 and have the property that any two neighbouring digits differ by exactly 1 (like 123432)?",
+    "choices": [
+      "32",
+      "36",
+      "42",
+      "48",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "Count by the last digit: the numbers of such strings ending in 1, 2, 3, 4 go (1,1,1,1) → (1,2,2,1) → (2,3,3,2) → (3,5,5,3) → (5,8,8,5) → (8,13,13,8) as the length grows from 1 to 6. The total for six digits is 8 + 13 + 13 + 8 = 42."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "How many positive divisors of 12⁶ are multiples of 12³?",
+    "choices": [
+      "28",
+      "36",
+      "40",
+      "49",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": "Such a divisor is 12³ · k where k divides 12⁶/12³ = 12³ = 2⁶ · 3³. The number of choices for k is (6 + 1)(3 + 1) = 28."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "Two equally strong teams play a series of games; the first team to win 4 games wins the series. Each game is won by either team with probability 1/2, and there are no draws. What is the probability that the series lasts seven games?",
+    "choices": [
+      "5/16",
+      "1/3",
+      "3/8",
+      "1/2",
+      "5/8"
+    ],
+    "answer": 0,
+    "explanation": "A seventh game is played exactly when the first six games end 3 : 3. That happens with probability C(6, 3)/2⁶ = 20/64 = 5/16."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "What is the value of the product (1 − 1/2²) · (1 − 1/3²) · (1 − 1/4²) · … · (1 − 1/2026²)?",
+    "choices": [
+      "1/4052",
+      "1/2026",
+      "2025/4052",
+      "2027/4052",
+      "2027/2026"
+    ],
+    "answer": 3,
+    "explanation": "Each factor is (k − 1)(k + 1)/k², so the product is (1/2 · 2/3 · … · 2025/2026) · (3/2 · 4/3 · … · 2027/2026). The first part collapses to 1/2026 and the second to 2027/2, giving 2027/4052."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "The figure is made of 10 unit squares in rows of 4, 3, 2 and 1 squares, as shown. How many rectangles (squares included) made of whole unit squares lie completely inside the figure?",
+    "choices": [
+      "24",
+      "28",
+      "30",
+      "32",
+      "35"
+    ],
+    "answer": 4,
+    "explanation": "Count by height: height 1 gives 10 + 6 + 3 + 1 = 20, height 2 gives 6 + 3 + 1 = 10, height 3 gives 3 + 1 = 4 and height 4 gives 1. In total 20 + 10 + 4 + 1 = 35.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 260\" width=\"260\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"30,230 80,230 80,180 30,180\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"80,230 130,230 130,180 80,180\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"130,230 180,230 180,180 130,180\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"180,230 230,230 230,180 180,180\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"30,180 80,180 80,130 30,130\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"80,180 130,180 130,130 80,130\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"130,180 180,180 180,130 130,130\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"30,130 80,130 80,80 30,80\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"80,130 130,130 130,80 80,80\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"30,80 80,80 80,30 30,30\" fill=\"#0a1f44\" fill-opacity=\"0.1\" stroke=\"#111\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "Each of the numbers 1, 2, 3, …, 20 gets a colour so that whenever one of two numbers divides the other, the two numbers have different colours. What is the smallest number of colours needed?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "The numbers 1, 2, 4, 8, 16 each divide the next ones, so they need 5 different colours. Five colours suffice: colour each number by how many prime factors it has counted with repetition (0 to 4 for numbers up to 20), since a proper divisor always has fewer."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 15,
+    "stem": "Three equal squares stand side by side. Segments join the top-left corner of the first square to the bottom-right corners of all three squares, making the angles α, β and γ with the bottom line, as shown. What is α + β + γ?",
+    "choices": [
+      "60°",
+      "75°",
+      "80°",
+      "85°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "Here α = 45°, tan β = 1/2 and tan γ = 1/3. Since tan(β + γ) = (1/2 + 1/3)/(1 − 1/6) = 1, β + γ = 45° and the total is 90°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\" width=\"320\" height=\"160\" font-family=\"sans-serif\"><polygon points=\"25,130 115,130 115,40 25,40\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"115,130 205,130 205,40 115,40\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"205,130 295,130 295,40 205,40\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"25\" y1=\"40\" x2=\"115\" y2=\"130\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M 85 130 A 30 30 0 0 1 93.8 108.8\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"73.1\" y=\"112.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">α</text><line x1=\"25\" y1=\"40\" x2=\"205\" y2=\"130\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M 171 130 A 34 34 0 0 1 174.6 114.8\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"157.2\" y=\"117.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">β</text><line x1=\"25\" y1=\"40\" x2=\"295\" y2=\"130\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M 257 130 A 38 38 0 0 1 259 118\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"242.6\" y=\"120.2\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">γ</text></svg>"
+  }
+]

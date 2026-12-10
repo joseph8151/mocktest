@@ -1,0 +1,639 @@
+[
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "What is the value of log₂3 · log₃4 · log₄5 · … · log₆₃64?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "63"
+    ],
+    "answer": 1,
+    "explanation": "Write each factor as log(k + 1)/log k in one base. The product telescopes to log 64/log 2 = log₂64 = 6."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The graph of y = |x − 1| + |x + 1| and the line y = 4 enclose a region, shown shaded. What is its area?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "The graph is y = 2 for −1 ≤ x ≤ 1 and has slopes ±2 outside, reaching y = 4 at x = ±2. The region is a trapezoid with parallel sides 4 and 2 and height 2, so its area is (4 + 2)/2 · 2 = 6.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" width=\"320\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"80,70 120,150 200,150 240,70\" fill=\"#b31942\" fill-opacity=\"0.25\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"12\" y1=\"230\" x2=\"308\" y2=\"230\" stroke=\"#777\" stroke-width=\"2\"/><line x1=\"160\" y1=\"242\" x2=\"160\" y2=\"18\" stroke=\"#777\" stroke-width=\"2\"/><line x1=\"40\" y1=\"233.2\" x2=\"40\" y2=\"226.8\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"40\" y=\"244\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">−3</text><line x1=\"80\" y1=\"233.2\" x2=\"80\" y2=\"226.8\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"80\" y=\"244\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">−2</text><line x1=\"120\" y1=\"233.2\" x2=\"120\" y2=\"226.8\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"120\" y=\"244\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">−1</text><line x1=\"200\" y1=\"233.2\" x2=\"200\" y2=\"226.8\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"200\" y=\"244\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">1</text><line x1=\"240\" y1=\"233.2\" x2=\"240\" y2=\"226.8\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"240\" y=\"244\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">2</text><line x1=\"280\" y1=\"233.2\" x2=\"280\" y2=\"226.8\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"280\" y=\"244\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">3</text><line x1=\"156.8\" y1=\"150\" x2=\"163.2\" y2=\"150\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"148\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">2</text><line x1=\"156.8\" y1=\"70\" x2=\"163.2\" y2=\"70\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"148\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#555\">4</text><polyline points=\"34,-22 120,150 200,150 286,-22\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"16\" y1=\"70\" x2=\"304\" y2=\"70\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"292\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">y = 4</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Two different vertices of a regular hexagon are chosen at random. What is the probability that their distance is greater than the side length of the hexagon?",
+    "choices": [
+      "1/5",
+      "2/5",
+      "1/2",
+      "3/5",
+      "4/5"
+    ],
+    "answer": 3,
+    "explanation": "There are C(6, 2) = 15 pairs of vertices, and exactly the 6 pairs of neighbours are at distance equal to the side; all other pairs are farther apart. The probability is 9/15 = 3/5."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "Let f(x) = (x + 1)/(x − 1) for x ≠ 1. Which expression is equal to f(f(x)) for every x ≠ 1?",
+    "choices": [
+      "x",
+      "−x",
+      "1/x",
+      "(x − 1)/(x + 1)",
+      "(x + 1)/(x − 1)"
+    ],
+    "answer": 0,
+    "explanation": "f(f(x)) = (f(x) + 1)/(f(x) − 1) = ((x + 1) + (x − 1))/((x + 1) − (x − 1)) = 2x/2 = x. So applying f twice gives back x."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "How many integers x satisfy x² ≤ |x| + 6?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Since x² = |x|², the inequality reads |x|² − |x| − 6 ≤ 0, i.e. (|x| − 3)(|x| + 2) ≤ 0, so |x| ≤ 3. That gives the 7 integers from −3 to 3."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "An isosceles trapezoid with parallel sides of lengths 2 and 8 has a circle inscribed in it, touching all four sides, as shown. What is the radius of the circle?",
+    "choices": [
+      "3/2",
+      "2",
+      "√5",
+      "5/2",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "In a quadrilateral with an inscribed circle the two pairs of opposite sides have equal sums, so each leg is (2 + 8)/2 = 5. The height is √(5² − 3²) = 4, which is the diameter of the circle, so the radius is 2.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\" font-family=\"sans-serif\"><polygon points=\"32,200 288,200 192,72 128,72\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"136\" r=\"64\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"160\" y=\"216\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">8</text><text x=\"160\" y=\"59\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">2</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The midpoints of the three sides of a triangle are (1, 2), (4, 3) and (2, 6). What is the area of the triangle?",
+    "choices": [
+      "11",
+      "22",
+      "27.5",
+      "33",
+      "44"
+    ],
+    "answer": 1,
+    "explanation": "The triangle formed by the three midpoints has area ½ · |3 · 4 − 1 · 1| = 11/2. The midpoint triangle is a quarter of the original one, so the original has area 4 · 11/2 = 22."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "In the sequence 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, …, each positive integer n appears exactly n times in a row. What is the 2026th term?",
+    "choices": [
+      "45",
+      "62",
+      "63",
+      "64",
+      "65"
+    ],
+    "answer": 3,
+    "explanation": "The last copy of n is in position 1 + 2 + … + n = n(n + 1)/2. Since 63 · 64/2 = 2016 < 2026 ≤ 2080 = 64 · 65/2, the 2026th term is 64."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "What is the value of 101⁴ − 4 · 101³ + 6 · 101² − 4 · 101 + 1?",
+    "choices": [
+      "10⁴",
+      "10⁶",
+      "10⁸",
+      "101⁴",
+      "102⁴"
+    ],
+    "answer": 2,
+    "explanation": "The coefficients 1, −4, 6, −4, 1 are those of (a − 1)⁴, so the expression is (101 − 1)⁴ = 100⁴ = 10⁸."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The figure shows 9 points arranged in a 3 × 3 square array. How many different straight lines pass through at least two of these points?",
+    "choices": [
+      "12",
+      "16",
+      "18",
+      "19",
+      "20"
+    ],
+    "answer": 4,
+    "explanation": "There are C(9, 2) = 36 pairs of points. The 8 lines with three points (3 rows, 3 columns, 2 diagonals) each contain 3 pairs, so they account for 24 pairs, and the remaining 12 pairs lie on lines of their own: 8 + 12 = 20 lines.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 280\" width=\"280\" height=\"280\" font-family=\"sans-serif\"><circle cx=\"60\" cy=\"60\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"60\" cy=\"140\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"60\" cy=\"220\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"140\" cy=\"60\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"140\" cy=\"140\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"140\" cy=\"220\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"220\" cy=\"60\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"220\" cy=\"140\" r=\"7\" fill=\"#0a1f44\"/><circle cx=\"220\" cy=\"220\" r=\"7\" fill=\"#0a1f44\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "The four complex numbers z with z⁴ = 16 are the vertices of a square in the complex plane. What is the area of this square?",
+    "choices": [
+      "8",
+      "4π",
+      "16",
+      "8π",
+      "32"
+    ],
+    "answer": 0,
+    "explanation": "The solutions are 2, 2i, −2 and −2i, which form a square with diagonals of length 4. Its area is 4 · 4/2 = 8."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "What is the largest possible number of acute interior angles in a convex polygon with 2026 sides?",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "An acute interior angle means an exterior angle greater than 90°, and the exterior angles of a convex polygon add up to 360°, so there can be at most 3 of them. Three are possible: take an acute triangle and replace one of its sides by a slightly outward-bent chain of 2024 short sides; the three original corners stay acute."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A rectangular box has edge lengths a, b, c with a + b + c = 12, and its total surface area is 94. How long is a space diagonal of the box?",
+    "choices": [
+      "6",
+      "2√10",
+      "√42",
+      "2√11",
+      "5√2"
+    ],
+    "answer": 4,
+    "explanation": "The diagonal is √(a² + b² + c²), and a² + b² + c² = (a + b + c)² − 2(ab + bc + ca) = 144 − 94 = 50. So the diagonal is √50 = 5√2."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 16,
+    "stem": "A farmer has 100 kg of cucumbers, and 99% of their mass is water. After a few days in the sun, only 98% of their mass is water. What is their mass now?",
+    "choices": [
+      "50 kg",
+      "90 kg",
+      "97 kg",
+      "98 kg",
+      "99 kg"
+    ],
+    "answer": 0,
+    "explanation": "The dry matter does not change: it is 1% of 100 kg = 1 kg. Now this 1 kg is 2% of the total, so the total is 50 kg."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "How many 3-element subsets {a, b, c} of {1, 2, 3, …, 10} have the property that a, b, c, in increasing order, form an arithmetic sequence?",
+    "choices": [
+      "16",
+      "18",
+      "20",
+      "24",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "The smallest and largest elements must have the same parity, and then the middle element is fixed as their average. So we only choose two odd or two even numbers: C(5, 2) + C(5, 2) = 10 + 10 = 20 subsets."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A triangle has two sides of lengths 5 and 7, and the length of its third side is a whole number. For how many possible lengths of the third side is the triangle acute-angled?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "The triangle is acute exactly when the square of its longest side is less than the sum of the squares of the other two. If c ≤ 7 this needs 49 < 25 + c², so c ≥ 5; if c > 7 it needs c² < 74, so c ≤ 8. Hence c = 5, 6, 7, 8: four lengths."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "In the parallelogram ABCD, the bisectors of the angles at A and at D meet at a point on the side BC, as shown. The side AB has length 3. What is the perimeter of the parallelogram?",
+    "choices": [
+      "12",
+      "13.5",
+      "15",
+      "16",
+      "18"
+    ],
+    "answer": 4,
+    "explanation": "Let the bisectors meet BC at P. Since BC ∥ AD, angle BPA = angle PAD = angle BAP, so triangle ABP is isosceles and BP = AB = 3; in the same way CP = CD = 3. Hence BC = 6 and the perimeter is 2(3 + 6) = 18.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"330\" height=\"200\" font-family=\"sans-serif\"><polygon points=\"30,160 80.7,64.6 296.7,64.6 246,160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"30\" y1=\"160\" x2=\"188.7\" y2=\"64.6\" stroke=\"#b31942\" stroke-width=\"2\"/><line x1=\"246\" y1=\"160\" x2=\"188.7\" y2=\"64.6\" stroke=\"#b31942\" stroke-width=\"2\"/><circle cx=\"188.7\" cy=\"64.6\" r=\"3.5\" fill=\"#111\"/><text x=\"18\" y=\"168\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">A</text><text x=\"70.7\" y=\"54.6\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">B</text><text x=\"308.7\" y=\"56.6\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">C</text><text x=\"258\" y=\"168\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">D</text><text x=\"41.4\" y=\"112.3\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">3</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Three fair dice are thrown. What is the probability that the three numbers shown can be arranged to form three consecutive integers (like 3, 4, 5)?",
+    "choices": [
+      "1/36",
+      "1/24",
+      "1/18",
+      "1/12",
+      "1/9"
+    ],
+    "answer": 4,
+    "explanation": "There are 4 possible sets {1,2,3}, …, {4,5,6}, and each can appear in 3! = 6 orders. That is 24 of the 216 outcomes, so the probability is 1/9."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "For how many real numbers a are both solutions of the equation x² + ax + 2026 = 0 integers?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "The roots are integers r, s with rs = 2026 = 2 · 1013 (1013 is prime) and a = −(r + s). The pairs {1, 2026}, {2, 1013} and their negatives give the 4 values a = ∓2027, ∓1015."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "An increasing arithmetic sequence of whole numbers starts with 1, and one of its terms is 2026. How many such sequences are there?",
+    "choices": [
+      "9",
+      "12",
+      "15",
+      "16",
+      "2025"
+    ],
+    "answer": 2,
+    "explanation": "The common difference d must divide 2026 − 1 = 2025 = 3⁴ · 5², and every positive divisor works. 2025 has (4 + 1)(2 + 1) = 15 divisors."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "The real numbers a and b satisfy sin a + sin b = 1 and cos a + cos b = 1. What is the value of cos(a − b)?",
+    "choices": [
+      "−1",
+      "−1/2",
+      "0",
+      "1/2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Squaring and adding gives (sin²a + cos²a) + (sin²b + cos²b) + 2(cos a cos b + sin a sin b) = 2, i.e. 2 + 2cos(a − b) = 2. Hence cos(a − b) = 0."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A goat is tied with a 6 m rope to a corner of a shed whose floor is a 4 m × 4 m square. The goat cannot enter the shed. What is the area of the region outside the shed that the goat can reach, in m²?",
+    "choices": [
+      "25π",
+      "27π",
+      "28π",
+      "29π",
+      "36π"
+    ],
+    "answer": 3,
+    "explanation": "Directly, the goat reaches three quarters of a disc of radius 6: 27π. Going around either neighbouring corner of the shed it has 2 m of rope left, adding two quarter discs of radius 2, i.e. 2 · π = 2π more; in total 29π.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 270\" width=\"260\" height=\"270\" font-family=\"sans-serif\"><path d=\"M 130 140 L 238 140 A 108 108 0 1 1 130 32 Z\" fill=\"#0a1f44\" fill-opacity=\"0.15\" stroke=\"#0a1f44\" stroke-width=\"2\"/><path d=\"M 202 140 L 238 140 A 36 36 0 0 0 202 104 Z\" fill=\"#0a1f44\" fill-opacity=\"0.15\" stroke=\"#0a1f44\" stroke-width=\"2\"/><path d=\"M 130 68 L 130 32 A 36 36 0 0 1 166 68 Z\" fill=\"#0a1f44\" fill-opacity=\"0.15\" stroke=\"#0a1f44\" stroke-width=\"2\"/><polygon points=\"130,140 202,140 202,68 130,68\" fill=\"#999\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"166\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">shed</text><line x1=\"130\" y1=\"140\" x2=\"53.6\" y2=\"216.4\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"86.8\" y=\"167\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">6</text><circle cx=\"130\" cy=\"140\" r=\"5\" fill=\"#b31942\"/><text x=\"176\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">4</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "All the diagonals of a convex octagon are drawn, and no three of them pass through the same point inside the octagon. How many intersection points of diagonals lie inside the octagon?",
+    "choices": [
+      "28",
+      "40",
+      "56",
+      "64",
+      "70"
+    ],
+    "answer": 4,
+    "explanation": "Every intersection point inside comes from exactly one set of 4 vertices: the two diagonals of the quadrilateral they form cross once. Conversely each 4 vertices give one point, so there are C(8, 4) = 70 points."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Ten cards numbered 1 to 10 are shuffled and laid out in a row of ten places numbered 1 to 10. What is the expected number of cards that land in the place with their own number?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "2",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Each card lands in its own place with probability 1/10. By linearity of expectation, the expected number of such cards is 10 · 1/10 = 1."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A list contains five statements. Statement 1: \"Exactly one statement in this list is false.\" Statement 2: \"Exactly two statements in this list are false.\" Statement 3: \"Exactly three statements in this list are false.\" Statement 4: \"Exactly four statements in this list are false.\" Statement 5: \"Exactly five statements in this list are false.\" Which statement is true?",
+    "choices": [
+      "Statement 1",
+      "Statement 2",
+      "Statement 3",
+      "Statement 4",
+      "Statement 5"
+    ],
+    "answer": 3,
+    "explanation": "The statements contradict each other, so at most one is true, i.e. at least four are false. All five cannot be false (then Statement 5 would be true), so exactly four are false and Statement 4 is the true one."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "Four people are chosen at random. Assuming each of them is equally likely to have been born on any day of the week, independently, what is the probability that they were born on four different days of the week?",
+    "choices": [
+      "1/7",
+      "120/343",
+      "1/2",
+      "4/7",
+      "6/7"
+    ],
+    "answer": 1,
+    "explanation": "The second person must avoid one day, the third two days and the fourth three days: (6/7)(5/7)(4/7) = 120/343."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "A straight line through the point (1, 2) cuts off a triangle from the first quadrant together with the positive x-axis and the positive y-axis. What is the smallest possible area of this triangle?",
+    "choices": [
+      "4",
+      "9/2",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "With intercepts a and b we have 1/a + 2/b = 1. By AM–GM, 1 = 1/a + 2/b ≥ 2√(2/(ab)), so ab ≥ 8 and the area ab/2 ≥ 4, with equality for a = 2, b = 4."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 17,
+    "stem": "The non-zero real numbers b and c are exactly the two solutions of the equation x² + bx + c = 0. What is b + c?",
+    "choices": [
+      "−1",
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "By Vieta, b + c = −b and bc = c. Since c ≠ 0, the second gives b = 1, and then c = −2b = −2, so b + c = −1 (indeed x² + x − 2 has roots 1 and −2)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the smallest positive integer n such that the digit sum of n and the digit sum of n + 1 are both divisible by 7?",
+    "choices": [
+      "6999",
+      "49999",
+      "59999",
+      "69999",
+      "699999"
+    ],
+    "answer": 3,
+    "explanation": "If n ends in exactly k nines, the digit sum of n + 1 is that of n plus 1 − 9k, so we need 9k − 1 ≡ 0 (mod 7), i.e. k ≥ 4. The smallest n ending in four 9s with digit sum divisible by 7 has 36 + d divisible by 7 for its leading digit d, so d = 6 and n = 69999."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the side length of the largest equilateral triangle that fits inside a square of side 1?",
+    "choices": [
+      "4 − 2√3",
+      "√3/2",
+      "1",
+      "√6 − √2",
+      "2√3/3"
+    ],
+    "answer": 3,
+    "explanation": "The best triangle has one vertex at a corner of the square and is symmetric about the diagonal there, so its two sides from that corner make 15° with the sides of the square. Its side is therefore 1/cos 15° = 4/(√6 + √2) = √6 − √2 ≈ 1.035."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many different values does ⌊1000/n⌋ take as n runs through 1, 2, 3, …, 1000? (⌊x⌋ is the largest integer not greater than x.)",
+    "choices": [
+      "31",
+      "32",
+      "60",
+      "61",
+      "62"
+    ],
+    "answer": 4,
+    "explanation": "For n ≤ 31 consecutive values of 1000/n differ by more than 1, so they give 31 different values, all at least ⌊1000/31⌋ = 32. For n ≥ 32 the values 1000/n drop by less than 1 at each step, so every whole number from 31 down to 1 occurs. In total 31 + 31 = 62 values."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many ordered triples (A, B, C) of subsets of {1, 2, 3, 4, 5} satisfy A ∪ B ∪ C = {1, 2, 3, 4, 5} and A ∩ B ∩ C = ∅?",
+    "choices": [
+      "243",
+      "3125",
+      "7776",
+      "16807",
+      "32768"
+    ],
+    "answer": 2,
+    "explanation": "Decide for each element separately which of A, B, C contain it: it must be in at least one and not in all three, which leaves 2³ − 2 = 6 options. The five elements are independent, so there are 6⁵ = 7776 triples."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "For how many integers n with 1 ≤ n ≤ 2026 is nⁿ a perfect square?",
+    "choices": [
+      "1013",
+      "1035",
+      "1036",
+      "1058",
+      "2026"
+    ],
+    "answer": 2,
+    "explanation": "If n is even, nⁿ = (n^(n/2))² is a square. If n is odd, nⁿ is a square exactly when n itself is a square, and the odd squares up to 2026 are 1², 3², …, 45², which is 23 numbers. In total 1013 + 23 = 1036."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A triangle has side lengths 4, 5 and 6. How many times as large as its smallest angle is its largest angle?",
+    "choices": [
+      "3/2",
+      "2",
+      "5/2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "By the cosine rule, the smallest angle α (opposite 4) has cos α = (25 + 36 − 16)/60 = 3/4 and the largest angle γ (opposite 6) has cos γ = (16 + 25 − 36)/40 = 1/8. Since cos 2α = 2 · 9/16 − 1 = 1/8, γ = 2α."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "How many real numbers x satisfy x² − ⌊x⌋ = 2? (⌊x⌋ is the largest integer not greater than x.)",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Put n = ⌊x⌋, so x² = n + 2 ≥ 0 and n ≥ −2. For x ≥ 0 we need n² ≤ x² = n + 2, so 0 ≤ n ≤ 2, and checking gives x = √3 and x = 2 (√2 has integer part 1, not 0); for x < 0 only n = −1, x = −1 works. So there are 3 solutions."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A 3 × 4 × 5 box is built from 60 unit cubes. A space diagonal of the box is drawn, as shown. Through the interior of how many of the unit cubes does it pass?",
+    "choices": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Moving along the diagonal, a new cube is entered each time one of the coordinates passes a whole number: 2 + 3 + 4 = 9 times. Since 3, 4, 5 are pairwise coprime this never happens for two coordinates at once inside the box, so the diagonal meets 1 + 9 = 10 cubes.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"330\" height=\"240\" font-family=\"sans-serif\"><line x1=\"40\" y1=\"210\" x2=\"133.5\" y2=\"142\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"133.5\" y1=\"142\" x2=\"269.5\" y2=\"142\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"133.5\" y1=\"142\" x2=\"133.5\" y2=\"40\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"40\" y1=\"210\" x2=\"176\" y2=\"210\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"176\" y1=\"210\" x2=\"176\" y2=\"108\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"176\" y1=\"108\" x2=\"40\" y2=\"108\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"40\" y1=\"108\" x2=\"40\" y2=\"210\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"176\" y1=\"210\" x2=\"269.5\" y2=\"142\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"176\" y1=\"108\" x2=\"269.5\" y2=\"40\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"40\" y1=\"108\" x2=\"133.5\" y2=\"40\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"269.5\" y1=\"142\" x2=\"269.5\" y2=\"40\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"133.5\" y1=\"40\" x2=\"269.5\" y2=\"40\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"40\" y1=\"210\" x2=\"269.5\" y2=\"40\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"108\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">4</text><text x=\"28\" y=\"159\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">3</text><text x=\"236.8\" y=\"184\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">5</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A path from (0, 0) to (6, 6) consists of 12 unit steps, each going one unit right or one unit up. How many such paths never go above the line y = x (they may touch it)?",
+    "choices": [
+      "42",
+      "64",
+      "100",
+      "128",
+      "132"
+    ],
+    "answer": 4,
+    "explanation": "Of all C(12, 6) = 924 paths, the bad ones touch the line y = x + 1; reflecting their part up to the first touch in that line turns them into paths from (−1, 1) to (6, 6), of which there are C(12, 5) = 792. So 924 − 792 = 132 paths remain (a Catalan number)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "What is the exact value of cos 36° − cos 72°?",
+    "choices": [
+      "1/4",
+      "1/2",
+      "√5/4",
+      "(√5 − 1)/2",
+      "√3/2"
+    ],
+    "answer": 1,
+    "explanation": "By the sum-to-product formula, cos 36° − cos 72° = 2 sin 54° sin 18° = 2 cos 36° sin 18°. Multiplying and dividing by cos 18° gives sin 36° cos 36°/cos 18° = (½ sin 72°)/cos 18° = 1/2, because sin 72° = cos 18°."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A regular 12-gon is inscribed in a circle of radius 2. What is its area?",
+    "choices": [
+      "12",
+      "4π",
+      "9√2",
+      "8√3",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "Joining the centre to the vertices gives 12 triangles with two sides 2 and an angle of 30° between them, each of area ½ · 2 · 2 · sin 30° = 1. So the area is 12 (that is, 3r²)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "Ten people sit around a round table. Three of them are chosen at random. What is the probability that no two of the three chosen people are sitting next to each other?",
+    "choices": [
+      "1/6",
+      "1/4",
+      "1/3",
+      "5/12",
+      "1/2"
+    ],
+    "answer": 3,
+    "explanation": "There are C(10, 3) = 120 choices. Choices with at least one neighbouring pair: 10 neighbouring pairs times 8 other people gives 80, but the 10 blocks of three neighbours are counted twice, so there are 70. Hence 50 good choices and probability 50/120 = 5/12."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "In a regular heptagon (7-gon), the side has length a and the two different diagonal lengths are b < c, as shown. Which of these equations is true?",
+    "choices": [
+      "a + b = c",
+      "a² + b² = c²",
+      "b² = ac",
+      "a · b = c",
+      "1/a = 1/b + 1/c"
+    ],
+    "answer": 4,
+    "explanation": "Number the vertices 1 to 7 around and apply Ptolemy’s theorem to the cyclic quadrilateral with vertices 1, 2, 3, 5: its sides are a, a, b, c and its diagonals are b and c, so bc = ab + ac. Dividing by abc gives 1/a = 1/b + 1/c.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 270\" width=\"300\" height=\"270\" font-family=\"sans-serif\"><polygon points=\"150,30 64,71.4 42.8,164.5 102.3,239.1 197.7,239.1 257.2,164.5 236,71.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"150\" y1=\"30\" x2=\"42.8\" y2=\"164.5\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"150\" y1=\"30\" x2=\"102.3\" y2=\"239.1\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"97\" y=\"42.7\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#111\">a</text><text x=\"106.4\" y=\"95.2\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">b</text><text x=\"138.1\" y=\"134.6\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">c</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 18,
+    "stem": "A cube with edge length 1 casts a shadow on a flat screen under light rays that are parallel to each other and perpendicular to the screen. The cube may be turned in any way. What is the largest possible area of the shadow?",
+    "choices": [
+      "√3",
+      "2",
+      "√5",
+      "1 + √2",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "If the screen has unit normal (p, q, r) relative to the cube’s edges, the shadow is covered exactly twice by the shadows of the six faces, so its area is |p| + |q| + |r|. This is largest when the light runs along a space diagonal, p = q = r = 1/√3, giving √3 (the shadow is a regular hexagon)."
+  }
+]
