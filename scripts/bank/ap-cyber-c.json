@@ -1,0 +1,1262 @@
+[
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A security team builds an attack tree for the goal \"Read the payroll database.\" The goal is reached by ANY ONE of three branches. Within a branch marked AND, the attacker must complete every step; within a branch marked OR, any one step is enough. Estimated attacker costs:\n\nBranch 1 (OR): Steal a database administrator's credentials\n  • Phish the administrator — $2,000\n  • Bribe the administrator — $50,000\nBranch 2 (AND): Attack the database server directly\n  • Get onto the internal network — $3,000\n  • Exploit an unpatched database flaw — $1,500\nBranch 3 (AND): Steal a backup tape\n  • Break into the off-site storage building — $8,000\n  • Break the tape's encryption — $500,000\n\nThe team deploys phishing-resistant MFA for administrators, which raises the cost of phishing the administrator to $40,000. Assuming attackers always choose the cheapest way to the goal, what is the attacker's new minimum cost?",
+    "choices": [
+      "$4,500, by attacking the database server directly",
+      "$40,000, by phishing the administrator",
+      "$50,000, by bribing the administrator",
+      "$508,000, by stealing a backup tape"
+    ],
+    "answer": 0,
+    "explanation": "Branch 1 now costs min($40,000, $50,000) = $40,000, but Branch 2 costs $3,000 + $1,500 = $4,500, so the cheapest path shifts to the server attack. Hardening one branch only raises the attacker's cost as far as the next-cheapest branch."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A ransomware group encrypts a manufacturer's file servers and posts a message: unless a ransom is paid, it will publish 400 GB of engineering drawings that it copied before encrypting anything. The manufacturer has tested offline backups and restores every server within one day. Which statement best describes the manufacturer's remaining risk?",
+    "choices": [
+      "No risk remains, because restoring every server within a day means the attack failed to achieve its goal",
+      "The main remaining risk is to integrity, because the restored files may not match the stolen copies",
+      "The main remaining risk is to availability, because the attackers can use the drawings to encrypt the backups",
+      "Backups restored availability, but the stolen copy is a confidentiality loss they cannot undo"
+    ],
+    "answer": 3,
+    "explanation": "Backups recover data the company can no longer use; they do nothing about copies already in the attackers' hands. Defending against this \"double extortion\" also needs controls that limit and detect data theft, such as egress monitoring and encryption of sensitive files."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A ransomware outage takes down four systems at once. The team can restore only one system at a time, and each restore takes 3 hours. A business impact analysis lists:\n\nSystem | Loss per hour down | Maximum tolerable downtime\nOrder entry | $12,000 | 4 hours\nEmail | $1,500 | 24 hours\nPayroll | $800 | 72 hours\nWarehouse scanners | $6,000 | 8 hours\n\nWhich restore order keeps EVERY system within its maximum tolerable downtime?",
+    "choices": [
+      "Warehouse scanners, order entry, email, payroll",
+      "Order entry, email, warehouse scanners, payroll",
+      "Order entry, warehouse scanners, email, payroll",
+      "Email, order entry, warehouse scanners, payroll"
+    ],
+    "answer": 2,
+    "explanation": "With 3-hour restores, systems come back at 3, 6, 9, and 12 hours, so order entry (limit 4) must be first and the warehouse scanners (limit 8) second. Putting email second would bring the scanners back at 9 hours, past their 8-hour limit."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A company stores customer data with three cloud vendors. It estimates that each vendor, independently, has a 15% chance per year of a breach that exposes the company's data. What is the probability that at least one of the three vendors exposes the company's data in a given year?",
+    "choices": [
+      "0.3%",
+      "15.0%",
+      "38.6%",
+      "45.0%"
+    ],
+    "answer": 2,
+    "explanation": "P(at least one) = 1 − P(none) = 1 − 0.85³ ≈ 1 − 0.614 = 0.386, or 38.6%. Simply adding to 45% overcounts years in which more than one vendor is breached; 0.3% is the chance that all three are breached."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A refrigeration contractor monitors a supermarket chain's cooler controllers remotely. Today the contractor's technicians all sign in through the chain's VPN with one shared account, and that account can reach the whole corporate network, including the checkout (point-of-sale) systems. Which change best reduces the risk this access creates?",
+    "choices": [
+      "Keep the shared account but require the contractor to sign a confidentiality agreement every year",
+      "Change the shared account's password every 90 days and send the new one to the contractor by email",
+      "Move the checkout systems to a second VPN server that the same shared account can also reach",
+      "Individual MFA-protected accounts that reach only the cooler-controller segment, with sessions logged"
+    ],
+    "answer": 3,
+    "explanation": "Individual accounts give accountability, MFA resists stolen passwords, and limiting access to the controller segment keeps a compromised contractor from reaching checkout systems. A contract or a password rotation does not limit what a stolen shared credential can reach."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "After an intrusion, analysts record four kinds of indicators about the attackers. The company wants to build detections that will still catch this group in its NEXT campaign. Which indicator is the hardest for the attackers to change, and so the most valuable to detect?",
+    "choices": [
+      "The SHA-256 hash of the malware file they used, which identifies that exact file with certainty",
+      "The IP address of the server that their malware contacted for commands throughout this campaign",
+      "Their habit of dumping saved credentials and then logging in to other hosts with admin tools",
+      "The domain name their phishing emails linked to, which they registered especially for this campaign"
+    ],
+    "answer": 2,
+    "explanation": "Hashes, IP addresses, and domains can be changed in minutes by recompiling or registering new infrastructure. Detecting a group's techniques and behavior forces it to change how it operates, which is far costlier, so those detections last longer."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A company's defenses against phishing act in layers. The email gateway blocks 95% of phishing messages. Of the messages that reach inboxes, users ignore or report 80% without clicking. Of the links users do click, a browser-isolation tool blocks 60% before any harm occurs. If the company receives 20,000 phishing messages per year, about how many lead to a successful compromise? (Assume each layer works independently as described.)",
+    "choices": [
+      "80",
+      "200",
+      "400",
+      "1,000"
+    ],
+    "answer": 0,
+    "explanation": "20,000 × 0.05 = 1,000 reach inboxes; 1,000 × 0.20 = 200 are clicked; 200 × 0.40 = 80 get past the isolation tool. Each layer multiplies down what the earlier layers miss, which is why defense in depth is effective even when no single layer is perfect."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A threat-modeling team uses STRIDE (Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege). In a school's grading system, teachers can change final grades, but the system stores only the new grade, not who changed it or when. A teacher later denies changing a disputed grade, and no one can prove otherwise. Which STRIDE threat does this show, and which control addresses it?",
+    "choices": [
+      "Repudiation; keep tamper-resistant logs of who changed each grade and when",
+      "Tampering; encrypt the grade database while it is stored on the school's server disks",
+      "Spoofing; require every teacher to use a longer password for the grading system",
+      "Information disclosure; hide each teacher's grades from the other teachers"
+    ],
+    "answer": 0,
+    "explanation": "Repudiation is a user's ability to deny an action because the system kept no trustworthy record of it; protected audit logs tied to each user remove that ability. Encrypting the database protects confidentiality, not accountability."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Malware found on a regional utility's network contains code comments written in one language, and the times it was compiled match business hours in a particular country. A manager wants to announce publicly that the country's government carried out the attack. Which caution is most important?",
+    "choices": [
+      "Compile times are set by the victim's computer, so they reveal the utility's time zone instead of the attackers'",
+      "Any group that writes in that language must be state-sponsored, so the claim is safe once the language is confirmed",
+      "Attribution needs only the IP address of the command server, which identifies the attackers conclusively",
+      "Language and compile times are easy to fake or plant, so by themselves they cannot show who did it"
+    ],
+    "answer": 3,
+    "explanation": "Attackers can write comments in another language or change system clocks to plant false flags, and IP addresses often belong to rented or hijacked servers. Responsible attribution combines many independent lines of evidence."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A clinic's security policy requires MFA for every application, but its billing application cannot support MFA. Until a replacement is ready, the clinic lets users reach the billing application only through a remote-desktop gateway that requires MFA, and staff review the application's login logs every week. How is the gateway arrangement best classified?",
+    "choices": [
+      "A deterrent control, because it mainly discourages attackers from trying to log in at all",
+      "A corrective control, because it repairs the billing application after an attack occurs",
+      "Risk transference, because the gateway vendor now owns the billing application's risk",
+      "A compensating control, because it meets the requirement's intent another way"
+    ],
+    "answer": 3,
+    "explanation": "A compensating control is an alternative safeguard used when the required control is not feasible; requiring MFA at the only path to the application achieves much of what MFA in the application would. The risk is still the clinic's, so nothing has been transferred."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "After a phishing incident, a review finds that three employees reported the suspicious email within ten minutes of receiving it, but no one read their reports for six hours because the reporting mailbox was not monitored. Which lessons-learned action best addresses this finding?",
+    "choices": [
+      "Send reports to a monitored queue with an assigned responder and a response-time target",
+      "Ask employees to delete suspicious emails instead of reporting them, to reduce the security team's workload",
+      "Require employees to report suspicious emails by fax so that every report is printed and filed",
+      "Buy a second email gateway from a different vendor so that messages are filtered twice"
+    ],
+    "answer": 0,
+    "explanation": "The failure was in the response process: early warnings arrived but went unread. Making someone responsible for the queue, with a time target, turns fast employee reports into fast containment."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A school district seizes a staff laptop for an investigation. The chain-of-custody form reads:\n\nMon 09:10  Collected from office by technician Ruiz\nMon 09:40  Received by investigator Park\nThu 14:00  Handed to outside examiner by Park\nThu 15:30  Examiner creates disk image and records its SHA-256 hash\n\nNothing records where the laptop was kept or who could reach it from Monday to Thursday. Which statement best evaluates the evidence?",
+    "choices": [
+      "The examiner's hash proves that the laptop's contents are exactly as they were when Ruiz collected it",
+      "The evidence is fully reliable because only district employees handled the laptop before the examiner",
+      "No one can show the laptop was unaltered before imaging; the hash protects only the image made Thursday",
+      "The evidence is unreliable only because an outside examiner, not the district, created the image"
+    ],
+    "answer": 2,
+    "explanation": "A hash shows that the image has not changed since it was taken, not that the laptop was untouched beforehand. An unexplained gap in custody lets someone argue that the laptop was altered during it."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A hospital's security team gathers department leaders in a conference room and walks them through a scenario: \"It is 2 a.m. and ransomware has locked the pharmacy system.\" At each step, participants describe what they would do and whom they would contact, and the facilitator notes any gaps. No computer systems are touched. What is the main purpose of this exercise?",
+    "choices": [
+      "To find unpatched software on the pharmacy system before attackers can discover and exploit it",
+      "To measure how quickly the pharmacy system can actually be restored from its backups",
+      "To train the intrusion detection system to recognize ransomware traffic on the network",
+      "To find gaps in the response plan, roles, and communication before a real incident"
+    ],
+    "answer": 3,
+    "explanation": "A tabletop exercise is a discussion-based rehearsal that tests plans, decision-making, and communication. It does not touch systems, so it cannot find missing patches or time a real restore."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A threat-intelligence feed lists the IP address 203.0.113.50 because malware once used it for command and control. This morning the SIEM alerts that 1,400 employees connected to that address. Investigation shows the address belongs to a large content-delivery network that hosts thousands of websites, including a popular news site. What is the best conclusion?",
+    "choices": [
+      "Likely false positives, since a shared hosting address is a weak indicator; check stronger evidence first",
+      "About 1,400 workstations are infected, so all of them should be wiped and reinstalled immediately",
+      "The feed is always correct, so the address should be blocked at once even if the news site stops working",
+      "The feed is useless and should be removed from the SIEM, because one wrong indicator proves all are wrong"
+    ],
+    "answer": 0,
+    "explanation": "An address shared by thousands of sites matches large amounts of harmless traffic, so it produces false positives. Analysts should check stronger evidence, such as the specific domain or host behavior, and tune the indicator rather than discard all threat intelligence."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "Timeline (all dates in 2027) for a flaw in a company's VPN appliance:\n\nFeb 3   Researcher privately reports the flaw to the vendor\nFeb 20  Vendor releases a patch and a public advisory\nFeb 24  Working exploit code is posted publicly\nMar 15  Company installs the patch\n\nFor how many days was the company's appliance unpatched while working exploit code was publicly available?",
+    "choices": [
+      "4",
+      "19",
+      "23",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "From February 24 to March 15, 2027, is 4 days (to Feb 28) + 15 days = 19 days. Counting from the patch release (23 days) or the private report (40 days) measures different windows, not the time an exploit was public."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "At a small water-treatment plant, an operator sees the cursor on the control screen move by itself and raise the chemical-dosing setpoint far above the safe level; she resets it right away. Investigators find that the control computer ran remote-access software reachable from the internet with a shared password. In addition to removing that internet access, which control would best keep a similar unauthorized change from causing harm?",
+    "choices": [
+      "Antivirus software installed on the control computer and updated with new signatures every day",
+      "Full-disk encryption on the control computer's hard drive, with the key stored in its security chip",
+      "Limits in the dosing controller that reject unsafe setpoints, plus alarms near those limits",
+      "A longer shared password for the remote-access software, changed every month by the plant manager"
+    ],
+    "answer": 2,
+    "explanation": "Safety limits enforced in the controller itself stop a dangerous value from taking effect, however the change was made, and alarms alert operators quickly. Disk encryption and antivirus do not stop a person who is already controlling the screen."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "The owner of a five-person accounting office says, \"We're too small for hackers to bother with, so there's no hurry to patch our internet-facing remote-access server.\" Which fact best counters this reasoning?",
+    "choices": [
+      "Nation-state groups always target the smallest businesses first because they have the least money to defend themselves",
+      "Patches are legally required only for companies with more than 50 employees",
+      "Attackers can find only servers whose addresses are posted on a company's own website",
+      "Automated tools scan the whole internet for vulnerable systems, whoever owns them"
+    ],
+    "answer": 3,
+    "explanation": "Many attacks are opportunistic: scanners sweep every reachable address looking for a known flaw, so size offers no protection. An exposed, unpatched server is found because it is vulnerable, not because it is important."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A hospital board approves this risk-appetite statement: \"We accept no risk that could harm patient safety. We accept moderate risk to non-clinical services when it saves money.\" Which decision is most consistent with the statement?",
+    "choices": [
+      "Delay patches on the infusion-pump management system to save staff time, but add redundancy to the cafeteria website",
+      "Add backup network links for the infusion-pump system, but keep the cafeteria menu site on one server",
+      "Accept every risk rated Low, including a rare flaw that could change medication doses",
+      "Buy cyber insurance and stop fixing risks to clinical systems, since any losses would be repaid"
+    ],
+    "answer": 1,
+    "explanation": "Spending to protect a clinical system while accepting some risk for a non-clinical website matches both parts of the statement. Insurance repays money but cannot undo harm to patients, which the board will not accept."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A company requires every employee to choose a new password every 60 days. In an authorized password audit, the security team cracks many of the stored hashes and finds that 40% of the recovered passwords follow patterns such as Spring2026!, Summer2026!, and Fall2026!. Which conclusion is best supported?",
+    "choices": [
+      "The 60-day interval is too long; requiring a new password every 30 days would break these seasonal patterns",
+      "Users should be required to add a special character, which would make these passwords strong",
+      "Forced changes breed predictable variants; end routine expiry and screen long passwords against common ones",
+      "These passwords are strong, because each contains uppercase and lowercase letters, a digit, and a symbol"
+    ],
+    "answer": 2,
+    "explanation": "When users must change passwords often, they make small, guessable changes, and crackers try such patterns first. Current guidance favors long passwords screened against common and breached lists, changed when there is evidence of compromise."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "An office's rear door unlocks automatically when a motion sensor just inside it detects someone approaching to leave (a \"request-to-exit\" sensor). Cameras show no one inside the building from 22:00 until morning. The access log shows:\n\n01:42:07  Rear door — request-to-exit — door opened\n01:42:15  Rear door — door closed\n01:58:31  Server room — badge 4410 (J. Ortiz) — access granted\n\nJ. Ortiz reported badge 4410 lost two days ago, but it was never deactivated, and he was at home all night. Which explanation fits the evidence best?",
+    "choices": [
+      "Someone outside triggered the exit sensor, then used the lost badge at the server room",
+      "An employee who was working late left through the rear door at 01:42 and came back in with his own badge",
+      "The rear door malfunctioned and opened by itself, and Ortiz entered the server room later as usual",
+      "Ortiz entered through the front door with his badge and then walked to the server room"
+    ],
+    "answer": 0,
+    "explanation": "No one was inside to trigger the exit sensor, so the \"request to exit\" was most likely triggered from outside, and the lost, still-active badge then opened the server room. Fixes include deactivating lost badges at once and alarming exit events that do not match a person leaving."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "At 10:05 a customer's phone suddenly shows \"No service.\" At 10:12 her bank password is reset using a code sent by text message, and at 10:20 money is transferred to an unfamiliar account. Her carrier later says her phone number was moved to a new SIM card at another store at 10:04. What most likely happened, and what would best have prevented it?",
+    "choices": [
+      "A keylogger on her phone; she should install antivirus software and scan the phone every day",
+      "A denial-of-service attack on the bank; the bank should use a content-delivery network",
+      "Credential stuffing; she should use a unique password for her bank account",
+      "SIM swapping; use an authenticator app or security key, and set a carrier PIN"
+    ],
+    "answer": 3,
+    "explanation": "The attacker took over her phone number, so the bank's text-message reset codes went to the attacker. Factors not tied to a phone number, plus a carrier PIN that blocks unauthorized transfers, defeat this attack; a unique password would not, because the reset bypassed it."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A company's help desk resets an employee's password for any caller who can state the employee's ID number and date of birth. ID numbers are printed on employee badges, and many birthdays are posted on social media. An attacker used this process to take over a manager's account. Which change best fixes the process?",
+    "choices": [
+      "Also ask callers for their job title, department, and manager's name before resetting the password",
+      "Confirm identity through the employee's enrolled device or a callback to the number on file",
+      "Allow password resets only during business hours, when more staff can listen in",
+      "Have the help desk ask callers to speak slowly so that agents can judge their voices"
+    ],
+    "answer": 1,
+    "explanation": "ID numbers, birthdays, and job titles are all discoverable, so asking for more of them does not prove identity. Verification through a device or phone number already registered to the employee ties the reset to the real person."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A warehouse's security cameras keep footage for 14 days before recording over it. Last year, six laptop thefts from its storage cage were discovered these numbers of days after they happened: 3, 9, 16, 21, 30, 45. For what fraction of the thefts was footage of the theft still available when the theft was discovered?",
+    "choices": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 1,
+    "explanation": "Only the thefts found after 3 and 9 days fall within the 14-day retention period, so 2 of 6, or 1/3, had footage. Detection delays longer than the retention period destroy evidence, so retention should be set from how long discovery actually takes."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A company installs bright lighting and large signs reading \"This area is under 24-hour video surveillance\" around its loading dock. The cameras record to a server, and footage is reviewed only after an incident is reported. What is the main function of the lights and signs?",
+    "choices": [
+      "Corrective: they repair damage and restore operations after a break-in",
+      "Preventive: they physically stop anyone from entering the loading dock",
+      "Deterrent: they discourage intruders, who expect to be seen and caught",
+      "Detective: they alert guards the moment someone enters the dock"
+    ],
+    "answer": 2,
+    "explanation": "Lights and warning signs work by changing an intruder's decision, which is deterrence. They block no one, and since the footage is reviewed only later, nothing alerts guards in real time."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "An access review covers employee T. Brooks, who was hired as a payroll clerk in 2021, moved to purchasing in 2023, and moved to marketing in 2025.\n\nSystem | Access | Granted\nPayroll system | Edit pay records | 2021\nPurchasing system | Approve purchase orders | 2023\nWebsite content system | Publish pages | 2025\nShared drive | Read the Marketing folder | 2025\n\nWhich access should the review flag, and why?",
+    "choices": [
+      "Payroll editing and purchase approval, which were kept from earlier jobs and never removed",
+      "Only website publishing, because changes to the public website are the most visible",
+      "None of it, because each permission was properly approved when it was granted",
+      "Only the shared-drive access, because read access to any folder breaks least privilege"
+    ],
+    "answer": 0,
+    "explanation": "Brooks has kept powers from two old roles, which is privilege creep; a marketing employee who can edit pay and approve purchases poses a fraud and misuse risk. Approval at the time access was granted does not justify keeping it after a job change."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "In one week, engineers at several different aerospace suppliers have their computers infected. None of them opened suspicious emails or attachments. All of them had recently visited the website of a small industry association that engineers use to download technical standards, and investigators find malicious code inserted into that site. Which technique does this describe?",
+    "choices": [
+      "A spear-phishing attack",
+      "A watering-hole attack",
+      "A pretexting attack",
+      "A typosquatting attack"
+    ],
+    "answer": 1,
+    "explanation": "In a watering-hole attack, attackers compromise a legitimate site that their target group visits and wait for victims to come to it. No email or fake domain was involved, which rules out phishing and typosquatting."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "Environmental sensors in a server room log one reading each day at noon. The room's policy calls for 18–27 °C and 30–60% relative humidity.\n\nDay | Temperature | Relative humidity\nMon | 22 °C | 44%\nTue | 22 °C | 37%\nWed | 23 °C | 25%\nThu | 22 °C | 17%\nFri | 22 °C | 12%\n\nWhich risk to the equipment is increasing over the week?",
+    "choices": [
+      "Condensation forming on circuit boards, because the humidity is rising",
+      "Overheating of the servers, because the temperature is climbing above policy",
+      "Static-electricity discharge, because the air is getting very dry",
+      "Corrosion of metal parts, because the air in the room is becoming damp"
+    ],
+    "answer": 2,
+    "explanation": "Temperature stays within policy while humidity falls well below 30%, and very dry air makes electrostatic discharge more likely. Condensation and corrosion are risks of humidity that is too high, the opposite of this trend."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "During a routine check of a hotel's lobby computers for guests, a technician finds a small plug-shaped device connected between the keyboard's cable and the computer's USB port. Hotel IT did not install it. What is the device most likely to be, and what should the technician do?",
+    "choices": [
+      "A USB extender for a loose connection; leave it in place so that the keyboard keeps working reliably",
+      "A Wi-Fi adapter that speeds up guest internet access; leave it connected for guests",
+      "A charger that a guest left behind; give it to the front desk as lost property",
+      "A hardware keylogger; remove it as evidence, report it, and check the other computers"
+    ],
+    "answer": 3,
+    "explanation": "A device placed inline with the keyboard can record every keystroke, including guests' passwords, and antivirus cannot see it. Keeping it as evidence and checking other public computers supports the investigation."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A university moves 40 separate web applications to single sign-on (SSO), so that students sign in once with the university's identity provider and are then let into every application. Which statement best describes how this changes risk?",
+    "choices": [
+      "Fewer passwords to manage, but one stolen login opens every app, so the identity provider needs MFA",
+      "SSO eliminates phishing, because students never type a password into any login page again",
+      "SSO reduces risk only for applications that already required MFA before the change",
+      "Each application now checks the password separately, so an attacker must defeat 40 separate checks"
+    ],
+    "answer": 0,
+    "explanation": "SSO reduces password reuse and puts sign-in under one well-defended system, but it concentrates risk: one compromised account reaches everything. That makes strong MFA and monitoring at the identity provider essential."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A hospital's records system decides access with rules such as: \"A user may open a patient's chart only if the user is a clinician, is assigned to the patient's current unit, is on shift right now, and is using a hospital-managed device.\" Which access-control model does this describe?",
+    "choices": [
+      "Discretionary access control, set by each record's owner",
+      "Mandatory access control based on classification labels",
+      "Role-based access control based only on job title",
+      "Attribute-based access control, using user, time, and device details"
+    ],
+    "answer": 3,
+    "explanation": "The decision combines attributes of the user (job type, unit), the environment (shift time), and the device, which is attribute-based access control. Role-based control would decide by job title alone, and under discretionary control a record's owner would decide whom to share it with."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "In a government agency's system, every file is labeled Unclassified, Secret, or Top Secret, and every user has a clearance level. A user cleared for Secret cannot open a Top Secret file, and a file's creator cannot change its label or share it with someone who lacks the needed clearance. Which access-control model is this?",
+    "choices": [
+      "Discretionary access control",
+      "Mandatory access control",
+      "Role-based access control",
+      "Attribute-based access control"
+    ],
+    "answer": 1,
+    "explanation": "In mandatory access control, the system enforces labels and clearances set by policy, and users cannot override them. In discretionary access control, the owner of a file decides who may use it."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "At a software company, 25 engineers have permanent administrator rights on production servers, although each one uses those rights only a few times a month. Which change best reduces the damage an attacker could do with one stolen engineer account?",
+    "choices": [
+      "Replace the 25 admin accounts with one shared admin account so that fewer accounts can be stolen",
+      "Require the 25 engineers to change their passwords every 30 days",
+      "Grant admin rights only on approved request, for a short time, and record the sessions",
+      "Let the engineers keep admin rights but hide the admin tools from their menus"
+    ],
+    "answer": 2,
+    "explanation": "With just-in-time access, a stolen account normally has no admin power, and each elevation is approved and recorded. A shared account removes accountability, and hiding tools does not remove the rights."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A hospital keeps an emergency \"break-glass\" account that bypasses normal approvals. Policy allows its use only during a declared outage of the normal login system, and its password is kept in a sealed envelope in a safe. The log shows that the account was used on a Tuesday at 14:30 to view 230 patient records. No outage was declared, and the login system was working normally. Which response is most appropriate?",
+    "choices": [
+      "Treat it as likely misuse: investigate who opened the safe and reset the password",
+      "Take no action, because the account exists precisely so that it can be used without any approval",
+      "Delete the account permanently so that it can never be used again, even in a real outage",
+      "Post the password on the staff intranet so that its use is more transparent"
+    ],
+    "answer": 0,
+    "explanation": "Use of an emergency account outside an emergency is a high-confidence warning sign that calls for investigation and a fresh password. Deleting the account would remove a needed fallback for real outages."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A credit union places numbered tamper-evident seals on the cases of the servers that run its ATM network and records each seal's number. During a monthly check, the seal on one server is torn and a new seal has been added, but its number does not match the records. No maintenance was logged. What should the team conclude?",
+    "choices": [
+      "Nothing is wrong, because seals often tear and get replaced during normal use",
+      "The seal records are probably wrong, so the team should update them to match the new number",
+      "The server's software must have been updated remotely, which changed the seal",
+      "The case may have been opened without authorization; inspect the hardware"
+    ],
+    "answer": 3,
+    "explanation": "The purpose of tamper-evident seals is to show unauthorized physical access; a broken, unrecorded replacement seal is exactly that evidence. The server should be checked for implanted devices or changed parts."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A university locks any account for 24 hours after 3 failed logins. During final exams, someone runs a script that submits wrong passwords for every username in the public student directory, and thousands of students cannot log in to submit their exams. Which change best keeps protection against password guessing while reducing this problem?",
+    "choices": [
+      "Remove the lockout and every other limit on failed login attempts so that students are never blocked",
+      "Use short, growing delays and per-source attempt limits, and add MFA",
+      "Lock accounts permanently after 3 failures until the help desk unlocks them",
+      "Increase the lockout period to 72 hours to discourage the attacker"
+    ],
+    "answer": 1,
+    "explanation": "Long lockouts let anyone who knows usernames deny service to everyone. Short delays and per-source limits still slow guessing, and MFA means a guessed password alone is not enough; longer or permanent lockouts make the denial of service worse."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "An employee reports a phishing email. Mail logs show the same message was delivered to 140 employees. Web-proxy logs show that 3 of them visited the link and submitted the fake login form. Which response best limits harm?",
+    "choices": [
+      "Purge the message from all mailboxes, block the link, and reset the 3 users' credentials",
+      "Reset the password of the employee who reported the email and then close the case",
+      "Reply to the sender's address and ask the sender to stop emailing employees at the company",
+      "Send a company-wide reminder about phishing and take no further action"
+    ],
+    "answer": 0,
+    "explanation": "Purging the message protects the 137 who have not yet clicked, blocking stops new visits, and resetting the 3 users' credentials and sessions shuts out an attacker who may already hold them. The person who reported the email is the one who did not fall for it."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A threat-intelligence partner reports that a known command-and-control server, 198.51.100.23, received a connection from the company's public IP address, 203.0.113.5, source port 41877, at 14:02:11. All 600 of the company's internal computers reach the internet through one NAT gateway that shares that public address. Which record would best identify the internal computer responsible?",
+    "choices": [
+      "The DHCP server's list of every address it leased to internal computers that day",
+      "The public registration (WHOIS) record that shows who owns the address 203.0.113.5",
+      "The NAT gateway's translation log for 203.0.113.5:41877 at 14:02:11",
+      "The firewall's log of inbound connections that it blocked at 14:02:11"
+    ],
+    "answer": 2,
+    "explanation": "Because every internal computer shares one public address, only the NAT translation for that exact time and source port ties the connection to an internal address; the DHCP lease can then map that address to a machine. WHOIS just names the company, and blocked inbound traffic is unrelated."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Customers of an online store keep receiving fake invoices whose From address is billing@store-example.com, the store's real domain. The store publishes SPF and DKIM records and a DMARC record with the policy p=none. DMARC reports show thousands of these forged messages failing SPF and DKIM alignment but still being delivered. Which change best stops receiving mail servers from delivering the forgeries?",
+    "choices": [
+      "Delete the store's SPF record so that forged messages can no longer refer to it when they are checked",
+      "Once legitimate mail passes, move the DMARC policy to quarantine, then reject",
+      "Add the forgers' sending IP addresses to the store's SPF record",
+      "Turn on TLS encryption for the store's own outgoing mail server"
+    ],
+    "answer": 1,
+    "explanation": "With p=none, DMARC only reports failures; quarantine or reject tells receiving servers to filter or refuse mail that fails alignment. Adding the forgers to SPF would make their mail pass, and TLS on the store's server does not affect mail the forgers send."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A scan of a company's customer portal reports: \"Server accepts SSL 3.0, TLS 1.0, TLS 1.2, TLS 1.3.\" All of the company's customers use current web browsers. Which action is best?",
+    "choices": [
+      "Disable TLS 1.3, because the newest version is the least tested",
+      "Leave every version enabled so that the portal works for as many clients as possible",
+      "Switch the portal to plain HTTP so that protocol flaws no longer apply",
+      "Disable SSL 3.0 and TLS 1.0 so that connections use only TLS 1.2 or 1.3"
+    ],
+    "answer": 3,
+    "explanation": "SSL 3.0 and TLS 1.0 have known weaknesses, and attackers may force a connection down to them; since every customer supports modern versions, disabling the old ones costs nothing. Plain HTTP would remove encryption entirely."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A company buys all of its TLS certificates from one certificate authority (CA). Its monitoring of public Certificate Transparency logs shows a newly issued certificate for login.company-example.com from a different CA, and no one at the company requested it. Which conclusion and action are most appropriate?",
+    "choices": [
+      "Someone may plan to impersonate the login site; investigate and ask the CA to revoke it",
+      "The certificate is harmless, because any certificate issued by a trusted CA is safe to ignore entirely",
+      "The company's own certificate has been revoked and must be replaced right away",
+      "No action is needed, because Certificate Transparency logs list only expired certificates"
+    ],
+    "answer": 0,
+    "explanation": "An unauthorized but valid certificate for the company's login name would let an attacker who can redirect traffic run a convincing fake site with no browser warning. Certificate Transparency makes such issuance visible so that it can be revoked; DNS CAA records can also limit which CAs may issue."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A marketing team created promo.shop-example.com as a DNS alias (CNAME) pointing to a page on a cloud hosting service. When the campaign ended, the team deleted the cloud page but left the DNS record in place. Why is this a security risk?",
+    "choices": [
+      "The leftover record will make the company's main website go offline the next time DNS records are refreshed",
+      "Visitors' browsers will keep a cached copy of the deleted page forever",
+      "Someone could claim that name on the cloud service and serve content on the company's subdomain",
+      "The leftover record reveals the company's internal IP addresses to the internet"
+    ],
+    "answer": 2,
+    "explanation": "The alias still sends visitors to a name on the cloud service that is no longer the company's; if an attacker registers it, the attacker's page appears at a trusted company address. Deleting DNS records when the resource they point to is removed prevents this \"subdomain takeover.\""
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A café customer types bank-example.com into a browser. The bank's site redirects plain-HTTP requests to HTTPS, but a device on the café network intercepts that first HTTP request and keeps the customer on an unencrypted copy of the site that relays everything to the real bank. Which control most directly prevents this?",
+    "choices": [
+      "A certificate with a longer encryption key on the bank's HTTPS site, renewed every year",
+      "Preloaded HTTP Strict Transport Security (HSTS), so browsers use HTTPS from the first request",
+      "A CAPTCHA on the bank's login page to block automated tools from signing in",
+      "Moving the HTTP-to-HTTPS redirect from the bank's web server to the bank's firewall"
+    ],
+    "answer": 1,
+    "explanation": "The attack works in the moment before the redirect, while the browser is still using HTTP. HSTS (especially when preloaded) makes the browser go straight to HTTPS, so there is no unencrypted request to intercept; a stronger certificate does not help if HTTPS is never used."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A network sensor summarizes one day of traffic leaving a branch office on TCP port 443:\n\nInternal host | Destination | Sessions | TLS handshake seen?\n10.4.1.15 | cdn.vendor-example.net | 312 | Yes\n10.4.1.22 | mail.provider-example.com | 140 | Yes\n10.4.1.37 | 192.0.2.77 | 1,880 | No — plaintext, non-web data\n10.4.1.41 | update.os-example.com | 25 | Yes\n\nWhich host most warrants investigation?",
+    "choices": [
+      "10.4.1.15, because content-delivery traffic can never be inspected by security tools",
+      "10.4.1.22, because email services should never use port 443 for any purpose",
+      "10.4.1.37, because non-TLS data on the HTTPS port suggests a hidden tunnel",
+      "10.4.1.41, because update servers are the most common source of malware infections"
+    ],
+    "answer": 2,
+    "explanation": "Port 443 normally carries TLS, so a large amount of plaintext, non-web data to a bare IP address is a protocol anomaly typical of tunnels and remote-access tools. The other hosts show normal encrypted sessions to named services."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A company reviews last year's phishing incidents and finds that 85% of the malicious links pointed to domains that had been registered less than 30 days before the attack. Which web-proxy control does this finding best support?",
+    "choices": [
+      "Block all websites whose domain names end in .com",
+      "Allow newly registered domains but block domains that were registered more than a year ago",
+      "Block only the exact domains that appeared in last year's incidents",
+      "Block or warn on newly registered domains, with a way to approve legitimate ones"
+    ],
+    "answer": 3,
+    "explanation": "Attackers often use fresh, throwaway domains, so domain age is a useful risk signal for links never seen before. Blocking only last year's domains misses the new ones attackers will register next."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "An analyst suspects that 54 GB of design files were copied out of a company over its internet connection one night. The connection's upload capacity is 50 megabits per second (Mbps), and flow records show the transfer used all of it. Using 1 GB = 8,000 megabits, how long would the transfer take?",
+    "choices": [
+      "18 minutes",
+      "2.4 hours",
+      "19.2 hours",
+      "144 hours"
+    ],
+    "answer": 1,
+    "explanation": "54 GB × 8,000 = 432,000 megabits; 432,000 ÷ 50 Mbps = 8,640 seconds = 2.4 hours, which easily fits in one night. Forgetting to convert bytes to bits gives 18 minutes."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "For two years, port 14 on a print-room switch has connected only the office printer, whose hardware (MAC) address begins with the printer maker's prefix. The switch log now shows:\n\nMon 07:58  Port 14 link down\nMon 07:59  Port 14 link up\nMon 07:59  New MAC address on port 14 — prefix belongs to a maker of small single-board computers\nMon 08:00  Printer's MAC address seen on port 14 again, alongside the new one\n\nNo IT work was scheduled. Which explanation is most likely?",
+    "choices": [
+      "Someone inserted a small computer inline with the printer as a hidden foothold",
+      "A printer firmware update changed the printer's MAC address so that it now shows a new maker's prefix",
+      "The switch port failed and the switch automatically replaced it with a spare",
+      "A user moved the printer to another floor and plugged in a new printer"
+    ],
+    "answer": 0,
+    "explanation": "A brief link drop followed by a new device from a hobby-computer maker, with the printer now behind it, matches an inline \"drop box.\" Firmware updates do not change a device's hardware maker, and the printer is still on the same port."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A company configures its internal DNS resolver so that lookups for domains on a list of known malware command servers return the address of an internal server, 10.0.0.250, instead of the real address. The next day, 10.0.0.250 logs connection attempts from three workstations. What does this setup accomplish?",
+    "choices": [
+      "It cuts infected machines off from their command servers and shows which ones are infected",
+      "It removes the malware from the three workstations automatically",
+      "It encrypts the company's DNS traffic so that attackers on the network cannot read it",
+      "It blocks phishing emails before they reach the three workstations"
+    ],
+    "answer": 0,
+    "explanation": "This DNS sinkhole cuts malware off from its controllers and turns each attempt into a detection showing which hosts need cleanup. The malware is still present on those workstations until it is removed."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A company's database server answers requests only from its internal application servers and has no reason to start connections to the internet. The firewall log shows:\n\n03:14:22  ALLOW  10.10.5.20 (database server) → 203.0.113.140 TCP 4444  — connection lasted 3 hours\n\nWhich conclusion and response are best?",
+    "choices": [
+      "This is a normal software update, since updates use long outbound connections to the vendor",
+      "The server may be compromised; isolate it, investigate, and block servers' outbound internet access",
+      "This is a scan from the internet that the firewall stopped, so no further action is needed",
+      "This is the nightly backup job, since backups usually run at about 3 a.m. and take hours"
+    ],
+    "answer": 1,
+    "explanation": "An outbound, hours-long session from a server that should never start internet connections, to an unknown address on an unusual port, suggests a remote-control channel. The firewall allowed it, so it was not stopped, and egress rules for servers should be tightened."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A company's perimeter firewall has carefully written IPv4 rules but no IPv6 rules, and its default IPv6 policy is \"allow.\" The company's internet provider recently began giving it public IPv6 addresses, and every workstation has IPv6 turned on by default. Which risk does this create?",
+    "choices": [
+      "IPv6 traffic is always encrypted, so the company's IDS can no longer read any traffic",
+      "The workstations will lose their IPv4 connections and be unable to reach the internet",
+      "There is no new risk, because IPv6 addresses are too long for attackers ever to find",
+      "Hosts may be reachable from the internet over IPv6, bypassing the IPv4 rules"
+    ],
+    "answer": 3,
+    "explanation": "Firewall rules apply only to the protocol they are written for, so an \"allow\" IPv6 policy opens a second, unfiltered path. IPv6 is not encrypted by default, and attackers find IPv6 hosts through DNS, logs, and other means rather than by scanning every address."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Internet traffic reaches a company's internal network only by passing through two firewalls in turn. Each uses first-match processing with the rules below.\n\nOuter firewall (internet → DMZ 192.0.2.0/24):\n1. Allow any → 192.0.2.10 TCP 443\n2. Allow any → 192.0.2.0/24 TCP 22\n3. Deny any → any\n\nInner firewall (DMZ → internal 10.1.0.0/16):\n1. Allow 192.0.2.10 → 10.1.4.20 TCP 5432\n2. Allow 192.0.2.0/24 → 10.1.0.0/16 TCP 22\n3. Deny any → any\n\nWhich statement is accurate?",
+    "choices": [
+      "An internet host can connect directly to the database at 10.1.4.20 on TCP 5432",
+      "No internet host can reach any DMZ server except the web server at 192.0.2.10",
+      "Internet hosts can SSH to any DMZ server, which can then SSH to any internal host",
+      "The web server cannot reach the database, because the outer firewall's deny rule blocks it"
+    ],
+    "answer": 2,
+    "explanation": "Outer rule 2 opens SSH from anywhere to the whole DMZ, and inner rule 2 lets any DMZ host SSH to every internal address, so a compromised DMZ server becomes a path inward. Traffic from the DMZ to the database passes only the inner firewall, where rule 1 allows it."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "During an investigation of suspected data theft, an analyst asks for firewall records of all connections from the file server to the internet over the past month. The firewall was set to log only traffic that it denied. Why does this setting hamper the investigation?",
+    "choices": [
+      "Logs of denied traffic are encrypted and cannot be read during an investigation",
+      "Logging only denied traffic fills the disk twice as fast, so older logs were overwritten",
+      "Any successful transfer was allowed traffic, so the firewall kept no record of it",
+      "The firewall would have blocked any theft, so the logs are not needed anyway"
+    ],
+    "answer": 2,
+    "explanation": "Data that actually left the network passed through allowed connections, which this firewall never logged. Logging allowed connections, at least from sensitive servers, is needed to reconstruct what happened."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "An IDS on a school network reports that one access port on a classroom switch sent frames from more than 40,000 different source MAC addresses in two minutes. Shortly afterward, computers on that switch begin receiving copies of traffic meant for other devices. Which explanation and control fit best?",
+    "choices": [
+      "A cabling loop caused a broadcast storm that copies every frame; turn on the spanning tree protocol",
+      "The switch's address table was flooded; limit the MAC addresses each port may learn",
+      "The DNS resolver's cache was poisoned; turn on DNSSEC validation",
+      "A device is sending forged ARP replies; turn on dynamic ARP inspection"
+    ],
+    "answer": 1,
+    "explanation": "A switch that runs out of room in its MAC address table forwards unknown traffic out of all ports, like a hub, which lets an eavesdropper see others' traffic. Port security caps the addresses learned per port; ARP spoofing would not involve tens of thousands of new source addresses."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A school blocks harmful websites by having its own DNS resolver refuse to look up blocked domain names. Students discover that they can still reach blocked sites after turning on a browser setting that sends DNS lookups over HTTPS to a public provider. Why does this get around the filter?",
+    "choices": [
+      "The lookups go, encrypted, to an outside resolver, so the school's resolver never sees them",
+      "HTTPS makes the blocked websites themselves invisible to every kind of filter",
+      "The browser setting changes the IP addresses of the blocked websites",
+      "DNS over HTTPS switches off the school's firewall for as long as the browser is open"
+    ],
+    "answer": 0,
+    "explanation": "The filter works only on lookups sent to the school's resolver; encrypted lookups to an outside provider skip it entirely. Schools respond by managing browser settings on their devices and blocking known public DNS-over-HTTPS services."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A firewall review lists these inbound rules (first match applies) with their hit counts for the past 180 days:\n\n1. Allow any → 192.0.2.10 TCP 443 — 2,450,118 hits\n2. Allow any → 192.0.2.25 TCP 21 — 0 hits (server 192.0.2.25 was retired last year)\n3. Allow any → 192.0.2.30 TCP 25 — 61,442 hits\n4. Deny any → any — 88,204 hits\n\nWhich change is most clearly justified?",
+    "choices": [
+      "Remove rule 4, because it blocks more traffic than any rule except rule 1",
+      "Remove rule 1, because the rule with the most hits carries the most risk",
+      "Move rule 2 to the top so that it is checked before the others",
+      "Remove rule 2, which still opens FTP to a retired server's address"
+    ],
+    "answer": 3,
+    "explanation": "A rule for a retired server serves no purpose and would expose whatever device is later given that address. The final deny rule is the default protection, and a heavily used rule is simply carrying the site's normal web traffic."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "On a Linux server, the deploy account's authorized_keys file lists four public keys, labeled alice@laptop, bob@laptop, carol@desktop, and contractor-2024. Bob left the company eight months ago, and the contractor's work ended in 2024. The server's log shows a successful key-based login yesterday using the key labeled bob@laptop. Which response is best?",
+    "choices": [
+      "Treat it as unauthorized: remove stale keys and investigate the session",
+      "Take no action, because key-based logins are more secure than password logins",
+      "Change the deploy account's password, which also cancels every key",
+      "Generate a new host key for the server so that the old keys stop working"
+    ],
+    "answer": 0,
+    "explanation": "A departed employee's key still grants access until it is removed, and changing a password or the server's host key does not affect authorized keys. The login must be investigated, and offboarding must include removing SSH keys."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A home-office worker's router log shows that a newly installed security camera automatically opened external port 8080 on the router and forwarded it to the camera, so the camera's web page can now be reached from the internet. The worker never set this up. Which change best keeps devices from doing this?",
+    "choices": [
+      "Change the camera's web port from 8080 to 8081",
+      "Turn off the router's Wi-Fi and connect every device by cable",
+      "Enable Wi-Fi Protected Setup (WPS) on the router",
+      "Disable UPnP so that devices cannot open router ports by themselves"
+    ],
+    "answer": 3,
+    "explanation": "Universal Plug and Play lets any device on the network ask the router to open ports, which is how the camera exposed itself. Changing the port number still leaves the camera reachable from the internet."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A company's policy requires critical patches to be installed within 14 days of their release. A critical patch was released on April 6. Installation dates (same year):\n\nSRV-A April 12 · SRV-B April 20 · SRV-C April 21 · SRV-D May 2 · SRV-E April 19\n\nHow many servers violated the policy?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The deadline is April 6 + 14 days = April 20, so SRV-B is on time. SRV-C (15 days) and SRV-D (26 days) are late, for 2 violations."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Several employees get a text message: \"Your company phone needs a mandatory security update. Install this profile.\" Those who tapped the link installed a configuration profile that adds a new trusted root certificate and sends all web traffic through a proxy server. The company's mobile-device management system did not send it. Why is this profile especially dangerous?",
+    "choices": [
+      "It removes the phone's storage encryption key, so all files are now stored unencrypted",
+      "The attacker can now read even HTTPS traffic without any browser warning",
+      "It only slows down the phone's web browsing, so the risk is to availability alone",
+      "Profiles cannot change any security settings, so the only risk is that the message is spam"
+    ],
+    "answer": 1,
+    "explanation": "A trusted root certificate lets the attacker's proxy present certificates the phone accepts for any site, so encrypted traffic can be decrypted and read silently. Phones should accept profiles only from the organization's MDM."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "EDR records this chain of processes on an accounts-payable workstation:\n\noutlook.exe → winword.exe (opening Invoice_4471.docm) → powershell.exe -WindowStyle Hidden -EncodedCommand JABzAD0ATgBlAHcA… → network connection to 198.51.100.61:443\n\nWhich interpretation is best?",
+    "choices": [
+      "Word is checking for its own updates, which it normally does through a hidden PowerShell window",
+      "The user opened PowerShell herself to fix a printer problem while reading the invoice",
+      "A macro in the emailed file launched hidden, encoded PowerShell that is contacting a server",
+      "The encoded command is part of Word's normal spell-checking feature"
+    ],
+    "answer": 2,
+    "explanation": "Word has no normal reason to start PowerShell, and a hidden window with an encoded command is a common way to disguise malicious scripts. The chain from an email attachment (.docm can hold macros) to an outbound connection fits a macro-based infection."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A file server's event log shows, at 02:11, a command that deletes all of the server's Volume Shadow Copies (its built-in restore points), and at 02:13 a change that disables the system's recovery options. No administrator was scheduled to work. What do these events most likely signal?",
+    "choices": [
+      "Routine disk cleanup that frees space for the night's backups",
+      "A backup job that finished successfully and removed temporary files",
+      "Preparation for ransomware encryption by removing local recovery options",
+      "A failing hard drive that is deleting data on its own"
+    ],
+    "answer": 2,
+    "explanation": "Ransomware commonly deletes restore points and disables recovery just before it encrypts files, so these events are an urgent warning. Responders should isolate the server immediately."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "Sales staff often charge their phones at free USB charging ports in airports. Which practice best reduces the risk that a tampered charging port reads data from a phone or installs software on it?",
+    "choices": [
+      "Use their own wall charger or a power-only USB adapter",
+      "Charge the phone only to 50% before unplugging it",
+      "Turn on Bluetooth while the phone is charging",
+      "Use the cable attached to the charging station instead of their own"
+    ],
+    "answer": 0,
+    "explanation": "A USB port can carry data as well as power; a wall outlet or a power-only adapter removes the data connection. How long the phone charges does not matter."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A school's application-allowlisting policy lets a program run if it is (1) signed by the operating-system vendor, (2) stored in C:\\Program Files\\, or (3) stored in C:\\Users\\<any user>\\AppData\\Local\\Temp\\, which an old math program needs. Only administrators can write to C:\\Program Files\\, but students can save files anywhere in their own user folders. Which rule undermines the allowlist?",
+    "choices": [
+      "Rule 1, because the operating-system vendor signs too many programs to trust",
+      "Rule 2, because Program Files is the most common place for malware to hide",
+      "None of them, because each rule names a trusted location or publisher",
+      "Rule 3, since students can save programs to their own Temp folder"
+    ],
+    "answer": 3,
+    "explanation": "An allowlist rule based on a folder is only as strong as control over who can write to that folder; students can write to their own Temp folders. A safer rule would allow the math program by its hash or publisher instead."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "An employee receives an email attachment named Invoice_0423.pdf.exe. Her computer is set to hide known file extensions, so she sees \"Invoice_0423.pdf\" with an icon that looks like a PDF. Which statement best describes the file?",
+    "choices": [
+      "A PDF file that was compressed to make it smaller",
+      "A program disguised as a document, which would run code if opened",
+      "A PDF file that the mail server already scanned and approved",
+      "A PDF file that is safe to open, as its icon shows"
+    ],
+    "answer": 1,
+    "explanation": "The real extension is the last one, .exe, which marks an executable program; the \".pdf\" and the icon are part of the disguise. Showing file extensions helps users spot this trick."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "An employee says a pop-up warned that her computer was infected and listed a phone number for \"Windows Support.\" The person she called had her install a remote-access tool (legitimate commercial software) and said he \"fixed\" the problem. EDR shows the tool still installed and set to start at every boot. What should IT conclude and do?",
+    "choices": [
+      "Nothing is wrong, because the remote-access tool is legitimate commercial software",
+      "A tech-support scam; isolate the PC, remove the tool, investigate, and reset passwords",
+      "The pop-up was harmless, so IT only needs to remind her to close pop-ups",
+      "IT should call the support number to confirm that the problem was really fixed"
+    ],
+    "answer": 1,
+    "explanation": "Legitimate tools become a backdoor when a scammer installs them; the startup setting gives the caller continuing access. The computer must be treated as compromised, and any credentials used on it reset."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "To make software builds faster, a development team had IT exclude the folder C:\\BuildCache\\ from antivirus scanning. Any user can write to that folder. An investigation later finds a password stealer that ran from C:\\BuildCache\\ for weeks without being detected. Which change best prevents a repeat?",
+    "choices": [
+      "Keep exclusions narrow, limit who can write to them, and review them regularly",
+      "Rename C:\\BuildCache\\ to a less obvious name and keep the exclusion in place",
+      "Remove antivirus from developer computers, since it slows builds and missed the stealer",
+      "Exclude every developer folder so that builds are fast and scanning is consistent"
+    ],
+    "answer": 0,
+    "explanation": "A broad exclusion on a folder anyone can write to is a blind spot malware can use. Narrow, reviewed exclusions on locations that only trusted processes can write to keep most of the speed benefit without the hiding place."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A vulnerability scan reports open findings on four servers. The team ranks servers by a weighted score: each critical finding counts 10 points, each high counts 5, and each medium counts 2.\n\nServer | Critical | High | Medium\nWeb-1 | 0 | 6 | 10\nMail-1 | 3 | 0 | 4\nFile-1 | 1 | 5 | 3\nHR-1 | 2 | 4 | 8\n\nWhich server has the highest weighted score?",
+    "choices": [
+      "Web-1",
+      "Mail-1",
+      "File-1",
+      "HR-1"
+    ],
+    "answer": 3,
+    "explanation": "The scores are Web-1 = 30 + 20 = 50, Mail-1 = 30 + 8 = 38, File-1 = 10 + 25 + 6 = 41, and HR-1 = 20 + 20 + 16 = 56. Web-1 has the most findings and Mail-1 the most critical findings, but neither has the highest weighted score."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A web server's authentication log shows:\n\n10:02:15  sudo: www-data : command not allowed ; COMMAND=/bin/bash\n10:02:41  sudo: www-data : command not allowed ; COMMAND=/usr/bin/cat /etc/shadow\n10:05:03  www-data ran /tmp/.x/check\n10:05:09  root shell started by a process owned by www-data\n\nThe www-data account exists only to run the web server software. What is the most likely explanation?",
+    "choices": [
+      "An administrator is doing routine maintenance while logged in as the web server account",
+      "The web server is restarting itself normally after a software update",
+      "An attacker who entered through the web app is escalating to root and seems to have succeeded",
+      "Someone is guessing the root password at the server's console login prompt"
+    ],
+    "answer": 2,
+    "explanation": "A service account should never run interactive commands; attempts to read password hashes, a program in a hidden /tmp folder, and then a root shell owned by that account show privilege escalation from a compromised web app. The server needs isolation and investigation."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A scan finds that the out-of-band management interfaces of 30 servers — which can power a server on or off, attach disk images, and show its console even when the operating system is off — are reachable from the general office network, and several still use the vendor's default password. Which change best reduces this risk?",
+    "choices": [
+      "Isolate the interfaces on a restricted management network with unique passwords",
+      "Install antivirus software on each server's operating system",
+      "Turn on full-disk encryption for each server's operating-system drive",
+      "Disable the operating-system firewall on each server so management traffic flows freely"
+    ],
+    "answer": 0,
+    "explanation": "These interfaces work independently of the operating system, so OS-level antivirus cannot protect them, and they give near-physical control of the server. Isolating them and removing default passwords shrinks who can reach them."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "After T. Nguyen changes her password Monday at 9:00, her account is locked out about every 30 minutes. Every failed login comes from her own second laptop in a conference room, where a mapped network drive is still connected and keeps retrying with the password saved before the change. No failures come from any other source. What is the most likely explanation?",
+    "choices": [
+      "A password-spraying attack is targeting every account in the company",
+      "An attacker took over her account and then changed her password",
+      "Her own second laptop keeps retrying her old, saved password",
+      "A brute-force attack from the internet is guessing her password"
+    ],
+    "answer": 2,
+    "explanation": "All failures come from one known device with stale saved credentials, right after a password change, which is a common harmless cause of repeated lockouts. Spraying would involve many accounts, and outside guessing would come from outside addresses."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "At a law firm, confidential documents are often left sitting in shared printer trays in a hallway that visitors walk through. Which control most directly addresses this?",
+    "choices": [
+      "Encrypt the hard drive of each employee's laptop",
+      "Release print jobs only when the owner badges in at the printer",
+      "Require every document to be printed in color",
+      "Move the printers closer to the visitor reception desk"
+    ],
+    "answer": 1,
+    "explanation": "\"Secure print\" releases a document only when its owner is standing at the printer, so pages do not sit unattended. Laptop encryption protects stored files, not paper in a tray."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A company's boardroom has a voice-assistant speaker that is always listening for its wake word and sends recordings to the maker's cloud service whenever it thinks it heard that word. Executives discuss confidential merger plans in the room. What is the main security risk?",
+    "choices": [
+      "The speaker could slow the boardroom's Wi-Fi during video calls",
+      "The speaker could overheat and damage the boardroom's equipment",
+      "There is no risk, because voice assistants store recordings only on the device",
+      "False activations could send confidential talk to the maker's servers"
+    ],
+    "answer": 3,
+    "explanation": "False wake-word detections can capture and upload private conversations, a confidentiality risk outside the company's control. Removing or muting such devices in sensitive rooms reduces it."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "Several remote employees, each working from a different home, report browser certificate warnings when visiting their bank and the company's webmail — but only when they are NOT connected to the company VPN. All of them use the same old model of home router, and one router, when checked, has its DNS server setting changed to an unknown address. Which explanation fits best?",
+    "choices": [
+      "The company's VPN certificate has expired, so every website now shows warnings",
+      "The routers' DNS settings were changed to send users to impostor servers",
+      "The banks' websites and the company's webmail are all down for maintenance",
+      "The laptops' disk encryption is corrupting the certificates stored on them"
+    ],
+    "answer": 1,
+    "explanation": "A hijacked DNS setting on the router points names to attacker servers; the browser warns because those servers cannot prove they own the real names. On the VPN, the company's DNS is used instead, so the warnings disappear."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A web app has a \"network test\" page that runs the operating system's ping command on whatever host name a user enters. Its access log shows:\n\nGET /tools/ping?host=192.0.2.8                     200   412 bytes\nGET /tools/ping?host=192.0.2.8;whoami              200   431 bytes\nGET /tools/ping?host=192.0.2.8;cat%20/etc/passwd   200   2,914 bytes\n\nWhich interpretation is best supported?",
+    "choices": [
+      "Someone is flooding the page with ping requests in order to take the server offline",
+      "A search engine is indexing the network-test page with different parameters",
+      "A user mistyped the host name, and the server returned longer error messages",
+      "Someone is testing whether the input reaches a shell, and the commands seem to run"
+    ],
+    "answer": 3,
+    "explanation": "Appending shell commands after a semicolon is how command injection is probed, and responses that grow as the commands change suggest their output is being returned. The fix is never to pass user input to a shell; validate it strictly and call ping with fixed arguments."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A web app has a \"preview a link\" feature: the server fetches any URL a user submits and shows the page's title and image. Logs show one user submitted http://169.254.169.254/latest/meta-data/iam/security-credentials/ — an address that, on the app's cloud platform, hands out the server's temporary cloud access keys, but only to requests coming from the server itself. What is the user attempting?",
+    "choices": [
+      "Server-side request forgery, using the server to reach an internal-only address",
+      "Cross-site scripting, storing a script that will run in other users' browsers",
+      "SQL injection, changing the app's database query through the URL field",
+      "Cross-site request forgery, making another user's browser submit a form"
+    ],
+    "answer": 0,
+    "explanation": "The attacker cannot reach that address directly, so the attacker asks the server to fetch it, abusing the server's trusted position. Defenses include allowing only approved external destinations and blocking internal and metadata addresses."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A gift-card site processes a purchase in two separate steps: first it checks that the card balance covers the price, then it subtracts the price. A user with a $50 card sends ten identical $50 purchase requests at the same instant, and four of them succeed. Which flaw and fix fit best?",
+    "choices": [
+      "SQL injection; switch the purchase query to a parameterized query",
+      "Cross-site scripting; encode the card balance before showing it on the page",
+      "A race condition; make check-and-subtract one atomic, locked transaction",
+      "Weak authentication; require the user to sign in again before each purchase"
+    ],
+    "answer": 2,
+    "explanation": "Several requests passed the balance check before any of them subtracted, so the balance was spent four times. Making check-and-update a single locked operation means each request sees the updated balance."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A developer adds a logging package to a web app. The build log shows:\n\n+ installed colourful-logz 1.0.2 (published 3 days ago, 41 downloads)\n  running install script: node setup.js\n  setup.js → HTTPS POST to 203.0.113.88/collect (sent 6 KB)\n\nThe package the team meant to use is \"colorful-logs,\" which has millions of downloads and no install script. Which explanation and safeguard fit best?",
+    "choices": [
+      "A normal package update, since every library reports its download statistics to a server when installed",
+      "A look-alike malicious package; review all new dependencies and install only pinned, approved versions",
+      "A slow mirror of the real package; switching to a faster internet connection will fix it",
+      "A licensing check; the app must pay for the library before deploying it to production"
+    ],
+    "answer": 1,
+    "explanation": "A brand-new, little-used package whose name imitates a popular one and whose install script sends data out is typical of a typosquatting supply-chain attack. Reviewing new dependencies and installing only approved, pinned versions (with install scripts restricted) blocks it; the developer's secrets on that machine should also be rotated."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A web app sets its session cookie with this header:\n\nSet-Cookie: sid=8f2a91c4…; HttpOnly; SameSite=Lax\n\nThe site still answers on plain HTTP as well as HTTPS. A user on public Wi-Fi follows an http:// link to the site, and an eavesdropper captures the session ID. Which change most directly prevents this?",
+    "choices": [
+      "Remove the HttpOnly attribute so that page scripts can manage the cookie",
+      "Change SameSite=Lax to SameSite=None so the cookie works across sites",
+      "Add the Secure attribute to the cookie, and redirect all HTTP requests to HTTPS",
+      "Shorten the session ID so that it travels faster over the network"
+    ],
+    "answer": 2,
+    "explanation": "Without the Secure attribute, the browser includes the cookie in unencrypted HTTP requests, where anyone on the network can read it. HttpOnly protects against page scripts, not network eavesdroppers."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "An employee clicked an emailed link, signed in on the company's real identity-provider page, and approved an app named \"DocuView Secure\" that asked for permission to \"read and send mail as you\" and \"keep access to data you have given it access to.\" Days later, emails are still being sent from her account even though she has changed her password. Which explanation and response fit best?",
+    "choices": [
+      "Her new password is too weak, so the attacker guessed it; make her choose a longer one",
+      "The identity provider's sign-in page was a fake copy; block that page's domain",
+      "Her mailbox has a forwarding rule; deleting that rule will stop the sending",
+      "She authorized a malicious app; revoke its consent and restrict app approvals"
+    ],
+    "answer": 3,
+    "explanation": "In consent phishing, the victim signs in on the real page and grants the attacker's app ongoing access through tokens, so changing the password does not cut it off. Revoking the app's consent ends the access, and admin approval for apps prevents a repeat."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A web app gives each user a signed token containing {\"user\":\"kim\",\"role\":\"student\"}. The server reads the role from the token on every request but never checks the token's signature. A student edits her token to say \"role\":\"teacher\" and gains teacher access. Which change fixes the flaw?",
+    "choices": [
+      "Verify each token's signature and reject any that fail",
+      "Encode the token in Base64 twice so that it is harder to read",
+      "Rename the role field so that users cannot find it in the token",
+      "Store the token in the browser's local storage instead of a cookie"
+    ],
+    "answer": 0,
+    "explanation": "A signature protects integrity only if the server checks it; verifying it means any edit to the token is detected and rejected. Encoding and renaming hide nothing from a determined user."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A data-loss-prevention rule blocks outgoing email containing any text in the form ###-##-#### (the U.S. Social Security number format). Last month it blocked 500 emails. Review shows that 470 of them contained only engineering part numbers such as 300-45-1102, and 30 contained real Social Security numbers. Which change best improves the rule?",
+    "choices": [
+      "Add context checks and exclude the known part-number ranges",
+      "Delete the rule, since most of what it blocks is harmless",
+      "Block all email sent by the engineering team",
+      "Widen the rule to block any 9-digit number in any format at all"
+    ],
+    "answer": 0,
+    "explanation": "Only 30 of 500 blocks (6%) were real, so the rule produces mostly false positives that waste time and push users to work around it. Adding context and excluding a known harmless pattern keeps the true detections while cutting the noise."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "Attackers built a game page that loads a bank's \"Confirm transfer\" page inside an invisible frame and places their \"Play\" button exactly over the bank's Confirm button. Which defense should the bank add to its pages?",
+    "choices": [
+      "A TLS certificate with a longer key for the bank's website",
+      "A header (CSP frame-ancestors) that forbids framing its pages",
+      "A requirement that customers use longer passwords",
+      "Encryption of the bank's transfer database at rest"
+    ],
+    "answer": 1,
+    "explanation": "This is clickjacking; if browsers refuse to show the bank's pages inside another site's frame, the hidden overlay cannot work. Certificates, passwords, and database encryption do not stop a user's own click from being redirected."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "Phishing emails contain links that start with a company's real domain, such as https://www.company-example.com/out?url=https://c0mpany-login.example.net, so recipients trust them. Clicking one passes briefly through the company's site and lands on a fake login page. Which change to the company's website best stops this abuse?",
+    "choices": [
+      "Move the company's website to a new, longer domain name",
+      "Add a privacy policy link to the bottom of every page",
+      "Allow redirects only to an approved list of destinations",
+      "Require HTTPS for the fake login page's domain"
+    ],
+    "answer": 2,
+    "explanation": "The company's site is acting as an open redirect that lends its trusted name to any destination. Limiting redirects to approved destinations removes that cover."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A developer encrypts image files with AES in ECB mode, which encrypts each 16-byte block separately with the same key. A reviewer opens an encrypted logo as an image and can still see the logo's outline. Why does this happen, and what is the better choice?",
+    "choices": [
+      "The 128-bit AES key is too short; switch to a 256-bit key and keep using ECB mode",
+      "AES cannot encrypt images; convert each image to text before encrypting it",
+      "The image was hashed instead of encrypted; encrypt it with SHA-256",
+      "Equal plaintext blocks encrypt identically; use a mode such as GCM with unique nonces"
+    ],
+    "answer": 3,
+    "explanation": "ECB maps equal blocks to equal ciphertext, so large areas of one color keep their shape. Modes that mix in a unique nonce, such as GCM, hide patterns and also detect tampering; a longer key does not fix ECB's pattern leak."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 2,
+    "stem": "A government agency's records must stay confidential for 30 years. Analysts warn that adversaries are recording the agency's encrypted traffic today in the hope of decrypting it later with large quantum computers, which could break the public-key methods now used to agree on session keys. Which action best addresses this threat?",
+    "choices": [
+      "Take no action, since traffic encrypted today can never be decrypted in the future",
+      "Switch from TLS to plain HTTP so that there is no encrypted traffic to record",
+      "Start moving key exchange to quantum-resistant algorithms",
+      "Require employees to double the length of their passwords"
+    ],
+    "answer": 2,
+    "explanation": "\"Harvest now, decrypt later\" matters most for data that must stay secret for decades, so protecting key exchange with post-quantum methods now protects recordings made today. Passwords do not protect traffic that has already been captured."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A document system labels each of its 200,000 stored files with a 32-bit checksum (2³² ≈ 4.29 × 10⁹ possible values) and treats any two files with the same checksum as identical copies. Assume checksums behave like random values. The expected number of pairs of different files sharing a checksum is about n(n − 1)/2 ÷ 2³², where n is the number of files. About how many such pairs are expected?",
+    "choices": [
+      "0.00005",
+      "4.7",
+      "9.3",
+      "46.6"
+    ],
+    "answer": 1,
+    "explanation": "200,000 × 199,999 ÷ 2 ≈ 2.0 × 10¹⁰ pairs, and dividing by 4.29 × 10⁹ gives about 4.7 expected collisions, so some different files would be wrongly treated as identical. Short checksums are not safe identifiers; a long cryptographic hash such as SHA-256 makes collisions practically impossible."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "An online pharmacy collected customers' home addresses and prescription lists only so that it could ship their orders. The marketing team now wants to use the prescription lists to target ads for related products, without telling customers or asking them. Which privacy principle would this most directly violate?",
+    "choices": [
+      "Purpose limitation, since the data would be reused for an unrelated aim",
+      "Availability, since customers might be unable to reach the pharmacy's website",
+      "Non-repudiation, since customers could deny that they placed their orders",
+      "Defense in depth, since the pharmacy would have too few layers of security"
+    ],
+    "answer": 0,
+    "explanation": "The data was gathered for shipping, and reusing sensitive health information for advertising without consent goes beyond that purpose. Availability and non-repudiation concern access to systems and proof of actions, not how data is used."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 3,
+    "stem": "A clinic releases this research table after generalizing ZIP codes and ages:\n\nZIP | Age | Diagnosis\n021** | 20–29 | Flu\n021** | 20–29 | Asthma\n021** | 20–29 | Flu\n021** | 30–39 | Diabetes\n021** | 30–39 | Flu\n024** | 20–29 | Asthma\n024** | 20–29 | Flu\n024** | 30–39 | Diabetes\n024** | 30–39 | Diabetes\n\nEvery combination of ZIP and age band appears at least twice. A person knows that her 35-year-old neighbor, who lives in ZIP 02450, is in the table. What can she learn?",
+    "choices": [
+      "Nothing, because every ZIP and age combination appears at least twice",
+      "The diagnosis, Diabetes, since both records in that group share it",
+      "Only that the neighbor has either Flu or Asthma",
+      "That the neighbor has Flu, because Flu is the most common diagnosis in the table"
+    ],
+    "answer": 1,
+    "explanation": "The neighbor must be one of the two 024**/30–39 records, and both say Diabetes, so she learns the diagnosis without knowing which row it is. Hiding identities in groups is not enough when every record in a group shares the same sensitive value."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "Attackers who stole a domain administrator's password deleted every backup on a company's backup server before launching ransomware. Which backup design would best have kept those backups safe?",
+    "choices": [
+      "More frequent backups stored on the same backup server",
+      "Compressed backups that take up less space on the backup server",
+      "Backup files renamed so that they look like ordinary documents",
+      "Immutable backups that even administrators cannot delete before a set date"
+    ],
+    "answer": 3,
+    "explanation": "Immutable storage refuses deletion or changes before the retention date, even from accounts with full admin rights, so stolen admin credentials cannot destroy the backups. More copies on the same deletable server fall to the same attack."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "A mobile app calls the company's API with requests like:\n\nhttps://api.example.com/v1/orders?api_key=SK_live_83hd27…\n\nThe company's web proxy and server access logs record full URLs, are kept for a year, and can be read by many staff members. Which change best protects the key?",
+    "choices": [
+      "Make the key shorter so that it takes up less space in the logs",
+      "Keep the key in the URL but switch the API from HTTPS to HTTP",
+      "Send it in a request header and replace the already-logged key",
+      "Keep the logs for two years so that misuse of the key can be traced"
+    ],
+    "answer": 2,
+    "explanation": "Secrets in URLs are written into access logs, proxy logs, and browser history, where many people can copy them; headers are normally not logged. Because the key is already exposed in a year of logs, it also needs to be replaced."
+  },
+  {
+    "exam_type": "AP_CYBER",
+    "section": "mcq",
+    "difficulty": 1,
+    "stem": "At a small software company, any developer can push code straight to the main branch, which is deployed automatically to production. Which control best reduces the risk that one developer, whether malicious or careless, ships harmful code alone?",
+    "choices": [
+      "Require developers to write longer commit messages for each change",
+      "Require approved pull requests before changes reach main",
+      "Deploy to production only once a week instead of on every change",
+      "Give every developer administrator rights to the repository"
+    ],
+    "answer": 1,
+    "explanation": "Required review applies two-person control to code: no single person's change reaches production unchecked. Deploying less often only delays harmful code; it does not catch it."
+  }
+]
