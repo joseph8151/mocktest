@@ -760,7 +760,7 @@
    "3.482"
   ],
   "answer": 0,
-  "explanation": "f(g(x)) = ln(eˣ − 1 + 2) = ln(eˣ + 1) = 1.5, so eˣ = e^1.5 − 1 and x = ln(e^1.5 − 1) ≈ 1.248. Composing in the other order, g(f(x)) = x + 1, gives 0.5."
+  "explanation": "f(g(x)) = ln(eˣ − 1 + 2) = ln(eˣ + 1) = 1.5, so eˣ = e^1.5 − 1 and x = ln(e^1.5 − 1) ≈ 1.248. Undoing the logarithm as if f(x) = ln x + 2 leads to eˣ = e^1.5 − 2, and x = e^1.5 − 2 ≈ 2.482 also forgets to take ln at the end."
  },
  {
   "exam_type": "AP_PRECALC",
@@ -1096,7 +1096,7 @@
    "3.229"
   ],
   "answer": 3,
-  "explanation": "Solve sin(π(t − 2)/6) = 0.6: π(t − 2)/6 = arcsin 0.6 ≈ 0.6435, so t ≈ 2 + 1.229 = 3.229. The value 6.771 is the second time the depth equals 5.5 m, when it is falling."
+  "explanation": "Solve sin(π(t − 2)/6) = 0.6: π(t − 2)/6 = arcsin 0.6 ≈ 0.6435, so t ≈ 2 + 1.229 = 3.229. The value 2.000 is the horizontal shift, when the depth is only at its midline of 4 m."
  },
  {
   "exam_type": "AP_PRECALC",

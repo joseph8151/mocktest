@@ -2025,5 +2025,232 @@
   ],
   "answer": 1,
   "explanation": "By the Fundamental Theorem, F′(x) = x² − 4x + 3 = (x − 1)(x − 3), which changes from positive to negative at x = 1. At x = 3, F′ changes from negative to positive, giving a relative minimum."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "Which of the following functions is a solution of the differential equation y″ + 4y = 0?",
+  "choices": [
+   "y = e^(2x)",
+   "y = sin(4x)",
+   "y = 2cos(x/2)",
+   "y = 3sin(2x)"
+  ],
+  "answer": 3,
+  "explanation": "If y = 3sin(2x), then y″ = −12sin(2x) = −4y, so y″ + 4y = 0. For e^(2x), y″ = 4y, which satisfies y″ − 4y = 0 instead."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "The population P of a colony of organisms changes at a rate that is directly proportional to the square root of the population. If t is time and k is a constant of proportionality, which differential equation models this situation?",
+  "choices": [
+   "dP/dt = k√t",
+   "P = k√t",
+   "dP/dt = √(kt)",
+   "dP/dt = k√P"
+  ],
+  "answer": 3,
+  "explanation": "\"Rate of change of P\" is dP/dt, and \"proportional to the square root of the population\" means k√P. The equation dP/dt = k√t would make the rate depend on time rather than on the population."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The slope field for a certain differential equation is shown at the points (x, y) with x and y in {−2, −1, 0, 1, 2}. Which of the following could be the differential equation?",
+  "choices": [
+   "dy/dx = y − x",
+   "dy/dx = x − y",
+   "dy/dx = xy",
+   "dy/dx = x + y"
+  ],
+  "answer": 1,
+  "explanation": "The segments are horizontal along the line y = x, positive below it (where x > y) and negative above it, which matches dy/dx = x − y. For y − x the signs would be reversed, and xy and x + y would give horizontal segments along the axes or along y = −x.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\" width=\"300\" height=\"280\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"136.0\" x2=\"290.0\" y2=\"136.0\"/><polygon points=\"294.0,136.0 286.0,132.0 286.0,140.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"158.0\" y1=\"250.0\" x2=\"158.0\" y2=\"14.0\"/><polygon points=\"158.0,10.0 154.0,18.0 162.0,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"62.6\" y=\"152.0\" text-anchor=\"middle\">-2</text><text x=\"110.3\" y=\"152.0\" text-anchor=\"middle\">-1</text><text x=\"205.7\" y=\"152.0\" text-anchor=\"middle\">1</text><text x=\"253.4\" y=\"152.0\" text-anchor=\"middle\">2</text><text x=\"153.0\" y=\"228.7\" text-anchor=\"end\">-2</text><text x=\"153.0\" y=\"184.8\" text-anchor=\"end\">-1</text><text x=\"153.0\" y=\"97.2\" text-anchor=\"end\">1</text><text x=\"153.0\" y=\"53.3\" text-anchor=\"end\">2</text><text x=\"153.0\" y=\"152.0\" text-anchor=\"end\">O</text><text x=\"292.0\" y=\"128.0\" font-style=\"italic\">x</text><text x=\"166.0\" y=\"20.0\" font-style=\"italic\">y</text></g><g stroke=\"#0a1f44\" stroke-width=\"2.2\" stroke-linecap=\"round\"><line x1=\"54.0\" y1=\"223.7\" x2=\"71.2\" y2=\"223.7\"/><line x1=\"56.3\" y1=\"174.0\" x2=\"68.9\" y2=\"185.7\"/><line x1=\"58.5\" y1=\"128.5\" x2=\"66.7\" y2=\"143.5\"/><line x1=\"59.7\" y1=\"84.1\" x2=\"65.5\" y2=\"100.2\"/><line x1=\"60.4\" y1=\"40.0\" x2=\"64.9\" y2=\"56.6\"/><line x1=\"104.0\" y1=\"229.5\" x2=\"116.6\" y2=\"217.9\"/><line x1=\"101.7\" y1=\"179.8\" x2=\"118.9\" y2=\"179.8\"/><line x1=\"104.0\" y1=\"130.2\" x2=\"116.6\" y2=\"141.8\"/><line x1=\"106.2\" y1=\"84.6\" x2=\"114.4\" y2=\"99.7\"/><line x1=\"107.4\" y1=\"40.2\" x2=\"113.2\" y2=\"56.4\"/><line x1=\"153.9\" y1=\"231.2\" x2=\"162.1\" y2=\"216.2\"/><line x1=\"151.7\" y1=\"185.7\" x2=\"164.3\" y2=\"174.0\"/><line x1=\"149.4\" y1=\"136.0\" x2=\"166.6\" y2=\"136.0\"/><line x1=\"151.7\" y1=\"86.3\" x2=\"164.3\" y2=\"98.0\"/><line x1=\"153.9\" y1=\"40.8\" x2=\"162.1\" y2=\"55.8\"/><line x1=\"202.8\" y1=\"231.8\" x2=\"208.6\" y2=\"215.6\"/><line x1=\"201.6\" y1=\"187.4\" x2=\"209.8\" y2=\"172.3\"/><line x1=\"199.4\" y1=\"141.8\" x2=\"212.0\" y2=\"130.2\"/><line x1=\"197.1\" y1=\"92.2\" x2=\"214.3\" y2=\"92.2\"/><line x1=\"199.4\" y1=\"42.5\" x2=\"212.0\" y2=\"54.1\"/><line x1=\"251.1\" y1=\"232.0\" x2=\"255.6\" y2=\"215.4\"/><line x1=\"250.5\" y1=\"187.9\" x2=\"256.3\" y2=\"171.8\"/><line x1=\"249.3\" y1=\"143.5\" x2=\"257.5\" y2=\"128.5\"/><line x1=\"247.1\" y1=\"98.0\" x2=\"259.7\" y2=\"86.3\"/><line x1=\"244.8\" y1=\"48.3\" x2=\"262.0\" y2=\"48.3\"/></g></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The slope field shown is for the differential equation dy/dx = (y − 1)/2. Let y = f(x) be the particular solution with f(0) = 2. Which of the following is true?",
+  "choices": [
+   "f(x) approaches 1 as x → ∞.",
+   "f has a relative maximum at x = 0.",
+   "f is decreasing for x > 0.",
+   "f(x) increases without bound as x → ∞."
+  ],
+  "answer": 3,
+  "explanation": "Above the line y = 1 the slopes are positive and grow as y grows, so the solution through (0, 2) increases faster and faster; indeed f(x) = 1 + e^(x/2) → ∞. The solution approaches y = 1 only as x → −∞.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\" width=\"300\" height=\"280\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"179.8\" x2=\"290.0\" y2=\"179.8\"/><polygon points=\"294.0,179.8 286.0,175.8 286.0,183.8\" fill=\"#222\" stroke=\"none\"/><line x1=\"158.0\" y1=\"250.0\" x2=\"158.0\" y2=\"14.0\"/><polygon points=\"158.0,10.0 154.0,18.0 162.0,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"62.6\" y=\"195.8\" text-anchor=\"middle\">-2</text><text x=\"110.3\" y=\"195.8\" text-anchor=\"middle\">-1</text><text x=\"205.7\" y=\"195.8\" text-anchor=\"middle\">1</text><text x=\"253.4\" y=\"195.8\" text-anchor=\"middle\">2</text><text x=\"153.0\" y=\"228.7\" text-anchor=\"end\">-1</text><text x=\"153.0\" y=\"141.0\" text-anchor=\"end\">1</text><text x=\"153.0\" y=\"97.2\" text-anchor=\"end\">2</text><text x=\"153.0\" y=\"53.3\" text-anchor=\"end\">3</text><text x=\"153.0\" y=\"195.8\" text-anchor=\"end\">O</text><text x=\"292.0\" y=\"171.8\" font-style=\"italic\">x</text><text x=\"166.0\" y=\"20.0\" font-style=\"italic\">y</text></g><g stroke=\"#0a1f44\" stroke-width=\"2.2\" stroke-linecap=\"round\"><line x1=\"56.3\" y1=\"217.9\" x2=\"68.9\" y2=\"229.5\"/><line x1=\"54.8\" y1=\"176.3\" x2=\"70.4\" y2=\"183.4\"/><line x1=\"54.0\" y1=\"136.0\" x2=\"71.2\" y2=\"136.0\"/><line x1=\"54.8\" y1=\"95.7\" x2=\"70.4\" y2=\"88.6\"/><line x1=\"56.3\" y1=\"54.1\" x2=\"68.9\" y2=\"42.5\"/><line x1=\"104.0\" y1=\"217.9\" x2=\"116.6\" y2=\"229.5\"/><line x1=\"102.5\" y1=\"176.3\" x2=\"118.1\" y2=\"183.4\"/><line x1=\"101.7\" y1=\"136.0\" x2=\"118.9\" y2=\"136.0\"/><line x1=\"102.5\" y1=\"95.7\" x2=\"118.1\" y2=\"88.6\"/><line x1=\"104.0\" y1=\"54.1\" x2=\"116.6\" y2=\"42.5\"/><line x1=\"151.7\" y1=\"217.9\" x2=\"164.3\" y2=\"229.5\"/><line x1=\"150.2\" y1=\"176.3\" x2=\"165.8\" y2=\"183.4\"/><line x1=\"149.4\" y1=\"136.0\" x2=\"166.6\" y2=\"136.0\"/><line x1=\"150.2\" y1=\"95.7\" x2=\"165.8\" y2=\"88.6\"/><line x1=\"151.7\" y1=\"54.1\" x2=\"164.3\" y2=\"42.5\"/><line x1=\"199.4\" y1=\"217.9\" x2=\"212.0\" y2=\"229.5\"/><line x1=\"197.9\" y1=\"176.3\" x2=\"213.5\" y2=\"183.4\"/><line x1=\"197.1\" y1=\"136.0\" x2=\"214.3\" y2=\"136.0\"/><line x1=\"197.9\" y1=\"95.7\" x2=\"213.5\" y2=\"88.6\"/><line x1=\"199.4\" y1=\"54.1\" x2=\"212.0\" y2=\"42.5\"/><line x1=\"247.1\" y1=\"217.9\" x2=\"259.7\" y2=\"229.5\"/><line x1=\"245.6\" y1=\"176.3\" x2=\"261.2\" y2=\"183.4\"/><line x1=\"244.8\" y1=\"136.0\" x2=\"262.0\" y2=\"136.0\"/><line x1=\"245.6\" y1=\"95.7\" x2=\"261.2\" y2=\"88.6\"/><line x1=\"247.1\" y1=\"54.1\" x2=\"259.7\" y2=\"42.5\"/></g></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "Let y = f(x) be the solution to the differential equation dy/dx = x + y with initial condition f(−1) = 1. Which of the following is true about f at x = −1?",
+  "choices": [
+   "f has a relative maximum at x = −1.",
+   "f has a relative minimum at x = −1.",
+   "The graph of f has a point of inflection at x = −1.",
+   "f is increasing at x = −1."
+  ],
+  "answer": 1,
+  "explanation": "At (−1, 1), dy/dx = −1 + 1 = 0, so x = −1 is a critical point. Differentiating the equation gives d²y/dx² = 1 + dy/dx = 1 > 0 there, so by the Second Derivative Test f has a relative minimum."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Let y = f(x) be the particular solution to the differential equation dy/dx = xy² with f(0) = 1. Which of the following is f(x)?",
+  "choices": [
+   "e^(x²/2)",
+   "1/(1 − x²)",
+   "−2/(x² + 2)",
+   "2/(2 − x²)"
+  ],
+  "answer": 3,
+  "explanation": "Separate: y^(−2) dy = x dx, so −1/y = x²/2 + C. From f(0) = 1, C = −1, so 1/y = 1 − x²/2 and y = 2/(2 − x²). The exponential form would solve dy/dx = xy, not xy²."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "Let y = f(x) be the particular solution to the differential equation dy/dx = e^(x − y) with f(0) = ln 2. Which of the following is f(x)?",
+  "choices": [
+   "x + ln 2",
+   "ln(eˣ + 1)",
+   "ln(eˣ + 2)",
+   "eˣ + ln 2 − 1"
+  ],
+  "answer": 1,
+  "explanation": "Rewrite e^(x − y) = eˣ/eʸ and separate: eʸ dy = eˣ dx, so eʸ = eˣ + C. At (0, ln 2), 2 = 1 + C gives C = 1, so y = ln(eˣ + 1). Taking C = 2 from the value eʸ = 2 without subtracting e⁰ = 1 leads to ln(eˣ + 2)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "The amount of a radioactive substance decreases at a rate proportional to the amount present, and its half-life is 5 years. If 80 grams are present initially, how many grams remain after 15 years?",
+  "choices": [
+   "10",
+   "16",
+   "20",
+   "40"
+  ],
+  "answer": 0,
+  "explanation": "A rate proportional to the amount gives exponential decay, A(t) = 80(1/2)^(t/5). After 15 years, three half-lives have passed, so A = 80/8 = 10 grams."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "A bacteria population P grows at a rate proportional to its size, so dP/dt = kP. If P(0) = 500 and P(2) = 1500, where t is in hours, what is P(6)?",
+  "choices": [
+   "4500",
+   "9000",
+   "13500",
+   "40500"
+  ],
+  "answer": 2,
+  "explanation": "The solution is P = 500e^(kt), and P(2) = 1500 gives e^(2k) = 3. Then P(6) = 500(e^(2k))³ = 500·27 = 13500. Assuming linear growth of 1000 every 2 hours would give 4500."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "A cup of tea is placed in a room kept at 20°C. Its temperature T, in °C, satisfies dT/dt = −k(T − 20), where t is in minutes and k is a positive constant. If T(0) = 90 and T(10) = 55, what is T(20)?",
+  "choices": [
+   "20",
+   "27.5",
+   "37.5",
+   "45"
+  ],
+  "answer": 2,
+  "explanation": "The solution is T = 20 + 70e^(−kt). From T(10) = 55, 70e^(−10k) = 35, so e^(−10k) = 1/2, and T(20) = 20 + 70(1/4) = 37.5. A linear drop of 35° every 10 minutes would give 20, which ignores that the cooling slows down."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Let y = f(x) be a solution to the differential equation dy/dx = x² − y. What is the value of d²y/dx² at the point (1, 2)?",
+  "choices": [
+   "-1",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Differentiating implicitly, d²y/dx² = 2x − dy/dx. At (1, 2), dy/dx = 1 − 2 = −1, so d²y/dx² = 2 − (−1) = 3. Treating y as a constant when differentiating gives 2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "Which of the following is a constant solution of the differential equation dy/dx = (y − 1)/x² for x ≠ 0?",
+  "choices": [
+   "y = −1",
+   "y = 0",
+   "y = 1",
+   "y = x"
+  ],
+  "answer": 2,
+  "explanation": "A constant function has derivative 0, so it is a solution exactly when (y − 1)/x² = 0, that is, y = 1. For y = 0 the right side is −1/x², which is not 0."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The slope field for a differential equation is shown at the points (x, y) with x in {−2, −1, 0, 1, 2} and y in {−2, −1, 1, 2}. Which of the following could be the differential equation?",
+  "choices": [
+   "dy/dx = x/y",
+   "dy/dx = −x/y",
+   "dy/dx = −y/x",
+   "dy/dx = xy"
+  ],
+  "answer": 1,
+  "explanation": "The segments are horizontal along x = 0, negative in the first and third quadrants and positive in the second and fourth, and steeper when |x| is large relative to |y|. These features fit −x/y, whose solution curves are circles; −y/x would be undefined along x = 0.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 270\" width=\"300\" height=\"270\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"131.0\" x2=\"290.0\" y2=\"131.0\"/><polygon points=\"294.0,131.0 286.0,127.0 286.0,135.0\" fill=\"#222\" stroke=\"none\"/><line x1=\"158.0\" y1=\"240.0\" x2=\"158.0\" y2=\"14.0\"/><polygon points=\"158.0,10.0 154.0,18.0 162.0,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"62.6\" y=\"147.0\" text-anchor=\"middle\">-2</text><text x=\"110.3\" y=\"147.0\" text-anchor=\"middle\">-1</text><text x=\"205.7\" y=\"147.0\" text-anchor=\"middle\">1</text><text x=\"253.4\" y=\"147.0\" text-anchor=\"middle\">2</text><text x=\"153.0\" y=\"219.8\" text-anchor=\"end\">-2</text><text x=\"153.0\" y=\"177.9\" text-anchor=\"end\">-1</text><text x=\"153.0\" y=\"94.1\" text-anchor=\"end\">1</text><text x=\"153.0\" y=\"52.2\" text-anchor=\"end\">2</text><text x=\"153.0\" y=\"147.0\" text-anchor=\"end\">O</text><text x=\"292.0\" y=\"123.0\" font-style=\"italic\">x</text><text x=\"166.0\" y=\"20.0\" font-style=\"italic\">y</text></g><g stroke=\"#0a1f44\" stroke-width=\"2.2\" stroke-linecap=\"round\"><line x1=\"56.2\" y1=\"209.2\" x2=\"69.1\" y2=\"220.5\"/><line x1=\"58.4\" y1=\"165.5\" x2=\"66.9\" y2=\"180.4\"/><line x1=\"58.4\" y1=\"96.5\" x2=\"66.9\" y2=\"81.6\"/><line x1=\"56.2\" y1=\"52.8\" x2=\"69.1\" y2=\"41.5\"/><line x1=\"102.4\" y1=\"211.4\" x2=\"118.2\" y2=\"218.3\"/><line x1=\"103.9\" y1=\"167.3\" x2=\"116.8\" y2=\"178.6\"/><line x1=\"103.9\" y1=\"94.7\" x2=\"116.8\" y2=\"83.4\"/><line x1=\"102.4\" y1=\"50.6\" x2=\"118.2\" y2=\"43.7\"/><line x1=\"149.4\" y1=\"214.8\" x2=\"166.6\" y2=\"214.8\"/><line x1=\"149.4\" y1=\"172.9\" x2=\"166.6\" y2=\"172.9\"/><line x1=\"149.4\" y1=\"89.1\" x2=\"166.6\" y2=\"89.1\"/><line x1=\"149.4\" y1=\"47.2\" x2=\"166.6\" y2=\"47.2\"/><line x1=\"197.8\" y1=\"218.3\" x2=\"213.6\" y2=\"211.4\"/><line x1=\"199.2\" y1=\"178.6\" x2=\"212.1\" y2=\"167.3\"/><line x1=\"199.2\" y1=\"83.4\" x2=\"212.1\" y2=\"94.7\"/><line x1=\"197.8\" y1=\"43.7\" x2=\"213.6\" y2=\"50.6\"/><line x1=\"246.9\" y1=\"220.5\" x2=\"259.8\" y2=\"209.2\"/><line x1=\"249.1\" y1=\"180.4\" x2=\"257.6\" y2=\"165.5\"/><line x1=\"249.1\" y1=\"81.6\" x2=\"257.6\" y2=\"96.5\"/><line x1=\"246.9\" y1=\"41.5\" x2=\"259.8\" y2=\"52.8\"/></g></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Let y = f(x) be the particular solution to the differential equation dy/dx = (x + 1)/y with f(0) = 2. Using the line tangent to the graph of f at x = 0, what is the approximation of f(0.2)?",
+  "choices": [
+   "2.05",
+   "2.1",
+   "2.2",
+   "2.4"
+  ],
+  "answer": 1,
+  "explanation": "At (0, 2), dy/dx = (0 + 1)/2 = 1/2, so the tangent line is y = 2 + x/2 and f(0.2) ≈ 2 + 0.1 = 2.1. Using a slope of 1 (forgetting to divide by y) gives 2.2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "The rate of change of a quantity y with respect to time t is proportional to the difference between 100 and y, so dy/dt = k(100 − y) for a positive constant k. Which of the following is the general solution?",
+  "choices": [
+   "y = 100 − Ce^(−kt)",
+   "y = 100 + Ce^(kt)",
+   "y = 100e^(−kt) + C",
+   "y = 100 − Ce^(kt)"
+  ],
+  "answer": 0,
+  "explanation": "Separate: dy/(100 − y) = k dt, so −ln|100 − y| = kt + c, giving 100 − y = Ce^(−kt) and y = 100 − Ce^(−kt). The form 100 + Ce^(kt) solves dy/dt = k(y − 100), where solutions move away from 100 instead of toward it."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Let y = f(x) be the particular solution to the differential equation dy/dx = 2y·cos x with f(0) = 3. Which of the following is f(x)?",
+  "choices": [
+   "e^(2sin x) + 2",
+   "3e^(−2sin x)",
+   "3e^(sin² x)",
+   "3e^(2sin x)"
+  ],
+  "answer": 3,
+  "explanation": "Separate: dy/y = 2cos x dx, so ln|y| = 2sin x + C and y = Ae^(2sin x). The initial condition gives A = 3. Adding the constant after exponentiating, as in e^(2sin x) + 2, does not satisfy the equation."
  }
 ]

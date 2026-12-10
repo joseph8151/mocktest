@@ -1170,15 +1170,15 @@
   "exam_type": "AP_PSYCH",
   "section": "mcq",
   "difficulty": 2,
-  "stem": "A study finds a correlation of +0.25 between the number of hours of violent video games adolescents play each week and the number of aggressive acts their teachers report. Which interpretation is most accurate?",
+  "stem": "A researcher studying violent video games reports how weekly hours of play correlate with four measures in adolescents: aggressive acts reported by teachers (+0.25), helping behavior observed at school (−0.48), hours of sleep (−0.12), and grade point average (+0.05). Which measure has the strongest relationship with hours of play?",
   "choices": [
-   "There is a weak positive relationship; it does not show that the games cause aggression.",
-   "There is a strong positive relationship showing that the games cause aggression.",
-   "There is a weak negative relationship; more gaming is linked to less aggression.",
-   "25 percent of the adolescents became aggressive because of the games."
+   "Helping behavior",
+   "Aggressive acts",
+   "Hours of sleep",
+   "Grade point average"
   ],
   "answer": 0,
-  "explanation": "A coefficient of +0.25 indicates a weak positive association, and correlational data cannot establish cause, since aggressive adolescents may choose violent games. The coefficient is not a percentage of people."
+  "explanation": "The strength of a correlation depends on its absolute value, so −0.48 is the strongest; the negative sign shows only that more play goes with less helping. Even this correlation cannot show that the games cause the difference."
  },
  {
   "exam_type": "AP_PSYCH",
