@@ -216,7 +216,7 @@
    "4147"
   ],
   "answer": 2,
-  "explanation": "n ≥ (2.576/0.02)²(0.12)(0.88) ≈ 1751.6, which rounds up to 1752. Using 0.5 instead of the pilot estimate gives a much larger sample than necessary, and 1.96 is the critical value for 95%, not 99%."
+  "explanation": "n ≥ (2.576/0.02)²(0.12)(0.88) ≈ 1751.7, which rounds up to 1752. Using 0.5 instead of the pilot estimate gives a much larger sample than necessary, and 1.96 is the critical value for 95%, not 99%."
  },
  {
   "exam_type": "AP_STAT",

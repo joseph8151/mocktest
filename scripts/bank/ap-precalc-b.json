@@ -760,7 +760,7 @@
    "3.482"
   ],
   "answer": 0,
-  "explanation": "f(g(x)) = ln(eˣ − 1 + 2) = ln(eˣ + 1) = 1.5, so eˣ = e^1.5 − 1 and x = ln(e^1.5 − 1) ≈ 1.248. Undoing the logarithm as if f(x) = ln x + 2 leads to eˣ = e^1.5 − 2, and x = e^1.5 − 2 ≈ 2.482 also forgets to take ln at the end."
+  "explanation": "f(g(x)) = ln(eˣ − 1 + 2) = ln(eˣ + 1) = 1.5, so eˣ = e^1.5 − 1 and x = ln(e^1.5 − 1) ≈ 1.248. The value 2.482 equals e^1.5 − 2: it comes from undoing the logarithm without composing f with g correctly and then never taking ln of the result."
  },
  {
   "exam_type": "AP_PRECALC",
@@ -920,7 +920,7 @@
   "exam_type": "AP_PRECALC",
   "section": "calc",
   "difficulty": 3,
-  "stem": "A patient receives a 200-milligram dose of a drug every 6 hours, starting at t = 0. The body eliminates 15% of the drug present each hour. How many milligrams are in the body just before the third dose (t = 12)?",
+  "stem": "A patient receives a 200-milligram dose of a drug every 6 hours, starting at t = 0. The body eliminates 15% of the drug present each hour, so the amount present is multiplied by 0.85 every hour. How many milligrams are in the body just before the third dose (t = 12)?",
   "choices": [
    "28.448",
    "56.897",
@@ -1368,7 +1368,7 @@
   "exam_type": "AP_PRECALC",
   "section": "calc",
   "difficulty": 3,
-  "stem": "In a certain city, the longest day of the year has 15.2 hours of daylight (day t = 172) and the shortest has 9.1 hours (day t = 355). Daylight hours are modeled by a sinusoidal function with period 365 days. According to the model, at about what value of t in the first half of the year does daylight first reach 13 hours?",
+  "stem": "In a certain city, the longest day of the year has 15.2 hours of daylight (day t = 172) and the shortest has 9.1 hours (day t = 355). Daylight hours are modeled by a sinusoidal function with period 365 days whose maximum is at t = 172. According to the model, at about what value of t in the first half of the year does daylight first reach 13 hours?",
   "choices": [
    "74.8",
    "97.2",

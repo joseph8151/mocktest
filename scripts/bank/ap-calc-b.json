@@ -725,7 +725,7 @@
    "3.000"
   ],
   "answer": 0,
-  "explanation": "f′(x) = 0 at x = √π ≈ 1.772 and x = √(2π) ≈ 2.507 in (0, 3). f′ changes from positive to negative at √π, so f has a relative maximum there; at √(2π) it has a relative minimum. At x ≈ 2.507 f′ changes from negative to positive, which is a relative minimum."
+  "explanation": "f′(x) = 0 at x = √π ≈ 1.772 and x = √(2π) ≈ 2.507 in (0, 3). f′ changes from positive to negative at √π, so f has a relative maximum there. At √(2π) ≈ 2.507, f′ changes from negative to positive, so f has a relative minimum there."
  },
  {
   "exam_type": "AP_CALCAB",

@@ -33,12 +33,12 @@
   "difficulty": 2,
   "stem": "A public library has six catalog-search computers in its lobby. They need to run only a web browser locked to the catalog site. Patrons have tried to run programs from USB drives and downloads. Which control most directly prevents any unapproved program from running on these computers?",
   "choices": [
+   "Application allowlisting that lets only the approved browser run",
    "A longer password on the library staff's local administrator account",
    "A host firewall that blocks all inbound connections to these computers",
-   "Signature-based antivirus with definitions updated every day",
-   "Application allowlisting that lets only the approved browser run"
+   "Signature-based antivirus with definitions updated every day"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Allowlisting blocks every program that is not on the approved list, including brand-new malware that has no signature. Antivirus blocks only programs it recognizes as bad."
  },
  {
@@ -62,11 +62,11 @@
   "stem": "To save time, an IT department builds all 300 workstations from one disk image in which the built-in local administrator account has the same password on every machine. Which risk does this create?",
   "choices": [
    "The workstations will be unable to receive operating-system updates from the vendor",
-   "A password recovered from one workstation unlocks admin access on all 300",
    "Users will be locked out of every workstation whenever the shared password expires",
-   "The disk image will be too large to deploy over the network in a single evening"
+   "The disk image will be too large to deploy over the network in a single evening",
+   "A password recovered from one workstation unlocks admin access on all 300"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "A shared local administrator password turns one compromised machine into a key for every machine, enabling lateral movement. Unique, randomized local admin passwords managed centrally remove that shortcut."
  },
  {
@@ -91,10 +91,10 @@
   "choices": [
    "Ask technicians to reformat their personal USB drives at the start of every month",
    "Allow any USB drive but require the screen saver to start after five idle minutes",
-   "Accept only company-issued encrypted drives, with files scanned at a kiosk first",
-   "Remove the workstations' network cables, because an offline machine cannot be infected"
+   "Remove the workstations' network cables, because an offline machine cannot be infected",
+   "Accept only company-issued encrypted drives, with files scanned at a kiosk first"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Limiting which drives the workstations accept and scanning files before they reach them addresses the actual infection path. The workstations are already offline, which did not stop the USB-borne outbreak."
  },
  {
@@ -103,12 +103,12 @@
   "difficulty": 1,
   "stem": "A consulting firm's office firewall blocks unsolicited inbound connections, but consultants often connect their laptops to hotel and conference Wi-Fi. Which control protects the laptops from other devices on those networks?",
   "choices": [
+   "A host-based firewall on each laptop that blocks unsolicited inbound connections",
    "A longer, more complex password for the office's own Wi-Fi network",
    "A policy requiring every laptop to be fully shut down at the end of each workday",
-   "A stricter rule set on the office's perimeter firewall for all outbound traffic",
-   "A host-based firewall on each laptop that blocks unsolicited inbound connections"
+   "A stricter rule set on the office's perimeter firewall for all outbound traffic"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "The perimeter firewall protects only traffic that passes through the office; a laptop on hotel Wi-Fi is outside that boundary. A host-based firewall travels with the device."
  },
  {
@@ -118,11 +118,11 @@
   "stem": "A type of malware called a bootkit replaces part of a computer's startup code so that it runs before the operating system and its antivirus software load. Which control is designed specifically to stop this?",
   "choices": [
    "Automatic screen lock, which protects the computer while its user is away",
-   "Secure Boot, which runs startup code only if its signature is trusted",
    "Full-disk encryption, which scrambles all of the data stored on the drive",
+   "Secure Boot, which runs startup code only if its signature is trusted",
    "A host firewall, which filters network traffic once the system has started"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Secure Boot checks signatures on the boot chain before handing control to it, so modified startup code is refused. The other controls act on stored data, network traffic, or idle sessions, not on what code runs at startup."
  },
  {
@@ -133,10 +133,10 @@
   "choices": [
    "A logic bomb",
    "Adware",
-   "A rootkit",
-   "A macro virus"
+   "A macro virus",
+   "A rootkit"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "A rootkit hides its own files, processes, or connections by tampering with how the operating system reports them, which is why it was visible only from outside the infected OS. Scanning from trusted boot media avoids relying on the compromised system."
  },
  {
@@ -147,10 +147,10 @@
   "choices": [
    "A rootkit",
    "Ransomware",
-   "A worm",
-   "A keylogger"
+   "A keylogger",
+   "A worm"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Recording keystrokes and sending them to an attacker is the defining behavior of a keylogger, a form of spyware. Nothing in the scenario involves self-spreading, file encryption, or hiding from the operating system."
  },
  {
@@ -159,12 +159,12 @@
   "difficulty": 1,
   "stem": "After a student installs a \"free\" game from a download site, the browser's home page changes to an unfamiliar search engine, a new toolbar appears, and pop-up advertisements open on every site. Which description best fits the extra software?",
   "choices": [
-   "Adware bundled with the game installer",
    "A worm spreading through the school network",
+   "Ransomware preparing to encrypt the student's files",
    "A rootkit replacing the computer's startup code",
-   "Ransomware preparing to encrypt the student's files"
+   "Adware bundled with the game installer"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Changed home pages, toolbars, and constant ads are the classic signs of adware, often bundled as a potentially unwanted program with free software. Nothing suggests self-propagation, boot tampering, or encryption."
  },
  {
@@ -174,11 +174,11 @@
   "stem": "An investigation finds that attackers ran commands on a server for weeks, yet no malicious executable file was ever written to its disk. Each time the server restarted, a registry entry launched a built-in administration tool with a command that loaded the attacker's code directly into memory. Why did the server's file-scanning antivirus most likely miss this attack?",
   "choices": [
    "Its signature database was too large to load into the server's memory at once",
+   "It scanned files on disk, but the code ran only in memory through a trusted tool",
    "Built-in administration tools are digitally signed, so they can never be misused",
-   "Registry entries are encrypted, so antivirus software is unable to read any of them",
-   "It scanned files on disk, but the code ran only in memory through a trusted tool"
+   "Registry entries are encrypted, so antivirus software is unable to read any of them"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Fileless attacks abuse legitimate tools and keep code in memory, leaving no malicious file for a file scanner to match. Behavior monitoring, such as an EDR tool watching what scripting tools do, is better suited to catch them."
  },
  {
@@ -215,12 +215,12 @@
   "difficulty": 1,
   "stem": "An email gateway receives an attachment that matches no known malware signature. The security team wants to learn what the file would do without risking real company systems. Which approach fits best?",
   "choices": [
-   "Deliver the file and ask the recipient to report anything unusual",
-   "Run the file in an isolated sandbox and record its behavior",
    "Open the file on a manager's laptop to see whether it looks suspicious",
-   "Rename the file's extension so that it can no longer run"
+   "Deliver the file and ask the recipient to report anything unusual",
+   "Rename the file's extension so that it can no longer run",
+   "Run the file in an isolated sandbox and record its behavior"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "A sandbox is an isolated environment where an unknown file can be executed and observed safely. Opening it on a real laptop or delivering it to a user exposes production systems."
  },
  {
@@ -229,12 +229,12 @@
   "difficulty": 3,
   "stem": "A sandbox ran a suspicious installer for three minutes and reported no malicious activity, so the file was delivered. On the user's laptop, the same file waited 20 minutes and checked for signs of a real user, such as recent documents and mouse movement, before contacting a remote server. Which conclusion is best supported?",
   "choices": [
-   "The sandbox was infected by the malware and then quietly repaired itself",
    "The malware stayed inactive because its environment looked like a sandbox",
-   "Sandboxes can analyze only files written in scripting languages, not installers",
-   "The file was harmless, and the laptop was infected by some other route"
+   "The file was harmless, and the laptop was infected by some other route",
+   "The sandbox was infected by the malware and then quietly repaired itself",
+   "Sandboxes can analyze only files written in scripting languages, not installers"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Delays and checks for real-user activity are common sandbox-evasion techniques. A clean sandbox report means the file did nothing harmful while observed, not that it is safe."
  },
  {
@@ -243,12 +243,12 @@
   "difficulty": 2,
   "stem": "An analyst computes the SHA-256 hash of a suspicious program and searches a threat-intelligence database of known malware hashes. There is no match. What is the most accurate conclusion?",
   "choices": [
-   "The hash was computed incorrectly, since every program appears in the database",
-   "The file is definitely malicious, because harmless programs are always listed",
+   "The file is safe, because every malware sample ever found is listed in such databases",
    "It is not a known sample, but it could still be new or altered malware",
-   "The file is safe, because every malware sample ever found is listed in such databases"
+   "The file is definitely malicious, because harmless programs are always listed",
+   "The hash was computed incorrectly, since every program appears in the database"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Changing even one byte produces a completely different hash, so a hash lookup recognizes only exact known files. A miss leaves the question open and calls for behavioral or sandbox analysis."
  },
  {
@@ -257,12 +257,12 @@
   "difficulty": 1,
   "stem": "A lab computer's antivirus program is running, but its malware definitions were last updated nine months ago. What is the main risk?",
   "choices": [
-   "It will delete legitimate files that were created recently",
+   "It cannot recognize malware discovered in the last nine months",
    "It cannot scan files that were saved in the last nine months",
    "It will slow the computer down more than an up-to-date version",
-   "It cannot recognize malware discovered in the last nine months"
+   "It will delete legitimate files that were created recently"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Signature-based scanning only recognizes threats in its definitions, so stale definitions leave newer malware undetected. Automatic definition updates close that gap."
  },
  {
@@ -271,12 +271,12 @@
   "difficulty": 1,
   "stem": "Antivirus flags a spreadsheet macro add-in on a finance server as suspicious. The finance team says it may be a legitimate tool they use for month-end reports. Which action is most appropriate?",
   "choices": [
-   "Quarantine the file so it cannot run but is kept for analysis",
-   "Email the file to the whole finance team so they can identify it",
+   "Delete the file permanently so that it can never cause any harm",
    "Ignore the alert, because the finance team already uses the tool",
-   "Delete the file permanently so that it can never cause any harm"
+   "Quarantine the file so it cannot run but is kept for analysis",
+   "Email the file to the whole finance team so they can identify it"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Quarantine isolates the file from execution while preserving it, so it can be analyzed and restored if it turns out to be a false positive. Deleting it destroys evidence and might break a legitimate process."
  },
  {
@@ -286,11 +286,11 @@
   "stem": "Last spring, an operating-system update installed on every computer at once broke a clinic's billing software for two days. The clinic's manager now wants to turn off automatic updates entirely. Which approach better balances security and availability?",
   "choices": [
    "Let each employee decide whether to install each update on his or her own computer",
-   "Update a small test group first, check key apps, then deploy with a rollback plan",
    "Install updates once a year, after the vendor has finished releasing that year's fixes",
-   "Turn off updates and install them only when each computer is eventually replaced"
+   "Turn off updates and install them only when each computer is eventually replaced",
+   "Update a small test group first, check key apps, then deploy with a rollback plan"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "A staged rollout catches compatibility problems on a few machines while still getting security fixes to the whole fleet quickly. Turning updates off leaves known vulnerabilities open indefinitely."
  },
  {
@@ -313,12 +313,12 @@
   "difficulty": 2,
   "stem": "A maker of network cameras releases a firmware update that fixes a remote-access flaw. A technician finds a copy of the update file on a hobbyist forum because the vendor's site is slow. Which step should come before installing it?",
   "choices": [
-   "Install it on every camera at once so that all the devices stay consistent",
-   "Rename the file to match the vendor's naming style before installing it",
+   "Scan the file with antivirus and install it if no virus is reported",
    "Verify the file's hash or signature against the vendor's published value",
-   "Scan the file with antivirus and install it if no virus is reported"
+   "Rename the file to match the vendor's naming style before installing it",
+   "Install it on every camera at once so that all the devices stay consistent"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Firmware runs with full control of the device, so its origin and integrity must be confirmed against the vendor's published hash or signature. A clean antivirus scan does not prove that the file is the vendor's genuine firmware."
  },
  {
@@ -327,12 +327,12 @@
   "difficulty": 2,
   "stem": "A vulnerability scanner checked 50 workstations twice. Scanning only from the network, without logging in, found 3 issues. Scanning with administrator credentials that let it log in to each workstation found 41 issues, mostly outdated software versions. What best explains the difference?",
   "choices": [
-   "Logging in let the scanner see installed software and local settings",
-   "The workstations installed new software between the first and the second scans",
+   "The second scan created 38 new vulnerabilities by logging in to each workstation",
    "The first scan was more accurate, so the 38 extra results are false positives",
-   "The second scan created 38 new vulnerabilities by logging in to each workstation"
+   "The workstations installed new software between the first and the second scans",
+   "Logging in let the scanner see installed software and local settings"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "An authenticated scan can read installed software versions and local configuration, revealing missing patches that a network-only scan cannot see. Logging in does not create vulnerabilities."
  },
  {
@@ -341,12 +341,12 @@
   "difficulty": 1,
   "stem": "Employees at a nonprofit read work email on their own phones. A volunteer coordinator's phone, which has no lock screen, is left on a bus. Which policy would best protect the organization's data on phones like this one?",
   "choices": [
-   "Require employees to use a phone case printed with the organization's logo and phone number",
-   "Ask employees to read work email only while their phones are connected to Wi-Fi",
+   "Require MDM enrollment that enforces a passcode and encryption and allows remote wipe",
    "Ban employees from installing games or other entertainment apps on their phones",
-   "Require MDM enrollment that enforces a passcode and encryption and allows remote wipe"
+   "Ask employees to read work email only while their phones are connected to Wi-Fi",
+   "Require employees to use a phone case printed with the organization's logo and phone number"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "MDM can require a passcode and encryption and can remotely wipe work data from a lost device. The other policies do nothing to stop a finder from opening the phone and reading email."
  },
  {
@@ -355,12 +355,12 @@
   "difficulty": 1,
   "stem": "An employee installs a photo-editing app on his work phone from a website instead of the official app store, after changing a setting to allow apps from unknown sources. Why does this increase risk?",
   "choices": [
-   "It skipped the store's review and signing checks, so it is more likely to be malware",
-   "Apps installed from websites can never receive updates after they are installed",
    "Apps from websites always drain the battery faster than apps from the store do",
-   "The official store encrypts apps, and apps from websites cannot be encrypted at all"
+   "It skipped the store's review and signing checks, so it is more likely to be malware",
+   "The official store encrypts apps, and apps from websites cannot be encrypted at all",
+   "Apps installed from websites can never receive updates after they are installed"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Official stores review and sign apps, which filters out much malware; sideloaded apps bypass that screening. Battery use and update mechanics are not the security concern."
  },
  {
@@ -369,12 +369,12 @@
   "difficulty": 1,
   "stem": "A free flashlight app requests permission to read the phone's contacts, read text messages, and access precise location at all times. Which conclusion is most reasonable?",
   "choices": [
-   "Permission requests matter only for apps that cost money to download and install",
    "Location access is required by every app that turns on part of the phone's screen",
    "The app needs contacts and messages in order to control the camera's flash",
-   "It asks for far more access than it needs, suggesting it may harvest personal data"
+   "It asks for far more access than it needs, suggesting it may harvest personal data",
+   "Permission requests matter only for apps that cost money to download and install"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "A flashlight needs no access to contacts, messages, or location, so the request is a red flag for data harvesting. Granting only the permissions an app actually needs applies least privilege on the device."
  },
  {
@@ -383,12 +383,12 @@
   "difficulty": 2,
   "stem": "A design studio lets employees read company files on their personal phones. Employees object to a policy that would let IT wipe their entire phone, including family photos. Which approach best protects company data while respecting employees' privacy?",
   "choices": [
-   "Let employees forward company files to their personal email accounts instead",
    "Remove passcodes so IT can reach the phone quickly in an emergency",
    "A managed work profile that lets IT wipe only the company apps and data",
+   "Let employees forward company files to their personal email accounts instead",
    "Allow personal phones only if employees agree to a full wipe at any time"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Containerization separates work data from personal data, so IT can enforce controls and selectively wipe the work container without touching personal content. Forwarding files to personal email moves data outside any control."
  },
  {
@@ -397,12 +397,12 @@
   "difficulty": 2,
   "stem": "An intern's personal phone that is used for company email has been jailbroken (rooted) to install customized apps. Why should a company's device policy treat this as a serious risk?",
   "choices": [
-   "Jailbroken phones can no longer receive email, so users forward work mail to personal accounts",
    "It removes OS restrictions, so apps can escape their sandboxes and read other apps' data",
+   "Jailbroken phones can no longer receive email, so users forward work mail to personal accounts",
    "Jailbreaking erases the encryption keys, so the phone can no longer be locked by a passcode",
    "Jailbroken phones cannot join Wi-Fi, so they send all company data over the cellular network"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Rooting or jailbreaking disables protections such as app sandboxing and code signing, so malicious apps can reach data that the OS would normally isolate. MDM policies commonly block such devices from company resources."
  },
  {
@@ -411,12 +411,12 @@
   "difficulty": 3,
   "stem": "An accountant's laptop uses full-disk encryption. While she was logged in and working, malware from a phishing link copied her client spreadsheets to an outside server. A colleague asks why the encryption did not prevent this. Which answer is correct?",
   "choices": [
-   "Full-disk encryption protects only desktop computers, so it was never active on the laptop",
    "The malware must have broken the encryption algorithm itself in order to read the files",
-   "While unlocked, the OS decrypts files for any program running as the user, including malware",
-   "Encrypted files cannot be copied at all, so the stolen data must have come from a backup"
+   "Full-disk encryption protects only desktop computers, so it was never active on the laptop",
+   "Encrypted files cannot be copied at all, so the stolen data must have come from a backup",
+   "While unlocked, the OS decrypts files for any program running as the user, including malware"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Full-disk encryption protects data at rest, such as on a stolen powered-off laptop; once the user unlocks the device, files are decrypted transparently for running programs. Stopping malware requires other controls, such as endpoint protection and least privilege."
  },
  {
@@ -425,12 +425,12 @@
   "difficulty": 2,
   "stem": "A security review finds that most malware infections at a law firm began when employees enabled macros in Office documents received from outside the company. The firm still uses macros in a few internal templates. Which control best addresses the problem?",
   "choices": [
-   "Require employees to print outside documents and review the paper copy before opening",
-   "Block macros in files from the internet while allowing signed internal templates",
+   "Turn off spell-check and other add-ins in every Office document the firm opens",
    "Require internal templates to be stored on each employee's desktop rather than a server",
-   "Turn off spell-check and other add-ins in every Office document the firm opens"
+   "Block macros in files from the internet while allowing signed internal templates",
+   "Require employees to print outside documents and review the paper copy before opening"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Blocking macros in files marked as coming from the internet removes the common infection path, and allowing only signed internal macros keeps needed templates working. The other choices do not affect macro execution."
  },
  {
@@ -439,8 +439,8 @@
   "difficulty": 2,
   "stem": "A hospital is returning 120 laptops with solid-state drives (SSDs) to a leasing company. The drives held patient records. Which method most reliably ensures the data cannot be recovered?",
   "choices": [
-   "Perform a quick format of each drive and reinstall the operating system",
    "Rename every folder and file so that the patient records are hard to find",
+   "Perform a quick format of each drive and reinstall the operating system",
    "Delete the patient files on every laptop, then empty each laptop's recycle bin twice",
    "Use the drive's secure-erase or cryptographic-erase function, or destroy the drives"
   ],
@@ -453,12 +453,12 @@
   "difficulty": 2,
   "stem": "On a workstation, an analyst sees a process named svchost.exe running from the folder C:\\Users\\Public\\Music\\. On this workstation, legitimate copies of svchost.exe run only from C:\\Windows\\System32\\. What is the most likely explanation?",
   "choices": [
-   "Malware is disguising itself with the name of a trusted system process",
    "The user copied a music player that happens to share the name",
-   "Windows moves system processes to public folders to save disk space",
-   "The file is safe, because its name exactly matches a Microsoft system process"
+   "Malware is disguising itself with the name of a trusted system process",
+   "The file is safe, because its name exactly matches a Microsoft system process",
+   "Windows moves system processes to public folders to save disk space"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Attackers often name malware after trusted processes so that it blends into task lists; the unusual location gives it away. A process name alone never proves legitimacy."
  },
  {
@@ -469,10 +469,10 @@
   "choices": [
    "It prevents users from ever installing new software of any kind on their laptops",
    "It encrypts every file on the laptop so that malware is unable to read any of them",
-   "It removes the need to install operating-system security updates on the laptops",
-   "It records endpoint activity so analysts can investigate alerts and isolate hosts"
+   "It records endpoint activity so analysts can investigate alerts and isolate hosts",
+   "It removes the need to install operating-system security updates on the laptops"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "EDR collects endpoint telemetry (processes, files, connections) and supports investigation and response actions such as remote isolation. It does not replace encryption, patching, or allowlisting."
  },
  {
@@ -481,12 +481,12 @@
   "difficulty": 2,
   "stem": "A browser extension that promises \"one-click coupons\" requests permission to \"read and change all your data on all websites.\" Hundreds of employees at a retailer have installed it. Which risk is most significant?",
   "choices": [
-   "It can change the laptop's startup code before the operating system loads",
    "It can read pages employees view, including company web apps, and send data out",
+   "It can change the laptop's startup code before the operating system loads",
    "It will cause employees' browsers to load pages noticeably more slowly at work",
    "It will reduce the coupons available to the retailer's own online customers"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "An extension with access to all site data can read and modify everything shown in the browser, including sessions in internal web applications. Limiting extensions to an approved list reduces this risk."
  },
  {
@@ -495,12 +495,12 @@
   "difficulty": 2,
   "stem": "A law office is returning a leased multifunction printer that scanned and copied thousands of client documents. The printer has an internal hard drive that stores copies of recent jobs. What is the main risk if it is returned as is?",
   "choices": [
+   "Toner residue left inside could reveal the content of past documents",
    "The printer will refuse to work for the next customer until it is reset",
    "Its saved network settings will interfere with the leasing company's network",
-   "Copies of client documents on its drive could be recovered by the next user",
-   "Toner residue left inside could reveal the content of past documents"
+   "Copies of client documents on its drive could be recovered by the next user"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Many office printers keep scanned and printed jobs on internal storage, so that drive must be wiped or removed before disposal. The risk is to the confidentiality of client data."
  },
  {
@@ -509,12 +509,12 @@
   "difficulty": 2,
   "stem": "An antivirus console shows these alerts within ten minutes:\n\n10:02  HR-PC04   Trojan detected in \\\\fileserver\\shared\\Forms\\timesheet_tool.exe — quarantined\n10:04  ENG-PC11  Same detection, same file path — quarantined\n10:05  SALES-PC2 Same detection, same file path — quarantined\n… (14 computers in total)\n\nWhich conclusion is best supported?",
   "choices": [
-   "A malicious file on the shared folder is being run from many computers",
-   "The antivirus program itself is malfunctioning and should be uninstalled",
    "Each of the 14 computers was infected separately by its own phishing email",
-   "The trojan is spreading on its own by exploiting an operating-system flaw"
+   "A malicious file on the shared folder is being run from many computers",
+   "The trojan is spreading on its own by exploiting an operating-system flaw",
+   "The antivirus program itself is malfunctioning and should be uninstalled"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Every detection points to the same file on the shared folder, so users are running one planted file from a common location; removing it and finding how it got there stops the spread. A self-spreading worm would not depend on users opening the same share path."
  },
  {
@@ -525,8 +525,8 @@
   "choices": [
    "A malicious web page could run code on the phone until it is updated",
    "The flaw affects only phones that have already installed this update",
-   "The risk shrinks over time, because attackers lose interest in old flaws",
-   "The phone will be unable to receive calls until the update is installed"
+   "The phone will be unable to receive calls until the update is installed",
+   "The risk shrinks over time, because attackers lose interest in old flaws"
   ],
   "answer": 0,
   "explanation": "The update closes a known vulnerability, and once a fix is public, attackers know the flaw exists. Every day without the patch leaves the phone exposed."
@@ -537,12 +537,12 @@
   "difficulty": 2,
   "stem": "An online store runs its website on four identical web servers behind a load balancer and cannot afford downtime to install monthly operating-system patches. Which approach keeps the site available while still patching promptly?",
   "choices": [
-   "Skip patches on web servers, because downtime costs more than most attacks",
-   "Patch one server at a time while the load balancer sends traffic to the others",
    "Patch all four servers at the same moment, during the store's peak shopping hours",
-   "Wait until the hardware is replaced, then install every patch on the new servers"
+   "Wait until the hardware is replaced, then install every patch on the new servers",
+   "Patch one server at a time while the load balancer sends traffic to the others",
+   "Skip patches on web servers, because downtime costs more than most attacks"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "A rolling update uses the redundancy already in place: the other servers carry traffic while each one is patched. Skipping or delaying patches leaves known flaws exposed on internet-facing systems."
  },
  {
@@ -551,12 +551,12 @@
   "difficulty": 3,
   "stem": "Security researchers note that attacks against a flaw often increase in the days right AFTER the vendor releases a patch. Which explanation best accounts for this pattern?",
   "choices": [
-   "Vendors deliberately include new flaws in patches so they can sell later fixes",
-   "Patches disable antivirus software for several days after they are installed",
    "Attackers study the patch to locate the flaw, then target unpatched systems",
-   "Installing a patch creates a brand-new flaw that attackers can then exploit"
+   "Installing a patch creates a brand-new flaw that attackers can then exploit",
+   "Vendors deliberately include new flaws in patches so they can sell later fixes",
+   "Patches disable antivirus software for several days after they are installed"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "A patch reveals where the weakness is, so attackers can reverse-engineer it and build exploits quickly. Organizations that delay patching face rising risk after release, not falling risk."
  },
  {
@@ -565,12 +565,12 @@
   "difficulty": 3,
   "stem": "A network vulnerability scanner reports that a Linux server is vulnerable because its web server's version banner shows a release with a known flaw. The server's administrator shows that her distribution back-ported the fix into that same version number, and the package changelog lists the fix. How should the finding be classified, and what should follow?",
   "choices": [
-   "True negative; delete the report, because it contains no useful results at all",
-   "True positive; upgrade to a new major version anyway, because banners never lie",
    "False negative; the scanner must have missed a different, more serious flaw",
-   "Likely false positive; confirm with package data and document the exception"
+   "Likely false positive; confirm with package data and document the exception",
+   "True negative; delete the report, because it contains no useful results at all",
+   "True positive; upgrade to a new major version anyway, because banners never lie"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "The scanner inferred vulnerability from a version string, but the fix was back-ported without changing that string, so the alert is likely a false positive. Verifying with package data or an authenticated check and documenting the decision is sound practice."
  },
  {
@@ -579,12 +579,12 @@
   "difficulty": 2,
   "stem": "A thief who steals a laptop restarts it, boots it from a USB drive containing a different operating system, and copies files straight from the internal disk, never facing the Windows login screen. Which combination of controls best prevents this?",
   "choices": [
-   "A host firewall plus antivirus definitions that are updated every single hour",
    "A cable lock in the office and an asset tag on the bottom of the laptop",
-   "Full-disk encryption plus a firmware password that blocks booting from USB",
-   "A longer Windows login password and a screen lock that starts after one minute"
+   "A longer Windows login password and a screen lock that starts after one minute",
+   "A host firewall plus antivirus definitions that are updated every single hour",
+   "Full-disk encryption plus a firmware password that blocks booting from USB"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Booting another OS bypasses the Windows login entirely, so the files must be unreadable without the key (encryption) and the firmware should refuse external boot. A Windows password or antivirus is never consulted in this attack."
  },
  {
@@ -593,12 +593,12 @@
   "difficulty": 2,
   "stem": "A domestic-violence counselor helps a client whose phone has recently shown rapid battery drain, much higher data use, and an unfamiliar app with \"device administrator\" rights that the client did not install. Her former partner once had access to the phone. What is the most likely explanation?",
   "choices": [
+   "A worm that spreads automatically to nearby phones over Bluetooth",
    "A normal operating-system update running in the background overnight",
    "Stalkerware installed to monitor the client's messages and location",
-   "Adware that displays pop-up advertisements whenever the browser opens",
-   "A worm that spreads automatically to nearby phones over Bluetooth"
+   "Adware that displays pop-up advertisements whenever the browser opens"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Hidden monitoring apps drain the battery, send data continuously, and often request administrator rights to resist removal; prior physical access fits installation by the former partner. Adware shows ads rather than hiding, and an OS update would not add an unknown admin app."
  },
  {
@@ -621,12 +621,12 @@
   "difficulty": 2,
   "stem": "A data-loss report shows that a product manager installed a personal cloud-sync app on her work laptop, and it has been copying her entire Documents folder, including confidential product plans, to her personal account. The app is legitimate software and contains no malware. Which risk does this create?",
   "choices": [
-   "Company data now sits in an account the company cannot control or monitor",
-   "The sync app will eventually encrypt the files and demand a ransom payment",
    "No risk exists, because the app is legitimate and contains no malware",
-   "The laptop's operating system will stop receiving security updates from the vendor"
+   "Company data now sits in an account the company cannot control or monitor",
+   "The laptop's operating system will stop receiving security updates from the vendor",
+   "The sync app will eventually encrypt the files and demand a ransom payment"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Unapproved (shadow IT) services move data beyond the organization's controls, so it cannot enforce access, retention, or deletion there. Software can be harmless in itself and still create a confidentiality risk."
  },
  {
@@ -636,11 +636,11 @@
   "stem": "An EDR tool alerts that a program unknown to IT, launched from a temporary folder on a file server, opened the memory of the system process that stores the credentials of logged-in users. Which attacker goal does this most strongly suggest?",
   "choices": [
    "Displaying advertisements to users who connect to the file server",
-   "Stealing passwords or password hashes to log in to other systems",
    "Slowing the server down in order to disrupt its availability",
+   "Stealing passwords or password hashes to log in to other systems",
    "Encrypting the file server's shared folders and demanding a ransom"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Reading the memory of the process that holds logon credentials is a hallmark of credential dumping, which attackers use to move laterally to other systems. The alert describes credential access, not encryption, adware, or a denial of service."
  },
  {
@@ -650,8 +650,8 @@
   "stem": "A new laptop image for a marketing team includes 12 preinstalled trial programs that nobody on the team uses. Why should IT remove them before deployment?",
   "choices": [
    "Each program can have flaws needing patches, so unused ones add attack surface",
-   "Removing programs is required before full-disk encryption can be turned on",
    "Unused programs prevent the laptop's antivirus from starting correctly at boot",
+   "Removing programs is required before full-disk encryption can be turned on",
    "Trial programs always contain hidden malware placed there by the manufacturer"
   ],
   "answer": 0,
@@ -664,11 +664,11 @@
   "stem": "The heuristic engine in a company's antivirus blocks an in-house inventory tool written by its own developers, because the tool compresses its own code and edits startup settings, behaviors common in malware. The developers confirm the tool is theirs and unchanged. Which response is best?",
   "choices": [
    "Permanently disable antivirus on the developers' computers, since they write the code",
-   "Tell the developers to rename the tool so that the antivirus stops noticing it",
    "Verify the tool's hash or signature, then add a narrow exception for that version",
+   "Tell the developers to rename the tool so that the antivirus stops noticing it",
    "Turn off heuristic detection on every computer in the company to prevent repeats"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Heuristics flag suspicious behavior and can produce false positives; after confirming the file's integrity, a narrow exception for the specific signed version keeps protection elsewhere. Disabling detection broadly would blind the company to real threats."
  },
  {
@@ -677,12 +677,12 @@
   "difficulty": 2,
   "stem": "A server's security log shows:\n\n03:02:11  New local account created: \"support$\"\n03:02:14  \"support$\" added to the local Administrators group\n03:05:40  Remote login by \"support$\" from 10.7.3.88\n\nNo change request mentions this account. What is the most likely purpose of these actions?",
   "choices": [
-   "The operating system is creating a routine account used for automatic updates",
+   "An intruder is creating a hidden admin account to keep access to the server",
    "Antivirus software is quarantining a suspicious file that it found overnight",
    "A user is resetting a forgotten password through the self-service portal",
-   "An intruder is creating a hidden admin account to keep access to the server"
+   "The operating system is creating a routine account used for automatic updates"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "An unrequested account with a name designed to look like a system account, given admin rights and used immediately, is a classic way to maintain privileged access. Routine update or password-reset processes do not create new admin accounts."
  },
  {
@@ -691,12 +691,12 @@
   "difficulty": 2,
   "stem": "During an incident, investigators find that malware tried to stop the endpoint protection service on several laptops before it ran its main payload. On laptops where a particular setting was on, the attempt failed. Which setting most likely made the difference?",
   "choices": [
-   "Full-disk encryption of the laptop's internal drive with a startup PIN",
-   "Tamper protection, which lets settings change only from the central console",
    "Automatic screen lock that starts after five minutes of user inactivity",
-   "A rule that hides the endpoint protection icon from the user's taskbar"
+   "A rule that hides the endpoint protection icon from the user's taskbar",
+   "Tamper protection, which lets settings change only from the central console",
+   "Full-disk encryption of the laptop's internal drive with a startup PIN"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Tamper protection stops local processes, even ones running as administrator, from disabling or reconfiguring the security agent. Screen lock and encryption do not affect whether a running program can stop a service."
  },
  {
@@ -733,12 +733,12 @@
   "difficulty": 1,
   "stem": "A team is building the login system for a school club website. How should the site store members' passwords?",
   "choices": [
-   "As a slow password hash (such as bcrypt or Argon2) with a unique random salt per user",
-   "Encrypted with AES, with the decryption key kept in the website's settings file",
    "As a single fast SHA-256 hash, so that logins are checked as quickly as possible",
-   "Encoded in Base64, so that the stored values do not look like readable passwords"
+   "Encrypted with AES, with the decryption key kept in the website's settings file",
+   "Encoded in Base64, so that the stored values do not look like readable passwords",
+   "As a slow password hash (such as bcrypt or Argon2) with a unique random salt per user"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Passwords should be stored with a deliberately slow, salted one-way hash, so even a stolen database resists mass guessing. Encryption is reversible by anyone who obtains the key, and Base64 is not protection at all."
  },
  {
@@ -747,12 +747,12 @@
   "difficulty": 2,
   "stem": "A developer argues that encrypting passwords with a strong algorithm is just as safe as hashing them. An attacker steals the password database AND the application server's configuration files. Why does encryption turn out worse here?",
   "choices": [
-   "Encryption algorithms reject long passwords, so users choose weaker passwords instead",
-   "Hashes can always be reversed, but encryption cannot be reversed by anyone at all",
    "Encrypted passwords are longer, so they take more disk space for attackers to copy",
-   "With the key from the configuration files, the attacker can decrypt every password at once"
+   "With the key from the configuration files, the attacker can decrypt every password at once",
+   "Hashes can always be reversed, but encryption cannot be reversed by anyone at all",
+   "Encryption algorithms reject long passwords, so users choose weaker passwords instead"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Encryption is designed to be reversible with the key, so stealing the key exposes every password immediately. A hash is one-way; an attacker can only test guesses against it."
  },
  {
@@ -761,9 +761,9 @@
   "difficulty": 2,
   "stem": "A website stores each password hash along with a random 16-byte salt that is different for every user, in the same database table. A new developer worries that this is a mistake because an attacker who steals the table also gets the salts. Which response is most accurate?",
   "choices": [
-   "The developer is right: a stolen salt lets an attacker reverse each hash directly",
    "Salts are only needed when the website uses encryption rather than hashing",
-   "Salts need not be secret; they make identical passwords hash differently and defeat precomputed tables",
+   "The developer is right: a stolen salt lets an attacker reverse each hash directly",
+   "Salts need not be secret; they make equal passwords hash differently",
    "The developer is right: salts are secret keys and must be stored on a separate server"
   ],
   "answer": 2,
@@ -775,12 +775,12 @@
   "difficulty": 3,
   "stem": "An attacker steals a database in which each password is stored as SHA-256(salt + password), with a unique random salt per user. The attacker cares about only ONE account, the CEO's, and has a GPU rig that computes billions of SHA-256 hashes per second. Which statement best describes the protection the salt provides in this case?",
   "choices": [
-   "Complete: a salted hash cannot be attacked unless the attacker also has the encryption key",
+   "Little, because the fast hash still lets the attacker test billions of guesses",
    "Complete: the attacker would need to guess the salt and the password at the same time",
-   "Little: the salt stops precomputed tables, but a fast hash still lets the attacker test billions of guesses",
-   "None at all: salts are useful only for databases that contain fewer than 1,000 users"
+   "None at all: salts are useful only for databases that contain fewer than 1,000 users",
+   "Complete: a salted hash cannot be attacked unless the attacker also has the encryption key"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Salting forces attackers to attack each account separately but does not slow guessing against a single target. A deliberately slow hash and a strong password are what make a targeted attack expensive."
  },
  {
@@ -831,10 +831,10 @@
   "difficulty": 1,
   "stem": "A clerk computes the SHA-256 hash of a contract file every night and stores the value. One morning the computed hash is completely different from the stored one, although the file's name, size, and date look the same. What is the best conclusion?",
   "choices": [
-   "The file was copied to another folder, which always changes its hash value",
-   "SHA-256 values change every day on their own, so a difference is normal",
    "The hash function is broken, because the file's name and size have not changed",
-   "The file's contents changed, even if only slightly, so its integrity should be checked"
+   "SHA-256 values change every day on their own, so a difference is normal",
+   "The file was copied to another folder, which always changes its hash value",
+   "The file's contents changed, even if slightly, so its integrity is in doubt"
   ],
   "answer": 3,
   "explanation": "A cryptographic hash changes completely when even one bit of the input changes, so a new hash signals that the contents were altered. Copying a file unchanged produces the same hash."
@@ -845,12 +845,12 @@
   "difficulty": 1,
   "stem": "A school's IT technician downloads an installer. The vendor's website lists this SHA-256 value:\n\n9f2c4e7a1b03d8e6c5f4a2b19e8d7c60a3b2f1e0d9c8b7a6f5e4d3c2b1a09f8e\n\nThe technician's computed value is:\n\n9f2c4e7a1b03d8e6c5f4a2b19e8d7c60a3b2f1e0d9c8b7a6f5e4d3c2b1a09f8f\n\nWhat should the technician do?",
   "choices": [
+   "Not install it, because the two hashes are not exactly identical",
    "Install it, because the two hashes match in almost every character",
-   "Not install it, because a hash that differs in any character means the file is not the one published",
-   "Install it, because only the first eight characters of a hash are significant",
-   "Not install it, because hashes that end in the letter f always indicate malware"
+   "Not install it, because hashes ending in the letter f indicate malware",
+   "Install it, because only the first eight characters of a hash matter"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Hashes must match exactly; a one-character difference means the downloaded file differs from the published one, whether through corruption or tampering. Similar-looking hashes do not imply similar files."
  },
  {
@@ -859,12 +859,12 @@
   "difficulty": 3,
   "stem": "A software company posts each installer and its SHA-256 hash on the same download page. Attackers break into the web server. Why might checking the hash fail to protect users in this situation?",
   "choices": [
-   "Attackers who control the page can replace the installer and its posted hash together",
    "Hashes only detect accidental corruption and never detect any deliberate changes",
    "SHA-256 hashes can be reversed to produce the original installer's source code",
-   "Users' computers compute hashes differently from the server, so results never match"
+   "Users' computers compute hashes differently from the server, so results never match",
+   "Attackers who control the page can replace the installer and its posted hash together"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "A hash proves integrity only if the reference value comes from a trusted source the attacker cannot change. A digital signature made with the vendor's private key, checked with its public key, gives stronger assurance."
  },
  {
@@ -873,12 +873,12 @@
   "difficulty": 2,
   "stem": "A company still uses MD5 hashes to confirm that contracts stored in its archive have not been altered. Researchers have shown that it is practical to create two different files with the same MD5 hash. Why is this a problem for the archive?",
   "choices": [
-   "Someone could prepare a second, altered contract with the same MD5 hash, and the check would not notice",
-   "MD5 hashes take so long to compute that the archive cannot be checked every night",
-   "MD5 encrypts the contracts, and the encryption key can now be recovered",
-   "MD5 values are too long to store in the archive's database fields"
+   "MD5 encrypts the contracts, and the encryption key can now be recovered by anyone",
+   "MD5 values are too long to fit in the archive database's existing hash fields",
+   "An altered contract could be made with the same MD5 hash, and the check would pass",
+   "MD5 takes so long to compute that the archive can no longer be checked every night"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Collision resistance is what lets a hash vouch for integrity; once collisions are practical, an altered document can share the original's hash. A modern hash such as SHA-256 should be used instead."
  },
  {
@@ -887,10 +887,10 @@
   "difficulty": 1,
   "stem": "A developer lists three ways of transforming a stored value:\n\n1. Base64 encoding\n2. AES encryption with a secret key\n3. SHA-256 hashing\n\nWhich of them can be reversed by anyone, without knowing any secret?",
   "choices": [
-   "AES encryption only",
-   "Base64 encoding only",
    "Both AES encryption and SHA-256 hashing",
-   "SHA-256 hashing only"
+   "Base64 encoding only",
+   "SHA-256 hashing only",
+   "AES encryption only"
   ],
   "answer": 1,
   "explanation": "Encoding changes only the format of data and needs no key to reverse. Encryption is reversible only with the key, and a hash is designed to be one-way."
@@ -901,9 +901,9 @@
   "difficulty": 1,
   "stem": "A small business wants to encrypt a 2-terabyte backup drive before sending it to off-site storage. The same IT administrator will encrypt and later decrypt it. Which approach is most suitable?",
   "choices": [
+   "Asymmetric encryption only, because it is the fastest choice for large amounts of data",
    "Hashing the drive with SHA-256, because a hash can be reversed with the right key",
    "Base64 encoding of every file, because encoded files cannot be read by others",
-   "Asymmetric encryption only, because it is the fastest choice for large amounts of data",
    "Symmetric encryption such as AES, because it is fast and one person holds the key"
   ],
   "answer": 3,
@@ -915,12 +915,12 @@
   "difficulty": 2,
   "stem": "A school district publishes policy documents with a digital signature. The district creates each signature with its private key. A parent's software verifies the signature with the district's public key. If verification succeeds, what does this show?",
   "choices": [
-   "The document was encrypted, so only the parent can read its contents",
-   "The parent's own private key was used, so the parent wrote the document",
-   "The document came from the holder of the district's private key and has not changed since it was signed",
-   "The document is free of malware, because signed files are scanned first"
+   "It came from the holder of the district's private key and is unchanged since signing",
+   "It is free of malware, because all signed files are scanned before they are signed",
+   "The parent's own private key was used, which shows that the parent wrote it",
+   "It was encrypted, so only that parent is able to read the document's contents"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "A valid signature proves authenticity (it was made with the matching private key) and integrity (any change would break verification). Signing does not encrypt the content or certify that it is safe."
  },
  {
@@ -929,12 +929,12 @@
   "difficulty": 2,
   "stem": "When a browser connects to a secure website, the two sides use asymmetric (public-key) cryptography only briefly, to agree on a shared session key, and then encrypt all of the page data with symmetric encryption using that key. Why is this hybrid design used?",
   "choices": [
-   "Asymmetric encryption cannot protect any data at all; it is used only for signatures",
-   "Asymmetric methods solve key exchange but are slow; symmetric encryption is fast for bulk data",
+   "Using two methods means the site never needs a certificate to prove its identity",
    "Symmetric encryption is easy to break, so it is used only for unimportant page data",
-   "Using two methods means the site never needs a certificate to prove its identity"
+   "Asymmetric methods handle key exchange but are slow; symmetric ones are fast",
+   "Asymmetric encryption cannot protect any data at all; it is used only for signatures"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Public-key methods let strangers establish a secret over an open network but are computationally expensive, so they are used to set up a symmetric key that handles the heavy encryption work efficiently."
  },
  {
@@ -957,12 +957,12 @@
   "difficulty": 2,
   "stem": "A web application encrypts customer records in its database. An audit finds that the encryption key is stored in a text file in the same folder as the database files, readable by every account on the server. Which change best fixes the weakness?",
   "choices": [
-   "Encrypt the database twice using the same key stored in the same folder",
    "Switch to a longer key and keep it in the same folder as the database files",
    "Keep the key in a separate key-management service with strict, logged access",
+   "Encrypt the database twice using the same key stored in the same folder",
    "Rename the key file so that it looks like an ordinary configuration file"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Encryption is only as strong as the protection of its key; a key stored beside the data gives an intruder both. A dedicated key store with access controls and logging separates them."
  },
  {
@@ -971,12 +971,12 @@
   "difficulty": 3,
   "stem": "A software company learns that the private key for its code-signing certificate was stolen, and malware signed with that key is appearing online. Users' computers trust files signed by the company. What is the most important first response?",
   "choices": [
-   "Change the passwords of all employee accounts and keep the certificate in use",
-   "Keep using the certificate but post a warning on the company's website",
+   "Revoke the certificate, then re-sign genuine software with a new key",
    "Ask antivirus vendors to trust every file signed with the company's key",
-   "Have the certificate revoked, then re-sign genuine software with a new key and certificate"
+   "Keep using the certificate but post a warning on the company's website",
+   "Change all employee passwords and keep the current certificate in use"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Revocation tells systems to stop trusting signatures made with the compromised key, which is the only way to strip trust from the attacker's signed malware. Genuine software then needs a new key pair and certificate."
  },
  {
@@ -985,12 +985,12 @@
   "difficulty": 2,
   "stem": "An internal web application's TLS certificate expired three weeks ago. Employees now click through a browser warning every morning to reach it. Which action best addresses the security problem?",
   "choices": [
-   "Renew the certificate and track expiry dates or automate renewal so warnings stay rare",
-   "Tell employees that clicking through this particular warning is always safe",
+   "Tell employees that clicking through this specific warning is always safe",
+   "Renew the certificate and automate future renewals before expiry",
    "Switch the application to plain HTTP so that no warning appears at all",
    "Turn off certificate warnings in every employee's browser settings"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Expired certificates train users to ignore warnings, so they may also click through a real interception warning. Renewing and automating renewal restores a trustworthy connection; plain HTTP removes encryption entirely."
  },
  {
@@ -1000,11 +1000,11 @@
   "stem": "A clinic's patient database is encrypted at rest on disk. The web application server sends queries to the database server over the internal network using an unencrypted connection. Which risk remains?",
   "choices": [
    "Patient data in the encrypted database can be read by anyone who steals the disk",
-   "There is no remaining risk, because encryption at rest protects data everywhere",
-   "Someone able to capture internal traffic could read patient data while it is in transit",
-   "The encrypted disk will become unreadable if the database server restarts"
+   "No risk remains, because encryption at rest protects the data everywhere it goes",
+   "The encrypted disk will become unreadable whenever the database server restarts",
+   "Anyone capturing internal traffic could read patient data while it is in transit"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Encryption at rest protects stored data, not data moving across the network. The connection between servers also needs encryption (for example, TLS) to protect data in transit."
  },
  {
@@ -1014,11 +1014,11 @@
   "stem": "An online retailer's database uses transparent encryption at rest. Attackers exploit a flaw in the retailer's web application that lets them run their own database queries through the application, and they download thousands of customer records in readable form. Why didn't encryption at rest prevent this?",
   "choices": [
    "Encrypted databases cannot be queried at all, so the data must not have been encrypted",
-   "The application can read decrypted data, so queries made through it receive plaintext",
    "The attackers must have stolen the physical disk from the data center",
+   "The application can read decrypted data, so queries made through it receive plaintext",
    "Encryption at rest works only on backups, not on live databases"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Transparent encryption decrypts data automatically for authorized database connections, including the application's; attacks that act through the application get readable results. Fixing the application flaw and limiting its database privileges address this risk."
  },
  {
@@ -1055,12 +1055,12 @@
   "difficulty": 3,
   "stem": "A payroll file is encrypted with a cipher mode that hides its contents but includes no integrity check. An attacker on the network cannot read the file but flips some bits of the ciphertext in transit. Which outcome is most likely?",
   "choices": [
-   "The file decrypts to altered or garbled values, and the recipient gets no warning",
-   "The bit flips are corrected automatically by the encryption algorithm",
    "The attacker now learns the key, because changed ciphertext reveals it",
-   "The recipient's software refuses to decrypt it and reports tampering"
+   "The recipient's software refuses to decrypt it and reports tampering",
+   "The file decrypts to altered or garbled values, and the recipient gets no warning",
+   "The bit flips are corrected automatically by the encryption algorithm"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Encryption alone provides confidentiality, not integrity; modified ciphertext can decrypt to corrupted or attacker-influenced data without any error. Authenticated encryption or a MAC detects such tampering."
  },
  {
@@ -1069,12 +1069,12 @@
   "difficulty": 1,
   "stem": "A lawyer must mail a USB drive with a client's financial records to another law firm. She encrypts the drive with a strong passphrase. How should she get the passphrase to the other firm?",
   "choices": [
-   "Written inside a text file stored on the same encrypted USB drive",
    "By a different channel, such as a phone call to a known number",
-   "On a sticky note attached to the USB drive in the same envelope",
-   "In the same package as the drive, sealed in a separate small envelope"
+   "Written inside a text file stored on the same encrypted USB drive",
+   "In the same package as the drive, sealed in a separate small envelope",
+   "On a sticky note attached to the USB drive in the same envelope"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Sending the key along with the encrypted data means anyone who intercepts the package gets both. Using a separate channel means an attacker would have to compromise two paths."
  },
  {
@@ -1083,12 +1083,12 @@
   "difficulty": 3,
   "stem": "A company stores customer files in cloud storage, encrypting each customer's files with that customer's own key. When a customer closes the account, the company must make the data unrecoverable, including copies in the provider's backups that it cannot delete directly. Which approach accomplishes this?",
   "choices": [
-   "Destroy that customer's encryption key so all remaining copies become unreadable",
    "Move the customer's files to a cheaper archive tier inside the same storage",
+   "Destroy that customer's encryption key so all remaining copies become unreadable",
    "Delete the customer's files from the live folder and leave backups unchanged",
    "Rename the customer's folder so that it no longer appears in searches"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Crypto-shredding works because encrypted data without its key is unreadable, so destroying the key effectively erases every copy, including backups the company cannot reach directly."
  },
  {
@@ -1097,12 +1097,12 @@
   "difficulty": 3,
   "stem": "A mobile banking app encrypts its traffic with TLS, but a code review shows that the app accepts ANY certificate the server presents without checking who issued it. Which risk does this create?",
   "choices": [
-   "The app's data will be stored on the phone in unencrypted files",
-   "Users' passwords will be stored on the server in plaintext",
-   "An attacker on the same network could pose as the bank's server and read or alter the traffic",
-   "The app will refuse to connect to the bank's real server"
+   "An attacker on the network could pose as the bank's server and read the traffic",
+   "The app's data will be stored on the phone in unencrypted files that others can read",
+   "Users' passwords will be stored on the bank's server in plaintext instead of hashed",
+   "The app will refuse to connect to the bank's real server whenever it is updated"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Certificate validation is what proves the app is talking to the real server; skipping it lets an interceptor present its own certificate and decrypt the session. Encryption without authentication of the other party gives a false sense of security."
  },
  {
@@ -1111,12 +1111,712 @@
   "difficulty": 2,
   "stem": "An internal web proxy logs this request header sent over plain HTTP to a legacy reporting app:\n\nAuthorization: Basic cmVwb3J0czpUdWxpcDIwMjc=\n\nThe value after \"Basic\" is Base64. What does this tell a security analyst?",
   "choices": [
-   "The password is protected, since Base64 is a form of strong encryption",
-   "The header contains a session token that expires after a single request",
-   "Only a hash of the password was sent, so the real password is unknown",
-   "The username and password are exposed, since Base64 decodes to \"reports:Tulip2027\" without a key"
+   "The password is protected, because Base64 is a form of strong encryption",
+   "The credentials are exposed: the value decodes to \"reports:Tulip2027\" with no key",
+   "The header holds a session token that expires after one request is made",
+   "Only a hash of the password was sent, so the real password remains unknown"
+  ],
+  "answer": 1,
+  "explanation": "Base64 is an encoding that anyone can reverse, so credentials sent this way over unencrypted HTTP are effectively in plaintext. The application should require HTTPS and better authentication."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A city's online permit form asks for the applicant's age. Which validation approach is most secure?",
+  "choices": [
+   "In the browser only, show a red border if the box has letters",
+   "On the server, strip the word \"script\" and accept the rest",
+   "On the server, accept only whole numbers from 0 to 120",
+   "On the server, accept any input but store it as text"
+  ],
+  "answer": 2,
+  "explanation": "Allowlist validation on the server accepts only values known to be valid, so unexpected input never reaches the rest of the application. Browser checks can be bypassed, and stripping one bad word leaves other inputs through."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A store's checkout page uses JavaScript in the browser to make sure the quantity field is between 1 and 10 before the order is sent. The server accepts whatever quantity it receives. Why is this a weakness?",
+  "choices": [
+   "JavaScript checks run too slowly to stop customers who type very quickly",
+   "Servers cannot process quantities that were already checked in a browser",
+   "Browser validation reveals the store's database password to all customers",
+   "Users can send requests straight to the server, skipping the checks"
   ],
   "answer": 3,
-  "explanation": "Base64 is an encoding that anyone can reverse, so credentials sent this way over unencrypted HTTP are effectively in plaintext. The application should require HTTPS and better authentication."
+  "explanation": "Anything running in the user's browser is under the user's control, so requests can be crafted or edited to skip client-side checks. Client-side validation improves usability; server-side validation provides security."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A database's error log shows hundreds of syntax errors in one hour, all from queries built by a website's product-search page. Each failing search term contains quotation marks, comment symbols, or SQL keywords such as OR and UNION. Which conclusion is best supported?",
+  "choices": [
+   "Customers are searching for products whose names contain SQL keywords",
+   "The website is under a denial-of-service attack meant to fill the disk",
+   "The database server's disk is failing and corrupting stored queries",
+   "Someone is probing the search page for SQL injection flaws"
+  ],
+  "answer": 3,
+  "explanation": "A burst of malformed queries triggered by inputs containing SQL syntax is a classic sign of injection probing, since the input is changing the structure of the query. Parameterized queries would treat such input purely as data."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "To block cross-site scripting, a developer adds a filter that deletes the exact text \"<script>\" from every comment before saving it. Why is this defense weak?",
+  "choices": [
+   "Script code can run through other tags and spelling variants",
+   "Scripts can run only in email messages, not in comments on web pages",
+   "Deleting text from comments is illegal under most privacy laws",
+   "The filter works, but it makes the comment page load much more slowly"
+  ],
+  "answer": 0,
+  "explanation": "A denylist that removes one known-bad string is easy to sidestep with variations. Context-aware output encoding, plus allowlist validation and a content security policy, is the reliable defense."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Customers of a recipe site report that viewing one popular recipe page logs them out. Investigators find that a comment on that page contains hidden code that runs in each visitor's browser and sends the visitor's session cookie to an outside domain. Which attack is this?",
+  "choices": [
+   "SQL injection",
+   "Distributed denial of service",
+   "Stored cross-site scripting",
+   "Credential stuffing"
+  ],
+  "answer": 2,
+  "explanation": "Malicious code saved on the site and executed in other users' browsers is stored (persistent) cross-site scripting. Encoding user content when it is displayed, and marking session cookies HttpOnly, reduce the risk."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A user is logged in to her bank's website in one browser tab. In another tab, she visits a malicious page that silently submits a money-transfer form to the bank. The bank processes the transfer because the browser automatically attached her session cookie. Which defense addresses this specific problem?",
+  "choices": [
+   "Store the bank's user passwords with a slower hashing algorithm",
+   "Require a secret, unpredictable token in each of the bank's forms",
+   "Encrypt the bank's database of customer accounts at rest on disk",
+   "Make users choose longer passwords whenever they open an account"
+  ],
+  "answer": 1,
+  "explanation": "This is cross-site request forgery: the bank trusted the cookie alone. Anti-CSRF tokens (or SameSite cookie settings) make the bank require proof that the request came from its own page."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When a user enters an unusual character in a school portal's search box, the page displays a detailed error showing the database table names, the full query, and the server's file paths. Why is this a security concern?",
+  "choices": [
+   "It encrypts the database so that teachers can no longer use the portal",
+   "It slows the website down for other users who are searching at the time",
+   "It permanently deletes the search history of the student who searched",
+   "It hands attackers inside details that help them plan an attack"
+  ],
+  "answer": 3,
+  "explanation": "Detailed errors disclose internal structure that attackers can use. Applications should show a generic message to users and record details in a protected log."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A web app's login page responds \"No account with that email\" when an email address is not registered and \"Incorrect password\" when it is. What risk does this create?",
+  "choices": [
+   "Attackers can learn which email addresses have accounts",
+   "Users will be locked out after a single mistyped password attempt",
+   "The database will store users' email addresses without encryption",
+   "Passwords will be sent back to the browser in plaintext each time"
+  ],
+  "answer": 0,
+  "explanation": "Different messages let an attacker enumerate valid accounts, narrowing guessing and phishing to real users. A single generic message such as \"Email or password is incorrect\" avoids this."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A developer accidentally pushed a configuration file containing a live cloud API key to a public code repository. She deleted the file in a new commit ten minutes later. What should happen next?",
+  "choices": [
+   "Nothing more, since the file was deleted only ten minutes after the push",
+   "Revoke the key and issue a new one, since it may already be copied",
+   "Rename the repository so that searches no longer find the old commit",
+   "Make the repository private and keep using the same key as before"
+  ],
+  "answer": 1,
+  "explanation": "Public repositories are scanned for secrets within minutes, and the key remains in the commit history, so it must be treated as compromised and rotated. Secrets belong in a secrets manager, not in code."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A program copies a user-supplied name into a memory buffer that holds 64 characters, without checking the name's length. A tester enters a 500-character name, and the program crashes. Why is this flaw serious, beyond the crash itself?",
+  "choices": [
+   "Long names are encrypted differently, so the program loses its encryption key",
+   "Crashes reveal the program's source code to every user who is logged in",
+   "Writing past the buffer overwrites memory, which might let an attacker run code",
+   "The long name will be saved in the database and slow down every later search"
+  ],
+  "answer": 2,
+  "explanation": "A buffer overflow corrupts adjacent memory, and carefully crafted input can sometimes redirect execution. Checking input length or using memory-safe functions and languages prevents it."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school's web application connects to its database using the database's built-in administrator account, which can read, change, or delete every table and change permissions. The app only needs to read the course catalog and write to the enrollment table. Which change best limits the damage if the app is compromised?",
+  "choices": [
+   "Connect with an account that can only read the catalog and write enrollments",
+   "Keep the administrator account but give it a longer, more complex password",
+   "Move the database to a newer server that has faster disks and more memory",
+   "Connect as the administrator only during school hours and not at night"
+  ],
+  "answer": 0,
+  "explanation": "Least privilege means an attacker who takes over the app inherits only the narrow permissions it actually needs. A stronger password does not reduce what the compromised app can do."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A serious flaw is announced in a popular open-source logging library. A company's security team spends a week finding out which of its 200 applications include the library, often several layers deep. Which practice would have made this much faster?",
+  "choices": [
+   "Running every application on its own separate physical server",
+   "Encrypting each application's source code in its code repository",
+   "Keeping a software bill of materials (SBOM) for each app",
+   "Requiring each application to use a different programming language"
+  ],
+  "answer": 2,
+  "explanation": "An SBOM inventories the components and versions in each application, so a vulnerable dependency can be located immediately. Dependency scanning tools can use it to flag affected apps."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A team runs two kinds of security tests on a new app. Test 1 analyzes the source code without running it. Test 2 sends crafted requests to the running app and watches its responses. Which statement correctly compares them?",
+  "choices": [
+   "The two tests find exactly the same flaws, so one of them is unnecessary",
+   "Test 1 can be run only on apps that are already running in production",
+   "Test 2 requires the source code, so it cannot be used on third-party apps",
+   "Test 1 works before deployment; Test 2 catches problems seen only at run time"
+  ],
+  "answer": 3,
+  "explanation": "Static analysis examines code early in development, while dynamic testing exercises the running app and catches configuration and runtime problems. They complement each other."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A web server log shows:\n\nGET /download?file=report_q3.pdf            200\nGET /download?file=../../../../etc/passwd    200\nGET /download?file=../../config/db.ini        200\n\nThe app is supposed to serve only files in its reports folder. What do the second and third entries most likely show?",
+  "choices": [
+   "Normal requests for reports that were stored in other company folders",
+   "A path traversal flaw let a client read files outside that folder",
+   "A cross-site scripting attack injected into the reports page",
+   "A denial-of-service attack that overloaded the reports folder"
+  ],
+  "answer": 1,
+  "explanation": "The \"../\" sequences climb out of the intended folder, and the 200 status codes mean the server returned system and configuration files. The app should map requests to an allowlist of files rather than using user input as a path."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A web app locks an account for 15 minutes after 5 failed logins, and the lock then resets. An attacker who never stops trying can make at most 5 guesses per 15-minute window. What is the maximum number of guesses against one account per day?",
+  "choices": [
+   "96",
+   "120",
+   "360",
+   "480"
+  ],
+  "answer": 3,
+  "explanation": "A day has 24 × 60 ÷ 15 = 96 windows, and 5 guesses × 96 = 480 guesses. That slows online guessing enormously compared with an unlimited login page, though weak passwords remain at risk."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A web app gives each logged-in user a random 32-bit session ID. At busy times there are 10,000 active sessions. An attacker can test 1,000 random session IDs per second. About how long would it take, on average, to hit some valid session?",
+  "choices": [
+   "0.4 seconds",
+   "7.2 minutes",
+   "5.0 days",
+   "136 years"
+  ],
+  "answer": 1,
+  "explanation": "Each guess hits a valid session with probability 10,000 ÷ 2³², so the expected number of guesses is 2³² ÷ 10,000 ≈ 429,497, which takes about 429 seconds, or 7.2 minutes. Session IDs should have at least 128 bits of randomness."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "At a public library, a patron logs out of a library-card account, closes the tab, and walks away. The next patron opens the browser history, clicks the account page, and is still logged in as the first patron. What should the application change?",
+  "choices": [
+   "Show a reminder to log out at the top of the library's login page",
+   "Hide the browser's history button on all of the library's computers",
+   "Require library-card numbers to be longer for every patron",
+   "End the session on the server at logout and after inactivity"
+  ],
+  "answer": 3,
+  "explanation": "If logout does not invalidate the session on the server, anyone with the old session reference can resume it. Server-side session expiry at logout and after inactivity fixes the cause."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A school's email-newsletter sign-up form asks for name, email address, date of birth, and Social Security number. Which change best applies data minimization?",
+  "choices": [
+   "Stop collecting the Social Security number and date of birth",
+   "Collect the Social Security number only from parents and guardians",
+   "Encrypt the Social Security number but keep collecting it from everyone",
+   "Ask for only the last four digits of each subscriber's email address"
+  ],
+  "answer": 0,
+  "explanation": "Data minimization means collecting only what the purpose requires; a newsletter needs an email address, not an SSN or birth date. Data that is never collected cannot be breached."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A phone company's customer-support screen shows full credit card numbers to every support agent, although agents only need to confirm which card is on file. Which change best reduces exposure?",
+  "choices": [
+   "Show the full number, but only in a smaller font size",
+   "Let agents copy the full number into their own notes",
+   "Mask the number so agents see only the last four digits",
+   "Print the full numbers on a daily paper report for agents"
+  ],
+  "answer": 2,
+  "explanation": "Masking reveals just enough to do the job, so agents can confirm the card without being able to misuse or leak the full number."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A health researcher shares a data set in which patients' names were replaced with random ID numbers, but each record still lists exact date of birth, 5-digit ZIP code, sex, and diagnosis. Why might patients still be identifiable?",
+  "choices": [
+   "Diagnoses are always public information once they are in medical records",
+   "The remaining details can be matched with other records to identify people",
+   "Data sets without names are automatically classified as public information",
+   "Random ID numbers can be decoded back into the original names with a key"
+  ],
+  "answer": 1,
+  "explanation": "Replacing names is pseudonymization, not anonymization: a combination of birth date, ZIP code, and sex is unique for many people and can be linked to voter rolls or other data. Generalizing or removing such quasi-identifiers reduces this risk."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An online store replaces each stored credit card number with a random token. The real numbers are kept only by its payment processor, which maps tokens back to cards. If attackers steal the store's order database, what do they get?",
+  "choices": [
+   "Card numbers that can be recovered by hashing the tokens",
+   "Card numbers protected only by a weak encryption key",
+   "Tokens that cannot be used to make purchases anywhere else",
+   "The payment processor's master database of real card numbers"
+  ],
+  "answer": 2,
+  "explanation": "Tokens have no mathematical relationship to the card numbers, so stolen tokens reveal nothing usable; only the processor's protected vault can map them back."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A design firm's only protection for its project files is a cloud-sync service that instantly mirrors each laptop's folder to the cloud. Ransomware encrypts one designer's folder. What is the main weakness of relying on sync alone?",
+  "choices": [
+   "The cloud provider automatically pays ransoms for its customers",
+   "Cloud sync services block ransomware from running on any laptop",
+   "Sync services copy files only once a month, so the data is too old",
+   "The encrypted files sync and replace the good copies in the cloud"
+  ],
+  "answer": 3,
+  "explanation": "Sync faithfully copies every change, including encryption or deletion, so it is not a backup. Versioned or immutable backups keep earlier good copies that can be restored."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "After a server failure, a nonprofit discovers that its nightly backup job had been \"completing\" for eight months while saving empty archives because of a changed folder path. Which practice would have caught this?",
+  "choices": [
+   "Regularly test restoring files and check the restored data",
+   "Send a weekly email confirming that the backup job ran",
+   "Run the backup job twice each night instead of only once",
+   "Store the backups on a newer, larger, and faster hard drive"
+  ],
+  "answer": 0,
+  "explanation": "A backup is proven only by a successful restore; periodic restore tests reveal silent failures such as empty archives. A job's success message does not confirm that usable data was saved."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Each week, a medical office sends its unencrypted backup tapes to an off-site storage company by courier. Which change best protects patient data if a tape is lost or stolen in transit?",
+  "choices": [
+   "Use a different courier company every week for the deliveries",
+   "Encrypt the backups and keep the keys separate from the tapes",
+   "Keep the tapes in the office instead, right next to the server",
+   "Label the tapes with generic names instead of the office's name"
+  ],
+  "answer": 1,
+  "explanation": "Encrypting backups protects confidentiality even if media is lost, as long as the keys travel and are stored separately. Keeping tapes next to the server defeats the purpose of off-site backup."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A developer is deciding what a web application should write to its security log. Which design is best?",
+  "choices": [
+   "Log each user's password whenever one of the user's login attempts fails",
+   "Log logins, failed logins, and permission changes with time and user",
+   "Log only successful logins, since failed logins are usually just typos",
+   "Log nothing, because log files can fill up the server's disk over time"
+  ],
+  "answer": 1,
+  "explanation": "Useful security logs record who did what, when, and from where for security-relevant events, including failures, which often reveal attacks. Passwords must never be logged."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "While debugging, developers turned on logging of full request bodies for a sign-up API, and logs are copied to a monitoring service that 40 employees can read. Months later, a review finds the setting still on. What is the main risk?",
+  "choices": [
+   "Full request logging automatically disables the API's encryption",
+   "Request bodies can be logged only while an attack is in progress",
+   "The log files will gradually slow the API's responses to its users",
+   "Users' passwords and personal data sit in logs that many people can read"
+  ],
+  "answer": 3,
+  "explanation": "Logging full requests captures secrets and personal data, spreading them to everyone with log access and to log retention systems. Sensitive fields should be redacted, and debug logging turned off in production."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An intruder who gained administrator access to a web server deleted the server's local log files to hide the attack. Which design would best preserve the evidence in the future?",
+  "choices": [
+   "Keep the logs on the web server but rotate them into new files more often",
+   "Store the logs in a hidden folder on the web server with a confusing name",
+   "Send logs in real time to a separate server the web admins cannot alter",
+   "Compress the logs on the web server each night to save disk space"
+  ],
+  "answer": 2,
+  "explanation": "Sending logs off the host as they are generated, to a system with separate credentials and append-only or write-once storage, means an attacker who controls the server cannot erase what was already sent."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company's applications generate an average of 1,500 log events per second, and each event takes about 400 bytes. Policy requires keeping logs for 180 days. About how much storage is needed (1 TB = 10¹² bytes)?",
+  "choices": [
+   "0.05 TB",
+   "5.18 TB",
+   "9.33 TB",
+   "93.3 TB"
+  ],
+  "answer": 2,
+  "explanation": "1,500 × 400 bytes × 86,400 seconds = 51.84 GB per day, and 51.84 GB × 180 = 9,331 GB, or about 9.33 TB. Retention requirements drive log storage costs directly."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school learns that its web-based gradebook has a serious injection flaw. The vendor's fix will take three weeks. Which interim measure best reduces risk until the code is fixed?",
+  "choices": [
+   "A web application firewall rule that blocks requests exploiting the flaw",
+   "A rule that students may use the gradebook only on school days",
+   "A banner asking users not to type special characters into any form",
+   "A new screen-saver policy on every teacher's laptop at the school"
+  ],
+  "answer": 0,
+  "explanation": "A WAF rule acts as a \"virtual patch,\" filtering malicious requests before they reach the vulnerable code. It is a compensating control, not a replacement for fixing the code."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A web app hides the \"Admin settings\" link from users who are not administrators. A student discovers that typing the page's address directly opens the settings page, and the server lets her change settings. What is the underlying flaw?",
+  "choices": [
+   "The admin settings were stored on the server without encryption",
+   "The student's browser was out of date and showed hidden links",
+   "The admin page's address was too short and easy to guess",
+   "The server does not check the user's role on each request"
+  ],
+  "answer": 3,
+  "explanation": "Hiding a link is not access control; the server must verify authorization on every request. A longer, secret URL would still be security through obscurity."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A scan of a company's public website finds that visiting /uploads/ lists every file in that folder, and that a page shows a full debugging console with server details. How are these findings best classified?",
+  "choices": [
+   "Signs of a successful ransomware infection",
+   "Security misconfigurations that expose information",
+   "Evidence of a hardware failure on the server",
+   "Normal features that every production site enables"
+  ],
+  "answer": 1,
+  "explanation": "Directory listing and debug consoles left on in production are misconfigurations that leak information attackers can use. They should be disabled as part of hardening the deployment."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In an online store's cart, a customer changes an item's quantity to −5 using a modified request. The order total becomes negative, and the store credits the customer's card. Which fix addresses the root cause?",
+  "choices": [
+   "Validate on the server that each quantity is a positive whole number",
+   "Encrypt the order total before it is sent to the payment system",
+   "Hide the quantity field so that customers cannot see it on the page",
+   "Log negative totals and let the finance team review them each month"
+  ],
+  "answer": 0,
+  "explanation": "The server trusted a value that violated a basic business rule; server-side range validation rejects it. Hiding the field or reviewing logs later does not stop the bad transaction."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A website's password-reset links look like this: /reset?user=4821&code=20270314, where the code is simply that day's date. Why is this design insecure?",
+  "choices": [
+   "Reset links must never contain numbers of any kind, for any purpose",
+   "Dates in links cause errors in browsers that are set to other time zones",
+   "Anyone can build a valid link for any user, because the code is predictable",
+   "The link is too long for some email programs to display correctly"
+  ],
+  "answer": 2,
+  "explanation": "Reset codes must be long, random, single-use, and short-lived; a date-based code can be guessed for any user ID, allowing account takeover."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A mobile app saves the user's long-lived login token in a plain text file in the app's storage folder. Which change best protects the token on the device?",
+  "choices": [
+   "Display the token on screen so the user can write it down instead",
+   "Store it in the operating system's secure, hardware-backed keystore",
+   "Move the token into the phone's shared photo gallery instead",
+   "Rename the file so that its name ends in .jpg instead of .txt"
+  ],
+  "answer": 1,
+  "explanation": "Mobile operating systems provide keystores that encrypt secrets and tie them to the device and app. Renaming or moving a plaintext file does not protect it."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A social app honors account-deletion requests by setting a field is_deleted = true on the user's record; the profile disappears from the site, but all data remains in the database and backups. Which concern is most significant?",
+  "choices": [
+   "The data still exists and could be exposed in a breach or reused",
+   "Deleted users can no longer be shown on the site's public pages",
+   "The database will run out of user ID numbers much more quickly",
+   "Setting a field uses more storage than deleting the whole record"
+  ],
+  "answer": 0,
+  "explanation": "A \"soft delete\" only hides data; it can still leak, be subpoenaed, or be reused, which may also violate privacy commitments. Real deletion plus a backup-expiry plan honors the request."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An app's API lets users update their profile by sending a list of fields and values, and the server saves every field it receives. The user record also contains a field named is_admin. What flaw does this create?",
+  "choices": [
+   "Users could update their profile only once per day after this change",
+   "The server would reject every profile update that included a photo",
+   "A user could send is_admin = true and make herself an administrator",
+   "Administrators could no longer change their own account passwords"
+  ],
+  "answer": 2,
+  "explanation": "Saving every submitted field (mass assignment) lets clients change properties they should never control. The server should accept only an allowlist of user-editable fields."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A weather app embeds a secret API key for a paid data service inside the app it distributes to millions of phones, so every phone calls the service directly. Why is this risky?",
+  "choices": [
+   "Keys inside apps are automatically encrypted and hidden by the app stores",
+   "Embedded keys expire as soon as the app is installed on each phone",
+   "Phones are not able to make network calls directly to paid data services",
+   "Anyone can extract the key from the app and use the service on the company's bill"
+  ],
+  "answer": 3,
+  "explanation": "Anything shipped to users' devices can be extracted. Secrets for paid services belong on the company's server, which the app calls with per-user credentials."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An API log shows one customer account's key requesting customer records with IDs 100001, 100002, 100003, and so on, at 50,000 requests per hour, for records belonging to many other customers. Which conclusion and control fit best?",
+  "choices": [
+   "A hardware fault in the API server that repeats the same request; replace it",
+   "Normal use by a busy customer; raise the API's capacity limit for that account",
+   "A brute-force password attack on the API; require all passwords to be longer",
+   "Automated scraping; check that each record belongs to the caller and limit rates"
+  ],
+  "answer": 3,
+  "explanation": "Sequential access to other customers' records means the API serves data without checking ownership, and the volume indicates automated scraping. Per-record authorization and rate limiting address both parts."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A desktop application checks for updates over plain HTTP and installs whatever file the update server sends, without checking a signature. Which risk does this create?",
+  "choices": [
+   "Updates will download more slowly than they would over HTTPS",
+   "An attacker on the network could swap in a malicious update",
+   "Users will no longer be able to open files they saved earlier",
+   "The application will stop running on computers with antivirus"
+  ],
+  "answer": 1,
+  "explanation": "Without a transport-security or signature check, nothing proves that the update came from the vendor unaltered. Signing updates and verifying the signature before installing prevents tampering."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Support agents normally view a few customer records at a time. A company wants to notice quickly if an agent's account is used to pull out customer data in bulk. Which detection rule fits best?",
+  "choices": [
+   "Alert when one account exports far more records than it usually does",
+   "Alert whenever an agent changes his or her own account password",
+   "Alert whenever any customer record is viewed by any support agent",
+   "Alert whenever an agent logs in during normal working hours"
+  ],
+  "answer": 0,
+  "explanation": "A threshold tied to normal behavior catches unusual bulk access without flooding analysts with alerts for routine activity."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Investigators find that attackers had access to a company's file server for 40 days before they encrypted it. The company keeps 30 days of daily backups. Why is restoring from backup alone risky?",
+  "choices": [
+   "Ransomware encrypts backups automatically, even when they are offline",
+   "Restoring from backup always deletes the server's operating system",
+   "Every backup was made after the break-in and may contain the attackers' tools",
+   "Backups older than one week cannot be restored by most backup software"
+  ],
+  "answer": 2,
+  "explanation": "If the compromise predates the oldest backup, every restore point may carry the attackers' backdoors or accounts. The team must find and remove the persistence, or rebuild clean and restore only data after checking it."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Three alerts arrive at the same time. Which should the incident team look into first?\n\nAlert 1: Antivirus removed adware from an intern's laptop.\nAlert 2: EDR shows an unknown remote-administration tool running on the domain controller at 2:00 a.m.\nAlert 3: A user reported a phishing email that she did not open.",
+  "choices": [
+   "Alert 2, because a critical server shows signs of active control",
+   "All three equally, in the order in which the alerts arrived",
+   "Alert 3, because it was reported by a person rather than a tool",
+   "Alert 1, because the malware was found on an employee's laptop"
+  ],
+  "answer": 0,
+  "explanation": "Triage weighs asset criticality and whether the threat is active; unknown remote control of the server that manages all accounts outranks adware that was already removed or an unopened email."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company's recovery time objective (RTO) for its order database is 2 hours. Restoring the 900 GB backup runs at 250 MB per second (1 GB = 1,000 MB). How long will the restore take, and does it meet the RTO?",
+  "choices": [
+   "0.6 hours; it meets the RTO",
+   "1 hour; it meets the RTO",
+   "3.6 hours; it misses the RTO",
+   "6 hours; it misses the RTO"
+  ],
+  "answer": 1,
+  "explanation": "900,000 MB ÷ 250 MB/s = 3,600 seconds, or 1 hour, which is within the 2-hour RTO (before counting time to detect and decide)."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A clinic's scheduling database has a recovery point objective (RPO) of 15 minutes. It currently takes a snapshot every hour. Each snapshot uses 2 GB, and snapshots are kept for 2 days. If the clinic switches to the least frequent schedule that meets the RPO, how much snapshot storage will it need?",
+  "choices": [
+   "96 GB",
+   "192 GB",
+   "384 GB",
+   "768 GB"
+  ],
+  "answer": 2,
+  "explanation": "Meeting a 15-minute RPO requires a snapshot at least every 15 minutes: 96 per day × 2 days = 192 snapshots × 2 GB = 384 GB. Hourly snapshots could lose up to 60 minutes of data."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A file server takes snapshots on the hour, every hour. It fails at 2:50 p.m., and the 2:00 p.m. snapshot is the latest good copy. How many minutes of changes are lost?",
+  "choices": [
+   "10",
+   "50",
+   "60",
+   "110"
+  ],
+  "answer": 1,
+  "explanation": "Changes made between the 2:00 p.m. snapshot and the 2:50 p.m. failure, 50 minutes' worth, are lost."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company adds a fake customer record to its customer database with a unique email address that is used nowhere else. One day that address receives a phishing email. What does this most likely indicate?",
+  "choices": [
+   "A real customer has started using the fake email address",
+   "The fake record was accidentally deleted from the database",
+   "A copy of the customer database has leaked to attackers",
+   "The company's mail server is misrouting mail because of a fault"
+  ],
+  "answer": 2,
+  "explanation": "The record is a honeytoken: since the address exists only in the database, mail to it signals that the data was copied out. Honeytokens give early warning of a breach."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An app calls an authorization service to decide whether each user may open a document. A code review finds this logic: if the authorization service cannot be reached, catch the error and open the document anyway. Why is this a security flaw?",
+  "choices": [
+   "Users will be unable to open documents whenever the service works",
+   "The error message will reveal the user's password in the log",
+   "The app will open documents more slowly when the service is up",
+   "An outage or forced failure of the check grants everyone access"
+  ],
+  "answer": 3,
+  "explanation": "The code fails open. Secure design fails closed for authorization: if the decision cannot be made, access is denied, so an attacker cannot gain access by disrupting the check."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Attackers inserted code into a third-party JavaScript file that an online store loads on its checkout page from an outside server, and the code copied customers' card details as they typed. Which control best prevents a modified copy of that script from running?",
+  "choices": [
+   "Hashing customers' card numbers in the store's order database",
+   "Subresource integrity, which blocks the script if its hash changes",
+   "Encrypting the store's backup drives with AES and storing them off-site",
+   "Requiring customers to choose longer passwords for their accounts"
+  ],
+  "answer": 1,
+  "explanation": "Subresource integrity tells the browser the exact hash a script must have, so a tampered script fails to load; a content security policy can further restrict where scripts load from. The other controls protect stored data, not code running in the browser."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A database server for a school's lunch-payment system allows the root account to log in from any network, accepts unencrypted connections, and has the default sample databases installed. An administrator proposes changing the database's listening port as the main fix. Which plan is better?",
+  "choices": [
+   "Hide the server's name from the school directory and change nothing else",
+   "Block remote root login, require encryption, and remove sample databases",
+   "Change the listening port number and keep all other settings as they are",
+   "Rename the root account to \"lunch\" and leave remote logins enabled"
+  ],
+  "answer": 1,
+  "explanation": "Removing the actual weaknesses (remote root, plaintext connections, unnecessary databases) hardens the server. Changing a port or renaming things only obscures it, which scanners defeat quickly."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An application protects its audit log with a hash chain: each entry stores the hash of the previous entry together with its own contents. An investigator recomputes the chain and finds exactly one break: the hash stored in entry 58 does not match the recomputed hash of entry 57. Every other link checks out, including the hash of entry 58 that is stored in entry 59. What is the best conclusion?",
+  "choices": [
+   "Entry 58 is the only one that was altered, since its stored hash is wrong",
+   "The log is intact, because most of the entries still match each other",
+   "Entries 1–56 were altered, because entry 57 is the last one that still checks",
+   "Entry 57 was altered (or removed and replaced) after it was written"
+  ],
+  "answer": 3,
+  "explanation": "Entry 58 is unchanged, because entry 59 still holds its correct hash, so the stored value in 58 reflects the original entry 57; the mismatch means entry 57 no longer matches what was first written. A hash chain makes such after-the-fact edits detectable."
  }
 ]

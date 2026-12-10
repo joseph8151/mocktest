@@ -77,7 +77,29 @@ const money = (n, cur) => (cur === 'USD' ? `$${(n / 100).toFixed(2)}` : `${n.toL
 const date = (ms) => (ms ? new Date(ms).toLocaleString('ko-KR', { dateStyle: 'medium', timeStyle: 'short' }) : '-');
 const svgUri = (s) => 'data:image/svg+xml;utf8,' + encodeURIComponent(s);
 // Question text: `__words__` marks an underlined part (ACT English, HSPT, vocabulary-in-context). Built from text nodes only.
-const rt = (t) => String(t ?? '').split(/__(.+?)__/).map((x, i) => (i % 2 ? h('u', {}, x) : x));
+const inl = (t) => String(t ?? '').split(/__(.+?)__/).map((x, i) => (i % 2 ? h('u', {}, x) : x));
+// Rich text: __underline__, and runs of 2+ lines whose columns are separated by tabs / 2+ spaces become a real table
+// (bank tables and logs are written as aligned plain text, which misaligns in a proportional font).
+const COLS = /\t+| {2,}/;
+const isRow = (l) => COLS.test(l.trim());
+function rt(t) {
+  const s = String(t ?? '');
+  if (!s.includes('\n') || !/\S(\t| {2,})\S/.test(s)) return inl(s);
+  const lines = s.split('\n'), out = [];
+  let text = [];
+  const flush = (last) => { if (text.length) out.push(...inl(text.join('\n') + (last ? '' : '\n'))); text = []; };
+  for (let i = 0; i < lines.length;) {
+    let j = i; while (j < lines.length && isRow(lines[j])) j++;
+    if (j - i >= 2) {
+      flush(true);
+      const rows = lines.slice(i, j).map((l) => (/^\s+\S/.test(l) ? [''] : []).concat(l.trim().split(COLS)));
+      const n = Math.max(...rows.map((r) => r.length)), head = rows[0][0] === '' || !/\d/.test(rows[0].join(''));
+      out.push(h('div', { class: 'ptable-wrap' }, h('table', { class: 'ptable' }, rows.map((r, k) => h('tr', {}, Array.from({ length: n }, (_, c) => h(k === 0 && head ? 'th' : 'td', {}, inl(r[c] ?? ''))))))));
+      i = j;
+    } else { text.push(lines[i]); i++; if (i === lines.length) flush(true); }
+  }
+  return out;
+}
 const choiceNode = (c) => (c.startsWith('svg:') ? h('img', { src: svgUri(c.slice(4)), alt: 'option' }) : h('span', {}, rt(c)));
 const mount = (...n) => { clearInterval(timerInt); if (window._kh) { document.removeEventListener('keydown', window._kh); window._kh = null; } stopSpeech(); $app.replaceChildren(...n.flat(Infinity).filter((x) => x != null && x !== false)); window.scrollTo(0, 0); };
 const guard = (fn) => async (...a) => { try { await fn(...a); } catch (e) { toast(e.message); } };
@@ -326,7 +348,7 @@ async function pageAp() {
         h('div', { class: 'row' }, h('a', { class: 'btn lg', href: '#ap-tests', onclick: (e) => { e.preventDefault(); document.getElementById('ap-tests')?.scrollIntoView({ behavior: 'smooth' }); } }, '과목 고르기 →'), me ? h('a', { class: 'btn lg alt', href: '#/me' }, '내 시험') : h('a', { class: 'btn lg alt', href: '#/register' }, '회원가입'))),
       h('div', { class: 'kr-levels', 'aria-hidden': 'true' },
         h('div', { class: 'kicker' }, '예상 AP 점수'),
-        [['5', 'Extremely well qualified', 92], ['4', 'Well qualified', 74], ['3', 'Qualified', 56], ['2', 'Possibly qualified', 38]].map(([a, t, w]) => h('div', { class: 'krl' }, h('b', {}, a), h('span', { class: 'bar' }, h('i', { style: `width:${w}%` })), h('em', {}, t))),
+        [['5', '매우 우수', 92], ['4', '우수', 74], ['3', '학점 인정선', 56], ['2', '보통', 38]].map(([a, t, w]) => h('div', { class: 'krl' }, h('b', {}, a), h('span', { class: 'bar' }, h('i', { style: `width:${w}%` })), h('em', {}, t))),
         h('p', { class: 'small muted' }, '객관식 정답률로 추정합니다. 서술형(FRQ)은 포함하지 않습니다.'))),
     catTabs('ap'),
     h('div', { id: 'ap-tests' }), head('01', 'Subjects', 'AP 과목 고르기', '각 과목은 1회 응시마다 겹치지 않는 문항으로 출제됩니다. 계산기 파트에서는 본인의 그래핑 계산기나 Desmos 계산기를 쓰세요.'),
