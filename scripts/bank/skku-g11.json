@@ -181,11 +181,11 @@
   "section": "math",
   "difficulty": 31,
   "kind": "num",
-  "stem": "1×2 + 2×3 + 3×4 + … + n(n + 1) > 2000을 만족시키는 자연수 n의 최솟값을 구하시오.",
+  "stem": "공차가 양수인 등차수열 {aₙ}에 대하여 a₃ + a₇ = 20, a₄ × a₆ = 96일 때, a₃₀의 값을 구하시오.",
   "choices": [
-   "18"
+   "60"
   ],
-  "explanation": "좌변은 n(n + 1)(n + 2)/3입니다. n = 17이면 17×18×19/3 = 1938, n = 18이면 18×19×20/3 = 2280이므로 최솟값은 18입니다."
+  "explanation": "a₃ + a₇ = 2a₅ = 20이므로 a₅ = 10입니다. 공차를 d라 하면 (10 − d)(10 + d) = 96에서 d = 2 (d > 0)이고 a₃₀ = a₅ + 25d = 60입니다."
  },
  {
   "exam_type": "SKKU",
@@ -412,11 +412,11 @@
   "section": "math",
   "difficulty": 31,
   "kind": "num",
-  "stem": "반지름의 길이가 5인 원에 내접하는 정십이각형의 넓이를 구하시오.",
+  "stem": "넓이가 32이고 둘레의 길이가 24인 부채꼴이 있습니다. 이 부채꼴의 중심각의 크기를 θ(라디안)라 할 때, 가능한 모든 θ의 값의 합을 구하시오. (단, 0 < θ < 2π입니다.)",
   "choices": [
-   "75"
+   "5"
   ],
-  "explanation": "정십이각형은 중심각이 30°이고 두 변의 길이가 5인 이등변삼각형 12개로 나뉩니다. 넓이는 12 × (1/2) × 5 × 5 × sin 30° = 75입니다."
+  "explanation": "반지름을 r, 호의 길이를 l이라 하면 2r + l = 24, rl/2 = 32에서 r(12 − r) = 32이므로 r = 4 또는 8입니다. θ = l/r는 16/4 = 4 또는 8/8 = 1이고 모두 2π보다 작으므로 합은 5입니다."
  },
  {
   "exam_type": "SKKU",
@@ -681,5 +681,1417 @@
    "30"
   ],
   "explanation": "일의 자리가 2이어야 하므로 나머지 1, 1, 2, 2, 3을 배열하는 경우의 수 5!/(2! × 2!) = 30입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 31,
+  "kind": "num",
+  "stem": "첫째항이 2, 공비가 4인 등비수열 {aₙ}에 대하여 log₂ a₁ + log₂ a₂ + log₂ a₃ + … + log₂ a₁₀의 값을 구하시오.",
+  "choices": [
+   "100"
+  ],
+  "explanation": "aₖ = 2 × 4^(k−1) = 2^(2k−1)이므로 log₂ aₖ = 2k − 1입니다. 1 + 3 + 5 + … + 19 = 10² = 100입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 31,
+  "kind": "num",
+  "stem": "1³ + 3³ + 5³ + … + 19³의 값을 구하시오.",
+  "choices": [
+   "19900"
+  ],
+  "explanation": "1³ + 2³ + … + 20³ = (20 × 21/2)² = 44100이고 짝수 부분은 2³(1³ + … + 10³) = 8 × 3025 = 24200입니다. 따라서 44100 − 24200 = 19900입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "1 이상 100 이하의 자연수 n 중에서 2ⁿ의 최고 자리의 숫자가 1인 n의 개수를 구하시오. (단, 2¹⁰⁰은 31자리의 수입니다.)",
+  "choices": [
+   "30"
+  ],
+  "explanation": "2ⁿ⁻¹의 최고 자리 숫자가 5 이상일 때에만 2ⁿ의 자릿수가 하나 늘어나고, 이때 2ⁿ의 최고 자리 숫자는 1입니다. 반대로 최고 자리가 1이면 자릿수가 늘어난 것입니다. 2⁰의 1자리에서 2¹⁰⁰의 31자리까지 30번 늘어나므로 30개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "방정식 x^(log x) = 100x를 만족시키는 모든 양수 x의 값의 곱을 구하시오. (단, log x는 상용로그입니다.)",
+  "choices": [
+   "10"
+  ],
+  "explanation": "양변에 상용로그를 취하면 (log x)² = 2 + log x이므로 log x = 2 또는 −1입니다. x = 100, 1/10이고 곱은 10입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "실수 x에 대하여 2ˣ + 2⁻ˣ = 6일 때, 8ˣ + 8⁻ˣ의 값을 구하시오.",
+  "choices": [
+   "198"
+  ],
+  "explanation": "2ˣ = t라 하면 t + 1/t = 6이고 t³ + 1/t³ = (t + 1/t)³ − 3(t + 1/t) = 216 − 18 = 198입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "1 이상 1000 이하의 자연수 n 중에서 log₂ n의 소수 부분이 1/2보다 작은 것의 개수를 구하시오.",
+  "choices": [
+   "430"
+  ],
+  "explanation": "log₂ n의 정수 부분이 k이면 소수 부분이 1/2보다 작은 것은 2ᵏ ≤ n < 2ᵏ√2일 때입니다. k = 0, 1, …, 9에 대하여 개수는 1, 1, 2, 4, 7, 14, 27, 54, 107, 213이고 합은 430입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "두 자연수 x, y가 log₂ x + log₂ y = log₂(x + y) + 3을 만족시킬 때, x + y의 최댓값을 구하시오.",
+  "choices": [
+   "81"
+  ],
+  "explanation": "xy = 8(x + y)에서 (x − 8)(y − 8) = 64입니다. x − 8, y − 8이 모두 양수인 약수쌍 중 (1, 64)일 때 x + y = 9 + 72 = 81로 최대입니다. (둘 다 음수이면 곱이 49 이하라 불가능합니다.)"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "곡선 y = log₂ x 위의 서로 다른 두 점 A, B에 대하여 선분 AB의 중점의 좌표가 (5, 2)일 때, AB²의 값을 구하시오.",
+  "choices": [
+   "40"
+  ],
+  "explanation": "A(a, log₂ a), B(b, log₂ b)라 하면 a + b = 10, log₂ ab = 4에서 ab = 16이므로 두 수는 2, 8입니다. A(2, 1), B(8, 3)이므로 AB² = 36 + 4 = 40입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "1보다 큰 상수 k에 대하여 직선 y = k가 두 곡선 y = 2ˣ, y = 8ˣ과 만나는 점을 각각 P, Q라 하면 PQ = 4입니다. k의 값을 구하시오.",
+  "choices": [
+   "64"
+  ],
+  "explanation": "P의 x좌표는 log₂ k, Q의 x좌표는 (log₂ k)/3이므로 PQ = (2/3)log₂ k = 4입니다. log₂ k = 6이므로 k = 64입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "방정식 sin x = x/(10π)의 서로 다른 실근의 개수를 구하시오.",
+  "choices": [
+   "19"
+  ],
+  "explanation": "|x| > 10π이면 우변의 절댓값이 1보다 커서 해가 없습니다. x > 0에서는 (0, π)에서 1개, (2π, 3π), (4π, 5π), (6π, 7π), (8π, 9π)에서 각각 2개씩 9개이고, 대칭으로 x < 0에서 9개, x = 0까지 모두 19개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "원에 내접하는 사각형 ABCD에서 AB = 3, BC = 5, ∠ABC = 120°, AD = 8일 때, 변 CD의 길이로 가능한 모든 값의 합을 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "코사인법칙에서 AC² = 9 + 25 + 15 = 49입니다. ∠ADC = 60°이므로 CD = x라 하면 64 + x² − 8x = 49, x² − 8x + 15 = 0에서 x = 3 또는 5이고 합은 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "삼각형 ABC에서 AB + AC = 10, ∠A = 150°일 때, 삼각형 ABC의 넓이의 최댓값을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "29"
+  ],
+  "explanation": "넓이는 (1/2) × AB × AC × sin 150° = AB × AC/4이고, AB + AC = 10에서 AB × AC ≤ 25입니다. 최댓값은 25/4이므로 p + q = 29입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "삼각형 ABC에서 AB = 5, AC = 7, BC = 8이고 점 M이 변 BC의 중점일 때, AM²의 값을 구하시오.",
+  "choices": [
+   "21"
+  ],
+  "explanation": "삼각형 ABC에서 cos B = (25 + 64 − 49)/(2 × 5 × 8) = 1/2입니다. 삼각형 ABM에서 AM² = 25 + 16 − 2 × 5 × 4 × 1/2 = 21입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "함수 y = sin²x + 4cos x + 1의 최댓값을 M, 최솟값을 m이라 할 때, M − m의 값을 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "cos x = t (−1 ≤ t ≤ 1)라 하면 y = −t² + 4t + 2 = −(t − 2)² + 6은 이 범위에서 증가합니다. M = 5 (t = 1), m = −3 (t = −1)이므로 M − m = 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "자연수 중에서 제곱수를 모두 지우고 남은 수를 작은 것부터 차례로 나열한 수열 2, 3, 5, 6, 7, 8, 10, …의 제2026항을 구하시오.",
+  "choices": [
+   "2071"
+  ],
+  "explanation": "N 이하에서 제곱수가 아닌 수는 N − [√N]개입니다. N = 2071이면 [√2071] = 45이므로 2071 − 45 = 2026이고 2071은 제곱수가 아니므로 제2026항은 2071입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "수열 {aₙ}이 a₁ = 2이고 모든 자연수 n에 대하여 aₙ₊₁ = (1 + aₙ)/(1 − aₙ)을 만족시킬 때, a₁ × a₂ × a₃ × … × a₂₀₂₇의 값을 구하시오.",
+  "choices": [
+   "3"
+  ],
+  "explanation": "a₂ = −3, a₃ = −1/2, a₄ = 1/3, a₅ = 2이므로 4개마다 반복되고 한 주기의 곱은 1입니다. 2027 = 4 × 506 + 3이므로 곱은 2 × (−3) × (−1/2) = 3입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "자연수를 첫째 줄에 1, 둘째 줄에 2, 3, 셋째 줄에 4, 5, 6, …과 같이 k번째 줄에 k개씩 차례로 써 나갑니다. 2027이 m번째 줄의 왼쪽에서 n번째에 있을 때, m + n의 값을 구하시오.",
+  "choices": [
+   "75"
+  ],
+  "explanation": "63번째 줄까지 63 × 64/2 = 2016개의 수가 있으므로 2027은 64번째 줄의 11번째 수입니다. m + n = 64 + 11 = 75입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "공차가 양수인 등차수열을 이루는 세 수의 합이 15이고, 이 세 수에 차례로 1, 3, 9를 더하면 등비수열을 이룹니다. 처음 세 수의 곱을 구하시오.",
+  "choices": [
+   "105"
+  ],
+  "explanation": "세 수를 5 − d, 5, 5 + d라 하면 (6 − d)(14 + d) = 8²에서 d² + 8d − 20 = 0, d = 2 (d > 0)입니다. 세 수 3, 5, 7의 곱은 105입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "모든 자연수 n에 대하여 3²ⁿ⁺¹ + 2ⁿ⁺² 이 자연수 m의 배수가 되도록 하는 m의 최댓값을 구하시오.",
+  "choices": [
+   "7"
+  ],
+  "explanation": "n = 1일 때 27 + 8 = 35, n = 2일 때 243 + 16 = 259 = 7 × 37이므로 m은 7 이하입니다. 3²ⁿ⁺¹ + 2ⁿ⁺² = 3 × 9ⁿ + 4 × 2ⁿ ≡ 3 × 2ⁿ + 4 × 2ⁿ = 7 × 2ⁿ (mod 7)이므로 항상 7의 배수이고, 최댓값은 7입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "최고차항의 계수가 1인 삼차함수 f(x)에 대하여 f(0) = f(2) = 0이고 lim_{x→0} f(x)/x = lim_{x→2} f(x)/(x − 2)일 때, f(5)의 값을 구하시오.",
+  "choices": [
+   "60"
+  ],
+  "explanation": "f(x) = x(x − 2)(x − a)라 하면 두 극한값은 f′(0) = 2a, f′(2) = 2(2 − a)입니다. 2a = 4 − 2a에서 a = 1이므로 f(5) = 5 × 3 × 4 = 60입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "곡선 y = x³ − 2x 위의 점 (1, −1)에서의 접선과 이 곡선으로 둘러싸인 도형의 넓이를 S라 할 때, 4S의 값을 구하시오.",
+  "choices": [
+   "27"
+  ],
+  "explanation": "접선은 y = x − 2이고 x³ − 2x − (x − 2) = (x − 1)²(x + 2)이므로 다른 교점의 x좌표는 −2입니다. S = ∫₋₂¹ (x − 1)²(x + 2) dx = 3⁴/12 = 27/4이므로 4S = 27입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "가로 16, 세로 10인 직사각형 모양의 종이의 네 귀퉁이에서 한 변의 길이가 x인 정사각형을 잘라 내고 접어서 뚜껑이 없는 직육면체 상자를 만들려고 합니다. 상자의 부피의 최댓값을 구하시오.",
+  "choices": [
+   "144"
+  ],
+  "explanation": "V = x(16 − 2x)(10 − 2x) (0 < x < 5)에서 V′ = 12x² − 104x + 160 = 4(3x − 20)(x − 2)이므로 x = 2에서 최대입니다. 최댓값은 2 × 12 × 6 = 144입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "x에 대한 삼차방정식 x³ − 3x² − 9x = k가 서로 다른 두 양의 실근과 한 음의 실근을 갖도록 하는 정수 k의 개수를 구하시오.",
+  "choices": [
+   "26"
+  ],
+  "explanation": "f(x) = x³ − 3x² − 9x는 극댓값 f(−1) = 5, 극솟값 f(3) = −27을 가지며 f(0) = 0입니다. 직선 y = k가 x < 0에서 한 번, x > 0에서 두 번 만나려면 −27 < k < 0이어야 하므로 정수 k는 26개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "제1사분면 위의 곡선 y = 27 − x² 위의 점 P에서 그은 접선과 x축, y축으로 둘러싸인 삼각형의 넓이의 최솟값을 구하시오.",
+  "choices": [
+   "108"
+  ],
+  "explanation": "P(t, 27 − t²)에서의 접선은 y = −2tx + t² + 27이므로 넓이는 (t² + 27)²/(4t)입니다. 미분하면 3t² = 27에서 t = 3일 때 최소이고, 최솟값은 36²/12 = 108입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "곡선 y = x(x − 4)²과 x축으로 둘러싸인 도형의 넓이를 S라 할 때, 3S의 값을 구하시오.",
+  "choices": [
+   "64"
+  ],
+  "explanation": "S = ∫₀⁴ x(x − 4)² dx = ∫₀⁴ (x³ − 8x² + 16x) dx = 64 − 512/3 + 128 = 64/3이므로 3S = 64입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "원점에서 동시에 출발하여 수직선 위를 움직이는 두 점 P, Q의 시각 t에서의 속도가 각각 3t² − 2t, 4t입니다. 출발 후 두 점이 처음으로 다시 만나는 순간 점 P의 위치를 구하시오.",
+  "choices": [
+   "18"
+  ],
+  "explanation": "P의 위치는 t³ − t², Q의 위치는 2t²이므로 t³ − 3t² = 0에서 t = 3에 다시 만납니다. 이때 P의 위치는 27 − 9 = 18입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "실수 k에 대하여 x에 대한 방정식 x²(x − 2)² = k의 서로 다른 실근의 개수를 f(k)라 할 때, f(0) + f(1/2) + f(1) + f(2)의 값을 구하시오.",
+  "choices": [
+   "11"
+  ],
+  "explanation": "g(x) = x²(x − 2)²는 x = 0, 2에서 극솟값 0, x = 1에서 극댓값 1을 가집니다. f(0) = 2, f(1/2) = 4, f(1) = 3, f(2) = 2이므로 합은 11입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "함수 f(x) = (x − 1)(x − 2)(x − 3)(x − 4)에 대하여 {f′(1)}² + {f′(2)}² + {f′(3)}² + {f′(4)}²의 값을 구하시오.",
+  "choices": [
+   "80"
+  ],
+  "explanation": "곱의 미분법에서 f′(k)는 (x − k)를 뺀 나머지 세 인수의 곱에 x = k를 대입한 값입니다. f′(1) = −6, f′(2) = 2, f′(3) = −2, f′(4) = 6이므로 제곱의 합은 36 + 4 + 4 + 36 = 80입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "남자 4명과 각자의 배우자인 여자 4명, 모두 4쌍의 부부가 원탁에 둘러앉으려고 합니다. 남자와 여자가 번갈아 앉고 어느 부부도 서로 이웃하지 않도록 앉는 방법의 수를 구하시오. (단, 회전하여 일치하는 것은 같은 것으로 봅니다.)",
+  "choices": [
+   "12"
+  ],
+  "explanation": "남자 한 명의 자리를 고정하면 나머지 남자 3명은 3! = 6가지로 앉습니다. 남자 사이의 네 자리에 아내가 남편 옆이 아니게 앉는 방법은 2가지이므로 6 × 2 = 12입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "A, B, C, D, E, F 여섯 명이 원탁에 둘러앉을 때, A와 B는 서로 이웃하고 C와 D는 서로 이웃하지 않도록 앉는 방법의 수를 구하시오. (단, 회전하여 일치하는 것은 같은 것으로 봅니다.)",
+  "choices": [
+   "24"
+  ],
+  "explanation": "A와 B를 한 묶음으로 보면 원순열 4! × 2 = 48가지이고, 그중 C와 D도 이웃하는 경우는 두 묶음과 E, F를 원형으로 배열하는 3! × 2 × 2 = 24가지입니다. 따라서 48 − 24 = 24입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "주사위 한 개를 던져 3의 배수의 눈이 나오면 주머니 A에서, 그 외의 눈이 나오면 주머니 B에서 공을 한 개 꺼냅니다. 주머니 A에는 흰 공 2개와 검은 공 3개, 주머니 B에는 흰 공 3개와 검은 공 1개가 들어 있습니다. 꺼낸 공이 흰 공이었을 때, 그 공이 주머니 A에서 나왔을 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "23"
+  ],
+  "explanation": "A에서 흰 공을 꺼낼 확률은 1/3 × 2/5 = 2/15, B에서 흰 공을 꺼낼 확률은 2/3 × 3/4 = 1/2입니다. 구하는 확률은 (2/15) ÷ (19/30) = 4/19이므로 p + q = 23입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "주사위 한 개를 5번 던질 때, 3의 배수의 눈이 3번 이상 나올 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "98"
+  ],
+  "explanation": "한 번에 3의 배수가 나올 확률은 1/3이므로 (₅C₃ × 4 + ₅C₄ × 2 + 1)/3⁵ = 51/243 = 17/81입니다. 따라서 p + q = 98입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "₅C₀ × ₇C₃ + ₅C₁ × ₇C₂ + ₅C₂ × ₇C₁ + ₅C₃ × ₇C₀의 값을 구하시오.",
+  "choices": [
+   "220"
+  ],
+  "explanation": "(1 + x)⁵(1 + x)⁷ = (1 + x)¹²에서 x³의 계수를 비교하면 주어진 식은 ₁₂C₃ = 220입니다. (남학생 5명, 여학생 7명 중 3명을 뽑는 방법을 남학생 수에 따라 나눈 것과 같습니다.)"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "(₆C₀)² + (₆C₁)² + (₆C₂)² + … + (₆C₆)²의 값을 구하시오.",
+  "choices": [
+   "924"
+  ],
+  "explanation": "(1 + x)⁶(1 + x)⁶ = (1 + x)¹²에서 x⁶의 계수를 비교하면 ₆C₀ × ₆C₆ + ₆C₁ × ₆C₅ + … = ₁₂C₆이므로 합은 924입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "그림은 닫힌구간 [−2, 2]에서 정의된 함수 y = f(x)의 그래프입니다. lim_{x→0+} f(f(x)) − lim_{x→0−} f(f(x)) − lim_{x→1+} f(f(x))의 값을 구하시오. (단, O는 원점입니다.)",
+  "choices": [
+   "3"
+  ],
+  "explanation": "x → 0+일 때 f(x) = x − 1 → −1이고 f(x) > −1이므로 f(f(x)) → 1, x → 0−일 때 f(x) = −x → 0+이므로 f(f(x)) → −1입니다. x → 1+일 때 f(x) → 0+이므로 f(f(x)) → −1입니다. 따라서 1 − (−1) − (−1) = 3입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"330\" height=\"300\" font-family=\"sans-serif\"><line x1=\"22\" y1=\"150\" x2=\"308\" y2=\"150\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"165\" y1=\"282\" x2=\"165\" y2=\"18\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"304\" y=\"166\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">x</text><text x=\"179\" y=\"22\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">y</text><text x=\"178\" y=\"166\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">O</text><line x1=\"55\" y1=\"146\" x2=\"55\" y2=\"154\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"55\" y=\"167\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">−2</text><line x1=\"161\" y1=\"260\" x2=\"169\" y2=\"260\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"147\" y=\"260\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">−2</text><line x1=\"110\" y1=\"146\" x2=\"110\" y2=\"154\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"110\" y=\"167\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">−1</text><line x1=\"161\" y1=\"205\" x2=\"169\" y2=\"205\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"147\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">−1</text><line x1=\"220\" y1=\"146\" x2=\"220\" y2=\"154\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"220\" y=\"167\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">1</text><line x1=\"161\" y1=\"95\" x2=\"169\" y2=\"95\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"147\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">1</text><line x1=\"275\" y1=\"146\" x2=\"275\" y2=\"154\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"275\" y=\"167\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">2</text><line x1=\"161\" y1=\"40\" x2=\"169\" y2=\"40\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"147\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">2</text><line x1=\"55\" y1=\"40\" x2=\"165\" y2=\"150\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"165\" y1=\"205\" x2=\"275\" y2=\"95\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"55\" y1=\"40\" x2=\"55\" y2=\"150\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"275\" y1=\"95\" x2=\"275\" y2=\"150\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"55\" cy=\"40\" r=\"5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"165\" cy=\"150\" r=\"5\" fill=\"#fff\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"165\" cy=\"205\" r=\"5\" fill=\"#fff\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"165\" cy=\"95\" r=\"5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"95\" r=\"5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"255.5\" y=\"67.5\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">y = f(x)</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "그림은 길이가 1인 철사를 이어 붙여 가로, 세로, 높이가 모두 2인 정육면체 모양의 격자 구조물을 만든 것입니다. 철사를 따라 꼭짓점 A에서 꼭짓점 B까지 최단 거리로 갈 때, 구조물의 한가운데에 있는 점 P를 지나지 않는 방법의 수를 구하시오.",
+  "choices": [
+   "54"
+  ],
+  "explanation": "전체 최단 경로는 6!/(2!2!2!) = 90가지이고, P를 지나는 경로는 3! × 3! = 36가지입니다. 따라서 90 − 36 = 54입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"330\" height=\"290\" font-family=\"sans-serif\"><line x1=\"60\" y1=\"240\" x2=\"135\" y2=\"240\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"60\" y1=\"240\" x2=\"98\" y2=\"208\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"60\" y1=\"240\" x2=\"60\" y2=\"165\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"60\" y1=\"165\" x2=\"135\" y2=\"165\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"60\" y1=\"165\" x2=\"98\" y2=\"133\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"60\" y1=\"165\" x2=\"60\" y2=\"90\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"60\" y1=\"90\" x2=\"135\" y2=\"90\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"60\" y1=\"90\" x2=\"98\" y2=\"58\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"98\" y1=\"208\" x2=\"173\" y2=\"208\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"98\" y1=\"208\" x2=\"136\" y2=\"176\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"98\" y1=\"208\" x2=\"98\" y2=\"133\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"98\" y1=\"133\" x2=\"173\" y2=\"133\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"98\" y1=\"133\" x2=\"136\" y2=\"101\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"98\" y1=\"133\" x2=\"98\" y2=\"58\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"98\" y1=\"58\" x2=\"173\" y2=\"58\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"98\" y1=\"58\" x2=\"136\" y2=\"26\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"136\" y1=\"176\" x2=\"211\" y2=\"176\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"136\" y1=\"176\" x2=\"136\" y2=\"101\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"136\" y1=\"101\" x2=\"211\" y2=\"101\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"136\" y1=\"101\" x2=\"136\" y2=\"26\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"136\" y1=\"26\" x2=\"211\" y2=\"26\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"135\" y1=\"240\" x2=\"210\" y2=\"240\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"135\" y1=\"240\" x2=\"173\" y2=\"208\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"135\" y1=\"240\" x2=\"135\" y2=\"165\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"135\" y1=\"165\" x2=\"210\" y2=\"165\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"135\" y1=\"165\" x2=\"173\" y2=\"133\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"135\" y1=\"165\" x2=\"135\" y2=\"90\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"135\" y1=\"90\" x2=\"210\" y2=\"90\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"135\" y1=\"90\" x2=\"173\" y2=\"58\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"173\" y1=\"208\" x2=\"248\" y2=\"208\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"173\" y1=\"208\" x2=\"211\" y2=\"176\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"173\" y1=\"208\" x2=\"173\" y2=\"133\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"173\" y1=\"133\" x2=\"248\" y2=\"133\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"173\" y1=\"133\" x2=\"211\" y2=\"101\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"173\" y1=\"133\" x2=\"173\" y2=\"58\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"173\" y1=\"58\" x2=\"248\" y2=\"58\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"173\" y1=\"58\" x2=\"211\" y2=\"26\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"211\" y1=\"176\" x2=\"286\" y2=\"176\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"211\" y1=\"176\" x2=\"211\" y2=\"101\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"211\" y1=\"101\" x2=\"286\" y2=\"101\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"211\" y1=\"101\" x2=\"211\" y2=\"26\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"211\" y1=\"26\" x2=\"286\" y2=\"26\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"210\" y1=\"240\" x2=\"248\" y2=\"208\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"210\" y1=\"240\" x2=\"210\" y2=\"165\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"210\" y1=\"165\" x2=\"248\" y2=\"133\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"210\" y1=\"165\" x2=\"210\" y2=\"90\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"210\" y1=\"90\" x2=\"248\" y2=\"58\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"248\" y1=\"208\" x2=\"286\" y2=\"176\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"248\" y1=\"208\" x2=\"248\" y2=\"133\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"248\" y1=\"133\" x2=\"286\" y2=\"101\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"248\" y1=\"133\" x2=\"248\" y2=\"58\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"248\" y1=\"58\" x2=\"286\" y2=\"26\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"286\" y1=\"176\" x2=\"286\" y2=\"101\" stroke=\"#888\" stroke-width=\"2\"/><line x1=\"286\" y1=\"101\" x2=\"286\" y2=\"26\" stroke=\"#888\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"240\" r=\"5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"286\" cy=\"26\" r=\"5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"173\" cy=\"133\" r=\"6\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"46\" y=\"250\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"300\" y=\"18\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"189\" y=\"135\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">P</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "서로 같은 사탕 15개를 서로 구별되지 않는 접시 3개에 빈 접시가 없도록 나누어 담는 방법의 수를 구하시오.",
+  "choices": [
+   "19"
+  ],
+  "explanation": "15를 세 자연수 a ≤ b ≤ c의 합으로 나타내는 방법의 수와 같습니다. a = 1, 2, 3, 4, 5일 때 각각 7, 5, 4, 2, 1가지이므로 모두 19가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "1부터 10까지의 자연수 중에서 서로 다른 세 수를 임의로 택할 때, 택한 세 수 중 어느 두 수도 연속한 자연수가 아닐 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "22"
+  ],
+  "explanation": "택한 수를 a < b < c라 하면 a, b − 1, c − 2는 1부터 8까지의 서로 다른 세 수에 대응하므로 경우의 수는 ₈C₃ = 56입니다. 확률은 56/120 = 7/15이므로 p + q = 22입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "네 문자 a, b, c, d 중에서 중복을 허락하여 6개를 택해 일렬로 나열할 때, 문자 a가 짝수 번(0번 포함) 나타나는 경우의 수를 구하시오.",
+  "choices": [
+   "2080"
+  ],
+  "explanation": "a가 k번 나오는 경우의 수는 ₆Cₖ × 3^(6−k)입니다. (3 + 1)⁶ = Σ ₆Cₖ 3^(6−k), (3 − 1)⁶ = Σ ₆Cₖ 3^(6−k) (−1)ᵏ을 더해 2로 나누면 (4096 + 64)/2 = 2080입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "주사위 한 개를 4번 던질 때, 나온 눈의 수의 합이 12가 되는 경우의 수를 구하시오.",
+  "choices": [
+   "125"
+  ],
+  "explanation": "눈의 수에서 각각 1을 뺀 x₁ + x₂ + x₃ + x₄ = 8 (0 ≤ xᵢ ≤ 5)의 해의 개수입니다. ₄H₈ = 165에서 어떤 xᵢ ≥ 6인 경우 4 × ₄H₂ = 40을 빼면 125입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "세제곱하면 10자리의 수가 되는 자연수 N의 개수를 구하시오. (단, 2154³ = 9993948264, 2155³ = 10007873875입니다.)",
+  "choices": [
+   "1155"
+  ],
+  "explanation": "10⁹ ≤ N³ < 10¹⁰이어야 하므로 1000 ≤ N이고, 주어진 값에서 N ≤ 2154입니다. 따라서 2154 − 1000 + 1 = 1155개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "다항함수 f(x)와 상수 a가 모든 실수 x에 대하여 ∫₁ˣ f(t) dt = x³ − ax + 2를 만족시킬 때, f(2)의 값을 구하시오.",
+  "choices": [
+   "9"
+  ],
+  "explanation": "x = 1을 대입하면 0 = 1 − a + 2이므로 a = 3입니다. 양변을 미분하면 f(x) = 3x² − 3이므로 f(2) = 9입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "10개의 계단을 오르는데, 한 번에 1개 또는 2개의 계단을 오를 수 있지만 2개씩 오르는 것을 연속으로 두 번 할 수는 없습니다. 계단을 모두 오르는 방법의 수를 구하시오.",
+  "choices": [
+   "41"
+  ],
+  "explanation": "n개의 계단을 오르는 방법의 수를 aₙ이라 하면 마지막이 1칸이면 aₙ₋₁가지, 마지막이 2칸이면 그 직전이 1칸이어야 하므로 aₙ₋₃가지입니다. aₙ = aₙ₋₁ + aₙ₋₃, a₀ = a₁ = 1, a₂ = 2에서 3, 4, 6, 9, 13, 19, 28, 41이므로 a₁₀ = 41입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "1 이상 1000 이하의 자연수 n 중에서 log₂ n이 유리수가 되는 n의 개수를 구하시오.",
+  "choices": [
+   "10"
+  ],
+  "explanation": "log₂ n = p/q (q는 자연수)이면 n^q = 2^p이므로 n은 2의 거듭제곱이어야 합니다. 1, 2, 4, …, 512의 10개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "어떤 세균은 1시간마다 그 수가 1.5배로 늘어납니다. 세균의 수가 처음의 100배 이상이 되는 것은 최소 몇 시간 후입니까? (단, log 2 = 0.3010, log 3 = 0.4771로 계산합니다.)",
+  "choices": [
+   "12"
+  ],
+  "explanation": "1.5ⁿ ≥ 100에서 n log 1.5 ≥ 2이고 log 1.5 = log 3 − log 2 = 0.1761이므로 n ≥ 11.35…입니다. 따라서 최소 12시간 후입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "외접원의 반지름의 길이가 6인 삼각형 ABC에서 sin A + sin B + sin C = 3/2일 때, 삼각형 ABC의 둘레의 길이를 구하시오.",
+  "choices": [
+   "18"
+  ],
+  "explanation": "사인법칙에서 각 변의 길이는 2R sin A = 12 sin A 등이므로 둘레는 12(sin A + sin B + sin C) = 12 × 3/2 = 18입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "항구에서 두 배가 동시에 출발하여, 한 배는 시속 15 km로 정북쪽으로, 다른 배는 시속 24 km로 정북쪽에서 시계 방향으로 60°만큼 돌아간 방향으로 일직선으로 나아갑니다. 1시간 후 두 배 사이의 거리는 몇 km입니까?",
+  "choices": [
+   "21"
+  ],
+  "explanation": "두 배와 항구가 이루는 삼각형에서 끼인각이 60°이므로 코사인법칙에 의해 거리의 제곱은 15² + 24² − 2 × 15 × 24 × 1/2 = 441입니다. 따라서 거리는 21 km입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "세 변의 길이가 13, 14, 15인 삼각형의 외접원의 반지름의 길이를 R라 할 때, 8R의 값을 구하시오.",
+  "choices": [
+   "65"
+  ],
+  "explanation": "길이가 14인 변의 대각을 θ라 하면 코사인법칙에서 cos θ = (169 + 225 − 196)/(2 × 13 × 15) = 33/65이고 sin θ = 56/65입니다. 사인법칙에서 2R = 14 ÷ (56/65) = 65/4이므로 8R = 65입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "수열 {aₙ}이 a₁ = 1이고 첫째항부터 제n항까지의 합 Sₙ이 모든 자연수 n에 대하여 Sₙ = n² aₙ을 만족시킬 때, 1/a₉₉의 값을 구하시오.",
+  "choices": [
+   "4950"
+  ],
+  "explanation": "Sₙ − Sₙ₋₁ = aₙ에서 n²aₙ − (n − 1)²aₙ₋₁ = aₙ이므로 aₙ = (n − 1)/(n + 1) × aₙ₋₁입니다. 곱하면 aₙ = 2/(n(n + 1))이므로 1/a₉₉ = 99 × 100/2 = 4950입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "수열 {aₙ}이 a₁ = 2이고 모든 자연수 n에 대하여 aₙ₊₁ = 3aₙ − 2를 만족시킬 때, a₈의 값을 구하시오.",
+  "choices": [
+   "2188"
+  ],
+  "explanation": "aₙ₊₁ − 1 = 3(aₙ − 1)이므로 aₙ − 1은 첫째항 1, 공비 3인 등비수열입니다. a₈ = 3⁷ + 1 = 2188입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "일반항이 aₙ = 3n − 40인 수열 {aₙ}에 대하여 |a₁| + |a₂| + |a₃| + … + |a₃₀|의 값을 구하시오.",
+  "choices": [
+   "689"
+  ],
+  "explanation": "n ≤ 13이면 aₙ < 0, n ≥ 14이면 aₙ > 0입니다. (37 + 34 + … + 1) + (2 + 5 + … + 50) = 13 × 38/2 + 17 × 52/2 = 247 + 442 = 689입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "함수 f(x) = x³ + ax² + 3x + 1이 극값을 갖지 않도록 하는 정수 a의 개수를 구하시오.",
+  "choices": [
+   "7"
+  ],
+  "explanation": "f′(x) = 3x² + 2ax + 3의 부호가 바뀌지 않아야 하므로 판별식 a² − 9 ≤ 0, 즉 −3 ≤ a ≤ 3입니다. 정수 a는 7개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "곡선 y = x⁴ − 8x² + 20과 서로 다른 두 점에서 접하는 직선을 y = mx + k라 할 때, m + k의 값을 구하시오.",
+  "choices": [
+   "4"
+  ],
+  "explanation": "x⁴ − 8x² + 20 − (mx + k) = (x − p)²(x − q)²이어야 합니다. x³의 계수에서 q = −p이고 (x² − p²)² 과 비교하면 p² = 4, m = 0, k = 20 − 16 = 4이므로 m + k = 4입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "두 곡선 y = x² − 4x + 3, y = −x² + 2x + 3으로 둘러싸인 도형의 넓이를 구하시오.",
+  "choices": [
+   "9"
+  ],
+  "explanation": "두 식의 차는 −2x² + 6x = −2x(x − 3)이므로 넓이는 ∫₀³ (−2x² + 6x) dx = −18 + 27 = 9입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "x¹⁰을 (x − 1)²으로 나눈 나머지를 ax + b라 할 때, a − b의 값을 구하시오.",
+  "choices": [
+   "19"
+  ],
+  "explanation": "x¹⁰ = (x − 1)²Q(x) + ax + b에서 x = 1을 대입하면 a + b = 1, 양변을 미분하고 x = 1을 대입하면 a = 10입니다. b = −9이므로 a − b = 19입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "흰 공 5개와 검은 공 3개가 들어 있는 주머니에서 공을 한 개씩 차례로 꺼낼 때, 세 번째로 꺼낸 공이 흰 공일 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까? (단, 꺼낸 공은 다시 넣지 않습니다.)",
+  "choices": [
+   "13"
+  ],
+  "explanation": "공을 모두 꺼내 나열한다고 생각하면 세 번째 자리에 놓일 공은 8개 중 어느 것이든 같은 가능성을 가지므로 확률은 5/8입니다. p + q = 13입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "(a + b + c)⁸을 전개하여 동류항끼리 정리하였을 때, 서로 다른 항의 개수를 구하시오.",
+  "choices": [
+   "45"
+  ],
+  "explanation": "각 항은 aⁱbʲcᵏ (i + j + k = 8) 꼴이므로 음이 아닌 정수해의 개수 ₃H₈ = ₁₀C₂ = 45입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "방정식 x + y + z + 3w = 12를 만족시키는 음이 아닌 정수 x, y, z, w의 순서쌍 (x, y, z, w)의 개수를 구하시오.",
+  "choices": [
+   "185"
+  ],
+  "explanation": "w = 0, 1, 2, 3, 4일 때 x + y + z = 12, 9, 6, 3, 0의 해의 개수는 ₃H₁₂ = 91, ₃H₉ = 55, ₃H₆ = 28, ₃H₃ = 10, ₃H₀ = 1이므로 합은 185입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "함수 f(x) = ∫₀ˣ (t³ − 4t) dt의 극댓값과 극솟값의 차를 구하시오.",
+  "choices": [
+   "4"
+  ],
+  "explanation": "f′(x) = x(x − 2)(x + 2)이므로 x = 0에서 극대, x = ±2에서 극소입니다. f(0) = 0, f(±2) = 4 − 8 = −4이므로 차는 4입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "모든 실수 x에 대하여 부등식 4ˣ − 2ˣ⁺² + k > 0이 성립하도록 하는 정수 k의 최솟값을 구하시오.",
+  "choices": [
+   "5"
+  ],
+  "explanation": "2ˣ = t (t > 0)라 하면 t² − 4t + k = (t − 2)² + k − 4 > 0이 모든 양수 t에서 성립해야 하므로 k > 4입니다. 정수 k의 최솟값은 5입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "상수 k에 대하여 x에 대한 방정식 (log₂ x)² − log₂ x⁴ + k = 0이 서로 다른 두 실근 α, β를 가질 때, αβ의 값을 구하시오.",
+  "choices": [
+   "16"
+  ],
+  "explanation": "log₂ x = t라 하면 t² − 4t + k = 0이고 두 근의 합은 4입니다. log₂ α + log₂ β = 4이므로 αβ = 2⁴ = 16입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "0 < θ < π/4이고 sin θ cos θ = 1/4일 때, (1/sin θ − 1/cos θ)²의 값을 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "(cos θ − sin θ)² = 1 − 2 sin θ cos θ = 1/2이므로 (1/sin θ − 1/cos θ)² = (cos θ − sin θ)²/(sin θ cos θ)² = (1/2) ÷ (1/16) = 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "함수 f(x) = |sin(πx/3)| + |cos(πx/4)|의 양의 주기 중 가장 작은 값을 구하시오.",
+  "choices": [
+   "12"
+  ],
+  "explanation": "|sin(πx/3)|의 주기는 3, |cos(πx/4)|의 주기는 4입니다. 두 함수의 최소 주기의 최소공배수 12가 f(x)의 주기이고, 더 작은 양수 주기는 없으므로 답은 12입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "0 ≤ x < 2π에서 부등식 2cos²x + 3sin x − 3 ≥ 0의 해가 a ≤ x ≤ b일 때, b − a = kπ입니다. 6k의 값을 구하시오.",
+  "choices": [
+   "4"
+  ],
+  "explanation": "2(1 − sin²x) + 3sin x − 3 ≥ 0에서 (2sin x − 1)(sin x − 1) ≤ 0, 즉 1/2 ≤ sin x ≤ 1이므로 π/6 ≤ x ≤ 5π/6입니다. k = 2/3이므로 6k = 4입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 32,
+  "kind": "num",
+  "stem": "aₖ = 2k − 1일 때, 1/(a₁a₂) + 1/(a₂a₃) + … + 1/(aₙaₙ₊₁) = 10/21을 만족시키는 자연수 n의 값을 구하시오.",
+  "choices": [
+   "10"
+  ],
+  "explanation": "1/((2k − 1)(2k + 1)) = (1/2){1/(2k − 1) − 1/(2k + 1)}이므로 합은 (1/2)(1 − 1/(2n + 1)) = n/(2n + 1)입니다. n/(2n + 1) = 10/21에서 n = 10입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "2 ≤ m < n ≤ 100인 두 자연수 m, n에 대하여 logₘ n이 자연수가 되도록 하는 순서쌍 (m, n)의 개수를 구하시오.",
+  "choices": [
+   "16"
+  ],
+  "explanation": "n = mᵏ (k ≥ 2)이어야 합니다. m = 2일 때 n = 4, 8, 16, 32, 64의 5개, m = 3일 때 9, 27, 81의 3개, m = 4일 때 16, 64의 2개, m = 5, 6, 7, 8, 9, 10일 때 각각 1개씩 6개이므로 모두 16개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "좌표평면에서 두 곡선 y = 2ˣ, y = log₂ x와 두 직선 x = 1, x = 5로 둘러싸인 도형의 내부 또는 경계 위에 있는 점 중에서 x좌표와 y좌표가 모두 정수인 점의 개수를 구하시오.",
+  "choices": [
+   "59"
+  ],
+  "explanation": "x = k일 때 log₂ k ≤ y ≤ 2ᵏ인 정수 y의 개수를 셉니다. x = 1, 2, 3, 4, 5에서 각각 3, 4, 7, 15, 30개이므로 모두 59개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "6¹⁰의 양의 약수를 모두 곱한 값을 N이라 할 때, log₆ N의 값을 구하시오.",
+  "choices": [
+   "605"
+  ],
+  "explanation": "약수 2ᵃ3ᵇ (0 ≤ a, b ≤ 10)을 모두 곱하면 2의 지수의 합은 11 × (0 + 1 + … + 10) = 605이고 3의 지수의 합도 605입니다. N = 6⁶⁰⁵이므로 log₆ N = 605입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "0 ≤ x < 2π에서 방정식 cos(2π sin x) = 1/2의 서로 다른 실근의 개수를 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "2π sin x = ±π/3 + 2kπ에서 sin x = ±1/6 + k이고, −1 ≤ sin x ≤ 1이므로 sin x = 1/6, −1/6, 5/6, −5/6입니다. 각각 2개씩의 해가 있으므로 8개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "방정식 log x = sin x의 서로 다른 실근의 개수를 구하시오. (단, log x는 상용로그입니다.)",
+  "choices": [
+   "3"
+  ],
+  "explanation": "log x ≤ 1이어야 하므로 0 < x ≤ 10에서만 해가 있습니다. (0, π)에서 1개, sin x < 0 < log x인 (π, 2π)와 (3π, 10]에서는 해가 없고, (2π, 3π)에서는 최댓값이 1인 sin x의 그래프가 1보다 작은 log x와 2번 만나므로 모두 3개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "반지름의 길이가 1인 원에 내접하는 삼각형 ABC에서 ∠A = 60°일 때, (AB + AC)²의 최댓값을 구하시오.",
+  "choices": [
+   "12"
+  ],
+  "explanation": "사인법칙에서 BC = 2 sin 60° = √3입니다. AB = c, AC = b라 하면 코사인법칙에서 3 = b² + c² − bc = (b + c)² − 3bc ≥ (b + c)² − (3/4)(b + c)²이므로 (b + c)² ≤ 12이고, b = c일 때 최댓값 12입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "두 곡선 y = sin πx, y = log₄ x의 교점의 개수를 구하시오.",
+  "choices": [
+   "3"
+  ],
+  "explanation": "log₄ x ≤ 1인 0 < x ≤ 4에서만 만날 수 있습니다. (0, 1)에서는 sin πx > 0 > log₄ x, (1, 2)와 (3, 4)에서는 sin πx < 0 < log₄ x이므로 교점이 없고, x = 1에서 1개, (2, 3)에서는 최댓값 1인 아치가 log₄ x와 2번 만납니다. 모두 3개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "그림과 같이 AB = 6, AC = 3, ∠BAC = 120°인 삼각형 ABC에서 ∠A의 이등분선이 변 BC와 만나는 점을 D라 할 때, AD² + BD²의 값을 구하시오.",
+  "choices": [
+   "32"
+  ],
+  "explanation": "넓이를 나누면 (1/2)·6·3·sin 120° = (1/2)·6·AD·sin 60° + (1/2)·3·AD·sin 60°에서 AD = 2입니다. BC² = 36 + 9 + 18 = 63이고 BD : DC = 2 : 1이므로 BD² = (4/9) × 63 = 28, 따라서 AD² + BD² = 32입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 235\" width=\"370\" height=\"235\" font-family=\"sans-serif\"><polygon points=\"100,205 340,205 40,101.1\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"205\" x2=\"140\" y2=\"135.7\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M110,187.7 A20,20 0 0 0 90,187.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><path d=\"M126,205 A26,26 0 0 0 113,182.5\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"100\" y=\"223\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">A</text><text x=\"352\" y=\"209\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">B</text><text x=\"30\" y=\"91.1\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">C</text><text x=\"148\" y=\"123.7\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">D</text><text x=\"220\" y=\"223\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">6</text><text x=\"56\" y=\"153\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">3</text><text x=\"104\" y=\"153\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">120°</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "분수를 1/1, 2/1, 1/2, 3/1, 2/2, 1/3, 4/1, 3/2, 2/3, 1/4, …와 같이 분자와 분모의 합이 작은 것부터, 합이 같으면 분자가 큰 것부터 차례로 나열합니다. 3/7은 처음부터 몇 번째에 나옵니까?",
+  "choices": [
+   "43"
+  ],
+  "explanation": "분자와 분모의 합이 2, 3, …, 9인 분수는 1 + 2 + … + 8 = 36개입니다. 합이 10인 분수는 9/1, 8/2, …로 나열되므로 3/7은 그중 7번째이고, 36 + 7 = 43번째입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "양수로 이루어진 수열 {aₙ}이 a₁ = 1이고 모든 자연수 n에 대하여 aₙ₊₁ = aₙ + 2√aₙ + 1을 만족시킬 때, a₁ + a₂ + … + a₁₀의 값을 구하시오.",
+  "choices": [
+   "385"
+  ],
+  "explanation": "aₙ₊₁ = (√aₙ + 1)²이므로 √aₙ₊₁ = √aₙ + 1이고 √aₙ = n, aₙ = n²입니다. 합은 1² + 2² + … + 10² = 385입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "수열 {aₙ}이 a₁ = 1이고 모든 자연수 n에 대하여 aₙ₊₁ = aₙ/(1 + n aₙ)을 만족시킬 때, 1/a₂₀의 값을 구하시오.",
+  "choices": [
+   "191"
+  ],
+  "explanation": "역수를 취하면 1/aₙ₊₁ = 1/aₙ + n이므로 1/a₂₀ = 1 + (1 + 2 + … + 19) = 1 + 190 = 191입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "평면 위에 원 10개가 있습니다. 어느 두 원도 서로 다른 두 점에서 만나고, 어느 세 원도 한 점에서 만나지 않을 때, 이 원들에 의해 평면은 몇 개의 부분으로 나누어집니까?",
+  "choices": [
+   "92"
+  ],
+  "explanation": "n번째 원은 기존 n − 1개의 원과 2(n − 1)개의 점에서 만나 2(n − 1)개의 호로 나뉘고, 각 호가 영역을 하나씩 늘립니다. aₙ = aₙ₋₁ + 2(n − 1), a₁ = 2이므로 aₙ = n² − n + 2이고 a₁₀ = 92입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "실력이 같은 두 선수 A, B가 시합을 하여 먼저 3번 이긴 선수가 우승합니다. 각 시합에서 A가 이길 확률과 B가 이길 확률이 모두 1/2이고 비기는 경우는 없을 때, 다섯 번째 시합에서 우승자가 결정될 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "11"
+  ],
+  "explanation": "처음 4번의 시합에서 2승 2패가 되어야 하므로 확률은 ₄C₂ × (1/2)⁴ = 6/16 = 3/8입니다. p + q = 11입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1, 2, 3 중 하나를 적는 일을 반복하여, 적은 수의 합이 처음으로 정확히 10이 되도록 하는 방법의 수를 구하시오. (예를 들어 3, 3, 2, 2와 2, 2, 3, 3은 서로 다른 방법입니다.)",
+  "choices": [
+   "274"
+  ],
+  "explanation": "합이 n이 되는 방법의 수를 aₙ이라 하면 마지막 수에 따라 aₙ = aₙ₋₁ + aₙ₋₂ + aₙ₋₃이고 a₀ = 1, a₁ = 1, a₂ = 2입니다. 4, 7, 13, 24, 44, 81, 149, 274이므로 a₁₀ = 274입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "함수 f(x) = x³ − 3x와 실수 k에 대하여 함수 |f(x) − k|가 미분가능하지 않은 점의 개수를 h(k)라 할 때, h(−3) + h(−2) + h(−1) + h(0) + h(1) + h(2) + h(3)의 값을 구하시오.",
+  "choices": [
+   "13"
+  ],
+  "explanation": "|f(x) − k|는 f(x) − k의 부호가 바뀌는 근에서만 미분가능하지 않습니다. 극댓값 2, 극솟값 −2이므로 |k| < 2이면 3개, k = ±2이면 중근은 부호가 바뀌지 않아 1개, |k| > 2이면 1개입니다. 1 + 1 + 3 + 3 + 3 + 1 + 1 = 13입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "점 (2, k)에서 곡선 y = x³에 서로 다른 세 개의 접선을 그을 수 있도록 하는 정수 k의 개수를 구하시오.",
+  "choices": [
+   "7"
+  ],
+  "explanation": "접점 (t, t³)에서의 접선 y = 3t²x − 2t³이 (2, k)를 지나면 k = 6t² − 2t³입니다. g(t) = 6t² − 2t³은 극솟값 g(0) = 0, 극댓값 g(2) = 8을 가지므로 서로 다른 t가 3개이려면 0 < k < 8이고 정수 k는 7개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "반지름의 길이가 6인 구에 내접하는 원뿔의 부피의 최댓값을 V라 할 때, 3V/π의 값을 구하시오.",
+  "choices": [
+   "256"
+  ],
+  "explanation": "원뿔의 높이를 h라 하면 밑면의 반지름 r에 대해 r² = h(12 − h)이고 V = (π/3)h²(12 − h)입니다. 미분하면 h = 8에서 최대이고 V = (π/3) × 64 × 4 = 256π/3이므로 3V/π = 256입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "곡선 y = −x² + 4x와 x축으로 둘러싸인 도형의 넓이를 직선 y = mx (0 < m < 4)가 이등분할 때, (4 − m)³의 값을 구하시오.",
+  "choices": [
+   "32"
+  ],
+  "explanation": "전체 넓이는 4³/6 = 32/3입니다. 곡선과 직선 y = mx의 교점은 x = 0, 4 − m이므로 둘 사이의 넓이는 (4 − m)³/6이고, 이것이 16/3이어야 하므로 (4 − m)³ = 32입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "0 ≤ t ≤ 1인 실수 t에 대하여 g(t) = ∫₀¹ |x² − t| dx의 최솟값을 m이라 할 때, 1/m의 값을 구하시오.",
+  "choices": [
+   "4"
+  ],
+  "explanation": "s = √t라 하면 g(t) = (4/3)s³ − s² + 1/3 (0 ≤ s ≤ 1)이고, 미분하면 s = 1/2일 때 최소입니다. m = 1/6 − 1/4 + 1/3 = 1/4이므로 1/m = 4입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "원점에서 출발하여 수직선 위를 움직이는 점 P의 시각 t에서의 속도가 v(t) = t² − 4t + 3입니다. 출발한 후 점 P가 처음으로 원점으로 돌아올 때까지 움직인 거리를 d라 할 때, 3d의 값을 구하시오.",
+  "choices": [
+   "8"
+  ],
+  "explanation": "위치는 x(t) = t³/3 − 2t² + 3t = (t/3)(t − 3)²이므로 t = 3에 처음 원점에 돌아옵니다. t = 1에서 방향을 바꾸고 x(1) = 4/3이므로 d = 4/3 + 4/3 = 8/3, 3d = 8입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "x에 대한 방정식 3x⁴ − 4x³ − 12x² = k의 서로 다른 실근의 개수를 h(k)라 할 때, h(−40) + h(−39) + h(−38) + … + h(10)의 값을 구하시오.",
+  "choices": [
+   "95"
+  ],
+  "explanation": "f(x) = 3x⁴ − 4x³ − 12x²의 극솟값은 f(−1) = −5, f(2) = −32, 극댓값은 f(0) = 0입니다. h(k)는 k < −32에서 0, k = −32에서 1, −32 < k < −5에서 2, k = −5에서 3, −5 < k < 0에서 4, k = 0에서 3, k > 0에서 2이므로 1 + 26 × 2 + 3 + 4 × 4 + 3 + 10 × 2 = 95입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "실수 a에 대하여 닫힌구간 [0, 3]에서 함수 |x³ − 3x² + a|의 최댓값을 M(a)라 할 때, M(a)의 최솟값을 구하시오.",
+  "choices": [
+   "2"
+  ],
+  "explanation": "g(x) = x³ − 3x²은 [0, 3]에서 최댓값 0 (x = 0, 3), 최솟값 −4 (x = 2)를 가지므로 g(x) + a의 값의 범위는 [a − 4, a]입니다. 절댓값의 최댓값은 a = 2일 때 가장 작고 그 값은 2입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "곡선 y = x³ 위의 점 P(1, 1)에서의 접선이 곡선과 다시 만나는 점을 Q라 하고, 점 Q에서의 접선이 곡선과 다시 만나는 점을 R라 합니다. 곡선과 점 Q에서의 접선으로 둘러싸인 도형의 넓이는 곡선과 점 P에서의 접선으로 둘러싸인 도형의 넓이의 몇 배입니까?",
+  "choices": [
+   "16"
+  ],
+  "explanation": "점 (t, t³)에서의 접선은 곡선과 x = −2t에서 다시 만나고, 둘러싸인 넓이는 (3t)⁴/12 = 27t⁴/4입니다. Q의 x좌표는 −2이므로 넓이의 비는 (−2)⁴ = 16배입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "모든 실수 x에 대하여 f(x + 2) = f(x)이고, −1 ≤ x ≤ 1에서 f(x) = |x|인 함수 f(x)가 있습니다. ∫₀¹⁰ x f(x) dx의 값을 구하시오.",
+  "choices": [
+   "25"
+  ],
+  "explanation": "구간 [2k, 2k + 2]에서 f는 x = 2k + 1에 대하여 대칭이고 ∫f = 1이므로 ∫ x f(x) dx = (2k + 1) × 1입니다. k = 0, 1, 2, 3, 4에 대해 더하면 1 + 3 + 5 + 7 + 9 = 25입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "점 (0, −4)에서 곡선 y = x²에 그은 두 접선과 곡선으로 둘러싸인 도형의 넓이를 S라 할 때, 3S의 값을 구하시오.",
+  "choices": [
+   "16"
+  ],
+  "explanation": "접점 (t, t²)에서의 접선 y = 2tx − t²이 (0, −4)를 지나므로 t = ±2이고 접선은 y = ±4x − 4입니다. S = 2∫₀² (x − 2)² dx = 16/3이므로 3S = 16입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "주사위 한 개를 세 번 던져서 나온 세 눈의 수의 곱이 어떤 자연수의 제곱이 될 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "127"
+  ],
+  "explanation": "각 눈에서 2, 3, 5의 지수의 홀짝만 보면 1, 4는 (0, 0, 0), 2는 (1, 0, 0), 3은 (0, 1, 0), 5는 (0, 0, 1), 6은 (1, 1, 0)이고 세 눈의 합이 모두 짝수여야 합니다. 모두 1 또는 4인 경우 8가지, 하나는 1 또는 4이고 나머지 둘이 같은 수(2, 3, 5, 6)인 경우 3 × 2 × 4 = 24가지, 2, 3, 6이 한 번씩 나오는 경우 6가지로 38가지입니다. 확률은 38/216 = 19/108이므로 p + q = 127입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "수직선의 원점에 있는 점 P가 동전을 한 번 던질 때마다 앞면이 나오면 +1만큼, 뒷면이 나오면 −1만큼 움직입니다. 동전을 8번 던졌을 때, 점 P가 한 번도 음수인 위치에 가지 않고 마지막에 원점에 있을 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "135"
+  ],
+  "explanation": "앞면, 뒷면이 각각 4번인 70가지 중 위치가 −1에 닿는 경로는 반사시키면 −2에서 끝나는 경로(앞면 3번, 뒷면 5번) ₈C₃ = 56가지와 일대일대응입니다. 70 − 56 = 14가지이므로 확률은 14/256 = 7/128이고 p + q = 135입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "다섯 사람이 각자의 우산을 맡겼다가 임의로 하나씩 되돌려 받을 때, 자기 우산을 받은 사람이 정확히 한 명일 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "11"
+  ],
+  "explanation": "자기 우산을 받을 한 명을 고르는 5가지에 대해 나머지 4명이 모두 남의 우산을 받는 경우는 9가지(4! − 4 × 3! + 6 × 2! − 4 + 1 = 9)이므로 45가지입니다. 확률은 45/120 = 3/8이고 p + q = 11입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "서로 다른 공 5개를 서로 구별되지 않는 상자 3개에 남김없이 넣을 때, 빈 상자가 없도록 넣는 방법의 수를 구하시오.",
+  "choices": [
+   "25"
+  ],
+  "explanation": "공의 개수를 (3, 1, 1)로 나누는 방법은 ₅C₃ = 10가지, (2, 2, 1)로 나누는 방법은 ₅C₁ × ₄C₂ ÷ 2 = 15가지이므로 모두 25가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1² × ₁₀C₁ + 2² × ₁₀C₂ + 3² × ₁₀C₃ + … + 10² × ₁₀C₁₀의 값을 구하시오.",
+  "choices": [
+   "28160"
+  ],
+  "explanation": "k² = k(k − 1) + k이고 k(k − 1)₁₀Cₖ = 90 × ₈Cₖ₋₂, k × ₁₀Cₖ = 10 × ₉Cₖ₋₁입니다. 합은 90 × 2⁸ + 10 × 2⁹ = 23040 + 5120 = 28160입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "집합 X = {1, 2, 3, 4, 5}에서 X로의 함수 f 중에서 f(1) ≤ f(2) ≤ f(3) ≤ f(4) ≤ f(5)이고 f(3) = 3인 함수의 개수를 구하시오.",
+  "choices": [
+   "36"
+  ],
+  "explanation": "f(1) ≤ f(2) ≤ 3인 경우는 {1, 2, 3}에서 중복을 허락하여 2개를 고르는 ₃H₂ = 6가지, 3 ≤ f(4) ≤ f(5)인 경우는 {3, 4, 5}에서 ₃H₂ = 6가지이므로 6 × 6 = 36입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "일렬로 놓인 10개의 의자에 4명이 앉을 때, 어느 두 사람 사이에도 빈 의자가 적어도 하나 있도록 앉는 방법의 수를 구하시오.",
+  "choices": [
+   "840"
+  ],
+  "explanation": "앉을 의자 번호를 a < b < c < d라 하면 a, b − 1, c − 2, d − 3은 1부터 7까지의 서로 다른 네 수이므로 의자를 고르는 방법은 ₇C₄ = 35가지입니다. 4명을 배치하는 4! = 24가지를 곱하면 840입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "닫힌구간 [−1, 2]에서 함수 f(x) = 4ˣ − 2ˣ⁺¹의 최댓값을 M, 최솟값을 m이라 할 때, M + m의 값을 구하시오.",
+  "choices": [
+   "7"
+  ],
+  "explanation": "2ˣ = t라 하면 1/2 ≤ t ≤ 4이고 f = t² − 2t = (t − 1)² − 1입니다. t = 1일 때 m = −1, t = 4일 때 M = 8이므로 M + m = 7입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "두 양수 x, y가 log₂ x + log₄ y = 4, log₄ x + log₂ y = 5를 만족시킬 때, xy의 값을 구하시오.",
+  "choices": [
+   "64"
+  ],
+  "explanation": "log₂ x = a, log₂ y = b라 하면 a + b/2 = 4, a/2 + b = 5에서 a = 2, b = 4입니다. 따라서 x = 4, y = 16이고 xy = 64입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "[log₂ n] = [log₃ n]을 만족시키는 모든 자연수 n의 값의 합을 구하시오. (단, [x]는 x보다 크지 않은 최대의 정수입니다.)",
+  "choices": [
+   "4"
+  ],
+  "explanation": "공통의 값을 k라 하면 3ᵏ ≤ n < 2ᵏ⁺¹이어야 하므로 3ᵏ < 2ᵏ⁺¹, 즉 k ≤ 1입니다. k = 0이면 n = 1, k = 1이면 3 ≤ n < 4에서 n = 3이므로 합은 4입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1 이상 100 이하의 자연수 n 중에서 2ⁿ과 5ⁿ의 최고 자리의 숫자가 같은 n의 개수를 구하시오. (단, log 2 = 0.3010, log 3 = 0.4771로 계산합니다.)",
+  "choices": [
+   "5"
+  ],
+  "explanation": "두 수의 최고 자리 숫자가 모두 d라면 2ⁿ × 5ⁿ = 10ⁿ에서 d² < 10 < (d + 1)²이므로 d = 3입니다. 2ⁿ과 5ⁿ이 모두 3으로 시작하려면 n log 2의 소수 부분이 log 3 = 0.4771 이상 log(10/3) = 0.5229 미만이어야 하고, 이를 만족하는 n은 5, 15, 78, 88, 98의 5개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "0 < x < π/2이고 sin x > cos x일 때, sin x + cos x = 7/5이면 tan x = q/p (p, q는 서로소인 자연수)입니다. p + q의 값을 구하시오.",
+  "choices": [
+   "7"
+  ],
+  "explanation": "양변을 제곱하면 sin x cos x = 12/25이므로 sin x, cos x는 t² − (7/5)t + 12/25 = 0의 두 근 4/5, 3/5입니다. sin x > cos x이므로 tan x = 4/3이고 p + q = 7입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1 + 11 + 111 + 1111 + … + 1111111111 (마지막 수는 1이 10개)의 값을 십진법으로 나타낼 때, 각 자리의 숫자의 합을 구하시오.",
+  "choices": [
+   "37"
+  ],
+  "explanation": "k번째 수는 (10ᵏ − 1)/9이므로 합은 {(10 + 10² + … + 10¹⁰) − 10}/9 = (10¹¹ − 100)/81 = 1234567900입니다. 각 자리 숫자의 합은 1 + 2 + … + 7 + 9 = 37입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "자연수 n을 이진법으로 나타낼 때 사용되는 숫자 1의 개수를 aₙ이라 할 때, a₁ + a₂ + a₃ + … + a₆₃의 값을 구하시오.",
+  "choices": [
+   "192"
+  ],
+  "explanation": "1부터 63까지는 0부터 63까지와 같고, 이는 여섯 자리 이진수 000000부터 111111까지 64개입니다. 각 자리에서 1이 32번씩 나오므로 합은 6 × 32 = 192입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "n ≥ N인 모든 자연수 n에 대하여 2ⁿ > n³이 성립하도록 하는 자연수 N의 최솟값을 구하시오.",
+  "choices": [
+   "10"
+  ],
+  "explanation": "2⁹ = 512 < 729 = 9³, 2¹⁰ = 1024 > 1000 = 10³입니다. n ≥ 10에서 성립하면 ((n + 1)/n)³ ≤ 1.1³ < 2이므로 (n + 1)³ < 2n³ < 2ⁿ⁺¹이 되어 수학적 귀납법으로 모든 n ≥ 10에서 성립합니다. 따라서 N의 최솟값은 10입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "실수 t에 대하여 곡선 y = x³ − 3x와 직선 y = t의 교점의 개수를 f(t)라 할 때, lim_{t→2−} f(t) + f(2) + lim_{t→2+} f(t)의 값을 구하시오.",
+  "choices": [
+   "6"
+  ],
+  "explanation": "극댓값이 f(−1) = 2이므로 t가 2보다 조금 작으면 교점 3개, t = 2이면 2개, t가 2보다 조금 크면 1개입니다. 3 + 2 + 1 = 6입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "다항함수 f(x)가 모든 실수 x에 대하여 f(x)f′(x) = 2x³ − 6x를 만족시키고 f(0) > 0일 때, {f(0)}² + {f(5)}²의 값을 구하시오.",
+  "choices": [
+   "493"
+  ],
+  "explanation": "{f(x)²}′ = 2f(x)f′(x) = 4x³ − 12x이므로 f(x)² = x⁴ − 6x² + C입니다. 다항식의 제곱이 되려면 (x² − 3)²이어야 하므로 f(x) = ±(x² − 3)이고 f(0) > 0에서 f(x) = 3 − x²입니다. 9 + 22² = 493입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "함수 f(x) = ∫₀ˣ (x − t)(t² − 1) dt의 최솟값을 m이라 할 때, −4m의 값을 구하시오.",
+  "choices": [
+   "3"
+  ],
+  "explanation": "f(x) = x∫₀ˣ (t² − 1) dt − ∫₀ˣ t(t² − 1) dt = x⁴/12 − x²/2입니다. f′(x) = x³/3 − x = 0에서 x² = 3일 때 최솟값 m = 9/12 − 3/2 = −3/4이므로 −4m = 3입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "그림과 같이 곡선 y = |x² − 4|와 직선 y = 5로 둘러싸인 도형의 넓이를 S라 할 때, 3S의 값을 구하시오.",
+  "choices": [
+   "44"
+  ],
+  "explanation": "|x² − 4| = 5에서 x = ±3입니다. S = 2{∫₀² (5 − 4 + x²) dx + ∫₂³ (9 − x²) dx} = 2(14/3 + 8/3) = 44/3이므로 3S = 44입니다.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"340\" height=\"260\" font-family=\"sans-serif\"><polygon points=\"50.0,101.0 50.0,101.0 51.0,104.4 52.0,107.8 53.0,111.1 54.0,114.5 55.0,117.7 56.0,121.0 57.0,124.2 58.0,127.4 59.0,130.6 60.0,133.8 61.0,136.9 62.0,140.0 63.0,143.1 64.0,146.1 65.0,149.1 66.0,152.1 67.0,155.0 68.0,157.9 69.0,160.8 70.0,163.7 71.0,166.5 72.0,169.3 73.0,172.1 74.0,174.9 75.0,177.6 76.0,180.3 77.0,183.0 78.0,185.6 79.0,188.2 80.0,190.8 81.0,193.3 82.0,195.8 83.0,198.3 84.0,200.8 85.0,203.2 86.0,205.7 87.0,208.0 88.0,210.4 89.0,212.7 90.0,215.0 91.0,212.7 92.0,210.5 93.0,208.3 94.0,206.1 95.0,204.0 96.0,201.8 97.0,199.7 98.0,197.7 99.0,195.6 100.0,193.6 101.0,191.6 102.0,189.7 103.0,187.8 104.0,185.9 105.0,184.0 106.0,182.2 107.0,180.4 108.0,178.6 109.0,176.8 110.0,175.1 111.0,173.4 112.0,171.7 113.0,170.1 114.0,168.5 115.0,166.9 116.0,165.4 117.0,163.8 118.0,162.3 119.0,160.9 120.0,159.4 121.0,158.0 122.0,156.6 123.0,155.3 124.0,154.0 125.0,152.7 126.0,151.4 127.0,150.1 128.0,148.9 129.0,147.8 130.0,146.6 131.0,145.5 132.0,144.4 133.0,143.3 134.0,142.3 135.0,141.3 136.0,140.3 137.0,139.3 138.0,138.4 139.0,137.5 140.0,136.6 141.0,135.8 142.0,135.0 143.0,134.2 144.0,133.4 145.0,132.7 146.0,132.0 147.0,131.3 148.0,130.7 149.0,130.1 150.0,129.5 151.0,128.9 152.0,128.4 153.0,127.9 154.0,127.4 155.0,127.0 156.0,126.6 157.0,126.2 158.0,125.9 159.0,125.5 160.0,125.2 161.0,125.0 162.0,124.7 163.0,124.5 164.0,124.3 165.0,124.2 166.0,124.0 167.0,123.9 168.0,123.9 169.0,123.8 170.0,123.8 171.0,123.8 172.0,123.9 173.0,123.9 174.0,124.0 175.0,124.2 176.0,124.3 177.0,124.5 178.0,124.7 179.0,125.0 180.0,125.2 181.0,125.5 182.0,125.9 183.0,126.2 184.0,126.6 185.0,127.0 186.0,127.4 187.0,127.9 188.0,128.4 189.0,128.9 190.0,129.5 191.0,130.1 192.0,130.7 193.0,131.3 194.0,132.0 195.0,132.7 196.0,133.4 197.0,134.2 198.0,135.0 199.0,135.8 200.0,136.6 201.0,137.5 202.0,138.4 203.0,139.3 204.0,140.3 205.0,141.3 206.0,142.3 207.0,143.3 208.0,144.4 209.0,145.5 210.0,146.6 211.0,147.8 212.0,148.9 213.0,150.1 214.0,151.4 215.0,152.7 216.0,154.0 217.0,155.3 218.0,156.6 219.0,158.0 220.0,159.4 221.0,160.9 222.0,162.3 223.0,163.8 224.0,165.4 225.0,166.9 226.0,168.5 227.0,170.1 228.0,171.7 229.0,173.4 230.0,175.1 231.0,176.8 232.0,178.6 233.0,180.4 234.0,182.2 235.0,184.0 236.0,185.9 237.0,187.8 238.0,189.7 239.0,191.6 240.0,193.6 241.0,195.6 242.0,197.7 243.0,199.7 244.0,201.8 245.0,204.0 246.0,206.1 247.0,208.3 248.0,210.5 249.0,212.7 250.0,215.0 251.0,212.7 252.0,210.4 253.0,208.0 254.0,205.7 255.0,203.2 256.0,200.8 257.0,198.3 258.0,195.8 259.0,193.3 260.0,190.8 261.0,188.2 262.0,185.6 263.0,183.0 264.0,180.3 265.0,177.6 266.0,174.9 267.0,172.1 268.0,169.3 269.0,166.5 270.0,163.7 271.0,160.8 272.0,157.9 273.0,155.0 274.0,152.1 275.0,149.1 276.0,146.1 277.0,143.1 278.0,140.0 279.0,136.9 280.0,133.8 281.0,130.6 282.0,127.4 283.0,124.2 284.0,121.0 285.0,117.7 286.0,114.5 287.0,111.1 288.0,107.8 289.0,104.4 290.0,101.0 290.0,101.0\" fill=\"#f3d3dc\" stroke=\"none\"/><line x1=\"10\" y1=\"215\" x2=\"330\" y2=\"215\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"170\" y1=\"228.7\" x2=\"170\" y2=\"44\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"328\" y=\"230\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">x</text><text x=\"182\" y=\"48\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\" font-style=\"italic\">y</text><polyline points=\"36.8,53.4 38,57.9 39.2,62.4 40.4,66.9 41.6,71.3 42.8,75.6 44,80 45.2,84.3 46.4,88.5 47.6,92.7 48.8,96.9 50,101 51.2,105.1 52.4,109.1 53.6,113.1 54.8,117.1 56,121 57.2,124.9 58.4,128.7 59.6,132.5 60.8,136.3 62,140 63.2,143.7 64.4,147.3 65.6,150.9 66.8,154.4 68,157.9 69.2,161.4 70.4,164.8 71.6,168.2 72.8,171.6 74,174.9 75.2,178.1 76.4,181.4 77.6,184.5 78.8,187.7 80,190.8 81.2,193.8 82.4,196.8 83.6,199.8 84.8,202.8 86,205.7 87.2,208.5 88.4,211.3 89.6,214.1 90.8,213.2 92,210.5 93.2,207.8 94.4,205.2 95.6,202.7 96.8,200.2 98,197.7 99.2,195.2 100.4,192.8 101.6,190.5 102.8,188.2 104,185.9 105.2,183.6 106.4,181.4 107.6,179.3 108.8,177.2 110,175.1 111.2,173.1 112.4,171.1 113.6,169.1 114.8,167.2 116,165.4 117.2,163.5 118.4,161.7 119.6,160 120.8,158.3 122,156.6 123.2,155 124.4,153.4 125.6,151.9 126.8,150.4 128,148.9 129.2,147.5 130.4,146.1 131.6,144.8 132.8,143.5 134,142.3 135.2,141.1 136.4,139.9 137.6,138.8 138.8,137.7 140,136.6 141.2,135.6 142.4,134.7 143.6,133.7 144.8,132.8 146,132 147.2,131.2 148.4,130.4 149.6,129.7 150.8,129.1 152,128.4 153.2,127.8 154.4,127.3 155.6,126.8 156.8,126.3 158,125.9 159.2,125.5 160.4,125.1 161.6,124.8 162.8,124.5 164,124.3 165.2,124.1 166.4,124 167.6,123.9 168.8,123.8 170,123.8 171.2,123.8 172.4,123.9 173.6,124 174.8,124.1 176,124.3 177.2,124.5 178.4,124.8 179.6,125.1 180.8,125.5 182,125.9 183.2,126.3 184.4,126.8 185.6,127.3 186.8,127.8 188,128.4 189.2,129.1 190.4,129.7 191.6,130.4 192.8,131.2 194,132 195.2,132.8 196.4,133.7 197.6,134.7 198.8,135.6 200,136.6 201.2,137.7 202.4,138.8 203.6,139.9 204.8,141.1 206,142.3 207.2,143.5 208.4,144.8 209.6,146.1 210.8,147.5 212,148.9 213.2,150.4 214.4,151.9 215.6,153.4 216.8,155 218,156.6 219.2,158.3 220.4,160 221.6,161.7 222.8,163.5 224,165.4 225.2,167.2 226.4,169.1 227.6,171.1 228.8,173.1 230,175.1 231.2,177.2 232.4,179.3 233.6,181.4 234.8,183.6 236,185.9 237.2,188.2 238.4,190.5 239.6,192.8 240.8,195.2 242,197.7 243.2,200.2 244.4,202.7 245.6,205.2 246.8,207.8 248,210.5 249.2,213.2 250.4,214.1 251.6,211.3 252.8,208.5 254,205.7 255.2,202.8 256.4,199.8 257.6,196.8 258.8,193.8 260,190.8 261.2,187.7 262.4,184.5 263.6,181.4 264.8,178.1 266,174.9 267.2,171.6 268.4,168.2 269.6,164.8 270.8,161.4 272,157.9 273.2,154.4 274.4,150.9 275.6,147.3 276.8,143.7 278,140 279.2,136.3 280.4,132.5 281.6,128.7 282.8,124.9 284,121 285.2,117.1 286.4,113.1 287.6,109.1 288.8,105.1 290,101 291.2,96.9 292.4,92.7 293.6,88.5 294.8,84.3 296,80 297.2,75.6 298.4,71.3 299.6,66.9 300.8,62.4 302,57.9 303.2,53.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"14\" y1=\"101\" x2=\"326\" y2=\"101\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"114\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#b31942\">y = 5</text><text x=\"50\" y=\"231\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">−3</text><text x=\"90\" y=\"231\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">−2</text><text x=\"250\" y=\"231\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">2</text><text x=\"290\" y=\"231\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">3</text><text x=\"158\" y=\"137.8\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#000\">4</text><text x=\"238\" y=\"71.4\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"#0a1f44\">y = |x² − 4|</text></svg>"
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "lim_{x→∞} {√(x⁴ + 4x³ + kx²) − x² − 2x} = 5를 만족시키는 상수 k의 값을 구하시오.",
+  "choices": [
+   "14"
+  ],
+  "explanation": "유리화하면 (k − 4)x²/(√(x⁴ + 4x³ + kx²) + x² + 2x)이고, 분모와 분자를 x²으로 나누면 극한값은 (k − 4)/2입니다. (k − 4)/2 = 5에서 k = 14입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "함수 f(x) = (x² + ax + b)[x]가 x = 1과 x = 2에서 연속일 때, f(5)의 값을 구하시오. (단, a, b는 상수이고 [x]는 x보다 크지 않은 최대의 정수입니다.)",
+  "choices": [
+   "60"
+  ],
+  "explanation": "x = 1에서 좌극한은 0, 함숫값은 1 + a + b이므로 1 + a + b = 0이고, x = 2에서 좌극한 4 + 2a + b와 함숫값 2(4 + 2a + b)가 같아야 하므로 4 + 2a + b = 0입니다. a = −3, b = 2이므로 f(5) = 12 × 5 = 60입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "A와 B가 A부터 시작하여 번갈아 주사위를 한 번씩 던지는데, 먼저 6의 눈이 나오는 사람이 이깁니다. 각자 최대 3번까지 던질 수 있고, 둘 다 6이 나오지 않으면 비깁니다. A가 이길 확률을 기약분수 q/p로 나타낼 때, p + q의 값을 구하시오.",
+  "choices": [
+   "10597"
+  ],
+  "explanation": "A는 1, 3, 5번째에 던지므로 확률은 (1/6){1 + (5/6)² + (5/6)⁴} = (1296 + 900 + 625)/7776 = 2821/7776입니다. 2821 = 7 × 13 × 31은 7776 = 2⁵ × 3⁵과 서로소이므로 p + q = 10597입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1부터 n까지의 자연수가 하나씩 적힌 n장의 카드 중에서 임의로 2장을 동시에 뽑을 때, 두 수의 합이 짝수일 확률이 7/15입니다. 가능한 모든 n의 값의 합을 구하시오. (단, n ≥ 2입니다.)",
+  "choices": [
+   "31"
+  ],
+  "explanation": "n = 2m이면 확률은 2 × ₘC₂/₂ₘC₂ = (m − 1)/(2m − 1) = 7/15에서 m = 8, n = 16입니다. n = 2m + 1이면 (ₘC₂ + ₘ₊₁C₂)/₂ₘ₊₁C₂ = m/(2m + 1) = 7/15에서 m = 7, n = 15입니다. 합은 31입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1부터 10까지의 자연수가 하나씩 적힌 10장의 카드 중에서 임의로 3장을 동시에 뽑을 때, 뽑힌 세 수 중 크기가 가운데인 수가 5일 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "7"
+  ],
+  "explanation": "5보다 작은 수 4개 중 1개, 5보다 큰 수 5개 중 1개를 뽑아야 하므로 4 × 5 = 20가지이고 확률은 20/120 = 1/6입니다. p + q = 7입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "첫째항이 29인 등차수열 {aₙ}의 첫째항부터 제n항까지의 합을 Sₙ이라 할 때, S₁₀ = S₂₀입니다. Sₙ이 최대가 되도록 하는 자연수 n의 값을 구하시오.",
+  "choices": [
+   "15"
+  ],
+  "explanation": "S₂₀ − S₁₀ = a₁₁ + … + a₂₀ = 5(a₁₅ + a₁₆) = 0이므로 2 × 29 + 29d = 0, d = −2입니다. aₙ = 31 − 2n은 n ≤ 15에서 양수, n ≥ 16에서 음수이므로 n = 15일 때 Sₙ이 최대입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1 × cos(π/2) + 2 × cos(2π/2) + 3 × cos(3π/2) + … + 100 × cos(100π/2)의 값을 구하시오.",
+  "choices": [
+   "50"
+  ],
+  "explanation": "k가 홀수이면 cos(kπ/2) = 0이고, k = 2m이면 cos(mπ) = (−1)ᵐ입니다. Σ (−1)ᵐ × 2m (m = 1, …, 50) = 2 × (−1 + 2 − 3 + … + 50) = 2 × 25 = 50입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1부터 20까지의 자연수 중에서 서로 다른 세 수를 택할 때, 택한 세 수를 적당히 배열하여 등차수열을 만들 수 있는 방법의 수를 구하시오.",
+  "choices": [
+   "90"
+  ],
+  "explanation": "가장 작은 수와 가장 큰 수의 합이 짝수이면 가운데 수가 하나로 정해집니다. 두 수가 모두 짝수인 경우 ₁₀C₂ = 45가지, 모두 홀수인 경우 45가지이므로 90가지입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1 ≤ a < b < c ≤ 20인 자연수 a, b, c 중에서 b − a ≥ 3, c − b ≥ 3을 만족시키는 순서쌍 (a, b, c)의 개수를 구하시오.",
+  "choices": [
+   "560"
+  ],
+  "explanation": "a, b − 2, c − 4로 바꾸면 1 ≤ a < b − 2 < c − 4 ≤ 16인 서로 다른 세 수에 일대일대응하므로 ₁₆C₃ = 560입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "동전 한 개를 10번 던질 때, 앞면이 연속하여 두 번 이상 나오는 일이 한 번도 없을 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "73"
+  ],
+  "explanation": "길이 n인 결과 중 앞면이 연속하지 않는 것의 수를 aₙ이라 하면 aₙ = aₙ₋₁ + aₙ₋₂ (a₁ = 2, a₂ = 3)이므로 a₁₀ = 144입니다. 확률은 144/1024 = 9/64이고 p + q = 73입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "닫힌구간 [0, 4]에서 함수 f(x) = x³ − 6x² + 9x + k의 최댓값과 최솟값의 합이 10일 때, 상수 k의 값을 구하시오.",
+  "choices": [
+   "3"
+  ],
+  "explanation": "f′(x) = 3(x − 1)(x − 3)이고 f(0) = k, f(1) = k + 4, f(3) = k, f(4) = k + 4입니다. 최댓값 k + 4와 최솟값 k의 합 2k + 4 = 10에서 k = 3입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "원점에서 동시에 출발하여 수직선 위를 움직이는 두 점 P, Q의 시각 t에서의 속도가 각각 3t² − 6t, 9입니다. 0 ≤ t ≤ 4에서 두 점 P, Q 사이의 거리의 최댓값을 구하시오.",
+  "choices": [
+   "27"
+  ],
+  "explanation": "P의 위치는 t³ − 3t², Q의 위치는 9t이므로 거리는 d(t) = 9t + 3t² − t³ (0 ≤ t ≤ 4에서 양수)입니다. d′(t) = −3(t − 3)(t + 1)이므로 t = 3에서 최대이고 d(3) = 27입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "함수 f(x) = x³ + 3x의 역함수를 g(x)라 할 때, ∫₀² f(x) dx + ∫₀¹⁴ g(x) dx의 값을 구하시오.",
+  "choices": [
+   "28"
+  ],
+  "explanation": "f(0) = 0, f(2) = 14이고 f는 증가함수입니다. 두 정적분은 각각 곡선 아래쪽 넓이와 곡선 왼쪽 넓이를 나타내므로, 합은 가로 2, 세로 14인 직사각형의 넓이 28입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "다항함수 f(x)가 f(1) = 1, f(3) = 9를 만족시키고 모든 실수 x에 대하여 f′(x) ≤ 4일 때, f(2)의 값을 구하시오.",
+  "choices": [
+   "5"
+  ],
+  "explanation": "평균값 정리에 의해 f(2) − f(1) ≤ 4, f(3) − f(2) ≤ 4입니다. 두 식을 더하면 8 ≤ 8이므로 등호가 성립해야 하고 f(2) = 1 + 4 = 5입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "곡선 y = 2ˣ 위의 세 점 A, B, C의 x좌표가 각각 2, 4, 6일 때, 삼각형 ABC의 넓이를 구하시오.",
+  "choices": [
+   "36"
+  ],
+  "explanation": "A(2, 4), B(4, 16), C(6, 64)입니다. 넓이는 |(4 − 2)(64 − 4) − (6 − 2)(16 − 4)|/2 = |120 − 48|/2 = 36입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "2 이상 30 이하의 자연수 n에 대하여 (n − 5)(n − 10)의 n제곱근 중에서 음의 실수가 존재하도록 하는 n의 개수를 구하시오.",
+  "choices": [
+   "14"
+  ],
+  "explanation": "n이 홀수이면 g = (n − 5)(n − 10) < 0일 때 음의 n제곱근이 있으므로 n = 7, 9의 2개, n이 짝수이면 g > 0일 때 ±의 두 실근이 있으므로 n = 2, 4, 12, 14, …, 30의 12개입니다. 모두 14개입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "1부터 9까지의 자연수가 하나씩 적힌 공 9개가 들어 있는 주머니에서 임의로 3개의 공을 동시에 꺼낼 때, 꺼낸 공에 적힌 수 중 가장 큰 수와 가장 작은 수의 차가 5일 확률을 기약분수 q/p로 나타내면 p + q의 값은 얼마입니까?",
+  "choices": [
+   "25"
+  ],
+  "explanation": "가장 작은 수를 a라 하면 가장 큰 수는 a + 5 (a = 1, 2, 3, 4)이고 가운데 수는 4가지씩이므로 16가지입니다. 확률은 16/84 = 4/21이므로 p + q = 25입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "삼각형 ABC에서 BC = 2 × CA × cos C이고 BC = 6, ∠A = 120°일 때, 삼각형 ABC의 넓이를 S라 하면 S²의 값은 얼마입니까?",
+  "choices": [
+   "27"
+  ],
+  "explanation": "코사인법칙에서 2 × CA × cos C = (a² + b² − c²)/a이므로 a² = a² + b² − c², 즉 b = c인 이등변삼각형입니다. a² = b² + b² + b² = 3b²에서 b² = 12이고 S = (1/2) × 12 × sin 120° = 3√3이므로 S² = 27입니다."
+ },
+ {
+  "exam_type": "SKKU",
+  "section": "math",
+  "difficulty": 33,
+  "kind": "num",
+  "stem": "자연수 n에 대하여 다항식 xⁿ을 x² − 3x + 2로 나눈 나머지를 aₙx + bₙ이라 할 때, a₁ + a₂ + a₃ + … + a₁₀의 값을 구하시오.",
+  "choices": [
+   "2036"
+  ],
+  "explanation": "xⁿ = (x − 1)(x − 2)Q(x) + aₙx + bₙ에 x = 1, 2를 대입하면 aₙ + bₙ = 1, 2aₙ + bₙ = 2ⁿ이므로 aₙ = 2ⁿ − 1입니다. 합은 (2¹¹ − 2) − 10 = 2036입니다."
  }
 ]
