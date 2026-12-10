@@ -64,7 +64,7 @@
       "Keep the shared account but require the contractor to sign a confidentiality agreement every year",
       "Change the shared account's password every 90 days and send the new one to the contractor by email",
       "Move the checkout systems to a second VPN server that the same shared account can also reach",
-      "Individual MFA-protected accounts that reach only the cooler-controller segment, with sessions logged"
+      "Give each technician an individual MFA-protected account that reaches only the cooler-controller segment, and log sessions"
     ],
     "answer": 3,
     "explanation": "Individual accounts give accountability, MFA resists stolen passwords, and limiting access to the controller segment keeps a compromised contractor from reaching checkout systems. A contract or a password rotation does not limit what a stolen shared credential can reach."
