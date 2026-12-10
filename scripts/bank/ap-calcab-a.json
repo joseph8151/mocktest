@@ -536,5 +536,289 @@
   ],
   "answer": 1,
   "explanation": "Rewrite f(x) = x^(3/2) + 4x^(−1/2), so f′(x) = (3/2)x^(1/2) − 2x^(−3/2) and f′(4) = 3 − 2/8 = 11/4. Dividing the derivative of the numerator by the derivative of the denominator gives 32, which is not a valid rule."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "If f(x) = (x² + 1)⁵, what is f′(1)?",
+  "choices": [
+   "16",
+   "80",
+   "160",
+   "320"
+  ],
+  "answer": 2,
+  "explanation": "By the chain rule, f′(x) = 5(x² + 1)⁴·2x, so f′(1) = 5·16·2 = 160. Omitting the inner derivative 2x gives 80."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "If f(x) = sin(3x²), which of the following is f′(x)?",
+  "choices": [
+   "cos(3x²)",
+   "6x cos(6x)",
+   "6x cos(3x²)",
+   "−6x cos(3x²)"
+  ],
+  "answer": 2,
+  "explanation": "The derivative of the outer sine is cosine evaluated at the same inner function, multiplied by the derivative of the inner function 3x², which is 6x. The inner function itself stays 3x² inside the cosine."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "If f(x) = ln(cos x), what is f′(π/4)?",
+  "choices": [
+   "-√2",
+   "-1",
+   "1",
+   "√2"
+  ],
+  "answer": 1,
+  "explanation": "f′(x) = (1/cos x)(−sin x) = −tan x, so f′(π/4) = −1. Forgetting the negative sign in the derivative of cos x gives 1."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The point (1, 2) lies on the curve x² + xy + y² = 7. What is the slope of the line tangent to the curve at this point?",
+  "choices": [
+   "-5/4",
+   "-4/5",
+   "-1/2",
+   "4/5"
+  ],
+  "answer": 1,
+  "explanation": "Differentiating implicitly: 2x + y + x·y′ + 2y·y′ = 0. At (1, 2): 4 + 5y′ = 0, so y′ = −4/5. Forgetting the product rule on xy changes both the constant and the coefficient of y′."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "For the curve x² + y² = 25, what is the value of d²y/dx² at the point (3, 4)?",
+  "choices": [
+   "-3/4",
+   "-25/64",
+   "-7/64",
+   "25/64"
+  ],
+  "answer": 1,
+  "explanation": "dy/dx = −x/y = −3/4 at (3, 4). Then d²y/dx² = −(y − x·dy/dx)/y² = −(4 + 9/4)/16 = −25/64. Using +3/4 for dy/dx in the second step gives −7/64."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "Let f(x) = x³ + 2x + 1, and let g be the inverse function of f. What is g′(4)?",
+  "choices": [
+   "1/50",
+   "1/5",
+   "1/4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Since f(1) = 4, g(4) = 1, and g′(4) = 1/f′(g(4)) = 1/f′(1) = 1/(3 + 2) = 1/5. Evaluating f′ at 4 instead of at g(4) = 1 gives 1/50."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "If f(x) = arctan(2x), what is f′(1/2)?",
+  "choices": [
+   "1/4",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "f′(x) = 2/(1 + (2x)²), so f′(1/2) = 2/(1 + 1) = 1. Dropping the chain-rule factor 2 gives 1/2."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "If f(x) = x·arcsin x, what is f′(1/2)?",
+  "choices": [
+   "π/6",
+   "√3/3",
+   "π/6 + √3/3",
+   "π/6 + 2√3/3"
+  ],
+  "answer": 2,
+  "explanation": "By the product rule, f′(x) = arcsin x + x/√(1 − x²), so f′(1/2) = π/6 + (1/2)/(√3/2) = π/6 + 1/√3 = π/6 + √3/3."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "If f(x) = x⁴ − 3x² + eˣ, what is f″(0)?",
+  "choices": [
+   "-6",
+   "-5",
+   "1",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "f′(x) = 4x³ − 6x + eˣ and f″(x) = 12x² − 6 + eˣ, so f″(0) = −6 + 1 = −5. The eˣ term contributes 1, not 0, at x = 0."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Let h(x) = f(g(x)). What is h′(1)?",
+  "choices": [
+   "-12",
+   "-8",
+   "4",
+   "28"
+  ],
+  "answer": 1,
+  "explanation": "h′(1) = f′(g(1))·g′(1) = f′(3)·(−2) = 4(−2) = −8. Evaluating f′ at 1 instead of at g(1) = 3 gives −12.",
+  "passage": "The differentiable functions f and g have the values shown in the table.\nx    f(x)   f′(x)   g(x)   g′(x)\n1     2      6       3      −2\n3     5      4       1       7\nThe function g is one-to-one (invertible)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Let g⁻¹ be the inverse function of g. What is the value of (g⁻¹)′(1)?",
+  "choices": [
+   "-1/2",
+   "1/7",
+   "1/3",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Because g(3) = 1, g⁻¹(1) = 3, so (g⁻¹)′(1) = 1/g′(3) = 1/7. Using g′(1) = −2 evaluates the derivative at the wrong input.",
+  "passage": "The differentiable functions f and g have the values shown in the table.\nx    f(x)   f′(x)   g(x)   g′(x)\n1     2      6       3      −2\n3     5      4       1       7\nThe function g is one-to-one (invertible)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "Let m(x) = g(g(x)). What is m′(1)?",
+  "choices": [
+   "-14",
+   "-2",
+   "4",
+   "49"
+  ],
+  "answer": 0,
+  "explanation": "m′(1) = g′(g(1))·g′(1) = g′(3)·g′(1) = 7(−2) = −14. Squaring g′(3) or using g′(1) twice ignores that the outer derivative is evaluated at g(1) = 3.",
+  "passage": "The differentiable functions f and g have the values shown in the table.\nx    f(x)   f′(x)   g(x)   g′(x)\n1     2      6       3      −2\n3     5      4       1       7\nThe function g is one-to-one (invertible)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The point (0, 1) lies on the curve eʸ + xy = e. What is dy/dx at this point?",
+  "choices": [
+   "-e",
+   "-1/e",
+   "0",
+   "1/e"
+  ],
+  "answer": 1,
+  "explanation": "Differentiating: eʸ·y′ + y + x·y′ = 0. At (0, 1): e·y′ + 1 = 0, so y′ = −1/e. Solving e·y′ = −1 as y′ = −e inverts the coefficient incorrectly."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "At which points on the curve x² − xy + y² = 12 is the line tangent to the curve horizontal?",
+  "choices": [
+   "(4, 2) and (−4, −2)",
+   "(2, 4) only",
+   "(0, 2√3) and (0, −2√3)",
+   "(2, 4) and (−2, −4)"
+  ],
+  "answer": 3,
+  "explanation": "Implicitly, dy/dx = (y − 2x)/(2y − x), which is 0 when y = 2x. Substituting gives 3x² = 12, so x = ±2 and the points are (2, 4) and (−2, −4). The points (4, 2) and (−4, −2) are where the denominator is 0, giving vertical tangents."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "If y = cos³(2x), which of the following is dy/dx?",
+  "choices": [
+   "−6 cos²(2x) sin(2x)",
+   "−3 cos²(2x) sin(2x)",
+   "3 cos²(2x) sin(2x)",
+   "−6 sin²(2x)"
+  ],
+  "answer": 0,
+  "explanation": "Applying the chain rule twice: dy/dx = 3cos²(2x)·(−sin(2x))·2 = −6cos²(2x)sin(2x). Stopping before the factor 2 from the innermost function 2x gives −3cos²(2x)sin(2x)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "If f(x) = ln(x² + 1), which of the following is f′(x)?",
+  "choices": [
+   "1/(x² + 1)",
+   "1/(2x)",
+   "2x·ln(x² + 1)",
+   "2x/(x² + 1)"
+  ],
+  "answer": 3,
+  "explanation": "The derivative of ln(u) is u′/u, so f′(x) = 2x/(x² + 1). Writing 1/(x² + 1) omits the derivative of the inside."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "The graph of the piecewise-linear function f on −1 ≤ x ≤ 5 is shown. Let h(x) = f(x² − 1). What is h′(2)?",
+  "choices": [
+   "-8",
+   "-4",
+   "-2",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "h′(x) = f′(x² − 1)·2x, so h′(2) = f′(3)·4. The segment from (2, 3) to (4, −1) has slope −2, so h′(2) = −8. Omitting the factor 2x = 4 leaves only f′(3) = −2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"sans-serif\" font-size=\"14\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#e4e4e4\" stroke-width=\"2\"><line x1=\"54.6\" y1=\"200.0\" x2=\"54.6\" y2=\"22.0\"/><line x1=\"95.7\" y1=\"200.0\" x2=\"95.7\" y2=\"22.0\"/><line x1=\"136.9\" y1=\"200.0\" x2=\"136.9\" y2=\"22.0\"/><line x1=\"178.0\" y1=\"200.0\" x2=\"178.0\" y2=\"22.0\"/><line x1=\"219.1\" y1=\"200.0\" x2=\"219.1\" y2=\"22.0\"/><line x1=\"260.3\" y1=\"200.0\" x2=\"260.3\" y2=\"22.0\"/><line x1=\"301.4\" y1=\"200.0\" x2=\"301.4\" y2=\"22.0\"/><line x1=\"34.0\" y1=\"200.0\" x2=\"322.0\" y2=\"200.0\"/><line x1=\"34.0\" y1=\"170.3\" x2=\"322.0\" y2=\"170.3\"/><line x1=\"34.0\" y1=\"140.7\" x2=\"322.0\" y2=\"140.7\"/><line x1=\"34.0\" y1=\"111.0\" x2=\"322.0\" y2=\"111.0\"/><line x1=\"34.0\" y1=\"81.3\" x2=\"322.0\" y2=\"81.3\"/><line x1=\"34.0\" y1=\"51.7\" x2=\"322.0\" y2=\"51.7\"/><line x1=\"34.0\" y1=\"22.0\" x2=\"322.0\" y2=\"22.0\"/></g><g stroke=\"#222\" stroke-width=\"2\"><line x1=\"34.0\" y1=\"140.7\" x2=\"330.0\" y2=\"140.7\"/><polygon points=\"334.0,140.7 326.0,136.7 326.0,144.7\" fill=\"#222\" stroke=\"none\"/><line x1=\"95.7\" y1=\"200.0\" x2=\"95.7\" y2=\"14.0\"/><polygon points=\"95.7,10.0 91.7,18.0 99.7,18.0\" fill=\"#222\" stroke=\"none\"/></g><g font-size=\"13\" fill=\"#222\"><text x=\"54.6\" y=\"156.7\" text-anchor=\"middle\">-1</text><text x=\"136.9\" y=\"156.7\" text-anchor=\"middle\">1</text><text x=\"178.0\" y=\"156.7\" text-anchor=\"middle\">2</text><text x=\"219.1\" y=\"156.7\" text-anchor=\"middle\">3</text><text x=\"260.3\" y=\"156.7\" text-anchor=\"middle\">4</text><text x=\"301.4\" y=\"156.7\" text-anchor=\"middle\">5</text><text x=\"90.7\" y=\"205.0\" text-anchor=\"end\">-2</text><text x=\"90.7\" y=\"175.3\" text-anchor=\"end\">-1</text><text x=\"90.7\" y=\"116.0\" text-anchor=\"end\">1</text><text x=\"90.7\" y=\"86.3\" text-anchor=\"end\">2</text><text x=\"90.7\" y=\"56.7\" text-anchor=\"end\">3</text><text x=\"90.7\" y=\"27.0\" text-anchor=\"end\">4</text><text x=\"90.7\" y=\"156.7\" text-anchor=\"end\">O</text><text x=\"332.0\" y=\"132.7\" font-style=\"italic\">x</text><text x=\"103.7\" y=\"20.0\" font-style=\"italic\">y</text></g><polyline points=\"54.6,140.7 178.0,51.7 260.3,170.3 301.4,170.3\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"54.6\" cy=\"140.7\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><circle cx=\"301.4\" cy=\"170.3\" r=\"4.5\" fill=\"#0a1f44\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"231.5\" y=\"75.4\" text-anchor=\"start\" fill=\"#0a1f44\" font-size=\"14\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\" font-style=\"italic\">y = f(x)</text></svg>"
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 3,
+  "stem": "The point (2, 4) lies on the curve x³ + y³ = 9xy. What is dy/dx at (2, 4)?",
+  "choices": [
+   "-4/13",
+   "4/5",
+   "5/4",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "Differentiating: 3x² + 3y²·y′ = 9y + 9x·y′. At (2, 4): 12 + 48y′ = 36 + 18y′, so y′ = 24/30 = 4/5. Treating 9xy as if its derivative were 9x·y′ alone leads to −4/13."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 2,
+  "stem": "Let f(x) = 2x + cos x, and let g be the inverse function of f. What is g′(1)?",
+  "choices": [
+   "1/2",
+   "1/(2 − sin 1)",
+   "2 − sin 1",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Since f(0) = 1, g(1) = 0, and g′(1) = 1/f′(0) = 1/(2 − sin 0) = 1/2. Evaluating f′ at 1 rather than at g(1) = 0 gives 1/(2 − sin 1)."
+ },
+ {
+  "exam_type": "AP_CALCAB",
+  "section": "noncalc",
+  "difficulty": 1,
+  "stem": "What is the 23rd derivative of cos x with respect to x?",
+  "choices": [
+   "−sin x",
+   "cos x",
+   "−cos x",
+   "sin x"
+  ],
+  "answer": 3,
+  "explanation": "Derivatives of cos x repeat every 4 steps: −sin x, −cos x, sin x, cos x. Since 23 = 4·5 + 3, the 23rd derivative equals the 3rd, which is sin x."
  }
 ]

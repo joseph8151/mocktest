@@ -111,12 +111,12 @@
   "passage": "An analyst reconstructs the following timeline after an incident at an engineering firm.\n\nMon 09:12  Twenty employees receive an email from an outside address with the attachment Q3_Bonus.xlsm.\nMon 09:40  One employee opens the attachment on workstation WS-17 and clicks \"Enable Content.\"\nMon 09:41  WS-17 downloads a file named upd.exe from a domain registered two days earlier.\nMon 09:45  A new scheduled task appears on WS-17 that runs upd.exe every time any user logs on.\nMon–Wed    WS-17 sends a small HTTPS request to the same external IP address every 300 seconds.\nWed 02:10  WS-17 logs in to file server FS-2 with the account of an IT administrator.\nWed 02:30  6 GB of data leaves FS-2 for the external IP address contacted by WS-17.",
   "stem": "What is the most likely explanation for the requests WS-17 sent every 300 seconds from Monday to Wednesday?",
   "choices": [
-   "Malware beaconing to a command-and-control server for instructions",
    "An attacker scanning the internal network for open ports",
    "Routine software checking a vendor site for updates",
+   "Malware beaconing to a command-and-control server for instructions",
    "Data being exfiltrated in small pieces to avoid detection"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Small, perfectly regular requests to the same new external address are a classic command-and-control beacon. Exfiltration would show large or growing transfers, and a port scan would target many internal hosts, not one external IP."
  },
  {
@@ -154,12 +154,12 @@
   "difficulty": 1,
   "stem": "A student obtains a teacher's password and raises several quiz scores in the online gradebook. No one else sees the gradebook. Which CIA property was most directly violated?",
   "choices": [
-   "Integrity",
    "Confidentiality",
+   "Integrity",
    "Non-repudiation",
    "Availability"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Unauthorized modification of data is an integrity violation. Although a password was misused, the harm described is changed scores, not exposed or unavailable data."
  },
  {
@@ -252,12 +252,12 @@
   "difficulty": 2,
   "stem": "An analysis shows that a control for a low-rated risk would cost three times the expected annual loss. Leadership decides not to buy the control. Which statement best describes a sound way to handle this decision?",
   "choices": [
+   "Formally accept the risk, document the decision and its owner, and review it periodically.",
    "Treat the risk as transferred to leadership, since they made the decision.",
    "Treat the risk as avoided, since no money will be spent on it.",
-   "Formally accept the risk, document the decision and its owner, and review it periodically.",
    "Delete the risk from the register, since no action will be taken."
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Choosing not to act on a known risk is acceptance, and it should be recorded with an owner and revisited because conditions change. The activity still continues, so the risk has not been avoided or transferred."
  },
  {
@@ -280,12 +280,12 @@
   "difficulty": 2,
   "stem": "Investigators find that custom-built malware had been hidden on a defense contractor's network for 14 months. The attackers took only aircraft design documents, avoided disrupting any systems, and never contacted the company. Which threat actor profile best fits this evidence?",
   "choices": [
-   "A well-resourced, state-sponsored group conducting espionage",
    "An unskilled attacker using publicly available tools",
    "A hacktivist group planning a public protest",
+   "A well-resourced, state-sponsored group conducting espionage",
    "A ransomware gang preparing to extort the company"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Long, stealthy access, custom tools, and theft of strategic intellectual property without any demand are hallmarks of an advanced persistent threat backed by a state. A ransomware gang would eventually demand payment."
  },
  {
@@ -308,12 +308,12 @@
   "difficulty": 1,
   "stem": "A data-loss-prevention alert shows that an employee who submitted a resignation letter last week has emailed the full customer contact list to a personal email account. Which threat does this most likely indicate?",
   "choices": [
-   "A worm spreading through email attachments",
    "A malicious insider taking data",
+   "A worm spreading through email attachments",
    "A denial-of-service attack on the mail server",
    "An external attacker performing reconnaissance"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "A departing employee sending sensitive company data to a personal account is a common insider-threat indicator. The activity comes from a legitimate internal account, not an outside attacker or self-spreading malware."
  },
  {
@@ -322,12 +322,12 @@
   "difficulty": 1,
   "stem": "A web server also runs an FTP service, a remote-desktop service, and a test database that nobody uses. Which action most directly reduces the server's attack surface?",
   "choices": [
-   "Disabling and removing the unused services",
    "Adding the server to a monitoring dashboard",
+   "Disabling and removing the unused services",
    "Requiring staff to complete annual security training",
    "Increasing how long the server keeps its logs"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Each running service is a possible entry point; removing unneeded ones shrinks the attack surface. Logging and monitoring help detect attacks but leave every entry point in place."
  },
  {
@@ -337,11 +337,11 @@
   "stem": "A company installs a fingerprint scanner on the main door of its data center. A reviewer is asked to evaluate the plan using an adversarial mindset. Which question best reflects that mindset?",
   "choices": [
    "How many employees will need to enroll their fingerprints next month?",
-   "How could someone reach the servers or their data without ever passing the fingerprint scanner?",
    "How accurately does the scanner recognize enrolled employees on the first try?",
-   "How does the scanner's price compare with other scanners on the market?"
+   "How does the scanner's price compare with other scanners on the market?",
+   "How could someone reach the servers or their data without ever passing the fingerprint scanner?"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Thinking like an adversary means looking for the easiest path around a control, such as a loading dock, a ceiling space, or remote access to the data. The other questions evaluate usability or cost, not how an attacker would bypass it."
  },
  {
@@ -351,11 +351,11 @@
   "stem": "Which design best applies the principle of defense in depth to protect a company from malware delivered by email?",
   "choices": [
    "Two firewalls from the same vendor, placed one behind the other with identical rule sets",
-   "Annual phishing training combined with a policy that makes employees responsible for infections",
    "An email attachment filter, blocked macros, endpoint detection software on laptops, and offline backups",
+   "Annual phishing training combined with a policy that makes employees responsible for infections",
    "A single advanced email filter that is configured to quarantine every attachment"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Defense in depth stacks independent controls of different kinds so that one failure is caught by the next. Two identical firewalls share the same weaknesses, and a single filter is one layer no matter how strict it is."
  },
  {
@@ -364,12 +364,12 @@
   "difficulty": 1,
   "stem": "After ransomware encrypts several laptops, the IT team wipes them and restores files from last night's backup. Restoring from backup is best classified as which type of control?",
   "choices": [
+   "Corrective",
    "Deterrent",
    "Detective",
-   "Preventive",
-   "Corrective"
+   "Preventive"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Corrective controls restore systems to normal after an incident. The backup did not stop or detect the ransomware; it repaired the damage afterward."
  },
  {
@@ -379,11 +379,11 @@
   "stem": "Every new employee must read and sign an acceptable-use policy before receiving a network account. This policy is best classified as which category of control?",
   "choices": [
    "Compensating",
-   "Administrative (managerial)",
    "Physical",
+   "Administrative (managerial)",
    "Technical"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Policies, procedures, and agreements that guide people's behavior are administrative controls. Technical controls are enforced by hardware or software, and physical controls guard spaces and equipment."
  },
  {
@@ -421,11 +421,11 @@
   "stem": "During a code review of a payroll system, an auditor finds a routine that deletes all payroll records if a particular employee ID is ever removed from the HR database. Which type of malicious code is this?",
   "choices": [
    "Spyware",
-   "Rootkit",
    "Logic bomb",
+   "Rootkit",
    "Worm"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Code that lies dormant until a specific condition occurs and then causes harm is a logic bomb. It neither spreads nor hides other malware nor collects information."
  },
  {
@@ -435,11 +435,11 @@
   "stem": "A user downloads a free \"PDF converter\" that works as advertised. A week later, security tools find that the same program has been quietly allowing an outside party to control the computer. Which type of malware is this?",
   "choices": [
    "Adware",
-   "A Trojan (remote-access Trojan)",
    "A logic bomb",
+   "A Trojan (remote-access Trojan)",
    "A worm"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Malware disguised as useful software that hides a malicious function, such as remote control, is a Trojan. It did not spread by itself, and it was not waiting on a trigger condition."
  },
  {
@@ -476,12 +476,12 @@
   "difficulty": 2,
   "stem": "A school keeps three copies of its data, on two kinds of storage, with one copy offline and disconnected from the network. Why is the offline copy especially important against ransomware?",
   "choices": [
-   "Ransomware can encrypt any backups it can reach over the network, but not a copy that is disconnected",
    "An offline copy prevents ransomware from infecting the school's computers in the first place",
+   "Ransomware can encrypt any backups it can reach over the network, but not a copy that is disconnected",
    "An offline copy allows the school to pay a smaller ransom",
    "Offline storage compresses files so that they cannot be read by malware"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Modern ransomware looks for and encrypts connected backups; a disconnected copy survives and enables recovery. The offline copy aids recovery but does not prevent the initial infection."
  },
  {
@@ -490,12 +490,12 @@
   "difficulty": 2,
   "stem": "A security researcher announces that a popular web server has a flaw that attackers are already exploiting, and the vendor has not yet released a patch. Which response is most appropriate while waiting for a patch?",
   "choices": [
-   "Rely on the antivirus signature database, since it already covers unknown flaws",
    "Apply the vendor's temporary workaround, restrict access to the affected service, and watch closely for exploitation attempts",
+   "Rely on the antivirus signature database, since it already covers unknown flaws",
    "Take no action, because without a patch nothing can reduce the risk",
    "Disclose the flaw's technical details publicly so other organizations can respond faster"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "For a zero-day vulnerability, defenders use layered measures—workarounds, access restrictions, and monitoring—until a patch exists. Signature-based tools often miss new exploits, and doing nothing leaves the flaw open to active attacks."
  },
  {
@@ -504,12 +504,12 @@
   "difficulty": 3,
   "stem": "An IT team can patch only one system this week. Which system should be patched first?\n\nV1: Severity score 9.8 (critical). Internal test server with no sensitive data; reachable only from the IT lab.\nV2: Severity score 7.5 (high). Internet-facing customer portal; working exploit code is public and attacks are being reported.\nV3: Severity score 5.3 (medium). Internal printer; reachable from the office network.",
   "choices": [
-   "V2, because it is exposed to the internet and is being actively exploited",
    "V1, because test servers are often forgotten and left unmonitored",
    "V3, because printers are rarely patched and are easy targets",
-   "V1, because it has the highest severity score"
+   "V1, because it has the highest severity score",
+   "V2, because it is exposed to the internet and is being actively exploited"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Prioritization should weigh exposure and active exploitation, not just the severity score; V2 is reachable by anyone and already under attack. V1's high score is offset by its isolation and lack of sensitive data."
  },
  {
@@ -518,12 +518,12 @@
   "difficulty": 2,
   "stem": "Attackers break into a software company and insert malicious code into its signed update package. Thousands of customers install the update automatically. Which type of attack is this?",
   "choices": [
+   "A supply-chain attack",
    "A watering-hole attack",
    "A man-in-the-middle attack",
-   "A supply-chain attack",
    "A brute-force attack"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Compromising a trusted supplier so that its legitimate distribution channel delivers malware is a supply-chain attack. The customers were never attacked directly; they trusted the vendor's update."
  },
  {
@@ -562,10 +562,10 @@
   "choices": [
    "Report the payroll server to law enforcement as an unauthorized system",
    "Test the payroll server quietly and mention it only if a flaw is found",
-   "Test the payroll server, since it belongs to the same client",
-   "Stop and obtain written approval from the client before testing the payroll server"
+   "Stop and obtain written approval from the client before testing the payroll server",
+   "Test the payroll server, since it belongs to the same client"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Authorization covers only what is in the agreed scope; testing anything else without written permission is unauthorized access. Belonging to the same client does not extend that permission."
  },
  {
@@ -574,12 +574,12 @@
   "difficulty": 2,
   "stem": "An independent researcher discovers a serious flaw in a widely used smart-lock app. Which approach follows coordinated (responsible) disclosure?",
   "choices": [
-   "Privately notify the vendor, allow a reasonable time for a fix, then publish details after users can protect themselves",
    "Tell no one, since revealing the flaw could help attackers",
+   "Privately notify the vendor, allow a reasonable time for a fix, then publish details after users can protect themselves",
    "Sell the details to the highest bidder, since the researcher found the flaw",
    "Publish full details immediately so that every user learns about the danger at once"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Coordinated disclosure gives the vendor time to fix the flaw before details become public, protecting users. Immediate publication arms attackers before a fix exists, and silence leaves the flaw open indefinitely."
  },
  {
@@ -590,10 +590,10 @@
   "choices": [
    "The backup agent copying files to the company backup server overnight",
    "The user changing the desktop wallpaper and screen-saver timeout",
-   "An unfamiliar process making connections to an IP address listed on a threat-intelligence blocklist",
-   "The operating system installing updates during its scheduled maintenance window"
+   "The operating system installing updates during its scheduled maintenance window",
+   "An unfamiliar process making connections to an IP address listed on a threat-intelligence blocklist"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Communication with a known-malicious address by an unknown process is a strong indicator of compromise. The other events are expected, scheduled, or user-driven activities."
  },
  {
@@ -618,10 +618,10 @@
   "choices": [
    "Skip the assessment until enough historical incident data has been collected",
    "A quantitative assessment that calculates annualized loss expectancy in dollars",
-   "Assume every risk has the same likelihood and rank risks by impact alone",
-   "A qualitative assessment that rates likelihood and impact on scales such as low, medium, and high"
+   "A qualitative assessment that rates likelihood and impact on scales such as low, medium, and high",
+   "Assume every risk has the same likelihood and rank risks by impact alone"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Qualitative ratings let a team prioritize when trustworthy frequency and cost data are unavailable. A dollar-based ALE would rest on invented numbers, and waiting leaves risks unmanaged."
  },
  {
@@ -672,12 +672,12 @@
   "difficulty": 1,
   "stem": "Before any controls, a team rated a risk 16 out of 25. After adding a firewall and an intrusion detection system, they rate the same risk 6. What does the score of 6 represent?",
   "choices": [
-   "Risk appetite",
    "Residual risk",
+   "Risk appetite",
    "Risk transfer",
    "Inherent risk"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Residual risk is the risk that remains after controls are applied. Inherent risk is the original level of 16, before any controls."
  },
  {
@@ -700,12 +700,12 @@
   "difficulty": 1,
   "stem": "An attacker studies a company's employee profiles on professional networking sites and collects names, job titles, and email formats before sending any messages. Which stage of an attack is this?",
   "choices": [
-   "Reconnaissance",
    "Persistence",
+   "Reconnaissance",
    "Exploitation",
    "Exfiltration"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Gathering information about targets before acting is reconnaissance. No system has been touched yet, so exploitation, persistence, and exfiltration have not begun."
  },
  {
@@ -716,10 +716,10 @@
   "choices": [
    "A routine backup job has run, so no further action is needed",
    "The account is doing reconnaissance, so the attacker has not yet gained access",
-   "Data is being staged for exfiltration, so there may still be time to block the transfer",
-   "Ransomware has already encrypted the database, so it must be restored from backup"
+   "Ransomware has already encrypted the database, so it must be restored from backup",
+   "Data is being staged for exfiltration, so there may still be time to block the transfer"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Collecting and compressing data into archives in an unusual place at an unusual time by an atypical account is data staging, which comes just before exfiltration. Since nothing has left yet, defenders may still prevent the loss. The original files remain readable, so this is not encryption."
  },
  {
@@ -729,11 +729,11 @@
   "stem": "Which event would most likely INCREASE the likelihood that an unpatched flaw in a company's VPN appliance is exploited?",
   "choices": [
    "The company buys cyber insurance covering VPN breaches",
-   "Working exploit code for the flaw is published on a public website",
    "The company moves its backups to a second data center",
+   "Working exploit code for the flaw is published on a public website",
    "The vendor lowers the flaw's severity rating after further analysis"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Public exploit code lets even unskilled attackers use the flaw, sharply raising likelihood. Insurance and backups change the impact or who pays, not how likely an attack is."
  },
  {
@@ -742,12 +742,12 @@
   "difficulty": 2,
   "stem": "An incident response team has isolated an infected server, removed the malware, deleted the attacker's accounts, and patched the flaw that was exploited. Which phase of incident response did these steps complete?",
   "choices": [
-   "Lessons learned",
    "Eradication",
+   "Lessons learned",
    "Detection and analysis",
    "Preparation"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Removing the threat and closing the hole it used is eradication, which follows containment and comes before recovery. Lessons learned happens after systems are back to normal."
  },
  {
@@ -757,11 +757,11 @@
   "stem": "An analyst confirms that a laptop is infected with malware that is actively trying to spread to other machines. What should the team do first?",
   "choices": [
    "Leave the laptop connected so that the attacker does not notice the response",
+   "Disconnect the laptop from the network while preserving its memory and disk for analysis",
    "Wipe and reinstall the laptop immediately to remove the malware",
-   "Email all employees to ask whether their computers seem slow",
-   "Disconnect the laptop from the network while preserving its memory and disk for analysis"
+   "Email all employees to ask whether their computers seem slow"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Containment comes first: isolating the laptop stops the spread while keeping evidence intact. Wiping destroys evidence and does nothing about machines that may already be infected."
  },
  {
@@ -772,10 +772,10 @@
   "choices": [
    "Keep each nightly backup for at least 4 days before deleting it",
    "Move the nightly backup to 4:00 a.m., when fewer orders are placed",
-   "Back up (or replicate) the database at least every 4 hours",
-   "Make sure the database can be restored within 4 hours of a failure"
+   "Make sure the database can be restored within 4 hours of a failure",
+   "Back up (or replicate) the database at least every 4 hours"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "RPO limits how much data can be lost, so backups must be no more than 4 hours apart; with nightly backups, a failure late in the day could lose almost 24 hours of orders. Restoring within 4 hours describes a recovery time objective, not an RPO."
  },
  {
@@ -784,12 +784,793 @@
   "difficulty": 2,
   "stem": "An online store uses two internet links from different providers, one load balancer, three web servers, and two database servers that copy data to each other. Which component is a single point of failure?",
   "choices": [
-   "The load balancer",
    "Each database server",
+   "The load balancer",
    "Each web server",
    "Each internet link"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Every request passes through the only load balancer, so its failure stops the whole site. Each of the other components has at least one backup that can take over."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "passage": "An employee at Northfield School District forwards this message to the help desk. The help desk views its full headers.\n\nFrom: \"Northfield Payroll\" <payroll@northfie1d-hr.com>\nReply-To: payroll.update@freemail-box.net\nTo: j.rivera@northfield.edu\nSubject: ACTION REQUIRED: Confirm direct deposit by 5 PM today\nAuthentication-Results: spf=pass (sender IP 203.0.113.77 is permitted by northfie1d-hr.com); dkim=pass (d=northfie1d-hr.com); dmarc=pass\n\nBody: \"Your next paycheck will be held unless you confirm your bank details today. Click here: https://payroll.northfield.edu/confirm\"\nWhen the employee hovers over the link, the status bar shows: http://northfield.edu.account-verify.co/confirm",
+  "stem": "Which detail in the From line is the clearest sign that the message did not come from the school district?",
+  "choices": [
+   "The From address uses the word \"payroll\" instead of a department code",
+   "The display name says \"Northfield Payroll\" instead of a person's name",
+   "The domain spells \"northfield\" with the digit 1 in place of the letter l",
+   "The From address is sent to only one employee instead of all staff"
+  ],
+  "answer": 2,
+  "explanation": "Lookalike domains swap similar characters, such as the digit 1 for the letter l, so the address looks familiar at a glance. A department display name or single recipient is normal for legitimate mail."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "An employee at Northfield School District forwards this message to the help desk. The help desk views its full headers.\n\nFrom: \"Northfield Payroll\" <payroll@northfie1d-hr.com>\nReply-To: payroll.update@freemail-box.net\nTo: j.rivera@northfield.edu\nSubject: ACTION REQUIRED: Confirm direct deposit by 5 PM today\nAuthentication-Results: spf=pass (sender IP 203.0.113.77 is permitted by northfie1d-hr.com); dkim=pass (d=northfie1d-hr.com); dmarc=pass\n\nBody: \"Your next paycheck will be held unless you confirm your bank details today. Click here: https://payroll.northfield.edu/confirm\"\nWhen the employee hovers over the link, the status bar shows: http://northfield.edu.account-verify.co/confirm",
+  "stem": "If the employee clicked the link, which domain would the browser actually contact?",
+  "choices": [
+   "account-verify.co",
+   "payroll.northfield.edu",
+   "freemail-box.net",
+   "northfield.edu"
+  ],
+  "answer": 0,
+  "explanation": "The registered domain is read from the right end of the host name, so northfield.edu.account-verify.co belongs to account-verify.co; \"northfield.edu\" is only a subdomain label. The displayed link text is not where the link goes."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "An employee at Northfield School District forwards this message to the help desk. The help desk views its full headers.\n\nFrom: \"Northfield Payroll\" <payroll@northfie1d-hr.com>\nReply-To: payroll.update@freemail-box.net\nTo: j.rivera@northfield.edu\nSubject: ACTION REQUIRED: Confirm direct deposit by 5 PM today\nAuthentication-Results: spf=pass (sender IP 203.0.113.77 is permitted by northfie1d-hr.com); dkim=pass (d=northfie1d-hr.com); dmarc=pass\n\nBody: \"Your next paycheck will be held unless you confirm your bank details today. Click here: https://payroll.northfield.edu/confirm\"\nWhen the employee hovers over the link, the status bar shows: http://northfield.edu.account-verify.co/confirm",
+  "stem": "A staff member argues that the message must be safe because SPF, DKIM, and DMARC all passed. Which response is most accurate?",
+  "choices": [
+   "The checks would have failed if the message were phishing, so the staff member is correct that it is safe.",
+   "The checks show the message was encrypted in transit, so only the intended recipient could have read it.",
+   "The checks only show that the mail came from servers authorized by northfie1d-hr.com; they say nothing about whether that domain is trustworthy.",
+   "The checks show the mail came from the district's own servers, so the danger is limited to the link inside the message."
+  ],
+  "answer": 2,
+  "explanation": "SPF, DKIM, and DMARC verify that a message really comes from the domain it claims—here the attacker's own lookalike domain, which the attacker can configure. Passing them does not prove the sender is legitimate, and they do not encrypt mail."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it opens.\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
+  "stem": "Which entries most strongly suggest that a badge has been cloned or is being shared?",
+  "choices": [
+   "Badge 4471 granted at A-Main at 19:47",
+   "Badge 2217 at A-Main at 08:02 and at B-Main at 08:05",
+   "Badge 1043 granted at A-Main at 07:58 and at A-ServerRoom at 12:33",
+   "Badge 3390 denied twice at A-ServerRoom at 12:30 and 12:31"
+  ],
+  "answer": 1,
+  "explanation": "One badge cannot travel between buildings 30 minutes apart in 3 minutes, so two physical badges (or people) must be using the same credential. The other entries raise different concerns or are normal movement."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it opens.\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
+  "stem": "What most likely happened at the server-room door between 12:30 and 12:40?",
+  "choices": [
+   "L. Chen swiped three times because the door lock jammed, setting off the held-open alarm",
+   "The door sensor malfunctioned, since only one swipe was granted during the period",
+   "R. Patel's badge was faulty, so the reader denied it and then admitted Patel on the third try",
+   "Two people entered without valid swipes, likely by following L. Chen through the held-open door"
+  ],
+  "answer": 3,
+  "explanation": "The door opened three times but only one swipe was granted, and the door was held open for 4 minutes, so two openings had no valid badge—classic tailgating. There is no logged third attempt by Patel, and nothing suggests a sensor fault."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "Badge-reader log for a company with two buildings. Building B is a 30-minute drive from Building A. Every door also has a sensor that counts how many times it opens.\n\nTime  | Badge | Name       | Door           | Result\n07:58 | 1043  | L. Chen    | A-Main         | Granted\n08:02 | 2217  | M. Okafor  | A-Main         | Granted\n08:05 | 2217  | M. Okafor  | B-Main         | Granted\n12:30 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:31 | 3390  | R. Patel   | A-ServerRoom   | Denied\n12:33 | 1043  | L. Chen    | A-ServerRoom   | Granted\n19:47 | 4471  | T. Brooks  | A-Main         | Granted\n\nDoor sensor, A-ServerRoom, 12:30–12:40: door opened 3 times; \"door held open\" alarm for 4 minutes starting 12:33.\nHR note: T. Brooks's employment ended last Friday.",
+  "stem": "The 19:47 entry reveals a weakness in which process, and which fix addresses it best?",
+  "choices": [
+   "Offboarding; have HR terminations automatically disable the person's badge and accounts the same day",
+   "Onboarding; issue new employees temporary badges until they finish security training",
+   "Physical monitoring; add a security camera at A-Main to record who enters after 7 p.m.",
+   "Visitor management; require all evening visitors to sign a paper log at the front desk"
+  ],
+  "answer": 0,
+  "explanation": "A former employee's badge still worked days after termination, so deprovisioning failed; tying HR terminations to automatic badge and account disabling closes the gap. A camera would only record the entry, not prevent it."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "passage": "A school district's finance system assigns permissions as shown. District policy requires separation of duties: no one may both create vendors or enter invoices AND approve payments.\n\nUser      | Job                                   | Permissions\nA. Diaz   | Accounts-payable clerk                | Create vendor; Enter invoice; Approve payment\nB. Kim    | Accounts-payable clerk                | Enter invoice\nC. Lowe   | Finance manager                       | Approve payment; View reports\nD. Moss   | IT support                            | Reset user passwords\nE. Nunez  | Summer intern (internship ended in August) | View reports\nToday's date is November 3.",
+  "stem": "Which user's permissions violate the district's separation-of-duties policy?",
+  "choices": [
+   "D. Moss",
+   "B. Kim",
+   "C. Lowe",
+   "A. Diaz"
+  ],
+  "answer": 3,
+  "explanation": "A. Diaz can create vendors and enter invoices and also approve payments, so one person could invent a vendor and pay it. C. Lowe approves payments but cannot create vendors or enter invoices."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A school district's finance system assigns permissions as shown. District policy requires separation of duties: no one may both create vendors or enter invoices AND approve payments.\n\nUser      | Job                                   | Permissions\nA. Diaz   | Accounts-payable clerk                | Create vendor; Enter invoice; Approve payment\nB. Kim    | Accounts-payable clerk                | Enter invoice\nC. Lowe   | Finance manager                       | Approve payment; View reports\nD. Moss   | IT support                            | Reset user passwords\nE. Nunez  | Summer intern (internship ended in August) | View reports\nToday's date is November 3.",
+  "stem": "During a quarterly access review, which account should be disabled because access is no longer needed?",
+  "choices": [
+   "D. Moss",
+   "E. Nunez",
+   "B. Kim",
+   "C. Lowe"
+  ],
+  "answer": 1,
+  "explanation": "The internship ended in August, yet the account can still view financial reports in November; stale accounts like this should be removed. The other users still hold the jobs their access supports."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A school district's finance system assigns permissions as shown. District policy requires separation of duties: no one may both create vendors or enter invoices AND approve payments.\n\nUser      | Job                                   | Permissions\nA. Diaz   | Accounts-payable clerk                | Create vendor; Enter invoice; Approve payment\nB. Kim    | Accounts-payable clerk                | Enter invoice\nC. Lowe   | Finance manager                       | Approve payment; View reports\nD. Moss   | IT support                            | Reset user passwords\nE. Nunez  | Summer intern (internship ended in August) | View reports\nToday's date is November 3.",
+  "stem": "The district must fix the policy violation without hiring anyone. Which change best enforces separation of duties while keeping work flowing?",
+  "choices": [
+   "Give B. Kim Approve payment as well, so either clerk can approve the other's invoices",
+   "Keep A. Diaz's permissions but have an auditor review her approvals once a year",
+   "Remove Approve payment from A. Diaz so that payments she enters must be approved by C. Lowe",
+   "Remove Create vendor from every user so that no new vendors can be added"
+  ],
+  "answer": 2,
+  "explanation": "Taking approval away from the person who creates vendors and enters invoices splits the task between two people. Giving Kim approval would create a second conflict, and a yearly review only detects fraud long after it happens."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A company ran two simulated phishing campaigns, one before and one after a security-awareness training program. Each campaign sent one fake email to the same 400 employees.\n\nCampaign            | Clicked link | Entered password | Reported email to IT\n1 (September)       | 88           | 40               | 24\n2 (December)        | 52           | 12               | 96\n\nThe September email claimed to be a package-delivery notice. The December email claimed to be a reminder to update a benefits form.",
+  "stem": "By how many percentage points did the click rate change from Campaign 1 to Campaign 2?",
+  "choices": [
+   "9",
+   "13",
+   "36",
+   "41"
+  ],
+  "answer": 0,
+  "explanation": "The click rate fell from 88/400 = 22% to 52/400 = 13%, a drop of 9 percentage points. 36 is the drop in the number of clicks, and about 41% is the relative decrease."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A company ran two simulated phishing campaigns, one before and one after a security-awareness training program. Each campaign sent one fake email to the same 400 employees.\n\nCampaign            | Clicked link | Entered password | Reported email to IT\n1 (September)       | 88           | 40               | 24\n2 (December)        | 52           | 12               | 96\n\nThe September email claimed to be a package-delivery notice. The December email claimed to be a reminder to update a benefits form.",
+  "stem": "A manager concludes that the training caused the improvement. Which limitation most weakens that conclusion?",
+  "choices": [
+   "The two campaigns used different lures, so the second email may simply have been less convincing",
+   "More employees reported the second email, which means the training made employees less productive",
+   "The same 400 employees received both emails, so the results cannot be compared",
+   "Some employees clicked but did not enter a password, so click rates cannot measure risk"
+  ],
+  "answer": 0,
+  "explanation": "Because the lure changed between campaigns, the drop in clicks could reflect a less persuasive email rather than the training. Using the same group is actually a strength, since it removes differences between groups."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An employee receives a phone call from someone claiming to be from the company help desk. The caller says the employee's account is locked and asks the employee to read back the six-digit code just sent to their phone. What kind of attack is this?",
+  "choices": [
+   "Vishing",
+   "Smishing",
+   "Tailgating",
+   "Baiting"
+  ],
+  "answer": 0,
+  "explanation": "Social engineering carried out by voice call is vishing. Smishing uses text messages, and tailgating and baiting involve physical access or planted media."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A student receives a text message: \"Your package could not be delivered. Pay a $1.99 redelivery fee within 24 hrs: [short link].\" The student has not ordered anything. What type of attack is this most likely?",
+  "choices": [
+   "Vishing",
+   "Smishing",
+   "Whaling",
+   "Pretexting in person"
+  ],
+  "answer": 1,
+  "explanation": "Phishing delivered by SMS text message is smishing; the small fee and deadline push the victim to act quickly. Vishing uses voice calls, and whaling targets senior executives."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company's chief executive officer receives a personalized email that appears to be a court subpoena naming the company. It asks her to open an attached \"case file.\" No other employees receive the message. Which term best describes this attack?",
+  "choices": [
+   "Credential stuffing",
+   "Watering-hole attack",
+   "Whaling",
+   "Smishing"
+  ],
+  "answer": 2,
+  "explanation": "Whaling is spear phishing aimed specifically at senior executives, often using legal or financial pretexts suited to their role. The message is email-based and targeted, not a text or an infected website."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A caller tells the HR office he is an auditor hired by the board. He knows the HR director's name and the date of last year's audit, and he asks for a list of all employees with their home addresses \"to finish the audit by Friday.\" Which technique is the caller primarily using?",
+  "choices": [
+   "Shoulder surfing",
+   "Tailgating",
+   "Baiting",
+   "Pretexting"
+  ],
+  "answer": 3,
+  "explanation": "Pretexting relies on an invented, believable scenario backed by real details to get information. The caller offers nothing in exchange, so this is not baiting."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A person carrying a stack of boxes waits outside a badge-controlled office door. When an employee swipes in, the person says \"Thanks, my hands are full!\" and walks in behind her. What is this?",
+  "choices": [
+   "Dumpster diving",
+   "Vishing",
+   "Tailgating (piggybacking)",
+   "Shoulder surfing"
+  ],
+  "answer": 2,
+  "explanation": "Following an authorized person through a controlled door without using one's own credential is tailgating. The boxes exploit the employee's helpfulness so she holds the door."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Several USB drives labeled \"Salary Review 2027 – CONFIDENTIAL\" are found scattered in a company parking lot. Which social-engineering technique does this most likely represent?",
+  "choices": [
+   "Quid pro quo",
+   "Pretexting",
+   "Whaling",
+   "Baiting"
+  ],
+  "answer": 3,
+  "explanation": "Baiting leaves tempting physical media for victims to find and plug in, relying on curiosity. Quid pro quo offers a service in exchange for information, and pretexting involves an invented story told to the victim."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The accounts-payable team receives an email from a real, long-time supplier's email address asking that all future payments go to a new bank account. Which response best protects the company?",
+  "choices": [
+   "Call the supplier at a phone number already on file and confirm the change before updating anything",
+   "Update the account, since the message came from the supplier's real email address",
+   "Forward the email to the whole finance team so that everyone knows about the change",
+   "Reply to the email and ask the supplier to confirm the new account number in writing"
+  ],
+  "answer": 0,
+  "explanation": "In business email compromise the supplier's real mailbox may be hacked, so verification must use a separate, trusted channel. Replying to the same email would reach the attacker."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A teacher receives a text: \"This is Superintendent Hall. I'm in a meeting and need six $100 gift cards for a staff award within the hour. Send me the codes. Don't call—I can't talk.\" Which two persuasion principles does the message mainly exploit?",
+  "choices": [
+   "Social proof and scarcity",
+   "Authority and urgency",
+   "Reciprocity and liking",
+   "Commitment and consistency"
+  ],
+  "answer": 1,
+  "explanation": "Claiming to be the superintendent invokes authority, and the one-hour deadline creates urgency; \"don't call\" discourages verification. No one else's behavior or any favor is mentioned."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A fake survey email says, \"37 of your coworkers in the finance department have already completed this required security survey. Log in to complete yours.\" Which persuasion principle is the attacker primarily relying on?",
+  "choices": [
+   "Reciprocity",
+   "Fear of punishment",
+   "Social proof",
+   "Scarcity"
+  ],
+  "answer": 2,
+  "explanation": "Pointing to what many peers have already done pressures the target to conform, which is social proof (consensus). Nothing is described as limited, offered as a favor, or threatened."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A caller offers employees a free upgrade that will \"make your laptop twice as fast\" if they will just share their username and password so that he can install it remotely. Which technique is this, and what makes it distinct?",
+  "choices": [
+   "Baiting, because the attacker leaves a physical device for the victim to find",
+   "Pretexting, because any phone call with a false identity is considered pretexting",
+   "Whaling, because the attacker is asking for login credentials instead of money",
+   "Quid pro quo, because the attacker offers a service in exchange for the credentials"
+  ],
+  "answer": 3,
+  "explanation": "Quid pro quo trades something the victim wants (a faster laptop) for information. Baiting relies on found media, and whaling is defined by targeting executives, not by what is requested."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Sales staff often work on confidential pricing spreadsheets on their laptops in airports and coffee shops. Which control most directly reduces the risk of shoulder surfing?",
+  "choices": [
+   "Longer and more complex passwords",
+   "Privacy screen filters on laptop displays",
+   "A VPN for all public Wi-Fi connections",
+   "Full-disk encryption on every laptop"
+  ],
+  "answer": 1,
+  "explanation": "A privacy filter narrows the viewing angle so people nearby cannot read the screen. Encryption and VPNs protect stored and transmitted data, not information visible on the display."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An investigator finds printed customer lists and old employee schedules in a clinic's outdoor recycling bin. Which control best addresses this risk?",
+  "choices": [
+   "Locked shred bins and cross-cut shredding of paper that contains sensitive information",
+   "A requirement that staff use stronger passwords on their workstations",
+   "Security cameras pointed at the clinic's front entrance",
+   "A firewall rule blocking access to the clinic's customer database from outside"
+  ],
+  "answer": 0,
+  "explanation": "Discarded paper is exposed to dumpster diving; shredding destroys the information before disposal. Network and password controls do not protect paper in the trash."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "At 2:14 a.m., an employee who is asleep receives 15 push notifications in a row asking her to approve a login to her work account. She did not try to log in. What is the most likely explanation?",
+  "choices": [
+   "Her phone has malware that is generating fake notifications",
+   "The company's MFA server is restarting and resending old requests",
+   "Someone who already knows her password is trying to wear her down into approving a login",
+   "An attacker is trying to guess her password using a list of common passwords"
+  ],
+  "answer": 2,
+  "explanation": "A push appears only after the correct password is entered, so repeated prompts mean the attacker has the password and hopes she will approve one (\"MFA fatigue\"). A password-guessing attack would fail before any push was sent."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A company is concerned about attackers who repeatedly send multifactor push notifications until a tired user approves one. Which configuration change most directly defeats this tactic?",
+  "choices": [
+   "Allowing users to approve logins by replying to a text message",
+   "Number matching, so the user must type a code shown on the login screen into the app",
+   "Requiring passwords to be changed every 30 days",
+   "Sending the push notification only during business hours"
+  ],
+  "answer": 1,
+  "explanation": "With number matching, the user must see the actual login screen to approve, so blindly tapping \"Approve\" no longer works. Frequent password changes do not stop an attacker who already has the current password."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A website asks users for a password and then for the answer to a security question (\"What was your first pet's name?\"). How many authentication factors does this login use?",
+  "choices": [
+   "Three factors, because the username also counts as a factor",
+   "Two factors, because the security question is personal",
+   "Two factors, because two separate secrets are required",
+   "One factor, because both are something the user knows"
+  ],
+  "answer": 3,
+  "explanation": "Factors are categories—something you know, have, or are. A password and a security answer are both knowledge, so this is single-factor authentication with two steps."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "To open a lab's supply cabinet, a researcher must place a finger on a scanner and then type a 4-digit PIN. Which factors are used?",
+  "choices": [
+   "Something you are and something you know",
+   "Something you know only",
+   "Something you have and something you know",
+   "Something you are and something you have"
+  ],
+  "answer": 0,
+  "explanation": "A fingerprint is a biometric (something you are), and a PIN is something you know, so this is two-factor authentication."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A bank wants employees' second authentication factor to resist phishing websites that relay codes to attackers in real time. Which option is strongest?",
+  "choices": [
+   "A one-time code sent by text message to the employee's phone",
+   "A one-time code generated every 30 seconds by an authenticator app",
+   "A hardware security key that cryptographically checks the website's domain before responding",
+   "A second password that must be different from the first"
+  ],
+  "answer": 2,
+  "explanation": "A hardware key bound to the real domain will not respond to a lookalike site, so there is nothing to relay. Codes from texts or apps can be typed into a fake page and passed along by the attacker."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which password policy best reflects current guidance for user passwords?",
+  "choices": [
+   "Require exactly 8 characters with one uppercase letter, one number, and one symbol, and force a change every 30 days",
+   "Require at least 6 characters, and let users store passwords in a shared spreadsheet so that they are not forgotten",
+   "Require at least 8 characters and force a change every week, so that stolen passwords expire quickly",
+   "Require at least 15 characters, allow passphrases, and block passwords found in breach lists; require a change only when compromise is suspected"
+  ],
+  "answer": 3,
+  "explanation": "Current guidance favors length, passphrases, and screening against known-breached passwords, with changes only after suspected compromise. Frequent forced changes push users toward predictable patterns such as Spring2027!."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Compare two password choices. Option 1: 8 random lowercase letters (26 possibilities per character). Option 2: 4 words chosen at random from a list of 7,776 words. Which has more possible combinations, and by roughly what factor?",
+  "choices": [
+   "Option 2, by a factor of about 17,500",
+   "They have about the same number of combinations",
+   "Option 1, by a factor of about 17,500",
+   "Option 2, by a factor of about 4"
+  ],
+  "answer": 0,
+  "explanation": "26⁸ ≈ 2.1 × 10¹¹, while 7,776⁴ ≈ 3.7 × 10¹⁵, so the passphrase has roughly 17,500 times as many possibilities. Counting only 4 words versus 8 letters ignores that each word is chosen from a far larger set."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A phone uses a 4-digit PIN (0000–9999) and erases itself after 5 wrong attempts. If a thief guesses 5 different PINs at random, what is the probability of unlocking the phone?",
+  "choices": [
+   "0.05%",
+   "0.5%",
+   "5%",
+   "50%"
+  ],
+  "answer": 0,
+  "explanation": "There are 10,000 possible PINs, and 5 distinct guesses succeed with probability 5/10,000 = 0.0005 = 0.05%. The lockout is what keeps this probability tiny."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Hackers steal usernames and passwords from a gaming site and then try them on bank websites. Which user habit best prevents this attack from reaching the user's bank account?",
+  "choices": [
+   "Logging out of the gaming site after every session",
+   "Using a password manager to create a different password for every site",
+   "Clearing the web browser's history every day",
+   "Changing the bank password to a longer version of the gaming password"
+  ],
+  "answer": 1,
+  "explanation": "Credential stuffing works only when passwords are reused; unique passwords per site make a stolen one useless elsewhere. A longer variant of the same password is still easy for attackers to guess."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which pattern of behavior most strongly suggests a possible malicious insider?",
+  "choices": [
+   "An engineer who was recently passed over for promotion starts downloading files from projects outside her role late at night",
+   "A new employee asks many questions about which shared folders hold the team's documents",
+   "A manager forwards a meeting invitation to several people on his team",
+   "A developer works late for a week before a product deadline, committing code to the usual repository"
+  ],
+  "answer": 0,
+  "explanation": "A grievance combined with unusual access outside one's role at odd hours is a recognized insider-threat pattern. Working late on one's own assigned work is normal behavior."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A new marketing employee asks for administrator rights on her laptop so that she can install fonts for a project. Which response best applies the principle of least privilege?",
+  "choices": [
+   "Give her permanent administrator rights, since fonts are not dangerous",
+   "Keep her as a standard user and have IT install the approved fonts or provide them through a software portal",
+   "Deny the request and tell her to finish the project without the fonts",
+   "Give her the shared IT administrator password, then change it after she is done"
+  ],
+  "answer": 1,
+  "explanation": "Least privilege gives users only the access their work needs; IT can supply the fonts without granting broad rights. Sharing an admin password also destroys accountability."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A bank requires employees who handle wire transfers to take two consecutive weeks of vacation each year, during which a coworker performs their duties. What is the main security purpose of this policy?",
+  "choices": [
+   "Employees who are well rested are less likely to click on phishing emails",
+   "It reduces the number of user accounts that must be reviewed each quarter",
+   "Ongoing fraud that depends on one person's constant attention is likely to surface while someone else does the work",
+   "It prevents any single employee from ever approving a wire transfer"
+  ],
+  "answer": 2,
+  "explanation": "Mandatory vacation is a detective control: a fraud scheme that needs constant concealment tends to be noticed by the substitute. It does not split approval authority, which is what separation of duties does."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "During a walk-through, an auditor sees sticky notes with passwords attached to several monitors in the billing office. Which policy most directly addresses this finding?",
+  "choices": [
+   "A visitor policy requiring escorts in the billing office at all times",
+   "An acceptable-use policy that limits personal web browsing",
+   "A data-backup policy requiring nightly copies of billing records",
+   "A clean-desk policy that prohibits leaving credentials or sensitive papers in view"
+  ],
+  "answer": 3,
+  "explanation": "A clean-desk policy keeps passwords and sensitive documents out of sight. Visitor escorts help, but employees, cleaners, and anyone on camera could still read the notes."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A data center installs a small room between two doors at its entrance. The inner door opens only after the outer door has closed and a single person's badge and PIN are verified. Which threat does this most directly address?",
+  "choices": [
+   "Power surges damaging equipment",
+   "Theft of data over the network",
+   "Fire spreading into the server area",
+   "Tailgating by unauthorized people"
+  ],
+  "answer": 3,
+  "explanation": "An access control vestibule (mantrap) lets only one verified person through at a time, which stops tailgating. It has no effect on network or environmental threats."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A company places concrete bollards in front of the glass lobby of its headquarters. Which threat do the bollards primarily address?",
+  "choices": [
+   "Attackers cutting the building's network cables",
+   "People tailgating through the lobby doors",
+   "A vehicle being driven into the building",
+   "Visitors photographing employees' screens"
+  ],
+  "answer": 2,
+  "explanation": "Bollards are physical barriers that stop vehicles from ramming entrances. They do not control people on foot or protect cables or screens."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A hospital pharmacy door can be opened either with a metal key shared by six pharmacists or with individual ID badges that are logged by a card reader. After medication goes missing, why is the badge system more useful to investigators?",
+  "choices": [
+   "Each badge entry is tied to a specific person and time, providing accountability",
+   "Badge systems cost less to maintain than metal locks",
+   "Badges are harder to lose than metal keys",
+   "Badge readers prevent the door from being propped open"
+  ],
+  "answer": 0,
+  "explanation": "Individual credentials with logs show who entered and when, which a shared key cannot do. Being harder to lose or cheaper does not help identify who took the medication."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school's chemistry storeroom uses a keypad lock with one 4-digit code that all eight science teachers know and that has not changed in three years. What is the most significant weakness?",
+  "choices": [
+   "Keypads cannot be used on doors that lead to storage rooms",
+   "There is no individual accountability, and former staff or anyone who has seen the code can still enter",
+   "The code allows only one teacher to enter at a time",
+   "Four-digit codes are too long for teachers to remember reliably"
+  ],
+  "answer": 1,
+  "explanation": "A shared, unchanged code cannot show who entered, and it stays valid for anyone who ever learned it, including people who have left. Individual credentials would fix both problems."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A software company often hosts visitors for meetings. Which set of practices best controls visitor access to the office?",
+  "choices": [
+   "Sign visitors in, issue badges that expire the same day, and require an employee escort",
+   "Ask visitors to write down their own arrival time when they leave",
+   "Let visitors walk in freely during business hours, since the front door is in public view",
+   "Give each frequent visitor a permanent employee badge to save time"
+  ],
+  "answer": 0,
+  "explanation": "Logging, short-lived visitor badges, and escorts let the company know who is inside and keep visitors out of restricted areas. Permanent employee badges give visitors far more access than they need."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A consultant's laptop containing client tax returns is stolen from her car. Which control, if already in place, would most reduce the impact of this theft?",
+  "choices": [
+   "A cable lock for use at her desk",
+   "A screen saver that starts after 10 minutes",
+   "Full-disk encryption with a strong passphrase",
+   "An antivirus program with daily updates"
+  ],
+  "answer": 2,
+  "explanation": "Encryption keeps the stolen files unreadable without the passphrase. A cable lock helps only at a desk, and antivirus does not protect data from someone holding the device."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company is choosing fire suppression for its server room. Its main goals are to protect people and to avoid damaging the electronic equipment. Which option best meets both goals?",
+  "choices": [
+   "No suppression system, relying on the city fire department instead",
+   "A clean-agent gaseous suppression system designed to be safe for occupied rooms",
+   "Portable water extinguishers placed next to each server rack",
+   "Standard water sprinklers that activate in the whole building at once"
+  ],
+  "answer": 1,
+  "explanation": "Clean-agent systems put out fires without leaving water or residue on electronics and are designed for occupied spaces. Water protects people but can destroy running equipment."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Brief power flickers keep rebooting a small company's servers, and storms sometimes cause hours-long outages. Which combination best protects availability?",
+  "choices": [
+   "A surge protector on each server, plus nightly tape backups",
+   "Moving every server to the same circuit as the office lights",
+   "A second internet connection from a different provider",
+   "An uninterruptible power supply (UPS) to cover short gaps, plus a backup generator for long outages"
+  ],
+  "answer": 3,
+  "explanation": "A UPS bridges brief interruptions instantly, and a generator supplies power during long outages. Surge protectors and backups do not keep servers running when power is lost."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company is ranking which group of employees is most at risk from business email compromise schemes that try to redirect payments. Which group should receive the most targeted training?",
+  "choices": [
+   "Accounts-payable staff who can change vendor bank details",
+   "Software developers who write internal tools",
+   "Front-desk staff who greet visitors",
+   "Warehouse staff who scan incoming shipments"
+  ],
+  "answer": 0,
+  "explanation": "Payment-redirection fraud succeeds only if the target can change where money goes, so accounts-payable staff are the most valuable targets. Other groups face phishing but cannot directly move payments."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An employee receives an email from a coworker's real company account: \"Here's the updated budget—please review by noon.\" The link opens a page with the company logo asking for her email password. The coworker is on vacation. Which clue most strongly indicates a phishing attempt?",
+  "choices": [
+   "The page shows the company logo, which only the IT department can use",
+   "Opening a shared document should not require re-entering credentials on a page outside the company's usual sign-in site",
+   "The email was sent from inside the company rather than from an outside domain",
+   "The message mentions a budget, which is a common topic in office email"
+  ],
+  "answer": 1,
+  "explanation": "A compromised internal account can send convincing messages, so the strongest red flag is a credential prompt on an unexpected page. Being sent internally does not make a message safe, and any page can copy a logo."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A city finds stickers with QR codes placed over the official codes on its parking meters. Scanning a sticker opens a payment site that looks like the city's and asks for card details. What is this?",
+  "choices": [
+   "A worm spreading between parking meters",
+   "A denial-of-service attack against the parking meters",
+   "Tailgating at the parking garage entrance",
+   "QR-code phishing that sends victims to a fake payment page"
+  ],
+  "answer": 3,
+  "explanation": "Malicious QR codes are a phishing delivery method: the victim cannot easily see the URL before visiting it. The meters themselves are not attacked or infected."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Despite regular training, about 5% of employees still click phishing links in simulations. Which strategy best reduces the harm from the clicks that will inevitably happen?",
+  "choices": [
+   "Block all external email that contains any links",
+   "Discipline every employee who clicks so that the click rate eventually reaches 0%",
+   "Make reporting suspicious messages one click and fast to act on, and require phishing-resistant MFA on accounts",
+   "Stop running simulations, since they cannot reach a 0% click rate"
+  ],
+  "answer": 2,
+  "explanation": "Assuming some clicks will occur, quick reporting lets defenders respond early, and strong MFA makes stolen passwords less useful. Punishment discourages reporting, and blocking all links would halt normal business."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An employee meaning to send a spreadsheet of client account numbers to her manager mistypes the address and sends it to an outside person with a similar name. How is this incident best classified?",
+  "choices": [
+   "An unintentional (negligent) insider incident",
+   "A malicious insider attack",
+   "A supply-chain compromise",
+   "An external phishing attack"
+  ],
+  "answer": 0,
+  "explanation": "An insider caused a data exposure by accident, with no intent to harm. There was no outside attacker and no deception involved."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An IT manager learns that a system administrator will be fired this afternoon for misconduct. When should the administrator's accounts and remote access be disabled?",
+  "choices": [
+   "At the end of the week, after the administrator has handed over all work",
+   "During the termination meeting, so access ends as the person is being notified",
+   "One month later, when the final paycheck is issued",
+   "Only after the administrator has returned the company laptop"
+  ],
+  "answer": 1,
+  "explanation": "A privileged user who is being fired could cause damage if access remains after learning the news, so access should be cut at the moment of notification. Waiting for handover or equipment return leaves a dangerous window."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A hospital grants access to patient records based on job title: nurses can view and update charts, billing staff can view insurance data, and receptionists can view appointments. Which access-control model is this?",
+  "choices": [
+   "Mandatory access control based on labels",
+   "Discretionary access control",
+   "Role-based access control",
+   "Rule-based access control by time of day"
+  ],
+  "answer": 2,
+  "explanation": "Permissions are attached to roles and users receive them by holding a role, which is role-based access control. In discretionary control, each record's owner decides who may access it."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A company is setting up the fingerprint reader for a vault that holds its encryption keys. Only five employees use the vault, and they are willing to retry a scan if needed. The reader offers three settings:\n\nSetting | False acceptance rate | False rejection rate\nLow     | 2%                    | 0.5%\nMedium  | 0.5%                  | 2%\nHigh    | 0.01%                 | 8%\n\nWhich setting is most appropriate?",
+  "choices": [
+   "Low, because a vault with only five users is unlikely to be targeted",
+   "Medium, because a balanced setting is always the best choice",
+   "Low, because it rejects the fewest legitimate users",
+   "High, because letting in the wrong person is the costliest error and retries are acceptable"
+  ],
+  "answer": 3,
+  "explanation": "For a high-value asset, false acceptance (admitting an impostor) is the dangerous error, so the lowest FAR is best; the higher false rejection rate only means occasional retries, which users accept. A balanced setting is not automatically right for every risk level."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Logs show that a payroll clerk's account logged in at an office workstation at 10:15 a.m. on Tuesday. Badge records show she did not enter the building on Tuesday, and she did not use the VPN that day. What should an analyst conclude?",
+  "choices": [
+   "She probably worked from home, so the login is expected",
+   "She must have tailgated into the building, so only a reminder about badges is needed",
+   "The badge system likely failed, so the login can be ignored",
+   "Someone else likely used her credentials at that workstation, so the account should be investigated as possibly compromised"
+  ],
+  "answer": 3,
+  "explanation": "An in-office login with no building entry and no remote session means the person at the keyboard was probably not her. Assuming a badge failure or tailgating without evidence could miss an account compromise."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A customer's phone shows an incoming call from her bank's real customer-service number. The caller says her card was used fraudulently and asks her to confirm her full card number and PIN. What should she do?",
+  "choices": [
+   "Ask the caller to prove identity by reading her home address aloud",
+   "Give the details, since the caller ID shows the bank's real number",
+   "Hang up and call the bank back using the number printed on her card",
+   "Give only the card number, since PINs are more sensitive"
+  ],
+  "answer": 2,
+  "explanation": "Caller ID can be spoofed, so a call that asks for secrets should be verified through a number the customer already trusts. Personal details like an address are easy for attackers to find."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A finance officer receives a phone call in what sounds exactly like the CFO's voice, urgently asking for an immediate $250,000 wire transfer. Which control best protects against this type of AI-generated voice fraud?",
+  "choices": [
+   "Train staff to listen carefully for unnatural pauses in a caller's voice",
+   "Require a second approver and a callback to a known number for any transfer above a set amount",
+   "Allow transfers only during business hours, when the CFO is in the office",
+   "Record all phone calls in the finance department for later review"
+  ],
+  "answer": 1,
+  "explanation": "A process control—independent verification plus dual approval—works no matter how convincing the voice is. Listening for flaws is unreliable as voice cloning improves, and recordings only help after the money is gone."
  }
 ]
