@@ -458,16 +458,16 @@
     "exam_type": "KANGAROO",
     "section": "math",
     "difficulty": 12,
-    "stem": "The positive divisors of a whole number N add up to 72, and the reciprocals of these divisors add up to 12/5. What is N?",
+    "stem": "Seven points are marked on a circle, and every two of them are joined by a straight chord. The points are placed so that no three chords pass through the same point inside the circle. Into how many regions do the chords divide the inside of the circle?",
     "choices": [
-      "30",
-      "32",
-      "36",
-      "40",
-      "48"
+      "57",
+      "63",
+      "64",
+      "72",
+      "128"
     ],
     "answer": 0,
-    "explanation": "The divisors pair up as d and N/d, so the sum of the reciprocals is (sum of the divisors) ÷ N. Hence 72 ÷ N = 12/5, so N = 30, and indeed 1 + 2 + 3 + 5 + 6 + 10 + 15 + 30 = 72."
+    "explanation": "Start with 1 region; each chord adds one region, plus one more for every chord it crosses. So the total is 1 + (number of chords) + (number of crossings), and since every 4 of the 7 points give exactly one crossing, this is 1 + 21 + 35 = 57."
   },
   {
     "exam_type": "KANGAROO",
@@ -579,16 +579,16 @@
     "exam_type": "KANGAROO",
     "section": "math",
     "difficulty": 12,
-    "stem": "The number N is written with 2026 digits, all of them 1 (so N = 111…1). What is the remainder when N is divided by 7?",
+    "stem": "A number has 2028 digits. Every two neighbouring digits, read from left to right, form a two-digit number that is divisible by 17 or by 23. The last digit of the number is 1. What is its first digit?",
     "choices": [
-      "1",
       "2",
       "3",
       "4",
-      "5"
+      "6",
+      "9"
     ],
     "answer": 4,
-    "explanation": "111 111 = 7 × 15 873 is divisible by 7, so every block of six 1s can be removed without changing the remainder. Since 2026 = 6 × 337 + 4, N leaves the same remainder as 1111 = 7 × 158 + 5, namely 5."
+    "explanation": "The two-digit multiples are 17, 34, 51, 68, 85, 23, 46, 69 and 92, and going backwards from 1 every digit has only one possible left neighbour: the number ends 4, 6, 8, 5, 1, and before that the block 4, 6, 9, 2, 3 repeats. So positions 2024, 2019, …, 9, 4 hold a 4, positions 3 and 2 hold 3 and 2, and position 1 holds 9."
   },
   {
     "exam_type": "KANGAROO",
