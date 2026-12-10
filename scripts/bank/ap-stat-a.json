@@ -61,7 +61,7 @@
  {
   "exam_type": "AP_STAT",
   "section": "mcq",
-  "difficulty": 2,
+  "difficulty": 3,
   "stem": "A horticulture class grew 40 bean plants with fertilizer A and 40 with fertilizer B. The boxplots show the heights, in centimeters, of the plants after four weeks. Which statement is supported by the boxplots?",
   "choices": [
    "The fertilizer B plants had a larger interquartile range of heights than the fertilizer A plants.",
@@ -373,7 +373,7 @@
  {
   "exam_type": "AP_STAT",
   "section": "mcq",
-  "difficulty": 2,
+  "difficulty": 3,
   "stem": "Each judge's raw score for a gymnastics routine is converted to a final score using final = 2(raw) + 10. The raw scores for one event have mean 15 and variance 9. What is the variance of the final scores?",
   "choices": [
    "18",
@@ -392,10 +392,10 @@
   "choices": [
    "It is likely approximately normal, because the sample of 300 students is large.",
    "It is likely skewed to the left, because the standard deviation is less than the mean.",
-   "It is likely skewed to the right, because no student can send fewer than 0 messages and 0 is only about 1.3 standard deviations below the mean.",
-   "It is likely symmetric, because the mean is greater than the standard deviation."
+   "It is likely symmetric, because the mean is greater than the standard deviation.",
+   "It is likely skewed to the right, because no student can send fewer than 0 messages and 0 is only about 1.3 standard deviations below the mean."
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "If the data were normal, about 10% of students would have negative counts, which is impossible; the values are bunched near 0 with a long right tail. A large sample size does not make the distribution of the data normal."
  },
  {
@@ -418,12 +418,12 @@
   "difficulty": 2,
   "stem": "The boxplot summarizes the lengths, in millimeters, of 60 beetles collected in a field survey. Which of the following CANNOT be determined from the boxplot?",
   "choices": [
+   "Whether the distribution of lengths has two distinct peaks",
    "The range of the lengths",
    "The approximate percent of beetles longer than 21 mm",
-   "The median length",
-   "Whether the distribution of lengths has two distinct peaks"
+   "The median length"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "A boxplot shows only the five-number summary (and outliers), so it hides features such as peaks, gaps, and clusters. The range, the median, and the fact that about 25% of values exceed Q3 = 21 mm can all be read from the plot.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 120\" width=\"380\" height=\"120\" font-family=\"sans-serif\"><line x1=\"65.2\" y1=\"41.0\" x2=\"132.2\" y2=\"41.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"239.4\" y1=\"41.0\" x2=\"346.6\" y2=\"41.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"65.2\" y1=\"33.0\" x2=\"65.2\" y2=\"49.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"346.6\" y1=\"33.0\" x2=\"346.6\" y2=\"49.0\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"132.2\" y=\"25.0\" width=\"107.2\" height=\"32\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"185.8\" y1=\"25.0\" x2=\"185.8\" y2=\"57.0\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"25\" y1=\"74\" x2=\"360\" y2=\"74\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"25.0\" y1=\"74\" x2=\"25.0\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><text x=\"25.0\" y=\"95\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"92.0\" y1=\"74\" x2=\"92.0\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><text x=\"92.0\" y=\"95\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"159.0\" y1=\"74\" x2=\"159.0\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><text x=\"159.0\" y=\"95\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"226.0\" y1=\"74\" x2=\"226.0\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><text x=\"226.0\" y=\"95\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"293.0\" y1=\"74\" x2=\"293.0\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><text x=\"293.0\" y=\"95\" font-size=\"13\" text-anchor=\"middle\">25</text><line x1=\"360.0\" y1=\"74\" x2=\"360.0\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><text x=\"360.0\" y=\"95\" font-size=\"13\" text-anchor=\"middle\">30</text><text x=\"192.5\" y=\"114\" font-size=\"14\" text-anchor=\"middle\">Beetle length (mm)</text></svg>"
  },
@@ -433,12 +433,12 @@
   "difficulty": 2,
   "stem": "A furniture store recorded the delivery time, in hours, for each of 64 orders last month. The histogram shows the results. Which conclusion is best supported by the histogram?",
   "choices": [
-   "The orders may come from two different groups, such as items in stock and items shipped from a warehouse, so a single mean does not describe a typical delivery time well.",
    "The distribution is approximately normal, so the mean and standard deviation give a complete summary.",
    "The distribution is skewed to the right, so the mean delivery time is much greater than the median delivery time.",
-   "Most deliveries took between 30 and 45 hours because that interval is at the center of the distribution."
+   "Most deliveries took between 30 and 45 hours because that interval is at the center of the distribution.",
+   "The orders may come from two different groups, such as items in stock and items shipped from a warehouse, so a single mean does not describe a typical delivery time well."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "The histogram is bimodal, with clusters near 20 hours and near 55 hours and very few orders in between, which suggests two subgroups. The center of the range actually contains the fewest orders.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" font-family=\"sans-serif\"><line x1=\"54\" y1=\"190.0\" x2=\"60\" y2=\"190.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"51\" y=\"195.0\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"54\" y1=\"146.2\" x2=\"60\" y2=\"146.2\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"146.2\" x2=\"365\" y2=\"146.2\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"51\" y=\"151.2\" font-size=\"13\" text-anchor=\"end\">3</text><line x1=\"54\" y1=\"102.5\" x2=\"60\" y2=\"102.5\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"102.5\" x2=\"365\" y2=\"102.5\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"51\" y=\"107.5\" font-size=\"13\" text-anchor=\"end\">6</text><line x1=\"54\" y1=\"58.8\" x2=\"60\" y2=\"58.8\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"58.8\" x2=\"365\" y2=\"58.8\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"51\" y=\"63.8\" font-size=\"13\" text-anchor=\"end\">9</text><line x1=\"54\" y1=\"15.0\" x2=\"60\" y2=\"15.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"15.0\" x2=\"365\" y2=\"15.0\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"51\" y=\"20.0\" font-size=\"13\" text-anchor=\"end\">12</text><rect x=\"60.0\" y=\"160.8\" width=\"25.4\" height=\"29.2\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"85.4\" y=\"102.5\" width=\"25.4\" height=\"87.5\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"110.8\" y=\"29.6\" width=\"25.4\" height=\"160.4\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"136.2\" y=\"73.3\" width=\"25.4\" height=\"116.7\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"161.7\" y=\"146.2\" width=\"25.4\" height=\"43.8\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"187.1\" y=\"175.4\" width=\"25.4\" height=\"14.6\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"212.5\" y=\"175.4\" width=\"25.4\" height=\"14.6\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"237.9\" y=\"146.2\" width=\"25.4\" height=\"43.8\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"263.3\" y=\"73.3\" width=\"25.4\" height=\"116.7\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"288.8\" y=\"15.0\" width=\"25.4\" height=\"175.0\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"314.2\" y=\"87.9\" width=\"25.4\" height=\"102.1\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><rect x=\"339.6\" y=\"160.8\" width=\"25.4\" height=\"29.2\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><line x1=\"60\" y1=\"190\" x2=\"60\" y2=\"10\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"190\" x2=\"365\" y2=\"190\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"190\" x2=\"60.0\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"60.0\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"85.4\" y1=\"190\" x2=\"85.4\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"85.4\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"110.8\" y1=\"190\" x2=\"110.8\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"110.8\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"136.2\" y1=\"190\" x2=\"136.2\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"136.2\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">25</text><line x1=\"161.7\" y1=\"190\" x2=\"161.7\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"161.7\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"187.1\" y1=\"190\" x2=\"187.1\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"187.1\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">35</text><line x1=\"212.5\" y1=\"190\" x2=\"212.5\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"212.5\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"237.9\" y1=\"190\" x2=\"237.9\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"237.9\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">45</text><line x1=\"263.3\" y1=\"190\" x2=\"263.3\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"263.3\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"288.8\" y1=\"190\" x2=\"288.8\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"288.8\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">55</text><line x1=\"314.2\" y1=\"190\" x2=\"314.2\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"314.2\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"339.6\" y1=\"190\" x2=\"339.6\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"339.6\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">65</text><line x1=\"365.0\" y1=\"190\" x2=\"365.0\" y2=\"196\" stroke=\"black\" stroke-width=\"2\"/><text x=\"365.0\" y=\"211\" font-size=\"13\" text-anchor=\"middle\">70</text><text x=\"212.5\" y=\"232\" font-size=\"14\" text-anchor=\"middle\">Delivery time (hours)</text><text x=\"16\" y=\"102.5\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 16 102.5)\">Frequency</text></svg>"
  },
@@ -448,12 +448,12 @@
   "difficulty": 3,
   "stem": "A data set contains the ages of 30 people at a workshop. The oldest person's age, 48, was incorrectly entered as 84. Consider these statements about the effect of the error.\n\nI. The range is 36 years greater than it should be.\nII. The mean is 1.2 years greater than it should be.\nIII. The median is unaffected.\n\nWhich statements are true?",
   "choices": [
+   "I, II, and III",
    "I only",
    "I and III only",
-   "I, II, and III",
    "II and III only"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "The maximum increases by 84 − 48 = 36, so the range increases by 36. The total increases by 36, so the mean increases by 36/30 = 1.2. The median depends only on the middle values, so it is unchanged."
  },
  {
@@ -521,10 +521,10 @@
   "choices": [
    "A histogram of the number of commuters choosing each mode",
    "A boxplot of the modes of transportation",
-   "A bar graph of the percent of commuters choosing each mode",
-   "A dotplot of the modes of transportation ordered from smallest to largest"
+   "A dotplot of the modes of transportation ordered from smallest to largest",
+   "A bar graph of the percent of commuters choosing each mode"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Mode of transportation is a categorical variable, so a bar graph (or pie chart) of counts or percents is appropriate. Histograms, boxplots, and ordered dotplots require a quantitative variable."
  },
  {
@@ -533,12 +533,12 @@
   "difficulty": 2,
   "stem": "Two high schools surveyed all of their seniors about post-graduation plans. At Northfield (420 seniors), 273 plan to attend a four-year college. At Riverside (180 seniors), 126 plan to attend a four-year college. Which statement is a correct comparison?",
   "choices": [
+   "A greater proportion of Riverside seniors plan to attend a four-year college (70% versus 65%).",
    "A greater proportion of Northfield seniors plan to attend a four-year college because 273 is greater than 126.",
    "The proportions are about the same because both schools surveyed all of their seniors.",
-   "A greater proportion of Northfield seniors plan to attend a four-year college (65% versus 30%).",
-   "A greater proportion of Riverside seniors plan to attend a four-year college (70% versus 65%)."
+   "A greater proportion of Northfield seniors plan to attend a four-year college (65% versus 30%)."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Because the schools are different sizes, compare relative frequencies: 273/420 = 0.65 and 126/180 = 0.70. Comparing raw counts favors the larger school."
  },
  {
@@ -547,12 +547,12 @@
   "difficulty": 1,
   "stem": "A company with 1,200 employees wants to select a simple random sample of 50 employees to complete a workplace-climate survey. Which method produces a simple random sample?",
   "choices": [
-   "Number the employees from 1 to 1,200, use a random number generator to select 50 different numbers, and survey the employees with those numbers.",
    "Randomly select 5 employees from each of the company's 10 departments.",
    "Randomly select one of the company's departments and survey all of its employees.",
-   "Survey the first 50 employees who arrive at work on a randomly chosen Monday."
+   "Survey the first 50 employees who arrive at work on a randomly chosen Monday.",
+   "Number the employees from 1 to 1,200, use a random number generator to select 50 different numbers, and survey the employees with those numbers."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "In a simple random sample, every possible group of 50 employees is equally likely to be chosen. Sampling within departments is stratified, so it rules out samples like 50 employees from one department."
  },
  {
@@ -561,12 +561,12 @@
   "difficulty": 2,
   "stem": "To estimate the proportion of students at a large high school who eat breakfast at home, the principal randomly selects 6 of the school's 48 homeroom classes and surveys every student in those 6 homerooms. What type of sample is this?",
   "choices": [
+   "A cluster sample",
    "A stratified random sample",
    "A simple random sample",
-   "A cluster sample",
    "A systematic random sample"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "The homerooms are clusters: a random sample of whole groups is chosen and every individual in the chosen groups is surveyed. In a stratified sample, a random sample would be taken from within every homeroom."
  },
  {
@@ -605,10 +605,10 @@
   "choices": [
    "The sample size of 412 is too small to estimate a proportion for a city.",
    "The question was not asked of every listener of the radio show.",
-   "Listeners chose whether to respond, and people with strong opinions, often negative ones, are more likely to call.",
-   "The callers were selected at random, so chance variation alone could cause the error."
+   "The callers were selected at random, so chance variation alone could cause the error.",
+   "Listeners chose whether to respond, and people with strong opinions, often negative ones, are more likely to call."
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "This is a voluntary response sample, which over-represents people with strong feelings. The issue is bias in who responds, not the sample size, and the callers were not randomly selected."
  },
  {
@@ -617,12 +617,12 @@
   "difficulty": 2,
   "stem": "A polling organization selected a random sample of telephone numbers from a list of landline phone numbers in a county to estimate the proportion of county adults who use a ride-sharing app at least once a month. Which source of bias is most likely to be present?",
   "choices": [
+   "Undercoverage, because adults without landlines, who tend to be younger, could not be selected",
    "Voluntary response bias, because the organization chose which numbers to call",
    "Response bias, because adults may not remember how often they use a ride-sharing app",
-   "Nonresponse bias, because a random sample was taken from the list",
-   "Undercoverage, because adults without landlines, who tend to be younger, could not be selected"
+   "Nonresponse bias, because a random sample was taken from the list"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Undercoverage occurs when part of the population is left out of the sampling frame. Adults without landlines are excluded and likely differ in ride-sharing use, so the estimate is probably too low."
  },
  {
@@ -631,12 +631,12 @@
   "difficulty": 2,
   "stem": "A university mailed a survey about campus parking to a random sample of 900 faculty members, and 198 completed surveys were returned. Of these, 71% said parking was inadequate. Which is the most important concern about using 71% to estimate the opinion of all faculty members?",
   "choices": [
-   "Nonresponse bias, because the 22% who returned the survey may differ in their opinions from those who did not",
    "Undercoverage, because the sample was chosen from a list of all faculty members",
    "Sampling variability, because a random sample of 900 is too small for a university",
-   "Voluntary response bias, because the university chose who received the survey"
+   "Voluntary response bias, because the university chose who received the survey",
+   "Nonresponse bias, because the 22% who returned the survey may differ in their opinions from those who did not"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Only 198/900 = 22% responded, and people who are frustrated with parking may be more motivated to reply. The sample was chosen randomly from the full faculty list, so undercoverage and voluntary response are not the main issues."
  },
  {
@@ -645,12 +645,12 @@
   "difficulty": 2,
   "stem": "A survey given to a random sample of town residents asked: \"Given the alarming increase in traffic accidents near Elm Street School, do you support installing a traffic light at the corner of Elm and 5th?\" Which statement best describes a problem with this survey?",
   "choices": [
+   "The wording of the question is likely to push respondents toward supporting the traffic light, which would overestimate support.",
    "The question is likely to cause undercoverage of residents who do not live near the school.",
    "The wording of the question is likely to push respondents to oppose the traffic light, which would underestimate support.",
-   "The wording of the question is likely to push respondents toward supporting the traffic light, which would overestimate support.",
    "There is no problem because the sample was randomly selected from town residents."
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Phrases such as \"alarming increase\" are leading and produce response bias in favor of the light. Random selection of respondents does not prevent bias caused by question wording."
  },
  {
@@ -689,10 +689,10 @@
   "choices": [
    "The brand of green tea, because different brands contain different amounts of tea leaves",
    "The rate of heart disease, because it was measured for each adult",
-   "Overall health consciousness, because people who choose green tea may also exercise more and eat healthier diets",
-   "The number of adults in the study, because a larger sample would show a different result"
+   "The number of adults in the study, because a larger sample would show a different result",
+   "Overall health consciousness, because people who choose green tea may also exercise more and eat healthier diets"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "A confounding variable is associated with both the explanatory variable (tea drinking) and the response (heart disease), so its effects cannot be separated from those of tea. Heart disease is the response variable, not a confounder."
  },
  {
@@ -715,12 +715,12 @@
   "difficulty": 1,
   "stem": "In an experiment comparing a new allergy medication with a placebo, which description indicates that the experiment is double-blind?",
   "choices": [
+   "Neither the participants nor the researchers who evaluate the participants' symptoms know which treatment each participant received.",
    "The participants do not know which treatment they received, but the evaluating researchers do.",
    "Participants were randomly assigned to treatments twice to make sure the groups were balanced.",
-   "Two different groups of participants received the placebo.",
-   "Neither the participants nor the researchers who evaluate the participants' symptoms know which treatment each participant received."
+   "Two different groups of participants received the placebo."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Double-blind means both the subjects and those who interact with them or measure the response are unaware of treatment assignments; if only the subjects are unaware, the experiment is single-blind."
  },
  {
@@ -729,12 +729,12 @@
   "difficulty": 1,
   "stem": "In a study of whether a new herbal supplement reduces headaches, volunteers are randomly assigned to take either the supplement or an identical-looking pill with no active ingredients. What is the main reason for giving the identical-looking pill to the second group?",
   "choices": [
-   "To provide a comparison group that accounts for the placebo effect, so any extra improvement can be attributed to the supplement",
    "To make sure the two groups contain the same number of volunteers",
    "To make the results generalizable to all adults who have headaches",
-   "To reduce the cost of the experiment by using fewer real supplements"
+   "To reduce the cost of the experiment by using fewer real supplements",
+   "To provide a comparison group that accounts for the placebo effect, so any extra improvement can be attributed to the supplement"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "People often improve simply because they believe they are being treated. A placebo group experiences the same expectations, so a difference between groups reflects the supplement itself."
  },
  {
@@ -743,12 +743,12 @@
   "difficulty": 2,
   "stem": "In a well-designed experiment, what is the primary purpose of randomly assigning experimental units to treatments?",
   "choices": [
-   "To make sure the experimental units are representative of a larger population, so that results can be generalized",
    "To create treatment groups that are roughly equivalent on all other variables, so that differences in the response can be attributed to the treatments",
+   "To make sure the experimental units are representative of a larger population, so that results can be generalized",
    "To eliminate all variability in the response variable",
    "To allow the researchers to choose which units receive the most promising treatment"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Random assignment balances the effects of other variables across groups, which supports cause-and-effect conclusions. Generalizing to a population requires random sampling, not random assignment."
  },
  {
@@ -759,10 +759,10 @@
   "choices": [
    "Owning a dog causes a lower resting heart rate among the city's registered voters.",
    "Owning a dog causes a lower resting heart rate, but only for the 500 adults in the sample.",
-   "Among the city's registered voters, dog ownership is associated with a lower mean resting heart rate, but it cannot be concluded that owning a dog causes a lower heart rate.",
-   "No conclusion can be made about the city's registered voters, because the adults were not randomly assigned to own dogs."
+   "No conclusion can be made about the city's registered voters, because the adults were not randomly assigned to own dogs.",
+   "Among the city's registered voters, dog ownership is associated with a lower mean resting heart rate, but it cannot be concluded that owning a dog causes a lower heart rate."
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Random sampling allows generalizing to the population that was sampled, but without random assignment the result shows only an association. Random assignment is needed for cause and effect, not for generalizing."
  },
  {
@@ -771,12 +771,12 @@
   "difficulty": 2,
   "stem": "A researcher will assign 30 volunteers to three diets, with 10 volunteers per diet. Which procedure is a valid way to do this using a completely randomized design?",
   "choices": [
+   "Write each volunteer's name on a slip of paper, mix the slips in a hat, and draw 10 slips for diet A, then 10 for diet B; the remaining 10 get diet C.",
    "Roll a die for each volunteer, assigning diet A for 1 or 2, diet B for 3 or 4, and diet C for 5 or 6.",
    "Assign the first 10 volunteers who sign up to diet A, the next 10 to diet B, and the last 10 to diet C.",
-   "Let each volunteer choose a diet, stopping enrollment in a diet once 10 volunteers have chosen it.",
-   "Write each volunteer's name on a slip of paper, mix the slips in a hat, and draw 10 slips for diet A, then 10 for diet B; the remaining 10 get diet C."
+   "Let each volunteer choose a diet, stopping enrollment in a diet once 10 volunteers have chosen it."
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Drawing names from a well-mixed hat randomly assigns exactly 10 volunteers to each diet. Rolling a die is random but does not guarantee 10 per diet, and sign-up order or self-selection is not random."
  },
  {
@@ -785,12 +785,12 @@
   "difficulty": 3,
   "stem": "A state agency wants to estimate the mean household water use in the state. Households in the dry southern region use much more water than households in the rainy northern region, and water use is fairly similar among households within each region. Why would a stratified random sample by region be preferred to a simple random sample of the same size?",
   "choices": [
-   "Because water use is similar within regions and different between regions, stratifying will give an estimate with less sampling variability.",
    "Because stratifying by region removes the bias that is always present in a simple random sample.",
    "Because a stratified sample by region is easier to collect when households are spread throughout the state.",
-   "Because stratifying guarantees that the sample mean will equal the true mean household water use."
+   "Because stratifying guarantees that the sample mean will equal the true mean household water use.",
+   "Because water use is similar within regions and different between regions, stratifying will give an estimate with less sampling variability."
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Stratification is most helpful when strata are internally homogeneous and differ from one another: the estimate combines precise within-region estimates and has less sampling variability. A simple random sample is not biased, and no method guarantees the true mean."
  },
  {
@@ -799,12 +799,12 @@
   "difficulty": 3,
   "stem": "A sportswear company wants to compare how fast the soles wear for two new running-shoe materials, X and Y. The amount of wear varies greatly from runner to runner because of differences in weight, stride, and weekly mileage. Forty runners are available. Which design is best?",
   "choices": [
-   "Randomly assign 20 runners to wear material X on both feet and the other 20 runners to wear material Y on both feet.",
    "Give each runner one shoe of each material, randomly decide which foot gets material X, and compare wear within each runner.",
+   "Randomly assign 20 runners to wear material X on both feet and the other 20 runners to wear material Y on both feet.",
    "Let each runner choose material X or Y for both feet, and compare the mean wear of the two groups.",
    "Give the 20 heaviest runners material X on both feet and the 20 lightest runners material Y on both feet."
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "A matched-pairs design compares both materials under the same runner's conditions, removing runner-to-runner variability from the comparison. Randomizing the foot balances any left/right differences; the two-group design is valid but less precise."
  },
  {
@@ -815,10 +815,10 @@
   "choices": [
    "The sample of students was not large enough to show a difference in GPA.",
    "The students were not a random sample of all college students in the country.",
-   "Students chose whether to visit, so more motivated students may be both more likely to visit and more likely to earn high GPAs.",
-   "GPA is a categorical variable, so means cannot be compared."
+   "GPA is a categorical variable, so means cannot be compared.",
+   "Students chose whether to visit, so more motivated students may be both more likely to visit and more likely to earn high GPAs."
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "This is an observational study with self-selected groups, so a variable such as motivation could be confounded with tutoring visits. A causal conclusion requires random assignment to visiting or not visiting."
  },
  {
@@ -827,27 +827,13 @@
   "difficulty": 3,
   "stem": "A school district tests two reading programs. The 24 fourth-grade classrooms in the district are randomly divided into two groups of 12, and all students in a classroom use the program assigned to that classroom. At the end of the year, each student takes a reading test. What are the experimental units, and how many are there?",
   "choices": [
+   "The 24 classrooms, because the treatments were assigned to classrooms",
    "The individual students, because each student took a reading test",
    "The 2 reading programs, because they are being compared",
-   "The 12 classrooms in each group, because each group received one program",
-   "The 24 classrooms, because the treatments were assigned to classrooms"
-  ],
-  "answer": 3,
-  "explanation": "Experimental units are the objects to which treatments are randomly assigned. Students in the same classroom all received the same assignment, so the classrooms are the units even though students are measured."
- },
- {
-  "exam_type": "AP_STAT",
-  "section": "mcq",
-  "difficulty": 2,
-  "stem": "Two students each took a simple random sample of 40 seniors from the same school and asked whether they have a part-time job. One student found 45% have jobs, and the other found 55%. What is the best explanation for the different results?",
-  "choices": [
-   "Sampling variability: different random samples from the same population naturally produce different sample proportions.",
-   "Bias: at least one of the students must have used a flawed sampling method.",
-   "Nonresponse: some seniors must have refused to answer one of the students.",
-   "Confounding: whether a senior has a job is related to other variables."
+   "The 12 classrooms in each group, because each group received one program"
   ],
   "answer": 0,
-  "explanation": "Even properly selected random samples vary from sample to sample; a 10-percentage-point difference is not surprising with samples of 40. Different results alone are not evidence of bias."
+  "explanation": "Experimental units are the objects to which treatments are randomly assigned. Students in the same classroom all received the same assignment, so the classrooms are the units even though students are measured."
  },
  {
   "exam_type": "AP_STAT",
@@ -856,27 +842,13 @@
   "stem": "In an experiment, 20 volunteers were randomly assigned to study a word list with background music or in silence; the silence group recalled a mean of 5 more words. To see whether this difference could be due to chance, researchers re-randomized the 20 recall scores into two groups 100 times, assuming the treatment has no effect, and recorded the difference in means (silence − music) each time. The dotplot shows the results. Which conclusion is most appropriate?",
   "choices": [
    "A difference of 5 or more occurred in 7 of 100 re-randomizations, so the result proves that silence improves recall.",
-   "A difference of 5 or more occurred in 7 of 100 re-randomizations, so the observed difference is somewhat unusual but could plausibly be due to chance assignment alone.",
    "A difference of 5 or more never occurred, so the observed difference cannot be due to chance.",
+   "A difference of 5 or more occurred in 7 of 100 re-randomizations, so the observed difference is somewhat unusual but could plausibly be due to chance assignment alone.",
    "Most simulated differences are near 0, so the observed difference of 5 is also likely to be 0."
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "The dots at 5, 6, and 7 total 4 + 2 + 1 = 7, so about 7% of random assignments produce a difference this large when music has no effect. That is not rare enough to rule out chance convincingly, and a simulation never proves an effect.",
   "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 243.0\" width=\"380\" height=\"243.0\" font-family=\"sans-serif\"><line x1=\"25\" y1=\"194.0\" x2=\"360\" y2=\"194.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"25.0\" y1=\"194.0\" x2=\"25.0\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"25.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">-7</text><line x1=\"47.3\" y1=\"194.0\" x2=\"47.3\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"47.3\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">-6</text><line x1=\"69.7\" y1=\"194.0\" x2=\"69.7\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"69.7\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">-5</text><line x1=\"92.0\" y1=\"194.0\" x2=\"92.0\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"92.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">-4</text><line x1=\"114.3\" y1=\"194.0\" x2=\"114.3\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"114.3\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">-3</text><line x1=\"136.7\" y1=\"194.0\" x2=\"136.7\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"136.7\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">-2</text><line x1=\"159.0\" y1=\"194.0\" x2=\"159.0\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"159.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">-1</text><line x1=\"181.3\" y1=\"194.0\" x2=\"181.3\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"181.3\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"203.7\" y1=\"194.0\" x2=\"203.7\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"203.7\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">1</text><line x1=\"226.0\" y1=\"194.0\" x2=\"226.0\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"226.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"248.3\" y1=\"194.0\" x2=\"248.3\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"248.3\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">3</text><line x1=\"270.7\" y1=\"194.0\" x2=\"270.7\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"270.7\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"293.0\" y1=\"194.0\" x2=\"293.0\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"293.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"315.3\" y1=\"194.0\" x2=\"315.3\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"315.3\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"337.7\" y1=\"194.0\" x2=\"337.7\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"337.7\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">7</text><line x1=\"360.0\" y1=\"194.0\" x2=\"360.0\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"360.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\">8</text><text x=\"192.5\" y=\"234.0\" font-size=\"14\" text-anchor=\"middle\">Simulated difference in means (silence − music)</text><circle cx=\"47.3\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"69.7\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"69.7\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"92.0\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"92.0\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"92.0\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"92.0\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"114.3\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"114.3\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"114.3\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"114.3\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"114.3\" cy=\"142.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"114.3\" cy=\"131.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"114.3\" cy=\"120.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"142.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"131.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"120.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"109.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"98.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.7\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"142.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"131.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"120.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"109.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"98.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"142.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"131.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"120.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"109.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"98.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"43.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"32.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"181.3\" cy=\"21.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"142.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"131.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"120.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"109.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"98.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"203.7\" cy=\"43.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"142.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"131.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"120.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"109.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"98.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"248.3\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"248.3\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"248.3\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"248.3\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"248.3\" cy=\"142.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"248.3\" cy=\"131.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"248.3\" cy=\"120.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"248.3\" cy=\"109.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"270.7\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"270.7\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"270.7\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"270.7\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"270.7\" cy=\"142.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"270.7\" cy=\"131.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"293.0\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"293.0\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"293.0\" cy=\"164.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"293.0\" cy=\"153.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"315.3\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"315.3\" cy=\"175.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"337.7\" cy=\"186.5\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
- },
- {
-  "exam_type": "AP_STAT",
-  "section": "mcq",
-  "difficulty": 1,
-  "stem": "A gardener randomly assigns 60 tomato seedlings to receive 1, 2, or 3 hours of supplemental light per day and records the weight of tomatoes produced by each plant. What are the explanatory and response variables?",
-  "choices": [
-   "Explanatory: weight of tomatoes produced; response: hours of supplemental light",
-   "Explanatory: the 60 tomato seedlings; response: weight of tomatoes produced",
-   "Explanatory: hours of supplemental light; response: weight of tomatoes produced",
-   "Explanatory: hours of supplemental light; response: the 60 tomato seedlings"
-  ],
-  "answer": 2,
-  "explanation": "The explanatory variable is the one the gardener manipulates (light), and the response variable is the outcome measured (tomato weight). The seedlings are the experimental units, not a variable."
  },
  {
   "exam_type": "AP_STAT",
@@ -931,11 +903,11 @@
   "stem": "What is the blocking variable in this study?",
   "choices": [
    "Type of reminder",
-   "Age group",
    "Percent of daily doses taken",
+   "Age group",
    "Length of the study"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Patients were first separated by age group, and random assignment was carried out separately within each age group, so age group is the blocking variable. The type of reminder is the treatment."
  },
  {
@@ -947,10 +919,10 @@
   "choices": [
    "Blocking by age makes it possible to generalize the results to all patients who take daily medication.",
    "Blocking by age replaces the need for random assignment of the reminders.",
-   "Age may be related to how consistently patients take medication, so blocking accounts for this source of variability and allows a more precise comparison of the reminders.",
-   "Blocking by age guarantees that the two treatment groups have the same mean percent of doses taken."
+   "Blocking by age guarantees that the two treatment groups have the same mean percent of doses taken.",
+   "Age may be related to how consistently patients take medication, so blocking accounts for this source of variability and allows a more precise comparison of the reminders."
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Blocking groups similar units so variation due to the blocking variable is separated from the treatment comparison. Random assignment is still needed within blocks, and generalization depends on how patients were selected."
  },
  {
@@ -960,12 +932,779 @@
   "passage": "A clinic studied whether a smartphone reminder app improves how consistently patients take a daily medication. One hundred twenty volunteer patients were split into two groups: 60 patients younger than 50 years and 60 patients aged 50 or older. Within each age group, 30 patients were randomly assigned to use the reminder app and 30 to receive a printed reminder sheet. After 8 weeks, the percent of daily doses each patient took was recorded from an electronic pill bottle. In both age groups, the app users took a higher mean percent of doses, and the difference was statistically significant.",
   "stem": "Which conclusion is best supported by the study?",
   "choices": [
+   "The app causes a higher percent of doses taken for patients like those in the study, but the results may not generalize to all patients because the patients were volunteers.",
    "The app causes a higher percent of doses taken for all patients who take daily medication, because the study used random assignment.",
    "The app is associated with a higher percent of doses taken, but causation cannot be concluded because the patients were volunteers.",
-   "No conclusion is possible, because the patients were not randomly assigned to age groups.",
-   "The app causes a higher percent of doses taken for patients like those in the study, but the results may not generalize to all patients because the patients were volunteers."
+   "No conclusion is possible, because the patients were not randomly assigned to age groups."
+  ],
+  "answer": 0,
+  "explanation": "Random assignment of reminders supports a cause-and-effect conclusion, while the lack of random sampling limits generalization to a larger population. Age group is a blocking variable and does not need to be randomly assigned."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "At a coffee shop, each customer pays with exactly one method. The probabilities for a randomly selected customer are: cash 0.12, debit card 0.35, credit card ?, mobile wallet 0.21. What is the probability that a randomly selected customer pays with a credit card or a mobile wallet?",
+  "choices": [
+   "0.32",
+   "0.47",
+   "0.53",
+   "0.88"
+  ],
+  "answer": 2,
+  "explanation": "The probabilities must sum to 1, so P(credit) = 1 − 0.12 − 0.35 − 0.21 = 0.32. The methods are mutually exclusive, so P(credit or mobile) = 0.32 + 0.21 = 0.53."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "At a high school, 40% of students take Spanish, 25% take an art class, and 10% take both Spanish and an art class. What is the probability that a randomly selected student takes Spanish or an art class (or both)?",
+  "choices": [
+   "0.10",
+   "0.45",
+   "0.55",
+   "0.65"
+  ],
+  "answer": 2,
+  "explanation": "By the general addition rule, P(S or A) = 0.40 + 0.25 − 0.10 = 0.55. Simply adding to get 0.65 counts the students who take both twice."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Events A and B satisfy P(A) = 0.3 and P(B) = 0.5, and A and B are mutually exclusive. Which statement must be true?",
+  "choices": [
+   "A and B are independent, because the occurrence of one does not overlap with the other.",
+   "A and B are independent, because P(A or B) = 0.8.",
+   "A and B are not independent, because P(A and B) = 0, which is not equal to P(A)·P(B) = 0.15.",
+   "Whether A and B are independent cannot be determined without knowing P(A and B)."
+  ],
+  "answer": 2,
+  "explanation": "Mutually exclusive events cannot occur together, so P(A and B) = 0; knowing A occurred makes P(B) = 0. Independence would require P(A and B) = 0.3(0.5) = 0.15, so events with positive probabilities cannot be both."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "passage": "A random sample of 400 adults in a city was asked about their preferred source of local news. The results, classified by age group, are shown in the table.\n\nAge group | Online | TV | Print | Total\n18–34 | 88 | 32 | 8 | 128\n35–54 | 70 | 58 | 16 | 144\n55+ | 34 | 68 | 26 | 128\nTotal | 192 | 158 | 50 | 400",
+  "stem": "If one adult is selected at random from the sample, what is the probability that the adult prefers TV?",
+  "choices": [
+   "0.250",
+   "0.395",
+   "0.480",
+   "0.653"
+  ],
+  "answer": 1,
+  "explanation": "158 of the 400 adults prefer TV, so the probability is 158/400 = 0.395. The value 0.480 is the probability of preferring online news."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A random sample of 400 adults in a city was asked about their preferred source of local news. The results, classified by age group, are shown in the table.\n\nAge group | Online | TV | Print | Total\n18–34 | 88 | 32 | 8 | 128\n35–54 | 70 | 58 | 16 | 144\n55+ | 34 | 68 | 26 | 128\nTotal | 192 | 158 | 50 | 400",
+  "stem": "Given that a randomly selected adult from the sample prefers print, what is the probability that the adult is in the 55+ age group?",
+  "choices": [
+   "0.065",
+   "0.125",
+   "0.203",
+   "0.520"
   ],
   "answer": 3,
-  "explanation": "Random assignment of reminders supports a cause-and-effect conclusion, while the lack of random sampling limits generalization to a larger population. Age group is a blocking variable and does not need to be randomly assigned."
+  "explanation": "Restrict attention to the 50 adults who prefer print; 26 of them are 55+, so the conditional probability is 26/50 = 0.52. The value 0.203 = 26/128 answers the reverse question, P(print | 55+)."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A random sample of 400 adults in a city was asked about their preferred source of local news. The results, classified by age group, are shown in the table.\n\nAge group | Online | TV | Print | Total\n18–34 | 88 | 32 | 8 | 128\n35–54 | 70 | 58 | 16 | 144\n55+ | 34 | 68 | 26 | 128\nTotal | 192 | 158 | 50 | 400",
+  "stem": "Based on the sample, are the events \"prefers online news\" and \"is 18–34 years old\" independent?",
+  "choices": [
+   "Yes, because the adults were selected at random.",
+   "No, because P(online and 18–34) = 0.22 is not equal to 0.",
+   "Yes, because P(18–34) = 128/400 = 0.32 is the same as P(55+) = 128/400 = 0.32.",
+   "No, because P(online | 18–34) = 88/128 ≈ 0.69, which is not equal to P(online) = 192/400 = 0.48."
+  ],
+  "answer": 3,
+  "explanation": "Events are independent when knowing one occurred does not change the probability of the other. Being 18–34 raises the probability of preferring online from 0.48 to about 0.69, so the events are not independent; a nonzero joint probability says nothing about independence."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A printing press works only if both its motor and its paper feeder are working. On a given day, the motor works with probability 0.95 and the paper feeder works with probability 0.90, independently of each other. What is the probability that the press works on a given day?",
+  "choices": [
+   "0.855",
+   "0.900",
+   "0.925",
+   "0.995"
+  ],
+  "answer": 0,
+  "explanation": "For independent events, P(both work) = 0.95 × 0.90 = 0.855. The value 0.995 is the probability that at least one of the two components works."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "At a regional airport, 15% of departing flights are delayed. Suppose delays of different flights are independent. A traveler has four separate flights this month. What is the probability that at least one of the four flights is delayed?",
+  "choices": [
+   "0.001",
+   "0.478",
+   "0.522",
+   "0.600"
+  ],
+  "answer": 1,
+  "explanation": "P(at least one delayed) = 1 − P(none delayed) = 1 − 0.85⁴ ≈ 0.478. Multiplying 4 × 0.15 = 0.6 overcounts outcomes in which more than one flight is delayed."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A screening test for a certain condition is used in a population in which 2% of people have the condition. The test is positive for 95% of people who have the condition and for 10% of people who do not have it. If a randomly selected person tests positive, what is the probability that the person has the condition?",
+  "choices": [
+   "0.019",
+   "0.117",
+   "0.162",
+   "0.950"
+  ],
+  "answer": 2,
+  "explanation": "P(positive) = 0.02(0.95) + 0.98(0.10) = 0.117, and P(condition | positive) = 0.019/0.117 ≈ 0.162. Because the condition is rare, most positives come from the large group without the condition, so the answer is far below 0.95."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Of the 200 members of a fitness club, 90 take yoga classes, 70 take spin classes, and 30 take both. A member who takes spin classes is selected at random. What is the probability that this member also takes yoga classes?",
+  "choices": [
+   "0.150",
+   "0.333",
+   "0.429",
+   "0.450"
+  ],
+  "answer": 2,
+  "explanation": "Given that the member takes spin, the sample space is the 70 spin members, 30 of whom take yoga: 30/70 ≈ 0.429. The value 0.333 = 30/90 is P(spin | yoga)."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A basketball player makes 35% of her three-point attempts. A student wants to use random digits to simulate one three-point attempt. Which assignment correctly simulates one attempt?",
+  "choices": [
+   "Read a two-digit number from 00 to 99; 00–34 represents a make and 35–99 represents a miss.",
+   "Read a single digit from 0 to 9; 0–3 represents a make and 4–9 represents a miss.",
+   "Read a two-digit number from 00 to 99; 00–35 represents a make and 36–99 represents a miss.",
+   "Roll a fair six-sided die; 1 or 2 represents a make and 3 to 6 represents a miss."
+  ],
+  "answer": 0,
+  "explanation": "The numbers 00–34 are 35 of the 100 equally likely two-digit numbers, giving exactly 0.35. The range 00–35 contains 36 numbers (0.36), digits 0–3 give 0.40, and a die gives 1/3."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A cereal brand puts one of 4 different toys, chosen at random, in each box. A student simulated the number of boxes a customer must buy to collect all 4 toys. The dotplot shows the results of 50 trials of the simulation. Based on the simulation, what is the estimated probability that a customer must buy 12 or more boxes to collect all 4 toys?",
+  "choices": [
+   "0.08",
+   "0.16",
+   "0.24",
+   "0.34"
+  ],
+  "answer": 2,
+  "explanation": "There are 4 + 3 + 2 + 1 + 1 + 1 = 12 trials with 12 or more boxes, so the estimate is 12/50 = 0.24. The value 0.16 counts only trials with more than 12 boxes, and 0.08 counts only trials with exactly 12.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 144.0\" width=\"380\" height=\"144.0\" font-family=\"sans-serif\"><line x1=\"25\" y1=\"95.0\" x2=\"360\" y2=\"95.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"25.0\" y1=\"95.0\" x2=\"25.0\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"25.0\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"58.5\" y1=\"95.0\" x2=\"58.5\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"58.5\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"92.0\" y1=\"95.0\" x2=\"92.0\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"92.0\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"125.5\" y1=\"95.0\" x2=\"125.5\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"125.5\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"159.0\" y1=\"95.0\" x2=\"159.0\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"159.0\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"192.5\" y1=\"95.0\" x2=\"192.5\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"192.5\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"226.0\" y1=\"95.0\" x2=\"226.0\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"226.0\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"259.5\" y1=\"95.0\" x2=\"259.5\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"259.5\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">14</text><line x1=\"293.0\" y1=\"95.0\" x2=\"293.0\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"293.0\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">16</text><line x1=\"326.5\" y1=\"95.0\" x2=\"326.5\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"326.5\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">18</text><line x1=\"360.0\" y1=\"95.0\" x2=\"360.0\" y2=\"101.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"360.0\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\">20</text><text x=\"192.5\" y=\"135.0\" font-size=\"14\" text-anchor=\"middle\">Boxes needed to collect all 4 toys</text><circle cx=\"92.0\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"108.8\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"108.8\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"125.5\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"125.5\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"125.5\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"125.5\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.2\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.2\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.2\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.2\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.2\" cy=\"43.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"142.2\" cy=\"32.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"43.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"32.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.0\" cy=\"21.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"43.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"32.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"175.8\" cy=\"21.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"192.5\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"192.5\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"192.5\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"192.5\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"192.5\" cy=\"43.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"192.5\" cy=\"32.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"209.3\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"209.3\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"209.3\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"209.3\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"209.3\" cy=\"43.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"226.0\" cy=\"54.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"242.8\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"242.8\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"242.8\" cy=\"65.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"259.5\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"259.5\" cy=\"76.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"276.2\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"309.8\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"343.2\" cy=\"87.5\" r=\"4.5\" fill=\"#0a1f44\"/></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A machine produces bolts, and the probability that a randomly selected bolt is defective is 0.02. Which statement correctly interprets this probability?",
+  "choices": [
+   "In every batch of 100 bolts, exactly 2 bolts will be defective.",
+   "If the last 50 bolts were not defective, the next bolt is more likely than 0.02 to be defective.",
+   "In the long run, about 2% of the bolts produced by the machine will be defective.",
+   "Of the next 50 bolts produced, exactly 1 will be defective."
+  ],
+  "answer": 2,
+  "explanation": "Probability describes the long-run relative frequency over many repetitions (the law of large numbers); it does not guarantee exact counts in any short run, and independent outcomes do not \"catch up.\""
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Let X be the number of cars owned by a randomly selected household in a suburb. The probability distribution of X is shown below, but one probability is missing.\n\nx: 0, 1, 2, 3, 4\nP(X = x): 0.08, 0.35, 0.40, ?, 0.05\n\nWhat is P(X ≥ 2)?",
+  "choices": [
+   "0.17",
+   "0.40",
+   "0.57",
+   "0.92"
+  ],
+  "answer": 2,
+  "explanation": "The missing probability is 1 − (0.08 + 0.35 + 0.40 + 0.05) = 0.12, so P(X ≥ 2) = 0.40 + 0.12 + 0.05 = 0.57. The value 0.92 is P(X ≥ 1)."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Let X be the number of returned items a clothing store receives in a randomly selected 10-minute period. The probability distribution of X is shown.\n\nx: 0, 1, 2, 3\nP(X = x): 0.50, 0.30, 0.15, 0.05\n\nWhat is the expected value of X?",
+  "choices": [
+   "0.25",
+   "0.75",
+   "1.00",
+   "1.50"
+  ],
+  "answer": 1,
+  "explanation": "E(X) = 0(0.50) + 1(0.30) + 2(0.15) + 3(0.05) = 0.75. The value 1.50 is the average of the possible values 0 to 3, which ignores their probabilities."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A bakery sells cakes with 1, 2, or 3 layers. For a randomly selected cake order, let X be the number of layers. P(X = 1) = 0.2, P(X = 2) = 0.5, and P(X = 3) = 0.3. What is the standard deviation of X?",
+  "choices": [
+   "0.49",
+   "0.70",
+   "0.82",
+   "2.10"
+  ],
+  "answer": 1,
+  "explanation": "μ = 1(0.2) + 2(0.5) + 3(0.3) = 2.1, and σ² = 0.2(1 − 2.1)² + 0.5(2 − 2.1)² + 0.3(3 − 2.1)² = 0.49, so σ = 0.70. The value 0.49 is the variance, not the standard deviation."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A school sells 500 raffle tickets for $5 each. One ticket will win $1,000, and two tickets will each win $250. Let X be the net gain (prize minus ticket cost) for a person who buys one ticket. What is E(X)?",
+  "choices": [
+   "−$5.00",
+   "−$2.00",
+   "$2.00",
+   "$3.00"
+  ],
+  "answer": 1,
+  "explanation": "E(prize) = (1000 + 250 + 250)/500 = $3.00, so E(net gain) = 3 − 5 = −$2.00. The value $3.00 forgets to subtract the ticket price."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An insurance company calculates that the expected profit on one of its one-year renter's insurance policies is $42. Which is the best interpretation of this value?",
+  "choices": [
+   "The company will make exactly $42 on each policy it sells.",
+   "Most policies will produce a profit of $42 for the company.",
+   "The company will lose money on a policy unless the policyholder pays exactly $42.",
+   "Over a large number of such policies, the company's average profit per policy will be about $42."
+  ],
+  "answer": 3,
+  "explanation": "An expected value is a long-run average over many repetitions. Individual policies may earn the full premium or lose a large amount, and $42 need not be a possible profit for any single policy."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The number of items X that a customer buys at a museum gift shop has mean 3.2 and standard deviation 1.1. Each customer also pays a flat $15 admission, and every item costs $8, so the customer's total spending is T = 15 + 8X dollars. What are the mean and standard deviation of T?",
+  "choices": [
+   "Mean $40.60; SD $8.80",
+   "Mean $40.60; SD $23.80",
+   "Mean $25.60; SD $8.80",
+   "Mean $40.60; SD $1.10"
+  ],
+  "answer": 0,
+  "explanation": "μ_T = 15 + 8(3.2) = $40.60 and σ_T = 8(1.1) = $8.80. Adding a constant shifts the mean but does not affect the standard deviation, so the $15 is not added to the SD."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Assembling a bookcase takes two independent steps. The time for step 1 has mean 12 minutes and standard deviation 3 minutes; the time for step 2 has mean 20 minutes and standard deviation 4 minutes. What is the standard deviation of the total assembly time?",
+  "choices": [
+   "1 minute",
+   "5 minutes",
+   "7 minutes",
+   "25 minutes"
+  ],
+  "answer": 1,
+  "explanation": "For independent random variables, variances add: σ² = 3² + 4² = 25, so σ = 5 minutes. Adding standard deviations directly gives 7, and 25 is the variance."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a bowling league, Priya's game score has standard deviation 6 points and Tom's has standard deviation 8 points. Their scores in a game are independent. Let D = Priya's score − Tom's score. What is the standard deviation of D?",
+  "choices": [
+   "2",
+   "5.29",
+   "10",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "For independent variables, Var(X − Y) = Var(X) + Var(Y) = 36 + 64 = 100, so SD = 10. Variances add even for a difference; subtracting them gives √28 ≈ 5.29."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Bags of flour filled by a machine have weights with mean 2.00 kg and standard deviation 0.05 kg, independently from bag to bag. A baker buys 4 bags. What is the standard deviation of the total weight of the 4 bags?",
+  "choices": [
+   "0.025 kg",
+   "0.05 kg",
+   "0.10 kg",
+   "0.20 kg"
+  ],
+  "answer": 2,
+  "explanation": "The total is X₁ + X₂ + X₃ + X₄, so its variance is 4(0.05)² = 0.01 and the SD is 0.10 kg. The value 0.20 kg would be the SD of 4X, the weight of one bag multiplied by 4, which treats the bags as identical rather than independent."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Jamal's bus ride to school takes a time that is approximately normal with mean 18 minutes and standard deviation 3 minutes, and his walk from the bus stop takes a time that is approximately normal with mean 7 minutes and standard deviation 2 minutes. The two times are independent. What is the probability that his total travel time is more than 30 minutes?",
+  "choices": [
+   "0.013",
+   "0.083",
+   "0.159",
+   "0.917"
+  ],
+  "answer": 1,
+  "explanation": "The total is normal with mean 18 + 7 = 25 and SD √(3² + 2²) = √13 ≈ 3.606, so P(T > 30) = P(z > 1.39) ≈ 0.083. Using SD = 3 + 2 = 5 gives 0.159."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a 400-meter race, Ava's time is approximately normal with mean 52 seconds and standard deviation 1.5 seconds, and Bea's time is approximately normal with mean 53 seconds and standard deviation 2.0 seconds. Their times are independent. What is the probability that Ava finishes faster than Bea?",
+  "choices": [
+   "0.345",
+   "0.500",
+   "0.655",
+   "0.977"
+  ],
+  "answer": 2,
+  "explanation": "Let D = Ava − Bea, with mean −1 and SD √(1.5² + 2²) = 2.5. Ava is faster when D < 0: P(z < 0.4) ≈ 0.655. Using SD = 2.0 − 1.5 = 0.5 gives 0.977, but variances add for differences."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A basketball player takes 20 free throws during a practice session, and X is the number she makes. Her coach notes that she makes a higher percentage of shots after she has warmed up and that she tends to miss again right after a miss. Which condition for X to have a binomial distribution is NOT met?",
+  "choices": [
+   "There must be a fixed number of trials.",
+   "The shots must be independent with the same probability of success on each shot.",
+   "Each trial must result in one of two outcomes.",
+   "The number of successes must be at least 10."
+  ],
+  "answer": 1,
+  "explanation": "The success probability changes as she warms up, and outcomes depend on the previous shot, so the shots are neither identically distributed nor independent. There are a fixed 20 two-outcome trials; \"at least 10 successes\" is not a binomial condition."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Twelve percent of the drivers who pass through a highway checkpoint are not wearing a seat belt. Assume drivers are independent. In a random sample of 10 drivers, what is the probability that exactly 2 are not wearing a seat belt?",
+  "choices": [
+   "0.005",
+   "0.014",
+   "0.233",
+   "0.891"
+  ],
+  "answer": 2,
+  "explanation": "P(X = 2) = C(10, 2)(0.12)²(0.88)⁸ ≈ 0.233. Leaving out the factor C(10, 2) = 45 gives the probability of only one particular order, 0.005."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Thirty percent of a nursery's tulip bulbs produce red flowers. A customer buys 15 bulbs, chosen at random from a very large bin. What is the probability that 6 or more of the bulbs produce red flowers?",
+  "choices": [
+   "0.131",
+   "0.147",
+   "0.278",
+   "0.722"
+  ],
+  "answer": 2,
+  "explanation": "P(X ≥ 6) = 1 − P(X ≤ 5) ≈ 1 − 0.722 = 0.278 for X ~ binomial(n = 15, p = 0.3). Computing 1 − P(X ≤ 6) = 0.131 gives P(X > 6), which leaves out X = 6."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A multiple-choice test has 80 questions, each with 4 choices. A student guesses randomly on every question. Let X be the number of correct answers. What are the mean and standard deviation of X?",
+  "choices": [
+   "Mean 20; SD 15.00",
+   "Mean 20; SD 4.47",
+   "Mean 20; SD 3.87",
+   "Mean 60; SD 3.87"
+  ],
+  "answer": 2,
+  "explanation": "X is binomial with n = 80 and p = 0.25, so μ = np = 20 and σ = √(np(1 − p)) = √15 ≈ 3.87. The value 15 is the variance, not the standard deviation."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A seed company states that 90% of its pepper seeds germinate. A gardener plants 20 randomly selected seeds. Assuming the company's claim is true and seeds germinate independently, what is the probability that at most 16 of the seeds germinate?",
+  "choices": [
+   "0.043",
+   "0.090",
+   "0.133",
+   "0.867"
+  ],
+  "answer": 2,
+  "explanation": "P(X ≤ 16) = binomcdf(n = 20, p = 0.9, x = 16) ≈ 0.133. The value 0.043 is P(X ≤ 15), which leaves out X = 16."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In which situation is it LEAST appropriate to model X with a binomial distribution?",
+  "choices": [
+   "A fair coin is tossed 30 times, and X is the number of heads.",
+   "A random sample of 50 voters is selected from a city of 200,000 voters, and X is the number who support a ballot measure.",
+   "A fair die is rolled 12 times, and X is the number of rolls that show a 1.",
+   "A class has 25 students, 10 of whom are left-handed; 8 students are selected at random without replacement, and X is the number who are left-handed."
+  ],
+  "answer": 3,
+  "explanation": "Sampling 8 of only 25 students without replacement changes the probability of left-handedness noticeably from draw to draw, so the trials are not close to independent (the sample is more than 10% of the population). Sampling 50 of 200,000 voters is well within the 10% condition."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An airline claims that 90% of its flights arrive on time. In a random sample of 25 of its flights, only 18 arrived on time. Assuming flights are independent, which statement gives the best reasoning about the airline's claim?",
+  "choices": [
+   "If the claim is true, the probability that 18 or fewer of 25 flights arrive on time is about 0.009, so this result gives some evidence that the on-time rate is less than 90%.",
+   "If the claim is true, the probability that exactly 18 of 25 flights arrive on time is about 0.007, so this result gives evidence that the on-time rate is less than 90%.",
+   "The sample on-time rate of 72% is within 20 percentage points of 90%, so the result is consistent with the claim.",
+   "If the claim is true, the probability that 18 or more of 25 flights arrive on time is about 0.998, so the result is consistent with the claim."
+  ],
+  "answer": 0,
+  "explanation": "To judge whether a result is unusual, find the probability of a result at least as extreme as the one observed, P(X ≤ 18), not the probability of exactly 18. That probability is small, so 18 on-time flights would be surprising if the 90% claim were true."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The probability histogram shows the distribution of a binomial random variable X with n = 10 trials. Which value is the probability of success, p?",
+  "choices": [
+   "0.2",
+   "0.3",
+   "0.5",
+   "0.7"
+  ],
+  "answer": 3,
+  "explanation": "The distribution peaks at X = 7 and is skewed to the left, which matches a mean of np = 10(0.7) = 7. A value of p = 0.3 would produce the mirror image, peaking at 3 and skewed to the right.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" font-family=\"sans-serif\"><line x1=\"62\" y1=\"190.0\" x2=\"365\" y2=\"190.0\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"190.0\" x2=\"62\" y2=\"190.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"195.0\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"131.7\" x2=\"365\" y2=\"131.7\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"131.7\" x2=\"62\" y2=\"131.7\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"136.7\" font-size=\"13\" text-anchor=\"end\">0.1</text><line x1=\"62\" y1=\"73.3\" x2=\"365\" y2=\"73.3\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"73.3\" x2=\"62\" y2=\"73.3\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"78.3\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"62\" y1=\"15.0\" x2=\"365\" y2=\"15.0\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"15.0\" x2=\"62\" y2=\"15.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"20.0\" font-size=\"13\" text-anchor=\"end\">0.3</text><rect x=\"65.0\" y=\"190.0\" width=\"21.5\" height=\"0.0\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"75.8\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">0</text><rect x=\"92.5\" y=\"189.9\" width=\"21.5\" height=\"0.1\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"103.3\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">1</text><rect x=\"120.1\" y=\"189.2\" width=\"21.5\" height=\"0.8\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"130.9\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">2</text><rect x=\"147.6\" y=\"184.7\" width=\"21.5\" height=\"5.3\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"158.4\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">3</text><rect x=\"175.2\" y=\"168.6\" width=\"21.5\" height=\"21.4\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"186.0\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">4</text><rect x=\"202.7\" y=\"130.0\" width=\"21.5\" height=\"60.0\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"213.5\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">5</text><rect x=\"230.3\" y=\"73.3\" width=\"21.5\" height=\"116.7\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"241.0\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">6</text><rect x=\"257.8\" y=\"34.4\" width=\"21.5\" height=\"155.6\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"268.6\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">7</text><rect x=\"285.4\" y=\"53.8\" width=\"21.5\" height=\"136.2\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"296.1\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">8</text><rect x=\"312.9\" y=\"119.4\" width=\"21.5\" height=\"70.6\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"323.7\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">9</text><rect x=\"340.5\" y=\"173.5\" width=\"21.5\" height=\"16.5\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"351.2\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"62\" y1=\"190\" x2=\"365\" y2=\"190\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"62\" y1=\"190\" x2=\"62\" y2=\"10\" stroke=\"black\" stroke-width=\"2\"/><text x=\"213.5\" y=\"232\" font-size=\"14\" text-anchor=\"middle\">Number of successes, X</text><text x=\"15\" y=\"102.5\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 15 102.5)\">Probability</text></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a large county, 62% of adults have a library card. Consider the sampling distribution of the sample proportion p̂ of adults with a library card for random samples of 150 adults. What are the mean and standard deviation of this sampling distribution?",
+  "choices": [
+   "Mean 0.62; SD 0.485",
+   "Mean 0.62; SD 0.040",
+   "Mean 93; SD 5.945",
+   "Mean 0.62; SD 0.0016"
+  ],
+  "answer": 1,
+  "explanation": "The mean of p̂ is p = 0.62, and its SD is √(p(1 − p)/n) = √(0.62 · 0.38/150) ≈ 0.040. The value 93 with SD 5.94 describes the count of successes, not the proportion."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The amount of time customers spend in a hardware store has a standard deviation of 18 minutes. For random samples of 36 customers, what is the standard deviation of the sampling distribution of the sample mean time?",
+  "choices": [
+   "0.5 minute",
+   "3 minutes",
+   "18 minutes",
+   "108 minutes"
+  ],
+  "answer": 1,
+  "explanation": "The standard deviation of x̄ is σ/√n = 18/√36 = 3 minutes. Dividing by n instead of √n gives 0.5, and 18 is the SD of individual times."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "For which of the following population proportions p and sample sizes n is the sampling distribution of the sample proportion approximately normal according to the Large Counts condition?",
+  "choices": [
+   "n = 40, p = 0.20",
+   "n = 60, p = 0.15",
+   "n = 80, p = 0.85",
+   "n = 500, p = 0.01"
+  ],
+  "answer": 2,
+  "explanation": "The Large Counts condition requires np ≥ 10 and n(1 − p) ≥ 10. For n = 80 and p = 0.85, np = 68 and n(1 − p) = 12; the others give expected counts of 8, 9, and 5, respectively."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The amounts spent by customers at a convenience store are strongly skewed to the right, with mean $38 and standard deviation $22. A random sample of 50 receipts is selected. Which is closest to the probability that the sample mean amount is greater than $42?",
+  "choices": [
+   "0.099",
+   "0.428",
+   "0.572",
+   "0.901"
+  ],
+  "answer": 0,
+  "explanation": "Because n = 50 is large, the central limit theorem says x̄ is approximately normal with mean 38 and SD 22/√50 ≈ 3.11, so P(x̄ > 42) = P(z > 1.29) ≈ 0.099. Using SD = 22 finds the probability for a single receipt."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "For random samples of 25 students, the standard deviation of the sampling distribution of the sample mean SAT math score is 20 points. If the sample size is increased to 100 students, what will the standard deviation of the sampling distribution of the sample mean be?",
+  "choices": [
+   "5 points",
+   "10 points",
+   "20 points",
+   "40 points"
+  ],
+  "answer": 1,
+  "explanation": "The SD of x̄ is σ/√n, so multiplying n by 4 divides the SD by √4 = 2, giving 10 points. Dividing by 4 instead of 2 gives 5."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Three different statistics, A, B, and C, are proposed for estimating a population parameter whose value is 50. The dotplots show simulated sampling distributions of each statistic from many random samples of the same size. Which statistic is the best estimator of the parameter?",
+  "choices": [
+   "Statistic B, because it has the least variability of the three statistics",
+   "Statistic A, because its sampling distribution has the widest range, so it is most likely to include 50",
+   "Statistic C, because it is unbiased and has less variability than statistic A",
+   "Statistic B, because all of its values are greater than 50"
+  ],
+  "answer": 2,
+  "explanation": "Statistics A and C are both centered at 50 (unbiased), and C varies less, so its estimates tend to be closer to 50. Statistic B has low variability but is centered near 55, so it is biased.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 265.5\" width=\"380\" height=\"265.5\" font-family=\"sans-serif\"><text x=\"30\" y=\"24\" font-size=\"14\" font-weight=\"bold\">A</text><line x1=\"30\" y1=\"67.5\" x2=\"360\" y2=\"67.5\" stroke=\"grey\" stroke-width=\"2\"/><circle cx=\"53.6\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"88.9\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"112.5\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"124.3\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"136.1\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"147.9\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.6\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.6\" cy=\"50.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"171.4\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"183.2\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"195.0\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"195.0\" cy=\"50.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"195.0\" cy=\"40.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"206.8\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"218.6\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"230.4\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"230.4\" cy=\"50.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"242.1\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"253.9\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"265.7\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"277.5\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"301.1\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"336.4\" cy=\"61.0\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"30\" y=\"85.5\" font-size=\"14\" font-weight=\"bold\">B</text><line x1=\"30\" y1=\"139.5\" x2=\"360\" y2=\"139.5\" stroke=\"grey\" stroke-width=\"2\"/><circle cx=\"206.8\" cy=\"133.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"218.6\" cy=\"133.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"230.4\" cy=\"133.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"230.4\" cy=\"122.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"242.1\" cy=\"133.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"242.1\" cy=\"122.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"242.1\" cy=\"112.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"253.9\" cy=\"133.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"253.9\" cy=\"122.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"253.9\" cy=\"112.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"253.9\" cy=\"101.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"265.7\" cy=\"133.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"265.7\" cy=\"122.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"265.7\" cy=\"112.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"277.5\" cy=\"133.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"277.5\" cy=\"122.5\" r=\"4.5\" fill=\"#0a1f44\"/><text x=\"30\" y=\"157.5\" font-size=\"14\" font-weight=\"bold\">C</text><line x1=\"30\" y1=\"211.5\" x2=\"360\" y2=\"211.5\" stroke=\"grey\" stroke-width=\"2\"/><circle cx=\"136.1\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"147.9\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"159.6\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"171.4\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"171.4\" cy=\"194.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"183.2\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"183.2\" cy=\"194.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"183.2\" cy=\"184.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"195.0\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"195.0\" cy=\"194.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"195.0\" cy=\"184.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"195.0\" cy=\"173.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"206.8\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"206.8\" cy=\"194.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"206.8\" cy=\"184.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"218.6\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"218.6\" cy=\"194.5\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"230.4\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"242.1\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><circle cx=\"253.9\" cy=\"205.0\" r=\"4.5\" fill=\"#0a1f44\"/><line x1=\"30\" y1=\"217.5\" x2=\"360\" y2=\"217.5\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"217.5\" x2=\"30.0\" y2=\"223.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"30.0\" y=\"238.5\" font-size=\"13\" text-anchor=\"middle\">36</text><line x1=\"77.1\" y1=\"217.5\" x2=\"77.1\" y2=\"223.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"77.1\" y=\"238.5\" font-size=\"13\" text-anchor=\"middle\">40</text><line x1=\"124.3\" y1=\"217.5\" x2=\"124.3\" y2=\"223.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"124.3\" y=\"238.5\" font-size=\"13\" text-anchor=\"middle\">44</text><line x1=\"171.4\" y1=\"217.5\" x2=\"171.4\" y2=\"223.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"171.4\" y=\"238.5\" font-size=\"13\" text-anchor=\"middle\">48</text><line x1=\"218.6\" y1=\"217.5\" x2=\"218.6\" y2=\"223.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"218.6\" y=\"238.5\" font-size=\"13\" text-anchor=\"middle\">52</text><line x1=\"265.7\" y1=\"217.5\" x2=\"265.7\" y2=\"223.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"265.7\" y=\"238.5\" font-size=\"13\" text-anchor=\"middle\">56</text><line x1=\"312.9\" y1=\"217.5\" x2=\"312.9\" y2=\"223.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"312.9\" y=\"238.5\" font-size=\"13\" text-anchor=\"middle\">60</text><line x1=\"360.0\" y1=\"217.5\" x2=\"360.0\" y2=\"223.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"360.0\" y=\"238.5\" font-size=\"13\" text-anchor=\"middle\">64</text><text x=\"195.0\" y=\"257.5\" font-size=\"14\" text-anchor=\"middle\">Value of statistic</text></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A polling firm selected a random sample of 1,000 registered voters in a state and found that 46% approve of the governor's performance. Which statement is correct?",
+  "choices": [
+   "46% is a parameter, because it describes the approval of registered voters.",
+   "46% is a parameter, because the sample was selected at random.",
+   "46% is a statistic that equals the proportion of all registered voters in the state who approve.",
+   "46% is a statistic that estimates the proportion of all registered voters in the state who approve."
+  ],
+  "answer": 3,
+  "explanation": "A statistic describes a sample, and a parameter describes the population. The sample proportion 0.46 estimates the unknown population proportion; it is unlikely to equal it exactly."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The heights of trees in a large forest have a strongly right-skewed distribution. An ecologist selects one random sample of trees and makes a histogram of their heights. If she had instead selected a much larger random sample, what would be expected of the histogram of the sample heights?",
+  "choices": [
+   "It would look more like the right-skewed population distribution.",
+   "It would look more like a normal distribution, because of the central limit theorem.",
+   "It would be more nearly symmetric, because large samples remove skewness.",
+   "It would have a larger standard deviation, because more trees are measured."
+  ],
+  "answer": 0,
+  "explanation": "A histogram of one sample's data estimates the population distribution, so larger samples resemble the skewed population more closely. The central limit theorem applies to the sampling distribution of the sample mean, not to the data in one sample."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a large school district, 45% of students participate in an extracurricular activity. A random sample of 300 students is selected. Using a normal approximation, which is closest to the probability that fewer than 40% of the sampled students participate in an extracurricular activity?",
+  "choices": [
+   "0.041",
+   "0.082",
+   "0.460",
+   "0.959"
+  ],
+  "answer": 0,
+  "explanation": "The Large Counts condition holds (135 and 165 are at least 10). σ_p̂ = √(0.45 · 0.55/300) ≈ 0.0287, so z = (0.40 − 0.45)/0.0287 ≈ -1.74 and P(p̂ < 0.40) ≈ 0.041. Doubling this probability treats the question as two-sided."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The weights of large eggs from a farm are approximately normal with mean 58 grams and standard deviation 4 grams. A carton of 6 eggs can be treated as a random sample. What is the probability that the mean weight of the 6 eggs is greater than 60 grams?",
+  "choices": [
+   "0.001",
+   "0.110",
+   "0.309",
+   "0.890"
+  ],
+  "answer": 1,
+  "explanation": "Because the population is normal, x̄ is normal with mean 58 and SD 4/√6 ≈ 1.633 even for n = 6, so P(x̄ > 60) = P(z > 1.22) ≈ 0.110. The value 0.309 is the probability for a single egg."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A shuttle arrives at a hotel every 12 minutes, so a guest's waiting time is uniformly distributed between 0 and 12 minutes, as shown by the density curve. What is the probability that a randomly arriving guest waits between 3 and 8 minutes?",
+  "choices": [
+   "0.083",
+   "0.417",
+   "0.500",
+   "0.667"
+  ],
+  "answer": 1,
+  "explanation": "The probability is the area under the density curve between 3 and 8: (8 − 3)(1/12) = 5/12 ≈ 0.417. The value 0.667 = 8/12 is the probability of waiting less than 8 minutes.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\" font-family=\"sans-serif\"><rect x=\"149.8\" y=\"70\" width=\"119.6\" height=\"80\" fill=\"#f2c4cf\"/><polyline fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\" points=\"78.0,150 78.0,70 365.0,70 365.0,150\"/><line x1=\"78\" y1=\"150\" x2=\"78\" y2=\"30\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"72\" y1=\"70\" x2=\"78\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><text x=\"69\" y=\"75\" font-size=\"13\" text-anchor=\"end\">1/12</text><text x=\"69\" y=\"155\" font-size=\"13\" text-anchor=\"end\">0</text><text x=\"18\" y=\"90.0\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 18 90.0)\">Density</text><line x1=\"78\" y1=\"150\" x2=\"365\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"78.0\" y1=\"150\" x2=\"78.0\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"78.0\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"101.9\" y1=\"150\" x2=\"101.9\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"101.9\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">1</text><line x1=\"125.8\" y1=\"150\" x2=\"125.8\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"125.8\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"149.8\" y1=\"150\" x2=\"149.8\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"149.8\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">3</text><line x1=\"173.7\" y1=\"150\" x2=\"173.7\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"173.7\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"197.6\" y1=\"150\" x2=\"197.6\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"197.6\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"221.5\" y1=\"150\" x2=\"221.5\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"221.5\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"245.4\" y1=\"150\" x2=\"245.4\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"245.4\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">7</text><line x1=\"269.3\" y1=\"150\" x2=\"269.3\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"269.3\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"293.2\" y1=\"150\" x2=\"293.2\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"293.2\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">9</text><line x1=\"317.2\" y1=\"150\" x2=\"317.2\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"317.2\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"341.1\" y1=\"150\" x2=\"341.1\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"341.1\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">11</text><line x1=\"365.0\" y1=\"150\" x2=\"365.0\" y2=\"156\" stroke=\"black\" stroke-width=\"2\"/><text x=\"365.0\" y=\"171\" font-size=\"13\" text-anchor=\"middle\">12</text><text x=\"221.5\" y=\"190\" font-size=\"14\" text-anchor=\"middle\">Waiting time (minutes)</text><text x=\"209.5\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\">?</text></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A smoke alarm system has two sensors that fail independently, each with probability 0.10 during a year. Given that at least one sensor failed during a particular year, what is the probability that both sensors failed?",
+  "choices": [
+   "0.010",
+   "0.053",
+   "0.100",
+   "0.190"
+  ],
+  "answer": 1,
+  "explanation": "P(at least one fails) = 1 − 0.9² = 0.19 and P(both fail) = 0.1² = 0.01, so P(both | at least one) = 0.01/0.19 ≈ 0.053. The value 0.010 is the unconditional probability that both fail."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "passage": "A phone-repair kiosk keeps records of the number of screen repairs it is asked to do each hour. Let X be the number of screen repairs requested in a randomly selected hour. The probability distribution of X is shown.\n\nx: 0, 1, 2, 3, 4\nP(X = x): 0.10, 0.25, 0.35, 0.20, 0.10",
+  "stem": "What is the probability that 3 or more screen repairs are requested in a randomly selected hour?",
+  "choices": [
+   "0.20",
+   "0.30",
+   "0.65",
+   "0.70"
+  ],
+  "answer": 1,
+  "explanation": "P(X ≥ 3) = P(X = 3) + P(X = 4) = 0.20 + 0.10 = 0.30. The value 0.65 is P(X ≥ 2)."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "passage": "A phone-repair kiosk keeps records of the number of screen repairs it is asked to do each hour. Let X be the number of screen repairs requested in a randomly selected hour. The probability distribution of X is shown.\n\nx: 0, 1, 2, 3, 4\nP(X = x): 0.10, 0.25, 0.35, 0.20, 0.10",
+  "stem": "What is the expected number of screen repairs requested per hour?",
+  "choices": [
+   "0.20",
+   "0.39",
+   "1.95",
+   "2.00"
+  ],
+  "answer": 2,
+  "explanation": "E(X) = 0(0.10) + 1(0.25) + 2(0.35) + 3(0.20) + 4(0.10) = 1.95. The value 2.00 is the most likely value (and the median), not the mean."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "passage": "A phone-repair kiosk keeps records of the number of screen repairs it is asked to do each hour. Let X be the number of screen repairs requested in a randomly selected hour. The probability distribution of X is shown.\n\nx: 0, 1, 2, 3, 4\nP(X = x): 0.10, 0.25, 0.35, 0.20, 0.10",
+  "stem": "The kiosk earns $45 in profit for each screen repair and pays a technician $20 per hour regardless of the number of repairs. The kiosk's net profit for an hour is Y = 45X − 20. What is the standard deviation of Y?",
+  "choices": [
+   "$1.12",
+   "$30.26",
+   "$50.26",
+   "$56.14"
+  ],
+  "answer": 2,
+  "explanation": "Var(X) = Σ(x − 1.95)²P(x) ≈ 1.2475, so σ_X ≈ 1.117 and σ_Y = 45σ_X ≈ $50.26. Subtracting the fixed $20 shifts profits but does not change their spread."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The probability histogram shows the distribution of X, the number of goals a youth soccer team scores in a randomly selected game. What is P(X > 2)?",
+  "choices": [
+   "0.15",
+   "0.30",
+   "0.45",
+   "0.55"
+  ],
+  "answer": 1,
+  "explanation": "P(X > 2) = P(X = 3) + P(X = 4) + P(X = 5) = 0.15 + 0.10 + 0.05 = 0.30. The value 0.55 is P(X ≥ 2), which incorrectly includes X = 2.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" font-family=\"sans-serif\"><line x1=\"62\" y1=\"190.0\" x2=\"365\" y2=\"190.0\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"190.0\" x2=\"62\" y2=\"190.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"195.0\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"160.8\" x2=\"365\" y2=\"160.8\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"160.8\" x2=\"62\" y2=\"160.8\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"165.8\" font-size=\"13\" text-anchor=\"end\">0.05</text><line x1=\"62\" y1=\"131.7\" x2=\"365\" y2=\"131.7\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"131.7\" x2=\"62\" y2=\"131.7\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"136.7\" font-size=\"13\" text-anchor=\"end\">0.1</text><line x1=\"62\" y1=\"102.5\" x2=\"365\" y2=\"102.5\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"102.5\" x2=\"62\" y2=\"102.5\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"107.5\" font-size=\"13\" text-anchor=\"end\">0.15</text><line x1=\"62\" y1=\"73.3\" x2=\"365\" y2=\"73.3\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"73.3\" x2=\"62\" y2=\"73.3\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"78.3\" font-size=\"13\" text-anchor=\"end\">0.2</text><line x1=\"62\" y1=\"44.2\" x2=\"365\" y2=\"44.2\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"44.2\" x2=\"62\" y2=\"44.2\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"49.2\" font-size=\"13\" text-anchor=\"end\">0.25</text><line x1=\"62\" y1=\"15.0\" x2=\"365\" y2=\"15.0\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"56\" y1=\"15.0\" x2=\"62\" y2=\"15.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"53\" y=\"20.0\" font-size=\"13\" text-anchor=\"end\">0.3</text><rect x=\"65.0\" y=\"102.5\" width=\"44.5\" height=\"87.5\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"87.2\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">0</text><rect x=\"115.5\" y=\"15.0\" width=\"44.5\" height=\"175.0\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"137.8\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">1</text><rect x=\"166.0\" y=\"44.2\" width=\"44.5\" height=\"145.8\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"188.2\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">2</text><rect x=\"216.5\" y=\"102.5\" width=\"44.5\" height=\"87.5\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"238.8\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">3</text><rect x=\"267.0\" y=\"131.7\" width=\"44.5\" height=\"58.3\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"289.2\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">4</text><rect x=\"317.5\" y=\"160.8\" width=\"44.5\" height=\"29.2\" fill=\"#c9d3e6\" stroke=\"#0a1f44\" stroke-width=\"2\"/><text x=\"339.8\" y=\"210\" font-size=\"13\" text-anchor=\"middle\">5</text><line x1=\"62\" y1=\"190\" x2=\"365\" y2=\"190\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"62\" y1=\"190\" x2=\"62\" y2=\"10\" stroke=\"black\" stroke-width=\"2\"/><text x=\"213.5\" y=\"232\" font-size=\"14\" text-anchor=\"middle\">Number of goals, X</text><text x=\"15\" y=\"102.5\" font-size=\"14\" text-anchor=\"middle\" transform=\"rotate(-90 15 102.5)\">Probability</text></svg>"
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A drawer contains 12 batteries, 3 of which are dead. Two batteries are selected at random without replacement. What is the probability that at least one of the selected batteries is dead?",
+  "choices": [
+   "0.045",
+   "0.438",
+   "0.455",
+   "0.500"
+  ],
+  "answer": 2,
+  "explanation": "P(neither is dead) = (9/12)(8/11) = 6/11, so P(at least one dead) = 1 − 6/11 ≈ 0.455. Using (9/12)² ≈ 0.5625 treats the draws as if made with replacement."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a certain city, 40% of households own a bicycle, 50% own a car, and 20% own both a bicycle and a car. For a randomly selected household, are the events \"owns a bicycle\" and \"owns a car\" independent?",
+  "choices": [
+   "No, because some households own both a bicycle and a car.",
+   "Yes, because P(bicycle and car) = 0.20 equals P(bicycle) · P(car) = 0.40 × 0.50.",
+   "No, because P(bicycle) is not equal to P(car).",
+   "Yes, because P(bicycle) + P(car) is less than 1."
+  ],
+  "answer": 1,
+  "explanation": "Two events are independent when P(A and B) = P(A)P(B); here 0.40 × 0.50 = 0.20, so they are independent. Overlap between events means they are not mutually exclusive, which is a different idea."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "At a café, 60% of customers order through the café's app. Of the app customers, 30% also buy a dessert; of the other customers, 15% buy a dessert. What is the probability that a randomly selected customer buys a dessert?",
+  "choices": [
+   "0.180",
+   "0.225",
+   "0.240",
+   "0.450"
+  ],
+  "answer": 2,
+  "explanation": "P(dessert) = 0.60(0.30) + 0.40(0.15) = 0.18 + 0.06 = 0.24. Averaging 0.30 and 0.15 to get 0.225 ignores that 60% of customers use the app."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A game show contestant may either take $40 or roll a fair six-sided die once. If she rolls, she wins $150 for a 6, $30 for a 4 or 5, and nothing otherwise. Which option has the greater expected winnings, and by how much?",
+  "choices": [
+   "Rolling the die, by $5",
+   "Rolling the die, by $20",
+   "Taking $40, by $5",
+   "The two options have the same expected winnings."
+  ],
+  "answer": 2,
+  "explanation": "E(roll) = 150(1/6) + 30(2/6) + 0(3/6) = 25 + 10 = $35, which is $5 less than the guaranteed $40. Treating the outcomes $150, $30, and $0 as equally likely gives $60 and overstates the roll's value."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A test has two parts. Let X be a student's score on part 1 and Y be the score on part 2; SD(X) = 6 and SD(Y) = 8. Students who score high on part 1 tend to score high on part 2. Which statement about the standard deviation of the total score X + Y is correct?",
+  "choices": [
+   "It equals √(6² + 8²) = 10, because variances always add for sums.",
+   "It equals 6 + 8 = 14, because standard deviations add for sums of related variables.",
+   "It cannot be found as √(6² + 8²) = 10, because X and Y are not independent; it is likely less than 10.",
+   "It cannot be found as √(6² + 8²) = 10, because X and Y are not independent; it is likely greater than 10."
+  ],
+  "answer": 3,
+  "explanation": "Variances add only for independent random variables. With a positive association, high scores tend to occur together and low scores together, which spreads out the totals more than independence would."
+ },
+ {
+  "exam_type": "AP_STAT",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Each scratch-off card in a promotion independently has a 5% chance of being a winner. What is the smallest number of cards a person must buy for the probability of getting at least one winning card to be at least 0.90?",
+  "choices": [
+   "18",
+   "20",
+   "44",
+   "45"
+  ],
+  "answer": 3,
+  "explanation": "P(at least one winner) = 1 − 0.95ⁿ ≥ 0.90 requires 0.95ⁿ ≤ 0.10. For n = 44, 1 − 0.95⁴⁴ ≈ 0.895, and for n = 45, 1 − 0.95⁴⁵ ≈ 0.901, so 45 cards are needed. Dividing 0.90 by 0.05 to get 18 incorrectly adds probabilities."
  }
 ]
