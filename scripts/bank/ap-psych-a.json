@@ -21,9 +21,9 @@
   "stem": "Which conclusion is best supported by the data?",
   "choices": [
    "Genes likely contribute to the disability, but other factors also matter, because identical twins are more concordant than fraternal twins yet are not 100% concordant.",
-   "Genes fully determine the disability, because identical twins are more concordant than fraternal twins.",
-   "The shared home environment is the main cause of the disability, because every group of twins was raised together.",
-   "Genes play no role in the disability, because some identical twins differ in whether they have it."
+   "Genes fully determine the disability, because identical twins are more concordant than fraternal twins and share all their genes.",
+   "The shared home environment is the main cause of the disability, because fraternal twins raised in the same home were often concordant.",
+   "Genes play no role in the disability, because some identical twins differ in whether they have it despite sharing their genes."
   ],
   "answer": 0,
   "explanation": "Identical twins share nearly all their genes and fraternal twins about half, so higher identical-twin concordance points to a genetic contribution; concordance well below 100% shows that nongenetic factors also play a role.",
@@ -37,7 +37,7 @@
   "choices": [
    "Because twins were randomly assigned to different homes, this group allows a causal conclusion about genes.",
    "Because these twins share no environment at all, their concordance rate is a direct measure of the heritability of the disability.",
-   "Their concordance is only slightly lower than that of identical twins raised together, suggesting the shared home adds little, but the small number of pairs makes this estimate imprecise.",
+   "Their rate is only a bit below that of identical twins raised together, suggesting the shared home adds little, though 20 pairs is a small sample.",
    "Their lower concordance shows that the home environment is the main cause of the disability."
   ],
   "answer": 2,
@@ -80,7 +80,7 @@
   "difficulty": 3,
   "stem": "Which interpretation of the results is most appropriate?",
   "choices": [
-   "Mean reaction time was faster with caffeine than without it, but the 200 mg group barely differed from the 100 mg group and was more variable, so the data do not show a clear added benefit of the higher dose.",
+   "Both caffeine groups responded faster than the 0 mg group, but the 200 mg group barely differed from the 100 mg group and varied more.",
    "The 200 mg group had the most consistent reaction times, so 200 mg is the most reliable dose for improving speed.",
    "Because the 200 mg mean was the lowest, the study demonstrated a statistically significant improvement from 100 mg to 200 mg.",
    "Caffeine slowed reaction time, because the groups that received caffeine had smaller numbers in the table."
@@ -125,10 +125,10 @@
   "difficulty": 1,
   "stem": "Based on the scatterplot, which conclusion is justified?",
   "choices": [
-   "Reducing screen time before bed would cause these students to sleep longer.",
-   "Students who reported more screen time before bed tended to sleep less, but the data cannot show that screen time causes shorter sleep.",
-   "Screen time before bed is the only factor that determines how long students sleep.",
-   "Because the relationship is negative, screen time and sleep are unrelated."
+   "Reducing screen time before bed would cause these students to sleep longer each night.",
+   "More reported screen time went with less sleep, but the data cannot show that screen time causes shorter sleep.",
+   "Screen time before bed is the only factor that determines how long these students sleep.",
+   "Because the relationship is negative, screen time and sleep are not related to each other."
   ],
   "answer": 1,
   "explanation": "A correlational study shows how two variables are related but not why; a third variable such as stress or homework load could affect both. A negative correlation is a relationship, not the absence of one.",
@@ -154,10 +154,10 @@
   "difficulty": 3,
   "stem": "In one community every child receives identical, high-quality schooling and nutrition. Compared with a community where these conditions vary widely, how would the heritability of a test score most likely differ?",
   "choices": [
-   "Heritability would be zero, because everyone in the community has the same environment.",
+   "Heritability would be zero, because everyone in the community shares exactly the same environment.",
    "Heritability would be higher, because less environmental variation leaves genetic differences to account for more of the remaining variation.",
-   "Heritability would be identical, because heritability is a fixed property of a trait.",
-   "Heritability would be lower, because a good environment reduces the influence of genes on behavior."
+   "Heritability would be the same, because heritability is a fixed property of a trait in every population.",
+   "Heritability would be lower, because a good, uniform environment reduces the influence that genes have on behavior."
   ],
   "answer": 1,
   "explanation": "When environments are made more uniform, a larger share of the remaining differences among people reflects genetic differences, so heritability rises. Heritability is population-specific, and it would reach zero only if genetic variation were absent."
@@ -253,9 +253,9 @@
   "stem": "A child touches a hot pan and pulls her hand back before she feels any pain. What best explains why the withdrawal happens before the pain is felt?",
   "choices": [
    "The withdrawal is triggered by a reflex circuit in the spinal cord before the pain signal reaches the brain.",
-   "Pain signals travel faster than motor signals, so the brain orders the movement first.",
-   "The cerebellum detects heat and moves the hand automatically.",
-   "The motor cortex responds to heat before the sensory cortex does."
+   "Pain signals travel faster than motor signals, so the brain orders the movement before pain is felt.",
+   "The cerebellum detects the heat directly and moves the hand without involving the spinal cord.",
+   "The motor cortex responds to heat before the somatosensory cortex can register the pain signal."
   ],
   "answer": 0,
   "explanation": "In a spinal reflex, sensory neurons connect through interneurons in the spinal cord directly to motor neurons, so the hand moves without waiting for the brain. The conscious feeling of pain arrives slightly later, after the signal reaches the brain."
@@ -280,10 +280,10 @@
   "difficulty": 1,
   "stem": "In multiple sclerosis, the immune system damages the myelin around axons in the brain and spinal cord. Which symptom is most likely to result?",
   "choices": [
-   "Excess neurotransmitter release, leading to hallucinations",
+   "Excess neurotransmitter release at synapses, leading to hallucinations and delusions",
    "Slowed or disrupted communication between neurons, leading to problems with movement and sensation",
-   "Faster neural transmission, leading to muscle spasms and heightened senses",
-   "Loss of the ability to produce hormones, leading to growth problems"
+   "Faster neural transmission, leading to muscle spasms and unusually heightened senses",
+   "Loss of the ability to produce hormones, leading to problems with growth and metabolism"
   ],
   "answer": 1,
   "explanation": "Myelin insulates axons and speeds the transmission of neural impulses, so its loss slows or disrupts signaling. This produces symptoms such as weakness, numbness, and poor coordination."
@@ -294,9 +294,9 @@
   "difficulty": 2,
   "stem": "A student compares the effects of a sudden scare and of a slow-acting hormone released during a stressful week. Which statement correctly compares the endocrine system with the nervous system?",
   "choices": [
-   "Endocrine messages are faster and shorter-lived than neural messages.",
-   "Endocrine messages act only on the brain, whereas neural messages act only on the body.",
-   "Endocrine messages travel along axons and act faster than neural messages.",
+   "Endocrine messages are faster and shorter-lived than neural messages because hormones are tiny.",
+   "Endocrine messages act only on the brain, whereas neural messages act only on the rest of the body.",
+   "Endocrine messages travel along axons, so they act faster than neural messages and end sooner.",
    "Endocrine messages travel through the bloodstream and act more slowly, but their effects usually last longer."
   ],
   "answer": 3,
@@ -350,10 +350,10 @@
   "difficulty": 1,
   "stem": "A medication for depression blocks the presynaptic neuron from reabsorbing serotonin. What is the immediate effect at the synapse?",
   "choices": [
-   "Serotonin is broken down faster and has a weaker effect.",
-   "Serotonin receptors on the receiving neuron are blocked.",
+   "Serotonin is broken down faster in the synapse and has a weaker effect on receiving neurons.",
+   "Serotonin receptors on the receiving neuron are blocked, so serotonin cannot bind to them.",
    "Serotonin remains in the synapse longer and continues to act on receiving neurons.",
-   "The presynaptic neuron stops producing serotonin."
+   "The presynaptic neuron stops producing serotonin because it cannot reabsorb any."
   ],
   "answer": 2,
   "explanation": "Reuptake inhibitors keep neurotransmitter molecules in the synaptic gap longer, increasing their opportunity to bind to receptors on the receiving neuron."
@@ -392,9 +392,9 @@
   "difficulty": 2,
   "stem": "In myasthenia gravis, the immune system attacks acetylcholine receptors at the junctions between nerves and muscles. Which symptom would be expected?",
   "choices": [
-   "Disrupted sleep–wake cycles",
-   "Loss of the sense of smell",
-   "Uncontrollable muscle spasms",
+   "Disrupted sleep–wake cycles and insomnia",
+   "Loss of the senses of smell and taste",
+   "Uncontrollable muscle spasms and twitching",
    "Muscle weakness that worsens with repeated use"
   ],
   "answer": 3,
@@ -602,10 +602,10 @@
   "difficulty": 2,
   "stem": "At a party, a usually quiet person drinks several alcoholic drinks and begins telling jokes loudly and dancing. Which explanation best fits alcohol's effects?",
   "choices": [
-   "Alcohol is a hallucinogen that distorts perception, causing unusual actions.",
+   "Alcohol is a hallucinogen that distorts perception, causing unusual and impulsive actions.",
    "Alcohol is a depressant that slows brain activity, including activity that normally restrains behavior.",
-   "Alcohol is a stimulant that speeds up brain activity, increasing energy.",
-   "Alcohol increases the activity of the prefrontal cortex, increasing confidence."
+   "Alcohol is a stimulant that speeds up brain activity, increasing energy and sociability.",
+   "Alcohol increases activity in the prefrontal cortex, which raises confidence in social settings."
   ],
   "answer": 1,
   "explanation": "Alcohol depresses central nervous system activity; slowing the brain areas involved in judgment and inhibition produces disinhibited behavior that can look like stimulation."
@@ -1155,9 +1155,9 @@
   "stem": "A student closes her left eye and stares at an X on a card with her right eye. As she moves the card closer, a dot printed a few inches to the right of the X suddenly disappears. What best explains this?",
   "choices": [
    "The dot's image falls on the place where the optic nerve leaves the eye, which has no photoreceptors.",
-   "The dot's image falls on the fovea, which contains only cones.",
-   "The visual cortex ignores any image that falls outside the center of vision.",
-   "The rods detecting the dot adapt and stop responding as the card moves."
+   "The dot's image falls on the fovea, which contains only cones and cannot detect small dots.",
+   "The visual cortex ignores any image that falls outside the center of the field of vision.",
+   "The rods detecting the dot adapt to it and stop responding as the card moves closer."
   ],
   "answer": 0,
   "explanation": "The blind spot is where the optic nerve exits the retina; because it contains no rods or cones, an image falling there is not detected. The fovea is the region of sharpest vision, not a gap in it."
@@ -1238,10 +1238,10 @@
   "difficulty": 1,
   "stem": "A researcher hypothesizes that losing a night of sleep reduces attention. Which is an operational definition of attention for this study?",
   "choices": [
-   "The number of times a participant fails to press a key when a red dot appears during a 10-minute computer task",
+   "The number of times a participant misses a red dot during a 10-minute computer task",
    "The amount of sleep a participant got the night before testing",
-   "Whether a participant feels alert after a night without sleep",
-   "A participant's ability to focus mentally on important information"
+   "Whether a participant reports feeling alert after a night without sleep",
+   "A participant's general ability to focus mentally on important information"
   ],
   "answer": 0,
   "explanation": "An operational definition states exactly how a variable will be measured, so others can replicate the study. A general description of focus is a conceptual definition, and the amount of sleep is the independent variable, not attention."
@@ -1268,7 +1268,7 @@
   "choices": [
    "Left-hemisphere damage causes memory loss, because the stroke group was the experimental group.",
    "Memory scores and stroke are unrelated, because the study did not include a control group.",
-   "The groups differ in memory, but because participants were not randomly assigned to groups, other differences between them could explain the result.",
+   "The groups differ, but without random assignment, other differences between them could explain the result.",
    "The study is a true experiment, because the researchers compared two groups on a measured outcome."
   ],
   "answer": 2,
@@ -1280,10 +1280,10 @@
   "difficulty": 3,
   "stem": "In a study of 120 participants, those who napped for 20 minutes made fewer errors on an afternoon task than those who did not nap, and the difference was statistically significant (p = .03). Which statement is the best interpretation?",
   "choices": [
-   "There is a 97% probability that napping improves performance for every person.",
-   "The difference between groups was large enough to be important in everyday life.",
+   "There is a 97% probability that napping improves afternoon performance for every person.",
+   "The difference between the groups was large enough to be important in everyday life.",
    "If napping truly had no effect, a difference at least this large would occur by chance only about 3% of the time.",
-   "About 3% of the participants did not show an improvement after napping."
+   "About 3% of the participants in the nap group did not show any improvement after napping."
   ],
   "answer": 2,
   "explanation": "A p-value indicates how likely results at least this extreme would be if there were no real effect; p < .05 is conventionally called statistically significant. Statistical significance does not show that an effect is large or practically important, which effect size addresses."
@@ -1294,10 +1294,10 @@
   "difficulty": 3,
   "stem": "To test whether a sleep-tracking app improves sleep quality, a researcher compares people who requested the app with people who did not ask for it. Which change would best allow a conclusion about whether the app causes better sleep?",
   "choices": [
-   "Measure sleep quality with a questionnaire instead of the app's tracker.",
-   "Randomly assign all volunteers either to use the app or to use a similar-looking app without its sleep features.",
-   "Ask people who requested the app how much they believe it helped them.",
-   "Recruit more people who request the app so that the sample is larger."
+   "Measure sleep quality with a questionnaire instead of the app's built-in tracker.",
+   "Randomly assign volunteers to use the app or a similar-looking app without sleep features.",
+   "Ask people who requested the app how much they believe it has helped them sleep.",
+   "Recruit more people who request the app so that the sample is larger and more varied."
   ],
   "answer": 1,
   "explanation": "People who request a sleep app may already be more motivated to improve their sleep, a confounding variable. Random assignment equalizes such differences, and a placebo-like comparison app controls for the expectation of being helped."
@@ -1308,10 +1308,10 @@
   "difficulty": 1,
   "stem": "What is the independent variable in this study?",
   "choices": [
-   "Whether participants described a mouse or a face",
-   "The number of participants in each group",
+   "Whether each participant described the drawing as a mouse or a face",
+   "The number of participants assigned to each of the two groups",
    "The type of drawings participants viewed before the ambiguous drawing",
-   "The ambiguous line drawing that all participants viewed"
+   "The ambiguous line drawing that all participants viewed at the end"
   ],
   "answer": 2,
   "explanation": "The independent variable is the factor the researchers manipulated—animal versus face drawings. What participants reported seeing is the dependent variable.",
@@ -1338,10 +1338,10 @@
   "difficulty": 3,
   "stem": "Suppose the researchers learn that the person recording responses knew each participant's group and sometimes asked Group A participants, \"Do you see an animal?\" Which change would best address this problem?",
   "choices": [
-   "Increase the number of participants in each group to 100.",
-   "Allow participants to choose which group they join.",
-   "Show Group B the animal drawings and Group A the face drawings.",
-   "Have an assistant who does not know participants' group assignments ask every participant the same scripted question."
+   "Increase the number of participants in each group from 30 to 100 people.",
+   "Allow participants to choose which of the two groups they want to join.",
+   "Show Group B the animal drawings and Group A the face drawings instead.",
+   "Have an assistant who is unaware of group assignments ask everyone the same scripted question."
   ],
   "answer": 3,
   "explanation": "The recorder's knowledge and leading question could produce experimenter bias. Keeping the recorder blind to condition and standardizing the question removes this influence; a larger sample or switching the drawings would not fix it, and self-selection would add a confound.",
@@ -1369,9 +1369,9 @@
   "stem": "Which feature of the study most strengthens the conclusion that the label caused the difference in ratings?",
   "choices": [
    "Shoppers were randomly assigned to label conditions and tasted beef from the same batch.",
-   "The labels described the beef using percentages.",
-   "The study took place in a grocery store rather than a laboratory.",
-   "Shoppers rated the beef on a scale from 1 to 7."
+   "The two labels described the beef using percentages rather than words.",
+   "The study took place in a grocery store rather than a research laboratory.",
+   "Shoppers rated the beef's quality on a numbered scale from 1 to 7."
   ],
   "answer": 0,
   "explanation": "Random assignment makes the groups similar in taste preferences and other characteristics, and using identical beef holds the product constant, so the label is the only systematic difference between conditions.",
@@ -1709,7 +1709,7 @@
    "They relied on how easily they could recall librarians and neglected the description of the person.",
    "They were influenced by whether the question was framed in terms of gains or losses.",
    "They overestimated the accuracy of their judgment after learning the correct answer.",
-   "They relied on how well the description matched a librarian stereotype and neglected the much higher base rate of manufacturing workers."
+   "They judged by resemblance to a librarian stereotype and ignored that far more residents work in manufacturing."
   ],
   "answer": 3,
   "explanation": "The representativeness heuristic judges likelihood by similarity to a prototype; it leads people to ignore base rates. Given that nine times as many residents work in manufacturing, the person is still more likely to be a manufacturing worker. The trap is the availability heuristic, which is about ease of recall, not similarity."
@@ -1847,9 +1847,9 @@
   "stem": "In a task, participants see color words printed in mismatched ink (for example, the word RED printed in blue) and must name the ink color as quickly as possible. Success on this task depends mainly on",
   "choices": [
    "executive functions that inhibit an automatic response",
-   "bottom-up processing of color",
-   "sensory adaptation in the visual system",
-   "the availability heuristic"
+   "bottom-up processing of the ink colors alone",
+   "sensory adaptation to the colors in the visual system",
+   "the availability heuristic applied to color names"
   ],
   "answer": 0,
   "explanation": "Reading is automatic, so naming the ink color requires executive functions, managed largely by the prefrontal cortex, to inhibit the automatic reading response and direct attention to the task goal."
@@ -1930,10 +1930,10 @@
   "difficulty": 1,
   "stem": "A study finds a correlation of +0.45 between the number of hours students spent reviewing and the number of terms they recalled on a vocabulary test. Which statement best describes this result?",
   "choices": [
-   "Reviewing caused students to recall 45% more terms.",
+   "Reviewing caused students to recall 45% more terms than they otherwise would have.",
    "Students who reviewed more tended to recall more terms, a moderate positive relationship.",
-   "Students who reviewed more tended to recall fewer terms.",
-   "There is no meaningful relationship between reviewing and recall."
+   "Students who reviewed more tended to recall fewer terms, a moderate negative relationship.",
+   "There is no meaningful relationship between the time spent reviewing and recall."
   ],
   "answer": 1,
   "explanation": "A positive correlation means the variables increase together, and 0.45 indicates a moderate relationship. Correlations do not show cause or percentages of improvement."
@@ -2002,7 +2002,7 @@
   "difficulty": 2,
   "stem": "Both groups recalled the first few words well. Which explanation for this primacy effect is most consistent with the graph?",
   "choices": [
-   "The first words received more rehearsal and were transferred to long-term memory, which a 30-second delay does not disrupt.",
+   "The first words were rehearsed more and reached long-term memory, which the 30-second delay did not disrupt.",
    "Counting backward strengthened memory for the first words through retroactive interference.",
    "The first words were still in short-term memory when recall began, so the delay had no effect.",
    "The first words were held in sensory memory, which lasts longer than 30 seconds."
@@ -2139,9 +2139,9 @@
   "difficulty": 1,
   "stem": "What was the main purpose of the procedure described in Finding 3?",
   "choices": [
-   "To make sure every student receives a score of 100",
-   "To measure how consistent scores are from one testing to the next",
-   "To show that the test predicts success in college",
+   "To make sure that every student who takes the test receives a score near 100",
+   "To measure how consistent scores are from one testing session to the next one",
+   "To show that the test scores predict success in students' first year of college",
    "To establish norms so an individual's score can be compared with those of a representative group"
   ],
   "answer": 3,
@@ -2183,10 +2183,10 @@
   "difficulty": 1,
   "stem": "Participants learned a list of nonsense syllables and were later tested to see what percentage they retained. Which conclusion is best supported by the graph?",
   "choices": [
-   "All of the material was forgotten by the end of the 30 days.",
-   "Forgetting occurred at a steady rate across all 30 days.",
+   "All of the material had been forgotten by the end of the 30 days.",
+   "Forgetting occurred at a steady rate across all 30 days of the study.",
    "Most forgetting occurred soon after learning, and the rate of forgetting then slowed.",
-   "Little forgetting occurred until about two weeks after learning."
+   "Little forgetting occurred until about two weeks after the material was learned."
   ],
   "answer": 2,
   "explanation": "Retention dropped from 100% to about 52% within one day but declined only a few more points over the next four weeks, so forgetting was rapid at first and then leveled off.",
@@ -2493,10 +2493,10 @@
   "difficulty": 3,
   "stem": "A therapist repeatedly suggests to a client that his anxiety stems from a childhood trauma he must have repressed. Over many sessions, the client \"recovers\" detailed memories of the trauma. Why do memory researchers urge caution in interpreting such memories?",
   "choices": [
-   "Recovered memories reflect proactive interference from later experiences rather than suggestion.",
-   "Memories that return in therapy are always accurate, but they cannot be verified in court.",
-   "Traumatic events are never stored in long-term memory, so any memory of them must be false.",
-   "Memories are reconstructed and can be shaped by suggestion and repeated imagining, and evidence that traumatic events are commonly repressed is weak."
+   "Recovered memories reflect proactive interference from later experiences, not the effects of suggestion.",
+   "Memories that return in therapy are always accurate, but courts cannot verify them without other evidence.",
+   "Traumatic events are never stored in long-term memory, so any memory of such an event must be false.",
+   "Memories are reconstructive and can be shaped by suggestion, and evidence that trauma is commonly repressed is weak."
   ],
   "answer": 3,
   "explanation": "Research shows that suggestion, imagination, and repeated questioning can create vivid false memories, and traumatic experiences are more often remembered too well than repressed. This does not mean every recovered memory is false, only that such memories cannot be accepted without corroboration."
@@ -2521,10 +2521,10 @@
   "difficulty": 1,
   "stem": "Which of the following is an example of an aptitude test rather than an achievement test?",
   "choices": [
-   "A test given to job applicants to predict how quickly they could learn computer programming",
-   "A state exam measuring what students learned in algebra",
-   "A road test required to receive a driver's license",
-   "A final exam in an introductory computer programming course"
+   "A test that predicts how quickly job applicants could learn computer programming",
+   "A state exam measuring what students have learned in their algebra course",
+   "A road test that drivers must pass to receive a driver's license",
+   "A final exam at the end of an introductory computer programming course"
   ],
   "answer": 0,
   "explanation": "Aptitude tests are designed to predict a person's ability to learn something in the future; achievement tests measure what a person has already learned."
@@ -2535,10 +2535,10 @@
   "difficulty": 3,
   "stem": "Women and men took the same difficult math test. When told that the test had shown gender differences in the past, the women scored lower than the men; when told the test was gender-fair, the women's scores matched the men's. Which conclusion is best supported?",
   "choices": [
-   "Men have greater mathematical aptitude than women, as the first condition shows.",
-   "The test has low test–retest reliability, because women's scores changed between conditions.",
-   "Telling participants the test was gender-fair raised the women's actual mathematical ability.",
-   "Concern about confirming a negative stereotype can impair performance, so test scores can reflect the testing situation as well as ability."
+   "Men have greater mathematical aptitude than women, as the results of the first condition show.",
+   "The test has low test–retest reliability, because the women's scores changed between the conditions.",
+   "Telling participants that the test was gender-fair raised the women's actual mathematical ability.",
+   "Worry about confirming a negative stereotype can impair performance, so scores can reflect the situation, not just ability."
   ],
   "answer": 3,
   "explanation": "Stereotype threat is a self-confirming concern about being judged by a negative stereotype; because only the instructions differed, the gap in the first condition reflects the situation rather than a difference in ability. Different groups of women took the test under different instructions, so the result says nothing about retest consistency."
@@ -2605,10 +2605,10 @@
   "difficulty": 3,
   "stem": "Students who scored in the bottom 10% on a first memory test complete a two-week memory-training program, and their average score on a second test rises substantially. Why should a researcher be cautious about concluding that the training caused the improvement?",
   "choices": [
-   "The improvement shows the training works, because the same students were tested twice.",
-   "Low-scoring students cannot improve their memory, so the second test must be flawed.",
-   "Because the training lasted only two weeks, the results must be due to the placebo effect alone.",
-   "Extremely low scores tend to move closer to the average on a retest even without any intervention, so a comparison group is needed."
+   "The improvement shows the training works, because the same students were tested before and after it.",
+   "Low-scoring students cannot improve their memory, so the second test must have been flawed or too easy.",
+   "Because the training lasted only two weeks, the results must be due entirely to the placebo effect.",
+   "Very low scorers tend to score closer to the average on a retest even without training, so a comparison group is needed."
   ],
   "answer": 3,
   "explanation": "Regression toward the mean predicts that people selected for extreme scores will, on average, score closer to the mean when retested, partly because chance factors lowered their first scores. A randomly assigned control group of low scorers who receive no training would separate this effect from a training effect."
