@@ -1,0 +1,730 @@
+[
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A school buys 40 network-connected classroom projectors. Each one ships with a web management page that uses the username \"admin\" and the password \"admin.\" Which action best reduces the risk from this default configuration?",
+  "choices": [
+   "Change only the username on each projector, because attackers guess usernames first",
+   "Set a unique, strong management password on each projector before connecting it to the school network",
+   "Install antivirus software on the teachers' laptops that control the projectors",
+   "Leave the defaults in place until a scan shows that someone has tried to log in"
+  ],
+  "answer": 1,
+  "explanation": "Default credentials are published in manuals and online lists, so they must be replaced with unique strong passwords before the devices are reachable. Waiting for evidence of an attack leaves the devices open in the meantime."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A company is deploying 500 new workstations. The security team builds one documented set of required settings, based on an industry configuration benchmark, and applies it to every machine. What is the main security benefit of this approach?",
+  "choices": [
+   "Every machine starts with the same hardened settings, and any machine that drifts from them can be detected in an audit",
+   "Workstations configured from a benchmark no longer need security updates",
+   "Users can safely be given administrator rights because the settings are standardized",
+   "Attackers cannot learn which operating system the workstations run"
+  ],
+  "answer": 0,
+  "explanation": "A secure baseline makes hardening consistent and gives auditors a known-good reference to compare against. It does not replace patching or least privilege."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A public library has six catalog-search computers in its lobby. They need to run only a web browser locked to the catalog site. Patrons have tried to run programs from USB drives and downloads. Which control most directly prevents any unapproved program from running on these computers?",
+  "choices": [
+   "A longer password on the library staff's administrator account",
+   "Application allowlisting that permits only the approved browser and system files to execute",
+   "A host firewall that blocks all inbound connections to the computers",
+   "Signature-based antivirus with definitions updated every day"
+  ],
+  "answer": 1,
+  "explanation": "Allowlisting blocks every program that is not on the approved list, including brand-new malware that has no signature. Antivirus blocks only programs it recognizes as bad."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "At an architecture firm, every employee's account is a member of the local Administrators group on their own laptop. An employee opens a malicious attachment, and it runs with the employee's privileges. Compared with a standard (non-admin) account, how does this setup change the risk?",
+  "choices": [
+   "The malware can install drivers or services, turn off security tools, and change system-wide settings",
+   "The risk is lower, because administrators receive extra security warnings",
+   "The malware can read only the files in the employee's own Documents folder",
+   "The risk is unchanged, because malware always gains full control of a computer"
+  ],
+  "answer": 0,
+  "explanation": "Code inherits the privileges of the account that runs it, so an administrator session lets malware make system-level changes and disable defenses. A standard account limits what the same malware can do."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "To save time, an IT department builds all 300 workstations from one disk image in which the built-in local administrator account has the same password on every machine. Which risk does this create?",
+  "choices": [
+   "The workstations will be unable to receive operating-system updates from the vendor",
+   "Users will be locked out whenever the administrator password expires",
+   "The disk image will be too large to deploy over the network in one evening",
+   "An attacker who recovers that password from one compromised workstation can log in as administrator on all of the others"
+  ],
+  "answer": 3,
+  "explanation": "A shared local administrator password turns one compromised machine into a key for every machine, enabling lateral movement. Unique, randomized local admin passwords managed centrally remove that shortcut."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Nurses share workstations at a hospital nursing station and often walk away while still logged in to the patient-records system. Which control best reduces the chance that someone else uses an unattended session?",
+  "choices": [
+   "An automatic screen lock after a short idle period, with a fast badge tap to unlock",
+   "A privacy filter that narrows the viewing angle of each screen",
+   "A rule that the records system be used only during day shifts",
+   "A monthly reminder email asking nurses to log out"
+  ],
+  "answer": 0,
+  "explanation": "An automatic lock protects unattended sessions without relying on memory, and a quick badge tap keeps the control usable in a busy clinical setting. A privacy filter only limits shoulder surfing; it does not stop someone from using the session."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Engineering workstations in a factory have no internet connection. Technicians move design files to them on USB drives, and an outbreak last year began with an infected drive. Which control best reduces this risk while still letting technicians move files?",
+  "choices": [
+   "Allowing any USB drive but turning on the screen saver after five minutes",
+   "Asking technicians to format their personal drives once a month",
+   "Removing the workstations' network cables, because an offline machine cannot be infected",
+   "A device-control policy that accepts only company-issued encrypted drives, with files scanned at a separate kiosk first"
+  ],
+  "answer": 3,
+  "explanation": "Limiting which drives the workstations accept and scanning files before they reach them addresses the actual infection path. The workstations are already offline, which did not stop the USB-borne outbreak."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A consulting firm's office firewall blocks unsolicited inbound connections, but consultants often connect their laptops to hotel and conference Wi-Fi. Which control protects the laptops from other devices on those networks?",
+  "choices": [
+   "A longer password for the office Wi-Fi network",
+   "A policy that laptops be shut down at the end of each workday",
+   "A host-based firewall on each laptop that blocks unsolicited inbound connections on public networks",
+   "A stronger rule set on the office's perimeter firewall"
+  ],
+  "answer": 2,
+  "explanation": "The perimeter firewall protects only traffic that passes through the office; a laptop on hotel Wi-Fi is outside that boundary. A host-based firewall travels with the device."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A type of malware called a bootkit replaces part of a computer's startup code so that it runs before the operating system and its antivirus software load. Which control is designed specifically to stop this?",
+  "choices": [
+   "A host firewall, which filters network traffic after the system starts",
+   "Secure Boot, which lets each startup component run only if its digital signature matches a key trusted by the firmware",
+   "Full-disk encryption, which scrambles the data stored on the drive",
+   "Automatic screen lock, which protects the computer while the user is away"
+  ],
+  "answer": 1,
+  "explanation": "Secure Boot checks signatures on the boot chain before handing control to it, so modified startup code is refused. The other controls act on stored data, network traffic, or idle sessions, not on what code runs at startup."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Network monitoring shows a workstation sending traffic to an unfamiliar server, but the process responsible does not appear in the workstation's own task list, and an antivirus scan run inside Windows finds nothing. A scan run after booting from trusted external media finds a hidden driver that filters what Windows reports. Which type of malware is this?",
+  "choices": [
+   "A logic bomb",
+   "A macro virus",
+   "Adware",
+   "A rootkit"
+  ],
+  "answer": 3,
+  "explanation": "A rootkit hides its own files, processes, or connections by tampering with how the operating system reports them, which is why it was visible only from outside the infected OS. Scanning from trusted boot media avoids relying on the compromised system."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A student uses a shared computer at a copy shop to log in to her bank. The next day, someone else logs in to her account. A technician finds a program on the shared computer that records every key pressed and uploads the file each hour. What kind of malware is this?",
+  "choices": [
+   "A rootkit",
+   "A keylogger",
+   "Ransomware",
+   "A worm"
+  ],
+  "answer": 1,
+  "explanation": "Recording keystrokes and sending them to an attacker is the defining behavior of a keylogger, a form of spyware. Nothing in the scenario involves self-spreading, file encryption, or hiding from the operating system."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After a student installs a \"free\" game from a download site, the browser's home page changes to an unfamiliar search engine, a new toolbar appears, and pop-up advertisements open on every site. Which description best fits the extra software?",
+  "choices": [
+   "Adware bundled with the game installer",
+   "A worm spreading through the school network",
+   "A rootkit replacing the computer's startup code",
+   "Ransomware preparing to encrypt the student's files"
+  ],
+  "answer": 0,
+  "explanation": "Changed home pages, toolbars, and constant ads are the classic signs of adware, often bundled as a potentially unwanted program with free software. Nothing suggests self-propagation, boot tampering, or encryption."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An investigation finds that attackers ran commands on a server for weeks, yet no malicious executable file was ever written to its disk. Each time the server restarted, a registry entry launched a built-in administration tool with a command that loaded the attacker's code directly into memory. Why did the server's file-scanning antivirus most likely miss this attack?",
+  "choices": [
+   "Its signature database was too large to load into memory on the server",
+   "Registry entries are encrypted, so antivirus software is unable to read them",
+   "It inspected files on disk, but the malicious code lived only in memory and ran through a trusted built-in tool",
+   "Built-in administration tools are digitally signed, so they cannot be misused"
+  ],
+  "answer": 2,
+  "explanation": "Fileless attacks abuse legitimate tools and keep code in memory, leaving no malicious file for a file scanner to match. Behavior monitoring, such as an EDR tool watching what scripting tools do, is better suited to catch them."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A security vendor reports that a malware family rewrites its own code each time it copies itself, so no two copies have the same file hash, although every copy behaves the same way once it runs. Which detection approach is most likely to keep catching new copies?",
+  "choices": [
+   "A blocklist of the file hashes of copies already found",
+   "Scanning only files larger than the first copy that was found",
+   "A rule that blocks any file whose name matches the first copy found",
+   "Behavior-based detection that flags the actions the malware takes when it runs"
+  ],
+  "answer": 3,
+  "explanation": "Polymorphic malware changes its bytes, so hashes and exact signatures fail, but its behavior stays the same. Detecting what the code does is therefore more durable than matching what it looks like."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Attackers insert malicious macro code into a company's shared document template. Every new report created from the template carries the code, and when a report is opened on another computer, the code copies itself into that computer's templates too. Nothing spreads unless someone opens a document. Which type of malware is this?",
+  "choices": [
+   "A virus",
+   "A worm",
+   "Spyware",
+   "A rootkit"
+  ],
+  "answer": 0,
+  "explanation": "A virus attaches to a host file and spreads when a user opens or runs that file. A worm, by contrast, spreads across systems on its own without any user action."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An email gateway receives an attachment that matches no known malware signature. The security team wants to learn what the file would do without risking real company systems. Which approach fits best?",
+  "choices": [
+   "Deliver the file and ask the recipient to report anything unusual",
+   "Open the file on a manager's laptop to see whether it looks suspicious",
+   "Run the file in an isolated sandbox and record its behavior",
+   "Rename the file's extension so that it can no longer run"
+  ],
+  "answer": 2,
+  "explanation": "A sandbox is an isolated environment where an unknown file can be executed and observed safely. Opening it on a real laptop or delivering it to a user exposes production systems."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A sandbox ran a suspicious installer for three minutes and reported no malicious activity, so the file was delivered. On the user's laptop, the same file waited 20 minutes and checked for signs of a real user, such as recent documents and mouse movement, before contacting a remote server. Which conclusion is best supported?",
+  "choices": [
+   "Sandboxes can analyze only files that are written in scripting languages",
+   "The malware was built to evade analysis by staying inactive in environments that looked like a sandbox",
+   "The sandbox was infected by the malware and then repaired itself",
+   "The file was harmless, and the laptop was infected by some other means"
+  ],
+  "answer": 1,
+  "explanation": "Delays and checks for real-user activity are common sandbox-evasion techniques. A clean sandbox report means the file did nothing harmful while observed, not that it is safe."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An analyst computes the SHA-256 hash of a suspicious program and searches a threat-intelligence database of known malware hashes. There is no match. What is the most accurate conclusion?",
+  "choices": [
+   "The file is safe, because every malware sample is listed in such databases",
+   "The file is not a known sample, but it could still be new or altered malware, so other analysis is needed",
+   "The file is definitely malicious, because harmless programs are always listed",
+   "The hash must have been computed incorrectly, since all programs appear in the database"
+  ],
+  "answer": 1,
+  "explanation": "Changing even one byte produces a completely different hash, so a hash lookup recognizes only exact known files. A miss leaves the question open and calls for behavioral or sandbox analysis."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A lab computer's antivirus program is running, but its malware definitions were last updated nine months ago. What is the main risk?",
+  "choices": [
+   "It will slow the computer down more than an up-to-date version",
+   "It cannot scan files that were saved in the last nine months",
+   "It cannot recognize malware discovered in the last nine months",
+   "It will delete legitimate files that were created recently"
+  ],
+  "answer": 2,
+  "explanation": "Signature-based scanning only recognizes threats in its definitions, so stale definitions leave newer malware undetected. Automatic definition updates close that gap."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Antivirus flags a spreadsheet macro add-in on a finance server as suspicious. The finance team says it may be a legitimate tool they use for month-end reports. Which action is most appropriate?",
+  "choices": [
+   "Delete the file permanently so that it cannot cause harm",
+   "Email the file to the whole team so that they can identify it",
+   "Ignore the alert because the finance team uses the tool",
+   "Quarantine the file so that it cannot run but is kept for analysis"
+  ],
+  "answer": 3,
+  "explanation": "Quarantine isolates the file from execution while preserving it, so it can be analyzed and restored if it turns out to be a false positive. Deleting it destroys evidence and might break a legitimate process."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Last spring, an operating-system update installed on every computer at once broke a clinic's billing software for two days. The clinic's manager now wants to turn off automatic updates entirely. Which approach better balances security and availability?",
+  "choices": [
+   "Install updates first on a small test group, check key applications, then deploy to everyone with a way to roll back",
+   "Let each employee decide whether to install each update",
+   "Install updates once a year after the vendor stops releasing changes for that year",
+   "Turn off updates and install them only when a computer is replaced"
+  ],
+  "answer": 0,
+  "explanation": "A staged rollout catches compatibility problems on a few machines while still getting security fixes to the whole fleet quickly. Turning updates off leaves known vulnerabilities open indefinitely."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A district's patch report shows that 342 of its 380 laptops have installed this month's critical security update. What percentage of the laptops are compliant?",
+  "choices": [
+   "10%",
+   "38%",
+   "88%",
+   "90%"
+  ],
+  "answer": 3,
+  "explanation": "342 ÷ 380 = 0.90, so 90% are compliant; the 38 laptops without the update (10%) remain exposed."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A maker of network cameras releases a firmware update that fixes a remote-access flaw. A technician finds a copy of the update file on a hobbyist forum because the vendor's site is slow. Which step should come before installing it?",
+  "choices": [
+   "Scan the file with antivirus and install it if no virus is reported",
+   "Get the file from the vendor or verify its hash or digital signature against the vendor's published value",
+   "Rename the file to match the vendor's naming style before installing it",
+   "Install it on all cameras at once so that they stay consistent"
+  ],
+  "answer": 1,
+  "explanation": "Firmware runs with full control of the device, so its origin and integrity must be confirmed against the vendor's published hash or signature. A clean antivirus scan does not prove that the file is the vendor's genuine firmware."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A vulnerability scanner checked 50 workstations twice. Scanning only from the network, without logging in, found 3 issues. Scanning with administrator credentials that let it log in to each workstation found 41 issues, mostly outdated software versions. What best explains the difference?",
+  "choices": [
+   "The second scan created 38 new vulnerabilities by logging in",
+   "The first scan was more accurate, so the extra 38 results are false positives",
+   "Logging in let the scanner inspect installed programs and settings that are not visible from the network",
+   "The workstations patched themselves between the two scans"
+  ],
+  "answer": 2,
+  "explanation": "An authenticated scan can read installed software versions and local configuration, revealing missing patches that a network-only scan cannot see. Logging in does not create vulnerabilities."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Employees at a nonprofit read work email on their own phones. A volunteer coordinator's phone, which has no lock screen, is left on a bus. Which policy would best protect the organization's data on phones like this one?",
+  "choices": [
+   "Require enrollment in mobile device management that enforces a passcode and encryption and allows remote wiping",
+   "Ban employees from installing games on their personal phones",
+   "Ask employees to read work email only while connected to Wi-Fi",
+   "Require employees to use a phone case with the organization's logo"
+  ],
+  "answer": 0,
+  "explanation": "MDM can require a passcode and encryption and can remotely wipe work data from a lost device. The other policies do nothing to stop a finder from opening the phone and reading email."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An employee installs a photo-editing app on his work phone from a website instead of the official app store, after changing a setting to allow apps from unknown sources. Why does this increase risk?",
+  "choices": [
+   "Apps from websites always use more battery than store apps",
+   "The official store encrypts apps, and website apps cannot be encrypted",
+   "Apps from websites cannot receive any updates after they are installed",
+   "The app skipped the store's review and signing checks, so it is more likely to contain malware"
+  ],
+  "answer": 3,
+  "explanation": "Official stores review and sign apps, which filters out much malware; sideloaded apps bypass that screening. Battery use and update mechanics are not the security concern."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A free flashlight app requests permission to read the phone's contacts, read text messages, and access precise location at all times. Which conclusion is most reasonable?",
+  "choices": [
+   "The app asks for far more access than its function needs, which suggests it may harvest personal data",
+   "Location access is required for any app that uses the screen",
+   "The app needs contacts and messages to control the camera flash",
+   "Permissions matter only for apps that cost money"
+  ],
+  "answer": 0,
+  "explanation": "A flashlight needs no access to contacts, messages, or location, so the request is a red flag for data harvesting. Granting only the permissions an app actually needs applies least privilege on the device."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A design studio lets employees read company files on their personal phones. Employees object to a policy that would let IT wipe their entire phone, including family photos. Which approach best protects company data while respecting employees' privacy?",
+  "choices": [
+   "Letting employees forward company files to their personal email instead",
+   "Removing passcodes so that IT can reach the phone quickly in an emergency",
+   "Allowing personal phones only if employees agree to a full wipe at any time",
+   "A managed work profile that keeps company apps and data separate so that IT can wipe only that profile"
+  ],
+  "answer": 3,
+  "explanation": "Containerization separates work data from personal data, so IT can enforce controls and selectively wipe the work container without touching personal content. Forwarding files to personal email moves data outside any control."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An intern's personal phone that is used for company email has been jailbroken (rooted) to install customized apps. Why should a company's device policy treat this as a serious risk?",
+  "choices": [
+   "Jailbreaking erases all encryption keys, so the phone cannot be locked",
+   "Jailbroken phones can no longer receive any email",
+   "Jailbreaking removes the operating system's built-in restrictions, so apps can escape their sandboxes and read other apps' data",
+   "Jailbroken phones cannot connect to Wi-Fi networks"
+  ],
+  "answer": 2,
+  "explanation": "Rooting or jailbreaking disables protections such as app sandboxing and code signing, so malicious apps can reach data that the OS would normally isolate. MDM policies commonly block such devices from company resources."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An accountant's laptop uses full-disk encryption. While she was logged in and working, malware from a phishing link copied her client spreadsheets to an outside server. A colleague asks why the encryption did not prevent this. Which answer is correct?",
+  "choices": [
+   "The malware must have broken the encryption algorithm to read the files",
+   "While the laptop is running and unlocked, the operating system decrypts files for any program running as the user, including the malware",
+   "Full-disk encryption works only on desktop computers, not on laptops",
+   "Encrypted files cannot be copied, so the stolen data must be from a backup"
+  ],
+  "answer": 1,
+  "explanation": "Full-disk encryption protects data at rest, such as on a stolen powered-off laptop; once the user unlocks the device, files are decrypted transparently for running programs. Stopping malware requires other controls, such as endpoint protection and least privilege."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A security review finds that most malware infections at a law firm began when employees enabled macros in Office documents received from outside the company. The firm still uses macros in a few internal templates. Which control best addresses the problem?",
+  "choices": [
+   "A policy that turns off spell-check in all Office documents",
+   "A rule that internal templates be stored on each employee's desktop",
+   "A policy that blocks macros in documents that came from the internet while allowing signed internal templates",
+   "A requirement that employees print documents before opening them"
+  ],
+  "answer": 2,
+  "explanation": "Blocking macros in files marked as coming from the internet removes the common infection path, and allowing only signed internal macros keeps needed templates working. The other choices do not affect macro execution."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A hospital is returning 120 laptops with solid-state drives (SSDs) to a leasing company. The drives held patient records. Which method most reliably ensures the data cannot be recovered?",
+  "choices": [
+   "Rename every folder so that the patient records are hard to find",
+   "Run the drive's built-in secure-erase (or cryptographic erase) function and verify the result, or physically destroy the drives",
+   "Perform a quick format of each drive before returning it",
+   "Delete the patient files and empty the recycle bin on each laptop"
+  ],
+  "answer": 1,
+  "explanation": "Deleting or quick-formatting removes only references to data, which can often be recovered. Secure-erase or cryptographic erase (destroying the drive's encryption key), or physical destruction, makes the data unrecoverable."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "On a workstation, an analyst sees a process named svchost.exe running from the folder C:\\Users\\Public\\Music\\. On this workstation, legitimate copies of svchost.exe run only from C:\\Windows\\System32\\. What is the most likely explanation?",
+  "choices": [
+   "The user copied a music player that happens to share the name",
+   "The file is safe, because its name matches a Microsoft process",
+   "Windows moves system processes to public folders to save disk space",
+   "Malware is disguising itself by using the name of a trusted system process"
+  ],
+  "answer": 3,
+  "explanation": "Attackers often name malware after trusted processes so that it blends into task lists; the unusual location gives it away. A process name alone never proves legitimacy."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A company replaces traditional antivirus with endpoint detection and response (EDR) on its laptops. Which capability does EDR add?",
+  "choices": [
+   "It records detailed activity on each endpoint so analysts can investigate an alert and isolate a host remotely",
+   "It prevents users from ever installing new software",
+   "It encrypts every file on the laptop so that malware cannot read it",
+   "It replaces the need for operating-system updates"
+  ],
+  "answer": 0,
+  "explanation": "EDR collects endpoint telemetry (processes, files, connections) and supports investigation and response actions such as remote isolation. It does not replace encryption, patching, or allowlisting."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A browser extension that promises \"one-click coupons\" requests permission to \"read and change all your data on all websites.\" Hundreds of employees at a retailer have installed it. Which risk is most significant?",
+  "choices": [
+   "The extension can change the laptop's startup code before the operating system loads",
+   "The extension will cause employees' browsers to load pages more slowly",
+   "The extension will reduce the coupons available to the retailer's own customers",
+   "The extension can read pages employees view, including company web apps, and could send that data elsewhere"
+  ],
+  "answer": 3,
+  "explanation": "An extension with access to all site data can read and modify everything shown in the browser, including sessions in internal web applications. Limiting extensions to an approved list reduces this risk."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A law office is returning a leased multifunction printer that scanned and copied thousands of client documents. The printer has an internal hard drive that stores copies of recent jobs. What is the main risk if it is returned as is?",
+  "choices": [
+   "Toner residue could reveal the content of past documents",
+   "Copies of client documents on the internal drive could be recovered by the next owner",
+   "The printer will refuse to work for the next customer",
+   "The printer's network settings will interfere with the leasing company's network"
+  ],
+  "answer": 1,
+  "explanation": "Many office printers keep scanned and printed jobs on internal storage, so that drive must be wiped or removed before disposal. The risk is to the confidentiality of client data."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An antivirus console shows these alerts within ten minutes:\n\n10:02  HR-PC04   Trojan detected in \\\\fileserver\\shared\\Forms\\timesheet_tool.exe — quarantined\n10:04  ENG-PC11  Same detection, same file path — quarantined\n10:05  SALES-PC2 Same detection, same file path — quarantined\n… (14 computers in total)\n\nWhich conclusion is best supported?",
+  "choices": [
+   "Each of the 14 computers was infected separately by its own phishing email",
+   "The trojan is spreading on its own by exploiting a flaw in the operating system",
+   "A malicious file on the shared folder is being opened from many computers, so the share is the source to investigate",
+   "The antivirus program itself is malfunctioning and should be uninstalled"
+  ],
+  "answer": 2,
+  "explanation": "Every detection points to the same file on the shared folder, so users are running one planted file from a common location; removing it and finding how it got there stops the spread. A self-spreading worm would not depend on users opening the same share path."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A phone maker's update notes say: \"Fixes a flaw that could let a malicious web page run code on the device.\" A user decides to wait a few months before installing it. What is the main risk of waiting?",
+  "choices": [
+   "Until the update is installed, visiting a malicious page could let an attacker run code on the phone",
+   "The flaw affects only phones that have already installed the update",
+   "The phone will stop receiving calls until the update is installed",
+   "The risk drops over time because attackers lose interest in old flaws"
+  ],
+  "answer": 0,
+  "explanation": "The update closes a known vulnerability, and once a fix is public, attackers know the flaw exists. Every day without the patch leaves the phone exposed."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "An online store runs its website on four identical web servers behind a load balancer and cannot afford downtime to install monthly operating-system patches. Which approach keeps the site available while still patching promptly?",
+  "choices": [
+   "Patch one server at a time: remove it from the load balancer, update and test it, then return it",
+   "Patch all four servers at the same moment during peak shopping hours",
+   "Wait until the hardware is replaced and install all patches on the new servers",
+   "Skip patches on web servers because downtime is more costly than attacks"
+  ],
+  "answer": 0,
+  "explanation": "A rolling update uses the redundancy already in place: the other servers carry traffic while each one is patched. Skipping or delaying patches leaves known flaws exposed on internet-facing systems."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Security researchers note that attacks against a flaw often increase in the days right AFTER the vendor releases a patch. Which explanation best accounts for this pattern?",
+  "choices": [
+   "Installing a patch creates a new flaw that attackers can then exploit",
+   "Attackers compare patched and unpatched code to find the flaw, then target systems that have not yet updated",
+   "Vendors deliberately include flaws in patches so they can sell later fixes",
+   "Patches disable antivirus software for several days after installation"
+  ],
+  "answer": 1,
+  "explanation": "A patch reveals where the weakness is, so attackers can reverse-engineer it and build exploits quickly. Organizations that delay patching face rising risk after release, not falling risk."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A network vulnerability scanner reports that a Linux server is vulnerable because its web server's version banner shows a release with a known flaw. The server's administrator shows that her distribution back-ported the fix into that same version number, and the package changelog lists the fix. How should the finding be classified, and what should follow?",
+  "choices": [
+   "As a false negative; the scanner missed an additional, more serious flaw",
+   "As a true negative; delete the scan report because it contains no useful results",
+   "As a likely false positive; confirm with the changelog or an authenticated check and document the exception",
+   "As a true positive; upgrade to a new major version anyway because banners never lie"
+  ],
+  "answer": 2,
+  "explanation": "The scanner inferred vulnerability from a version string, but the fix was back-ported without changing that string, so the alert is likely a false positive. Verifying with package data or an authenticated check and documenting the decision is sound practice."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A thief who steals a laptop restarts it, boots it from a USB drive containing a different operating system, and copies files straight from the internal disk, never facing the Windows login screen. Which combination of controls best prevents this?",
+  "choices": [
+   "A cable lock in the office and an asset tag on the bottom of the laptop",
+   "A longer Windows login password and a shorter screen-lock timer",
+   "A host firewall and up-to-date antivirus definitions",
+   "Full-disk encryption, plus a firmware password and a boot setting that blocks booting from external devices"
+  ],
+  "answer": 3,
+  "explanation": "Booting another OS bypasses the Windows login entirely, so the files must be unreadable without the key (encryption) and the firmware should refuse external boot. A Windows password or antivirus is never consulted in this attack."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A domestic-violence counselor helps a client whose phone has recently shown rapid battery drain, much higher data use, and an unfamiliar app with \"device administrator\" rights that the client did not install. Her former partner once had access to the phone. What is the most likely explanation?",
+  "choices": [
+   "A worm that spreads to other phones over Bluetooth",
+   "A normal operating-system update running in the background",
+   "Stalkerware (spyware) installed to monitor the client's messages and location",
+   "Adware that displays pop-up advertisements in the browser"
+  ],
+  "answer": 2,
+  "explanation": "Hidden monitoring apps drain the battery, send data continuously, and often request administrator rights to resist removal; prior physical access fits installation by the former partner. Adware shows ads rather than hiding, and an OS update would not add an unknown admin app."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A school district wants its laptop protections to cover prevention, detection, and recovery. Which set of controls covers all three?",
+  "choices": [
+   "Tested backups, a second set of backups, and a disaster-recovery plan",
+   "Application allowlisting, EDR alerts sent to the help desk, and tested backups of student work",
+   "A host firewall, application allowlisting, and full-disk encryption",
+   "EDR alerts, antivirus alerts, and a security-awareness poster"
+  ],
+  "answer": 1,
+  "explanation": "Allowlisting prevents unapproved code, EDR detects suspicious activity, and tested backups allow recovery. The other sets are concentrated in only one or two of the three functions."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A data-loss report shows that a product manager installed a personal cloud-sync app on her work laptop, and it has been copying her entire Documents folder, including confidential product plans, to her personal account. The app is legitimate software and contains no malware. Which risk does this create?",
+  "choices": [
+   "No risk exists because the app is not malware",
+   "The laptop's operating system will stop receiving updates",
+   "The sync app will encrypt the files and demand a ransom",
+   "Company data now sits in an account the company does not control, outside its access controls and monitoring"
+  ],
+  "answer": 3,
+  "explanation": "Unapproved (shadow IT) services move data beyond the organization's controls, so it cannot enforce access, retention, or deletion there. Software can be harmless in itself and still create a confidentiality risk."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An EDR tool alerts that a program unknown to IT, launched from a temporary folder on a file server, opened the memory of the system process that stores the credentials of logged-in users. Which attacker goal does this most strongly suggest?",
+  "choices": [
+   "Stealing passwords or password hashes to log in to other systems",
+   "Displaying advertisements to users of the file server",
+   "Slowing the server down to disrupt its availability",
+   "Encrypting the file server's shared folders for ransom"
+  ],
+  "answer": 0,
+  "explanation": "Reading the memory of the process that holds logon credentials is a hallmark of credential dumping, which attackers use to move laterally to other systems. The alert describes credential access, not encryption, adware, or a denial of service."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A new laptop image for a marketing team includes 12 preinstalled trial programs that nobody on the team uses. Why should IT remove them before deployment?",
+  "choices": [
+   "Unused programs prevent the laptop's antivirus from starting",
+   "Every installed program can contain flaws and must be patched, so unused programs add attack surface for no benefit",
+   "Removing programs is required before full-disk encryption can be turned on",
+   "Trial programs always contain hidden malware from the manufacturer"
+  ],
+  "answer": 1,
+  "explanation": "Least functionality means installing only what is needed; each unused program is code that can be exploited and must be kept updated. The issue is attack surface, not guaranteed malware."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The heuristic engine in a company's antivirus blocks an in-house inventory tool written by its own developers, because the tool compresses its own code and edits startup settings, behaviors common in malware. The developers confirm the tool is theirs and unchanged. Which response is best?",
+  "choices": [
+   "Verify the tool's hash or code-signing signature, then create a narrow exception for that signed version",
+   "Disable the antivirus on the developers' computers permanently",
+   "Tell developers to rename the tool so that the antivirus stops noticing it",
+   "Turn off heuristic detection for the whole company"
+  ],
+  "answer": 0,
+  "explanation": "Heuristics flag suspicious behavior and can produce false positives; after confirming the file's integrity, a narrow exception for the specific signed version keeps protection elsewhere. Disabling detection broadly would blind the company to real threats."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A server's security log shows:\n\n03:02:11  New local account created: \"support$\"\n03:02:14  \"support$\" added to the local Administrators group\n03:05:40  Remote login by \"support$\" from 10.7.3.88\n\nNo change request mentions this account. What is the most likely purpose of these actions?",
+  "choices": [
+   "Antivirus software is quarantining a suspicious file it found overnight",
+   "A user is resetting a forgotten password through the self-service portal",
+   "An intruder is creating a hidden administrator account to keep access to the server",
+   "The operating system is creating a routine account for automatic updates"
+  ],
+  "answer": 2,
+  "explanation": "An unrequested account with a name designed to look like a system account, given admin rights and used immediately, is a classic way to maintain privileged access. Routine update or password-reset processes do not create new admin accounts."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During an incident, investigators find that malware tried to stop the endpoint protection service on several laptops before it ran its main payload. On laptops where a particular setting was on, the attempt failed. Which setting most likely made the difference?",
+  "choices": [
+   "Automatic screen lock after five minutes of inactivity",
+   "A rule that hides the endpoint protection icon from the taskbar",
+   "Full-disk encryption of the laptop's internal drive",
+   "Tamper protection, which allows protection settings to be changed only from the central management console"
+  ],
+  "answer": 3,
+  "explanation": "Tamper protection stops local processes, even ones running as administrator, from disabling or reconfiguring the security agent. Screen lock and encryption do not affect whether a running program can stop a service."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A company rolls out a critical update to 1,200 laptops. On day 1, a pilot group of 60 laptops is updated. On day 3, 40% of all 1,200 laptops (including the pilot group) have it. By day 5, every laptop has it except 18 that have been powered off the entire time. What percentage of laptops are compliant on day 5?",
+  "choices": [
+   "40.0%",
+   "95.0%",
+   "98.5%",
+   "100%"
+  ],
+  "answer": 2,
+  "explanation": "(1,200 − 18) ÷ 1,200 = 0.985, or 98.5%. The 18 offline laptops still need the update as soon as they reconnect."
+ },
+ {
+  "exam_type": "AP_CYBER",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A security team records when five endpoint infections began (from forensic evidence) and when each was detected.\n\nIncident | Infection began | Detected\n1 | Mar 1, 08:00 | Mar 1, 20:00\n2 | Mar 4, 09:00 | Mar 6, 09:00\n3 | Mar 9, 12:00 | Mar 9, 18:00\n4 | Mar 12, 00:00 | Mar 13, 06:00\n5 | Mar 20, 10:00 | Mar 23, 22:00\n\nWhat was the mean time to detect, in hours?",
+  "choices": [
+   "24",
+   "30",
+   "36",
+   "48"
+  ],
+  "answer": 2,
+  "explanation": "The detection delays are 12, 48, 6, 30, and 84 hours, which total 180 hours, so the mean is 180 ÷ 5 = 36 hours. The value 30 is the median delay, not the mean."
+ }
+]
