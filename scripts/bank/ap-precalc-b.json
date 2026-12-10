@@ -561,7 +561,7 @@
    "105.5"
   ],
   "answer": 1,
-  "explanation": "The common difference is (41.5 − 17.5)/6 = 4, so a₂₅ = a₁₀ + 15(4) = 101.5. Scaling a₁₀ by 25/10 gives 103.75, which treats the sequence as proportional."
+  "explanation": "The common difference is (41.5 − 17.5)/6 = 4, so a₂₅ = a₁₀ + 15(4) = 101.5. Scaling a₁₀ by 25/10 gives about 103.8, which treats the sequence as proportional."
  },
  {
   "exam_type": "AP_PRECALC",
@@ -824,12 +824,12 @@
   "difficulty": 2,
   "stem": "The number of registered users of an app t months after launch is modeled by U(t) = 850 ln(t + 3). After how many months does the number of users reach 3000?",
   "choices": [
+   "0.529",
    "3.529",
    "31.104",
-   "32.294",
    "34.104"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Solve 850 ln(t + 3) = 3000: ln(t + 3) ≈ 3.529, so t = e^3.529 − 3 ≈ 31.104 months. Forgetting to subtract 3 gives 34.104; 3.529 is the value of ln(t + 3), not t."
  },
  {
@@ -872,7 +872,7 @@
    "386.902"
   ],
   "answer": 1,
-  "explanation": "b³ = 20.1/7.5 = 2.68, so going 3 more units multiplies by 2.68 again: y(8) = 20.1(2.68) ≈ 53.868. Using 2.68 as the factor per unit (instead of per 3 units) gives 20.1(2.68)³ ≈ 386.917; a linear model gives 32.700."
+  "explanation": "b³ = 20.1/7.5 = 2.68, so going 3 more units multiplies by 2.68 again: y(8) = 20.1(2.68) ≈ 53.868. Using 2.68 as the factor per unit (instead of per 3 units) gives 20.1(2.68)³ ≈ 386.902; a linear model gives 32.700."
  },
  {
   "exam_type": "AP_PRECALC",
@@ -943,5 +943,467 @@
   ],
   "answer": 1,
   "explanation": "P(t) = 200·2^(−3/5)·(2^(1/5))ᵗ, so a = 200·2^(−0.6) ≈ 131.951 (which is P(0)). The value 200 is P(3), not the initial value."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The height, in meters, of a seat on a rotating ride is h(t) = 12 − 10cos(2πt/30), where t is in seconds. What is the height of the seat at t = 7 seconds?",
+  "choices": [
+   "2.003",
+   "2.055",
+   "10.955",
+   "13.045"
+  ],
+  "answer": 2,
+  "explanation": "With the calculator in radian mode, h(7) = 12 − 10cos(14π/30) ≈ 12 − 10(0.1045) ≈ 10.955 m. Evaluating in degree mode gives about 2.003, which is wrong because the argument is in radians."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "Which of the following gives all solutions of sin x = 0.37 for 0 ≤ x < 2π ?",
+  "choices": [
+   "x ≈ 0.379 and x ≈ 2.763",
+   "x ≈ 0.379 and x ≈ 3.521",
+   "x ≈ 0.379 and x ≈ 5.904",
+   "x ≈ 0.379 only"
+  ],
+  "answer": 0,
+  "explanation": "arcsin 0.37 ≈ 0.379 is in Quadrant I. Sine is also positive in Quadrant II, giving π − 0.379 ≈ 2.763. The angle 2π − 0.379 has a negative sine."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "A straight ramp is 9 meters long and rises 4 meters vertically from bottom to top. What is the angle, in radians, between the ramp and the horizontal ground?",
+  "choices": [
+   "0.418",
+   "0.461",
+   "1.110",
+   "1.153"
+  ],
+  "answer": 1,
+  "explanation": "The ramp is the hypotenuse, so sin θ = 4/9 and θ = arcsin(4/9) ≈ 0.461. Using arctan(4/9) ≈ 0.418 treats 9 m as the horizontal distance."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "The point (−3, 4) is written in polar form (r, θ) with r > 0 and 0 ≤ θ < 2π. What is θ ?",
+  "choices": [
+   "−0.927",
+   "0.927",
+   "2.214",
+   "5.356"
+  ],
+  "answer": 2,
+  "explanation": "tan θ = −4/3 and the point is in Quadrant II, so θ = π − arctan(4/3) ≈ 2.214. The calculator value arctan(−4/3) ≈ −0.927 is in Quadrant IV and outside the required interval."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the solution of sec x = 3 in the interval 0 < x < π/2 ?",
+  "choices": [
+   "−1.010",
+   "0.322",
+   "0.340",
+   "1.231"
+  ],
+  "answer": 3,
+  "explanation": "sec x = 3 means cos x = 1/3, so x = arccos(1/3) ≈ 1.231. Computing 1/cos 3 finds sec 3, not the angle whose secant is 3; arcsin(1/3) ≈ 0.340 uses the wrong function."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "A sensor shows that the height of a floating buoy reaches consecutive maximums at t = 3.2 seconds and t = 11.6 seconds. If the height is modeled by h(t) = a sin(b(t − c)) + d with b > 0, what is b ?",
+  "choices": [
+   "0.119",
+   "0.374",
+   "0.748",
+   "8.400"
+  ],
+  "answer": 2,
+  "explanation": "The period is 11.6 − 3.2 = 8.4 seconds, and b = 2π/period = 2π/8.4 ≈ 0.748. Using π/8.4 treats 8.4 as half a period; 8.4 itself is the period."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "An angle θ in standard position has a terminal ray that passes through the point (2, −5). What is sin θ ?",
+  "choices": [
+   "−2.500",
+   "−0.928",
+   "0.371",
+   "0.928"
+  ],
+  "answer": 1,
+  "explanation": "r = √(2² + (−5)²) = √29, so sin θ = y/r = −5/√29 ≈ −0.928. The value 0.371 = 2/√29 is cos θ, and −2.5 is tan θ."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "For the polar function r = θ + sin(2θ), what is the average rate of change of r with respect to θ on the interval 0.5 ≤ θ ≤ 1.5 ?",
+  "choices": [
+   "−0.700",
+   "0.300",
+   "1.000",
+   "1.641"
+  ],
+  "answer": 1,
+  "explanation": "(r(1.5) − r(0.5))/(1.5 − 0.5) = (1.641 − 1.341)/1 ≈ 0.300. The value 1.000 is the rate for r = θ alone, ignoring the sine term."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the average rate of change of h(t) = 5 sin(πt/4) + 10 over the interval [1, 2.5] ?",
+  "choices": [
+   "−0.723",
+   "0.434",
+   "0.723",
+   "1.084"
+  ],
+  "answer": 2,
+  "explanation": "(h(2.5) − h(1))/1.5 = (14.619 − 13.536)/1.5 ≈ 0.723. Forgetting to divide by the interval length 1.5 gives 1.084."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 1,
+  "stem": "What is the value of csc(2.1) ?",
+  "choices": [
+   "−1.981",
+   "0.863",
+   "1.158",
+   "27.290"
+  ],
+  "answer": 2,
+  "explanation": "csc(2.1) = 1/sin(2.1) ≈ 1/0.8632 ≈ 1.158 (radian mode). 1/cos(2.1) ≈ −1.980 is sec(2.1); about 27.290 comes from degree mode."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The depth of water in a harbor, in meters, t hours after midnight is D(t) = 4 + 2.5 sin(π(t − 2)/6). At what time t, in hours, does the depth first reach 5.5 meters?",
+  "choices": [
+   "1.229",
+   "2.644",
+   "3.229",
+   "6.771"
+  ],
+  "answer": 2,
+  "explanation": "Solve sin(π(t − 2)/6) = 0.6: π(t − 2)/6 = arcsin 0.6 ≈ 0.6435, so t ≈ 2 + 1.229 = 3.229. The value 6.771 is the second time the depth equals 5.5 m, when it is falling."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The average daily high temperature in a city reaches a minimum of 5°C at t = 1 (January) and a maximum of 31°C at t = 7 (July), where t is the month number. The temperature is modeled by a sinusoidal function with period 12 months. What does the model predict for t = 4.5 ?",
+  "choices": [
+   "14.635",
+   "18.000",
+   "20.167",
+   "21.365"
+  ],
+  "answer": 3,
+  "explanation": "Midline 18, amplitude 13, period 12 and minimum at t = 1 give T(t) = 18 − 13cos(π(t − 1)/6). Then T(4.5) = 18 − 13cos(7π/12) ≈ 21.365. Linear interpolation between the minimum and maximum gives 20.167, which ignores the curved shape."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the greatest solution of 2cos(3x) = 1.2 in the interval [0, π] ?",
+  "choices": [
+   "0.309",
+   "1.785",
+   "2.403",
+   "7.210"
+  ],
+  "answer": 2,
+  "explanation": "cos(3x) = 0.6 gives 3x = 0.927, 5.356, 7.210 in [0, 3π], so x = 0.309, 1.785, 2.403. The greatest is 2.403. The value 7.210 forgets to divide by 3."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "For the polar curve r = 2 + 3cos θ, what is the y-coordinate, in rectangular coordinates, of the point where θ = 2 ?",
+  "choices": [
+   "−0.313",
+   "0.683",
+   "0.752",
+   "1.819"
+  ],
+  "answer": 1,
+  "explanation": "r(2) = 2 + 3cos 2 ≈ 0.752, so y = r sin θ ≈ 0.752(0.909) ≈ 0.683. The value −0.313 is the x-coordinate r cos θ."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "For the polar function r = 1 + 2sin θ, what is the average rate of change of r with respect to θ on the interval [0, π/2] ?",
+  "choices": [
+   "0.637",
+   "1.273",
+   "2.000",
+   "3.000"
+  ],
+  "answer": 1,
+  "explanation": "r(π/2) = 3 and r(0) = 1, so the average rate of change is (3 − 1)/(π/2) = 4/π ≈ 1.273. The value 2.000 is the change in r without dividing by the interval length π/2."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the solution of tan x = 2.5 in the interval π < x < 3π/2 ?",
+  "choices": [
+   "1.190",
+   "1.951",
+   "4.332",
+   "5.093"
+  ],
+  "answer": 2,
+  "explanation": "arctan 2.5 ≈ 1.190 is in Quadrant I. Tangent has period π, so the solution in (π, 3π/2) is π + 1.190 ≈ 4.332. The value 5.093 is in Quadrant IV, where tangent is negative."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "A sinusoidal function g has a maximum at (1.5, 9), and the next minimum after it is at (4, 1). What is g(2.2) ?",
+  "choices": [
+   "4.250",
+   "7.550",
+   "8.082",
+   "10.099"
+  ],
+  "answer": 1,
+  "explanation": "Midline (9 + 1)/2 = 5, amplitude 4 and period 2(4 − 1.5) = 5, so g(x) = 5 + 4cos(2π(x − 1.5)/5) and g(2.2) ≈ 7.550. Using a period of 2.5 (the max-to-min distance) gives 4.250."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the smallest positive solution of 2sin²x − 3cos x = 1 ?",
+  "choices": [
+   "0.281",
+   "1.286",
+   "1.855",
+   "4.997"
+  ],
+  "answer": 1,
+  "explanation": "Replace sin²x with 1 − cos²x: 2cos²x + 3cos x − 1 = 0, so cos x = (−3 + √17)/4 ≈ 0.281 (the other root is less than −1). Then x = arccos(0.281) ≈ 1.286. The value 0.281 is cos x, not x."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the value of cos(arctan 1.8) ?",
+  "choices": [
+   "−0.227",
+   "0.486",
+   "0.556",
+   "0.874"
+  ],
+  "answer": 1,
+  "explanation": "If tan θ = 1.8 with θ in Quadrant I, a right triangle with legs 1 and 1.8 has hypotenuse √4.24, so cos θ = 1/√4.24 ≈ 0.486. cos(1.8) ≈ −0.227 treats 1.8 as the angle."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the maximum value of f(x) = 3sin(2x) + 2cos x on the interval [0, 2π] ?",
+  "choices": [
+   "0.680",
+   "3.000",
+   "4.489",
+   "5.000"
+  ],
+  "answer": 2,
+  "explanation": "Graphing f shows its highest point at x ≈ 0.680, where f ≈ 4.489. Adding the amplitudes 3 + 2 = 5 assumes both terms reach their maximums at the same x, which they do not."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "Let f(x) = 3tan(πx/8) + 1. What is the least positive value of x for which f(x) = 6 ?",
+  "choices": [
+   "1.030",
+   "2.624",
+   "2.819",
+   "2.969"
+  ],
+  "answer": 1,
+  "explanation": "tan(πx/8) = 5/3, so πx/8 = arctan(5/3) ≈ 1.030 and x ≈ 2.624. Stopping at 1.030 forgets to solve for x; ignoring the + 1 gives 2.819."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "What is the period of f(x) = 3sin(2x) + cos(3x) ?",
+  "choices": [
+   "2.094",
+   "3.142",
+   "6.283",
+   "12.566"
+  ],
+  "answer": 2,
+  "explanation": "sin(2x) has period π and cos(3x) has period 2π/3. The sum repeats when both repeat, at the least common multiple 2π ≈ 6.283, which a graph confirms. Using the period of one term alone gives π or 2π/3."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 2,
+  "stem": "The number of visitors at a beach, in hundreds, t hours after 6 a.m. is f(t) = 4 sin(π(t − 1)/6) + 10 for 0 ≤ t ≤ 12. For how many hours is the number of visitors greater than 1200?",
+  "choices": [
+   "2.0",
+   "4.0",
+   "6.0",
+   "8.0"
+  ],
+  "answer": 1,
+  "explanation": "f(t) > 12 when sin(π(t − 1)/6) > 0.5, so π/6 < π(t − 1)/6 < 5π/6, which gives 2 < t < 6: a total of 4.0 hours. Answering 6.0 counts the entire half-period during which f is above its midline of 10."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Which of the following describes all x in [0, 2π] for which sin x > 0.4 + 0.1x ?",
+  "choices": [
+   "0.463 < x < 2.442",
+   "0.412 < x < 2.730",
+   "0 ≤ x < 0.463 or 2.442 < x ≤ 2π",
+   "0.463 < x < π"
+  ],
+  "answer": 0,
+  "explanation": "Graph y = sin x and y = 0.4 + 0.1x; they intersect at x ≈ 0.463 and x ≈ 2.442, and the sine curve is above the line between them. Solving sin x > 0.4 ignores the 0.1x term."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "Consider the polar function r = 3sin(2θ). Which statement is true on the interval π/2 < θ < 3π/4 ?",
+  "choices": [
+   "r is negative and decreasing, so the points on the graph are getting farther from the origin.",
+   "r is negative and decreasing, so the points on the graph are getting closer to the origin.",
+   "r is positive and increasing, so the points on the graph are getting farther from the origin.",
+   "r is negative and increasing, so the points on the graph are getting farther from the origin."
+  ],
+  "answer": 0,
+  "explanation": "For π/2 < θ < 3π/4, 2θ is between π and 3π/2, where sine is negative and decreasing from 0 to −1. A negative r moving away from 0 means |r| increases, so the points move farther from the origin."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "A Ferris wheel has a diameter of 40 meters, its center is 25 meters above the ground, and it completes one revolution every 6 minutes. A rider boards at the lowest point. During one revolution, for how many minutes is the rider more than 38 meters above the ground?",
+  "choices": [
+   "0.824",
+   "1.649",
+   "2.000",
+   "4.351"
+  ],
+  "answer": 1,
+  "explanation": "h(t) = 25 − 20cos(πt/3). h > 38 when cos(πt/3) < −0.65, i.e. 2.278 < πt/3 < 4.005, so 2.176 < t < 3.824, about 1.649 minutes. The value 4.351 is the time spent at or below 38 m."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "The table shows values of a periodic quantity y at times x.\n\nx:  0      1      2      3      4      5      6      7\ny:  2.548  4.764  7.461  8.599  7.315  4.582  2.468  2.573\n\nUsing a sinusoidal regression of the form y = a sin(bx + c) + d, what value of y is predicted at x = 9.5 ?",
+  "choices": [
+   "3.52",
+   "4.68",
+   "5.40",
+   "8.34"
+  ],
+  "answer": 3,
+  "explanation": "Sinusoidal regression gives y ≈ 3.20 sin(0.90x + (−1.10)) + 5.40, so y(9.5) ≈ 8.34. The value 5.40 is only the midline; polynomial regressions do not repeat and give very different predictions outside the data."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "What is the value of arccos(cos 4) ?",
+  "choices": [
+   "−0.654",
+   "0.858",
+   "2.283",
+   "4.000"
+  ],
+  "answer": 2,
+  "explanation": "cos 4 ≈ −0.654, and arccos returns an angle in [0, π]. Since cos(2π − 4) = cos 4 and 2π − 4 ≈ 2.283 is in [0, π], the value is 2.283. The answer 4 ignores the restricted range of arccos."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "The polar curves r = 2sin θ and r = 1 + cos θ intersect at the pole and at one other point with 0 < θ < π. What is the x-coordinate, in rectangular coordinates, of that other point?",
+  "choices": [
+   "0.927",
+   "0.960",
+   "1.280",
+   "1.600"
+  ],
+  "answer": 1,
+  "explanation": "Solve 2sin θ = 1 + cos θ (graph both or use 2sin θ − cos θ = 1): θ ≈ 0.927, where r = 1.6. Then x = r cos θ = 1.6(0.6) = 0.960. The value 1.280 is the y-coordinate r sin θ, and 1.600 is r."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "How many real solutions does the equation 3sin x = x − 1 have?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Any solution has |x − 1| ≤ 3, so −2 ≤ x ≤ 4. Graphing y = 3sin x and y = x − 1 on that window shows exactly 3 intersection points. Checking only 0 ≤ x ≤ 2π misses the solution with x < 0."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "In a certain city, the longest day of the year has 15.2 hours of daylight (day t = 172) and the shortest has 9.1 hours (day t = 355). Daylight hours are modeled by a sinusoidal function with period 365 days. According to the model, at about what value of t in the first half of the year does daylight first reach 13 hours?",
+  "choices": [
+   "74.8",
+   "97.2",
+   "106.4",
+   "246.8"
+  ],
+  "answer": 1,
+  "explanation": "D(t) = 12.15 + 3.05cos(2π(t − 172)/365). Solving D(t) = 13 gives cos(2π(t − 172)/365) ≈ 0.2787, so t ≈ 172 − 74.8 ≈ 97.2. Linear interpolation between the shortest and longest days gives about 106.4."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "What is the greatest solution of 3cos²x − 2cos x − 0.5 = 0 in the interval [0, 2π) ?",
+  "choices": [
+   "0.535",
+   "1.766",
+   "4.517",
+   "5.748"
+  ],
+  "answer": 3,
+  "explanation": "The quadratic in cos x gives cos x ≈ 0.860 or cos x ≈ −0.194. The four solutions in [0, 2π) are x ≈ 0.535, 1.766, 4.517, 5.748, so the greatest is 5.748. Stopping at arccos values gives only solutions in [0, π]."
+ },
+ {
+  "exam_type": "AP_PRECALC",
+  "section": "calc",
+  "difficulty": 3,
+  "stem": "For the polar function r = 1 + 2cos θ with 0 ≤ θ < 2π, on which interval is r negative?",
+  "choices": [
+   "2.094 < θ < 4.189",
+   "1.571 < θ < 4.712",
+   "1.047 < θ < 5.236",
+   "2.094 < θ < π"
+  ],
+  "answer": 0,
+  "explanation": "r < 0 when cos θ < −1/2, which happens for 2π/3 < θ < 4π/3 (about 2.094 to 4.189). On this interval the graph traces the inner loop. Using cos θ < 0 gives π/2 to 3π/2, which is too wide."
  }
 ]

@@ -66,8 +66,8 @@
   "stem": "Which conclusion is best supported by the results?",
   "choices": [
    "Infants lack object permanence until they can search for objects hidden behind a screen.",
-   "Infants appear to form expectations about small numbers of objects earlier than Piaget's stage theory predicted.",
-   "Infants pay attention mainly to events that match what they expect to see.",
+   "Infants seem to expect simple quantities earlier than Piaget's stage theory predicted.",
+   "Infants pay closer attention to events that match what they have learned to expect.",
    "Infants at 5 months have entered Piaget's preoperational stage of cognitive development."
   ],
   "answer": 1,
@@ -222,8 +222,8 @@
   "stem": "Which research finding presents the greatest challenge to Piaget's original stage theory?",
   "choices": [
    "Children across many cultures progress through cognitive milestones in roughly the same order.",
-   "Most preschoolers fail conservation tasks that use liquids poured into differently shaped containers.",
-   "Children often show abilities, such as some understanding of others' perspectives, earlier than Piaget proposed when tasks are simplified.",
+   "Most preschoolers fail conservation tasks that use liquids poured into new containers.",
+   "With simpler tasks, children often show abilities earlier than Piaget proposed.",
    "Adolescents are better than young children at reasoning about abstract and hypothetical problems."
   ],
   "answer": 2,
@@ -417,10 +417,10 @@
   "difficulty": 3,
   "stem": "A survey of 2,000 families finds that children of authoritative parents tend to have higher social competence than children of other parents. Which conclusion is most justified?",
   "choices": [
-   "Authoritative parenting causes children to become more socially competent.",
-   "Authoritative parenting and social competence are related, but children's own traits might influence how their parents behave.",
-   "Social competence is mostly inherited, so parenting style has no effect on it.",
-   "Because the sample was large, the survey shows a cause-and-effect relationship."
+   "Authoritative parenting causes children to become more socially competent than other parenting does.",
+   "The two are related, but children's own traits might also shape how their parents behave.",
+   "Social competence is mostly inherited, so parenting style has no real effect on it in childhood.",
+   "Because the sample was very large, the survey shows a cause-and-effect relationship between them."
   ],
   "answer": 1,
   "explanation": "A survey establishes a correlation, not causation; for example, easygoing, socially skilled children may elicit more reasoned parenting. A large sample makes a correlation more reliable but does not make it causal."
@@ -613,9 +613,9 @@
   "difficulty": 3,
   "stem": "Researchers measured shyness in 200 children at age 2 and again at age 12. Children who were extremely shy at age 2 were more likely than others to be shy at age 12, but many had become moderately outgoing. Which conclusion about the developmental issue of stability and change is best supported?",
   "choices": [
-   "Temperament is fixed at birth and does not change across childhood.",
-   "Temperament shows some stability over time, but it can also change with development and experience.",
-   "Temperament at age 2 is unrelated to personality at age 12.",
+   "Temperament is fixed at birth and does not change across the childhood years.",
+   "Temperament shows some stability, but it can also change with experience.",
+   "Temperament at age 2 is unrelated to a child's personality at age 12.",
    "Changes in shyness were caused by the children's parenting styles."
   ],
   "answer": 1,
@@ -642,7 +642,7 @@
   "difficulty": 1,
   "stem": "In this program, the tokens function as",
   "choices": [
-   "conditioned (secondary) reinforcers",
+   "conditioned reinforcers",
    "primary reinforcers",
    "negative reinforcers",
    "unconditioned stimuli"
@@ -660,7 +660,7 @@
    "It shows that the tokens became intrinsically motivating for Eli after the first phase ended.",
    "It shows that Eli's improvement generalized from reading period to other parts of the school day.",
    "It allows the results to be generalized to all second-graders who have trouble staying seated.",
-   "It shows the behavior changed each time the program was added or removed, making a coincidental cause such as maturation unlikely."
+   "It shows the behavior changed whenever the program was added or removed, so maturation is an unlikely cause."
   ],
   "answer": 3,
   "explanation": "In a reversal (ABAB) design, behavior that worsens when the intervention is withdrawn and improves when it returns points to the intervention as the cause. A single child's data cannot be generalized to all second-graders, and no other settings were measured.",
@@ -878,10 +878,10 @@
   "difficulty": 3,
   "stem": "In one group of rats, a tone is always followed by a shock. In a second group, shocks occur exactly as often after the tone, but they also occur just as often when no tone has played. Only the first group learns to fear the tone. This finding best supports the idea that classical conditioning depends on",
   "choices": [
-   "the number of times the two stimuli are paired",
-   "how reliably the conditioned stimulus predicts the unconditioned stimulus",
-   "the intensity of the unconditioned stimulus",
-   "whether the response is voluntary or involuntary"
+   "how many times the tone and shock are paired",
+   "how reliably the tone predicts the shock",
+   "how intense the shock is for each rat",
+   "how long the tone lasts on each trial"
   ],
   "answer": 1,
   "explanation": "Both groups received the same number of tone–shock pairings, but only for the first group did the tone predict the shock; this shows that conditioning involves learning predictive relationships, a cognitive element."
@@ -907,8 +907,8 @@
   "stem": "In the 1920s, researchers conditioned a fear of white rats in an infant by pairing a rat with a sudden loud noise, and the fear generalized to other furry objects. Why would a research ethics board reject this procedure today?",
   "choices": [
    "It used a single participant instead of a large random sample.",
-   "It did not include a placebo group for comparison.",
-   "It deliberately exposed a participant who could not consent to lasting psychological harm.",
+   "It did not include a placebo group to compare with the infant.",
+   "It deliberately caused lasting distress in a participant who could not consent.",
    "It used classical conditioning rather than operant conditioning."
   ],
   "answer": 2,
@@ -1103,7 +1103,7 @@
   "stem": "A baseball player happened to wear the same unwashed socks during a five-game winning streak. Now he refuses to wash them before any game. His behavior is best explained by",
   "choices": [
    "the Premack principle",
-   "superstitious behavior produced by accidental reinforcement",
+   "superstitious behavior",
    "negative punishment",
    "vicarious reinforcement"
   ],
@@ -1116,10 +1116,10 @@
   "difficulty": 3,
   "stem": "A father frequently spanks his 6-year-old for hitting her younger brother. The hitting stops when the father is home but continues when he is away, and the girl begins hitting classmates at school. Which conclusion is most consistent with research on punishment?",
   "choices": [
-   "Physical punishment is effective because it permanently eliminates the punished behavior.",
-   "The girl's hitting at school is an example of negative reinforcement for her father's behavior.",
-   "Physical punishment can suppress behavior only when the punisher is present and can model aggression as a way to solve problems.",
-   "The punishment failed only because it was too mild to be effective."
+   "Spanking is effective because it permanently eliminates the punished behavior.",
+   "The girl's hitting at school negatively reinforces her father's spanking.",
+   "Spanking tends to suppress behavior only while the punisher is present and can model aggression.",
+   "The punishment failed only because it was too mild to change her behavior."
   ],
   "answer": 2,
   "explanation": "Research shows that punished behavior is often suppressed rather than forgotten, reappearing when the punisher is absent, and that physical punishment models aggression."
@@ -1214,10 +1214,10 @@
   "difficulty": 3,
   "stem": "In a study, children in one group are praised by an enthusiastic, experienced teacher for correct spelling, while children in another group receive no praise from a new, quieter teacher. The praised group improves more. What is the main problem with concluding that praise caused the improvement?",
   "choices": [
-   "The study has no dependent variable.",
-   "The children were not given a placebo.",
+   "The study has no measurable dependent variable.",
+   "The children in neither group were given a placebo.",
    "Praise is confounded with differences between the teachers.",
-   "Praise is a primary reinforcer."
+   "Praise works only as a primary reinforcer for children."
   ],
   "answer": 2,
   "explanation": "Because the groups differed in both praise and teacher, any difference could be due to the teacher rather than the praise; this is a confounding variable."
@@ -1299,9 +1299,9 @@
   "stem": "In a study of a new reading program, students are randomly assigned to the program or to regular instruction. Students in the program score higher, but the researchers learn that the program students knew they were in a special study and were visited often by observers. Which alternative explanation should the researchers consider?",
   "choices": [
    "Students in the regular group had higher initial reading ability.",
-   "The random assignment created groups that differed in age.",
-   "Participants improved because of the extra attention of being studied rather than the program itself.",
-   "The program students were less motivated than the comparison group."
+   "The random assignment created groups that differed greatly in age.",
+   "The attention of being studied, not the program, improved scores.",
+   "The program students were less motivated than the regular group."
   ],
   "answer": 2,
   "explanation": "Knowing one is being observed or receiving special attention can change behavior; to rule this out, the comparison group should receive similar attention."
@@ -1319,5 +1319,1313 @@
   ],
   "answer": 1,
   "explanation": "Counterbalancing varies the order of conditions across participants so that practice or fatigue effects are spread evenly over both conditions."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In the condition with 6 unanimous confederates, on what percentage of critical trials did participants conform, on average?",
+  "choices": [
+   "4.2%",
+   "30%",
+   "35%",
+   "42%"
+  ],
+  "answer": 2,
+  "explanation": "Participants conformed on 4.2 of 12 critical trials, and 4.2 ÷ 12 = 0.35, or 35%. The value 30% is the rate for the 3-confederate condition (3.6 ÷ 12).",
+  "passage": "Participants listened to sets of three sound clips and said aloud which clip lasted longest. When tested alone, people almost never made errors. In the group conditions, each participant answered last, after several confederates who gave the same wrong answer on 12 critical trials. Twenty participants were randomly assigned to each condition.\n\nCondition | Mean critical trials on which participant conformed (out of 12)\nAlone (no confederates) | 0.2\n3 confederates, unanimous | 3.6\n6 confederates, unanimous | 4.2\n6 confederates, one of whom gives the correct answer | 1.1\n6 confederates, unanimous; participant writes answer privately | 1.0"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Conformity dropped sharply when participants wrote their answers privately. This result suggests that conformity in the public conditions was driven mainly by",
+  "choices": [
+   "informational social influence",
+   "group polarization",
+   "social facilitation",
+   "normative social influence"
+  ],
+  "answer": 3,
+  "explanation": "Normative social influence is conforming to gain approval or avoid rejection, which matters only when others can see one's answer. If participants had truly been persuaded that the group was right (informational influence), they would have conformed privately as well.",
+  "passage": "Participants listened to sets of three sound clips and said aloud which clip lasted longest. When tested alone, people almost never made errors. In the group conditions, each participant answered last, after several confederates who gave the same wrong answer on 12 critical trials. Twenty participants were randomly assigned to each condition.\n\nCondition | Mean critical trials on which participant conformed (out of 12)\nAlone (no confederates) | 0.2\n3 confederates, unanimous | 3.6\n6 confederates, unanimous | 4.2\n6 confederates, one of whom gives the correct answer | 1.1\n6 confederates, unanimous; participant writes answer privately | 1.0"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which conclusion is best supported by the data?",
+  "choices": [
+   "Breaking the group's unanimity reduced conformity more than doubling the number of confederates increased it.",
+   "Conformity increased in direct proportion to the number of confederates in the group.",
+   "Participants in every group condition conformed on most of the critical trials.",
+   "Participants conformed because the clips were too similar in length to judge accurately."
+  ],
+  "answer": 0,
+  "explanation": "One dissenter cut conformity from 4.2 to 1.1 trials, while going from 3 to 6 confederates raised it only from 3.6 to 4.2. Participants made almost no errors alone, so the task was not ambiguous.",
+  "passage": "Participants listened to sets of three sound clips and said aloud which clip lasted longest. When tested alone, people almost never made errors. In the group conditions, each participant answered last, after several confederates who gave the same wrong answer on 12 critical trials. Twenty participants were randomly assigned to each condition.\n\nCondition | Mean critical trials on which participant conformed (out of 12)\nAlone (no confederates) | 0.2\n3 confederates, unanimous | 3.6\n6 confederates, unanimous | 4.2\n6 confederates, one of whom gives the correct answer | 1.1\n6 confederates, unanimous; participant writes answer privately | 1.0"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which concept do the results best illustrate?",
+  "choices": [
+   "Social facilitation",
+   "Group polarization",
+   "The foot-in-the-door phenomenon",
+   "The bystander effect"
+  ],
+  "answer": 3,
+  "explanation": "The more other people appeared to be present, the less likely each participant was to help, which is the bystander effect, often explained by diffusion of responsibility.",
+  "passage": "College students completing an online study in a shared virtual room received a chat message from another user: \"I feel faint—can someone call my roommate?\" The researchers varied how many other users appeared to be present in the room (all were fictitious). The graph shows the percentage of participants in each condition who responded within 2 minutes.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 280\" width=\"380\" height=\"280\" font-family=\"sans-serif\"><line x1=\"55\" y1=\"220\" x2=\"365\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"55\" y1=\"220\" x2=\"55\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"51\" y1=\"220.0\" x2=\"55\" y2=\"220.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"225.0\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"51\" y1=\"170.0\" x2=\"55\" y2=\"170.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"175.0\" font-size=\"13\" text-anchor=\"end\">25</text><line x1=\"51\" y1=\"120.0\" x2=\"55\" y2=\"120.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"125.0\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"51\" y1=\"70.0\" x2=\"55\" y2=\"70.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"75.0\" font-size=\"13\" text-anchor=\"end\">75</text><line x1=\"51\" y1=\"20.0\" x2=\"55\" y2=\"20.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"25.0\" font-size=\"13\" text-anchor=\"end\">100</text><rect x=\"78.0\" y=\"64.0\" width=\"44\" height=\"156.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"100.0\" y=\"58.0\" font-size=\"13\" text-anchor=\"middle\">78%</text><text x=\"100.0\" y=\"238\" font-size=\"13\" text-anchor=\"middle\">0</text><rect x=\"153.0\" y=\"108.0\" width=\"44\" height=\"112.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"175.0\" y=\"102.0\" font-size=\"13\" text-anchor=\"middle\">56%</text><text x=\"175.0\" y=\"238\" font-size=\"13\" text-anchor=\"middle\">2</text><rect x=\"228.0\" y=\"150.0\" width=\"44\" height=\"70.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"250.0\" y=\"144.0\" font-size=\"13\" text-anchor=\"middle\">35%</text><text x=\"250.0\" y=\"238\" font-size=\"13\" text-anchor=\"middle\">5</text><rect x=\"303.0\" y=\"176.0\" width=\"44\" height=\"44.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"325.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\">22%</text><text x=\"325.0\" y=\"238\" font-size=\"13\" text-anchor=\"middle\">10</text><text x=\"210.0\" y=\"260\" font-size=\"13\" text-anchor=\"middle\">Number of other users shown in room</text><text x=\"16\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 120.0)\">% who responded within 2 min</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "By how many percentage points did the response rate differ between participants who believed they were alone and those who believed 10 others were present?",
+  "choices": [
+   "22",
+   "43",
+   "56",
+   "78"
+  ],
+  "answer": 2,
+  "explanation": "The response rate fell from 78% with no others to 22% with 10 others, a difference of 78 − 22 = 56 percentage points.",
+  "passage": "College students completing an online study in a shared virtual room received a chat message from another user: \"I feel faint—can someone call my roommate?\" The researchers varied how many other users appeared to be present in the room (all were fictitious). The graph shows the percentage of participants in each condition who responded within 2 minutes.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 280\" width=\"380\" height=\"280\" font-family=\"sans-serif\"><line x1=\"55\" y1=\"220\" x2=\"365\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"55\" y1=\"220\" x2=\"55\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"51\" y1=\"220.0\" x2=\"55\" y2=\"220.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"225.0\" font-size=\"13\" text-anchor=\"end\">0</text><line x1=\"51\" y1=\"170.0\" x2=\"55\" y2=\"170.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"175.0\" font-size=\"13\" text-anchor=\"end\">25</text><line x1=\"51\" y1=\"120.0\" x2=\"55\" y2=\"120.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"125.0\" font-size=\"13\" text-anchor=\"end\">50</text><line x1=\"51\" y1=\"70.0\" x2=\"55\" y2=\"70.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"75.0\" font-size=\"13\" text-anchor=\"end\">75</text><line x1=\"51\" y1=\"20.0\" x2=\"55\" y2=\"20.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"48\" y=\"25.0\" font-size=\"13\" text-anchor=\"end\">100</text><rect x=\"78.0\" y=\"64.0\" width=\"44\" height=\"156.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"100.0\" y=\"58.0\" font-size=\"13\" text-anchor=\"middle\">78%</text><text x=\"100.0\" y=\"238\" font-size=\"13\" text-anchor=\"middle\">0</text><rect x=\"153.0\" y=\"108.0\" width=\"44\" height=\"112.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"175.0\" y=\"102.0\" font-size=\"13\" text-anchor=\"middle\">56%</text><text x=\"175.0\" y=\"238\" font-size=\"13\" text-anchor=\"middle\">2</text><rect x=\"228.0\" y=\"150.0\" width=\"44\" height=\"70.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"250.0\" y=\"144.0\" font-size=\"13\" text-anchor=\"middle\">35%</text><text x=\"250.0\" y=\"238\" font-size=\"13\" text-anchor=\"middle\">5</text><rect x=\"303.0\" y=\"176.0\" width=\"44\" height=\"44.0\" fill=\"#0a1f44\" stroke=\"black\" stroke-width=\"2\"/><text x=\"325.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\">22%</text><text x=\"325.0\" y=\"238\" font-size=\"13\" text-anchor=\"middle\">10</text><text x=\"210.0\" y=\"260\" font-size=\"13\" text-anchor=\"middle\">Number of other users shown in room</text><text x=\"16\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 16 120.0)\">% who responded within 2 min</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which theory best explains the attitude change in the high-choice condition?",
+  "choices": [
+   "Social exchange theory",
+   "Cognitive dissonance theory",
+   "Drive-reduction theory",
+   "Two-factor theory of emotion"
+  ],
+  "answer": 1,
+  "explanation": "Freely arguing for a position one opposes creates uncomfortable tension between behavior and attitude; people reduce this dissonance by shifting their attitude toward the behavior.",
+  "passage": "Students who opposed a proposed tuition increase were asked to write a persuasive essay in favor of it. Students were randomly assigned to one of three conditions. In the high-choice condition, the experimenter stressed that writing the essay was entirely up to them. In the low-choice condition, the experimenter simply told them to write it. Control students wrote no essay. All students rated their attitude toward the increase before and after the session (1 = strongly oppose, 9 = strongly favor).\n\nCondition | Mean attitude before | Mean attitude after\nHigh choice | 2.4 | 4.6\nLow choice | 2.5 | 2.7\nControl (no essay) | 2.3 | 2.4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Why did students in the low-choice condition show little attitude change?",
+  "choices": [
+   "They could attribute their essay to the experimenter's instructions, so they felt little need to justify it.",
+   "They paid less attention to the arguments in their own essays than high-choice students did.",
+   "They were more strongly opposed to the tuition increase before the session began.",
+   "They experienced more dissonance than the high-choice students but chose to ignore it."
+  ],
+  "answer": 0,
+  "explanation": "When behavior has a sufficient external justification, such as being told to do it, there is little inconsistency to resolve, so attitudes stay the same. Initial attitudes were nearly identical across conditions.",
+  "passage": "Students who opposed a proposed tuition increase were asked to write a persuasive essay in favor of it. Students were randomly assigned to one of three conditions. In the high-choice condition, the experimenter stressed that writing the essay was entirely up to them. In the low-choice condition, the experimenter simply told them to write it. Control students wrote no essay. All students rated their attitude toward the increase before and after the session (1 = strongly oppose, 9 = strongly favor).\n\nCondition | Mean attitude before | Mean attitude after\nHigh choice | 2.4 | 4.6\nLow choice | 2.5 | 2.7\nControl (no essay) | 2.3 | 2.4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "What is the main purpose of the control condition in this study?",
+  "choices": [
+   "To ensure that the participants were randomly selected from the student population",
+   "To reduce the demand characteristics created by the essay instructions",
+   "To show whether attitudes would change simply from taking part in the session and being tested twice",
+   "To provide students who could later be debriefed about the purpose of the study"
+  ],
+  "answer": 2,
+  "explanation": "The control group shows how much attitudes change without the essay manipulation; its small change (2.3 to 2.4) indicates that the high-choice shift was not due to retesting or simply thinking about the issue.",
+  "passage": "Students who opposed a proposed tuition increase were asked to write a persuasive essay in favor of it. Students were randomly assigned to one of three conditions. In the high-choice condition, the experimenter stressed that writing the essay was entirely up to them. In the low-choice condition, the experimenter simply told them to write it. Control students wrote no essay. All students rated their attitude toward the increase before and after the session (1 = strongly oppose, 9 = strongly favor).\n\nCondition | Mean attitude before | Mean attitude after\nHigh choice | 2.4 | 4.6\nLow choice | 2.5 | 2.7\nControl (no essay) | 2.3 | 2.4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "What percentage of participants in the experimenter-in-the-room condition read all 15 comments?",
+  "choices": [
+   "26%",
+   "40%",
+   "65%",
+   "74%"
+  ],
+  "answer": 2,
+  "explanation": "Twenty-six of 40 participants obeyed fully: 26 ÷ 40 = 0.65, or 65%. The number 26 is the count of participants, not a percentage.",
+  "passage": "Participants were told they were helping test a \"stress-resilience training\" program. An experimenter instructed them to read increasingly insulting comments to a trainee (actually a confederate) each time the trainee made an error, even after the trainee asked them to stop. Researchers recorded whether each participant read all 15 comments.\n\nCondition | Participants | Number who read all 15 comments\nExperimenter in the room | 40 | 26\nExperimenter gave instructions by phone | 40 | 9\nExperimenter in the room; another \"participant\" (a confederate) refused to continue | 40 | 4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which conclusion is best supported by comparing the first two conditions?",
+  "choices": [
+   "Obedience was greater when participants could not see the trainee.",
+   "Obedience was greater when the authority figure was physically present.",
+   "Participants obeyed because they believed the comments were harmless.",
+   "Participants who obeyed had more authoritarian personalities."
+  ],
+  "answer": 1,
+  "explanation": "Only the experimenter's presence differed between these conditions, and full obedience fell from 26 to 9 participants when instructions came by phone. Personality and beliefs about harm were not measured.",
+  "passage": "Participants were told they were helping test a \"stress-resilience training\" program. An experimenter instructed them to read increasingly insulting comments to a trainee (actually a confederate) each time the trainee made an error, even after the trainee asked them to stop. Researchers recorded whether each participant read all 15 comments.\n\nCondition | Participants | Number who read all 15 comments\nExperimenter in the room | 40 | 26\nExperimenter gave instructions by phone | 40 | 9\nExperimenter in the room; another \"participant\" (a confederate) refused to continue | 40 | 4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which feature would be required for this study to meet current ethical standards?",
+  "choices": [
+   "Participants are told at the start that they may stop at any time without penalty.",
+   "Participants are told in advance that the trainee is a confederate.",
+   "Participants receive a bonus payment only if they read all 15 comments.",
+   "Only participants who score low on a measure of anxiety are allowed to take part."
+  ],
+  "answer": 0,
+  "explanation": "Ethical guidelines require that participants be free to withdraw at any time without penalty. Deception can be approved when necessary and followed by debriefing, whereas paying only those who finish would pressure people to continue.",
+  "passage": "Participants were told they were helping test a \"stress-resilience training\" program. An experimenter instructed them to read increasingly insulting comments to a trainee (actually a confederate) each time the trainee made an error, even after the trainee asked them to stop. Researchers recorded whether each participant read all 15 comments.\n\nCondition | Participants | Number who read all 15 comments\nExperimenter in the room | 40 | 26\nExperimenter gave instructions by phone | 40 | 9\nExperimenter in the room; another \"participant\" (a confederate) refused to continue | 40 | 4"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "When a classmate trips on the stairs, Kaya thinks, \"He's so clumsy,\" without noticing that the steps are wet. Kaya is most likely committing",
+  "choices": [
+   "the self-serving bias",
+   "the just-world phenomenon",
+   "the mere exposure effect",
+   "the fundamental attribution error"
+  ],
+  "answer": 3,
+  "explanation": "The fundamental attribution error is the tendency to overestimate personal traits and underestimate situational factors, such as wet stairs, when explaining others' behavior."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Jordan explains his own late arrival by blaming traffic, but when his coworker arrives late he assumes she is disorganized. This difference best illustrates",
+  "choices": [
+   "the self-fulfilling prophecy",
+   "group polarization",
+   "in-group bias",
+   "the actor-observer bias"
+  ],
+  "answer": 3,
+  "explanation": "The actor-observer bias is the tendency to attribute one's own behavior to the situation but others' behavior to their dispositions."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After her team wins, the coach credits her own clever strategy; after a loss, she blames poor officiating. The coach is showing",
+  "choices": [
+   "the actor-observer bias",
+   "the self-serving bias",
+   "the false consensus effect",
+   "the bystander effect"
+  ],
+  "answer": 1,
+  "explanation": "The self-serving bias is the tendency to take credit for successes and attribute failures to external factors."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Mr. Ortiz concludes that a student who failed a test did so because the exam covered material that was never taught. Mr. Ortiz is making a",
+  "choices": [
+   "situational attribution",
+   "dispositional attribution",
+   "fundamental attribution error",
+   "stereotype"
+  ],
+  "answer": 0,
+  "explanation": "Explaining behavior in terms of external circumstances, such as untaught material, is a situational attribution. A dispositional attribution would point to the student's traits."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers find that people from East Asian cultures are more likely than people from North American cultures to explain a stranger's rude behavior by referring to the stranger's circumstances. This finding suggests that",
+  "choices": [
+   "the fundamental attribution error is stronger in individualist cultures",
+   "the fundamental attribution error occurs equally strongly in all cultures",
+   "people in collectivist cultures show a stronger self-serving bias",
+   "situational attributions are always more accurate than dispositional ones"
+  ],
+  "answer": 0,
+  "explanation": "Collectivist cultures emphasize social context, so people there tend to make more situational attributions; the tendency to overemphasize traits is strongest in individualist cultures."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "After a hurricane destroys a town, some people who were unaffected say the residents \"should have known better than to live there.\" This reaction best reflects",
+  "choices": [
+   "the mere exposure effect",
+   "the just-world phenomenon",
+   "social facilitation",
+   "the self-serving bias"
+  ],
+  "answer": 1,
+  "explanation": "The just-world phenomenon is the tendency to believe people get what they deserve, which can lead observers to blame victims."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Elena believes that how well she does in her career depends mainly on her own effort, whereas her brother believes success depends mainly on luck and connections. Elena has a more",
+  "choices": [
+   "external locus of control",
+   "pessimistic explanatory style",
+   "collectivist self-concept",
+   "internal locus of control"
+  ],
+  "answer": 3,
+  "explanation": "Locus of control refers to whether people believe outcomes are controlled by their own actions (internal) or by outside forces (external)."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A teacher is told, incorrectly, that a new student is gifted. She gives him more challenging work and more encouragement, and by the end of the year his test scores have risen sharply. This best illustrates",
+  "choices": [
+   "the fundamental attribution error",
+   "the just-world phenomenon",
+   "a self-fulfilling prophecy",
+   "cognitive dissonance"
+  ],
+  "answer": 2,
+  "explanation": "A self-fulfilling prophecy occurs when a belief leads people to act in ways that make the belief come true; the teacher's expectations changed how she treated the student."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Maya disliked a new song the first time she heard it on the radio, but after hearing it many times over several weeks, she began to like it. This best illustrates",
+  "choices": [
+   "the mere exposure effect",
+   "the foot-in-the-door phenomenon",
+   "cognitive dissonance",
+   "social loafing"
+  ],
+  "answer": 0,
+  "explanation": "The mere exposure effect is the tendency to develop a preference for stimuli simply because one has encountered them repeatedly."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A volunteer asks homeowners to sign a petition supporting safe driving. A week later, she asks the same homeowners to place a large \"Drive Safely\" sign on their lawns, and many agree. This strategy uses the",
+  "choices": [
+   "door-in-the-face technique",
+   "foot-in-the-door phenomenon",
+   "peripheral route to persuasion",
+   "mere exposure effect"
+  ],
+  "answer": 1,
+  "explanation": "The foot-in-the-door phenomenon is the tendency for people who agree to a small request to comply later with a larger one."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A charity first asks a man to volunteer 10 hours a week for a year. When he refuses, it asks whether he could volunteer for just one afternoon, and he agrees. This strategy uses the",
+  "choices": [
+   "foot-in-the-door phenomenon",
+   "central route to persuasion",
+   "norm of social responsibility",
+   "door-in-the-face technique"
+  ],
+  "answer": 3,
+  "explanation": "In the door-in-the-face technique, a large request that is likely to be refused is followed by a smaller one, which seems reasonable in comparison."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An advertisement for a sports drink shows a famous athlete smiling and sweating, with upbeat music, but gives no information about the drink's ingredients. This ad relies mainly on",
+  "choices": [
+   "the central route to persuasion",
+   "cognitive dissonance",
+   "the peripheral route to persuasion",
+   "informational social influence"
+  ],
+  "answer": 2,
+  "explanation": "The peripheral route persuades through incidental cues, such as attractiveness or celebrity, rather than through careful evaluation of arguments."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A city council is trying to persuade residents to support a new water-treatment plant. According to the elaboration likelihood model, which approach is most likely to produce lasting attitude change among residents who are highly concerned about water quality?",
+  "choices": [
+   "Presenting detailed evidence about water safety and the plant's costs and benefits",
+   "Showing a popular local celebrity drinking a glass of tap water",
+   "Repeating a catchy slogan about the plant on radio advertisements",
+   "Offering residents a free gift for attending an informational meeting"
+  ],
+  "answer": 0,
+  "explanation": "Motivated, engaged audiences tend to process arguments through the central route, and attitudes formed by thinking carefully about strong evidence are more durable. The other approaches rely on peripheral cues."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a summer program, students were randomly assigned to act as camp counselors or campers for a week. By the end, students in the counselor role expressed stronger beliefs that rules should be strictly enforced than they had at the start. Which principle does this finding best illustrate?",
+  "choices": [
+   "People's attitudes determine which social roles they choose.",
+   "People conform only when others are watching.",
+   "Taking on a role and acting in line with it can change a person's attitudes.",
+   "Attitudes change mainly through peripheral cues such as attractiveness."
+  ],
+  "answer": 2,
+  "explanation": "Because roles were randomly assigned, the attitude change can be attributed to playing the role: attitudes tend to follow behavior. The study does not support the view that attitudes determined role choice."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "On her first day at a formal dinner, Ana is unsure which fork to use, so she watches the other guests and copies them. Ana's behavior best reflects",
+  "choices": [
+   "normative social influence",
+   "obedience to authority",
+   "group polarization",
+   "informational social influence"
+  ],
+  "answer": 3,
+  "explanation": "Informational social influence occurs when people conform because they believe others have accurate information in an ambiguous situation."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Malik privately thinks a new sneaker style looks silly, but he buys a pair because all his friends wear them and he does not want to be teased. Malik's behavior best reflects",
+  "choices": [
+   "informational social influence",
+   "normative social influence",
+   "the mere exposure effect",
+   "the foot-in-the-door phenomenon"
+  ],
+  "answer": 1,
+  "explanation": "Normative social influence is conforming to gain acceptance or avoid rejection, even when one privately disagrees."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which change to an obedience study would most likely increase the percentage of participants who fully obey the experimenter's instructions?",
+  "choices": [
+   "Seating the victim in the same room as the participant throughout",
+   "Having two experimenters give the participant conflicting instructions",
+   "Having a fellow participant openly refuse to continue the study",
+   "Holding the study at a prestigious university instead of a rented office"
+  ],
+  "answer": 3,
+  "explanation": "Obedience tends to be higher when the authority appears legitimate and prestigious. Proximity to the victim, conflicting authorities, and disobedient models all tend to reduce obedience."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "An experienced swimmer swims her fastest times in races when a large crowd is cheering. This best illustrates",
+  "choices": [
+   "social loafing",
+   "social facilitation",
+   "deindividuation",
+   "groupthink"
+  ],
+  "answer": 1,
+  "explanation": "Social facilitation is improved performance on simple or well-practiced tasks in the presence of others."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a study, expert pool players made more successful shots when they were watched by an audience, while beginners made fewer successful shots when watched. Which explanation best accounts for both results?",
+  "choices": [
+   "An audience reduces individual effort, which harms beginners more than it harms experts.",
+   "Beginners experience deindividuation in front of an audience, while experts do not.",
+   "An audience raises arousal, strengthening each player's most likely response, right or wrong.",
+   "Experts conform to the audience's expectations, while beginners rely on informational influence."
+  ],
+  "answer": 2,
+  "explanation": "An audience raises arousal, which enhances dominant responses; for well-learned tasks the dominant response is correct, but for newly learned tasks it is often an error."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a group project, four students are graded together. Two of the students do almost no work because they expect the others to finish it. This best illustrates",
+  "choices": [
+   "social loafing",
+   "social facilitation",
+   "group polarization",
+   "the bystander effect"
+  ],
+  "answer": 0,
+  "explanation": "Social loafing is the tendency for people to exert less effort when pooling their efforts toward a common goal than when individually accountable."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A teacher wants to reduce social loafing during group projects. Which change is most likely to work?",
+  "choices": [
+   "Grading each member's individual contribution in addition to the group product",
+   "Increasing the size of each group from four to eight students",
+   "Giving each group a single shared grade for the final product",
+   "Allowing groups to work anonymously through a shared online document"
+  ],
+  "answer": 0,
+  "explanation": "Social loafing decreases when individual contributions are identifiable and evaluated; larger groups, shared grades, and anonymity all tend to increase loafing."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "At a nighttime protest, people wearing masks in a large crowd begin smashing store windows, something few of them would do alone. Which concept best explains this behavior?",
+  "choices": [
+   "Social facilitation",
+   "Deindividuation",
+   "The mere exposure effect",
+   "Informational social influence"
+  ],
+  "answer": 1,
+  "explanation": "Deindividuation is the loss of self-awareness and self-restraint in group situations that foster arousal and anonymity."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Students who moderately supported a later school start time discussed the issue in small groups with like-minded classmates. Afterward, they supported the change even more strongly. This illustrates",
+  "choices": [
+   "groupthink",
+   "social loafing",
+   "group polarization",
+   "the door-in-the-face technique"
+  ],
+  "answer": 2,
+  "explanation": "Group polarization is the strengthening of a group's prevailing views through discussion among like-minded members."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A close-knit management team, eager to agree with its confident leader, approves a risky product launch without seeking outside opinions. Members with doubts keep silent. The launch fails. This illustrates",
+  "choices": [
+   "group polarization",
+   "social facilitation",
+   "the just-world phenomenon",
+   "groupthink"
+  ],
+  "answer": 3,
+  "explanation": "Groupthink occurs when the desire for harmony in a decision-making group overrides realistic appraisal of alternatives, often with self-censorship of doubts."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A company wants to prevent groupthink when its executive team makes major decisions. Which procedure is most likely to help?",
+  "choices": [
+   "Having the CEO state her preferred option at the start of each meeting",
+   "Selecting team members with similar backgrounds so they can reach decisions quickly",
+   "Assigning a team member to argue against the leading proposal and inviting outside experts to critique it",
+   "Requiring that decisions be made unanimously and kept confidential from other employees"
+  ],
+  "answer": 2,
+  "explanation": "Encouraging dissent and outside critique counteracts the pressures toward unanimity that produce groupthink. A leader stating a preference early increases those pressures."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A man collapses on a busy city sidewalk, and dozens of people walk past without helping, each assuming that someone else will call for help. This best illustrates",
+  "choices": [
+   "social facilitation",
+   "the norm of reciprocity",
+   "the mere exposure effect",
+   "diffusion of responsibility"
+  ],
+  "answer": 3,
+  "explanation": "Diffusion of responsibility is the tendency for each person in a group to feel less personally responsible for acting."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Before agreeing to help a friend move into a new apartment, Tomas thinks about how much time it will take compared with how likely the friend is to help him in the future. Tomas's reasoning best reflects",
+  "choices": [
+   "the bystander effect",
+   "social exchange theory",
+   "deindividuation",
+   "the just-world phenomenon"
+  ],
+  "answer": 1,
+  "explanation": "Social exchange theory proposes that social behavior is guided by an analysis of costs and benefits."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After a neighbor brings over cookies, Mrs. Lee feels she should do something kind for the neighbor in return. This feeling reflects the",
+  "choices": [
+   "norm of reciprocity",
+   "norm of social responsibility",
+   "mere exposure effect",
+   "self-serving bias"
+  ],
+  "answer": 0,
+  "explanation": "The reciprocity norm is the expectation that people should help those who have helped them."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A teenager spends her Saturday reading to children in a hospital, explaining, \"They need help, and they can't pay me back, but it's the right thing to do.\" Her behavior best reflects the",
+  "choices": [
+   "norm of reciprocity",
+   "foot-in-the-door phenomenon",
+   "norm of social responsibility",
+   "self-serving bias"
+  ],
+  "answer": 2,
+  "explanation": "The social responsibility norm is the expectation that people should help those who depend on them, without expecting anything in return."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Fishers in a lake each benefit by catching as many fish as possible, but if all of them do so, the fish population collapses and everyone loses. This situation is an example of",
+  "choices": [
+   "group polarization",
+   "a social trap",
+   "social facilitation",
+   "a superordinate goal"
+  ],
+  "answer": 1,
+  "explanation": "A social trap is a situation in which individuals each pursuing their own interests produce an outcome that harms everyone."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Martin believes that older workers cannot learn new technology. He votes against hiring a 60-year-old applicant for that reason. Martin's belief is a ____, and his vote is an act of ____.",
+  "choices": [
+   "stereotype; discrimination",
+   "discrimination; prejudice",
+   "prejudice; stereotype",
+   "discrimination; stereotype"
+  ],
+  "answer": 0,
+  "explanation": "A stereotype is a generalized belief about a group, while discrimination is unjustifiable negative behavior toward members of a group."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a computer task, participants respond faster when pairing photos of young faces with positive words than when pairing photos of older faces with positive words, even though they report no negative feelings about older people. These results suggest",
+  "choices": [
+   "explicit prejudice",
+   "the mere exposure effect",
+   "out-group homogeneity",
+   "implicit prejudice"
+  ],
+  "answer": 3,
+  "explanation": "Implicit prejudice is an automatic, unconscious attitude that can be revealed by response-time measures even when people report no bias."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Students at Ridge High describe their own school's students as friendlier and smarter than students at rival Valley High. This best illustrates",
+  "choices": [
+   "the just-world phenomenon",
+   "social loafing",
+   "deindividuation",
+   "in-group bias"
+  ],
+  "answer": 3,
+  "explanation": "In-group bias is the tendency to favor one's own group over other groups."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Members of a hiking club describe one another as having many different personalities, but they describe members of a rival cycling club as \"all the same.\" This illustrates",
+  "choices": [
+   "the actor-observer bias",
+   "group polarization",
+   "the out-group homogeneity effect",
+   "the mere exposure effect"
+  ],
+  "answer": 2,
+  "explanation": "Out-group homogeneity is the tendency to perceive members of other groups as more similar to one another than members of one's own group."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "During an economic downturn in a town, some residents blame the area's recent immigrants for the lack of jobs, although the job losses resulted from a factory closure. This best illustrates",
+  "choices": [
+   "the contact hypothesis",
+   "scapegoat theory",
+   "the mere exposure effect",
+   "social exchange theory"
+  ],
+  "answer": 1,
+  "explanation": "Scapegoat theory proposes that prejudice gives people a target for anger and frustration when things go wrong."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Participants who were strangers were randomly assigned to two groups by a coin flip and labeled \"Group Red\" and \"Group Blue.\" Later, when asked to divide money between two anonymous people, they gave more to members of their own group. Which conclusion is best supported?",
+  "choices": [
+   "Simply being categorized into a group can be enough to produce in-group favoritism.",
+   "In-group favoritism requires a history of conflict between groups.",
+   "People favor their own group only when they know its members personally.",
+   "Random assignment caused participants to develop prejudice based on stereotypes."
+  ],
+  "answer": 0,
+  "explanation": "The groups were arbitrary, and members had no history or contact, yet participants still favored their own group, showing that mere categorization can produce in-group bias."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Two rival summer-camp groups who frequently fought were told that the only road to town was blocked, and that everyone would need to work together to clear it. Afterward, hostility between the groups decreased. Which concept explains this outcome?",
+  "choices": [
+   "Group polarization",
+   "Deindividuation",
+   "The mere exposure effect",
+   "A superordinate goal"
+  ],
+  "answer": 3,
+  "explanation": "Superordinate goals are shared goals that override differences and require cooperation, which can reduce conflict between groups."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A frustrated employee who was passed over for a promotion comes home and yells at his roommate over a minor issue. This behavior is best explained by",
+  "choices": [
+   "the frustration-aggression principle",
+   "social facilitation",
+   "the norm of reciprocity",
+   "the mere exposure effect"
+  ],
+  "answer": 0,
+  "explanation": "According to the frustration-aggression principle, frustration from being blocked from a goal creates anger, which can lead to aggression."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Aisha feels pleased with her 85 on a test after hearing that most classmates scored lower, but discouraged after learning that her best friend scored 98. Aisha's shifting feelings best illustrate",
+  "choices": [
+   "the self-serving bias",
+   "the just-world phenomenon",
+   "social comparison",
+   "the false consensus effect"
+  ],
+  "answer": 2,
+  "explanation": "Social comparison is evaluating one's abilities and opinions by comparing oneself with others; downward and upward comparisons can raise or lower satisfaction."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "After receiving a raise, a worker is happy until she learns that coworkers in similar positions received larger raises; then she feels dissatisfied even though her income increased. This best illustrates",
+  "choices": [
+   "the mere exposure effect",
+   "relative deprivation",
+   "the norm of reciprocity",
+   "social loafing"
+  ],
+  "answer": 1,
+  "explanation": "Relative deprivation is the perception that one is worse off relative to those with whom one compares oneself, regardless of one's actual circumstances."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "When asked to describe herself, Mei writes, \"I am a daughter, a member of my church choir, and a teammate,\" while Jake writes, \"I am creative, ambitious, and independent.\" Mei's description is more typical of a",
+  "choices": [
+   "collectivist culture",
+   "individualist culture",
+   "person with an external locus of control",
+   "person high in neuroticism"
+  ],
+  "answer": 0,
+  "explanation": "People from collectivist cultures tend to define themselves by their relationships and group memberships, whereas people from individualist cultures emphasize personal traits."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "In a study of conformity, a person who pretends to be another participant but is actually working for the researcher is called a",
+  "choices": [
+   "control participant",
+   "subject variable",
+   "double-blind observer",
+   "confederate"
+  ],
+  "answer": 3,
+  "explanation": "A confederate is an accomplice of the researcher who plays a role in the experiment."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Researchers want to know how often people help a stranger who drops a bag of groceries. One team stages the event in a busy supermarket parking lot; another stages it in a university laboratory where participants know they are in a study. What is the main advantage of the parking-lot version?",
+  "choices": [
+   "It gives the researchers greater control over extraneous variables.",
+   "Its results are more likely to reflect how people behave in everyday life.",
+   "It makes obtaining informed consent from participants easier.",
+   "It allows researchers to randomly sample from the population."
+  ],
+  "answer": 1,
+  "explanation": "A field experiment in a natural setting has greater ecological validity, because people do not know they are being studied. Laboratory studies offer more control over extraneous variables."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A survey asks, \"Don't you agree that cruel and outdated animal testing should be banned?\" Compared with a neutrally worded question, this item is most likely to",
+  "choices": [
+   "reduce the percentage of respondents who support a ban because of its biased wording",
+   "produce the same results, because wording affects only open-ended questions",
+   "inflate the percentage of respondents who support a ban because of its biased wording",
+   "make the sample more representative of the population"
+  ],
+  "answer": 2,
+  "explanation": "Leading, emotionally loaded wording can push respondents toward a particular answer, biasing survey results. Wording affects responses but not how representative the sample is."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In an anonymous survey, 12% of students report having cheated on a test. When the same questions are asked in face-to-face interviews with a teacher, only 3% report cheating. Which problem most likely explains the difference?",
+  "choices": [
+   "Experimenter bias in random assignment",
+   "Low inter-rater reliability",
+   "Social desirability bias",
+   "Regression toward the mean"
+  ],
+  "answer": 2,
+  "explanation": "People tend to underreport undesirable behavior when their answers are not anonymous, a form of social desirability bias."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which statistical technique did the researchers most likely use to identify the five clusters?",
+  "choices": [
+   "Meta-analysis",
+   "Regression toward the mean",
+   "Random assignment",
+   "Factor analysis"
+  ],
+  "answer": 3,
+  "explanation": "Factor analysis identifies clusters of items that correlate with one another, and it is the technique used to derive trait dimensions such as the Big Five. Meta-analysis combines results across separate studies.",
+  "passage": "A research team asked 1,200 adults to rate how well each of 60 adjectives described them. A statistical analysis showed that the adjectives formed five clusters: adjectives within a cluster were strongly correlated with one another but only weakly correlated with adjectives in other clusters. Sample adjectives from three of the clusters:\nCluster 1: organized, dependable, careful, disciplined\nCluster 2: anxious, moody, easily upset, tense\nCluster 3: curious, imaginative, artistic, unconventional\n\nThe team followed 300 of the participants for four years and correlated their cluster scores with two outcomes.\n\nCluster | Correlation with college GPA | Correlation with number of job changes\n1 | +0.35 | −0.20\n2 | −0.10 | +0.05\n3 | +0.15 | +0.25"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Cluster 2 most closely corresponds to which Big Five trait?",
+  "choices": [
+   "Conscientiousness",
+   "Neuroticism",
+   "Openness",
+   "Agreeableness"
+  ],
+  "answer": 1,
+  "explanation": "Anxiety, moodiness, and tension describe high neuroticism, the opposite of emotional stability. Cluster 1 describes conscientiousness and Cluster 3 describes openness.",
+  "passage": "A research team asked 1,200 adults to rate how well each of 60 adjectives described them. A statistical analysis showed that the adjectives formed five clusters: adjectives within a cluster were strongly correlated with one another but only weakly correlated with adjectives in other clusters. Sample adjectives from three of the clusters:\nCluster 1: organized, dependable, careful, disciplined\nCluster 2: anxious, moody, easily upset, tense\nCluster 3: curious, imaginative, artistic, unconventional\n\nThe team followed 300 of the participants for four years and correlated their cluster scores with two outcomes.\n\nCluster | Correlation with college GPA | Correlation with number of job changes\n1 | +0.35 | −0.20\n2 | −0.10 | +0.05\n3 | +0.15 | +0.25"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which conclusion is best supported by the correlations?",
+  "choices": [
+   "People higher in Cluster 1 traits tended to earn higher GPAs, though this does not show causation.",
+   "Cluster 3 traits were the strongest predictor of college GPA among the three clusters measured.",
+   "High scores on Cluster 2 caused participants to earn lower GPAs during college.",
+   "People higher in Cluster 1 traits tended to change jobs more often than people lower in those traits."
+  ],
+  "answer": 0,
+  "explanation": "Cluster 1 had the largest correlation with GPA (+0.35), a moderate positive relationship, but correlation alone does not establish causation. Its negative correlation with job changes means people higher in these traits changed jobs less often.",
+  "passage": "A research team asked 1,200 adults to rate how well each of 60 adjectives described them. A statistical analysis showed that the adjectives formed five clusters: adjectives within a cluster were strongly correlated with one another but only weakly correlated with adjectives in other clusters. Sample adjectives from three of the clusters:\nCluster 1: organized, dependable, careful, disciplined\nCluster 2: anxious, moody, easily upset, tense\nCluster 3: curious, imaginative, artistic, unconventional\n\nThe team followed 300 of the participants for four years and correlated their cluster scores with two outcomes.\n\nCluster | Correlation with college GPA | Correlation with number of job changes\n1 | +0.35 | −0.20\n2 | −0.10 | +0.05\n3 | +0.15 | +0.25"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "According to the graph, which statement is accurate?",
+  "choices": [
+   "Raising arousal from moderate to high helps performance on task X but hurts it on task Y.",
+   "Raising arousal from moderate to high hurts performance on both task X and task Y.",
+   "Performance on both tasks is highest when arousal is kept as low as possible.",
+   "Performance on task Y keeps improving as arousal rises from low to high."
+  ],
+  "answer": 0,
+  "explanation": "Task X peaks at a fairly high level of arousal, so moving from moderate to high arousal helps; task Y peaks at a lower level, so the same increase hurts. Both curves show that extreme levels of arousal reduce performance.",
+  "passage": "The graph shows how performance on two tasks, X and Y, changes as a person's level of physiological arousal increases.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" font-family=\"sans-serif\"><line x1=\"45\" y1=\"215\" x2=\"365\" y2=\"215\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"45\" y1=\"215\" x2=\"45\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><polyline points=\"45.0,205.9 48.1,205.9 51.2,205.9 54.3,205.9 57.4,205.9 60.5,205.8 63.6,205.8 66.7,205.7 69.8,205.7 72.9,205.6 76.0,205.5 79.1,205.4 82.2,205.3 85.3,205.1 88.4,205.0 91.5,204.7 94.6,204.5 97.7,204.2 100.8,203.9 103.9,203.5 107.0,203.0 110.1,202.5 113.2,201.8 116.3,201.1 119.4,200.3 122.5,199.4 125.6,198.3 128.7,197.2 131.8,195.8 134.9,194.3 138.0,192.7 141.1,190.8 144.2,188.8 147.3,186.5 150.4,184.1 153.5,181.4 156.6,178.5 159.7,175.3 162.8,171.9 165.9,168.2 169.0,164.3 172.1,160.1 175.2,155.7 178.3,151.1 181.4,146.2 184.5,141.1 187.6,135.9 190.7,130.5 193.8,124.9 196.9,119.3 200.0,113.5 203.1,107.7 206.2,102.0 209.3,96.2 212.4,90.6 215.5,85.1 218.6,79.7 221.7,74.6 224.8,69.7 227.9,65.2 231.0,61.0 234.1,57.2 237.2,53.8 240.3,50.9 243.4,48.4 246.5,46.5 249.6,45.1 252.7,44.3 255.8,44.0 258.9,44.3 262.0,45.1 265.1,46.5 268.2,48.4 271.3,50.9 274.4,53.8 277.5,57.2 280.6,61.0 283.7,65.2 286.8,69.7 289.9,74.6 293.0,79.7 296.1,85.1 299.2,90.6 302.3,96.2 305.4,102.0 308.5,107.7 311.6,113.5 314.7,119.3 317.8,124.9 320.9,130.5 324.0,135.9 327.1,141.1 330.2,146.2 333.3,151.1 336.4,155.7 339.5,160.1 342.6,164.3 345.7,168.2 348.8,171.9 351.9,175.3 355.0,178.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"255.8\" y=\"38.0\" font-size=\"13\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\">Task X</text><polyline points=\"45.0,178.5 48.1,175.3 51.2,171.9 54.3,168.2 57.4,164.3 60.5,160.1 63.6,155.7 66.7,151.1 69.8,146.2 72.9,141.1 76.0,135.9 79.1,130.5 82.2,124.9 85.3,119.3 88.4,113.5 91.5,107.7 94.6,102.0 97.7,96.2 100.8,90.6 103.9,85.1 107.0,79.7 110.1,74.6 113.2,69.7 116.3,65.2 119.4,61.0 122.5,57.2 125.6,53.8 128.7,50.9 131.8,48.4 134.9,46.5 138.0,45.1 141.1,44.3 144.2,44.0 147.3,44.3 150.4,45.1 153.5,46.5 156.6,48.4 159.7,50.9 162.8,53.8 165.9,57.2 169.0,61.0 172.1,65.2 175.2,69.7 178.3,74.6 181.4,79.7 184.5,85.1 187.6,90.6 190.7,96.2 193.8,102.0 196.9,107.7 200.0,113.5 203.1,119.3 206.2,124.9 209.3,130.5 212.4,135.9 215.5,141.1 218.6,146.2 221.7,151.1 224.8,155.7 227.9,160.1 231.0,164.3 234.1,168.2 237.2,171.9 240.3,175.3 243.4,178.5 246.5,181.4 249.6,184.1 252.7,186.5 255.8,188.8 258.9,190.8 262.0,192.7 265.1,194.3 268.2,195.8 271.3,197.2 274.4,198.3 277.5,199.4 280.6,200.3 283.7,201.1 286.8,201.8 289.9,202.5 293.0,203.0 296.1,203.5 299.2,203.9 302.3,204.2 305.4,204.5 308.5,204.7 311.6,205.0 314.7,205.1 317.8,205.3 320.9,205.4 324.0,205.5 327.1,205.6 330.2,205.7 333.3,205.7 336.4,205.8 339.5,205.8 342.6,205.9 345.7,205.9 348.8,205.9 351.9,205.9 355.0,205.9\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"8,5\"/><text x=\"144.2\" y=\"38.0\" font-size=\"13\" fill=\"#b31942\" text-anchor=\"middle\" font-weight=\"bold\">Task Y</text><text x=\"49\" y=\"233\" font-size=\"13\">Low</text><text x=\"365\" y=\"233\" font-size=\"13\" text-anchor=\"end\">High</text><text x=\"205.0\" y=\"253\" font-size=\"13\" text-anchor=\"middle\">Arousal</text><text x=\"18\" y=\"117.5\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 18 117.5)\">Performance</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Which pair of tasks most likely corresponds to the two curves?",
+  "choices": [
+   "X: solving unfamiliar calculus problems; Y: running a familiar sprint",
+   "X: running a familiar sprint; Y: solving unfamiliar calculus problems",
+   "X: learning a new piano piece; Y: sorting mail by zip code",
+   "X: writing a complex legal argument; Y: folding laundry"
+  ],
+  "answer": 1,
+  "explanation": "Simple or well-learned tasks are performed best at relatively high arousal, while difficult or unfamiliar tasks are performed best at lower arousal, as the Yerkes-Dodson law describes. Task Y's lower peak fits the complex task.",
+  "passage": "The graph shows how performance on two tasks, X and Y, changes as a person's level of physiological arousal increases.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" font-family=\"sans-serif\"><line x1=\"45\" y1=\"215\" x2=\"365\" y2=\"215\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"45\" y1=\"215\" x2=\"45\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><polyline points=\"45.0,205.9 48.1,205.9 51.2,205.9 54.3,205.9 57.4,205.9 60.5,205.8 63.6,205.8 66.7,205.7 69.8,205.7 72.9,205.6 76.0,205.5 79.1,205.4 82.2,205.3 85.3,205.1 88.4,205.0 91.5,204.7 94.6,204.5 97.7,204.2 100.8,203.9 103.9,203.5 107.0,203.0 110.1,202.5 113.2,201.8 116.3,201.1 119.4,200.3 122.5,199.4 125.6,198.3 128.7,197.2 131.8,195.8 134.9,194.3 138.0,192.7 141.1,190.8 144.2,188.8 147.3,186.5 150.4,184.1 153.5,181.4 156.6,178.5 159.7,175.3 162.8,171.9 165.9,168.2 169.0,164.3 172.1,160.1 175.2,155.7 178.3,151.1 181.4,146.2 184.5,141.1 187.6,135.9 190.7,130.5 193.8,124.9 196.9,119.3 200.0,113.5 203.1,107.7 206.2,102.0 209.3,96.2 212.4,90.6 215.5,85.1 218.6,79.7 221.7,74.6 224.8,69.7 227.9,65.2 231.0,61.0 234.1,57.2 237.2,53.8 240.3,50.9 243.4,48.4 246.5,46.5 249.6,45.1 252.7,44.3 255.8,44.0 258.9,44.3 262.0,45.1 265.1,46.5 268.2,48.4 271.3,50.9 274.4,53.8 277.5,57.2 280.6,61.0 283.7,65.2 286.8,69.7 289.9,74.6 293.0,79.7 296.1,85.1 299.2,90.6 302.3,96.2 305.4,102.0 308.5,107.7 311.6,113.5 314.7,119.3 317.8,124.9 320.9,130.5 324.0,135.9 327.1,141.1 330.2,146.2 333.3,151.1 336.4,155.7 339.5,160.1 342.6,164.3 345.7,168.2 348.8,171.9 351.9,175.3 355.0,178.5\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"2.5\"/><text x=\"255.8\" y=\"38.0\" font-size=\"13\" fill=\"#0a1f44\" text-anchor=\"middle\" font-weight=\"bold\">Task X</text><polyline points=\"45.0,178.5 48.1,175.3 51.2,171.9 54.3,168.2 57.4,164.3 60.5,160.1 63.6,155.7 66.7,151.1 69.8,146.2 72.9,141.1 76.0,135.9 79.1,130.5 82.2,124.9 85.3,119.3 88.4,113.5 91.5,107.7 94.6,102.0 97.7,96.2 100.8,90.6 103.9,85.1 107.0,79.7 110.1,74.6 113.2,69.7 116.3,65.2 119.4,61.0 122.5,57.2 125.6,53.8 128.7,50.9 131.8,48.4 134.9,46.5 138.0,45.1 141.1,44.3 144.2,44.0 147.3,44.3 150.4,45.1 153.5,46.5 156.6,48.4 159.7,50.9 162.8,53.8 165.9,57.2 169.0,61.0 172.1,65.2 175.2,69.7 178.3,74.6 181.4,79.7 184.5,85.1 187.6,90.6 190.7,96.2 193.8,102.0 196.9,107.7 200.0,113.5 203.1,119.3 206.2,124.9 209.3,130.5 212.4,135.9 215.5,141.1 218.6,146.2 221.7,151.1 224.8,155.7 227.9,160.1 231.0,164.3 234.1,168.2 237.2,171.9 240.3,175.3 243.4,178.5 246.5,181.4 249.6,184.1 252.7,186.5 255.8,188.8 258.9,190.8 262.0,192.7 265.1,194.3 268.2,195.8 271.3,197.2 274.4,198.3 277.5,199.4 280.6,200.3 283.7,201.1 286.8,201.8 289.9,202.5 293.0,203.0 296.1,203.5 299.2,203.9 302.3,204.2 305.4,204.5 308.5,204.7 311.6,205.0 314.7,205.1 317.8,205.3 320.9,205.4 324.0,205.5 327.1,205.6 330.2,205.7 333.3,205.7 336.4,205.8 339.5,205.8 342.6,205.9 345.7,205.9 348.8,205.9 351.9,205.9 355.0,205.9\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2.5\" stroke-dasharray=\"8,5\"/><text x=\"144.2\" y=\"38.0\" font-size=\"13\" fill=\"#b31942\" text-anchor=\"middle\" font-weight=\"bold\">Task Y</text><text x=\"49\" y=\"233\" font-size=\"13\">Low</text><text x=\"365\" y=\"233\" font-size=\"13\" text-anchor=\"end\">High</text><text x=\"205.0\" y=\"253\" font-size=\"13\" text-anchor=\"middle\">Arousal</text><text x=\"18\" y=\"117.5\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90 18 117.5)\">Performance</text></svg>"
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Hungry and short on money, Leo wants to take a candy bar without paying, but a voice in his head says stealing is wrong. He decides to wait and buy a snack after he gets paid tomorrow. According to Freud, which part of Leo's personality made this compromise?",
+  "choices": [
+   "Id",
+   "Superego",
+   "Ego",
+   "Collective unconscious"
+  ],
+  "answer": 2,
+  "explanation": "The ego operates on the reality principle, finding realistic ways to satisfy the id's impulses within the limits set by the superego's moral standards."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Darius, who often feels jealous of his girlfriend's friends, repeatedly accuses her of being jealous of his friends. According to psychodynamic theory, Darius is using the defense mechanism of",
+  "choices": [
+   "displacement",
+   "sublimation",
+   "regression",
+   "projection"
+  ],
+  "answer": 3,
+  "explanation": "Projection is attributing one's own unacceptable feelings or impulses to someone else."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After being criticized by her boss, a woman holds her tongue at work but comes home and slams doors and snaps at her younger brother. This best illustrates the defense mechanism of",
+  "choices": [
+   "projection",
+   "reaction formation",
+   "rationalization",
+   "displacement"
+  ],
+  "answer": 3,
+  "explanation": "Displacement is redirecting an impulse, such as anger, from its true source toward a less threatening target."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A man who has strong, unacknowledged attraction to his coworker treats her with exaggerated coldness and criticizes her constantly. Psychodynamic theorists would most likely interpret his behavior as",
+  "choices": [
+   "sublimation",
+   "reaction formation",
+   "displacement",
+   "denial"
+  ],
+  "answer": 1,
+  "explanation": "Reaction formation is expressing the opposite of an unacceptable impulse, here coldness in place of attraction."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A teenager with strong aggressive urges channels them into competitive boxing, where he trains hard and becomes a successful athlete. According to psychodynamic theory, this is an example of",
+  "choices": [
+   "sublimation",
+   "projection",
+   "reaction formation",
+   "regression"
+  ],
+  "answer": 0,
+  "explanation": "Sublimation is redirecting unacceptable impulses into socially valued activities."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A critic argues that psychodynamic theory can explain a person's kindness as either a sincere wish to help or a reaction formation against hostility, and that no observation could ever show the theory to be wrong. This criticism focuses on the theory's",
+  "choices": [
+   "low inter-rater reliability",
+   "use of random samples",
+   "lack of falsifiability",
+   "overemphasis on situational factors"
+  ],
+  "answer": 2,
+  "explanation": "A scientific theory must make predictions that could be proven false; a theory that can explain any outcome after the fact cannot be tested."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A psychologist shows a client a series of ambiguous drawings of people and asks her to make up a story about what is happening in each one. This is an example of",
+  "choices": [
+   "a projective test",
+   "a personality inventory",
+   "a factor analysis",
+   "an achievement test"
+  ],
+  "answer": 0,
+  "explanation": "Projective tests present ambiguous stimuli so that people will reveal, or project, their inner feelings and conflicts in their responses."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Two clinicians score the same client's inkblot responses and reach very different conclusions, and the scores predict little about the client's later behavior. These findings point to problems with the test's",
+  "choices": [
+   "standardization sample size",
+   "use of a control group",
+   "use of deception",
+   "reliability and validity"
+  ],
+  "answer": 3,
+  "explanation": "Disagreement between scorers indicates low reliability, and failure to predict behavior indicates low validity, two common criticisms of projective tests."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A therapist listens to her client without judgment and communicates that she values him as a person regardless of his mistakes. Carl Rogers called this attitude",
+  "choices": [
+   "self-actualization",
+   "unconditional positive regard",
+   "reciprocal determinism",
+   "the collective unconscious"
+  ],
+  "answer": 1,
+  "explanation": "Unconditional positive regard is an attitude of total acceptance toward another person, which Rogers believed fosters growth."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Lin sees herself as an outgoing, adventurous person, but in reality she rarely leaves home and avoids new experiences, and she feels persistently unhappy. Carl Rogers would explain her distress as resulting from",
+  "choices": [
+   "an unresolved conflict between her id and superego",
+   "a lack of reinforcement for outgoing behavior",
+   "incongruence between her self-concept and her experience",
+   "a low score on the trait of neuroticism"
+  ],
+  "answer": 2,
+  "explanation": "Rogers proposed that distress arises when a person's self-concept does not match their actual experience; healthy functioning involves congruence between the two."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Sofia has a stable job, close friends, and a secure home. She now spends her free time painting and learning languages because she wants to reach her full potential. According to Maslow, Sofia is pursuing",
+  "choices": [
+   "self-actualization",
+   "safety needs",
+   "belongingness and love needs",
+   "physiological needs"
+  ],
+  "answer": 0,
+  "explanation": "In Maslow's hierarchy, self-actualization, the need to fulfill one's potential, becomes a focus once lower needs, including safety and belonging, are met."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Nadia's love of reading led her to join a book club. The club introduced her to science fiction, which deepened her interest in technology, and she later began a coding class. This chain of influences among her traits, behaviors, and environments best illustrates",
+  "choices": [
+   "the overjustification effect",
+   "reciprocal determinism",
+   "the self-serving bias",
+   "unconditional positive regard"
+  ],
+  "answer": 1,
+  "explanation": "Bandura's reciprocal determinism describes the mutual influences among personal factors, behavior, and the environment."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Before a debate tournament, Carlos tells himself, \"I've prepared well, and I know I can argue my side effectively.\" Bandura would say Carlos has high",
+  "choices": [
+   "self-esteem",
+   "neuroticism",
+   "self-efficacy",
+   "external locus of control"
+  ],
+  "answer": 2,
+  "explanation": "Self-efficacy is a person's belief in his or her ability to succeed at a specific task."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A researcher observes that Sam is talkative at some parties and quiet at others, so his behavior at any single party is hard to predict. However, averaged over many social situations, Sam is consistently more talkative than most of his friends. What does this pattern suggest about personality traits?",
+  "choices": [
+   "Traits are unrelated to behavior because behavior varies from one situation to another.",
+   "Situations, not traits, fully determine how talkative a person is at any given time.",
+   "Traits are stable only for people who have an internal locus of control.",
+   "Traits predict average behavior across situations better than behavior in one situation."
+  ],
+  "answer": 3,
+  "explanation": "Behavior in a single situation is influenced heavily by that situation, but traits do predict a person's average behavior across many situations."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Imani enjoys trying unusual foods, visiting art museums, and debating new ideas. She would most likely score high on which Big Five trait?",
+  "choices": [
+   "Openness to experience",
+   "Conscientiousness",
+   "Agreeableness",
+   "Neuroticism"
+  ],
+  "answer": 0,
+  "explanation": "Openness describes curiosity, imagination, and a preference for variety and new experiences."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Test developers wrote hundreds of true-false statements and kept only those that people with a particular diagnosis answered differently from people without it, even when the items seemed unrelated to the diagnosis. This method of constructing a personality inventory is called",
+  "choices": [
+   "factor analysis",
+   "projective testing",
+   "empirical derivation",
+   "standardization"
+  ],
+  "answer": 2,
+  "explanation": "An empirically derived test keeps items because they distinguish between groups, whatever the items appear to measure."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A website gives everyone who takes its \"personality quiz\" the same feedback: \"You have a need for others to like you, but you are sometimes critical of yourself.\" Most users rate the feedback as highly accurate. This best illustrates",
+  "choices": [
+   "the self-serving bias",
+   "the mere exposure effect",
+   "social desirability bias",
+   "the Barnum effect"
+  ],
+  "answer": 3,
+  "explanation": "The Barnum effect is the tendency to accept vague, general descriptions as accurate descriptions of oneself."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Scores on an extraversion scale are normally distributed with a mean of 50 and a standard deviation of 10. What is the z-score of a person who scores 65?",
+  "choices": [
+   "0.65",
+   "1.0",
+   "1.5",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "A z-score is the number of standard deviations a score lies from the mean: (65 − 50) ÷ 10 = 1.5. The value 15 is the raw difference, not expressed in standard deviations."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "After a long run on a hot day, Javier feels thirsty and drinks several glasses of water until the thirst goes away. This sequence best fits which theory of motivation?",
+  "choices": [
+   "Incentive theory",
+   "Drive-reduction theory",
+   "Arousal theory",
+   "Instinct theory"
+  ],
+  "answer": 1,
+  "explanation": "Drive-reduction theory proposes that a physiological need creates an aroused state (drive) that motivates behavior to reduce the need and restore homeostasis."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Although she is not hungry, Olivia orders dessert after seeing a beautiful chocolate cake on the menu. Her behavior is best explained by",
+  "choices": [
+   "drive-reduction theory",
+   "incentive theory",
+   "instinct theory",
+   "the Yerkes-Dodson law"
+  ],
+  "answer": 1,
+  "explanation": "Incentive theory holds that behavior can be motivated by external rewards or stimuli, such as an appealing dessert, rather than by internal needs."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "An early psychologist explained people's tendency to gather in groups by saying they have a \"herd instinct\" and their tendency to fight by saying they have an \"aggressive instinct.\" Which criticism best applies to this approach?",
+  "choices": [
+   "It relies too heavily on laboratory experiments.",
+   "It overemphasizes the role of learning in motivation.",
+   "It cannot account for behaviors that are shared across a species.",
+   "It names behaviors rather than explaining them."
+  ],
+  "answer": 3,
+  "explanation": "Labeling a behavior as an instinct describes it but does not explain it; the reasoning is circular. Instinct theory actually underemphasizes learning."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Well fed and rested, a group of monkeys spends hours taking apart a puzzle lock for no reward other than the activity itself. Which theory best explains this behavior?",
+  "choices": [
+   "Arousal theory, because organisms seek an optimal level of stimulation",
+   "Drive-reduction theory, because the monkeys are reducing a physiological need",
+   "Incentive theory, because the monkeys are working for food rewards",
+   "Instinct theory, because opening locks is an innate, fixed pattern"
+  ],
+  "answer": 0,
+  "explanation": "With physiological needs satisfied, the monkeys seek stimulation; arousal theory proposes that organisms are motivated to maintain an optimal level of arousal. No food reward was provided, ruling out incentives."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Kai joined an after-school robotics club and says he loves it because he can choose his own projects, he is getting better at programming, and he has made close friends there. According to self-determination theory, the club satisfies his needs for",
+  "choices": [
+   "safety, esteem, and self-actualization",
+   "arousal, incentive, and drive reduction",
+   "autonomy, competence, and relatedness",
+   "achievement, power, and affiliation"
+  ],
+  "answer": 2,
+  "explanation": "Self-determination theory proposes that people are motivated to satisfy three needs: autonomy (choice), competence (mastery), and relatedness (connection to others)."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Children who loved drawing were randomly assigned either to receive a certificate for each drawing or to receive nothing. A week later, during free play, the children who had received certificates spent less time drawing than the others. This result best illustrates",
+  "choices": [
+   "the Premack principle",
+   "the overjustification effect",
+   "social facilitation",
+   "drive-reduction theory"
+  ],
+  "answer": 1,
+  "explanation": "Offering an extrinsic reward for an activity that is already intrinsically enjoyable can reduce intrinsic motivation, which is the overjustification effect."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Walking home at night, Grace hears footsteps behind her. Her heart races, and she then realizes she is afraid. Which theory of emotion does this sequence best match?",
+  "choices": [
+   "Cannon-Bard theory",
+   "Schachter-Singer two-factor theory",
+   "Cognitive appraisal theory",
+   "James-Lange theory"
+  ],
+  "answer": 3,
+  "explanation": "The James-Lange theory proposes that the experience of emotion follows from awareness of one's physiological response to a stimulus."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A researcher argues that when Ravi sees a snake, signals travel from the thalamus to the cortex and to the body at the same time, so that his fear and his pounding heart occur simultaneously and independently. This view reflects the",
+  "choices": [
+   "Cannon-Bard theory",
+   "James-Lange theory",
+   "Schachter-Singer two-factor theory",
+   "facial feedback hypothesis"
+  ],
+  "answer": 0,
+  "explanation": "The Cannon-Bard theory proposes that physiological arousal and the subjective experience of emotion occur at the same time rather than one causing the other."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Participants who had just finished pedaling hard on an exercise bike rated a comedy clip as funnier than participants who had rested, even though they did not realize they were still physically aroused. Which theory best explains this result?",
+  "choices": [
+   "James-Lange theory",
+   "Cannon-Bard theory",
+   "Schachter-Singer two-factor theory",
+   "Drive-reduction theory"
+  ],
+  "answer": 2,
+  "explanation": "The two-factor theory holds that emotion depends on physiological arousal plus a cognitive label; leftover arousal from exercise was attributed to amusement, intensifying it."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Participants were randomly assigned to hold a pencil between their teeth, which forces the mouth into a smile, or between their lips, which prevents smiling, while they rated cartoons. Those in the teeth group rated the cartoons as somewhat funnier. These results support the",
+  "choices": [
+   "Cannon-Bard theory",
+   "facial feedback hypothesis",
+   "overjustification effect",
+   "Yerkes-Dodson law"
+  ],
+  "answer": 1,
+  "explanation": "The facial feedback hypothesis proposes that facial expressions can influence the emotions people feel."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Researchers showed photographs of people's faces to members of an isolated community with no exposure to outside media. The community members correctly identified expressions of happiness, anger, and fear at high rates. This finding supports the idea that",
+  "choices": [
+   "some basic facial expressions of emotion are universal",
+   "emotional expressions are learned entirely from the media",
+   "facial expressions cause emotions",
+   "emotions are experienced only after cognitive appraisal"
+  ],
+  "answer": 0,
+  "explanation": "Recognition of basic expressions by people with no exposure to other cultures' media suggests that these expressions are universal and likely have a biological basis."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "In a study, students from two countries watched an unpleasant film alone and then again with an experimenter present. Both groups showed similar expressions of disgust when alone, but students from one country masked their disgust with polite smiles when the experimenter was present. This difference best reflects",
+  "choices": [
+   "the facial feedback hypothesis",
+   "the James-Lange theory",
+   "the universality of emotional expressions",
+   "cultural display rules"
+  ],
+  "answer": 3,
+  "explanation": "Display rules are cultural norms about when and how emotions should be shown. The similarity when alone indicates the underlying expression was the same; only public display differed."
+ },
+ {
+  "exam_type": "AP_PSYCH",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Two employees learn that their company is being reorganized. Mia sees it as a chance to take on a new role and feels excited; Kevin sees it as a threat to his job and feels anxious. Which theory best explains why the same event produced different emotions?",
+  "choices": [
+   "Cognitive appraisal theory",
+   "The James-Lange theory",
+   "The Cannon-Bard theory",
+   "Drive-reduction theory"
+  ],
+  "answer": 0,
+  "explanation": "Lazarus emphasized that how a person appraises an event, as a challenge or a threat, shapes the emotion experienced, even when the event itself is the same."
  }
 ]

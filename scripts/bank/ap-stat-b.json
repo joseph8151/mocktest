@@ -174,7 +174,7 @@
    "(0.348, 0.352)"
   ],
   "answer": 1,
-  "explanation": "p̂ = 182/520 = 0.35 and SE = √(0.35·0.65/520) ≈ 0.0209, so the interval is 0.35 ± 1.96(0.0209). The narrower and wider intervals use the 90% and 99% critical values."
+  "explanation": "p̂ = 182/520 = 0.35 and SE = √(0.35·0.65/520) ≈ 0.0209, so the interval is 0.35 ± 1.96(0.0209). The intervals (0.316, 0.384) and (0.296, 0.404) use the 90% and 99% critical values instead."
  },
  {
   "exam_type": "AP_STAT",
@@ -843,12 +843,12 @@
   "stem": "A city planner wants to know whether the proportion of residents who support a new park differs between the north and south sides of the city. She surveys a random sample of 200 residents from the north side and a random sample of 200 from the south side and records support (yes/no). Which pair of procedures would both be valid ways to analyze these data, assuming conditions are met?",
   "choices": [
    "A two-sample z test for p_north − p_south, or a chi-square test for homogeneity on the 2 × 2 table",
-   "A two-sample z test for p_north − p_south, or a chi-square test for independence on the 2 × 2 table",
+   "A two-sample z test for p_north − p_south, or a one-sample z test for the proportion of all residents who support the park",
    "A one-sample z test for a proportion, or a two-sample t test for a difference in means",
    "A chi-square test for homogeneity, or a paired t test for the mean difference"
   ],
   "answer": 0,
-  "explanation": "With two independent random samples and a yes/no response, a two-sided two-proportion z test and a chi-square test for homogeneity on the 2 × 2 table are equivalent (χ² = z²). Independence is the wrong framing because the sides were sampled separately."
+  "explanation": "With two independent random samples and a yes/no response, a two-sided two-proportion z test and a chi-square test for homogeneity on the 2 × 2 table are equivalent (χ² = z²). A one-sample procedure would ignore the comparison between the two sides."
  },
  {
   "exam_type": "AP_STAT",
@@ -931,13 +931,13 @@
   "difficulty": 3,
   "stem": "Before collecting data, suppose the student had chosen the alternative hypothesis Hₐ: μ(Compost) > μ(Water). With the same data, what would the p-value be?",
   "choices": [
-   "0.0173",
-   "0.0345",
-   "0.0691",
-   "0.9827"
+   "0.0175",
+   "0.0350",
+   "0.0700",
+   "0.9825"
   ],
   "answer": 0,
-  "explanation": "The observed difference is in the direction of the one-sided alternative, so the p-value is half the two-sided value: 0.035/2 ≈ 0.0173.",
+  "explanation": "The observed difference is in the direction of the one-sided alternative, so the p-value is half the two-sided value: 0.035/2 = 0.0175.",
   "passage": "A horticulture student randomly assigned 50 tomato seedlings to be watered with a compost solution (24 plants) or with plain water (26 plants). After six weeks she measured each plant's height, in centimeters. Computer output from her analysis is shown.\n\nSample     N    Mean   StDev   SE Mean\nCompost   24   38.6    6.9     1.41\nWater     26   34.2    7.4     1.45\n\nDifference = μ(Compost) − μ(Water)\nEstimate for difference: 4.40\n95% CI for difference: (0.33, 8.47)\nT-Test of difference = 0 (vs ≠): T-Value = 2.18  P-Value = 0.035  DF = 48.0"
  },
  {
@@ -1814,11 +1814,11 @@
   "exam_type": "AP_STAT",
   "section": "mcq",
   "difficulty": 2,
-  "stem": "The scatterplot shows fertilizer amount and crop yield for 13 test plots. The correlation is r = −0.00. Which statement is correct?",
+  "stem": "The scatterplot shows fertilizer amount and crop yield for 13 test plots. The correlation is r = 0.00. Which statement is correct?",
   "choices": [
    "There is a strong relationship between fertilizer amount and yield, but it is curved, so the correlation does not describe it.",
    "There is no relationship between fertilizer amount and yield, because r is close to 0.",
-   "There is a weak positive linear relationship, because r is slightly greater than 0.",
+   "There is a weak linear relationship, because r close to 0 means the points are widely scattered.",
    "A least-squares line would make accurate predictions, because the points are close together."
   ],
   "answer": 0,
