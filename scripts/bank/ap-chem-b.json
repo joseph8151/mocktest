@@ -524,5 +524,520 @@
   ],
   "answer": 0,
   "explanation": "A surface catalyst works through a limited number of active sites. Once they are saturated, the rate is limited by the surface, not by the gas pressure. The catalyst is not consumed, and Eₐ does not depend on pressure."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A student dissolves a sample of solid KX in water in an insulated foam cup. The temperature of the solution drops from 22.0 °C to 17.5 °C. Which statement correctly describes the dissolving process?",
+  "choices": [
+   "It is exothermic; energy is transferred from the dissolving solute to the water.",
+   "It is endothermic; energy is transferred from the water to the dissolving solute.",
+   "It is endothermic; energy is transferred from the dissolving solute to the water.",
+   "It is exothermic; energy is transferred from the water to the dissolving solute."
+  ],
+  "answer": 1,
+  "explanation": "The water (the surroundings) cools, so it loses energy to the system, the dissolving solute; a process that absorbs energy is endothermic. A falling temperature is often misread as the solute 'giving off cold.'"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "How much energy is absorbed by 50.0 g of water when its temperature rises from 20.0 °C to 30.0 °C? (Specific heat capacity of water = 4.18 J/(g·°C))",
+  "choices": [
+   "209 J",
+   "418 J",
+   "2090 J",
+   "4180 J"
+  ],
+  "answer": 2,
+  "explanation": "q = mcΔT = (50.0 g)(4.18 J/(g·°C))(10.0 °C) = 2090 J. 4180 J would correspond to 100 g of water or a 20 °C rise."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In an insulated container, 100. g of water at 80.0 °C is mixed with 300. g of water at 20.0 °C. Assuming no energy is exchanged with the container or surroundings, what is the final temperature of the mixture?",
+  "choices": [
+   "35.0 °C",
+   "40.0 °C",
+   "50.0 °C",
+   "65.0 °C"
+  ],
+  "answer": 0,
+  "explanation": "Energy lost by the hot water equals energy gained by the cold water: 100(80.0 − T) = 300(T − 20.0), so T = 35.0 °C. 50.0 °C is the simple average, which would be correct only for equal masses."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A 50.0 g sample of a metal at 100.0 °C is placed in 100.0 g of water at 20.0 °C in an insulated calorimeter. The final temperature of the metal and water is 24.0 °C. What is the specific heat capacity of the metal? (Specific heat capacity of water = 4.18 J/(g·°C); assume no energy is absorbed by the calorimeter.)",
+  "choices": [
+   "0.22 J/(g·°C)",
+   "0.44 J/(g·°C)",
+   "0.88 J/(g·°C)",
+   "2.3 J/(g·°C)"
+  ],
+  "answer": 1,
+  "explanation": "Water gains (100.0)(4.18)(4.0) = 1672 J, which the metal loses: c = 1672 J ÷ [(50.0 g)(76.0 °C)] = 0.44 J/(g·°C). Inverting the ratio of the two products gives 2.3 J/(g·°C)."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "In a coffee-cup calorimeter, 50.0 mL of 1.0 M HCl is mixed with 50.0 mL of 1.0 M NaOH, both initially at the same temperature. The temperature of the mixture rises by 6.0 °C. Assume the solution has a mass of 100. g and a specific heat capacity of 4.2 J/(g·°C). What is the enthalpy change of neutralization per mole of water formed?",
+  "choices": [
+   "−100 kJ/mol",
+   "−50 kJ/mol",
+   "−25 kJ/mol",
+   "+50 kJ/mol"
+  ],
+  "answer": 1,
+  "explanation": "q = (100. g)(4.2 J/(g·°C))(6.0 °C) = 2520 J released by 0.050 mol of reaction, so ΔH ≈ −2520 J ÷ 0.050 mol ≈ −50 kJ/mol. The sign is negative because the solution warmed; dividing by 0.10 mol (total moles of reactants) gives −25 kJ/mol."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A student mixes 50.0 mL of 1.0 M HNO₃ with 50.0 mL of 1.0 M KOH in a calorimeter and observes a temperature increase of ΔT. The student then repeats the experiment with 100.0 mL of each solution at the same concentrations and the same initial temperature. What temperature increase should be observed in the second trial?",
+  "choices": [
+   "About 2ΔT, because twice as many moles of water are formed",
+   "About ½ΔT, because the energy is spread over twice the volume of solution",
+   "About 4ΔT, because both reactant amounts are doubled",
+   "About ΔT, because both the energy released and the mass of solution double"
+  ],
+  "answer": 3,
+  "explanation": "Doubling the volumes doubles the moles of water formed (so q doubles) but also doubles the mass of solution being heated, so ΔT = q/(mc) is unchanged. Considering only the larger amount of reaction leads to the 2ΔT answer."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The molar enthalpy of fusion of water is 6.0 kJ/mol. How much energy is required to melt 36 g of ice at 0 °C? (Molar mass of H₂O = 18 g/mol)",
+  "choices": [
+   "3.0 kJ",
+   "6.0 kJ",
+   "12 kJ",
+   "216 kJ"
+  ],
+  "answer": 2,
+  "explanation": "36 g is 2.0 mol of water, and 2.0 mol × 6.0 kJ/mol = 12 kJ. Multiplying grams by the molar enthalpy gives 216 kJ."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Which conclusion about the substance is best supported by the heating curve?",
+  "choices": [
+   "Its molar enthalpy of fusion is greater than its molar enthalpy of vaporization, because melting occurs at a lower temperature.",
+   "Its molar enthalpy of vaporization is greater than its molar enthalpy of fusion, because segment IV occurs at a higher temperature than segment II.",
+   "Its molar enthalpies of fusion and vaporization are equal, because both segments are horizontal.",
+   "Its molar enthalpy of vaporization is greater than its molar enthalpy of fusion, because segment IV lasts longer than segment II."
+  ],
+  "answer": 3,
+  "explanation": "With energy added at a constant rate, the energy absorbed during a phase change is proportional to the time it lasts: boiling (10 min) takes longer than melting (3 min), so ΔH_vap > ΔH_fus. The temperature of a plateau does not indicate how much energy it requires.",
+  "passage": "A pure substance, initially a solid at −40 °C, is heated at a constant rate of energy input at constant pressure until it is entirely gas. The heating curve is shown, with five segments labeled I–V.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><text x=\"190.0\" y=\"18.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Heating curve</text><line x1=\"58.0\" y1=\"30.0\" x2=\"58.0\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"116.8\" y1=\"30.0\" x2=\"116.8\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"175.7\" y1=\"30.0\" x2=\"175.7\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"234.5\" y1=\"30.0\" x2=\"234.5\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"293.4\" y1=\"30.0\" x2=\"293.4\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"352.2\" y1=\"30.0\" x2=\"352.2\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"214.0\" x2=\"364.0\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"173.1\" x2=\"364.0\" y2=\"173.1\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"132.2\" x2=\"364.0\" y2=\"132.2\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"91.3\" x2=\"364.0\" y2=\"91.3\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"50.4\" x2=\"364.0\" y2=\"50.4\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"214.0\" x2=\"364.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"30.0\" x2=\"58.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"58.0\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">0</text><text x=\"116.8\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">5</text><text x=\"175.7\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">10</text><text x=\"234.5\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">15</text><text x=\"293.4\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">20</text><text x=\"352.2\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">25</text><text x=\"52.0\" y=\"219.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">−40</text><text x=\"52.0\" y=\"178.1\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">0</text><text x=\"52.0\" y=\"137.2\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">40</text><text x=\"52.0\" y=\"96.3\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">80</text><text x=\"52.0\" y=\"55.4\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">120</text><text x=\"211.0\" y=\"252.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Time (min)</text><text x=\"15.0\" y=\"122.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" transform=\"rotate(-90 15.0 122.0)\">Temperature (°C)</text><path d=\"M58.0,214.0 L81.5,173.1 L116.8,173.1 L211.0,91.3 L328.7,91.3 L352.2,50.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"55.8\" y=\"193.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">I</text><text x=\"99.2\" y=\"161.1\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">II</text><text x=\"149.9\" y=\"132.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">III</text><text x=\"269.8\" y=\"79.3\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">IV</text><text x=\"326.5\" y=\"70.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">V</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The temperature rises at 20 °C/min in segment I but at 10 °C/min in segment III. Which statement best explains this difference?",
+  "choices": [
+   "The liquid has a greater specific heat capacity than the solid.",
+   "The solid has a greater specific heat capacity than the liquid.",
+   "Less energy is added per minute while the substance is liquid.",
+   "Some of the energy added in segment III is used to break covalent bonds in the molecules."
+  ],
+  "answer": 0,
+  "explanation": "Equal energy per minute produces a smaller temperature rise in the liquid, so more energy is needed per gram per degree: the liquid's specific heat capacity is greater. The heating rate is stated to be constant, and covalent bonds are not broken when a molecular substance changes phase.",
+  "passage": "A pure substance, initially a solid at −40 °C, is heated at a constant rate of energy input at constant pressure until it is entirely gas. The heating curve is shown, with five segments labeled I–V.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><text x=\"190.0\" y=\"18.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Heating curve</text><line x1=\"58.0\" y1=\"30.0\" x2=\"58.0\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"116.8\" y1=\"30.0\" x2=\"116.8\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"175.7\" y1=\"30.0\" x2=\"175.7\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"234.5\" y1=\"30.0\" x2=\"234.5\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"293.4\" y1=\"30.0\" x2=\"293.4\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"352.2\" y1=\"30.0\" x2=\"352.2\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"214.0\" x2=\"364.0\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"173.1\" x2=\"364.0\" y2=\"173.1\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"132.2\" x2=\"364.0\" y2=\"132.2\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"91.3\" x2=\"364.0\" y2=\"91.3\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"50.4\" x2=\"364.0\" y2=\"50.4\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"214.0\" x2=\"364.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"30.0\" x2=\"58.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"58.0\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">0</text><text x=\"116.8\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">5</text><text x=\"175.7\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">10</text><text x=\"234.5\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">15</text><text x=\"293.4\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">20</text><text x=\"352.2\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">25</text><text x=\"52.0\" y=\"219.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">−40</text><text x=\"52.0\" y=\"178.1\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">0</text><text x=\"52.0\" y=\"137.2\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">40</text><text x=\"52.0\" y=\"96.3\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">80</text><text x=\"52.0\" y=\"55.4\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">120</text><text x=\"211.0\" y=\"252.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Time (min)</text><text x=\"15.0\" y=\"122.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" transform=\"rotate(-90 15.0 122.0)\">Temperature (°C)</text><path d=\"M58.0,214.0 L81.5,173.1 L116.8,173.1 L211.0,91.3 L328.7,91.3 L352.2,50.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"55.8\" y=\"193.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">I</text><text x=\"99.2\" y=\"161.1\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">II</text><text x=\"149.9\" y=\"132.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">III</text><text x=\"269.8\" y=\"79.3\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">IV</text><text x=\"326.5\" y=\"70.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">V</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "During segment II, energy is added but the temperature stays constant. What happens to this energy?",
+  "choices": [
+   "It increases the average kinetic energy of the particles.",
+   "It breaks covalent bonds within the particles.",
+   "It is lost to the surroundings, because the solid cannot absorb more energy.",
+   "It overcomes attractions between particles, while their average kinetic energy stays the same."
+  ],
+  "answer": 3,
+  "explanation": "During melting, added energy increases potential energy by overcoming interparticle attractions; since temperature is constant, the average kinetic energy does not change.",
+  "passage": "A pure substance, initially a solid at −40 °C, is heated at a constant rate of energy input at constant pressure until it is entirely gas. The heating curve is shown, with five segments labeled I–V.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><text x=\"190.0\" y=\"18.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">Heating curve</text><line x1=\"58.0\" y1=\"30.0\" x2=\"58.0\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"116.8\" y1=\"30.0\" x2=\"116.8\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"175.7\" y1=\"30.0\" x2=\"175.7\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"234.5\" y1=\"30.0\" x2=\"234.5\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"293.4\" y1=\"30.0\" x2=\"293.4\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"352.2\" y1=\"30.0\" x2=\"352.2\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"214.0\" x2=\"364.0\" y2=\"214.0\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"173.1\" x2=\"364.0\" y2=\"173.1\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"132.2\" x2=\"364.0\" y2=\"132.2\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"91.3\" x2=\"364.0\" y2=\"91.3\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"50.4\" x2=\"364.0\" y2=\"50.4\" stroke=\"#e3e3e3\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"214.0\" x2=\"364.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"58.0\" y1=\"30.0\" x2=\"58.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"58.0\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">0</text><text x=\"116.8\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">5</text><text x=\"175.7\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">10</text><text x=\"234.5\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">15</text><text x=\"293.4\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">20</text><text x=\"352.2\" y=\"231.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">25</text><text x=\"52.0\" y=\"219.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">−40</text><text x=\"52.0\" y=\"178.1\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">0</text><text x=\"52.0\" y=\"137.2\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">40</text><text x=\"52.0\" y=\"96.3\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">80</text><text x=\"52.0\" y=\"55.4\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">120</text><text x=\"211.0\" y=\"252.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Time (min)</text><text x=\"15.0\" y=\"122.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" transform=\"rotate(-90 15.0 122.0)\">Temperature (°C)</text><path d=\"M58.0,214.0 L81.5,173.1 L116.8,173.1 L211.0,91.3 L328.7,91.3 L352.2,50.4\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><text x=\"55.8\" y=\"193.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">I</text><text x=\"99.2\" y=\"161.1\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">II</text><text x=\"149.9\" y=\"132.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">III</text><text x=\"269.8\" y=\"79.3\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">IV</text><text x=\"326.5\" y=\"70.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b31942\" font-weight=\"bold\">V</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which statement is true for every exothermic chemical reaction?",
+  "choices": [
+   "More energy is released when the product bonds form than is absorbed when the reactant bonds break.",
+   "Energy is released when the reactant bonds break.",
+   "The products have more potential energy than the reactants.",
+   "No energy needs to be absorbed for the reaction to begin."
+  ],
+  "answer": 0,
+  "explanation": "Breaking bonds always absorbs energy and forming bonds always releases energy; a reaction is exothermic when the energy released by bond formation exceeds that absorbed by bond breaking. Even exothermic reactions have an activation energy."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Use the bond enthalpies to estimate ΔH for the reaction of ethene with hydrogen: H₂C=CH₂(g) + H₂(g) → H₃C–CH₃(g).",
+  "choices": [
+   "−436 kJ",
+   "−124 kJ",
+   "+124 kJ",
+   "+702 kJ"
+  ],
+  "answer": 1,
+  "explanation": "Bonds broken: C=C + H–H = 614 + 436 = 1050 kJ; bonds formed: C–C + 2 C–H = 348 + 826 = 1174 kJ; ΔH = 1050 − 1174 = −124 kJ. Forgetting the two new C–H bonds gives +702 kJ.",
+  "passage": "Average bond enthalpies (kJ/mol)\n\nC–H 413 | C–C 348 | C=C 614\nH–H 436 | O=O 498 | C=O (in CO₂) 799\nO–H 463 | N≡N 945 | N–H 391"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Use the bond enthalpies to estimate ΔH for the combustion of methane: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g).",
+  "choices": [
+   "−1300 kJ",
+   "−802 kJ",
+   "+124 kJ",
+   "+802 kJ"
+  ],
+  "answer": 1,
+  "explanation": "Broken: 4(413) + 2(498) = 2648 kJ; formed: 2(799) + 4(463) = 3450 kJ; ΔH = 2648 − 3450 = −802 kJ. Counting only one water molecule's O–H bonds gives +124 kJ, and reversing the subtraction gives +802 kJ.",
+  "passage": "Average bond enthalpies (kJ/mol)\n\nC–H 413 | C–C 348 | C=C 614\nH–H 436 | O=O 498 | C=O (in CO₂) 799\nO–H 463 | N≡N 945 | N–H 391"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Use the bond enthalpies to estimate ΔH for the reaction N₂(g) + 3H₂(g) → 2NH₃(g).",
+  "choices": [
+   "−93 kJ",
+   "−46 kJ",
+   "+93 kJ",
+   "+1080 kJ"
+  ],
+  "answer": 0,
+  "explanation": "Broken: 945 + 3(436) = 2253 kJ; formed: six N–H bonds, 6(391) = 2346 kJ; ΔH = 2253 − 2346 = −93 kJ. Counting the N–H bonds of only one NH₃ molecule gives +1080 kJ, and −46 kJ is the value per mole of NH₃, not for the equation as written.",
+  "passage": "Average bond enthalpies (kJ/mol)\n\nC–H 413 | C–C 348 | C=C 614\nH–H 436 | O=O 498 | C=O (in CO₂) 799\nO–H 463 | N≡N 945 | N–H 391"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The value of ΔH for a gas-phase reaction estimated from average bond enthalpies differs by about 10 kJ from the value calculated from standard enthalpies of formation. Which is the best explanation?",
+  "choices": [
+   "Bond enthalpies include the energy of intermolecular forces, but enthalpies of formation do not.",
+   "Enthalpies of formation apply only to reactions that occur in aqueous solution.",
+   "Bond enthalpies measure the energy released when bonds break, so their sign is reversed.",
+   "Average bond enthalpies are averaged over many different compounds, so they do not exactly match the bonds in these particular molecules."
+  ],
+  "answer": 3,
+  "explanation": "A given bond's strength varies somewhat with its molecular environment, and tabulated values are averages, so bond enthalpies give only estimates. Bond breaking absorbs, not releases, energy."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Use the standard enthalpies of formation to calculate ΔH° for the reaction 2H₂S(g) + 3O₂(g) → 2SO₂(g) + 2H₂O(l).\n\nSubstance | ΔH°f (kJ/mol)\nH₂S(g) | −20\nSO₂(g) | −297\nH₂O(l) | −286",
+  "choices": [
+   "−1206 kJ",
+   "−1126 kJ",
+   "−563 kJ",
+   "+1126 kJ"
+  ],
+  "answer": 1,
+  "explanation": "ΔH° = [2(−297) + 2(−286)] − [2(−20) + 3(0)] = −1166 + 40 = −1126 kJ. Adding instead of subtracting the reactant term gives −1206 kJ; O₂ is an element in its standard state, so its ΔH°f is zero."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "For the decomposition CaCO₃(s) → CaO(s) + CO₂(g), ΔH° = +178 kJ. The standard enthalpies of formation of CaO(s) and CO₂(g) are −635 kJ/mol and −394 kJ/mol. What is the standard enthalpy of formation of CaCO₃(s)?",
+  "choices": [
+   "−1207 kJ/mol",
+   "−1029 kJ/mol",
+   "−851 kJ/mol",
+   "+1207 kJ/mol"
+  ],
+  "answer": 0,
+  "explanation": "+178 = (−635 − 394) − ΔH°f(CaCO₃), so ΔH°f(CaCO₃) = −1029 − 178 = −1207 kJ/mol. Adding 178 instead gives −851 kJ/mol; an endothermic decomposition means CaCO₃ lies lower in enthalpy than its products."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which equation has a ΔH° equal to the standard enthalpy of formation of methanol, CH₃OH(l)?",
+  "choices": [
+   "2C(s, graphite) + 4H₂(g) + O₂(g) → 2CH₃OH(l)",
+   "C(g) + 4H(g) + O(g) → CH₃OH(l)",
+   "CO(g) + 2H₂(g) → CH₃OH(l)",
+   "C(s, graphite) + 2H₂(g) + ½O₂(g) → CH₃OH(l)"
+  ],
+  "answer": 3,
+  "explanation": "A formation reaction makes exactly one mole of the compound from its elements in their standard states (graphite, H₂ gas, O₂ gas). Forming two moles doubles ΔH, and gaseous atoms or CO are not the standard-state elements."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Given the following reactions:\n\nS(s) + O₂(g) → SO₂(g)   ΔH = −297 kJ\n2SO₃(g) → 2SO₂(g) + O₂(g)   ΔH = +198 kJ\n\nWhat is ΔH for S(s) + 3/2 O₂(g) → SO₃(g)?",
+  "choices": [
+   "−495 kJ",
+   "−396 kJ",
+   "−198 kJ",
+   "−99 kJ"
+  ],
+  "answer": 1,
+  "explanation": "Keep the first equation (−297 kJ) and add the reverse of half the second, SO₂ + ½O₂ → SO₃ (−99 kJ): ΔH = −297 − 99 = −396 kJ. Reversing without halving gives −495 kJ, and halving without reversing gives −198 kJ."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "Given the following thermochemical equations:\n\nN₂H₄(l) + O₂(g) → N₂(g) + 2H₂O(l)   ΔH = −622 kJ\nH₂(g) + ½O₂(g) → H₂O(l)   ΔH = −286 kJ\n\nWhat is ΔH for N₂(g) + 2H₂(g) → N₂H₄(l)?",
+  "choices": [
+   "−50 kJ",
+   "+50 kJ",
+   "+336 kJ",
+   "+1194 kJ"
+  ],
+  "answer": 1,
+  "explanation": "Double the second equation (−572 kJ) and add the reverse of the first (+622 kJ); N₂ and the water cancel, leaving N₂ + 2H₂ → N₂H₄ with ΔH = −572 + 622 = +50 kJ. Using the second equation only once gives +336 kJ."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "For 2H₂(g) + O₂(g) → 2H₂O(g), ΔH = −484 kJ. What is ΔH for H₂O(g) → H₂(g) + ½O₂(g)?",
+  "choices": [
+   "−484 kJ",
+   "−242 kJ",
+   "+242 kJ",
+   "+484 kJ"
+  ],
+  "answer": 2,
+  "explanation": "Reversing a reaction changes the sign of ΔH, and halving the coefficients halves its magnitude: −(−484)/2 = +242 kJ."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The combustion of methane, CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), has ΔH = −890 kJ/mol of CH₄. How much energy is released when 8.0 g of CH₄ (molar mass 16 g/mol) burns completely in excess oxygen?",
+  "choices": [
+   "222 kJ",
+   "445 kJ",
+   "890 kJ",
+   "1780 kJ"
+  ],
+  "answer": 1,
+  "explanation": "8.0 g ÷ 16 g/mol = 0.50 mol CH₄, and 0.50 mol × 890 kJ/mol = 445 kJ released. 222 kJ comes from dividing by the coefficient of O₂ as well."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "The thermite reaction is 2Al(s) + Fe₂O₃(s) → Al₂O₃(s) + 2Fe(s), ΔH = −850 kJ. A mixture contains 0.20 mol of Al and 0.20 mol of Fe₂O₃. How much energy is released when the reaction goes to completion?",
+  "choices": [
+   "85 kJ",
+   "170 kJ",
+   "340 kJ",
+   "850 kJ"
+  ],
+  "answer": 0,
+  "explanation": "Al is limiting: 0.20 mol Al supports 0.10 mol of reaction as written (2 mol Al per reaction), releasing 0.10 × 850 = 85 kJ. Treating Fe₂O₃ as limiting gives 170 kJ, which would require 0.40 mol Al."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "A copper block at 100 °C is placed in water at 20 °C in a sealed, insulated container. After a long time, which statement is true?",
+  "choices": [
+   "The copper is warmer than the water because copper has a lower specific heat capacity.",
+   "The water has gained more energy than the copper has lost.",
+   "The copper and the water contain the same amount of thermal energy.",
+   "The copper and the water are at the same temperature."
+  ],
+  "answer": 3,
+  "explanation": "Energy flows from the hotter object to the colder one until thermal equilibrium, when both have the same temperature (the same average particle kinetic energy). Energy is conserved, so the water gains exactly what the copper loses; equal temperature does not mean equal thermal energy."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Equal masses of four metals, all initially at 25 °C, each absorb the same amount of energy.\n\nMetal | Specific heat capacity (J/(g·°C))\nAluminum | 0.90\nIron | 0.45\nCopper | 0.38\nGold | 0.13\n\nWhich metal reaches the highest temperature?",
+  "choices": [
+   "Aluminum",
+   "Iron",
+   "Gold",
+   "Copper"
+  ],
+  "answer": 2,
+  "explanation": "From ΔT = q/(mc), with equal q and m, the smallest specific heat capacity gives the largest temperature change, so gold warms most. Aluminum, with the largest c, warms least."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "When a certain ionic solid dissolves in water, the temperature of the solution decreases. Which statement about the interactions involved is consistent with this observation?",
+  "choices": [
+   "The energy released when ion–dipole attractions form is greater than the energy needed to separate the ions and water molecules.",
+   "No ion–dipole attractions form, because the solid absorbs energy as it dissolves.",
+   "The ionic bonds become stronger as the ions are surrounded by water molecules.",
+   "The energy needed to separate the ions and to separate water molecules is greater than the energy released when ion–dipole attractions form."
+  ],
+  "answer": 3,
+  "explanation": "Dissolving involves endothermic separation of solute particles and of solvent particles and exothermic formation of solute–solvent attractions. A net cooling means the endothermic steps outweigh the exothermic one; ion–dipole attractions still form."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "How much energy is required to convert 18 g of ice at 0 °C into liquid water at 50 °C? (ΔH_fus of water = 6.0 kJ/mol; specific heat capacity of liquid water = 4.18 J/(g·°C); molar mass of H₂O = 18 g/mol)",
+  "choices": [
+   "3.8 kJ",
+   "6.0 kJ",
+   "9.8 kJ",
+   "47 kJ"
+  ],
+  "answer": 2,
+  "explanation": "Melting 1.0 mol requires 6.0 kJ, and warming 18 g by 50 °C requires (18)(4.18)(50) = 3762 J ≈ 3.8 kJ, for a total of about 9.8 kJ. Either step alone gives 6.0 kJ or 3.8 kJ; using the enthalpy of vaporization would be wrong because no water boils."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "The energy diagram for a reaction is shown, with three energy differences labeled I, II and III. Which labeled quantity represents ΔH for the forward reaction, and what is its sign?",
+  "choices": [
+   "II; negative",
+   "II; positive",
+   "I; positive",
+   "III; negative"
+  ],
+  "answer": 0,
+  "explanation": "ΔH is the energy difference from reactants to products (II); the products are lower, so ΔH is negative. Arrow I is the forward activation energy, and III is the activation energy of the reverse reaction.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><line x1=\"40.0\" y1=\"216.0\" x2=\"346.0\" y2=\"216.0\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><line x1=\"40.0\" y1=\"216.0\" x2=\"40.0\" y2=\"10.0\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"193.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Reaction progress</text><text x=\"18.0\" y=\"116.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" transform=\"rotate(-90 18.0 116.0)\">Potential energy</text><path d=\"M40.0,122.7 L85.9,122.7 C139.4,122.7 139.4,42.7 193.0,42.7 C242.0,42.7 242.0,189.3 290.9,189.3 L346.0,189.3\" fill=\"none\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"76.7\" y1=\"122.7\" x2=\"336.8\" y2=\"122.7\" stroke=\"#888888\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><line x1=\"131.8\" y1=\"42.7\" x2=\"269.5\" y2=\"42.7\" stroke=\"#888888\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><line x1=\"254.2\" y1=\"189.3\" x2=\"336.8\" y2=\"189.3\" stroke=\"#888888\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><line x1=\"131.8\" y1=\"122.7\" x2=\"131.8\" y2=\"45.7\" stroke=\"#0a1f44\" stroke-width=\"2.5\" marker-end=\"url(#ahn)\"/><text x=\"123.8\" y=\"82.7\" font-size=\"15\" text-anchor=\"end\" fill=\"#0a1f44\" font-weight=\"bold\">I</text><line x1=\"254.2\" y1=\"42.7\" x2=\"254.2\" y2=\"186.3\" stroke=\"#0a1f44\" stroke-width=\"2.5\" marker-end=\"url(#ahn)\"/><text x=\"262.2\" y=\"109.3\" font-size=\"15\" text-anchor=\"start\" fill=\"#0a1f44\" font-weight=\"bold\">III</text><line x1=\"324.6\" y1=\"122.7\" x2=\"324.6\" y2=\"186.3\" stroke=\"#b31942\" stroke-width=\"2.5\" marker-end=\"url(#ahr)\"/><text x=\"316.6\" y=\"156.0\" font-size=\"15\" text-anchor=\"end\" fill=\"#b31942\" font-weight=\"bold\">II</text><text x=\"44.0\" y=\"114.7\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">Reactants</text><text x=\"278.7\" y=\"207.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">Products</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "A rigid calorimeter has a total heat capacity of 5.0 kJ/°C. When 0.010 mol of a fuel is burned completely inside it, the temperature of the calorimeter rises by 4.0 °C. How much energy is released per mole of fuel burned?",
+  "choices": [
+   "20 kJ/mol",
+   "2.0 × 10² kJ/mol",
+   "2.0 × 10³ kJ/mol",
+   "8.0 × 10³ kJ/mol"
+  ],
+  "answer": 2,
+  "explanation": "The calorimeter absorbs (5.0 kJ/°C)(4.0 °C) = 20 kJ, released by 0.010 mol, so 20 kJ ÷ 0.010 mol = 2.0 × 10³ kJ/mol. 20 kJ/mol forgets to divide by the number of moles."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A student measures the enthalpy of an exothermic reaction in a coffee-cup calorimeter but leaves off the lid, so some energy escapes to the room during the experiment. How does this affect the experimental value of ΔH?",
+  "choices": [
+   "ΔH will be more negative than the true value, because energy was lost from the system.",
+   "ΔH will be positive, because energy left the calorimeter.",
+   "ΔH will be unaffected, because ΔH depends only on the initial and final states.",
+   "ΔH will be less negative than the true value, because the measured temperature increase is too small."
+  ],
+  "answer": 3,
+  "explanation": "Energy lost to the room never warms the solution, so ΔT and the calculated q are too small, and the calculated ΔH is too small in magnitude (less negative). ΔH is a state function, but its measured value depends on capturing all the energy released."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "When 8.0 g of NH₄NO₃ (molar mass 80. g/mol) dissolves in water in a calorimeter, the temperature of the solution falls by 6.0 °C. Assume the solution has a mass of 100. g and a specific heat capacity of 4.2 J/(g·°C). What is ΔH of solution for NH₄NO₃?",
+  "choices": [
+   "−25 kJ/mol",
+   "+2.5 kJ/mol",
+   "+25 kJ/mol",
+   "+250 kJ/mol"
+  ],
+  "answer": 2,
+  "explanation": "The solution loses (100.)(4.2)(6.0) = 2520 J to the dissolving salt; per mole, 2520 J ÷ 0.10 mol ≈ 25 kJ/mol, and the sign is positive because the process absorbs energy. Giving ΔH the sign of the temperature change yields −25 kJ/mol."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "The diagram shows enthalpy changes connecting three states of a chemical system. The arrow directions show the direction of each process. What is ΔH₃ for the change from state A to state C?",
+  "choices": [
+   "−130 kJ",
+   "−50 kJ",
+   "+50 kJ",
+   "+130 kJ"
+  ],
+  "answer": 0,
+  "explanation": "Going A → B → C gives the same ΔH as A → C. A → B is −90 kJ, and B → C is the reverse of the C → B arrow, −40 kJ, so ΔH₃ = −90 + (−40) = −130 kJ. Using +40 kJ without reversing gives −50 kJ.",
+  "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" height=\"230\" font-family=\"sans-serif\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker><marker id=\"ahr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#b31942\"/></marker><marker id=\"ahn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0a1f44\"/></marker></defs><rect x=\"10.0\" y=\"22.0\" width=\"70.0\" height=\"36.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\" rx=\"6\"/><text x=\"45.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">State A</text><rect x=\"220.0\" y=\"22.0\" width=\"70.0\" height=\"36.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\" rx=\"6\"/><text x=\"255.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">State B</text><rect x=\"115.0\" y=\"152.0\" width=\"70.0\" height=\"36.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\" rx=\"6\"/><text x=\"150.0\" y=\"176.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">State C</text><line x1=\"80.0\" y1=\"40.0\" x2=\"215.0\" y2=\"40.0\" stroke=\"#0a1f44\" stroke-width=\"2.5\" marker-end=\"url(#ahn)\"/><text x=\"148.0\" y=\"30.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0a1f44\">ΔH₁ = −90 kJ</text><line x1=\"185.0\" y1=\"155.0\" x2=\"245.0\" y2=\"62.0\" stroke=\"#0a1f44\" stroke-width=\"2.5\" marker-end=\"url(#ahn)\"/><text x=\"232.0\" y=\"118.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#0a1f44\">ΔH₂ = +40 kJ</text><line x1=\"45.0\" y1=\"62.0\" x2=\"115.0\" y2=\"155.0\" stroke=\"#b31942\" stroke-width=\"2.5\" marker-end=\"url(#ahr)\"/><text x=\"66.0\" y=\"120.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#b31942\">ΔH₃ = ?</text></svg>"
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 1,
+  "stem": "Which process has a positive value of ΔH?",
+  "choices": [
+   "Water vapor condensing on a cold window",
+   "Liquid wax solidifying as it cools",
+   "Propane burning in a camp stove",
+   "Solid carbon dioxide (dry ice) subliming at room temperature"
+  ],
+  "answer": 3,
+  "explanation": "Sublimation must overcome the attractions between molecules in the solid, so it absorbs energy (ΔH > 0). Condensation, freezing and combustion all release energy."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "To find the heat capacity of a calorimeter, a student adds 50.0 g of water at 60.0 °C to 50.0 g of water at 20.0 °C that is already in the calorimeter (also at 20.0 °C). The final temperature is 36.0 °C. Using a specific heat capacity of 4.2 J/(g·°C) for water, what is the heat capacity of the calorimeter?",
+  "choices": [
+   "42 J/°C",
+   "105 J/°C",
+   "210 J/°C",
+   "1680 J/°C"
+  ],
+  "answer": 1,
+  "explanation": "The hot water loses (50.0)(4.2)(24.0) = 5040 J; the cold water gains (50.0)(4.2)(16.0) = 3360 J; the calorimeter absorbs the remaining 1680 J while warming by 16.0 °C, so C = 1680 ÷ 16.0 = 105 J/°C. 1680 is the energy in joules, not the heat capacity."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 3,
+  "stem": "A hand warmer uses the dissolving of CaCl₂ (molar mass 111 g/mol; ΔH_soln = −84 kJ/mol). What mass of CaCl₂ must dissolve to raise the temperature of 100. g of water by 20. °C? Assume all the energy released warms the water and that the specific heat capacity of the solution is 4.2 J/(g·°C).",
+  "choices": [
+   "1.1 g",
+   "5.5 g",
+   "11 g",
+   "22 g"
+  ],
+  "answer": 2,
+  "explanation": "The water needs (100.)(4.2)(20.) = 8400 J = 8.4 kJ, which requires 8.4 ÷ 84 = 0.10 mol CaCl₂, or 0.10 × 111 ≈ 11 g. Forgetting to convert joules to kilojoules gives a mass 1000 times too large."
+ },
+ {
+  "exam_type": "AP_CHEM",
+  "section": "mcq",
+  "difficulty": 2,
+  "stem": "Data for four fuels are shown.\n\nFuel | Energy released on combustion (kJ/mol) | Molar mass (g/mol)\nH₂ | 286 | 2\nCH₄ | 890 | 16\nC₂H₅OH | 1367 | 46\nC₈H₁₈ | 5470 | 114\n\nWhich fuel releases the most energy per gram burned?",
+  "choices": [
+   "H₂",
+   "CH₄",
+   "C₂H₅OH",
+   "C₈H₁₈"
+  ],
+  "answer": 0,
+  "explanation": "Energy per gram is (kJ/mol) ÷ (g/mol): H₂ gives about 143 kJ/g, compared with about 56, 30 and 48 kJ/g for the others. C₈H₁₈ releases the most per mole, but each mole is very heavy."
  }
 ]
