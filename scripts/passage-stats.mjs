@@ -21,7 +21,7 @@ for (const [p, qs] of groups) {
 }
 const valid = (it) => {
   if (!it.exam_type || !it.section || !it.stem || !it.explanation) return false;
-  if (!(Number.isInteger(it.difficulty) && it.difficulty >= 1 && it.difficulty <= ({ KANGAROO: 18, SKKU: 27 }[it.exam_type] || 6))) return false;
+  if (!(Number.isInteger(it.difficulty) && it.difficulty >= 1 && it.difficulty <= ({ KANGAROO: 18, SKKU: 33 }[it.exam_type] || 6))) return false;
   const kind = it.kind || 'mcq';
   if (kind === 'text') return !it.choices || it.choices.length === 0;
   if (kind === 'num') return Array.isArray(it.choices) && it.choices.length >= 1 && it.choices.every((c) => /^-?\d+(\.\d+)?$|^-?\d+\/\d+$/.test(String(c).trim()));

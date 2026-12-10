@@ -1,0 +1,639 @@
+[
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "In a race with 2026 runners there were no ties. Twice as many runners finished ahead of Mia as finished behind her. In which place did Mia finish?",
+    "choices": [
+      "675",
+      "1013",
+      "1350",
+      "1351",
+      "1352"
+    ],
+    "answer": 3,
+    "explanation": "The other 2025 runners split into those ahead and those behind in the ratio 2 : 1, so 1350 were ahead and 675 behind. Mia finished in place 1351."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "A and B are positive numbers, and 40% of A is equal to 60% of B. By what percentage is A larger than B?",
+    "choices": [
+      "20",
+      "25",
+      "40",
+      "50",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "From 0.4A = 0.6B we get A = 1.5B, so A is 50% larger than B."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "On a map with scale 1 : 25 000, a lake covers an area of 8 cm². What is the real area of the lake?",
+    "choices": [
+      "0.2 km²",
+      "0.5 km²",
+      "2 km²",
+      "5 km²",
+      "20 km²"
+    ],
+    "answer": 1,
+    "explanation": "1 cm on the map is 25 000 cm = 250 m in reality, so 1 cm² on the map is 250 m × 250 m = 62 500 m². Then 8 cm² stand for 500 000 m², which is 0.5 km²."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "A stick 120 cm long has red marks that divide it into 3 equal parts, blue marks that divide it into 4 equal parts and green marks that divide it into 5 equal parts. The stick is cut at every mark. How long is the shortest piece, in cm?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "The marks are at 40 and 80 (red), 30, 60 and 90 (blue) and 24, 48, 72 and 96 (green). In order: 24, 30, 40, 48, 60, 72, 80, 90, 96, and the smallest gap is between 24 and 30 (or 90 and 96), which is 6 cm."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "Standing still on a moving escalator, Ola rides from the bottom to the top in 60 seconds. When the escalator is switched off, she walks up it in 40 seconds. How many seconds does she need if she walks up at the same pace while the escalator is moving?",
+    "choices": [
+      "12",
+      "15",
+      "18",
+      "20",
+      "24"
+    ],
+    "answer": 4,
+    "explanation": "Each second the escalator does 1/60 of the way and her walking does 1/40 of the way, together 1/60 + 1/40 = 1/24. So she needs 24 seconds."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "All 81 products in the multiplication table from 1 × 1 to 9 × 9 are added up (each of the 81 cells is counted once, so for example 2 × 3 and 3 × 2 are both counted). What is the result?",
+    "choices": [
+      "405",
+      "2025",
+      "2026",
+      "4050",
+      "6561"
+    ],
+    "answer": 1,
+    "explanation": "Adding the row of a number a gives a × (1 + 2 + … + 9) = 45a. Adding over all rows gives 45 × 45 = 2025."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "A six-digit number is made by writing a three-digit number twice in a row, like 358358. Which of these numbers divides every six-digit number made in this way?",
+    "choices": [
+      "77",
+      "99",
+      "101",
+      "111",
+      "121"
+    ],
+    "answer": 0,
+    "explanation": "Writing abc twice gives abc × 1000 + abc = abc × 1001, and 1001 = 7 × 11 × 13, so 77 always divides it. For 358358 none of the other numbers is a divisor."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "A rectangular tank has a base of 20 cm × 30 cm and contains water 10 cm deep. A solid cube with edges of 10 cm is placed on the bottom of the tank. By how many centimetres does the water level rise?",
+    "choices": [
+      "1",
+      "5/3",
+      "2",
+      "5/2",
+      "10/3"
+    ],
+    "answer": 1,
+    "explanation": "The cube pushes 1000 cm³ of water up. Spread over the base of 600 cm², this raises the level by 1000/600 = 5/3 cm; the new depth of 11 2/3 cm is more than 10 cm, so the cube really is completely under water."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "Four cards show the digits 1, 2, 3 and 4. Two of the cards are taken at random and laid side by side in a random order to make a two-digit number. What is the probability that this number is divisible by 3?",
+    "choices": [
+      "1/12",
+      "1/8",
+      "1/6",
+      "1/4",
+      "1/3"
+    ],
+    "answer": 4,
+    "explanation": "A number is divisible by 3 when its digit sum is. Of the 6 possible pairs of cards, only {1, 2} and {2, 4} have a digit sum divisible by 3, so the probability is 2/6 = 1/3."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "What is the largest whole number that divides the product of any four consecutive positive whole numbers?",
+    "choices": [
+      "4",
+      "8",
+      "12",
+      "24",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": "Among four consecutive numbers there is a multiple of 3, a multiple of 4 and another even number, so the product is always divisible by 3 × 4 × 2 = 24. The product 1 × 2 × 3 × 4 = 24 shows that no larger number works."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "Each edge of a cube is made 50% longer. By what percentage does the total surface area of the cube increase?",
+    "choices": [
+      "50",
+      "100",
+      "125",
+      "150",
+      "225"
+    ],
+    "answer": 2,
+    "explanation": "Every length is multiplied by 1.5, so every area is multiplied by 1.5 × 1.5 = 2.25. The surface area grows by 125%."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "A boat travels 30 km down a river in 3 hours and the same 30 km back up the river in 5 hours. The speed of the boat in still water and the speed of the river current stay the same all the time. What is the speed of the current, in km/h?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "Downstream the boat makes 10 km/h and upstream 6 km/h. The current adds to the boat's own speed in one direction and takes it away in the other, so it is half the difference: (10 − 6) ÷ 2 = 2 km/h."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "A rectangle 12 cm long and 8 cm high has a grey slanted strip running from its top side to its bottom side, as shown. Along the top side and along the bottom side, the strip is 2 cm wide. What is the total area of the white part of the rectangle, in cm²?",
+    "choices": [
+      "64",
+      "72",
+      "76",
+      "80",
+      "84"
+    ],
+    "answer": 3,
+    "explanation": "The grey strip is a parallelogram with base 2 cm and height 8 cm, so its area is 16 cm², the same as if it were straight. The white part has area 12 × 8 − 16 = 80 cm².",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"330\" height=\"240\" font-family=\"sans-serif\"><polygon points=\"25,30 289,30 289,206 25,206\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"91,30 135,30 223,206 179,206\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"91\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\" >12 cm</text><text x=\"311\" y=\"118\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\" >8 cm</text><text x=\"113\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"central\" >2 cm</text><text x=\"201\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"central\" >2 cm</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 10,
+    "stem": "When the digit 1 is written both in front of and behind a certain two-digit number, the four-digit number obtained is 23 times the original number. What is the sum of the digits of the original number?",
+    "choices": [
+      "7",
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "If the number is n, the new number is 1000 + 10n + 1, so 1001 + 10n = 23n and 13n = 1001, giving n = 77. Indeed 1771 = 23 × 77, and the digit sum is 14."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "Buses leave town A for town B every 15 minutes, at :00, :15, :30 and :45 of every hour, all day long. At exactly the same times buses leave town B for town A. Every trip takes exactly 1 hour. How many buses coming from B does the bus that leaves A at noon meet on the road (not counting buses at the stations)?",
+    "choices": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "It meets every bus that is on the road during its trip, that is, every bus that left B after 11:00 and before 13:00. Those are the buses leaving at 11:15, 11:30, …, 12:45, which is 7 buses."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "A billiard table measures 8 × 6 units and has a pocket in each of its four corners. A ball is shot from the bottom-left corner at an angle of 45° to the sides, as shown. Every time it hits a side it bounces off at the same angle, and it keeps rolling until it falls into a corner pocket. How many times does it bounce off a side?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Imagine reflecting the table instead of the ball: the ball then moves in a straight line and reaches a corner after 24 units across and 24 units up, the first time both are multiples (24 is the least common multiple of 8 and 6). On the way it crosses 24/8 − 1 = 2 vertical sides and 24/6 − 1 = 3 horizontal sides, so it bounces 5 times.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"300\" height=\"220\" font-family=\"sans-serif\"><rect x=\"30\" y=\"20\" width=\"240\" height=\"180\" fill=\"#e3efe6\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"200\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"200\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"200\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"200\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"200\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"210\" y1=\"20\" x2=\"210\" y2=\"200\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"240\" y1=\"20\" x2=\"240\" y2=\"200\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"30\" y1=\"50\" x2=\"270\" y2=\"50\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"30\" y1=\"80\" x2=\"270\" y2=\"80\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"30\" y1=\"110\" x2=\"270\" y2=\"110\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"30\" y1=\"140\" x2=\"270\" y2=\"140\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><line x1=\"30\" y1=\"170\" x2=\"270\" y2=\"170\" stroke=\"#b9cbbd\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"20\" r=\"8\" fill=\"#333\"/><circle cx=\"270\" cy=\"20\" r=\"8\" fill=\"#333\"/><circle cx=\"30\" cy=\"200\" r=\"8\" fill=\"#333\"/><circle cx=\"270\" cy=\"200\" r=\"8\" fill=\"#333\"/><circle cx=\"40.5\" cy=\"189.5\" r=\"7\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"48\" y1=\"182\" x2=\"99\" y2=\"131\" stroke=\"#b31942\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><polygon points=\"114,116 91.5,126.5 103.5,138.5\" fill=\"#b31942\" stroke=\"#b31942\" stroke-width=\"2\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "A list starts with 2027. Each next number is the sum of the squares of the digits of the number before it, so the list begins 2027, 57, 74, … What is the 2026th number in the list?",
+    "choices": [
+      "4",
+      "16",
+      "20",
+      "37",
+      "42"
+    ],
+    "answer": 4,
+    "explanation": "The list goes 2027, 57, 74, 65, 61, 37, 58, 89, 145, 42, 20, 4, 16, 37, … From the 6th number on it repeats the block 37, 58, 89, 145, 42, 20, 4, 16 of length 8. Since 2026 − 6 = 2020 = 8 × 252 + 4, the 2026th number is the 5th of the block, which is 42."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "The angle between two rays starting at O is 20°. The points A and C lie on one ray, and B and D lie on the other, so that OA = AB = BC = CD, as shown. How large is the angle OCD?",
+    "choices": [
+      "100°",
+      "110°",
+      "120°",
+      "130°",
+      "140°"
+    ],
+    "answer": 0,
+    "explanation": "In the isosceles triangles, ∠ABO = 20°, so the exterior angle ∠BAC = 40° = ∠BCA. Then ∠CBD = 20° + 40° = 60° = ∠CDB, so in triangle OCD the angle at C is 180° − 20° − 60° = 100°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 250\" width=\"370\" height=\"250\" font-family=\"sans-serif\"><line x1=\"25\" y1=\"215\" x2=\"338.5\" y2=\"215\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"25\" y1=\"215\" x2=\"328.5\" y2=\"104.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"25\" y1=\"215\" x2=\"120\" y2=\"215\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"120\" y1=\"215\" x2=\"192.8\" y2=\"153.9\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"192.8\" y1=\"153.9\" x2=\"265.5\" y2=\"215\" stroke=\"#0a1f44\" stroke-width=\"3\"/><line x1=\"265.5\" y1=\"215\" x2=\"282\" y2=\"121.4\" stroke=\"#0a1f44\" stroke-width=\"3\"/><circle cx=\"25\" cy=\"215\" r=\"3.5\" fill=\"#000\"/><text x=\"13\" y=\"223\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">O</text><circle cx=\"120\" cy=\"215\" r=\"3.5\" fill=\"#000\"/><text x=\"120\" y=\"233\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">A</text><circle cx=\"192.8\" cy=\"153.9\" r=\"3.5\" fill=\"#000\"/><text x=\"184.8\" y=\"139.9\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">B</text><circle cx=\"265.5\" cy=\"215\" r=\"3.5\" fill=\"#000\"/><text x=\"269.5\" y=\"233\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">C</text><circle cx=\"282\" cy=\"121.4\" r=\"3.5\" fill=\"#000\"/><text x=\"276\" y=\"105.4\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">D</text><path d=\"M63,215 A38,38 0 0 0 60.7,202\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"81\" y=\"207\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#b31942\">20°</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "There are 30 coins that look the same. One of them is fake and is a little lighter than the others, which all weigh the same. Using a balance scale with two pans (and no weights), what is the smallest number of weighings that is always enough to find the fake coin?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Each weighing has three outcomes (left side lighter, right side lighter, balance), so three weighings can tell apart at most 3 × 3 × 3 = 27 coins, fewer than 30. Four are enough: weigh 10 against 10 (10 suspects remain), then 3 against 3 (at most 4 remain), then 1 against 1 (at most 2 remain) and finally 1 against 1."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "In the sum ABC + ABC + ABC = BBB, different letters stand for different digits and A is not 0. What is A + B + C?",
+    "choices": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 4,
+    "explanation": "3 × ABC = BBB = 111 × B = 3 × 37 × B, so ABC = 37 × B. Its middle digit must be B: 37 × 4 = 148 works (148 × 3 = 444), and no other B does. So A + B + C = 1 + 4 + 8 = 13."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "On two faces of a cube that meet at the corner A, the diagonals AB and AC are drawn, as shown. How large is the angle BAC?",
+    "choices": [
+      "30°",
+      "45°",
+      "60°",
+      "75°",
+      "90°"
+    ],
+    "answer": 2,
+    "explanation": "The segment BC is also a diagonal of a face of the cube (the right face). So AB, AC and BC are all face diagonals of the same length, triangle ABC is equilateral, and the angle is 60°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 240\" width=\"290\" height=\"240\" font-family=\"sans-serif\"><line x1=\"40\" y1=\"215\" x2=\"105\" y2=\"177.5\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"105\" y1=\"177.5\" x2=\"255\" y2=\"177.5\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"105\" y1=\"177.5\" x2=\"105\" y2=\"27.5\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"40\" y1=\"215\" x2=\"190\" y2=\"215\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"190\" y1=\"215\" x2=\"190\" y2=\"65\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"190\" y1=\"65\" x2=\"40\" y2=\"65\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"65\" x2=\"40\" y2=\"215\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"65\" x2=\"105\" y2=\"27.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"190\" y1=\"65\" x2=\"255\" y2=\"27.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"105\" y1=\"27.5\" x2=\"255\" y2=\"27.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"190\" y1=\"215\" x2=\"255\" y2=\"177.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"255\" y1=\"177.5\" x2=\"255\" y2=\"27.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"65\" x2=\"190\" y2=\"215\" stroke=\"#b31942\" stroke-width=\"3\"/><line x1=\"40\" y1=\"65\" x2=\"255\" y2=\"27.5\" stroke=\"#b31942\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"65\" r=\"4\" fill=\"#b31942\"/><text x=\"26\" y=\"57\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">A</text><circle cx=\"190\" cy=\"215\" r=\"4\" fill=\"#b31942\"/><text x=\"202\" y=\"227\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">B</text><circle cx=\"255\" cy=\"27.5\" r=\"4\" fill=\"#b31942\"/><text x=\"263\" y=\"15.5\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">C</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "A long strip of paper with parallel edges is folded once along a straight line, as shown. The fold line makes an angle of 65° with the edge of the strip. What is the size of the angle marked x?",
+    "choices": [
+      "40°",
+      "50°",
+      "55°",
+      "60°",
+      "65°"
+    ],
+    "answer": 1,
+    "explanation": "Folding is a reflection in the fold line, so the folded edge also makes 65° with the fold line, on the other side. The three angles at the top corner of the fold, 65°, 65° and x, make a straight angle: x = 180° − 2 × 65° = 50°.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 213\" width=\"300\" height=\"213\" font-family=\"sans-serif\"><polygon points=\"15,192.7 195,192.7 230,117.7 15,117.7\" fill=\"#eef0f5\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"195,192.7 230,117.7 148,20 113,95\" fill=\"#c9cfdc\" fill-opacity=\"0.92\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"195\" y1=\"192.7\" x2=\"230\" y2=\"117.7\" stroke=\"#0a1f44\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><path d=\"M204,117.7 A26,26 0 0 0 219,141.2\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"192\" y=\"141.7\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#b31942\">65°</text><path d=\"M210.7,94.7 A30,30 0 0 0 200,117.7\" fill=\"none\" stroke=\"#b31942\" stroke-width=\"2\"/><text x=\"186\" y=\"99.7\" font-size=\"17\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#b31942\" font-style=\"italic\" font-weight=\"bold\">x</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "One cup holds 200 ml of coffee and another holds 200 ml of milk. A spoonful of 20 ml of milk is put into the coffee and stirred well. Then a spoonful of 20 ml of this mixture is put back into the milk cup. How many millilitres of coffee are now in the milk cup?",
+    "choices": [
+      "2",
+      "10",
+      "200/11",
+      "19",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "After the first step the coffee cup holds 220 ml, of which 200/220 = 10/11 is coffee. The 20 ml spoon taken back therefore contains 20 × 10/11 = 200/11 ml of coffee (just over 18 ml)."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "A flea starts at 0 on a number line. Its jumps have lengths 1, 2, 4, 8, … (each jump twice as long as the one before) and go alternately to the right and to the left, starting to the right. How far from 0 is the flea after 10 jumps?",
+    "choices": [
+      "31",
+      "85",
+      "171",
+      "255",
+      "341"
+    ],
+    "answer": 4,
+    "explanation": "Each pair of jumps, such as +1 − 2 or +4 − 8, moves the flea left by the length of the first jump of the pair. So after 10 jumps it is at −(1 + 4 + 16 + 64 + 256) = −341, that is 341 from 0."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "Paint A is a mixture of blue and yellow in the ratio 2 : 3. Paint B is a mixture of blue and yellow in the ratio 1 : 4. Equal amounts of paint A and paint B are poured together. What is the ratio of blue to yellow in the new mixture?",
+    "choices": [
+      "1 : 4",
+      "1 : 3",
+      "3 : 7",
+      "1 : 2",
+      "3 : 5"
+    ],
+    "answer": 2,
+    "explanation": "Take 5 litres of each paint. Paint A gives 2 litres of blue and 3 of yellow, paint B gives 1 litre of blue and 4 of yellow. Together that is 3 litres of blue and 7 of yellow."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "How many three-digit numbers have the property that the sum of their three digits is equal to the product of their three digits?",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "No digit can be 0 (the product would be 0 but the sum not). If the digits are a ≤ b ≤ c, then abc = a + b + c ≤ 3c, so ab ≤ 3, and checking ab = 1, 2, 3 shows only the digits 1, 2, 3 work (1 + 2 + 3 = 1 × 2 × 3). They can be arranged in 6 orders."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "A plane leaves city P at 9:00 (P time) and lands in city Q at 13:00 (Q time); the flight takes 7 hours. The plane flies back, leaving Q at 15:00 (Q time), and the return flight also takes 7 hours. At what time (P time) does it land in P?",
+    "choices": [
+      "19:00",
+      "22:00",
+      "23:00",
+      "1:00 the next day",
+      "4:00 the next day"
+    ],
+    "answer": 3,
+    "explanation": "The first flight landed at 16:00 P time, which was 13:00 in Q, so Q time is 3 hours behind P time. The return leaves at 15:00 Q time = 18:00 P time and lands 7 hours later, at 1:00 the next day, P time."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 11,
+    "stem": "What is the value of 1 + 11 + 111 + 1111 + … + 111 111 111? (There are nine numbers in the sum, and the last one is written with nine 1s.)",
+    "choices": [
+      "111 111 111",
+      "123 456 789",
+      "123 456 790",
+      "987 654 321",
+      "999 999 999"
+    ],
+    "answer": 1,
+    "explanation": "Write the numbers under each other. The units column has nine 1s, the tens column eight, …, and the last column one, so there is no carrying and the digits of the sum, read from the left, are 1, 2, 3, …, 9."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "A positive whole number is written on each face of a cube. At each corner of the cube, Pia writes the product of the three numbers on the faces that meet at that corner. The eight numbers at the corners add up to 105. What is the sum of the six numbers on the faces?",
+    "choices": [
+      "12",
+      "15",
+      "21",
+      "35",
+      "105"
+    ],
+    "answer": 1,
+    "explanation": "If opposite faces carry a and a′, b and b′, c and c′, then the eight corner products add up to (a + a′)(b + b′)(c + c′) = 105. Each bracket is at least 2, and the only way to write 105 as such a product is 3 × 5 × 7, so the face sum is 3 + 5 + 7 = 15."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "All 16 cells of a 4 × 4 board are white. In one move, Ivo changes the colour of every cell in one whole row or one whole column (white cells become black and black cells become white). He makes as many moves as he likes. Which of these numbers of black cells can he NEVER get?",
+    "choices": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 4,
+    "explanation": "Only which rows and columns were changed an odd number of times matters. If that is r rows and c columns, a cell is black when exactly one of its row and column was changed, so there are r(4 − c) + c(4 − r) black cells. Trying r, c = 0 to 4 gives only 0, 4, 6, 8, 10, 12 and 16 — never 14."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "The positive divisors of a whole number N add up to 72, and the reciprocals of these divisors add up to 12/5. What is N?",
+    "choices": [
+      "30",
+      "32",
+      "36",
+      "40",
+      "48"
+    ],
+    "answer": 0,
+    "explanation": "The divisors pair up as d and N/d, so the sum of the reciprocals is (sum of the divisors) ÷ N. Hence 72 ÷ N = 12/5, so N = 30, and indeed 1 + 2 + 3 + 5 + 6 + 10 + 15 + 30 = 72."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "Three consecutive whole numbers are each divisible by a perfect square greater than 1 (for example, 18 is divisible by 9). What is the smallest possible value of the smallest of the three numbers?",
+    "choices": [
+      "8",
+      "24",
+      "48",
+      "98",
+      "124"
+    ],
+    "answer": 2,
+    "explanation": "Such numbers are multiples of 4, 9, 25, 49, … Going upwards, the pairs 8, 9 and 24, 25 and 44, 45 are followed by 10, 26 and 46, which have no square factor; the first triple is 48 = 16 × 3, 49 = 7 × 7, 50 = 25 × 2."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "The 16 dots form a 4 × 4 square grid, as shown. For how many pairs of dots is the midpoint of the two dots also one of the 16 dots?",
+    "choices": [
+      "24",
+      "28",
+      "30",
+      "32",
+      "36"
+    ],
+    "answer": 0,
+    "explanation": "Give the dots coordinates 0 to 3. The midpoint is a dot exactly when both x-coordinates have the same parity and both y-coordinates have the same parity. The dots fall into 4 parity classes of 4 dots each, and each class gives 6 pairs, so there are 4 × 6 = 24 pairs.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\" font-family=\"sans-serif\"><circle cx=\"35\" cy=\"25\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"35\" cy=\"75\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"35\" cy=\"125\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"35\" cy=\"175\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"85\" cy=\"25\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"85\" cy=\"75\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"85\" cy=\"125\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"85\" cy=\"175\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"135\" cy=\"25\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"135\" cy=\"75\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"135\" cy=\"125\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"135\" cy=\"175\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"185\" cy=\"25\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"185\" cy=\"75\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"185\" cy=\"125\" r=\"6\" fill=\"#0a1f44\"/><circle cx=\"185\" cy=\"175\" r=\"6\" fill=\"#0a1f44\"/></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "Four friends must cross a narrow bridge at night. At most two people can be on the bridge at the same time, and they have one torch, which must be carried by anyone on the bridge, so someone has to bring it back after each crossing until all four are across. Alone, the friends need 1, 2, 6 and 9 minutes to cross; two people crossing together walk at the speed of the slower one. What is the shortest total time in which all four can get across?",
+    "choices": [
+      "12",
+      "14",
+      "16",
+      "17",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "The two fastest cross (2 min), the 1-minute friend brings the torch back (1), the two slowest cross together (9), the 2-minute friend brings the torch back (2) and the two fastest cross again (2): 16 minutes. Letting the fastest friend walk everyone over takes 2 + 1 + 6 + 1 + 9 = 19 minutes, and checking all plans shows that nothing beats 16."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "In a group of people, every two people either know each other or do not know each other. What is the largest possible number of people in the group if there are no three people who all know each other and no three people who are all strangers to each other?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Five people sitting in a ring, each knowing only the two neighbours, work. With six people it is impossible: one person A either knows at least three of the other five or does not know at least three of them; among those three, a pair related to each other in the same way as to A forms a trio with A, and otherwise the three themselves form a trio."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "A ball is sewn together from 12 pentagons and 20 hexagons made of leather. Each side of every patch is sewn to a side of exactly one other patch. How many seams (sewn sides between two patches) does the ball have?",
+    "choices": [
+      "30",
+      "60",
+      "72",
+      "90",
+      "180"
+    ],
+    "answer": 3,
+    "explanation": "The patches have 12 × 5 + 20 × 6 = 180 sides altogether, and every seam joins exactly two of these sides. So there are 180 ÷ 2 = 90 seams."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "The numbers 1, 2, 3, …, 10 are written around a circle in some order. For each pair of neighbours, their sum is calculated, giving 10 sums. What is the largest possible value of the smallest of these 10 sums?",
+    "choices": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "The number 1 has two different neighbours, and the smaller of them is at most 9, so one of the sums is at most 10. The order 1, 10, 2, 8, 3, 7, 4, 6, 5, 9 (and back to 1) has sums 11, 12, 10, 11, 10, 11, 10, 11, 14, 10, so 10 can be reached."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "Twelve children stand in a circle and are numbered 0 to 11 in clockwise order. Child 0 holds a ball. The ball is passed clockwise again and again: the first pass goes 1 place on, the second pass 2 places on, the third pass 3 places on, and so on, for ever. How many of the twelve children never hold the ball? (Child 0 counts as having held it.)",
+    "choices": [
+      "0",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "After n passes the ball is at place 1 + 2 + … + n = n(n + 1)/2, counted around the circle. This number never leaves remainder 2 when divided by 3 (for n = 1, 2, 3, … the remainders are 1, 0, 0, 1, 0, 0, …), and 12 is a multiple of 3, so children 2, 5, 8 and 11 never get the ball; checking the first 24 passes shows that all the others do."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "The number N is written with 2026 digits, all of them 1 (so N = 111…1). What is the remainder when N is divided by 7?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 4,
+    "explanation": "111 111 = 7 × 15 873 is divisible by 7, so every block of six 1s can be removed without changing the remainder. Since 2026 = 6 × 337 + 4, N leaves the same remainder as 1111 = 7 × 158 + 5, namely 5."
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "The odd numbers are arranged in rows: the 1st row is 1, the 2nd row is 3, 5, the 3rd row is 7, 9, 11, the 4th row is 13, 15, 17, 19, and so on, each row having one more number than the row before. What is the sum of the numbers in the 10th row?",
+    "choices": [
+      "1000",
+      "1010",
+      "1100",
+      "1210",
+      "1331"
+    ],
+    "answer": 0,
+    "explanation": "The first n rows contain 1 + 2 + … + n odd numbers, and the sum of the first k odd numbers is k². The first 10 rows hold 55 numbers and the first 9 rows 45, so the 10th row adds up to 55² − 45² = 3025 − 2025 = 1000. (In fact the n-th row always adds up to n³.)"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "The points A, C and B lie on a line with AC = 8 and CB = 2. Half-circles are drawn on AB, AC and CB as diameters, all on the same side of the line, as shown. What is the area of the grey region (inside the big half-circle but outside the two small ones)?",
+    "choices": [
+      "π",
+      "2π",
+      "2.5π",
+      "3π",
+      "4π"
+    ],
+    "answer": 4,
+    "explanation": "A half-circle with diameter d has area πd²/8. The grey area is π/8 × (10² − 8² − 2²) = π/8 × 32 = 4π.",
+    "image_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 205\" width=\"340\" height=\"205\" font-family=\"sans-serif\"><path d=\"M20,175 A150,150 0 0 1 320,175 Z\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M20,175 A120,120 0 0 1 260,175 Z\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M260,175 A30,30 0 0 1 320,175 Z\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"175\" r=\"3.5\" fill=\"#000\"/><text x=\"20\" y=\"191\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">A</text><circle cx=\"260\" cy=\"175\" r=\"3.5\" fill=\"#000\"/><text x=\"260\" y=\"191\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">C</text><circle cx=\"320\" cy=\"175\" r=\"3.5\" fill=\"#000\"/><text x=\"320\" y=\"191\" font-size=\"16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-weight=\"bold\">B</text></svg>"
+  },
+  {
+    "exam_type": "KANGAROO",
+    "section": "math",
+    "difficulty": 12,
+    "stem": "Three boxes contain 5, 6 and 7 balls. In one move, Rosa takes one ball out of each of two boxes and puts both of these balls into the third box. She may make as many moves as she likes. Which of these can be the numbers of balls in the three boxes at some moment (in the order first, second, third box)?",
+    "choices": [
+      "6, 6, 6",
+      "0, 0, 18",
+      "9, 9, 0",
+      "2, 3, 13",
+      "4, 4, 10"
+    ],
+    "answer": 3,
+    "explanation": "A move changes the difference of any two boxes by 0 or by 3, so the remainders of these differences when divided by 3 never change. At the start the first box has 1 fewer ball than the second and 2 fewer than the third; of the choices only 2, 3, 13 keeps this pattern (−1 and −11), and it can really be reached, for example by moving from the first two boxes into the third three times."
+  }
+]
