@@ -2,7 +2,7 @@
 import { Hono } from 'hono';
 import { EXAMS, bankOf } from '../lib/exam.js';
 import { buildReport } from './exams.js';
-import { sha256hex, now } from '../lib/util.js';
+import { sha256hex, now, numEqual } from '../lib/util.js';
 import { clientIp, rateLimited, tooMany, audit } from '../lib/security.js';
 import { audioIndex, audioUrl } from '../lib/listening.js';
 import { readyExams } from './shop.js';
@@ -19,7 +19,7 @@ app.get('/exam-info', async (c) => { const ready = await readyExams(c.env); retu
 
 // The free sample only ever shows and grades the sample pool (ids ending in '0' or '8'); paid attempts never use those questions,
 // so revealing sample answers cannot leak answers of a paid test.
-const publicQ = (q, aud) => ({ id: q.id, section: q.section, listening: /listen/i.test(q.section), audio: audioUrl(aud, q.exam_type, q), passage: q.passage, stem: q.stem, image_svg: q.image_svg, choices: JSON.parse(q.choices) });
+const publicQ = (q, aud) => ({ id: q.id, section: q.section, listening: /listen/i.test(q.section), audio: audioUrl(aud, q.exam_type, q), passage: q.passage, stem: q.stem, image_svg: q.image_svg, kind: q.kind, choices: q.kind === 'num' ? null : JSON.parse(q.choices) }); // short-answer: accepted answers stay on the server
 
 /** 5 auto-graded questions: one per difficulty band (1..5 where available) from the exam's graded sections. */
 app.get('/sample/:exam', async (c) => {
@@ -27,13 +27,15 @@ app.get('/sample/:exam', async (c) => {
   if (!EXAMS[exam] || !(await readyExams(c.env)).has(exam)) return c.json({ error: 'unknown exam' }, 404);
   const secs = EXAMS[exam].sections.filter((s) => !s.manual).map((s) => s.key);
   const { results } = await c.env.DB.prepare(
-    `SELECT * FROM questions WHERE exam_type=? AND kind='mcq' AND active=1 AND substr(id,-1) IN ('0','8') AND section IN (${secs.map(() => '?').join(',')}) ORDER BY RANDOM() LIMIT 400`).bind(bankOf(exam), ...secs).all();
+    `SELECT * FROM questions WHERE exam_type=? AND kind IN ('mcq','num') AND active=1 AND substr(id,-1) IN ('0','8') AND section IN (${secs.map(() => '?').join(',')}) ORDER BY RANDOM() LIMIT 400`).bind(bankOf(exam), ...secs).all();
   const picked = [], used = new Set();
-  for (const d of [1, 2, 3, 4, 5]) { // difficulty ramp, spread across sections
+  // tiered contests (Kangaroo, 성대경시) spread difficulty over grade levels: sample one middle level, easy → hard tier
+  const ex = EXAMS[exam], mid = ex.tiers && ex.levels?.length ? ex.levels[Math.floor((ex.levels.length - 1) / 2)] : null;
+  for (const d of mid ? [0, 0, 1, 1, 2].map((t) => mid.dmin + t) : [1, 2, 3, 4, 5]) { // difficulty ramp, spread across sections
     const cands = results.filter((q) => q.difficulty === d && !used.has(q.id)).sort((a, b) => Number(picked.some((p) => p.section === a.section)) - Number(picked.some((p) => p.section === b.section)));
     if (cands[0]) { picked.push(cands[0]); used.add(cands[0].id); }
   }
-  for (const q of results) { if (picked.length >= 5) break; if (!used.has(q.id)) { picked.push(q); used.add(q.id); } }
+  for (const q of results) { if (picked.length >= 5) break; if (!used.has(q.id) && (!mid || (q.difficulty >= mid.dmin && q.difficulty <= mid.dmax))) { picked.push(q); used.add(q.id); } }
   const aud = await audioIndex(c.env);
   return c.json({ exam, title: EXAMS[exam].title, questions: picked.map((q) => publicQ(q, aud)) });
 });
@@ -43,8 +45,9 @@ app.post('/sample/grade', async (c) => {
   const ans = Array.isArray(b.answers) ? b.answers.slice(0, 10) : [];
   const out = [];
   for (const a of ans) {
-    const q = await c.env.DB.prepare(`SELECT id,answer,explanation,choices FROM questions WHERE id=? AND kind='mcq' AND active=1 AND substr(id,-1) IN ('0','8')`).bind(String(a.id)).first();
-    if (q) out.push({ id: q.id, correct: Number.isInteger(a.choice) && a.choice === q.answer, answer: q.answer, explanation: q.explanation });
+    const q = await c.env.DB.prepare(`SELECT id,kind,answer,explanation,choices FROM questions WHERE id=? AND kind IN ('mcq','num') AND active=1 AND substr(id,-1) IN ('0','8')`).bind(String(a.id)).first();
+    if (q?.kind === 'num') { const acc = JSON.parse(q.choices); out.push({ id: q.id, correct: numEqual(String(a.text ?? ''), acc), answer: null, accepted: acc, explanation: q.explanation }); }
+    else if (q) out.push({ id: q.id, correct: Number.isInteger(a.choice) && a.choice === q.answer, answer: q.answer, explanation: q.explanation });
   }
   return c.json({ results: out, score: out.filter((x) => x.correct).length, total: out.length });
 });

@@ -238,7 +238,7 @@ EXAMS.KHIST.levels = [L('basic', '기본 (4–6급)', '초등 고학년–중학
 EXAMS.AMC8.levels = [L('std', 'AMC 8', '8학년 이하', 1, 3, { cap: 3 })];
 EXAMS.AMC10.levels = [L('std', 'AMC 10', '10학년 이하', 1, 3, { cap: 3 })];
 EXAMS.KANGAROO.levels = [['12', 'Levels 1–2', '1–2학년'], ['34', 'Levels 3–4', '3–4학년'], ['56', 'Levels 5–6', '5–6학년'], ['78', 'Levels 7–8', '7–8학년'], ['910', 'Levels 9–10', '9–10학년'], ['1112', 'Levels 11–12', '11–12학년']]
-  .map(([k, name, grades], i) => L(`l${k}`, name, grades, 3 * i + 1, 3 * i + 3, { cap: 3 * i + 3, floor: 3 * i + 1 })); // KANGAROO_30: grades 5+ will sit 30 (add n: { math: 30 }) once the supplement banks are verified
+  .map(([k, name, grades], i) => L(`l${k}`, name, grades, 3 * i + 1, 3 * i + 3, { cap: 3 * i + 3, floor: 3 * i + 1, ...(i >= 2 ? { n: { math: 30 } } : {}) })); // grades 1–4 sit 24 questions, grades 5+ sit 30 (10 per tier), as on the real contest
 EXAMS.SKKU.levels = ['초1', '초2', '초3', '초4', '초5', '초6', '중1', '중2', '중3']
   .map((g, i) => L(`g${i + 1}`, `${g} 성대경시`, g.startsWith('초') ? `초등 ${g.slice(1)}학년` : `중학교 ${g.slice(1)}학년`, 3 * i + 1, 3 * i + 3, { cap: 3 * i + 3, floor: 3 * i + 1 }));
 EXAMS.NNAT.levels = [L('ab', 'Level A–B', '유치원–1학년', 1, 2), L('cd', 'Level C–D', '2–5학년', 2, 3), L('ef', 'Level E–F', '6–9학년', 3, 4), L('g', 'Level G', '10–12학년', 4, 5)];

@@ -4,7 +4,7 @@ import { uid, now, randomToken, numEqual } from '../lib/util.js';
 import { requireUser, createSession, accountGate, hashPassword, verifyPassword } from '../lib/auth.js';
 import { audit, rateLimited, tooMany, clientIp } from '../lib/security.js';
 import { operatorAlert } from '../lib/notify.js';
-import { EXAMS, bankOf } from '../lib/exam.js';
+import { EXAMS, bankOf, getLevel, levelForGrade } from '../lib/exam.js';
 import { giftCode } from '../lib/payments.js';
 
 const app = new Hono();
@@ -206,9 +206,15 @@ app.get('/practice/questions', async (c) => {
   if (!EXAMS[exam] || !(await hasExam(c, exam))) return c.json({ error: '이 시험의 이용권을 구매하면 연습할 수 있습니다.' }, 403);
   if (!EXAMS[exam].sections.some((x) => x.key === section)) return c.json({ error: '이 시험에 없는 영역입니다.' }, 400);
   if (await rateLimited(c.env, `practice|${c.get('user').id}`, 60, 3600000)) return tooMany(c, '연습 세트는 1시간에 60번까지 받을 수 있습니다.');
-  const d = Math.max(0, Math.min(5, +diff || 0));
+  let d = Math.max(0, Math.min(5, +diff || 0)), lo = d, hi = d;
+  if (EXAMS[exam].tiers) { // Kangaroo / 성대경시 number difficulty across grade levels: practise the student's own level, easy(1–2) / medium(3) / hard(4–5)
+    const u = c.get('user'), last = await db(c).prepare(`SELECT json_extract(state,'$.level') AS level FROM attempts WHERE user_id=? AND exam_type=? ORDER BY started_at DESC LIMIT 1`).bind(u.id, exam).first();
+    const lv = getLevel(exam, last?.level || levelForGrade(exam, u.grade)) || EXAMS[exam].levels[0];
+    if (d) { lo = hi = lv.dmin + (d <= 2 ? 0 : d === 3 ? 1 : 2); } else { lo = lv.dmin; hi = lv.dmax; }
+    d = 1;
+  }
   const { results } = await db(c).prepare(`SELECT id,section,kind,difficulty,passage,stem,image_svg,choices FROM questions
-    WHERE exam_type=? AND section=? AND active=1 AND kind IN ('mcq','num') AND (?3=0 OR difficulty=?3) ORDER BY RANDOM() LIMIT 10`).bind(bankOf(exam), section, d).all();
+    WHERE exam_type=? AND section=? AND active=1 AND kind IN ('mcq','num') AND (?3=0 OR difficulty BETWEEN ?4 AND ?5) ORDER BY RANDOM() LIMIT 10`).bind(bankOf(exam), section, d, lo, hi).all();
   return c.json({ questions: results.map((q) => ({ ...q, choices: q.kind === 'num' ? null : JSON.parse(q.choices) })) });
 });
 app.post('/practice/check', async (c) => {

@@ -21,7 +21,7 @@ export async function readyExams(env) {
   if (readyCache.v && Date.now() - readyCache.at < 60000) return readyCache.v;
   // sellable only when every scored section can fill at least one full test (a new exam whose bank is half-reviewed stays hidden)
   // …and every level's own difficulty band can (so 한국사 심화 never opens on 기본 questions alone)
-  const rows = (await env.DB.prepare(`SELECT exam_type, section, difficulty d, COUNT(*) n FROM questions WHERE active=1 GROUP BY exam_type, section, difficulty`).all()).results;
+  const rows = (await env.DB.prepare(`SELECT exam_type, section, difficulty d, COUNT(*) n FROM questions WHERE active=1 AND substr(id,-1) NOT IN ('0','8') GROUP BY exam_type, section, difficulty`).all()).results;
   const have = new Map(rows.map((r) => [`${r.exam_type}|${r.section}|${r.d}`, r.n]));
   const inBand = (t, sec, lo, hi) => { let n = 0; for (let d = lo; d <= hi; d++) n += have.get(`${t}|${sec}|${d}`) || 0; return n; };
   const v = new Set(Object.entries(EXAMS).filter(([t, ex]) => (ex.levels?.length ? ex.levels : [{ dmin: 1, dmax: 6 }]).every((lv) => ex.sections.filter((x) => !x.manual).every((x) => inBand(bankOf(t), x.key, lv.dmin, lv.dmax) >= (lv.n?.[x.key] ?? x.n)))).map(([t]) => t));

@@ -245,6 +245,7 @@ app.get('/questions/:id', async (c) => {
 function validateQ(b) {
   const ex = EXAMS[b.exam_type];
   if (!ex) return '시험 종류가 올바르지 않습니다.';
+  if (ex.bank) return `${b.exam_type} 문제는 ${ex.bank} 문제은행에 등록해 주세요.`; // Star Reading / Math draw on STAR's bank
   if (!ex.sections.find((s) => s.key === b.section)) return '영역이 올바르지 않습니다.';
   if (!b.stem) return '문제 본문이 필요합니다.';
   const kind = b.kind || 'mcq';

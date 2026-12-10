@@ -610,7 +610,7 @@ const EXAM_INFO = {
     tips: ['앞 10문항은 빠르고 정확하게 풀어 시간을 남기세요.', '경우의 수는 표나 나무 그림으로 빠짐없이 세세요.', '보기를 대입해 거꾸로 확인하는 것도 좋은 전략입니다.', '감점이 없으므로 모든 문항에 답을 쓰세요.'] },
   AMC10: { about: '미국수학협회(MAA)가 주관하는 고등학생 수학경시 AMC 10 형식입니다. 25문항 5지선다, 75분이며 상위권은 AIME에 진출합니다.', who: '10학년 이하 학생, AIME·수학 올림피아드 준비 학생', score: '정답 6점, 무응답 1.5점, 오답 0점(0–150점)입니다.',
     tips: ['확신이 없는 문제는 비워 두는 것이 기대 점수상 유리할 수 있습니다.', '처음 15문항에서 실수를 줄이는 것이 점수의 핵심입니다.', '기하 문제는 보조선과 닮음을 먼저 찾으세요.', '정수론 문제는 작은 수로 실험해 규칙을 찾으세요.'] },
-  KANGAROO: { about: 'Math Kangaroo(국제 수학 캥거루 경시) 형식의 모의고사입니다. 학년별 레벨(1–2 · 3–4 · 5–6 · 7–8 · 9–10 · 11–12)로 응시하고, 쉬운 문항부터 3점·4점·5점 묶음 순서로 나옵니다. 실제 시험은 75분, 1–4학년 24문항·5학년 이상 30문항이며 이 모의고사는 모든 레벨 24문항입니다.', who: 'Math Kangaroo 참가를 준비하는 1–12학년 학생, 사고력 수학 실력을 점검하려는 학생', score: '3점·4점·5점 문항을 합산합니다(24문항 기준 96점 만점). 오답 감점은 없습니다.',
+  KANGAROO: { about: 'Math Kangaroo(국제 수학 캥거루 경시) 형식의 모의고사입니다. 학년별 레벨(1–2 · 3–4 · 5–6 · 7–8 · 9–10 · 11–12)로 응시하고, 쉬운 문항부터 3점·4점·5점 묶음 순서로 나옵니다. 실제 시험과 같이 75분, 1–4학년은 24문항, 5학년 이상은 30문항입니다.', who: 'Math Kangaroo 참가를 준비하는 1–12학년 학생, 사고력 수학 실력을 점검하려는 학생', score: '3점·4점·5점 문항을 합산합니다(1–4학년 24문항 96점, 5학년 이상 30문항 120점 만점). 오답 감점은 없습니다.',
     tips: ['감점이 없으니 모든 문항에 답을 고르세요.', '그림 문제는 직접 세거나 그려 보며 확인하세요.', '보기를 대입해 거꾸로 확인하면 빠른 경우가 많습니다.', '5점 문항에 시간을 남기도록 3점 문항은 빠르게 푸세요.'] },
   SKKU: { about: '성균관대 전국 수학 학력경시(성대경시) 형식의 모의고사입니다. 학년별(초1–중3)로 그 학년 교육과정 범위의 심화·사고력 문제 30문항을 90분 동안 풀며, 모든 문항이 답을 직접 쓰는 단답형입니다.', who: '성대경시 응시를 준비하는 초등 1학년–중학교 3학년 학생, 학년 심화 실력을 점검하려는 학생', score: '100점 만점으로 환산하고 예상 수상권을 참고로 보여 줍니다. 실제 시상은 회차별 상대평가입니다.',
     tips: ['답은 숫자만 입력하세요(단위·쉼표 없이).', '문제가 묻는 것이 "개수"인지 "합"인지 끝까지 확인하세요.', '경우의 수는 표나 나무 그림으로 빠짐없이 세세요.', '뒤쪽 문항일수록 어려우니 앞쪽에서 실수를 줄이세요.'] },
@@ -638,7 +638,7 @@ const SCORE_HELP = {
   KHIST: '문항당 4점, 100점 만점입니다. 심화 80↑ 1급 · 70↑ 2급 · 60↑ 3급, 기본 80↑ 4급 · 70↑ 5급 · 60↑ 6급으로 판정합니다.',
   AMC8: '정답 1점, 0–25점입니다. 문항 번호가 클수록 어려워집니다.',
   AMC10: '정답 6점 · 무응답 1.5점 · 오답 0점, 0–150점입니다.',
-  KANGAROO: '3점·4점·5점 문항 점수의 합입니다(24문항 96점 만점). 오답 감점이 없습니다.',
+  KANGAROO: '3점·4점·5점 문항 점수의 합입니다(1–4학년 96점, 5학년 이상 120점 만점). 오답 감점이 없습니다.',
   SKKU: '30문항 정답률을 100점 만점으로 환산합니다. 예상 수상권은 참고용입니다.',
   NNAT: 'NAI 100이 평균(표준편차 15)입니다. 영재 프로그램은 보통 백분위 95~98 이상을 기준으로 봅니다.',
   OLSAT: 'SAI 100이 평균(표준편차 16)입니다. 영재 프로그램은 보통 백분위 95~98 이상을 기준으로 봅니다.',
@@ -775,7 +775,7 @@ async function pagePractice(q = {}) {
     area.replaceChildren(h('div', { class: 'row sticky-score' }, h('span', {}, '이번 세트 ', score), h('button', { class: 'btn sm alt', onclick: start }, '새 10문항')),
       ...[].concat(questions.length ? questions.map((qq, i) => {
         const expl = h('p', { class: 'small', hidden: true });
-        const box = h('div', { class: 'card' }, h('div', { class: 'small muted' }, `${i + 1}. 난이도 ${qq.difficulty}`), qq.passage ? h('div', { class: 'passage' }, rt(qq.passage)) : null, qq.image_svg ? h('img', { class: 'qimg', src: svgUri(qq.image_svg), alt: '' }) : null, h('b', {}, rt(qq.stem)));
+        const box = h('div', { class: 'card' }, h('div', { class: 'small muted' }, `${i + 1}. ${diffLabel(ex.value, qq.difficulty)}`), qq.passage ? h('div', { class: 'passage' }, rt(qq.passage)) : null, qq.image_svg ? h('img', { class: 'qimg', src: svgUri(qq.image_svg), alt: '' }) : null, h('b', {}, rt(qq.stem)));
         const mark = (r) => { done++; if (r.correct) ok++; score.textContent = `${ok} / ${done}`; box.classList.add(r.correct ? 'good' : 'wrong'); expl.hidden = false; expl.replaceChildren(h('b', {}, r.correct ? '정답! ' : '오답 '), r.accepted ? `정답: ${r.accepted.join(' 또는 ')} · ` : '', r.explanation || ''); };
         if (qq.kind === 'num') {
           const inp = h('input', { class: 'gridin', inputmode: 'decimal' });
@@ -913,7 +913,7 @@ async function pageInfo(type) {
     h('p', { class: 'lead muted', style: 'max-width:42em' }, inf.about),
     h('div', { class: 'stats', style: 'margin:22px 0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))' }, [['총 문항', totalMax > totalQ ? `${totalQ}–${totalMax}` : `${totalQ}`], ['총 시간', `${totalMin}분`], ['영역', `${e.sections.length}개`], ['출제 방식', e.adaptive ? '적응형' : '고정형']].map(([l, v]) => h('div', { class: 'stat' }, h('div', { class: 'muted small' }, l), h('b', {}, v)))),
     h('div', { class: 'card' }, h('h3', {}, '시험 구성'), h('table', {}, h('tr', {}, ['영역', '문항', '시간', '채점'].map((x) => h('th', {}, x))), e.sections.filter((s) => !s.off).map((s) => h('tr', {}, h('td', {}, s.name), h('td', {}, s.nMax > s.n ? `${s.n}–${s.nMax}` : s.n), h('td', {}, `${s.minutes}분`), h('td', {}, s.manual ? '교사 채점' : '자동 채점'))))),
-    e.levels.length > 1 ? h('div', { class: 'card' }, h('h3', {}, '레벨 · 학년'), h('p', { class: 'muted small' }, '응시할 때 레벨을 고를 수 있습니다. 레벨에 따라 출제 난이도 구간(1~5)과 점수 척도가 달라집니다.'), h('table', {}, h('tr', {}, ['레벨', '대상', '난이도 구간', '점수 척도'].map((x) => h('th', {}, x))), e.levels.map((l) => h('tr', {}, h('td', {}, h('b', {}, l.name)), h('td', {}, l.grades), h('td', {}, `${l.dmin}–${l.dmax}`), h('td', {}, l.scaled ? `영역별 ${l.scaled.min}–${l.scaled.max}` : '공통'))))) : null,
+    e.levels.length > 1 ? h('div', { class: 'card' }, h('h3', {}, '레벨 · 학년'), h('p', { class: 'muted small' }, type in TIERED ? '응시할 때 학년 레벨을 고릅니다. 레벨마다 그 학년 문제로 출제되고, 쉬움 → 보통 → 어려움 묶음 순서로 나옵니다.' : '응시할 때 레벨을 고를 수 있습니다. 레벨에 따라 출제 난이도 구간(1~5)과 점수 척도가 달라집니다.'), h('table', {}, h('tr', {}, ['레벨', '대상', '난이도 구간', '점수 척도'].map((x) => h('th', {}, x))), e.levels.map((l) => h('tr', {}, h('td', {}, h('b', {}, l.name)), h('td', {}, l.grades), h('td', {}, type in TIERED ? '쉬움·보통·어려움' : `${l.dmin}–${l.dmax}`), h('td', {}, l.scaled ? `영역별 ${l.scaled.min}–${l.scaled.max}` : '공통'))))) : null,
     h('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fit,minmax(300px,1fr))' },
       h('div', { class: 'card' }, h('div', { class: 'kicker' }, 'Who takes it'), h('p', {}, inf.who)),
       h('div', { class: 'card' }, h('div', { class: 'kicker' }, 'Scoring'), h('p', {}, inf.score))),
@@ -928,10 +928,10 @@ async function pageSample(type) {
   const d = await api('GET', `/sample/${type}`), picked = {};
   const out = h('div', {});
   const submit = guard(async () => {
-    const answers = d.questions.map((q) => ({ id: q.id, choice: picked[q.id] ?? null }));
+    const answers = d.questions.map((q) => (q.kind === 'num' ? { id: q.id, text: picked[q.id] ?? '' } : { id: q.id, choice: picked[q.id] ?? null }));
     const r = await api('POST', '/sample/grade', { answers });
     const by = Object.fromEntries(r.results.map((x) => [x.id, x]));
-    document.querySelectorAll('[data-q]').forEach((card) => { const x = by[card.dataset.q]; if (!x) return; card.classList.add(x.correct ? 'good' : 'wrong'); card.querySelectorAll('.choice').forEach((c, i) => { c.style.pointerEvents = 'none'; c.classList.remove('sel'); if (i === x.answer) c.classList.add('right'); else if (picked[card.dataset.q] === i) c.classList.add('miss'); }); card.querySelector('.script')?.removeAttribute('hidden'); card.append(h('p', { class: 'small' }, h('b', {}, x.correct ? '정답. ' : '오답. '), x.explanation || '')); });
+    document.querySelectorAll('[data-q]').forEach((card) => { const x = by[card.dataset.q]; if (!x) return; card.classList.add(x.correct ? 'good' : 'wrong'); card.querySelectorAll('.choice').forEach((c, i) => { c.style.pointerEvents = 'none'; c.classList.remove('sel'); if (i === x.answer) c.classList.add('right'); else if (picked[card.dataset.q] === i) c.classList.add('miss'); }); card.querySelector('.script')?.removeAttribute('hidden'); card.querySelector('input.num')?.setAttribute('disabled', ''); if (x.accepted) card.append(h('p', { class: 'small' }, h('b', {}, '정답: '), x.accepted.join(' 또는 '))); card.append(h('p', { class: 'small' }, h('b', {}, x.correct ? '정답. ' : '오답. '), x.explanation || '')); });
     btn.remove(); out.replaceChildren(h('div', { class: 'score-hero' }, h('div', {}, h('div', { class: 'muted' }, 'Sample result'), h('h2', {}, `${r.total}문항 중 ${r.score}문항 정답`), h('p', { class: 'muted small' }, '실제 시험은 영역별 제한 시간이 있고 점수와 리포트가 제공됩니다.')), h('a', { class: 'btn', href: `#/info/${type}` }, '시험 안내 · 구매 →')));
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
@@ -940,7 +940,7 @@ async function pageSample(type) {
   const tick = () => { const k = Object.keys(picked).length; cnt.textContent = String(k); bar.style.width = `${(k / d.questions.length) * 100}%`; };
   mount(h('div', { class: 'kicker' }, 'Free sample · no login'), h('h2', {}, `${d.title} 무료 샘플`),
     h('div', { class: 'sample-progress', 'aria-live': 'polite' }, h('span', {}, cnt, ` / ${d.questions.length} 답함`), h('div', { class: 'bar' }, bar)), out,
-    d.questions.map((q, n) => { const boxes = q.choices.map((c, i) => h('label', { class: 'choice', onclick: () => { picked[q.id] = i; boxes.forEach((b, j) => b.classList.toggle('sel', i === j)); tick(); } }, h('b', {}, 'ABCDE'[i]), choiceNode(c)));
+    d.questions.map((q, n) => { const boxes = q.kind === 'num' ? [h('input', { class: 'num', inputmode: 'decimal', placeholder: '답을 숫자로 입력', style: 'max-width:220px', oninput: (e) => { const v = e.target.value.trim(); if (v) picked[q.id] = v; else delete picked[q.id]; tick(); } })] : q.choices.map((c, i) => h('label', { class: 'choice', onclick: () => { picked[q.id] = i; boxes.forEach((b, j) => b.classList.toggle('sel', i === j)); tick(); } }, h('b', {}, 'ABCDE'[i]), choiceNode(c)));
       return h('div', { class: 'card q-card', 'data-q': q.id }, h('div', { class: 'q-head' }, h('span', { class: 'q-num' }, String(n + 1).padStart(2, '0')), h('span', { class: 'q-sec' }, q.section)), q.listening ? sampleListen(q) : q.passage ? h('div', { class: 'passage' }, rt(q.passage)) : null, q.image_svg ? h('img', { class: 'qimg', src: svgUri(q.image_svg), alt: '' }) : null, h('h3', { class: 'stem' }, rt(q.stem)), boxes); }), btn);
 }
 
@@ -960,7 +960,7 @@ async function pageMistakes(q = {}) {
   const sel = h('select', { onchange: () => (location.hash = qs({ exam: sel.value })) }, h('option', { value: '' }, '전체 시험'), ...Object.keys(EXAM_META).map((x) => h('option', { value: x, selected: x === exam }, x)));
   if (retry) return mountRetry(items, sel, qs);
   mount(h('div', { class: 'kicker' }, 'Review'), h('h2', {}, '오답노트'), h('p', { class: 'muted' }, '지금까지 틀린 문제를 최근 순으로 모았습니다. 해설을 읽고 같은 유형을 다시 풀어 보세요.'), h('div', { class: 'row', style: 'margin-bottom:16px' }, sel, h('span', { class: 'muted small' }, `${items.length}문항`), items.length ? h('a', { class: 'btn sm', href: qs({ mode: 'retry' }) }, '다시 풀기 모드 →') : null),
-    items.length ? items.map((it, i) => h('div', { class: 'card wrong' }, h('div', { class: 'small muted' }, `${it.exam_type} · ${it.section} · 난이도 ${it.difficulty}`), it.passage ? h('div', { class: 'passage' }, rt(it.passage)) : null, it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, rt(it.stem)),
+    items.length ? items.map((it, i) => h('div', { class: 'card wrong' }, h('div', { class: 'small muted' }, `${it.exam_type} · ${it.section} · ${diffLabel(it.exam_type, it.difficulty)}`), it.passage ? h('div', { class: 'passage' }, rt(it.passage)) : null, it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, rt(it.stem)),
       it.kind === 'num' ? h('p', {}, h('span', { class: 'badge bad' }, '내 답'), ' ', it.text || '(무응답)', '  ', h('span', { class: 'badge ok' }, '정답'), ' ', it.choices.join(' 또는 ')) : h('div', {}, it.choices.map((c, j) => h('div', { class: 'choice' + (j === it.answer ? ' right' : j === it.choice ? ' miss' : '') }, h('b', {}, 'ABCDE'[j]), choiceNode(c), j === it.choice ? h('span', { class: 'badge bad' }, '내 답') : null, j === it.answer ? h('span', { class: 'badge ok' }, '정답') : null))),
       it.explanation ? h('p', { class: 'small' }, h('b', {}, '해설 '), it.explanation) : null)) : h('div', { class: 'card' }, h('p', { class: 'muted' }, '아직 오답이 없습니다. 시험을 응시하면 틀린 문제가 여기에 쌓입니다.')));
 }
@@ -1224,11 +1224,16 @@ async function pageExamAdaptive(id, state) {
 }
 
 /* ---------- report ---------- */
+// Tiered contests (Kangaroo, 성대경시) number difficulty across grade levels (3·level + tier); show the tier instead
+const TIERED = { KANGAROO: [3, 4, 5], SKKU: null };
+const tierOf = (d) => (d - 1) % 3;
+const diffLabel = (type, d) => (bankOf(type) in TIERED ? ['쉬움', '보통', '어려움'][tierOf(d)] + (TIERED[bankOf(type)] ? ` · ${TIERED[bankOf(type)][tierOf(d)]}점` : '') : `난이도 ${d}`);
+const bankOf = (t) => ({ STARR: 'STAR', STARM: 'STAR' }[t] || t);
 function analytics(r, t) {
   const A = r.items.filter((i) => i.correct === 0 || i.correct === 1);
   if (!A.length) return null;
   const pct = (xs) => (xs.length ? Math.round((xs.filter((i) => i.correct === 1).length / xs.length) * 100) : null);
-  const bands = [['쉬움 (난이도 1–2)', A.filter((i) => i.difficulty <= 2)], ['보통 (3)', A.filter((i) => i.difficulty === 3)], ['어려움 (4–5)', A.filter((i) => i.difficulty >= 4)]];
+  const bands = t in TIERED ? ['쉬움', '보통', '어려움'].map((n, k) => [`${n}${TIERED[t] ? ` (${TIERED[t][k]}점)` : ''}`, A.filter((i) => tierOf(i.difficulty) === k)]) : [['쉬움 (난이도 1–2)', A.filter((i) => i.difficulty <= 2)], ['보통 (3)', A.filter((i) => i.difficulty === 3)], ['어려움 (4–5)', A.filter((i) => i.difficulty >= 4)]];
   const secs = Object.entries(Object.groupBy ? Object.groupBy(A, (i) => i.section) : A.reduce((m, i) => ((m[i.section] ||= []).push(i), m), {}));
   const secStats = secs.map(([k, xs]) => ({ k, n: xs.length, pct: pct(xs), sec: Math.round(xs.reduce((a, i) => a + (i.time_ms || 0), 0) / xs.length / 1000) }));
   const weak = secStats.filter((x) => x.n >= 3).sort((a, b) => a.pct - b.pct)[0];
@@ -1326,7 +1331,7 @@ function renderReport(r, id) {
     r.compare?.sections?.[key] ? h('div', { class: 'peer' }, `같은 레벨 ${r.compare.sections[key].n}명 중 `, h('b', {}, `상위 ${Math.max(1, 100 - r.compare.sections[key].pct)}%`)) : null));
   const head = sc.headline || { label: '종합', value: sc.overall ?? '–' };
   const items = r.items.map((it, i) => h('div', { class: 'card ' + (it.correct === 1 ? 'good' : it.correct === 0 ? 'wrong' : '') },
-    h('div', { class: 'small muted' }, `#${i + 1} · ${it.section} · 난이도 ${it.difficulty}`),
+    h('div', { class: 'small muted' }, `#${i + 1} · ${it.section} · ${diffLabel(t, it.difficulty)}`),
     it.passage ? h('div', { class: 'passage' }, rt(it.passage)) : null,
     it.image_svg ? h('img', { class: 'qimg', src: svgUri(it.image_svg), alt: '' }) : null, h('b', {}, rt(it.stem)),
     it.kind === 'num' ? h('div', {}, h('p', {}, h('span', { class: 'badge ' + (it.correct ? 'ok' : 'bad') }, '내 답'), ' ', it.text || '(무응답)', '  ', h('span', { class: 'badge ok' }, '정답'), ' ', (it.choices || []).join(' 또는 ')), it.explanation ? h('p', { class: 'small muted' }, `해설: ${it.explanation}`) : null) :
@@ -1607,7 +1612,7 @@ async function adminProducts(b) {
   const { products } = await api('GET', '/admin/products');
   const edit = (p = { exam_type: 'MAP', title: '', description: '', price_krw: 19000, price_usd_cents: 1400, attempts: 1, valid_days: 90, active: 1, sort: 0 }) => {
     const f = h('form', { class: 'card', onsubmit: guard(async (e) => { e.preventDefault(); const d = Object.fromEntries(new FormData(f)); await api('POST', '/admin/products', { ...d, id: p.id, active: !!d.active }); pageAdmin('products'); }) },
-      h('div', { class: 'row' }, field('시험', h('select', { name: 'exam_type', value: p.exam_type }, Object.keys(SECTIONS).map((x) => h('option', { selected: x === p.exam_type }, x)))), field('상품명', h('input', { name: 'title', value: p.title, required: true })), field('정렬', h('input', { name: 'sort', type: 'number', value: p.sort }))),
+      h('div', { class: 'row' }, field('시험', h('select', { name: 'exam_type', value: p.exam_type }, [...Object.keys(SECTIONS), 'STARR', 'STARM'].map((x) => h('option', { selected: x === p.exam_type }, x)))), field('상품명', h('input', { name: 'title', value: p.title, required: true })), field('정렬', h('input', { name: 'sort', type: 'number', value: p.sort }))),
       field('설명', h('input', { name: 'description', value: p.description })),
       h('div', { class: 'row' }, field('가격(원)', h('input', { name: 'price_krw', type: 'number', value: p.price_krw })), field('가격(USD 센트)', h('input', { name: 'price_usd_cents', type: 'number', value: p.price_usd_cents })), field('응시 횟수', h('input', { name: 'attempts', type: 'number', value: p.attempts })), field('유효기간(일) · 최대 90일', h('input', { name: 'valid_days', type: 'number', min: 1, max: 90, value: p.valid_days }))),
       h('label', {}, h('input', { type: 'checkbox', name: 'active', checked: !!p.active, style: 'width:auto' }), ' 판매 중'), h('button', { class: 'btn sm' }, '저장'));
@@ -1632,7 +1637,7 @@ async function adminQuestions(b) {
         choices: d.kind === 'mcq' || d.kind === 'num' ? d.choices.split('\n').map((x) => x.trim()).filter(Boolean) : null, answer: d.kind === 'mcq' ? (+d.answer) - 1 : null };
       await api(id ? 'PUT' : 'POST', '/admin/questions' + (id ? '/' + id : ''), body); toast('저장됨'); pageAdmin('questions');
     }) },
-      h('div', { class: 'row' }, field('시험', h('select', { name: 'exam_type' }, Object.keys(SECTIONS).map((x) => h('option', { selected: x === q.exam_type }, x)))), field('영역(section key)', h('input', { name: 'section', value: q.section })), field('유형', h('select', { name: 'kind' }, ['mcq', 'num', 'text', 'audio'].map((x) => h('option', { selected: x === q.kind }, x)))), field('난이도 (1–5 · 레테는 나이 단계 1–6)', h('input', { name: 'difficulty', type: 'number', min: 1, max: 6, value: q.difficulty }))),
+      h('div', { class: 'row' }, field('시험', h('select', { name: 'exam_type' }, Object.keys(SECTIONS).map((x) => h('option', { selected: x === q.exam_type }, x)))), field('영역(section key)', h('input', { name: 'section', value: q.section })), field('유형', h('select', { name: 'kind' }, ['mcq', 'num', 'text', 'audio'].map((x) => h('option', { selected: x === q.kind }, x)))), field('난이도 (1–5 · 레테 1–6 · 캥거루 1–18 · 성대경시 1–33: 3×레벨+단계)', h('input', { name: 'difficulty', type: 'number', min: 1, max: 33, value: q.difficulty }))),
       field('지문 (듣기는 읽어줄 스크립트)', h('textarea', { name: 'passage', rows: 3 }, q.passage || '')), field('문제', h('textarea', { name: 'stem', rows: 2, required: true }, q.stem)),
       field('보기 (한 줄에 하나, 그림은 svg:<svg ...>)', h('textarea', { name: 'choices', rows: 5 }, (q.choices || []).join('\n'))), field('정답 번호 (1부터)', h('input', { name: 'answer', type: 'number', min: 1, value: (q.answer ?? 0) + 1 })),
       field('문제 그림 SVG (선택)', h('textarea', { name: 'image_svg', rows: 3 }, q.image_svg || '')), field('해설', h('textarea', { name: 'explanation', rows: 2 }, q.explanation || '')),
