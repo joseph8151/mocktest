@@ -33,7 +33,7 @@ async function siteNotice(env) {
   noticeCache = { at: Date.now(), v }; return v;
 }
 export const clearNoticeCache = () => { noticeCache = { at: 0, v: undefined }; popupCache = { at: 0, v: undefined }; };
-// Promo popup (관리자 → 대시보드). Until the admin saves one, a default "무통장입금만 가능" popup shows once a bank account is set.
+// Promo popup (관리자 → 대시보드). Until the admin saves one, a default "무통장입금만 가능" popup shows once a bank account is set and KCP is not set up.
 export const DEFAULT_POPUP = { on: true, title: '지금은 무통장입금으로 결제해요', body: '카드 결제는 준비 중이며, 현재는 무통장입금으로만 결제할 수 있습니다.\n입금하시면 30분~1시간 안에 확인하고 이용권을 바로 지급해 드립니다.\n주문하면 입금 계좌와 금액을 화면과 이메일로 안내해 드려요.' };
 let popupCache = { at: 0, v: undefined };
 async function sitePopup(env) {
@@ -41,7 +41,7 @@ async function sitePopup(env) {
   let v = null;
   const row = await env.DB.prepare(`SELECT value FROM settings WHERE key='popup'`).first();
   if (row?.value) { try { const p = JSON.parse(row.value); v = p.on && (p.title || p.body) ? p : null; } catch {} }
-  else if (await bankAccount(env)) v = DEFAULT_POPUP;
+  else if (!kcpEnabled(env) && (await bankAccount(env))) v = DEFAULT_POPUP; // card payment is live: no "무통장입금만" notice
   popupCache = { at: Date.now(), v }; return v;
 }
 app.get('/config', async (c) => c.json({

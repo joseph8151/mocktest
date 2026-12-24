@@ -36,7 +36,7 @@ assert.equal((await admin.get('/api/admin/popup')).popup.default, true);
 const fresh = async () => (await (await fetch(BASE + '/api/config', { headers: { cookie: u.cookie } })).json()).popup; // with a session: not edge-cached
 assert.equal(await fresh(), null, 'no bank account -> no default popup');
 assert.ok((await admin.post('/api/admin/bank-account', { bank: '신한은행', account: '110-123-456789', holder: '목테스트랩' })).ok);
-assert.match((await fresh()).body, /30분~1시간/);
+assert.equal(await fresh(), null, 'KCP card payment is set up (.dev.vars) -> no "무통장입금만" default popup');
 
 // bank order alert
 await admin.post(`/api/admin/users/${r.user.id}/verify-email`);
