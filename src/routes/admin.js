@@ -5,7 +5,7 @@ import { EXAMS } from '../lib/exam.js';
 import { stripeRetrieveSession, stripeRefund, portoneCancel, recheckOrder, fulfillOrder, giftCode } from '../lib/payments.js';
 import { regradeAttempt } from './exams.js';
 import { aiConfigured, aiMode, gradePending, gradeAnswer, AI_MODEL_DEFAULT } from '../lib/aigrade.js';
-import { kcpCancel, kcpEnabled, kcpConfig } from '../lib/kcp.js';
+import { kcpCancel, kcpEnabled, kcpConfig, kcpCanApprove, kcpCanCancel } from '../lib/kcp.js';
 import { audit, redact, logEvent } from '../lib/security.js';
 import { clearNoticeCache, DEFAULT_POPUP } from './shop.js';
 import { purgeEdge } from '../lib/edgecache.js';
@@ -57,7 +57,7 @@ app.get('/payment-status', async (c) => {
     siteUrl: site,
     stripe: { configured: !!e.STRIPE_SECRET_KEY, webhookSecret: !!e.STRIPE_WEBHOOK_SECRET, webhookUrl: `${site}/api/webhooks/stripe` },
     portone: { configured: !!(e.PORTONE_API_SECRET && e.PORTONE_STORE_ID && e.PORTONE_CHANNEL_KEY), webhookSecret: !!e.PORTONE_WEBHOOK_SECRET, webhookUrl: `${site}/api/webhooks/portone` },
-    kcp: { configured: kcpEnabled(e), mode: kcpConfig(e).mode, siteCd: e.KCP_SITE_CD ? e.KCP_SITE_CD.slice(0, 2) + '***' : null, returnUrl: `${site}/api/pay/kcp/return` },
+    kcp: { configured: kcpEnabled(e), approve: kcpCanApprove(e), cancel: kcpCanCancel(e), mode: kcpConfig(e).mode, siteCd: e.KCP_SITE_CD ? e.KCP_SITE_CD.slice(0, 2) + '***' : null, returnUrl: `${site}/api/pay/kcp/return` },
     mail: { configured: !!e.RESEND_API_KEY, from: mailFrom(e), testSender: !e.MAIL_FROM },
     alerts: { formspree: e.FORMSPREE_URL ? e.FORMSPREE_URL.replace(/^https?:\/\//, '') : null, notifyEmail: !!e.NOTIFY_EMAIL },
     kakao: { login: !!e.KAKAO_REST_KEY, redirect: `${site}/api/auth/kakao/callback`, alimtalk: !!(e.SOLAPI_API_KEY && e.SOLAPI_API_SECRET && e.SOLAPI_SENDER && e.KAKAO_PFID), templates: { result: !!e.ALIMTALK_TPL_RESULT, paid: !!e.ALIMTALK_TPL_PAID } },

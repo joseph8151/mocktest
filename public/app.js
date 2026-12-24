@@ -416,9 +416,9 @@ function buy(p, payment) {
   const close = () => modal.remove();
   let method = 'CARD';
   // Customers get one KRW option (KCP direct if configured, else PortOne); admins see every configured provider to try them.
-  const krw = [payment.kcp && ['kcp', 'KCP 직접결제'], payment.portone && ['portone', '포트원 결제 (KCP 등)']].filter(Boolean);
+  const krw = [payment.kcp && ['kcp', 'NHN KCP 결제'], payment.portone && ['portone', '포트원 결제 (KCP 등)']].filter(Boolean);
   const shown = me.role === 'admin' ? krw : krw.slice(0, 1);
-  const methodBtns = PAY_METHODS.map(([k, l]) => h('button', { type: 'button', class: 'btn alt sm' + (k === method ? ' on' : ''), onclick: (e) => { method = k; methodBtns.forEach((b) => b.classList.toggle('sel', b === e.currentTarget)); } }, l));
+  const methodBtns = PAY_METHODS.filter(([k]) => !(k === 'VIRTUAL_ACCOUNT' && shown[0]?.[0] === 'kcp')).map(([k, l]) => h('button', { type: 'button', class: 'btn alt sm' + (k === method ? ' on' : ''), onclick: (e) => { method = k; methodBtns.forEach((b) => b.classList.toggle('sel', b === e.currentTarget)); } }, l));
   methodBtns[0].classList.add('sel');
   // Coupon: checked server-side, the discounted price is shown on the pay buttons and re-validated when the order is created.
   let coupon = null, gift = false;
@@ -444,7 +444,7 @@ function buy(p, payment) {
     const crNum = h('input', { inputmode: 'numeric', placeholder: '번호 (숫자만)', hidden: true });
     crType.onchange = () => { crNum.hidden = crType.value === 'none'; };
     return h('div', { class: 'notice', hidden: !!(shown.length || payment.stripe), style: 'margin-top:14px' },
-      h('b', {}, '무통장입금'), h('p', { class: 'small' }, '현재는 무통장입금만 가능합니다. 주문 후 안내되는 계좌로 입금하시면 30분~1시간 안에 확인하고 이용권을 지급해 드립니다. (입금 기한 3일)'),
+      h('b', {}, '무통장입금'), h('p', { class: 'small' }, (shown.length ? '' : '현재는 무통장입금만 가능합니다. ') + '주문 후 안내되는 계좌로 입금하시면 30분~1시간 안에 확인하고 이용권을 지급해 드립니다. (입금 기한 3일)'),
       field('입금자명', dep), field('현금영수증', h('div', { class: 'row', style: 'gap:8px' }, crType, crNum)),
       h('button', { class: 'btn', onclick: guard(once(async () => {
         const r = await api('POST', '/pay/bank/order', { productId: p.id, coupon, gift, depositor: dep.value, cashReceipt: { type: crType.value, number: crNum.value } });
@@ -457,7 +457,7 @@ function buy(p, payment) {
     shown.length || payment.stripe || payment.bank ? cpBox : null,
     (shown.length || payment.stripe || payment.bank) && p.id !== 'p-test' ? h('label', { class: 'giftchk' }, h('input', { type: 'checkbox', style: 'width:auto', onchange: (e) => (gift = e.target.checked) }), ' 선물하기 — 이용권 대신 ', h('b', {}, '선물 코드'), '를 이메일로 받습니다') : null,
     h('div', { class: 'row', style: 'margin-top:18px' },
-      shown.map(([k, l], i) => h('button', { class: 'btn', onclick: guard(once(() => (k === 'kcp' ? payKcp(p, method, coupon, gift) : payPortone(p, close, method, coupon, gift)))) }, me.role === 'admin' ? l + ' · ' : '', newPriceK())),
+      shown.map(([k, l], i) => h('button', { class: 'btn', onclick: guard(once(() => (k === 'kcp' ? payKcp(p, close, method, coupon, gift) : payPortone(p, close, method, coupon, gift)))) }, me.role === 'admin' ? l + ' · ' : '결제하기 · ', newPriceK())),
       payment.stripe ? h('button', { class: 'btn alt', onclick: guard(once(() => payStripe(p, coupon, gift))) }, 'International card · ', priceU) : null,
       payment.bank && p.id !== 'p-test' ? h('button', { class: 'btn alt', onclick: () => { bankBox.hidden = false; bankBox.querySelector('input')?.focus(); } }, '무통장입금 · ', newPriceK()) : null,
     ),
@@ -478,11 +478,30 @@ function buy(p, payment) {
   document.body.append(modal);
 }
 async function payStripe(p, coupon, gift) { const { url } = await api('POST', '/pay/stripe/checkout', { productId: p.id, coupon, gift }); location.href = url; }
-async function payKcp(p, method, coupon, gift) {
-  if (method === 'VIRTUAL_ACCOUNT') throw new Error('KCP 직접결제는 가상계좌를 지원하지 않습니다. 다른 결제 수단을 선택해 주세요.');
-  const { form } = await api('POST', '/pay/kcp/register', { productId: p.id, payMethod: method, coupon, gift });
-  const f = h('form', { method: form.method, action: form.action, style: 'display:none' }, Object.entries(form.fields).map(([k, v]) => h('input', { type: 'hidden', name: k, value: v })));
-  document.body.append(f); f.submit();
+async function payKcp(p, close, method, coupon, gift) {
+  if (method === 'VIRTUAL_ACCOUNT') throw new Error('가상계좌는 무통장입금을 이용해 주세요. 카드·계좌이체·휴대폰 중에서 선택해 주세요.');
+  const mobile = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  const r = await api('POST', '/pay/kcp/register', { productId: p.id, payMethod: method, coupon, gift, mobile });
+  document.forms.order_info?.remove();
+  const f = h('form', { name: 'order_info', method: r.form.method, action: r.form.action, style: 'display:none' },
+    Object.entries(r.form.fields).map(([k, v]) => h('input', { type: 'hidden', name: k, value: v })));
+  document.body.append(f);
+  if (r.mode === 'mobile') { f.submit(); return; }
+  close(); // KCP's layer must not sit under our modal
+  // PC: KCP's script opens its window; m_Completepayment receives the result and we POST it to our server for approval.
+  if (!window.KCP_Pay_Execute_Web) await new Promise((res, rej) => { const s = h('script', { src: r.script }); s.onload = res; s.onerror = () => rej(new Error('KCP 결제창을 불러오지 못했습니다.')); document.head.append(s); });
+  window.m_Completepayment = (FormOrJson, closeEvent) => {
+    window.GetField(f, FormOrJson);
+    if (f.res_cd.value === '0000') f.submit();
+    else { toast(f.res_msg.value ? `[${f.res_cd.value}] ${f.res_msg.value}` : '결제가 취소되었습니다.'); closeEvent(); }
+  };
+  // kcp_spay_hub.js loads its helper scripts asynchronously; a call made before they are in place does nothing, so retry until the window frame shows up.
+  const before = new Set(document.querySelectorAll('iframe')), opened = () => [...document.querySelectorAll('iframe')].some((x) => !before.has(x));
+  for (let i = 0; i < 8 && !opened(); i++) {
+    try { window.KCP_Pay_Execute_Web(f); } catch { /* KCP throws to end the script when its window opens */ }
+    for (let w = 0; w < 10 && !opened(); w++) await new Promise((r) => setTimeout(r, 100));
+  }
+  if (!opened()) throw new Error('KCP 결제창을 열지 못했습니다. 팝업·광고 차단을 끄고 다시 시도해 주세요.');
 }
 async function payPortone(p, close, method = 'CARD', coupon, gift) {
   const o = await api('POST', '/pay/portone/prepare', { productId: p.id, coupon, gift });

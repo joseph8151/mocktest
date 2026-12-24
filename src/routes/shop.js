@@ -2,7 +2,7 @@ import { Hono } from 'hono';
 import { uid, now } from '../lib/util.js';
 import { requireUser, loadUser, accountGate } from '../lib/auth.js';
 import { rateLimited, tooMany, audit, maskEmail } from '../lib/security.js';
-import { kcpEnabled, kcpRegister, kcpForm, kcpApprove, kcpCancel, kcpOrderId } from '../lib/kcp.js';
+import { kcpEnabled, kcpCanApprove, kcpConfig, kcpRegister, kcpFields, kcpMobileAction, kcpApprove, kcpCancel, kcpOrderId, KCP_METHODS } from '../lib/kcp.js';
 import {
   fulfillOrder, stripeCreateCheckout, stripeVerify, stripeRetrieveSession,
   portoneVerifyAndFulfill, portoneGetPayment, portoneVerifyWebhook, recheckOrder, failOrder,
@@ -63,7 +63,7 @@ app.get('/products', async (c) => {
   return c.json({
     products: results.filter((p) => p.id === 'p-test' || ready.has(p.exam_type)),
     payment: { kcp: kcpEnabled(c.env), stripe: !!c.env.STRIPE_SECRET_KEY, portone: !!(c.env.PORTONE_STORE_ID && c.env.PORTONE_CHANNEL_KEY),
-      portoneStoreId: c.env.PORTONE_STORE_ID || null, portoneChannelKey: c.env.PORTONE_CHANNEL_KEY || null, bank: !!bank },
+      portoneStoreId: c.env.PORTONE_STORE_ID || null, portoneChannelKey: c.env.PORTONE_CHANNEL_KEY || null, bank: !!bank && bankOpen(c.env) },
   });
 });
 
@@ -201,15 +201,20 @@ app.post('/webhooks/portone', async (c) => {
 /* ---- KCP direct ("표준웹") ---- */
 app.post('/pay/kcp/register', requireUser, async (c) => {
   if (!kcpEnabled(c.env)) return c.json({ error: 'KCP가 설정되지 않았습니다.' }, 503);
-  const { productId, payMethod, coupon, gift } = await c.req.json().catch(() => ({}));
-  if (payMethod === 'VIRTUAL_ACCOUNT') return c.json({ error: 'KCP 직접결제는 가상계좌를 지원하지 않습니다. 카드·계좌이체·휴대폰을 이용해 주세요.' }, 400); // would need KCP's deposit notification
+  const { productId, payMethod = 'CARD', coupon, gift, mobile } = await c.req.json().catch(() => ({}));
+  if (!KCP_METHODS[payMethod]) return c.json({ error: '카드·계좌이체·휴대폰 결제 중에서 선택해 주세요.' }, 400); // 가상계좌 would need KCP's deposit notification
   const r = await newOrder(c, productId, 'kcp', coupon, !!gift); const bad = orderProblem(c, r); if (bad) return bad;
-  const { product, order } = r;
+  const { product, order } = r, user = c.get('user');
   const ordr = kcpOrderId(order.id), retUrl = `${c.env.SITE_URL}/api/pay/kcp/return`;
   await insertOrder(c, order, ordr).run();
-  const args = { orderId: ordr, amount: order.amount, goodName: product.title, payMethod, retUrl, userAgent: c.req.header('user-agent') };
-  const reg = await kcpRegister(c.env, args);
-  return c.json({ orderId: order.id, form: kcpForm(c.env, reg, args) });
+  await c.env.DB.prepare('UPDATE orders SET meta=? WHERE id=?').bind(JSON.stringify({ kcpMethod: payMethod }), order.id).run();
+  const args = { orderId: ordr, amount: order.amount, goodName: product.title, payMethod, retUrl, buyer: { name: user.name, email: user.email, id: user.id.slice(0, 20) }, mobile: !!mobile, siteName: c.env.SITE_NAME || 'MockTest Lab' };
+  const fields = kcpFields(c.env, args);
+  if (!mobile) return c.json({ orderId: order.id, mode: 'pc', script: kcpConfig(c.env).script, form: { method: 'POST', action: retUrl, fields } });
+  let reg;
+  try { reg = await kcpRegister(c.env, { ...args, userAgent: c.req.header('user-agent') }); }
+  catch (e) { console.error('kcp register', e); await failOrder(c.env, `o.id=? AND o.status='pending'`, [order.id], 'kcp register failed'); return c.json({ error: 'KCP 결제창을 준비하지 못했습니다. 잠시 후 다시 시도해 주세요.' }, 502); }
+  return c.json({ orderId: order.id, mode: 'mobile', form: { method: 'POST', action: kcpMobileAction(reg.payUrl), fields: { ...fields, approval_key: reg.approvalKey, PayUrl: reg.payUrl } } });
 });
 
 // KCP posts the buyer back here (cross-site form POST, no cookie needed): approve server-side, verify the amount, then grant.
@@ -223,15 +228,19 @@ app.post('/pay/kcp/return', async (c) => {
     await failOrder(c.env, `o.id=? AND o.status='pending'`, [o.id], `kcp ${String(b.res_cd || '').slice(0, 10)}`);
     return c.redirect(`${home}/#/pay/cancel`, 303);
   }
+  if (!kcpCanApprove(c.env)) { // window works but the PG-API certificate is not installed yet: nothing was charged
+    await failOrder(c.env, `o.id=? AND o.status='pending'`, [o.id], 'kcp approval not configured');
+    return c.redirect(`${home}/#/pay/cancel?msg=${encodeURIComponent('카드 결제 승인 준비 중입니다. 결제는 진행되지 않았습니다. 무통장입금을 이용해 주세요.')}`, 303);
+  }
   try {
-    const a = await kcpApprove(c.env, b);
+    const a = await kcpApprove(c.env, b, { amount: o.amount, payMethod: JSON.parse(o.meta || '{}').kcpMethod });
     if (!a.ok) throw new Error('approval refused');
     if (a.amount !== o.amount) { // never grant on a mismatching amount; try to void what KCP just approved
       await failOrder(c.env, 'o.id=?', [o.id], `amount mismatch ${a.amount}≠${o.amount}`);
       if (a.tno) await kcpCancel(c.env, { tno: a.tno, reason: '금액 불일치 자동취소' }).catch(() => {});
       return c.redirect(`${home}/#/pay/cancel`, 303);
     }
-    await c.env.DB.prepare('UPDATE orders SET meta=? WHERE id=?').bind(JSON.stringify({ tno: a.tno }), o.id).run();
+    await c.env.DB.prepare('UPDATE orders SET meta=? WHERE id=?').bind(JSON.stringify({ ...JSON.parse(o.meta || '{}'), tno: a.tno }), o.id).run();
     await fulfillOrder(c.env, o.id, o.provider_ref);
     return c.redirect(`${home}/#/pay/success?order=${o.id}&provider=kcp`, 303);
   } catch (e) {
@@ -242,11 +251,13 @@ app.post('/pay/kcp/return', async (c) => {
 });
 
 /* ---- 무통장입금 ---- */
+// Once KCP card approval works (PG-API certificate installed), 무통장입금 is no longer offered; BANK_WITH_CARD=1 keeps both.
+const bankOpen = (env) => !kcpCanApprove(env) || env.BANK_WITH_CARD === '1';
 const expireBank = (env) => failOrder(env, `o.provider='bank' AND o.status='awaiting_deposit' AND o.created_at<?`, [now() - BANK_DAYS * 86400000], `no deposit within ${BANK_DAYS} days`);
 const bankView = (o, acct) => { const m = JSON.parse(o.meta || '{}'); return { orderId: o.id, status: o.status, amount: o.amount, title: o.title, depositor: m.depositor, cashReceipt: m.cashReceipt || null, expiresAt: o.created_at + BANK_DAYS * 86400000, account: acct }; };
 app.post('/pay/bank/order', requireUser, async (c) => {
   const acct = await bankAccount(c.env);
-  if (!acct) return c.json({ error: '무통장입금을 받을 계좌가 설정되지 않았습니다.' }, 503);
+  if (!acct || !bankOpen(c.env)) return c.json({ error: acct ? '무통장입금은 더 이상 받지 않습니다. 카드 결제를 이용해 주세요.' : '무통장입금을 받을 계좌가 설정되지 않았습니다.' }, 503);
   const b = await c.req.json().catch(() => ({}));
   const depositor = cleanDepositor(b.depositor);
   if (depositor.length < 2) return c.json({ error: '입금자명을 입력해 주세요.' }, 400);

@@ -81,7 +81,7 @@ Cloudflare 대시보드 → Workers & Pages → Create → Connect to Git → �
 | 방식 | 필요한 값 | 비고 |
 |---|---|---|
 | **포트원 경유 KCP** (권장) | `PORTONE_STORE_ID`, `PORTONE_CHANNEL_KEY`(대시보드 Text 변수) + `PORTONE_API_SECRET`, `PORTONE_WEBHOOK_SECRET`(secret) | 포트원 콘솔에서 PG사를 **NHN KCP**로 채널 등록. 카드·가상계좌·계좌이체·휴대폰 지원, 가상계좌는 입금 웹훅으로 자동 지급 |
-| **KCP 직접** | `KCP_SITE_CD`, `KCP_CERT_INFO`(secret), 운영 전환 시 `KCP_MODE=prod` | 코드는 `src/lib/kcp.js` 한 파일. **KCP 공식 가이드로 필드명/URL/pay_method 코드 검증 필요**(아래 참고) |
+| **KCP 직접** (사용 중) | `KCP_SITE_CD`(wrangler.jsonc), `KCP_MODE=prod` + **`KCP_CERT_INFO`**(secret, PG-API 인증서 PEM 내용), 환불용 `KCP_PRIVATE_KEY`(secret, 암호 없는 PKCS8 PEM) | developer.kcp.co.kr 표준결제 기준. PC는 `kcp_spay_hub.js` 결제창, 모바일은 거래등록 후 결제창. 사이트코드만 있으면 결제창이 뜨고, 인증서가 없으면 승인하지 않아 결제되지 않음. 인증서를 넣으면 무통장입금은 자동으로 숨겨짐(`BANK_WITH_CARD=1`이면 함께 표시) |
 | **Stripe** | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | 해외 카드(USD) |
 
 - 일반 고객에게는 원화 결제 수단이 **하나**(KCP 직접이 설정돼 있으면 KCP, 아니면 포트원)만 보이고, **관리자에게는 설정된 모든 수단**이 보입니다.
